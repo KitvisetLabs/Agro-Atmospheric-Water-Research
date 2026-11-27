@@ -1,2 +1,73 @@
 # Agro-Atmospheric-Water-Research
-Agro-Atmospheric-Water-Research 
+
+> Low-cost, high-efficiency atmospheric water harvesting technologies for sustainable agriculture.
+
+## Mission
+Research, compare, prototype, and field-validate practical ways to obtain water from atmospheric moisture for farms and small agricultural communities. Optimize farmer-accessible usable water at a transparent lifetime cost, not isolated laboratory records.
+
+## Operating principles
+1. Run research lanes in parallel and integrate useful findings continuously.
+2. Separate established physics, published results, hypotheses, models, simulations, and measured experiments.
+3. Report complete water, energy, material, maintenance, and cost balances.
+4. Test realistic Northeast Thailand conditions, including hot/dry periods; do not extrapolate humid-climate results without qualification.
+5. Design for repairability, locally available materials, safe water handling, and farmer operation.
+6. Every substantive commit updates this README status snapshot, TASK_BOARD.md, and WORKLOG.md.
+7. Preserve provenance, negative results, uncertainty, and reproducibility details.
+8. No claim of discovery or validated performance without independently checkable evidence.
+
+## Scope
+Fog/mist collection; sorbent-based harvesting (salts, hydrogels, MOFs, porous materials and composites); dew and radiative cooling; active condensation and heat pumps; solar/wind/waste-heat hybrids; biomimetic and novel materials; agricultural storage, treatment, irrigation and controls; techno-economics and farmer adoption.
+
+## Eight parallel research lanes
+1. Fog and mist harvesting.
+2. Sorbent-based atmospheric water harvesting.
+3. Dew collection and passive radiative cooling.
+4. Active condensation and heat-pump systems.
+5. Biomimetic surfaces and novel materials.
+6. Renewable and hybrid systems.
+7. Open scientific discovery lane, with falsifiable hypotheses.
+8. Agricultural water systems, quality, storage and deployment.
+
+See [TASK_BOARD.md](TASK_BOARD.md) for questions, deliverables and acceptance criteria.
+
+## Evaluation framework
+Report net usable L/day and L/m²/day; ambient temperature, RH, dew point, wind and solar conditions; kWh/L and thermal inputs; lifetime cost and LCOW (THB/L); water recovery and quality; materials, maintenance and lifetime; seasonal performance; suitability for the stated agricultural use. Do not compare outputs unless collection area, weather, operating hours and system boundaries are comparable.
+
+## Initial field context
+Initial design context: Na Pho / Buri Ram and wider Northeast Thailand. Record actual test-site and meteorological station metadata before field trials. Include hot/dry, rainy and cool seasons. Local measurements take precedence over generic climate assumptions.
+
+## Evidence labels
+`ESTABLISHED_PHYSICS`, `PEER_REVIEWED_RESULT`, `HYPOTHESIS`, `MODEL_ONLY`, `SIMULATION`, `BENCHTOP_EXPERIMENT`, `FIELD_EXPERIMENT`, `INDEPENDENT_REPLICATION`, `DATA_BLOCKED`, `FALSIFIED`, `UNRESOLVED`.
+
+Every material claim must carry a label and a source/dataset reference.
+
+## Repository map
+- [TASK_BOARD.md](TASK_BOARD.md) — parallel lanes and milestones.
+- [WORKLOG.md](WORKLOG.md) — dated decisions, results and blockers.
+- [CONTRIBUTING.md](CONTRIBUTING.md) — contribution and evidence standards.
+- [docs/RESEARCH_METHODS_AND_EVIDENCE.md](docs/RESEARCH_METHODS_AND_EVIDENCE.md)
+- [docs/TEST_PROTOCOLS.md](docs/TEST_PROTOCOLS.md)
+- [docs/WATER_QUALITY_AND_SAFETY.md](docs/WATER_QUALITY_AND_SAFETY.md)
+- [docs/ECONOMICS_AND_FARMER_ACCESSIBILITY.md](docs/ECONOMICS_AND_FARMER_ACCESSIBILITY.md)
+- [integration/RESEARCH_NETWORK.md](integration/RESEARCH_NETWORK.md)
+
+## Research network — two-way integration
+- [UQPU-GPU-Replacement-Research](https://github.com/KitvisetLabs/UQPU-GPU-Replacement-Research): optimization, simulation, uncertainty quantification and reproducible computing.
+- [Quantum-Gravity-Research](https://github.com/KitvisetLabs/Quantum-Gravity-Research): shared scientific-method, mathematical consistency and falsification standards. No quantum-gravity relevance is presumed without a concrete testable mechanism.
+- [Contactless-Propulsion-Research](https://github.com/KitvisetLabs/Contactless-Propulsion-Research): energy conversion, thermal management, materials and instrumentation where technically relevant.
+- Pangola/biomass and future projects may contribute characterized bio-based materials, energy or agricultural deployment insights where evidence supports a real connection.
+
+Integration is bidirectional: methods and validated results may flow into this project, while engineering constraints and datasets here may create work packages in other repositories. Each link must identify a concrete dependency, exact file/issue/commit, units, assumptions and evidence level. See integration contract.
+
+## Current status — 2026-11-27
+- Repository charter and eight parallel lanes established.
+- Common evaluation, safety, evidence and cross-repository rules defined.
+- No device performance is claimed as experimentally validated by this repository.
+- Immediate priorities: annotated evidence register, local hourly climate baseline, farmer water-demand use cases and comparable feasibility screening.
+
+## Start here
+1. Read TASK_BOARD.md.
+2. Select a lane and record a reproducible evidence map.
+3. Record assumptions, sources, units, boundary conditions and uncertainty.
+4. Update WORKLOG and task status.
+5. Update this README status snapshot on every substantive project commit.
