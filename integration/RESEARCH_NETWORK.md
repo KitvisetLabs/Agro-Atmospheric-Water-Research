@@ -1,0 +1,27 @@
+# Research Network Integration Contract
+
+## Purpose
+Enable useful two-way collaboration with all relevant KitvisetLabs repositories without forcing unrelated theories into this project.
+
+## Connected repositories
+- UQPU-GPU-Replacement-Research: computational optimization, simulation workflows, uncertainty quantification, and reproducible scientific computing.
+- Quantum-Gravity-Research: shared standards for hypothesis discipline, mathematical consistency, falsifiability, and evidence classification. No quantum-gravity mechanism is presumed relevant to atmospheric water harvesting.
+- Contactless-Propulsion-Research: energy conversion, thermal management, materials, power electronics, and instrumentation, where a specific engineering dependency exists.
+- Future repositories: connect by adding a documented interface and named work package.
+
+## Integration workflow
+1. State the concrete question or shared resource.
+2. Link exact issue, file, dataset version, or commit in both repositories.
+3. Define input/output formats, units, assumptions, and owner.
+4. Preserve provenance and licensing.
+5. Record results in both project worklogs and update both main-page status summaries.
+6. Review whether the integration improves a measurable outcome.
+
+## Candidate shared work
+- UQPU: optimize sorbent cycle timing, condenser geometry, energy dispatch, uncertainty propagation, and multi-objective cost/yield tradeoffs.
+- Propulsion/energy project: share validated thermal management, power conversion, materials durability, and sensor calibration methods when applicable.
+- Quantum Gravity project: share research integrity and falsification frameworks only; open a physics task only if a concrete, testable mechanism is proposed.
+- Biomass/pangola work: investigate agricultural residues as sorbent precursors, biochar, or low-cost structural materials only after characterization, contaminant/leaching tests, and lifecycle assessment.
+
+## Non-negotiable safeguards
+No cross-repository claim transfer without checking context and evidence level. No simulation result presented as field performance. No unapproved external spending, hazardous experiment, or deployment.
