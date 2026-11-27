@@ -1,0 +1,73 @@
+# Task Board — Parallel Research Lanes
+
+Status key: `PLANNED`, `IN_PROGRESS`, `BLOCKED`, `REVIEW`, `DONE`, `FALSIFIED`.
+Initial state: all lanes are open for parallel desk research; no physical build is authorized by this board alone.
+
+## Global work packages
+| ID | Work package | Priority | Status | Deliverable / acceptance |
+|---|---|---:|---|---|
+| G-01 | Build source and evidence register | P0 | IN_PROGRESS | Claim-level citations, evidence labels, date accessed, DOI/URL, limitations |
+| G-02 | Acquire local climate baseline | P0 | IN_PROGRESS | Hourly T/RH/dew point/wind/solar/rainfall; station/source and missing-data notes |
+| G-03 | Define farmer use cases and water demand | P0 | PLANNED | Crop-stage demand, irrigation schedule, storage and quality requirements |
+| G-04 | Common techno-economic model | P0 | PLANNED | Comparable LCOW and sensitivity model with transparent assumptions |
+| G-05 | Safety and test approval gate | P0 | PLANNED | Risk assessment, water-quality plan, electrical/thermal safety, stop criteria |
+
+## Eight concurrent research lanes
+
+### L1 — Fog and mist harvesting
+- Questions: What seasonal fog/mist events occur locally? Can mesh, 3D geometry, wettability gradients, or passive collectors yield useful water?
+- Deliverables: literature map; local fog-event evidence; collector geometry comparison; area-normalized yield protocol.
+- Acceptance: measured yield per projected and actual collector area, wind speed/direction, droplet conditions, contamination and maintenance.
+
+### L2 — Sorbent-based atmospheric water harvesting
+- Materials: hygroscopic salts, hydrogels, MOFs, porous frameworks, bio-based sorbents, composites.
+- Questions: uptake/release at realistic RH; regeneration temperature; cycling durability; salt leakage; material cost and availability.
+- Acceptance: adsorption isotherms or sourced data, full cycle energy balance, water recovery, degradation and leaching assessment.
+
+### L3 — Dew collection and passive radiative cooling
+- Questions: achievable surface temperature relative to dew point; sky-view factor; emissive/selective coatings; condensation and drainage design.
+- Acceptance: surface/air temperature, RH, dew point, sky conditions, wind, collection area, water yield and night-by-night data.
+
+### L4 — Active condensation and heat-pump systems
+- Questions: compressor/heat-pump efficiency under local ambient conditions; condenser heat rejection; variable-speed control; filter and coil fouling.
+- Acceptance: net L/kWh including fans, pumps, controls and standby; COP definition; duty cycle; cost and maintenance comparison.
+
+### L5 — Biomimetic surfaces and novel materials
+- Inspiration: plant leaves, cactus spines, beetle shells, spider silk, patterned surfaces and other biological collection strategies.
+- Questions: can a measurable surface feature improve nucleation, coalescence, drainage, or capture?
+- Acceptance: identify mechanism, controls, fabrication route, durability, and measurable improvement over a plain-surface baseline.
+
+### L6 — Renewable and hybrid systems
+- Options: PV, solar thermal, wind, battery/storage, waste heat, sorption plus condensation, passive/active combinations.
+- Acceptance: hourly energy/water model, storage sizing, reliability, component replacement, and lifecycle cost. Do not count nominal PV power as delivered energy.
+
+### L7 — Open scientific discovery lane
+- Purpose: investigate genuinely novel physical, chemical, biological, or material mechanisms without presuming they work.
+- Acceptance: falsifiable hypothesis, prior-art search, dimensional analysis, conservation checks, predicted measurable signal, null hypothesis, and independent replication plan before strong claims.
+
+### L8 — Agricultural water system and deployment
+- Scope: storage, first-flush handling, filtration, disinfection, mineral management, irrigation integration, sensors, controls, modularity and farmer training.
+- Acceptance: fit-for-purpose water-quality criteria, safe storage, crop/soil compatibility, maintenance plan, repairability, and farmer usability test.
+
+## Cross-lane milestones
+1. M0 — evidence and climate baseline.
+2. M1 — comparable feasibility matrix across all eight lanes.
+3. M2 — shortlist with full energy/material/water/cost balances.
+4. M3 — approved benchtop prototype protocols.
+5. M4 — controlled tests with matched controls and uncertainty.
+6. M5 — seasonal field pilot and independent review.
+7. M6 — farmer deployment assessment and open design package.
+
+## Decision rules
+- Keep all eight lanes progressing in parallel at the evidence-mapping stage.
+- Prioritize experiments by expected information gain, affordability, safety, and local relevance.
+- A lane may be deprioritized only with a written rationale; retain its records.
+- A promising result must be repeated and independently checked before performance claims.
+- Record negative results and failed prototypes; do not erase them.
+
+## Current immediate actions
+- [ ] G-01: create annotated bibliography and claim register.
+- [ ] G-02: identify nearest reliable meteorological stations and obtain hourly historical data.
+- [ ] G-03: document target farm use cases and seasonal water demand.
+- [ ] L1–L8: produce first-pass evidence maps in parallel.
+- [ ] G-04: implement a common LCOW / sensitivity spreadsheet or script.
