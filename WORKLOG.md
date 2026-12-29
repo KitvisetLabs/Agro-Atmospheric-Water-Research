@@ -433,3 +433,6 @@
 
 ## 2026-12-29 — AW-M03AF Membrane carbon-water co-production: cost allocation versus electricity floor
 - [Membrane carbon-water co-production: cost allocation versus electricity floor](docs/AW_M03AF_CO_PRODUCT_ALLOCATION_2026-12-29.md): 5.4 MJ/kg→1.5 kWh/L; hypothetical $0.05/kWh implies $75/m3 electricity-only, 375× lower reported water allocation; scope conflict not claimed error.
+
+## 2026-12-29 — AW-M02AD Moss sorbent humidity claim and release fraction energy denominator
+- [Moss sorbent humidity claim and release fraction energy denominator](docs/AW_M02AD_MOSS_HUMIDITY_CONFLICT_2026-12-29.md): primary pre-proof explicit 1.40,2.43,6.42 at30/60/90%; 2h light levels and recovery fractions, conditional diminishing release per incident area energy.

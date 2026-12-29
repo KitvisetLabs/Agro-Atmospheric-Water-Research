@@ -1,0 +1,42 @@
+{
+  "status": "source_abstract_body_humidity_conflict",
+  "source": "https://doi.org/10.1016/j.cej.2026.174452",
+  "abstract_uptake_g_g": 6.42,
+  "abstract_RH_pct": [
+    30,
+    60
+  ],
+  "body_uptake": [
+    {
+      "RH_pct": 30,
+      "g_g": 1.4
+    },
+    {
+      "RH_pct": 60,
+      "g_g": 2.43
+    },
+    {
+      "RH_pct": 90,
+      "g_g": 6.42
+    }
+  ],
+  "release": [
+    {
+      "irradiance_kW_m2": 0.5,
+      "fraction": 0.5
+    },
+    {
+      "irradiance_kW_m2": 1,
+      "fraction": 0.74
+    },
+    {
+      "irradiance_kW_m2": 1.5,
+      "fraction": 0.89
+    }
+  ],
+  "release_duration_h": 2,
+  "actual_net_water": null,
+  "actual_local_L": null,
+  "actual_energy_kWh": null,
+  "actual_quality": null
+}

@@ -343,3 +343,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M01AG IN_PROGRESS: [Tubular textile fog capture: frame versus projected textile area](docs/AW_M01AG_TUBULAR_BRAID_AREA_2026-12-29.md); obtain comparable deployed frame area, capture duty, accepted volume and lifecycle cost.
 
 - AW-M03AF IN_PROGRESS: [Membrane carbon-water co-production: cost allocation versus electricity floor](docs/AW_M03AF_CO_PRODUCT_ALLOCATION_2026-12-29.md); retrieve actual model total energy and allocation convention, compare standalone water and carbon coproduct.
+
+- AW-M02AD IN_PROGRESS: [Moss sorbent humidity claim and release fraction energy denominator](docs/AW_M02AD_MOSS_HUMIDITY_CONFLICT_2026-12-29.md); obtain corrected version and matched material loading, collected liquid and full input energy rather than use abstract value.

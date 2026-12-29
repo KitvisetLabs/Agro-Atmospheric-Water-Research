@@ -417,3 +417,6 @@ Original source navigation tool; uses only existing indexed records and owner co
 
 ## AW-M03AF sources
 - Gheorghe Falca, Umer Zahid, [Chemical Engineering Research and Design 233:202–214](https://doi.org/10.1016/j.cherd.2026.08.005), Sep 2026, [official university record](https://pure.kfupm.edu.sa/en/publications/co-harvesting-water-and-cosub2sub-from-air-techno-economic-analys/), publisher preview, rights unverified, numerical facts only, accessed 29 Dec.
+
+## AW-M02AD sources
+- Menglu Wang, Buchun Liu, Enke Liu, Saud-uz Zafar, Joost Wellens, Marie-Laure Fauconnier, Caroline De Clerck, Xurong Mei, [Chemical Engineering Journal 174452](https://doi.org/10.1016/j.cej.2026.174452), 1 Apr 2026, [Linège repository publisher pre-proof](https://orbi.uliege.be/bitstream/2268/342684/1/1-s2.0-S138589472601911X-main.pdf), pp13–14,22–23, accessed 29 Dec; rights subtype not verified, numeric facts only.

@@ -356,3 +356,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M01AG: Tubular textile fog capture: frame versus projected textile area](docs/AW_M01AG_TUBULAR_BRAID_AREA_2026-12-29.md) — short laboratory trial reports 34.81% greater frame yield but different normalized-area winner and unknown durability.
 
 - [AW-M03AF: Membrane carbon-water co-production: cost allocation versus electricity floor](docs/AW_M03AF_CO_PRODUCT_ALLOCATION_2026-12-29.md) — steady-state modeled 199 to 0.20 USD/m3 is not water-only cost without coproduct energy allocation.
+
+- [AW-M02AD: Moss sorbent humidity claim and release fraction energy denominator](docs/AW_M02AD_MOSS_HUMIDITY_CONFLICT_2026-12-29.md) — abstract assigns 6.42g/g to 30–60% RH but body and conclusion place it at 90%; lower light releases less yet greater fractional yield per incident-energy proxy.
