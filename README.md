@@ -326,3 +326,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M03AB: Recovered-heat water harvest: daily advantage versus matched window](docs/AW_M03AB_HEAT_RECOVERY_WINDOW_2026-12-29.md) — actual small sorbent trial separates longer operating time from same-window gain and electrical cooling cost.
 
 - [AW-M02Z: MOF percentile projection versus cycling and collected-water evidence](docs/AW_M02Z_MOF_PERCENTILE_PROJECTION_2026-12-29.md) — small powder-derived model ranks cobalt above nickel by mass but stability differs; not actual liquid delivery.
+
+- [AW-G03M: PV atmospheric water saffron field trial: crop benefit versus negative economics](docs/AW_G03M_SAFFRON_PV_ECONOMIC_BOUNDARY_2026-12-29.md) — actual two-bed agricultural demonstration reports comparable quality but negative economic return and ambiguous energy denominator.

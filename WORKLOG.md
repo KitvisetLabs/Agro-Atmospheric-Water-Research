@@ -386,3 +386,6 @@
 
 ## 2026-12-29 — AW-M02Z MOF percentile projection versus cycling and collected-water evidence
 - [MOF percentile projection versus cycling and collected-water evidence](docs/AW_M02Z_MOF_PERCENTILE_PROJECTION_2026-12-29.md): published 95th percentile material projection conversion, equal volumetric rates and distinct stability, synthetic acceptance reversal.
+
+## 2026-12-29 — AW-G03M PV atmospheric water saffron field trial: crop benefit versus negative economics
+- [PV atmospheric water saffron field trial: crop benefit versus negative economics](docs/AW_G03M_SAFFRON_PV_ECONOMIC_BOUNDARY_2026-12-29.md): source abstract qualitative crop outcomes and negative return; unit conversion counterexamples for water versus crop denominator, no local estimates.

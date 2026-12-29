@@ -372,3 +372,6 @@ Original source navigation tool; uses only existing indexed records and owner co
 
 ## AW-M02Z sources
 - Mei-Yan Gao, Andrey A. Bezrukov, Alan C. Eaby, Chenghua Deng, Lunjie Liu, Bai-Qiao Song, Sousa Javan Nikkhah, Matthias Vandichel, Michael J. Zaworotko, [Nature Communications 17:9494](https://doi.org/10.1038/s41467-026-76301-0), 7 Aug 2026, p5 Fig3 and supplementary heatmaps; [primary article](https://pmc.ncbi.nlm.nih.gov/articles/PMC13542148/), accessed 29 Dec; rights subtype unverified, facts only.
+
+## AW-G03M sources
+- Ali Heydari, Hassan Feizi, Hossein Sahabi, Masoud Goharimanesh, [Energy Nexus 22:100710](https://doi.org/10.1016/j.nexus.2026.100710), June 2026, primary [publisher abstract](https://www.sciencedirect.com/science/article/pii/S2772427126000823), accessed 29 Dec; Creative Commons label, subtype unverified at publisher; facts only, underlying data on request.

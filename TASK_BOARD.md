@@ -313,3 +313,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M03AB IN_PROGRESS: [Recovered-heat water harvest: daily advantage versus matched window](docs/AW_M03AB_HEAT_RECOVERY_WINDOW_2026-12-29.md); require complete matched net paid energy including cooling and incremental battery service, independent safety and accepted water.
 
 - AW-M02Z IN_PROGRESS: [MOF percentile projection versus cycling and collected-water evidence](docs/AW_M02Z_MOF_PERCENTILE_PROJECTION_2026-12-29.md); retrieve paired scaled water recovery, stability under field service and qualified leaching/quality evidence.
+
+- AW-G03M IN_PROGRESS: [PV atmospheric water saffron field trial: crop benefit versus negative economics](docs/AW_G03M_SAFFRON_PV_ECONOMIC_BOUNDARY_2026-12-29.md); obtain underlying water-volume and crop-output energy inventory; never promote ambiguous MJ per gram to AWG water SEC.

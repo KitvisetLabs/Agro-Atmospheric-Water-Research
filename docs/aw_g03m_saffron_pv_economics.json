@@ -1,0 +1,14 @@
+{
+  "status": "primary_abstract_crop_trial_not_full_energy_inventory",
+  "source": "https://doi.org/10.1016/j.nexus.2026.100710",
+  "beds": 2,
+  "reported_energy_efficiency": 0.036,
+  "reported_specific_MJ_per_g": 500.92,
+  "gram_denominator_identified": null,
+  "reported_crop_quality": "comparable traits",
+  "reported_economic_return": "negative",
+  "actual_water_SEC_kWh_L": null,
+  "actual_crop_yield_quantities": null,
+  "actual_local_L": null,
+  "actual_local_cost": null
+}
