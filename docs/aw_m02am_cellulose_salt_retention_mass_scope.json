@@ -1,0 +1,55 @@
+{
+  "status": "MATERIAL_CAPACITY_AND_SALT_MASS_SCOPE",
+  "research_owner": "Kanutsanan Pongpanna",
+  "source": {
+    "creator": "Taotao Meng, Bo Chen, Teng Li",
+    "doi": "10.1002/smtd.202502418",
+    "url": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/smtd.202502418",
+    "license": "CC BY 4.0",
+    "locator": "Fig3E/F, §2.3, PMC13159422",
+    "accessed": "2026-12-29"
+  },
+  "facts": {
+    "stabilized_24h_g": 3.57,
+    "unstabilized_24h_g": 3.06,
+    "stabilized_10cycles_g": 2.94,
+    "unstabilized_10cycles_g": 1.83,
+    "stabilized_pristine_basis_g_g": 16.04,
+    "unstabilized_pristine_basis_g_g": 13.86,
+    "pristine_mass_g": 0.22,
+    "stabilized_ICP_fractions": [
+      0.826,
+      0.706
+    ],
+    "unstabilized_ICP_fractions": [
+      0.711,
+      0.539
+    ],
+    "stabilized_TGA_initial": 0.8434,
+    "unstabilized_TGA_initial": 0.7314,
+    "sorption_h": 24,
+    "release_h": 12,
+    "cycles": 10,
+    "actual_total_dry_mass_end": null,
+    "collection_fraction": null
+  },
+  "derived": {
+    "stabilized_uptake_retention": 0.823529411764706,
+    "unstabilized_uptake_retention": 0.5980392156862745,
+    "stabilized_salt_fraction_ratio": 0.8547215496368039,
+    "unstabilized_salt_fraction_ratio": 0.7580872011251759,
+    "stabilized_hypothetical_salt_mass_ratio": 0.505855611009537,
+    "unstabilized_hypothetical_salt_mass_ratio": 0.4752433863886677,
+    "duration_h": 360,
+    "stabilized_uptake_per_calendar_day_g": 2.38,
+    "estimated_pristine_basis_g": 3.5288
+  },
+  "gates": {
+    "actual_salt_mass_retention": false,
+    "liquid_collection_measured": false,
+    "field_life": false,
+    "full_energy": false,
+    "water_quality": false,
+    "LCOW": false
+  }
+}

@@ -432,3 +432,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M02AL: Hybrid fog capture: peak-rate versus mean-rate energy denominator](docs/AW_M02AL_HYBRID_FOG_MEAN_PEAK_ENERGY_2026-12-29.md) — 2026 generated-liquid fog experiment; reported collector SEC conditional on paired rate and area, no outdoor production claim.
 
 - [AW-M04AA: Natural radiation fog microbiome: chemical disappearance is not microbiological safety](docs/AW_M04AA_NATURAL_FOG_MICROBIOME_SCOPE_2026-12-29.md) — 2026 primary 32-event natural fog microbiome; relative 16S reads and selective viability distinct from qualified water.
+
+- [AW-M02AM: Cellulose stabilized salt: mass-fraction retention versus absolute mass and cycle duty](docs/AW_M02AM_CELLULOSE_SALT_RETENTION_MASS_SCOPE_2026-12-29.md) — 2026 primary ten-cycle sorbent comparison separates relative composition, salt mass and 36-hour cycle.

@@ -562,3 +562,6 @@
 - [Natural radiation fog microbiome: chemical disappearance is not microbiological safety](docs/AW_M04AA_NATURAL_FOG_MICROBIOME_SCOPE_2026-12-29.md): Bulk reported formaldehyde removal unit conversion and microbiome compositional ratio, neither treatment nor safe-water proof.
 
 - 2026-12-29 ICT: Research owner Kanutsanan Pongpanna; refreshed navigation at `5676a2b427b095234600c4b66f926cda45ccdf77`; 167 packets, 510 blob identities, 169 records. Exact sources, quality and deployment boundaries retained.
+
+## 2026-12-29 — AW-M02AM Cellulose stabilized salt: mass-fraction retention versus absolute mass and cycle duty
+- [Cellulose stabilized salt: mass-fraction retention versus absolute mass and cycle duty](docs/AW_M02AM_CELLULOSE_SALT_RETENTION_MASS_SCOPE_2026-12-29.md): CMC improves measured uptake retention, salt fraction ratio cannot directly mean mass retained.

@@ -534,3 +534,6 @@ Original source navigation tool; uses only existing indexed records and owner co
 
 ## AW-M04AA sources
 - Thi Thuong Thuong Cao, Pierre Herckes, Derek Straub, Soumyadev Sarkar, Ferran Garcia-Pichel, mBio 17(6)e00463-26 (2026), https://journals.asm.org/doi/10.1128/mbio.00463-26, DOI 10.1128/mbio.00463-26, CC BY 4.0 publisher copyright, https://pmc.ncbi.nlm.nih.gov/articles/PMC13251464/ ; accessed 2026-12-29. Selected aggregate facts only.
+
+## AW-M02AM sources
+- Taotao Meng, Bo Chen, Teng Li, Small Methods 2026 e02418, https://advanced.onlinelibrary.wiley.com/doi/10.1002/smtd.202502418, DOI 10.1002/smtd.202502418, CC BY 4.0, publisher open access and PMC https://pmc.ncbi.nlm.nih.gov/articles/PMC13159422/ ; accessed 2026-12-29. Selected numeric facts and original algebra only.
