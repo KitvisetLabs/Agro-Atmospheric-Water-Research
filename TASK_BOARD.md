@@ -403,3 +403,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-G03W IN_PROGRESS: [Reciprocal future inventory quality can reverse timing advantage](docs/AW_G03W_KC_PG_DIFFERENTIAL_FUTURE_QUALIFICATION_2026-12-29.md); Require independently paired inventory survival, quality and cost before operational comparison.
 
 - AW-M01AK IN_PROGRESS: [Solar-tracked hybrid seawater and dew: source attribution denominator](docs/AW_M01AK_SOLAR_TRACKING_HYBRID_ORIGIN_2026-12-29.md); Pair seawater mass, outside-air input, both control day/night and measured tracking energy.
+
+- AW-M02AK IN_PROGRESS: [Ultrasonic extraction: liquid recovery and overhead break-even against dew benchmark](docs/AW_M02AK_ULTRASONIC_RECOVERY_ENERGY_GATE_2026-12-29.md); Measure full-wall power and liquid mass, field array transport and quality under matched conditions.

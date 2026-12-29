@@ -1,0 +1,51 @@
+{
+  "status": "EXTRACTION_ENERGY_NOT_FULL_USABLE_WATER",
+  "research_owner": "Kanutsanan Pongpanna",
+  "source": {
+    "creator": "Ikra Iftekhar Shuvo, Carlos D. Díaz-Marín, Marvin Christen, Michael Lherbette, Christopher Liem, Svetlana V. Boriskina",
+    "doi": "10.1038/s41467-025-65586-2",
+    "url": "https://www.nature.com/articles/s41467-025-65586-2",
+    "license": "CC BY-NC-ND 4.0",
+    "license_url": "https://www.nature.com/articles/s41467-025-65586-2.pdf#page=17",
+    "locator": "Fig6, pp9–11, energy calculation p14",
+    "accessed": "2026-12-29"
+  },
+  "facts": {
+    "mean_extraction_MJ_kg": 0.535,
+    "min_first_cycle_MJ_kg": 0.336,
+    "min_repeated_MJ_kg": 0.47,
+    "scaled_extraction_MJ_kg": 0.576,
+    "reported_thermal_benchmark_MJ_kg": 2.257,
+    "reported_dew_ideal_MJ_kg": 0.58,
+    "reported_mean_efficiency_pct": 428,
+    "reported_RH": 75,
+    "sorption_cycles": 10,
+    "sorption_minutes": 60,
+    "extraction_cycles": 11,
+    "extraction_minutes": 2,
+    "projected_array_yield_L_m2_day": 3.25,
+    "projected_rows": 5,
+    "measured_Li_mg_L_range": [
+      1.5,
+      15.2
+    ]
+  },
+  "derived": {
+    "mean_kWh_kg": 0.1486111111111111,
+    "scale_kWh_kg": 0.15999999999999998,
+    "ratio_of_mean_energy_pct": 421.8691588785047,
+    "recovery_floor_mean": 0.9224137931034484,
+    "recovery_floor_scaled": 0.993103448275862,
+    "overhead_budget_at_perfect_mean": 0.04499999999999993,
+    "overhead_budget_at_perfect_scaled": 0.0040000000000000036,
+    "mean_at_90pct_recovery": 0.5944444444444444,
+    "projected_5row_yield": 16.25
+  },
+  "gates": {
+    "whole_system_energy": false,
+    "array_field_yield": false,
+    "field_quality": false,
+    "patent_permission": false,
+    "LCOW": false
+  }
+}

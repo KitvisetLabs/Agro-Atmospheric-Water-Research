@@ -510,3 +510,6 @@ Original source navigation tool; uses only existing indexed records and owner co
 
 ## AW-M01AK sources
 - Jing Luo, Haining Ji, Runteng Luo, Xiangkai Zheng, Tianjian Xiao, 2025 Materials 18(13) 2967, https://www.mdpi.com/1996-1944/18/13/2967, DOI 10.3390/ma18132967, CC BY 4.0, publisher footer, accessed 2026-12-29. Numerical facts and original derived analysis only; no figures copied.
+
+## AW-M02AK sources
+- Ikra Iftekhar Shuvo, Carlos D. Díaz-Marín, Marvin Christen, Michael Lherbette, Christopher Liem, Svetlana V. Boriskina, Nat Commun 16:9947 (2025), https://www.nature.com/articles/s41467-025-65586-2, DOI 10.1038/s41467-025-65586-2, CC BY-NC-ND 4.0, exact publisher PDF p17 https://www.nature.com/articles/s41467-025-65586-2.pdf#page=17; no protected expressions, figures, code or device implementation copied. Patent rights separate.

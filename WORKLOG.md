@@ -534,3 +534,6 @@
 
 ## 2026-12-29 — AW-M01AK Solar-tracked hybrid seawater and dew: source attribution denominator
 - [Solar-tracked hybrid seawater and dew: source attribution denominator](docs/AW_M01AK_SOLAR_TRACKING_HYBRID_ORIGIN_2026-12-29.md): Primary field totals 0.79 vs 0.64 with 0.1 kg/m² tracked night; total gain not atmospheric gain.
+
+## 2026-12-29 — AW-M02AK Ultrasonic extraction: liquid recovery and overhead break-even against dew benchmark
+- [Ultrasonic extraction: liquid recovery and overhead break-even against dew benchmark](docs/AW_M02AK_ULTRASONIC_RECOVERY_ENERGY_GATE_2026-12-29.md): 0.535 MJ/kg extraction vs 0.58 ideal dew; hypothetical 90% recovery reverses extraction-only advantage.
