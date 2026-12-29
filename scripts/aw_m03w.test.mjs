@@ -1,0 +1,5 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+const read=()=>JSON.parse(readFileSync(new URL('../docs/aw_m03w_thai_ft_cost.json',import.meta.url),'utf8'));
+test("dated charge not calculated Ft or full price",()=>{const d=read();assert(Math.abs(.4627+.4855-d.current_calculated_Ft_THB_kWh)<1e-9);assert(Math.abs(.4127-.2504-d.current_Ft_THB_kWh)<1e-9);assert(d.current_Ft_THB_kWh===d.announced_future_Ft_THB_kWh.classes_1_2_7);assert(Math.abs(d.announced_future_Ft_THB_kWh.other-d.current_Ft_THB_kWh-.8711)<1e-9);assert(d.future_p2_visual_verified);});test("conditional surcharge alone exceeds illustrative prior fee",()=>{const d=read(),s=d.synthetic_SEC_electric_kWh_L;assert(Math.abs(s*d.current_Ft_THB_kWh-.19476)<1e-9);assert(Math.abs(s*d.announced_future_Ft_THB_kWh.other-1.24008)<1e-9);assert(s*d.current_Ft_THB_kWh>d.historical_pond_THB_L);assert(Math.abs(d.historical_pond_THB_L/d.current_Ft_THB_kWh-.012322858903265557)<1e-9);assert(d.class7_AWG_eligibility===null&&d.actual_base_rate===null&&d.actual_paid_AWG_cost===null);});

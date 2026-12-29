@@ -265,3 +265,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-G03I IN_PROGRESS: [Pangola paid supplemental water versus cost-displacement boundary](docs/AW_G03I_PANGOLA_PAID_DISPLACEMENT_2026-12-29.md); seek actual paid invoices, seasonal usable displacement, incremental yield and equipment life without free labor.
 
 - AW-M02T IN_PROGRESS: [Six-day PV sorption desorption-energy table reconciliation](docs/AW_M02T_PV_SIX_DAY_ENERGY_AUDIT_2026-12-29.md); obtain all electricity loads, PV charge balance, separately timed water and device mass.
+
+- AW-M03W IN_PROGRESS: [Thai electricity surcharge and agricultural eligibility cost boundary](docs/AW_M03W_THAI_FT_COST_BOUNDARY_2026-12-29.md); verify actual customer class and metered electricity, base charges and paid lifecycle costs before local comparison.

@@ -276,3 +276,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-G03I: Pangola paid supplemental water versus cost-displacement boundary](docs/AW_G03I_PANGOLA_PAID_DISPLACEMENT_2026-12-29.md) — reciprocal Pangola evidence distinguishes adding water from avoiding a paid fee, with partial substitution controls.
 
 - [AW-M02T: Six-day PV sorption desorption-energy table reconciliation](docs/AW_M02T_PV_SIX_DAY_ENERGY_AUDIT_2026-12-29.md) — newly inspectable table 4 shows zero-output paid energy event and aggregate energy boundary.
+
+- [AW-M03W: Thai electricity surcharge and agricultural eligibility cost boundary](docs/AW_M03W_THAI_FT_COST_BOUNDARY_2026-12-29.md) — actual PEA dated tariff evidence with conditional surcharge-only stress; agricultural AWG eligibility unknown.

@@ -1,0 +1,22 @@
+{
+  "source_current": "https://www.pea.co.th/sites/default/files/ft/2026/Ft%20surcharge%20SEP-DEC%202026_Final.pdf",
+  "source_future": "https://www.pea.co.th/sites/default/files/ft/2026/Ft%20surcharge%20JAN-APR%202027_Ft2tier.pdf",
+  "current_Ft_THB_kWh": 0.1623,
+  "current_calculated_Ft_THB_kWh": 0.9482,
+  "announced_future_Ft_THB_kWh": {
+    "classes_1_2_7": 0.1623,
+    "other": 1.0334
+  },
+  "future_p2_visual_verified": true,
+  "source_eligibility": "https://www.pea.co.th/sites/default/files/documents/tariff/electricity_tariff.pdf#page=14",
+  "class7_AWG_eligibility": null,
+  "synthetic_SEC_electric_kWh_L": 1.2,
+  "synthetic_acceptance": [
+    1,
+    0.5
+  ],
+  "historical_pond_THB_L": 0.002,
+  "actual_meter_class": null,
+  "actual_base_rate": null,
+  "actual_paid_AWG_cost": null
+}

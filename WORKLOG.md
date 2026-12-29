@@ -307,3 +307,6 @@
 
 ## 2026-12-29 — navigation snapshot 90
 - [Machine-readable research navigation](docs/AW_RESEARCH_NAVIGATION_2026-12-29.json) indexes 90 README-linked research packets, 278 unique document/data/script paths and 92 JSON records at 601fd2ff7583bf8970999724dfa32dac61705d58. Checked prior 224 path blob IDs unchanged, exact new documents/scripts/JSON references, and each record field list against the non-truncated Git tree. Runtime validator independently checks blob bytes in CI. Navigation only; no new scientific claim.
+
+## 2026-12-29 — AW-M03W Thai electricity surcharge and agricultural eligibility cost boundary
+- [Thai electricity surcharge and agricultural eligibility cost boundary](docs/AW_M03W_THAI_FT_COST_BOUNDARY_2026-12-29.md): official Sept–Dec 2026 and Jan–Apr 2027 PEA notices, source OCR check and independent energy-only budget exclusion.

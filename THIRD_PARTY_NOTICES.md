@@ -300,3 +300,6 @@ Taweekul (2020), https://doi.org/10.14456/kaj.2020.41, [source PDF](https://li01
 
 ## AW-M02T sources
 Jiang, Yu, Li, Wang, Shu et al., Energy Conversion & Management 347,120576 (2026), https://doi.org/10.1016/j.enconman.2025.120576, previously E060 abstract; indexed publisher table 4 https://www.sciencedirect.com/science/article/abs/pii/S0196890425011008, limited factual aggregate computations, table not reproduced.
+
+## AW-M03W sources
+PEA, official Ft Sep–Dec 2569 https://www.pea.co.th/sites/default/files/ft/2026/Ft%20surcharge%20SEP-DEC%202026_Final.pdf and Jan–Apr 2570 https://www.pea.co.th/sites/default/files/ft/2026/Ft%20surcharge%20JAN-APR%202027_Ft2tier.pdf; tariff class p14 https://www.pea.co.th/sites/default/files/documents/tariff/electricity_tariff.pdf#page=14; rights unverified, factual figures only.
