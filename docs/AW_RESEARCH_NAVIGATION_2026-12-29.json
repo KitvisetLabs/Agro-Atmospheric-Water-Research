@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "e19ddbe3e0d1669af7b523cd6aab42b912481eb6",
-  "coverage": "289 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "2937391454217c624c430c394b2b349d70310c85",
+  "coverage": "294 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -3482,6 +3482,66 @@
       ],
       "scripts": [
         "scripts/aw_g03ao_dual_accepted_cost_crossover.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01BM",
+      "document": "docs/AW_M01BM_SOUTH_AFRICA_FOG_PARTITION.md",
+      "program": "AW-M01",
+      "records": [
+        "docs/aw_m01bm_south_africa_fog_partition.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01bm_south_africa_fog_partition.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02BN",
+      "document": "docs/AW_M02BN_BABOL_MIXED_STILL_RESOURCE.md",
+      "program": "AW-M02",
+      "records": [
+        "docs/aw_m02bn_babol_mixed_still_resource.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02bn_babol_mixed_still_resource.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03BS",
+      "document": "docs/AW_M03BS_HKUST_FIELD_CYCLE_SCOPE.md",
+      "program": "AW-M03",
+      "records": [
+        "docs/aw_m03bs_hkust_field_cycle_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03bs_hkust_field_cycle_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04AZ",
+      "document": "docs/AW_M04AZ_MONDUVER_DRY_DEPOSITION_SCOPE.md",
+      "program": "AW-M04",
+      "records": [
+        "docs/aw_m04az_monduver_dry_deposition_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04az_monduver_dry_deposition_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03AP",
+      "document": "docs/AW_G03AP_BABOL_AIR_ONLY_COST_BOUND.md",
+      "program": "AW-G03",
+      "records": [
+        "docs/aw_g03ap_babol_air_only_cost_bound.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03ap_babol_air_only_cost_bound.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -8277,6 +8337,80 @@
         "actual_acceptance"
       ],
       "declared_status": "in_progress_source_scope"
+    },
+    {
+      "path": "docs/aw_m01bm_south_africa_fog_partition.json",
+      "blob": "555fb2696e7a96c185a1959b335041519c060f02",
+      "top_level_fields": [
+        "id",
+        "status",
+        "source",
+        "reported",
+        "conditional_fog_l",
+        "actual_daily_fog",
+        "actual_accepted"
+      ],
+      "declared_status": "in_progress_source_scope"
+    },
+    {
+      "path": "docs/aw_m02bn_babol_mixed_still_resource.json",
+      "blob": "00ed860201c20e90ef1b14a7e536b9b2e635b545",
+      "top_level_fields": [
+        "id",
+        "status",
+        "source",
+        "reported",
+        "derived",
+        "basin_liquid_input",
+        "source_partition",
+        "actual_qualified_atmospheric_water",
+        "toy"
+      ],
+      "declared_status": "in_progress_source_scope"
+    },
+    {
+      "path": "docs/aw_m03bs_hkust_field_cycle_scope.json",
+      "blob": "0e9aa9c2bed69313909567d9a6930ec8dd66de9b",
+      "top_level_fields": [
+        "id",
+        "status",
+        "source",
+        "reported",
+        "derived",
+        "small_condensate",
+        "actual_qualified_water"
+      ],
+      "declared_status": "in_progress_source_scope"
+    },
+    {
+      "path": "docs/aw_m04az_monduver_dry_deposition_scope.json",
+      "blob": "d3d0ea9e9e74927353a16fe72c0c8db766d407cf",
+      "top_level_fields": [
+        "id",
+        "status",
+        "source",
+        "reported",
+        "numeric_concentrations",
+        "microbiology",
+        "actual_accepted",
+        "toy"
+      ],
+      "declared_status": "in_progress_source_scope"
+    },
+    {
+      "path": "docs/aw_g03ap_babol_air_only_cost_bound.json",
+      "blob": "315978855c488dc71fba29d7c18a940a1cb11c4a",
+      "top_level_fields": [
+        "id",
+        "status",
+        "source",
+        "reported",
+        "toy",
+        "derived",
+        "actual_annual_air",
+        "actual_cpl"
+      ],
+      "declared_status": "in_progress_source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -9155,6 +9289,21 @@
     "scripts/aw_m04ay_falda_verde_transport_quality.test.mjs": "ddfb47ff8b15a2b5a9ce67d88a72eeddf358bf0a",
     "docs/AW_G03AO_DUAL_ACCEPTED_COST_CROSSOVER.md": "293424b3ac293720547416ebfb1d961cefc92e94",
     "docs/aw_g03ao_dual_accepted_cost_crossover.json": "82946fa64619e11e2e3b676a35ec90a2924bef3c",
-    "scripts/aw_g03ao_dual_accepted_cost_crossover.test.mjs": "6f8eb607f37e9a4bf8b283e9f823dea1dd10ab36"
+    "scripts/aw_g03ao_dual_accepted_cost_crossover.test.mjs": "6f8eb607f37e9a4bf8b283e9f823dea1dd10ab36",
+    "docs/AW_M01BM_SOUTH_AFRICA_FOG_PARTITION.md": "9076379d7a64ddd48289899b1598157b4dad8a00",
+    "docs/aw_m01bm_south_africa_fog_partition.json": "555fb2696e7a96c185a1959b335041519c060f02",
+    "scripts/aw_m01bm_south_africa_fog_partition.test.mjs": "46361550381a7c0350900edf4c86a3c46dd6efda",
+    "docs/AW_M02BN_BABOL_MIXED_STILL_RESOURCE.md": "4df1a8031202ad05d7a3994b2e47e0b22b678c1e",
+    "docs/aw_m02bn_babol_mixed_still_resource.json": "00ed860201c20e90ef1b14a7e536b9b2e635b545",
+    "scripts/aw_m02bn_babol_mixed_still_resource.test.mjs": "373ce677029d44bc6dfc18641d1cbf0b7eb786d1",
+    "docs/AW_M03BS_HKUST_FIELD_CYCLE_SCOPE.md": "453aed7fa5364da10168a46eb753a2a2b4906201",
+    "docs/aw_m03bs_hkust_field_cycle_scope.json": "0e9aa9c2bed69313909567d9a6930ec8dd66de9b",
+    "scripts/aw_m03bs_hkust_field_cycle_scope.test.mjs": "584a57fbcd6c4af8f45430b476c52e922fad1e72",
+    "docs/AW_M04AZ_MONDUVER_DRY_DEPOSITION_SCOPE.md": "42a3582417ef441002ef6d4b295d35cd3418ad0d",
+    "docs/aw_m04az_monduver_dry_deposition_scope.json": "d3d0ea9e9e74927353a16fe72c0c8db766d407cf",
+    "scripts/aw_m04az_monduver_dry_deposition_scope.test.mjs": "1dca1ede3fa0b2c5ba707600395e122c0657da33",
+    "docs/AW_G03AP_BABOL_AIR_ONLY_COST_BOUND.md": "b51bacba5f980f91d16b1d6a07d6cab46a01e27d",
+    "docs/aw_g03ap_babol_air_only_cost_bound.json": "315978855c488dc71fba29d7c18a940a1cb11c4a",
+    "scripts/aw_g03ap_babol_air_only_cost_bound.test.mjs": "c541165a60695cc7a4956abf20c5da8342c02d14"
   }
 }
