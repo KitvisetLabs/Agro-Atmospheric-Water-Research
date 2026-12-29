@@ -955,3 +955,6 @@
 
 ## 2026-12-30 — AW-M03BS Fluorophenyl MOF actual field condensate versus sorption cycle
 - [Fluorophenyl MOF actual field condensate versus sorption cycle](docs/AW_M03BS_HKUST_FIELD_CYCLE_SCOPE.md): Fluorophenyl MOF actual field condensate versus sorption cycle; source-scoped checks only.
+
+## 2026-12-30 — AW-M04AZ Dedicated versus permanently exposed fog samples
+- [Dedicated versus permanently exposed fog samples](docs/AW_M04AZ_MONDUVER_DRY_DEPOSITION_SCOPE.md): Dedicated versus permanently exposed fog samples; source-scoped checks only.

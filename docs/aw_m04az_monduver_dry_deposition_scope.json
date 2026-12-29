@@ -1,0 +1,26 @@
+{
+  "id": "AW-M04AZ",
+  "status": "in_progress_source_scope",
+  "source": "https://doi.org/10.1016/j.atmosres.2021.105636",
+  "reported": {
+    "campaign_months": 21,
+    "dedicated": "chemical_analyses_compliant",
+    "permanent": "dry_deposition_exception",
+    "pH_sample_delay": "days"
+  },
+  "numeric_concentrations": null,
+  "microbiology": null,
+  "actual_accepted": null,
+  "toy": [
+    {
+      "covered": true,
+      "chem": true,
+      "micro": null
+    },
+    {
+      "covered": false,
+      "chem": false,
+      "micro": null
+    }
+  ]
+}
