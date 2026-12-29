@@ -615,3 +615,6 @@ Original source navigation tool; uses only existing indexed records and owner co
 
 ## AW-M02AT sources
 - Jiaxue Yu, Debing Wang, Yunfeng Wang, Yifan Li, Weilong Wei, Huaqing Xie, Wei Yu, Lingling Wang (2026), Photothermal-hygroscopic hydrogel with interpenetrating network for solar-driven atmospheric water harvesting, https://doi.org/10.1016/j.solmat.2026.114603 (publisher abstract/snippets accessed 2026-12-29; rights not verified, reference only).
+
+## AW-M01AR sources
+- Phanuwat Numto, Athitiya Jaengsawang, Songprod Kantitawong; advisor Paisarn Sonthikorn, KMUTT Faculty of Engineering Project Day 2025 ENE07, Prototype System Producing water from Air, https://projectday.kmutt.ac.th/AbstractBook.pdf#page=265 (printed p256, accessed 2026-12-29; institutional abstract, rights unverified, factual citation only).

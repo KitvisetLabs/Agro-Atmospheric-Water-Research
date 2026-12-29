@@ -484,3 +484,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M04AF: Satun island AWG adoption versus delivered quality evidence](docs/AW-M04AF-SATUN-ISLAND-DEPLOYMENT-GATE-2026-12-29.md) — official report two school installations, no measured supply or free lifecycle cost.
 
 - [AW-M02AT: Photothermal interpenetrating hydrogel field yield and durability scope](docs/AW-M02AT-ADPP-LI-FIELD-DURABILITY-2026-12-29.md) — source lab release, cycle retention and field water not a matched recovery ratio.
+
+- [AW-M01AR: KMUTT low-output Thai educational prototype benchmark](docs/AW-M01AR-KMUTT-14ML-PROTOTYPE-2026-12-29.md) — Thai prototype reported 14.4 mL/day, no metered energy or actual scale.

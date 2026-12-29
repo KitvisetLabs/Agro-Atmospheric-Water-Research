@@ -471,3 +471,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M04AF IN_PROGRESS: [Satun island AWG adoption versus delivered quality evidence](docs/AW-M04AF-SATUN-ISLAND-DEPLOYMENT-GATE-2026-12-29.md); seek school-level metered yield/energy, quality chain and lifecycle economics.
 
 - AW-M02AT IN_PROGRESS: [Photothermal interpenetrating hydrogel field yield and durability scope](docs/AW-M02AT-ADPP-LI-FIELD-DURABILITY-2026-12-29.md); obtain paired dry mass, power-load trace and qualified liquid across cycles.
+
+- AW-M01AR IN_PROGRESS: [KMUTT low-output Thai educational prototype benchmark](docs/AW-M01AR-KMUTT-14ML-PROTOTYPE-2026-12-29.md); seek full trace and baseline; compare same day and acceptance before scaling.

@@ -654,3 +654,6 @@
 
 ## 2026-12-29 — AW-M02AT Photothermal interpenetrating hydrogel field yield and durability scope
 - [Photothermal interpenetrating hydrogel field yield and durability scope](docs/AW-M02AT-ADPP-LI-FIELD-DURABILITY-2026-12-29.md): field daily 1.76 L/kg is distinct from 4.1 g/g uptake and 89.5% release; voltage is not electrical credit.
+
+## 2026-12-29 — AW-M01AR KMUTT low-output Thai educational prototype benchmark
+- [KMUTT low-output Thai educational prototype benchmark](docs/AW-M01AR-KMUTT-14ML-PROTOTYPE-2026-12-29.md): a small measured result is retained, independent of KMUTNB eight-hour tests; hypothetical replication count exposes scale gap.

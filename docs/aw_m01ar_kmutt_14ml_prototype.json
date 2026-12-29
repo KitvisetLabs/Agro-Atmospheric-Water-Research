@@ -1,0 +1,32 @@
+{
+  "status": "THAI_STUDENT_ABSTRACT_LOW_OUTPUT",
+  "source": {
+    "authors": "Numto, Jaengsawang, Kantitawong",
+    "advisor": "Paisarn Sonthikorn",
+    "url": "https://projectday.kmutt.ac.th/AbstractBook.pdf#page=265",
+    "date": "2025",
+    "accessed": "2026-12-29",
+    "scope": "ENE07 printed p256"
+  },
+  "reported": {
+    "mL_day": 14.4,
+    "device": "thermoelectric condensation"
+  },
+  "synthetic": {
+    "target_L": 20,
+    "qualifying_fraction": [
+      1,
+      0.5
+    ],
+    "linear_units_assumed": true,
+    "days": 300
+  },
+  "unknown": [
+    "actual test duration and environmental trace",
+    "pre-modification baseline",
+    "metered electricity and full CAPEX",
+    "quality and duty",
+    "independent unit scaling/maintenance"
+  ],
+  "actual_lcow": null
+}
