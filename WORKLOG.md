@@ -531,3 +531,6 @@
 
 ## 2026-12-29 — AW-G03W Reciprocal future inventory quality can reverse timing advantage
 - [Reciprocal future inventory quality can reverse timing advantage](docs/AW_G03W_KC_PG_DIFFERENTIAL_FUTURE_QUALIFICATION_2026-12-29.md): Synthetic with higher retained stock yet lower future acceptable resource, no delivered benefit or observed cost transfer.
+
+## 2026-12-29 — AW-M01AK Solar-tracked hybrid seawater and dew: source attribution denominator
+- [Solar-tracked hybrid seawater and dew: source attribution denominator](docs/AW_M01AK_SOLAR_TRACKING_HYBRID_ORIGIN_2026-12-29.md): Primary field totals 0.79 vs 0.64 with 0.1 kg/m² tracked night; total gain not atmospheric gain.

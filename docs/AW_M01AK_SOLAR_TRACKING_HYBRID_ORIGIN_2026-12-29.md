@@ -1,0 +1,9 @@
+# AW-M01AK — Solar-tracked hybrid seawater and dew source attribution
+
+**Research owner:** Kanutsanan Pongpanna; L3/L7 and G-04. IN_PROGRESS. Primary Jing Luo, Haining Ji, Runteng Luo, Xiangkai Zheng, Tianjian Xiao, [Materials 2025 18(13) 2967](https://www.mdpi.com/1996-1944/18/13/2967), DOI 10.3390/ma18132967; CC BY 4.0, accessed 2026-12-29. Sections 2, 3.2, 4.1–4.3, Fig7, conclusion; numerical facts and original calculations.
+
+The Xiangtan 1 May 2025 paired experiment reports tracking 0.79 vs fixed 0.64 kg/m²/24h, relative total +23.4375%. Tracking group day 0.69 and night 0.10, so night 12.66% of total. The device explicitly evaporates seawater in daytime and is intended to take atmospheric dew at night. Thus 0.79 is combined freshwater, 7.9× night-design gross, not measured net new atmospheric water. No tracer or independent whole-cycle seawater/air/tank-balance reported; control day/night split not given. Assuming night totals alone are atmospheric (not verified), unobserved fixed-night between 0 and 0.64 yields algebraic difference −0.54 to +0.10 kg/m², not an estimate of actual effect. The stated total gain cannot determine atmospheric gain.
+
+The conclusion prints energy consumption with mass-flux units 0.033 kg/m²/h; 0.79/24=0.0329167 kg/m²/h matches mean production flux, not energy. Results and abstract optical absorption0.91 vs conclusion0.95; preserve both. Tracking system itself has an active component; no independent watt-hour record in inspected methods. Claimed three-month ±5% variation does not establish field duty over all weather/quality or service lifetime.
+
+Next separate incoming seawater and ambient atmospheric mass, control-day/control-night and electrical/solar inputs; actual use-specific water quality and costs unknown. [Machine record](aw_m01ak_solar_tracking_hybrid_origin.json); `node --test scripts/aw_m01ak_solar_tracking_hybrid_origin.test.mjs`. No field or water approval.

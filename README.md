@@ -414,3 +414,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M02AJ: Humidity-adaptable membrane: preloaded solution versus whole-cycle atmospheric intake](docs/AW_M02AJ_MEMBRANE_EQUIVALENT_RH_ENERGY_SCOPE_2026-12-29.md) — 2024 primary lab distillation and solar equivalent output, no direct full-cycle atmospheric intake proof.
 
 - [AW-G03W: Reciprocal future inventory quality can reverse timing advantage](docs/AW_G03W_KC_PG_DIFFERENTIAL_FUTURE_QUALIFICATION_2026-12-29.md) — Exact reciprocal KC and PG fixtures plus R05; differential qualification can reverse conditional stock advantage.
+
+- [AW-M01AK: Solar-tracked hybrid seawater and dew: source attribution denominator](docs/AW_M01AK_SOLAR_TRACKING_HYBRID_ORIGIN_2026-12-29.md) — 2025 paired outdoor device total includes daytime seawater; night role and energy metric not independently verified.

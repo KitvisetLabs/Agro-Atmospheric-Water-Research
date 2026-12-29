@@ -401,3 +401,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M02AJ IN_PROGRESS: [Humidity-adaptable membrane: preloaded solution versus whole-cycle atmospheric intake](docs/AW_M02AJ_MEMBRANE_EQUIVALENT_RH_ENERGY_SCOPE_2026-12-29.md); verify actual absorption-regeneration coupled mass/energy and local fit-for-purpose quality.
 
 - AW-G03W IN_PROGRESS: [Reciprocal future inventory quality can reverse timing advantage](docs/AW_G03W_KC_PG_DIFFERENTIAL_FUTURE_QUALIFICATION_2026-12-29.md); Require independently paired inventory survival, quality and cost before operational comparison.
+
+- AW-M01AK IN_PROGRESS: [Solar-tracked hybrid seawater and dew: source attribution denominator](docs/AW_M01AK_SOLAR_TRACKING_HYBRID_ORIGIN_2026-12-29.md); Pair seawater mass, outside-air input, both control day/night and measured tracking energy.

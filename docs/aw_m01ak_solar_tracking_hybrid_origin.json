@@ -1,0 +1,50 @@
+{
+  "status": "HYBRID_SEAWATER_DEW_SOURCE_ROLE_HELD",
+  "research_owner": "Kanutsanan Pongpanna",
+  "source": {
+    "creator": "Jing Luo, Haining Ji, Runteng Luo, Xiangkai Zheng, Tianjian Xiao",
+    "doi": "10.3390/ma18132967",
+    "url": "https://www.mdpi.com/1996-1944/18/13/2967",
+    "license": "CC BY 4.0",
+    "locator": "Sections 2, 3.2, 4.1–4.3, Fig7, conclusion",
+    "accessed": "2026-12-29"
+  },
+  "facts": {
+    "tracked_24h_kg_m2": 0.79,
+    "fixed_24h_kg_m2": 0.64,
+    "tracked_day_kg_m2": 0.69,
+    "tracked_night_kg_m2": 0.1,
+    "day_hours": 12,
+    "night_hours": 12,
+    "control_day": null,
+    "control_night": null,
+    "day_seawater_feed": true,
+    "night_atmosphere_design": true,
+    "measured_origin_tracer": null,
+    "reported_gain_pct": 23.4,
+    "absorptivity_results": 0.91,
+    "absorptivity_conclusion": 0.95,
+    "conclusion_energy_printed": 0.033,
+    "conclusion_energy_units": "kg m^-2 h^-1",
+    "test_date": "2025-05-01",
+    "three_month_range_pct": 5
+  },
+  "derived": {
+    "total_gain_pct": 23.4375,
+    "night_share": 0.12658227848101267,
+    "tracked_average_flux": 0.03291666666666667,
+    "conditional_atmospheric_night_delta_bounds": [
+      -0.54,
+      0.1
+    ],
+    "daily_night_only_gross_kg_m2": 0.1,
+    "all_freshwater_over_night_gross": 7.9
+  },
+  "gates": {
+    "atmospheric_origin_quantified": false,
+    "energy_measured": false,
+    "paired_night_comparison": false,
+    "water_quality": false,
+    "LCOW": false
+  }
+}
