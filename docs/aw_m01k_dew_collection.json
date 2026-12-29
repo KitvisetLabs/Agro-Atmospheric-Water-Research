@@ -1,0 +1,65 @@
+{
+  "task_id": "AW-M01K",
+  "input_main": "666e67065a390108ec9dba96b69271f44a093adb",
+  "sources": [
+    {
+      "id": "E043",
+      "authors": "Xin Huang, Shuwang Wu, Jyotirmoy Mandal, Aryan Zaveri, Pengju Shi, Ximin He, Aaswath P. Raman",
+      "doi": "https://doi.org/10.1038/s43246-026-01318-3",
+      "source_pdf": "https://www.nature.com/articles/s43246-026-01318-3_reference.pdf",
+      "version": "Communications Materials Article in Press, 5 Aug 2026, Figs. 3–5, Results",
+      "rights": "CC BY 4.0 according to early article PDF, limited facts/independent arithmetic only",
+      "accessed": "2026-12-29"
+    },
+    {
+      "id": "E044",
+      "authors": "Jung-Jun Lin, Ming-Chee Wu",
+      "doi": "https://doi.org/10.1016/j.applthermaleng.2025.127989",
+      "version": "Applied Thermal Engineering 280(1),127989 (2025), publisher abstract",
+      "rights": "reuse grant unverified, limited facts/independent arithmetic only",
+      "accessed": "2026-12-29"
+    }
+  ],
+  "reported_SRC": {
+    "low_night_collected_mL": 0.5,
+    "hours": 6,
+    "area_m2": 0.02,
+    "low_RH_range_percent": [
+      62,
+      74
+    ],
+    "second_night_collected_mL": 1.5,
+    "second_RH_range_percent": [
+      68,
+      87
+    ],
+    "abstract_high_RH_rate_g_m2_h": 45,
+    "abstract_high_RH_percent": 95,
+    "partially_open_collected_g_m2_night": 120,
+    "reported_gain_over_open_fraction": 0.5,
+    "closed_coldest_but_low_output": true,
+    "pinned_non_slippery_gravity_collection": "near zero; wipe measured condensation instead"
+  },
+  "reported_material": {
+    "pmma_dew_mm_day": 0.078,
+    "aluminum_dew_mm_day": 0.039,
+    "correlation_R2_range": [
+      0.54,
+      0.69
+    ],
+    "excluding_oxidized_iron_R2_range": [
+      0.82,
+      0.88
+    ]
+  },
+  "derived": {
+    "src_low_L_m2_period": 0.025,
+    "src_low_g_m2_h": 4.166666666666667,
+    "src_partial_conditional_open_g_m2_night": 80,
+    "pmma_to_Al_ratio": 2
+  },
+  "actual_full_footprint": null,
+  "actual_local_quality": null,
+  "actual_local_usable_water": null,
+  "actual_LCOW": null
+}

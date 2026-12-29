@@ -99,3 +99,7 @@ Do not interpret an empty table as confirmation that the repository contains no 
 
 ## AW-M01J source
 - E042 Xiaojie Liu, Yanpei Tian, Wenhui Xu, Dylan Boylan, Pengfei Deng, Fengyin Du, Natalia Ospina-Munoz, Libin Yang, Zhenyuan Niu, Petrus Langenhoven, Bumsoo Han, Steven O. Nielsen, Yinsheng Wan, Zhao Qin, Xianming Dai, Tian Li, [Nature Water 4,905–916 (2026)](https://doi.org/10.1038/s44221-026-00664-3), [author PDF](https://personal.utdallas.edu/~son051000/my_publications/mycelium_naturewater2026.pdf); reuse grant unverified, selected factual observations and arithmetic only. Commercial interest disclosed Watex LLC. Accessed 2026-12-29.
+
+## AW-M01K source references
+- E043 Xin Huang, Shuwang Wu, Jyotirmoy Mandal, Aryan Zaveri, Pengju Shi, Ximin He, Aaswath P. Raman, [Communications Materials Article in Press 2026](https://doi.org/10.1038/s43246-026-01318-3) CC BY 4.0, limited facts and independent arithmetic. Accessed 2026-12-29.
+- E044 Jung-Jun Lin, Ming-Chee Wu, [Applied Thermal Engineering 280(1),127989 (2025)](https://doi.org/10.1016/j.applthermaleng.2025.127989), reuse grant unverified, citation and factual observations only. Accessed 2026-12-29.

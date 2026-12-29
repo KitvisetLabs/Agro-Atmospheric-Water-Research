@@ -141,3 +141,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M02G IN_PROGRESS: [phase-change wood primary-source audit](docs/AW_M02G_PCM_ALL_WEATHER_BOUNDARY_2026-12-29.md); 8 assertions, actual local night yield, quality, energy, life and cost unknown.
 
 - AW-M01J IN_PROGRESS: [biomulch capture/retention counterexample](docs/AW_M01J_BIOMULCH_CAPTURE_RETENTION_2026-12-29.md); 10 checks, sample count ambiguity, actual usable delivery and LCOW null.
+
+- AW-M01K IN_PROGRESS: [two dew field sources](docs/AW_M01K_DEW_CONDENSATION_COLLECTION_2026-12-29.md), 9 checks, actual footprint, water quality and LCOW null.
