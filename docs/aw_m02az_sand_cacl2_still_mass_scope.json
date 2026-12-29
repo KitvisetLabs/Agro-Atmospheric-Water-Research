@@ -1,0 +1,17 @@
+{
+  "status": "SOURCE_ABSTRACT_UNPAIRED_STAGES",
+  "source": "https://doi.org/10.1088/2631-8695/ad970a",
+  "study_days": 5,
+  "uptake_ml_m2": 671.02,
+  "uptake_rh": 80,
+  "uptake_temp_c": 25,
+  "evap_ml_m2": 908.67,
+  "evap_solar_mj_m2": 25.47,
+  "liquid_ml_m2": [
+    561.51,
+    645.39
+  ],
+  "source_peak_eff_pct": 24.6,
+  "actual_paired_recovery": null,
+  "actual_accepted_lcow": null
+}

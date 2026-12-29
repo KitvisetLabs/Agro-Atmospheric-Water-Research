@@ -527,3 +527,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M03BC IN_PROGRESS: [Horus campus condensate extrapolation and HVAC energy allocation](docs/AW-M03BC-HORUS-HVAC-ENERGY-ALLOCATION-2026-12-29.md); obtain actual aggregate meter, operational days and marginal recovery energy.
 
 - AW-M01AX IN_PROGRESS: [Saveh condensate sampling-event outlier denominator](docs/AW-M01AX-SAVEH-OUTLIER-DENOMINATOR-2026-12-29.md); obtain individual unit/event map and full denominator.
+
+- AW-M02AZ IN_PROGRESS: [River-sand calcium chloride still capture-release-collection scope](docs/AW-M02AZ-SAND-CACL2-STILL-MASS-SCOPE-2026-12-29.md); retrieve paired day mass inventory and solar exposure, treatment acceptance.

@@ -699,3 +699,6 @@ Amr Elbrashy, Kambiz Vafai, Abdullah Elshennawy, Manar Ayman, Ahmed Elgebaly, Ma
 
 ## AW-M01AX sources
 Hoseinzadeh, Zendeh-Nam, Parchekani 2026 https://doi.org/10.1016/j.dwt.2026.101712 section3.1, accessed 2026-12-29; source facts and own arithmetic.
+
+## AW-M02AZ sources
+Rachid Safoui, Rachida Belaaribi, Omar Achahour, Abdeslam Elfanaoui, Ahmed Ihlal, Ammar Mouaky, Mohamed El Habib Amagour, Hicham Abou Oualid, Mohamed M. Awad, Engineering Research Express 6 045559 (2024), https://doi.org/10.1088/2631-8695/ad970a, publisher abstract accessed 2026-12-29; IOP all rights reserved, selected facts and independent arithmetic only.

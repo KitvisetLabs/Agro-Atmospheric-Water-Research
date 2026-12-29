@@ -740,3 +740,6 @@
 
 ## 2026-12-29 — AW-M01AX Saveh condensate sampling-event outlier denominator
 - [Saveh condensate sampling-event outlier denominator](docs/AW-M01AX-SAVEH-OUTLIER-DENOMINATOR-2026-12-29.md): conditional removal calculation differs from prose and does not justify correction.
+
+## 2026-12-29 — AW-M02AZ River-sand calcium chloride still capture-release-collection scope
+- [River-sand calcium chloride still capture-release-collection scope](docs/AW-M02AZ-SAND-CACL2-STILL-MASS-SCOPE-2026-12-29.md): unpaired reported stage maxima not measured closed-cycle mass balance.
