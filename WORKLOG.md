@@ -982,3 +982,6 @@
 
 ## 2026-12-30 — AW-M02BP SAHU measured hour versus modeled campus throughput
 - [SAHU measured hour versus modeled campus throughput](docs/AW_M02BP_SAHU_OPERATING_TIME_SCOPE.md): SAHU measured hour versus modeled campus throughput; source-scoped checks, no local evidence.
+
+## 2026-12-30 — AW-M03BU Alginate hydrogel lab prolonged uptake versus field collection
+- [Alginate hydrogel lab prolonged uptake versus field collection](docs/AW_M03BU_ALGINATE_UPTAKE_FIELD_SCOPE.md): Alginate hydrogel lab prolonged uptake versus field collection; source-scoped checks, no local evidence.

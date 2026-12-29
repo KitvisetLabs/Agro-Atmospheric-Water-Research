@@ -939,3 +939,6 @@ Muselli, Beysens, Mileta, Milimouk (2009), Atmospheric Research 92:455–463 DOI
 
 ## AW-M02BP sources
 Xiang Deng, Yiyun Shen, Senwang Yang, Jingyang Feng et al. (2024), Energy and Built Environment 5:309–315 DOI https://doi.org/10.1016/j.enbenv.2022.10.006 §3 Table2/Fig4. Open article, original arithmetic only.
+
+## AW-M03BU sources
+Dan Zheng, Xiaohui Xu, Jingling Zhu, Bo Bai, Qizhao Wang, Wei Shi, Jun Li (2023), JECE 11:109247 DOI https://doi.org/10.1016/j.jece.2022.109247, abstract/highlights/introduction. Numeric source facts only.

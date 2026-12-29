@@ -687,3 +687,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M01BO IN_PROGRESS: [Dalmatia dew measured scraping versus passive drainage](docs/AW_M01BO_DALMATIA_SCRAPING_SCOPE.md); Measure matched yearly gravity and scrape, labor and accepted water at actual roof.
 
 - AW-M02BP IN_PROGRESS: [SAHU measured hour versus modeled campus throughput](docs/AW_M02BP_SAHU_OPERATING_TIME_SCOPE.md); Collect same clock/tank/weight/power logs with complete monthly accepted withdrawals.
+
+- AW-M03BU IN_PROGRESS: [Alginate hydrogel lab prolonged uptake versus field collection](docs/AW_M03BU_ALGINATE_UPTAKE_FIELD_SCOPE.md); Retrieve paired field uptake/release/collected and analytes, measure durability and cost.

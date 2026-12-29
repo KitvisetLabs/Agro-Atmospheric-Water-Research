@@ -1,0 +1,20 @@
+{
+  "id": "AW-M03BU",
+  "status": "in_progress_source_scope",
+  "source": "https://doi.org/10.1016/j.jece.2022.109247",
+  "reported": {
+    "lab_uptake_g_g": 1.85,
+    "lab_hours": 30,
+    "lab_rh": 80,
+    "lab_t_c": 25,
+    "simulated_release_hours": 2,
+    "field_collection_g_g": 1.09
+  },
+  "derived": {
+    "lab_time_normalized": 0.06166666666666667,
+    "scope_ratio": 0.5891891891891892
+  },
+  "actual_paired_capture": null,
+  "actual_collection_efficiency": null,
+  "actual_accepted": null
+}
