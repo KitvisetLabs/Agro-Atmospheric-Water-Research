@@ -786,3 +786,6 @@ Muhtadi Idrees, Emanuela Mastronardo, Elpida Piperopoulos, Candida Milone, Luigi
 
 ## AW-M01BD sources
 Sartipizadeh, Mohammadizadeh, Antonini & Akbari (2025), https://doi.org/10.1002/adem.202402378, full publisher PDF https://boa.unimib.it/handle/10281/532262 §§3.2–3.4, CC Attribution stated, facts only; accessed 2026-12-29.
+
+## AW-M01BE sources
+Jiangbo Wu, Tao Ma, Xiaoze Du, Shujun Liu, Qincheng Bi (2026), https://doi.org/10.1021/acs.langmuir.5c05980 primary abstract and PubMed https://pubmed.ncbi.nlm.nih.gov/41725189/, accessed 2026-12-29. Rights unverified, factual values and original arithmetic.

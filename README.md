@@ -601,3 +601,5 @@ Use [CITATION.cff](CITATION.cff) for the owner-led original research repository 
 - [AW-M02BE: HF-free MIL-100 Fe pressure-unit and washing scope](docs/AW_M02BE_MIL100_PRESSURE_UNIT.md) — source pressure unit contradiction and distinct purity/porosity metrics.
 
 - [AW-M01BD: Steel fog mesh wetting versus drainage metric scope](docs/AW_M01BD_FOG_WETTING_DRAINAGE_SCOPE.md) — paired wetting and drainage indices distinct from gross collection.
+
+- [AW-M01BE: Dual-mode dew and sorption peak reconciliation](docs/AW_M01BE_DUAL_MODE_DAILY_PEAK_SCOPE.md) — separate dew area, sorbent mass and reported combined daily total.

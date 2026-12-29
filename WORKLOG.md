@@ -827,3 +827,6 @@
 
 ## 2026-12-29 — AW-M01BD Steel fog mesh wetting versus drainage metric scope
 - [Steel fog mesh wetting versus drainage metric scope](docs/AW_M01BD_FOG_WETTING_DRAINAGE_SCOPE.md): recomputed hysteresis and tested nonidentity of drainage speed and water yield.
+
+## 2026-12-29 — AW-M01BE Dual-mode dew and sorption peak reconciliation
+- [Dual-mode dew and sorption peak reconciliation](docs/AW_M01BE_DUAL_MODE_DAILY_PEAK_SCOPE.md): derived source peak sum and rounding interval nonidentification.
