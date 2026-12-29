@@ -1,0 +1,5 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+const read=()=>JSON.parse(readFileSync(new URL('../docs/aw_g03g_tomato_recycled_mass.json',import.meta.url),'utf8'));
+test('irrigation vs net external and cost',()=>{const d=read(),delta=d.control_irrigation_L-d.treated_irrigation_L,near=(a,b,t=.0001)=>Math.abs(a-b)<t;assert(near(delta,2.33));assert(near(100*delta/d.control_irrigation_L,44.98069498));assert(near(d.reported_harvested_per_pot_L/delta,.82403433));assert(near(delta-d.reported_harvested_per_pot_L,.41));assert(d.reported_internal_recycling);assert(d.synthetic_external_fraction[0]*d.reported_harvested_per_pot_L===0);assert(d.synthetic_external_fraction[1]*d.reported_harvested_per_pot_L===1.92);assert(near(d.source_material_USD_kg/.12,336.333333));assert(near(d.source_material_USD_kg/.08,504.5));assert(near(d.source_material_USD_kg/.12/d.reported_uptake_g_g,216.9892473));assert(d.actual_external_only_L===null&&Object.values(d.actual_site).every(x=>x===null));});

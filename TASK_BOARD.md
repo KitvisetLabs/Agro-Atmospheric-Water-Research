@@ -241,3 +241,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M03S IN_PROGRESS: [Silica-gel continuous system economic claim and energy threshold](docs/AW_M03S_SILICA_CONTINUOUS_COST_THRESHOLD_2026-12-29.md); retrieve itemized energy measurement and cost model, paid service life and water acceptance.
 
 - AW-M01W IN_PROGRESS: [Dew machine measurement-reference normalization audit](docs/AW_M01W_DEW_REFERENCE_NORMALIZATION_2026-12-29.md); verify instrument calibration and distinguish active area, vessel yield and accepted volume on actual machine tests.
+
+- AW-G03G IN_PROGRESS: [Greenhouse tomato water recycling versus new atmospheric supply](docs/AW_G03G_TOMATO_RECYCLING_MASS_BALANCE_2026-12-29.md); obtain matched irrigation and outside-air/inventory/evapotranspiration balances, life and paid total costs.

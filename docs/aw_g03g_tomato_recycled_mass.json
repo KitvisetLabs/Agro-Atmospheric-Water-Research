@@ -1,0 +1,26 @@
+{
+  "source": "https://doi.org/10.1007/s42114-026-01797-5",
+  "source_type": "greenhouse pot experiment",
+  "control_irrigation_L": 5.18,
+  "treated_irrigation_L": 2.85,
+  "reported_harvested_per_pot_L": 1.92,
+  "source_reported_reduction_pct": 45,
+  "reported_uptake_g_g": 1.55,
+  "source_material_USD_kg": 40.36,
+  "source_modeled_LCOW_USD_L": [
+    0.08,
+    0.12
+  ],
+  "reported_internal_recycling": true,
+  "actual_external_only_L": null,
+  "synthetic_external_fraction": [
+    0,
+    1
+  ],
+  "actual_site": {
+    "output": null,
+    "soil_effect": null,
+    "cost": null,
+    "quality": null
+  }
+}

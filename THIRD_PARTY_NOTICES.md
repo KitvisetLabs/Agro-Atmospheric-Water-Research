@@ -264,3 +264,6 @@ Sadek, Li, Ahmed & Deng, Applied Thermal Engineering, https://doi.org/10.1016/j.
 
 ## AW-M01W sources
 Beysens, Lefavrais, Muselli, Rébillout & Royon, Journal of Hydrology 661,133527 (2025), https://doi.org/10.1016/j.jhydrol.2025.133527; Beysens et al. FOGDEW 2023 abstract 7D printed p74 https://fogdew2023.org/wp-content/uploads/2023/08/FOGDEW2023-program-and-abstracts-2.pdf#page=75; limited facts and original math, licenses unverified.
+
+## AW-G03G sources
+Peng et al., Adv Compos Hybrid Mater 9,250 (2026), https://doi.org/10.1007/s42114-026-01797-5, publisher open access preview (license variant not independently confirmed); factual values only, no methods or source figures.

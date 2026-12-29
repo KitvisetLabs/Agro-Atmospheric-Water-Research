@@ -268,3 +268,6 @@
 
 ## 2026-12-29 — AW-M01W Dew machine measurement-reference normalization audit
 - [Dew machine measurement-reference normalization audit](docs/AW_M01W_DEW_REFERENCE_NORMALIZATION_2026-12-29.md): primary field reference and earlier conference proposal compared for tenfold depth resolution discrepancy.
+
+## 2026-12-29 — AW-G03G Greenhouse tomato water recycling versus new atmospheric supply
+- [Greenhouse tomato water recycling versus new atmospheric supply](docs/AW_G03G_TOMATO_RECYCLING_MASS_BALANCE_2026-12-29.md): actual reported pot volumes and preliminary cost separated from synthetic net-source and capital boundaries.

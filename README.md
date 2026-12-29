@@ -252,3 +252,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M03S: Silica-gel continuous system economic claim and energy threshold](docs/AW_M03S_SILICA_CONTINUOUS_COST_THRESHOLD_2026-12-29.md) — actual source yield and energy value with conditional energy-price ceiling; cost model not actual market.
 
 - [AW-M01W: Dew machine measurement-reference normalization audit](docs/AW_M01W_DEW_REFERENCE_NORMALIZATION_2026-12-29.md) — measurement reference area/accuracy discrepancy and condensing vs collected volume guard; no weather-station project.
+
+- [AW-G03G: Greenhouse tomato water recycling versus new atmospheric supply](docs/AW_G03G_TOMATO_RECYCLING_MASS_BALANCE_2026-12-29.md) — actual pot trial irrigation reduction and identified recycle pathway; no unmeasured net atmospheric credit.
