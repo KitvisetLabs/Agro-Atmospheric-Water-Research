@@ -1,0 +1,11 @@
+{
+  "doi": "10.1016/j.rineng.2026.110960",
+  "smallArea": 64.1,
+  "largeArea": 95.1,
+  "smallRate": 16,
+  "largeRate": 19,
+  "toyFixedToAreaThreshold": "3037/1923",
+  "actualFixedCost": null,
+  "actualAreaCost": null,
+  "actualAccepted": null
+}

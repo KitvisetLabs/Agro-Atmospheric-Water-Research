@@ -798,3 +798,6 @@ Md Abid Afridi, Md Nayeem Hasan Kashem, Fariha Afnan, Rutwik Joshi, Md Nur Islam
 
 ## AW-M03BK sources
 Shaojun He, Changhui Fu, Hongde Zhu, Zhiguang Guo (2026), https://doi.org/10.1016/j.seppur.2025.136118, primary indexed publisher abstract, accessed 2026-12-29, reuse grant unverified; facts and original arithmetic.
+
+## AW-G03AH sources
+Seyedmahmood Kia, Ali Jahangiri, Mohammad Ameri (2026), https://doi.org/10.1016/j.rineng.2026.110960, primary §4.7.4 & §4.8, accessed 2026-12-29; factual values and original mathematical model, rights subtype unverified.

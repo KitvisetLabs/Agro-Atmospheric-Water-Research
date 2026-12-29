@@ -839,3 +839,6 @@
 
 ## 2026-12-29 — AW-M03BK Bacterial cellulose aerogel field and chamber endpoint distinction
 - [Bacterial cellulose aerogel field and chamber endpoint distinction](docs/AW_M03BK_CELLULOSE_AEROGEL_FIELD_SCOPE.md): conditional material-to-field ratio and scaled chamber inventory negative.
+
+## 2026-12-29 — AW-G03AH Area-dependent condenser cost threshold
+- [Area-dependent condenser cost threshold](docs/AW_G03AH_TEC_AREA_COST_THRESHOLD.md): derived exact fixed-to-area cost threshold and negative examples.
