@@ -711,3 +711,5 @@ Use [CITATION.cff](CITATION.cff) for the owner-led original research repository 
 - [AW-G03AR: PAN-PDMS membrane model annual denominator and duty sensitivity](docs/AW_G03AR_MEMBRANE_MODEL_COST_DUTY.md) — PAN-PDMS membrane model annual denominator and duty sensitivity.
 
 - [AW-M01BP: Namibia SFC wet-day and all-day rates differ](docs/AW_M01BP_NAMIBIA_WET_DAY_SCOPE.md) — Namibia SFC wet-day and all-day rates differ.
+
+- [AW-M02BQ: Active refrigeration climate yield and implied power contrast](docs/AW_M02BQ_PATEL_CLIMATE_POWER_SCOPE.md) — Active refrigeration climate yield and implied power contrast.

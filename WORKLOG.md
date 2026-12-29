@@ -996,3 +996,6 @@
 
 ## 2026-12-30 — AW-M01BP Namibia SFC wet-day and all-day rates differ
 - [Namibia SFC wet-day and all-day rates differ](docs/AW_M01BP_NAMIBIA_WET_DAY_SCOPE.md): Namibia SFC wet-day and all-day rates differ; source-scoped checks, no local evidence.
+
+## 2026-12-30 — AW-M02BQ Active refrigeration climate yield and implied power contrast
+- [Active refrigeration climate yield and implied power contrast](docs/AW_M02BQ_PATEL_CLIMATE_POWER_SCOPE.md): Active refrigeration climate yield and implied power contrast; source-scoped checks, no local evidence.

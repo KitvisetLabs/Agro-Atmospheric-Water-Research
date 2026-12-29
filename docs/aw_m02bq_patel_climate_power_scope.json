@@ -1,0 +1,24 @@
+{
+  "id": "AW-M02BQ",
+  "status": "in_progress_source_scope",
+  "source": "https://doi.org/10.1016/j.seta.2020.100677",
+  "reported": {
+    "warm": {
+      "l_h": 1.78,
+      "sec": 0.75
+    },
+    "dry": {
+      "l_h": 0.28,
+      "sec": 4.71
+    },
+    "chamber_conditions": 7
+  },
+  "derived": {
+    "warm_kw": 1.335,
+    "dry_kw": 1.3188000000000002,
+    "sec_ratio": 6.28,
+    "yield_ratio": 6.357142857142857
+  },
+  "actual_auxiliary_energy": null,
+  "actual_accepted": null
+}

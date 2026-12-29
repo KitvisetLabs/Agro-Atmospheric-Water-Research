@@ -951,3 +951,6 @@ Sepehr Sanaye, Pouya Rezvani Gil Kalaee, Javad Mahmoudimehr (2025), Cleaner Engi
 
 ## AW-M01BP sources
 Shanyengana, Henschel, Seely, Sanderson (2002), Atmospheric Research64:251–259 DOI https://doi.org/10.1016/S0169-8095(02)00096-0; [primary PDF p256](https://sadc-gla.org/sadcreports/NAM13Namibia%20fogwater.pdf#page=6). Copyright retained; numerical facts and derived only.
+
+## AW-M02BQ sources
+Jatin Patel, Krunal Patel, Anurag Mudgal, Hitesh Panchal, Kishor Kumar Sadasivuni (2020), SETA38:100677 DOI https://doi.org/10.1016/j.seta.2020.100677, primary preview; derived facts only.

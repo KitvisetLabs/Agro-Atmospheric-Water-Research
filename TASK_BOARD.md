@@ -695,3 +695,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-G03AR IN_PROGRESS: [PAN-PDMS membrane model annual denominator and duty sensitivity](docs/AW_G03AR_MEMBRANE_MODEL_COST_DUTY.md); Acquire actual integrated device water and power, membrane replacement and matched duty/quality costs.
 
 - AW-M01BP IN_PROGRESS: [Namibia SFC wet-day and all-day rates differ](docs/AW_M01BP_NAMIBIA_WET_DAY_SCOPE.md); Measure actual wet-day/event and valid exposure counts, accepted volume separately.
+
+- AW-M02BQ IN_PROGRESS: [Active refrigeration climate yield and implied power contrast](docs/AW_M02BQ_PATEL_CLIMATE_POWER_SCOPE.md); Obtain exact chamber and device energy allocation, repeated measured accepted yield.
