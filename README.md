@@ -420,3 +420,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M02AK: Ultrasonic extraction: liquid recovery and overhead break-even against dew benchmark](docs/AW_M02AK_ULTRASONIC_RECOVERY_ENERGY_GATE_2026-12-29.md) — 2025 primary mechanical extraction lab data; small energy margin over source ideal dew benchmark disappears with recovery loss.
 
 - [AW-M03AO: Indoor plant TEC: complete-pair supplemental energy versus cultivation record](docs/AW_M03AO_INDOOR_TEC_PAIRED_ENERGY_2026-12-29.md) — 2026 primary Table5 paired energy records, missing day1 creates false improvement if denominator unpaired.
+
+- [AW-M04Z: Indoor TEC irrigation: fresh versus dry roots and excluded quality samples](docs/AW_M04Z_TEC_IRRIGATION_ENDPOINT_QUALITY_2026-12-29.md) — Actual 2019 plant trial: fresh-root significance does not establish dry biomass, EC does not dominate chemistry, excluded results held.

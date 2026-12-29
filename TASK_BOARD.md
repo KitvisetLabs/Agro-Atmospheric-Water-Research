@@ -407,3 +407,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M02AK IN_PROGRESS: [Ultrasonic extraction: liquid recovery and overhead break-even against dew benchmark](docs/AW_M02AK_ULTRASONIC_RECOVERY_ENERGY_GATE_2026-12-29.md); Measure full-wall power and liquid mass, field array transport and quality under matched conditions.
 
 - AW-M03AO IN_PROGRESS: [Indoor plant TEC: complete-pair supplemental energy versus cultivation record](docs/AW_M03AO_INDOOR_TEC_PAIRED_ENERGY_2026-12-29.md); Acquire contemporaneous plant irrigation, wall-power and measured humidity mass balance.
+
+- AW-M04Z IN_PROGRESS: [Indoor TEC irrigation: fresh versus dry roots and excluded quality samples](docs/AW_M04Z_TEC_IRRIGATION_ENDPOINT_QUALITY_2026-12-29.md); Retain raw samples and matched dose, dry matter, microbiological and long-term assessment.

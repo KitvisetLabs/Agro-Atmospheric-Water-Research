@@ -540,3 +540,6 @@
 
 ## 2026-12-29 — AW-M03AO Indoor plant TEC: complete-pair supplemental energy versus cultivation record
 - [Indoor plant TEC: complete-pair supplemental energy versus cultivation record](docs/AW_M03AO_INDOOR_TEC_PAIRED_ENERGY_2026-12-29.md): 2019 yield 2.335L across 66 observations; separate 2026 paired SEC 23.27; unpaired denominator negative control.
+
+## 2026-12-29 — AW-M04Z Indoor TEC irrigation: fresh versus dry roots and excluded quality samples
+- [Indoor TEC irrigation: fresh versus dry roots and excluded quality samples](docs/AW_M04Z_TEC_IRRIGATION_ENDPOINT_QUALITY_2026-12-29.md): Independent aggregate endpoint decomposition and analyte-direction controls; no actual water approval.

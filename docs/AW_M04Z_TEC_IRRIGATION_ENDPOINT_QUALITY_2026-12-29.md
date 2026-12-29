@@ -1,0 +1,9 @@
+# AW-M04Z — Indoor TEC crop endpoint and quality boundaries
+
+**Research owner:** Kanutsanan Pongpanna; AW-M04 L8 and G-05 IN_PROGRESS. Primary Jae Soon Kim, Sung Min Jung, Woo Young Kim, Hyeong-Seok Lee, Dong Joo Kim, You Kyung Chung, Eun Hye Kim, Seung Won Han, Han Na Chu, [Sustainability 2026 18(21)11185](https://www.mdpi.com/2071-1050/18/21/11185), DOI 10.3390/su182111185, CC BY 4.0, accessed 2026-12-29; Tables1–4 and methods. Energy pair boundary covered separately in [AW-M03AO](AW_M03AO_INDOOR_TEC_PAIRED_ENERGY_2026-12-29.md).
+
+Actual randomized indoor 2019 trial reported two significant Holm-adjusted comparisons out of 18, both fresh-root weight. Humata n10 per arm fresh means 57.04/80.11g and dry15.28/17.66 g (tap/condensate); mean fresh difference23.07, dry2.38, difference of fresh-minus-dry aggregate means20.69g. Hedera root n8 per arm fresh4.64/7.44 and dry2.65/2.54; fresh +2.80, dry−0.11, fresh-minus-dry difference +2.91. These arithmetic components are not independent measured moisture or new significance tests; dry growth not established. Neither other nonsignificant comparisons nor equal-volume treatment demonstrates equivalence; actual irrigation volume per pot unavailable.
+
+EC .02 vs .12 dS/m is lower in condensate, but BOD2.83 vs1.70 and COD2.73 vs1.60 mg/L are higher. Three samples per source taken same day; condensate TOC and K each omit one discrepant high analytical result with no repeat, so K non-detect only two retained samples; omitted values unknown. Separate 2018 nondetect coliform cannot support 2019 use-specific safety. No crop-species transfer, no actual field approval.
+
+Next paired independently measured dose and biomass, full sample retention and retest, long-term quality. [Machine record](aw_m04z_tec_irrigation_endpoint_quality.json); `node --test scripts/aw_m04z_tec_irrigation_endpoint_quality.test.mjs`.
