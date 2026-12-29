@@ -219,3 +219,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M01T IN_PROGRESS: [Solar thermoelectric energy and accepted-water boundary](docs/AW_M01T_SOLAR_TEC_INPUT_BOUNDARY_2026-12-29.md); get primary full run-specific power traces, samples and maintenance; no feasibility or quality commitment.
 
 - AW-G03E IN_PROGRESS: [Thai orchard paid water-efficiency payback discrepancy](docs/AW_G03E_ORCHARD_PAYBACK_AUDIT_2026-12-29.md); request no outreach; identify only eligible public raw data for paid cost/crop volume and separate actual Pangola irrigation.
+
+- AW-M03R IN_PROGRESS: [Packed MOF theoretical hourly production and quoted-system costs](docs/AW_M03R_MOF_PACKED_COST_AUDIT_2026-12-29.md); verify source table and quote interval; obtain collected water, whole energy and device life before independent LCOW.

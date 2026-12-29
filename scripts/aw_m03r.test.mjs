@@ -1,0 +1,5 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+const read=()=>JSON.parse(readFileSync(new URL('../docs/aw_m03r_mof_packed_cost.json',import.meta.url),'utf8'));
+test('kinetics/rates and whole-cost counterexamples',()=>{const d=read(),sum=x=>x.reduce((a,b)=>a+b,0);assert(d.uptake_g_g[1]>d.uptake_g_g[0]);assert(d.tau_min[1]===2*d.tau_min[0]);assert(d.uptake_g_g[1]/d.tau_min[1]<d.uptake_g_g[0]/d.tau_min[0]);assert(Math.max(...d.theoretical_table2)===d.theoretical_table2[0]);assert(d.source_text_best_90&&d.theoretical_table2[3]<d.theoretical_table2[0]);assert(d.theoretical_table2[1]!==d.theoretical_table3[1]);assert(!d.source_condensation_included&&!d.source_SEC_aux_included);assert(sum(d.capex_components_eur)===27080);assert(.2*(9000+180)===1836);assert(d.source_structure_price!==1836);assert(d.source_power_kWh*.25===d.quoted_power_cost_eur);assert(d.quoted_power_cost_eur/d.source_OPEX_per_L_eur===140000);assert(d.source_operating_period===null);assert(d.thermal_SEC_kWh_L[1]/.5===7.8);assert(Object.values(d.actual_local).every(x=>x===null));});

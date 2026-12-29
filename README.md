@@ -230,3 +230,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M01T: Solar thermoelectric energy and accepted-water boundary](docs/AW_M01T_SOLAR_TEC_INPUT_BOUNDARY_2026-12-29.md) — source water-to-input ratio and solar nameplate are different denominators; bacteria evidence retained.
 
 - [AW-G03E: Thai orchard paid water-efficiency payback discrepancy](docs/AW_G03E_ORCHARD_PAYBACK_AUDIT_2026-12-29.md) — published Thai orchard costs reproduced; combined payback and water-efficiency table disagree.
+
+- [AW-M03R: Packed MOF theoretical hourly production and quoted-system costs](docs/AW_M03R_MOF_PACKED_COST_AUDIT_2026-12-29.md) — measured uptake versus modeled rates and component-price extrapolation with contradictions kept.

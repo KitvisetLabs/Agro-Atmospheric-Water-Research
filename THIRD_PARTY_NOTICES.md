@@ -231,3 +231,6 @@ Imran et al. Applied Thermal Engineering 259 (2025),124887, https://doi.org/10.1
 
 ## AW-G03E sources
 Makhonpas et al. IJAT 22(5),2247–2256 (2026), https://doi.org/10.63369/ijat.2026.22.5.2247-2256; CC BY-NC-ND 4.0 publication, only limited factual data and independent analysis, no article or derivative table copied.
+
+## AW-M03R sources
+Fotia et al. Energies 19(18),4302 (2026), https://doi.org/10.3390/en19184302, CC BY 4.0, numerical facts and independent analysis only; no schematics or chemical methods copied.

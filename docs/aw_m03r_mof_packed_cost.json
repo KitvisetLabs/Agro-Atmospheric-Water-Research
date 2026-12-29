@@ -1,0 +1,61 @@
+{
+  "source": "https://doi.org/10.3390/en19184302",
+  "lab_mass_g_abstract": 130,
+  "lab_mass_g_conclusion_approx": 100,
+  "uptake_g_g": [
+    0.15,
+    0.28
+  ],
+  "tau_min": [
+    11,
+    22
+  ],
+  "theoretical_table2": [
+    0.16,
+    0.13,
+    0.12,
+    0.14
+  ],
+  "theoretical_table3": [
+    0.16,
+    0.26,
+    0.27
+  ],
+  "table2_des_C": [
+    60,
+    70,
+    80,
+    90
+  ],
+  "source_text_best_90": true,
+  "thermal_SEC_kWh_L": [
+    2.3,
+    3.9
+  ],
+  "source_condensation_included": false,
+  "source_SEC_aux_included": false,
+  "capex_components_eur": [
+    4500,
+    400,
+    4400,
+    9000,
+    7000,
+    180,
+    1600
+  ],
+  "source_CAPEX_approx": 28000,
+  "source_structure_rule_pct": 20,
+  "source_structure_price": 1600,
+  "quoted_power_cost_eur": 700,
+  "source_power_kWh": 2800,
+  "source_OPEX_per_L_eur": 0.005,
+  "scaled_mass_kg": 150,
+  "source_scale_intermediate_test_kg": 20,
+  "source_operating_period": null,
+  "actual_local": {
+    "collected_L": null,
+    "whole_energy": null,
+    "LCOW": null,
+    "life": null
+  }
+}
