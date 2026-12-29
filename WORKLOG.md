@@ -716,3 +716,6 @@
 
 ## 2026-12-29 — AW-M02AY COF salt gel multicycle field average and laboratory peak scope
 - [COF salt gel multicycle field average and laboratory peak scope](docs/AW-M02AY-COF-GEL-MULTICYCLE-2026-12-29.md): mean per cycle not peak capacity or demonstrated recovery.
+
+## 2026-12-29 — AW-G03AB Pattani library condensate reuse and meter-row discrepancy
+- [Pattani library condensate reuse and meter-row discrepancy](docs/AW-G03AB-PATTANI-LIBRARY-CONDENSATE-2026-12-29.md): sequential comparison and shared water use cannot establish savings per delivered liter.

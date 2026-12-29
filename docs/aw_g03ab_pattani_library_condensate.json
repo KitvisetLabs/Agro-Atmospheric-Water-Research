@@ -1,0 +1,34 @@
+{
+  "status": "SOURCE_INDEXED_TABLE_SCOPE_CONFLICT",
+  "source": "https://cloud-3001.lib.cmu.ac.th/knowledge/client/file/6370938b509429c2eacd296f#page=4",
+  "condensate_l_h": 5,
+  "reported_l_day": [
+    50,
+    60
+  ],
+  "hours_day": 12,
+  "before_printed": [
+    61.2,
+    61.8,
+    62,
+    61.4,
+    61.1
+  ],
+  "after_printed": [
+    55.8,
+    56.3,
+    56.3,
+    56,
+    56.1
+  ],
+  "first_after_readings": [
+    4911.8,
+    4917.4
+  ],
+  "reported_savings_day": 5.1,
+  "reported_power_before_w": 5154,
+  "reported_power_after_w": 4679,
+  "actual_meter_verified": false,
+  "actual_net_saving": null,
+  "actual_irrigation_available": null
+}

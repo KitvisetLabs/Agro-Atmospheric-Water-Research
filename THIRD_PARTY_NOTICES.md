@@ -675,3 +675,6 @@ Hosienzade, Shirzadifar, Nassiri, Eslami, Nematollahi 2026 https://doi.org/10.10
 
 ## AW-M02AY sources
 Leilei Zheng, Shen Li, Maochao Hou, Chengcheng Li, Yajie Zhong, Yue Xu, Mingxin Zhang, Zhongxin Liu, Wei Huang, Water Research https://doi.org/10.1016/j.watres.2025.125052, publisher preview accessed 2026-12-29; facts and independent calculations only.
+
+## AW-G03AB sources
+สมบัติ นพพนสุขภาพ, สำนักวิทยบริการ มหาวิทยาลัยสงขลานครินทร์ วิทยาเขตปัตตานี, 2014 trial (printed dates 6–17 Oct 2557), primary paper https://cloud-3001.lib.cmu.ac.th/knowledge/client/file/6370938b509429c2eacd296f#page=4, accessed 2026-12-29; indexed text numeric facts only; screenshot unavailable, rights unverified.

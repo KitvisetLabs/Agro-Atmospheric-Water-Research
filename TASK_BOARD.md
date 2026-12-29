@@ -511,3 +511,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M03BA IN_PROGRESS: [TEC paid time-cost crossover between measured output rows](docs/AW-M03BA-TEC-PAID-TIME-COST-CROSSOVER-2026-12-29.md); measure fixed recurring cost, real tariff and accepted fraction by row.
 
 - AW-M02AY IN_PROGRESS: [COF salt gel multicycle field average and laboratory peak scope](docs/AW-M02AY-COF-GEL-MULTICYCLE-2026-12-29.md); obtain cycle-specific capture/release/collection and measured salt leakage limits.
+
+- AW-G03AB IN_PROGRESS: [Pattani library condensate reuse and meter-row discrepancy](docs/AW-G03AB-PATTANI-LIBRARY-CONDENSATE-2026-12-29.md); visually verify original meter rows, paired loads and water actually diverted.
