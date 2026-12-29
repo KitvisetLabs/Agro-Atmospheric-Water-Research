@@ -265,3 +265,6 @@
 
 ## 2026-12-29 — AW-M03S Silica-gel continuous system economic claim and energy threshold
 - [Silica-gel continuous system economic claim and energy threshold](docs/AW_M03S_SILICA_CONTINUOUS_COST_THRESHOLD_2026-12-29.md): conditional electricity cost ceilings and two adverse tariff/acceptance scenarios derived from primary abstract.
+
+## 2026-12-29 — AW-M01W Dew machine measurement-reference normalization audit
+- [Dew machine measurement-reference normalization audit](docs/AW_M01W_DEW_REFERENCE_NORMALIZATION_2026-12-29.md): primary field reference and earlier conference proposal compared for tenfold depth resolution discrepancy.

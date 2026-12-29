@@ -239,3 +239,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M04N IN_PROGRESS: [Agricultural fog chemistry and tracer-correction guard](docs/AW_M04N_TEA_FOG_CHEMISTRY_2026-12-29.md); obtain primary paired samples, matched volumes, soil exposure and analyte scope before intended-use quality decision.
 
 - AW-M03S IN_PROGRESS: [Silica-gel continuous system economic claim and energy threshold](docs/AW_M03S_SILICA_CONTINUOUS_COST_THRESHOLD_2026-12-29.md); retrieve itemized energy measurement and cost model, paid service life and water acceptance.
+
+- AW-M01W IN_PROGRESS: [Dew machine measurement-reference normalization audit](docs/AW_M01W_DEW_REFERENCE_NORMALIZATION_2026-12-29.md); verify instrument calibration and distinguish active area, vessel yield and accepted volume on actual machine tests.

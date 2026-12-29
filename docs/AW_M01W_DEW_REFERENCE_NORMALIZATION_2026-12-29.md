@@ -1,0 +1,11 @@
+# AW-M01W — measurement reference for dew-machine evidence
+
+Beysens et al. (2025), [Journal of Hydrology 661,133527](https://doi.org/10.1016/j.jhydrol.2025.133527), primary abstract/preview; earlier [FOGDEW2023 abstract 7D, printed p74](https://fogdew2023.org/wp-content/uploads/2023/08/FOGDEW2023-program-and-abstracts-2.pdf#page=75). This is a proposed/reference measurement method for evaluating the water machine, **not a weather-station project or verified internationally adopted standard**. 2025 paper reports one-year field experiment (Jun 2023–Jul 2024) weighing dew and temperature mapping; active measured area 0.1 m² with larger 1m diameter fairing. Earlier proposal reports 0.1 g balance accuracy and equivalent 10⁻⁴ mm.
+
+Independent depth conversion: 0.1g water ≈0.0001 L; on 0.1m² corresponds to 0.001 mm (10× earlier printed value). Achieving 0.0001 mm on active area would need 0.01g. Dividing by outer circle instead yields ~0.000127mm, but is not active area. Potential denominator difference, not confirmed cause; actual calibration unverified. Full gross footprint ~0.7854 m², 7.854× active, distinct for land/cost accounting. Do not use 2023 proposed accuracy as 2025 instrument performance.
+
+Observed heat-exchange relation for the reference geometry follows sqrt(airflow including natural contribution); hypothetical 4× effective velocity →2× coefficient under same relation, not water production. Distinguish measured condensation mass from vessel output: equal hypothetical .02L gross but .01/.018L delivered means 50%/90% recovery, opposite assessment if only condensation considered. Actual local instrument accuracy, accepted volume and cost not measured. Compare [AW-M01V](AW_M01V_DEW_COATING_DENOMINATOR_2026-12-29.md) on identical time and area only.
+
+Method [Paṭṭhāna §§27–31](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.1_root-pli-ms.json): distinguish necessary conditions for reliable measurement and revise claimed precision after arithmetic. Next obtain instrument calibration, uncertainty, time and separately collected volume, use-specific quality and cost. No equipment build instructions or actual site recommendation.
+
+[JSON](aw_m01w_dew_reference_normalization.json); `node --test scripts/aw_m01w.test.mjs`.

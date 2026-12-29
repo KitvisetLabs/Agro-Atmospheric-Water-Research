@@ -261,3 +261,6 @@ Wang, Lin, Chang, Huang & Lin, Environmental Science and Pollution Research 30,9
 
 ## AW-M03S sources
 Sadek, Li, Ahmed & Deng, Applied Thermal Engineering, https://doi.org/10.1016/j.applthermaleng.2025.128933; publisher abstract and author preprint https://doi.org/10.2139/ssrn.5412656; full license unverified, factual values and original calculations only.
+
+## AW-M01W sources
+Beysens, Lefavrais, Muselli, Rébillout & Royon, Journal of Hydrology 661,133527 (2025), https://doi.org/10.1016/j.jhydrol.2025.133527; Beysens et al. FOGDEW 2023 abstract 7D printed p74 https://fogdew2023.org/wp-content/uploads/2023/08/FOGDEW2023-program-and-abstracts-2.pdf#page=75; limited facts and original math, licenses unverified.

@@ -1,0 +1,5 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+const read=()=>JSON.parse(readFileSync(new URL('../docs/aw_m01w_dew_reference_normalization.json',import.meta.url),'utf8'));
+test('measurement geometry and resolution',()=>{const d=read(),near=(a,b,t=.0000001)=>Math.abs(a-b)<t;assert(near(d.proposal_balance_accuracy_g/1000/d.active_area_m2,.001));assert(near(d.proposal_balance_accuracy_g/1000/d.active_area_m2/d.proposal_printed_depth_mm,10));assert(near(d.proposal_printed_depth_mm*d.active_area_m2*1000,.01));assert(near(Math.PI*(d.fairing_diameter_m/2)**2/d.active_area_m2,7.85398163));assert(near(d.proposal_balance_accuracy_g/1000/(Math.PI*(d.fairing_diameter_m/2)**2),.00012732395));assert(near(d.synthetic_velocity_ratio**d.source_heat_exponent,2));assert(d.synthetic_gross_L[0]===d.synthetic_gross_L[1]);assert(d.synthetic_collected_L[0]<d.synthetic_collected_L[1]);assert(near(d.synthetic_collected_L[0]/d.synthetic_gross_L[0],.5));assert(near(d.synthetic_collected_L[1]/d.synthetic_gross_L[1],.9));assert(Object.values(d.local_actual).every(x=>x===null));});
