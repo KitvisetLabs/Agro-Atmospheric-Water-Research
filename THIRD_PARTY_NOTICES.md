@@ -570,3 +570,6 @@ Original source navigation tool; uses only existing indexed records and owner co
 
 ## AW-M04AC sources
 - Thomas Merlet, Amira Doggaz, Yan Ulanowski, Stéphane Laporte, Mohamed Ali Abid, Bérengère Lebental (2026), Stress-testing condensation-based atmospheric water generation under diesel exhaust, https://doi.org/10.1016/j.hazadv.2026.101521, Tables 1–2 / section 3.2–3.3, accessed 2026-12-29. Publisher licence https://creativecommons.org/licenses/by-nc-nd/4.0/ ; factual observations and independent calculations only, no copied table, figure, dataset or modified publication.
+
+## AW-M02AP sources
+- Wenjun Ying, Bowen Lin, Chunfeng Li, Shiqiang Su, Hua Zhang, Jiayun Wang (2025), A multistage solar-driven device for efficient atmospheric water harvesting via latent heat recovery, https://doi.org/10.1016/j.enconman.2025.120371 (accessed 2026-12-29; publisher preview, full text and licence not established; cite factual results only).

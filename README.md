@@ -454,3 +454,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M03AT: Desiccant heat-recovery savings and boundary reversal](docs/AW-M03AT-DESICCANT-HEAT-RECOVERY-2026-12-29.md) — separate model cases and incremental energy budget.
 
 - [AW-M04AC: Condensate quality proxy false-pass stress](docs/AW-M04AC-CONDENSATE-QUALITY-PROXY-2026-12-29.md) — independent audit of conductivity, acidity and metal evidence.
+
+- [AW-M02AP: Multistage passive sorbent paired versus outdoor yield](docs/AW-M02AP-MULTISTAGE-LATENT-RECOVERY-2026-12-29.md) — indoor comparison distinguished from outdoor and conditional cost.

@@ -1,0 +1,40 @@
+{
+  "status": "SOURCE_PREVIEW_CONDITIONAL",
+  "source": {
+    "authors": "Ying, Lin, Li, Su, Zhang, Wang",
+    "doi": "https://doi.org/10.1016/j.enconman.2025.120371",
+    "accessed": "2026-12-29",
+    "access": "abstract + introduction + preview; no full text or reuse license"
+  },
+  "reported": {
+    "indoor_l_m2_d": 1.79,
+    "outdoor_l_m2_d": 1.23,
+    "indoor_relative_improvement": 0.279,
+    "desorption_setpoints_C": [
+      70,
+      52
+    ],
+    "uptake_g_g_12h_60rh": [
+      1.63,
+      1.51
+    ]
+  },
+  "assumptions": {
+    "indoor_same_multi_point_unknown": true,
+    "synthetic_days": 300,
+    "synthetic_cost_per_accepted_liter": 1,
+    "quality_factors": [
+      0.7,
+      0.9,
+      1
+    ]
+  },
+  "unknown": [
+    "paired indoor absolute single-stage result",
+    "paired outdoor single-stage result",
+    "indoor and outdoor defined area and solar input",
+    "sorbent mass and service life",
+    "quality and per-stage recovery"
+  ],
+  "field_cost": null
+}

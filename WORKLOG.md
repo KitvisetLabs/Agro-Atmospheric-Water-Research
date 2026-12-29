@@ -599,3 +599,6 @@
 
 ## 2026-12-29 — AW-M04AC Condensate quality proxy false-pass stress
 - [Condensate quality proxy false-pass stress](docs/AW-M04AC-CONDENSATE-QUALITY-PROXY-2026-12-29.md): source pooled stress pH and conductivity give different quality outcomes, prevent proxy-only acceptance.
+
+## 2026-12-29 — AW-M02AP Multistage passive sorbent paired versus outdoor yield
+- [Multistage passive sorbent paired versus outdoor yield](docs/AW-M02AP-MULTISTAGE-LATENT-RECOVERY-2026-12-29.md): indoor relative gain is not a field comparison; incremental annual cost must be justified by qualified yield.
