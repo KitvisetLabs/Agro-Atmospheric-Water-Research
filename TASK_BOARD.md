@@ -191,3 +191,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M01P IN_PROGRESS: [Fog harp scaling plateau and field comparison scope](docs/AW_M01P_FOG_HARP_SCALE_BOUNDARY_2026-12-29.md); actual layer plateau/source field ratios and synthetic cost/time sensitivity, actual local quantity and quality null.
 
 - AW-M01Q IN_PROGRESS: [Dew versus rain collection rank reversal](docs/AW_M01Q_DEW_RAIN_SEPARATION_2026-12-29.md); 75-day primary source and independent ratios; pure dew output, source averaging and local usability distinct.
+
+- AW-M02M IN_PROGRESS: [Water-electricity cogeneration output credit boundary](docs/AW_M02M_WATER_ELECTRICITY_CREDIT_2026-12-29.md); source laboratory and outdoor observations plus conditional generation-credit tests, no actual grid offset or harvest price.

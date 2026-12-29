@@ -187,3 +187,6 @@
 
 ## 2026-12-29 — AW-M01Q Dew versus rain collection rank reversal
 - [Dew versus rain collection rank reversal](docs/AW_M01Q_DEW_RAIN_SEPARATION_2026-12-29.md): Kord et al. 2024 primary field observations and source-specific collection differences; rain not attributed to AWG.
+
+## 2026-12-29 — AW-M02M Water-electricity cogeneration output credit boundary
+- [Water-electricity cogeneration output credit boundary](docs/AW_M02M_WATER_ELECTRICITY_CREDIT_2026-12-29.md): An et al. 2026 field scale and laboratory thermoelectric power, independent unit screens.

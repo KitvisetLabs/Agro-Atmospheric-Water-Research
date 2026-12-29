@@ -201,3 +201,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M01P: Fog harp scaling plateau and field comparison scope](docs/AW_M01P_FOG_HARP_SCALE_BOUNDARY_2026-12-29.md) — paired laboratory and two-year field studies identify nonlinear scale and contextual rankings.
 
 - [AW-M01Q: Dew versus rain collection rank reversal](docs/AW_M01Q_DEW_RAIN_SEPARATION_2026-12-29.md) — field measured distinct dew and rain totals and combined-source reversal.
+
+- [AW-M02M: Water-electricity cogeneration output credit boundary](docs/AW_M02M_WATER_ELECTRICITY_CREDIT_2026-12-29.md) — power-density vs daily water, time and area distinguish actual recovered energy.

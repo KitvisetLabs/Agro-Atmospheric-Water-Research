@@ -1,0 +1,5 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+const read=()=>JSON.parse(readFileSync(new URL('../docs/aw_m02m_water_electricity_credit.json',import.meta.url),'utf8'));
+test('power is not energy, energy is not financial credit',()=>{const j=read(),s=j.source,t=j.synthetic;const eq=(a,b)=>Math.abs(a-b)<1e-9;for(const [i,h] of t.durations_h.entries()){assert(eq(s.lab_power_density_W_m2*h/1000,t.conditional_kWh_m2[i]));assert(eq(t.conditional_kWh_m2[i]/s.outdoor_daily_L_m2_sorbent,t.conditional_kWh_per_gross_L[i]));}for(const [i,u] of t.self_use_fraction.entries())assert(eq(t.conditional_kWh_per_gross_L[1]*u*t.credit_unit_per_kWh,t.conditional_8h_credit_per_L[i]));assert(t.conditional_8h_credit_per_L[0]===0);assert(t.conditional_8h_credit_per_L[2]>t.conditional_8h_credit_per_L[1]);assert(s.actual_same_reference_area===null&&s.actual_power_to_water_matched===null&&s.actual_output_time_h===null);assert(s.reported_metal_ion_check&&s.actual_crop_irrigation_control===null);assert(Object.values(j.local).every(x=>x===null));});

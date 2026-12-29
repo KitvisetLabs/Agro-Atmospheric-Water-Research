@@ -1,0 +1,13 @@
+# AW-M02M — solar water-electricity cogeneration credit boundary
+
+L2/L4/L6/L7/L8, AW-M03. [An et al., Water Research 303,126293 (2026)](https://doi.org/10.1016/j.watres.2026.126293), publisher abstract/introduction and [PubMed](https://pubmed.ncbi.nlm.nih.gov/42308875/), full article not obtained.
+
+Source material equilibrium uptake 1.21 at 30% RH vs 4.53 g/g at 90%, 86% release at reported one-sun lab test. Integrated thermoelectric power density 0.59 W/m² under laboratory irradiance. Outdoor scaled collection 5.31 L/m²-sorbent/day, reported lettuce irrigation demonstration and metal salt ion comparisons. Not a verified complete water quality panel or Pangola response, real crop control/other irrigation contributions not established from abstract. Separate source power and water experiments and different area bases may apply; no measured matched output time, storage efficiency or electricity offset available.
+
+## Original conditional energy/accounting screens
+
+Power is not energy: if 0.59 W/m² persisted unchanged for 1, 8 or 24h on the exact same area, implied generated electricity 0.00059, 0.00472, 0.01416 kWh/m² respectively; if paired with 5.31 L/m²/day that same day, about 0.000111, 0.000889 and 0.002667 kWh/gross L. The 24h example is deliberately counterfactual under uninterrupted lab-equivalent power, not actual upper bound or claimed field energy. Even the 8h scenario at invented 1 accounting unit/kWh gives water cost-credit from 0 to 0.000889 unit/L as usable recovered-output share varies 0–100%. No free energy, double credit, actual tariffs or external loads assumed. Do not subtract power density from total energy intensity, or credit unconsumed electricity with an unverified price.
+
+[Paṭṭhāna 1.1 §§27.1,34.1](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.1_root-pli-ms.json) motivates conditions and reversibility of interpretations, not scientific validation. A false inference that cogeneration makes water self-powered is narrowed by time, area, actual use and heat source scope. Negative case zero utilization → zero economic credit, not zero energy demand. Next request matched time-series electrical generation, consumption and accepted collected water, cropland service/other water inputs, whole system cost and safe qualified water. Actual local evidence remains null. No physical experiment, hazardous preparation, live system or deployment claim.
+
+[Structured data and test](aw_m02m_water_electricity_credit.json); `node --test scripts/aw_m02_water_electricity_credit.test.mjs`.

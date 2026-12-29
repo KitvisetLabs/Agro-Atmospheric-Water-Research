@@ -1,0 +1,51 @@
+{
+  "source": {
+    "doi": "10.1016/j.watres.2026.126293",
+    "RH30_uptake_g_g": 1.21,
+    "RH90_uptake_g_g": 4.53,
+    "lab_release_fraction": 0.86,
+    "lab_power_density_W_m2": 0.59,
+    "lab_sun": 1,
+    "outdoor_daily_L_m2_sorbent": 5.31,
+    "actual_output_time_h": null,
+    "actual_same_reference_area": null,
+    "actual_power_to_water_matched": null,
+    "actual_crop_irrigation_control": null,
+    "reported_metal_ion_check": true
+  },
+  "synthetic": {
+    "durations_h": [
+      1,
+      8,
+      24
+    ],
+    "conditional_kWh_m2": [
+      0.00059,
+      0.00472,
+      0.01416
+    ],
+    "conditional_kWh_per_gross_L": [
+      0.00011111111111111113,
+      0.000888888888888889,
+      0.002666666666666667
+    ],
+    "same_area_assumed": true,
+    "self_use_fraction": [
+      0,
+      0.5,
+      1
+    ],
+    "credit_unit_per_kWh": 1,
+    "conditional_8h_credit_per_L": [
+      0,
+      0.0004444444444444445,
+      0.000888888888888889
+    ]
+  },
+  "local": {
+    "actual_energy_offset": null,
+    "actual_water_quality": null,
+    "actual_cost": null,
+    "actual_crop_outcome": null
+  }
+}

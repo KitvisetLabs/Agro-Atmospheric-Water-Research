@@ -187,3 +187,6 @@ Do not interpret an empty table as confirmation that the repository contains no 
 
 ## AW-M01Q sources
 - E076 S.M.Z. Kord, J. Tuure, M. Räsänen, S. Galambosi, L. Alakukku, [Agricultural and Forest Meteorology 356,110180 (2024)](https://doi.org/10.1016/j.agrformet.2024.110180), publisher abstract and [University of Helsinki scholarly record](https://researchportal.helsinki.fi/en/publications/geometry-and-surface-manipulation-impact-on-passive-dew-and-rain-/), data by request not acquired, reuse grant unverified; limited facts and independent calculations. Accessed 2026-12-29.
+
+## AW-M02M sources
+- E077 Ning An, Wenxuan Zhang, Hengtong Liu, Yuzhao Cui, Zhining Wang, Jieshan Qiu, Qian Li, [Water Research 303,126293 (2026)](https://doi.org/10.1016/j.watres.2026.126293), publisher abstract/introduction, [PubMed](https://pubmed.ncbi.nlm.nih.gov/42308875/), full article gated, limited observations and independent arithmetic; no hazardous recipe or source data copied. Accessed 2026-12-29.
