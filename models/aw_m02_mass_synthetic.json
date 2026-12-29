@@ -1,0 +1,135 @@
+{
+  "task_id": "AW-M02B",
+  "evidence": "MODEL_ONLY_SYNTHETIC",
+  "source_basis": "FAO-56 Eq.11 and FAO Farm structures ch.7, no copied code or data",
+  "condensation": [
+    {
+      "input": {
+        "temperature_C": 30,
+        "relative_humidity_fraction": 0.35,
+        "pressure_kPa": 101.325,
+        "volume_m3": 1000,
+        "outlet_temperature_C": 15
+      },
+      "result": {
+        "dry_air_kg": 1147.332067227047,
+        "vapor_pressure_kPa": 1.4850727705656546,
+        "humidity_ratio_kg_per_kg_dry_air": 0.009251665014877024,
+        "water_vapor_kg": 10.614731946811004,
+        "ideal_condensed_kg": 0,
+        "remaining_vapor_kg": 10.614731946811004,
+        "latent_heat_only_kWh_approx": 0,
+        "net_usable_L": null,
+        "electric_kWh": null
+      }
+    },
+    {
+      "input": {
+        "temperature_C": 30,
+        "relative_humidity_fraction": 0.65,
+        "pressure_kPa": 101.325,
+        "volume_m3": 1000,
+        "outlet_temperature_C": 15
+      },
+      "result": {
+        "dry_air_kg": 1132.7040379195207,
+        "vapor_pressure_kPa": 2.7579922881933587,
+        "humidity_ratio_kg_per_kg_dry_air": 0.017403551992022457,
+        "water_vapor_kg": 19.713073615506154,
+        "ideal_condensed_kg": 7.652709864003195,
+        "remaining_vapor_kg": 12.060363751502958,
+        "latent_heat_only_kWh_approx": 5.208094213002175,
+        "net_usable_L": null,
+        "electric_kWh": null
+      }
+    },
+    {
+      "input": {
+        "temperature_C": 30,
+        "relative_humidity_fraction": 0.9,
+        "pressure_kPa": 101.325,
+        "volume_m3": 1000,
+        "outlet_temperature_C": 15
+      },
+      "result": {
+        "dry_air_kg": 1120.514013496582,
+        "vapor_pressure_kPa": 3.818758552883112,
+        "humidity_ratio_kg_per_kg_dry_air": 0.02435937853281359,
+        "water_vapor_kg": 27.29502500608544,
+        "ideal_condensed_kg": 15.36445343661652,
+        "remaining_vapor_kg": 11.930571569468919,
+        "latent_heat_only_kWh_approx": 10.45636414436402,
+        "net_usable_L": null,
+        "electric_kWh": null
+      }
+    }
+  ],
+  "fog": {
+    "input": {
+      "liquid_water_g_m3": 0.1,
+      "area_m2": 1,
+      "normal_wind_m_s": 2,
+      "event_seconds": 3600,
+      "capture_fraction": 0.25
+    },
+    "result": {
+      "intercepted_liquid_kg": 0.72,
+      "collected_kg": 0.18,
+      "net_usable_L": null
+    }
+  },
+  "sorbent": {
+    "input": {
+      "fresh_air_vapor_kg": 10.614731946811004,
+      "dry_sorbent_kg": 2,
+      "working_capacity_kg_per_kg": 0.5,
+      "release_fraction": 0.8,
+      "collection_fraction": 0.9
+    },
+    "result": {
+      "captured_kg": 1,
+      "released_kg": 0.8,
+      "collected_kg": 0.7200000000000001,
+      "net_usable_L": null,
+      "regeneration_kWh": null
+    }
+  },
+  "shared_input_negative": {
+    "total_kg": 11,
+    "remaining_kg": -1,
+    "status": "MASS_VIOLATION"
+  },
+  "shared_input_positive": {
+    "total_kg": 10,
+    "remaining_kg": 0,
+    "status": "MASS_CONSISTENT_ONLY"
+  },
+  "all_real_device_output": null,
+  "all_real_cost": null,
+  "sources": [
+    {
+      "author": "Richard G. Allen; Luis S. Pereira; Dirk Raes; Martin Smith; FAO",
+      "edition": "FAO 56 (1998), chapter 3 equation 11",
+      "url": "https://www.fao.org/4/X0490E/x0490e07.htm",
+      "rights": "FAO copyright retained, citation and mathematical method only",
+      "accessed": "2026-12-29"
+    },
+    {
+      "author": "FAO",
+      "edition": "Farm structures in tropical climates, 1988 online edition, chapter 7",
+      "url": "https://www.fao.org/4/s1250e/S1250E0r.htm",
+      "rights": "citation and mathematical method only; no publication material redistributed",
+      "accessed": "2026-12-29"
+    }
+  ],
+  "lane_status": {
+    "L1": "synthetic droplet screen; real droplet flux missing",
+    "L2": "synthetic cyclic recovery; leaching and energy missing",
+    "L3": "zero condensation control; surface time series missing",
+    "L4": "equilibrium screen; actual device energy missing",
+    "L5": "capture fraction hypothetical",
+    "L6": "shared mass guard tested; renewable dispatch unknown",
+    "L7": "mass violation control; no novel mechanism proven",
+    "L8": "net usable water and LCOW unknown"
+  }
+}

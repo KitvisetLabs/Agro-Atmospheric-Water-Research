@@ -99,3 +99,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M01A: machine evidence register and comparison interface](docs/AW_M01A_MACHINE_EVIDENCE_2026-12-29.md) — four starter research sources; no performance or cost ranking claimed.
 - [AW-M02A: lifecycle usable-water cost model and synthetic tests](docs/AW_M02A_LCOW_MODEL_2026-12-29.md) — eight lane fixtures, not measured performance.
 - [AW-M01B: gel, membrane, bioinspired and solar extractor evidence](docs/AW_M01B_MACHINE_EVIDENCE_2026-12-29.md) — four further sources, corrected versions and energy/collection boundary distinctions.
+
+- [AW-M02B: matched-condition mass-balance screens and negative controls](docs/AW_M02B_MASS_BALANCE_2026-12-29.md) — synthetic model, no real machine water, energy or cost claims.

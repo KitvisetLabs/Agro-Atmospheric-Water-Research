@@ -89,3 +89,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M01A: [four source-attributed machine cases](docs/AW_M01A_MACHINE_EVIDENCE_2026-12-29.md), partial literature evidence; unknown net water and LCOW remain null. Continue other architecture families in parallel.
 - AW-M02A: [unit-safe LCOW model and eight synthetic lane cases](docs/AW_M02A_LCOW_MODEL_2026-12-29.md), arithmetic and invalid/unknown-input checks; no field results. Next: evidence calibration and comparable machine inputs in AW-M01/AW-M03.
 - AW-M01B: [four further device/mechanism sources](docs/AW_M01B_MACHINE_EVIDENCE_2026-12-29.md); corrected article provenance; capture vs usable-water and energy-basis checks. AW-M01 remains partial. Net usable water and LCOW remain unknown.
+
+- AW-M02B: [mass-balance controls, all-eight-lane next evidence](docs/AW_M02B_MASS_BALANCE_2026-12-29.md), synthetic fog/sorbent/condenser cases and shared-vapor guard; AW-M02 remains IN_PROGRESS. Obtain measured full-system parameters for AW-M03.

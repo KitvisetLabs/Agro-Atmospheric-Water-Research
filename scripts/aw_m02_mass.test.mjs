@@ -1,0 +1,27 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import * as f from './aw_m02_mass.mjs';
+const records=JSON.parse(readFileSync(new URL('../models/aw_m02_mass_synthetic.json',import.meta.url),'utf8'));
+test("FAO independently published example at 15 C",()=>assert.ok((()=>Math.abs(f.saturationKPa(15)-1.705)<.001)()));
+test("FAO 24.5 C",()=>assert.ok((()=>Math.abs(f.saturationKPa(24.5)-3.075)<.001)()));
+test("zero condensation when saturation not crossed",()=>assert.ok((()=>records.condensation[0].result.ideal_condensed_kg===0)()));
+test("condensation increasing at matched T and volume",()=>assert.ok((()=>records.condensation[2].result.ideal_condensed_kg>records.condensation[1].result.ideal_condensed_kg)()));
+test("mass conservation all condensation rows",()=>assert.ok((()=>records.condensation.every(({result:r})=>Math.abs(r.water_vapor_kg-r.ideal_condensed_kg-r.remaining_vapor_kg)<1e-9))()));
+test("fog dimensional crosscheck",()=>assert.ok((()=>Math.abs(records.fog.result.collected_kg-.18)<1e-9)()));
+test("sorbent recovery multiplicative",()=>assert.ok((()=>Math.abs(records.sorbent.result.collected_kg-.72)<1e-9)()));
+test("sorbent supply limit",()=>assert.ok((()=>f.sorbentScreen({...records.sorbent.input,fresh_air_vapor_kg:.25}).captured_kg===.25)()));
+test("hybrid double counting rejected",()=>assert.ok((()=>f.sharedVaporCheck(10,[6,5]).status==="MASS_VIOLATION")()));
+test("valid shared mass",()=>assert.ok((()=>f.sharedVaporCheck(10,[6,4]).status==="MASS_CONSISTENT_ONLY")()));
+test("unverified water and electric energy remain null",()=>assert.ok((()=>records.condensation.every(({result:r})=>r.net_usable_L===null&&r.electric_kWh===null))()));
+test("invalid RH percent value rejected",()=>assert.ok((()=>{try{f.vaporState({...records.condensation[0].input,relative_humidity_fraction:65});return false}catch{return true}})()));
+test("unknown vapor inputs rejected",()=>assert.ok((()=>{try{f.vaporState({...records.condensation[0].input,volume_m3:null});return false}catch{return true}})()));
+test("negative cooling unsupported",()=>assert.ok((()=>{try{f.condenserScreen({...records.condensation[0].input,outlet_temperature_C:-1});return false}catch{return true}})()));
+test("fog fraction above unity rejected",()=>assert.ok((()=>{try{f.fogScreen({...records.fog.input,capture_fraction:1.1});return false}catch{return true}})()));
+test("zero flow no water",()=>assert.ok((()=>f.condenserScreen({...records.condensation[1].input,volume_m3:0}).ideal_condensed_kg===0)()));
+test('stored fixtures recompute within floating tolerance',()=>{
+ const compare=(actual,expected)=>{assert.deepEqual(Object.keys(actual),Object.keys(expected));for(const k of Object.keys(expected)){if(typeof expected[k]==='number')assert.ok(Math.abs(actual[k]-expected[k])<=1e-9*Math.max(1,Math.abs(expected[k])),k);else assert.equal(actual[k],expected[k]);}};
+ for(const row of records.condensation)compare(f.condenserScreen(row.input),row.result);
+ compare(f.fogScreen(records.fog.input),records.fog.result);
+ compare(f.sorbentScreen(records.sorbent.input),records.sorbent.result);
+});

@@ -31,3 +31,6 @@
 
 ## 2026-12-29 — AW-M01B mechanism evidence and unit check
 - Added four published source cases, correction metadata, solar/membrane energy-unit conversion and capture-vs-delivered-water distinction, without importing third-party data/figures. [Evidence packet](docs/AW_M01B_MACHINE_EVIDENCE_2026-12-29.md). All net usable water and LCOW values remain null; no field experiments or rank claimed. Next: full boundary and material/machine lifecycle evidence.
+
+## 2026-12-29 — AW-M02B machine mass-balance controls
+- [Mass-balance screen](docs/AW_M02B_MASS_BALANCE_2026-12-29.md) independently implements cited FAO psychrometric relations, checks 3 controlled RH cases, separate fog/sorbent, and shared vapor conservation. 16 in-memory assertions passed; 17 stored Node tests pending CI. No real usable water, energy or cost. Next: calibrated full-system measurements and cost scenarios.
