@@ -1,0 +1,448 @@
+{
+  "task_id": "AW-M04A",
+  "scope": "Abhidhamma research crosswalk and evidence-packet schema",
+  "evidence": "TEXTUAL_DOCTRINAL + ORIGINAL_INTERPRETIVE_RESEARCH_LENS + SYNTHETIC_SCHEMA_TESTS",
+  "input_main": "b23111f17917a3223aec711557b8d66d5519d06a",
+  "source_edition": {
+    "edition": "Mahāsaṅgīti Tipiṭaka ms Roman Pāli digital root; SuttaCentral bilara-data pinned",
+    "sha": "995417f177901d74fd036aca3903cb9f1deff02b",
+    "accessed": "2026-12-29",
+    "root_notice": "Ancient canonical Pāli; no copied edition/translation passages, own brief glosses. SuttaCentral Bilara license CC0 for supported translations only.",
+    "license_url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/LICENSE.md",
+    "pali_snapshot": "https://dhammatalks.net/suttacentral/sc2016/sc/pi/patthana1.1.html",
+    "editors": "M.L. Maniratana Bunnag Dhamma Society Fund 2005; VRI Chaṭṭha Saṅgāyana basis; Blake Walshe and Bhikkhu Sujato prepared 2016 SuttaCentral presentation"
+  },
+  "sources": {
+    "P6": {
+      "book": "Paṭṭhāna",
+      "segments": [
+        "patthana1.1:27.1"
+      ],
+      "source_url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.1_root-pli-ms.json",
+      "gloss": "co-arising condition in specified doctrinal examples"
+    },
+    "P7": {
+      "book": "Paṭṭhāna",
+      "segments": [
+        "patthana1.1:28.1"
+      ],
+      "source_url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.1_root-pli-ms.json",
+      "gloss": "mutual condition in specified doctrinal examples"
+    },
+    "P8": {
+      "book": "Paṭṭhāna",
+      "segments": [
+        "patthana1.1:29.1",
+        "patthana1.1:30.1"
+      ],
+      "source_url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.1_root-pli-ms.json",
+      "gloss": "support relation including mutual and directional examples"
+    },
+    "P9": {
+      "book": "Paṭṭhāna",
+      "segments": [
+        "patthana1.1:31.1",
+        "patthana1.1:34.1"
+      ],
+      "source_url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.1_root-pli-ms.json",
+      "gloss": "decisive support in doctrinal sequence; environment/food/person/lodging cited in text"
+    },
+    "D1": {
+      "book": "Dhammasaṅgaṇī",
+      "segments": [
+        "ds1.1:1.1",
+        "ds1.1:2.1",
+        "ds1.1:3.1"
+      ],
+      "source_url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/ds/ds1/ds1.1_root-pli-ms.json",
+      "translation_url": "https://dhammatalks.net/suttacentral/sc2016/sc/en/ds1.1.html",
+      "gloss": "ethical threefold classification; not scientific missingness or water quality"
+    }
+  },
+  "common_requirements": [
+    [
+      "gross_collected",
+      "L"
+    ],
+    [
+      "net_usable",
+      "L"
+    ],
+    [
+      "full_electric_energy",
+      "kWh"
+    ],
+    [
+      "full_thermal_energy",
+      "kWh"
+    ],
+    [
+      "point_of_use_quality_review",
+      "boolean"
+    ],
+    [
+      "full_lifecycle_cost_review",
+      "boolean"
+    ]
+  ],
+  "rows": [
+    {
+      "lane": "L1",
+      "source_ids": [
+        "P8",
+        "P9"
+      ],
+      "question": "How do suspended droplets, wind and mesh jointly support collected water without counting rainfall?",
+      "engineering_requirements": [
+        [
+          "fog_liquid_flux",
+          "g/m2/h"
+        ],
+        [
+          "rain_excluded",
+          "boolean"
+        ],
+        [
+          "mesh_capture_fraction",
+          "fraction"
+        ]
+      ],
+      "control": "dry or rain-only interval vs fog event; separate mixed rain; measure projected area",
+      "limit": "humidity alone is not droplet flux; doctrinal support does not predict yield"
+    },
+    {
+      "lane": "L2",
+      "source_ids": [
+        "P8",
+        "P9"
+      ],
+      "question": "Which separate conditions enable capture, release and recovered water from a cyclic sorbent?",
+      "engineering_requirements": [
+        [
+          "cyclic_working_capacity",
+          "kg/kg"
+        ],
+        [
+          "regeneration_energy",
+          "kWh/cycle"
+        ],
+        [
+          "released_fraction",
+          "fraction"
+        ],
+        [
+          "leachate_screen",
+          "boolean"
+        ]
+      ],
+      "control": "matched repeated cycles with release and degradation; sorbent-only capacity not net collection",
+      "limit": "text does not identify material chemistry or regeneration mechanism"
+    },
+    {
+      "lane": "L3",
+      "source_ids": [
+        "P6",
+        "P8"
+      ],
+      "question": "Must cooling and vapor availability be observed during the same interval for dew to occur?",
+      "engineering_requirements": [
+        [
+          "surface_temperature",
+          "degC"
+        ],
+        [
+          "dewpoint_temperature",
+          "degC"
+        ],
+        [
+          "matched_night_count",
+          "count"
+        ],
+        [
+          "drainage_loss",
+          "L"
+        ]
+      ],
+      "control": "surface above dew point and comparable below-dewpoint case; measure water",
+      "limit": "co-arising analogy has no physical or temporal equivalence"
+    },
+    {
+      "lane": "L4",
+      "source_ids": [
+        "P8",
+        "P9"
+      ],
+      "question": "Which independent energy, vapor delivery and cooling conditions actually limit usable condensate?",
+      "engineering_requirements": [
+        [
+          "inlet_air_volume",
+          "m3"
+        ],
+        [
+          "outlet_temperature",
+          "degC"
+        ],
+        [
+          "metered_full_system_energy",
+          "kWh"
+        ],
+        [
+          "external_water_added",
+          "L"
+        ]
+      ],
+      "control": "matched natural-air humidity; separate chamber humidifier water and whole-system meters",
+      "limit": "no claim that conditions alone calculate COP; empirical efficiency needed"
+    },
+    {
+      "lane": "L5",
+      "source_ids": [
+        "P7",
+        "P8"
+      ],
+      "question": "Does surface geometry improve droplet capture at unchanged inlet and energy, or does it merely correlate?",
+      "engineering_requirements": [
+        [
+          "paired_control_yield",
+          "L"
+        ],
+        [
+          "candidate_yield",
+          "L"
+        ],
+        [
+          "same_geometry_except_feature",
+          "boolean"
+        ],
+        [
+          "cycle_durability_count",
+          "count"
+        ]
+      ],
+      "control": "plain paired material control; distinguish direction, concurrent change and actual causal effect",
+      "limit": "mutual relation in doctrinal example not proof of coupled material effects"
+    },
+    {
+      "lane": "L6",
+      "source_ids": [
+        "P7",
+        "P8"
+      ],
+      "question": "Can hybrid components interact without counting internal recirculation or energy twice?",
+      "engineering_requirements": [
+        [
+          "fresh_input_water_vapor",
+          "kg"
+        ],
+        [
+          "total_claimed_new_capture",
+          "kg"
+        ],
+        [
+          "renewable_delivered_energy",
+          "kWh"
+        ],
+        [
+          "stored_energy_delta",
+          "kWh"
+        ]
+      ],
+      "control": "shared vapor mass and separate thermal/electric energy meters; run accounting counterexample",
+      "limit": "mutual dependence not energy creation"
+    },
+    {
+      "lane": "L7",
+      "source_ids": [
+        "P6",
+        "P7",
+        "P8"
+      ],
+      "question": "What necessary conditions, alternatives and explicit negative control could disconfirm a proposed mechanism?",
+      "engineering_requirements": [
+        [
+          "null_control_present",
+          "boolean"
+        ],
+        [
+          "mass_balance_error",
+          "kg"
+        ],
+        [
+          "replication_count",
+          "count"
+        ],
+        [
+          "independent_review_document",
+          "boolean"
+        ]
+      ],
+      "control": "predeclared falsifier, independent reproduction and directional condition evidence",
+      "limit": "no doctrine-derived physical-law claim"
+    },
+    {
+      "lane": "L8",
+      "source_ids": [
+        "P9",
+        "D1"
+      ],
+      "question": "How do treatment, maintenance, cost and farmer choice support actual safe affordable delivery without exploitative certainty claims?",
+      "engineering_requirements": [
+        [
+          "quality_acceptance_document",
+          "boolean"
+        ],
+        [
+          "first_flush_loss",
+          "L"
+        ],
+        [
+          "delivered_water",
+          "L"
+        ],
+        [
+          "maintenance_hours",
+          "h"
+        ]
+      ],
+      "control": "qualified point-of-use quality and farmer-selected intended use; compare net delivery, not gross",
+      "limit": "ethical categories guide researcher reflection, not ranking people or certifying water"
+    }
+  ],
+  "actual_status": [
+    {
+      "lane": "L1",
+      "status": "DATA_BLOCKED",
+      "actual_metrics": {
+        "gross_collected": null,
+        "net_usable": null,
+        "full_electric_energy": null,
+        "full_thermal_energy": null,
+        "point_of_use_quality_review": null,
+        "full_lifecycle_cost_review": null,
+        "fog_liquid_flux": null,
+        "rain_excluded": null,
+        "mesh_capture_fraction": null
+      },
+      "next_action": "dry or rain-only interval vs fog event; separate mixed rain; measure projected area"
+    },
+    {
+      "lane": "L2",
+      "status": "DATA_BLOCKED",
+      "actual_metrics": {
+        "gross_collected": null,
+        "net_usable": null,
+        "full_electric_energy": null,
+        "full_thermal_energy": null,
+        "point_of_use_quality_review": null,
+        "full_lifecycle_cost_review": null,
+        "cyclic_working_capacity": null,
+        "regeneration_energy": null,
+        "released_fraction": null,
+        "leachate_screen": null
+      },
+      "next_action": "matched repeated cycles with release and degradation; sorbent-only capacity not net collection"
+    },
+    {
+      "lane": "L3",
+      "status": "DATA_BLOCKED",
+      "actual_metrics": {
+        "gross_collected": null,
+        "net_usable": null,
+        "full_electric_energy": null,
+        "full_thermal_energy": null,
+        "point_of_use_quality_review": null,
+        "full_lifecycle_cost_review": null,
+        "surface_temperature": null,
+        "dewpoint_temperature": null,
+        "matched_night_count": null,
+        "drainage_loss": null
+      },
+      "next_action": "surface above dew point and comparable below-dewpoint case; measure water"
+    },
+    {
+      "lane": "L4",
+      "status": "DATA_BLOCKED",
+      "actual_metrics": {
+        "gross_collected": null,
+        "net_usable": null,
+        "full_electric_energy": null,
+        "full_thermal_energy": null,
+        "point_of_use_quality_review": null,
+        "full_lifecycle_cost_review": null,
+        "inlet_air_volume": null,
+        "outlet_temperature": null,
+        "metered_full_system_energy": null,
+        "external_water_added": null
+      },
+      "next_action": "matched natural-air humidity; separate chamber humidifier water and whole-system meters"
+    },
+    {
+      "lane": "L5",
+      "status": "DATA_BLOCKED",
+      "actual_metrics": {
+        "gross_collected": null,
+        "net_usable": null,
+        "full_electric_energy": null,
+        "full_thermal_energy": null,
+        "point_of_use_quality_review": null,
+        "full_lifecycle_cost_review": null,
+        "paired_control_yield": null,
+        "candidate_yield": null,
+        "same_geometry_except_feature": null,
+        "cycle_durability_count": null
+      },
+      "next_action": "plain paired material control; distinguish direction, concurrent change and actual causal effect"
+    },
+    {
+      "lane": "L6",
+      "status": "DATA_BLOCKED",
+      "actual_metrics": {
+        "gross_collected": null,
+        "net_usable": null,
+        "full_electric_energy": null,
+        "full_thermal_energy": null,
+        "point_of_use_quality_review": null,
+        "full_lifecycle_cost_review": null,
+        "fresh_input_water_vapor": null,
+        "total_claimed_new_capture": null,
+        "renewable_delivered_energy": null,
+        "stored_energy_delta": null
+      },
+      "next_action": "shared vapor mass and separate thermal/electric energy meters; run accounting counterexample"
+    },
+    {
+      "lane": "L7",
+      "status": "DATA_BLOCKED",
+      "actual_metrics": {
+        "gross_collected": null,
+        "net_usable": null,
+        "full_electric_energy": null,
+        "full_thermal_energy": null,
+        "point_of_use_quality_review": null,
+        "full_lifecycle_cost_review": null,
+        "null_control_present": null,
+        "mass_balance_error": null,
+        "replication_count": null,
+        "independent_review_document": null
+      },
+      "next_action": "predeclared falsifier, independent reproduction and directional condition evidence"
+    },
+    {
+      "lane": "L8",
+      "status": "DATA_BLOCKED",
+      "actual_metrics": {
+        "gross_collected": null,
+        "net_usable": null,
+        "full_electric_energy": null,
+        "full_thermal_energy": null,
+        "point_of_use_quality_review": null,
+        "full_lifecycle_cost_review": null,
+        "quality_acceptance_document": null,
+        "first_flush_loss": null,
+        "delivered_water": null,
+        "maintenance_hours": null
+      },
+      "next_action": "qualified point-of-use quality and farmer-selected intended use; compare net delivery, not gross"
+    }
+  ]
+}

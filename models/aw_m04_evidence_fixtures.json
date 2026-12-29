@@ -1,0 +1,834 @@
+{
+  "evidence": "SYNTHETIC_NOT_OBSERVED",
+  "synthetic": [
+    {
+      "packet_id": "SYNTH-L1",
+      "lane": "L1",
+      "evidence_mode": "SYNTHETIC_TEST",
+      "ambient_condition_id": "SYNTH",
+      "system_boundary_id": "SYNTH-DELIVERY",
+      "time_window_id": "SYNTH-INTERVAL",
+      "intended_use": "irrigation-nonfood",
+      "metrics": {
+        "gross_collected": {
+          "unit": "L",
+          "value": 7,
+          "source_class": "SYNTHETIC_TEST",
+          "source_locator": "INVENTED_FIXTURE:gross_collected"
+        },
+        "net_usable": {
+          "unit": "L",
+          "value": 4,
+          "source_class": "SYNTHETIC_TEST",
+          "source_locator": "INVENTED_FIXTURE:net_usable"
+        },
+        "full_electric_energy": {
+          "unit": "kWh",
+          "value": 1,
+          "source_class": "SYNTHETIC_TEST",
+          "source_locator": "INVENTED_FIXTURE:full_electric_energy"
+        },
+        "full_thermal_energy": {
+          "unit": "kWh",
+          "value": 1,
+          "source_class": "SYNTHETIC_TEST",
+          "source_locator": "INVENTED_FIXTURE:full_thermal_energy"
+        },
+        "point_of_use_quality_review": {
+          "unit": "boolean",
+          "value": true,
+          "source_class": "SYNTHETIC_TEST",
+          "source_locator": "INVENTED_FIXTURE:point_of_use_quality_review"
+        },
+        "full_lifecycle_cost_review": {
+          "unit": "boolean",
+          "value": true,
+          "source_class": "SYNTHETIC_TEST",
+          "source_locator": "INVENTED_FIXTURE:full_lifecycle_cost_review"
+        },
+        "fog_liquid_flux": {
+          "unit": "g/m2/h",
+          "value": 1,
+          "source_class": "SYNTHETIC_TEST",
+          "source_locator": "INVENTED_FIXTURE:fog_liquid_flux"
+        },
+        "rain_excluded": {
+          "unit": "boolean",
+          "value": true,
+          "source_class": "SYNTHETIC_TEST",
+          "source_locator": "INVENTED_FIXTURE:rain_excluded"
+        },
+        "mesh_capture_fraction": {
+          "unit": "fraction",
+          "value": 0.5,
+          "source_class": "SYNTHETIC_TEST",
+          "source_locator": "INVENTED_FIXTURE:mesh_capture_fraction"
+        }
+      }
+    },
+    {
+      "packet_id": "SYNTH-L2",
+      "lane": "L2",
+      "evidence_mode": "SYNTHETIC_TEST",
+      "ambient_condition_id": "SYNTH",
+      "system_boundary_id": "SYNTH-DELIVERY",
+      "time_window_id": "SYNTH-INTERVAL",
+      "intended_use": "irrigation-nonfood",
+      "metrics": {
+        "gross_collected": {
+          "unit": "L",
+          "value": 7,
+          "source_class": "SYNTHETIC_TEST",
+          "source_locator": "INVENTED_FIXTURE:gross_collected"
+        },
+        "net_usable": {
+          "unit": "L",
+          "value": 4,
+          "source_class": "SYNTHETIC_TEST",
+          "source_locator": "INVENTED_FIXTURE:net_usable"
+        },
+        "full_electric_energy": {
+          "unit": "kWh",
+          "value": 1,
+          "source_class": "SYNTHETIC_TEST",
+          "source_locator": "INVENTED_FIXTURE:full_electric_energy"
+        },
+        "full_thermal_energy": {
+          "unit": "kWh",
+          "value": 1,
+          "source_class": "SYNTHETIC_TEST",
+          "source_locator": "INVENTED_FIXTURE:full_thermal_energy"
+        },
+        "point_of_use_quality_review": {
+          "unit": "boolean",
+          "value": true,
+          "source_class": "SYNTHETIC_TEST",
+          "source_locator": "INVENTED_FIXTURE:point_of_use_quality_review"
+        },
+        "full_lifecycle_cost_review": {
+          "unit": "boolean",
+          "value": true,
+          "source_class": "SYNTHETIC_TEST",
+          "source_locator": "INVENTED_FIXTURE:full_lifecycle_cost_review"
+        },
+        "cyclic_working_capacity": {
+          "unit": "kg/kg",
+          "value": 1,
+          "source_class": "SYNTHETIC_TEST",
+          "source_locator": "INVENTED_FIXTURE:cyclic_working_capacity"
+        },
+        "regeneration_energy": {
+          "unit": "kWh/cycle",
+          "value": 1,
+          "source_class": "SYNTHETIC_TEST",
+          "source_locator": "INVENTED_FIXTURE:regeneration_energy"
+        },
+        "released_fraction": {
+          "unit": "fraction",
+          "value": 0.5,
+          "source_class": "SYNTHETIC_TEST",
+          "source_locator": "INVENTED_FIXTURE:released_fraction"
+        },
+        "leachate_screen": {
+          "unit": "boolean",
+          "value": true,
+          "source_class": "SYNTHETIC_TEST",
+          "source_locator": "INVENTED_FIXTURE:leachate_screen"
+        }
+      }
+    },
+    {
+      "packet_id": "SYNTH-L3",
+      "lane": "L3",
+      "evidence_mode": "SYNTHETIC_TEST",
+      "ambient_condition_id": "SYNTH",
+      "system_boundary_id": "SYNTH-DELIVERY",
+      "time_window_id": "SYNTH-INTERVAL",
+      "intended_use": "irrigation-nonfood",
+      "metrics": {
+        "gross_collected": {
+          "unit": "L",
+          "value": 7,
+          "source_class": "SYNTHETIC_TEST",
+          "source_locator": "INVENTED_FIXTURE:gross_collected"
+        },
+        "net_usable": {
+          "unit": "L",
+          "value": 4,
+          "source_class": "SYNTHETIC_TEST",
+          "source_locator": "INVENTED_FIXTURE:net_usable"
+        },
+        "full_electric_energy": {
+          "unit": "kWh",
+          "value": 1,
+          "source_class": "SYNTHETIC_TEST",
+          "source_locator": "INVENTED_FIXTURE:full_electric_energy"
+        },
+        "full_thermal_energy": {
+          "unit": "kWh",
+          "value": 1,
+          "source_class": "SYNTHETIC_TEST",
+          "source_locator": "INVENTED_FIXTURE:full_thermal_energy"
+        },
+        "point_of_use_quality_review": {
+          "unit": "boolean",
+          "value": true,
+          "source_class": "SYNTHETIC_TEST",
+          "source_locator": "INVENTED_FIXTURE:point_of_use_quality_review"
+        },
+        "full_lifecycle_cost_review": {
+          "unit": "boolean",
+          "value": true,
+          "source_class": "SYNTHETIC_TEST",
+          "source_locator": "INVENTED_FIXTURE:full_lifecycle_cost_review"
+        },
+        "surface_temperature": {
+          "unit": "degC",
+          "value": 20,
+          "source_class": "SYNTHETIC_TEST",
+          "source_locator": "INVENTED_FIXTURE:surface_temperature"
+        },
+        "dewpoint_temperature": {
+          "unit": "degC",
+          "value": 20,
+          "source_class": "SYNTHETIC_TEST",
+          "source_locator": "INVENTED_FIXTURE:dewpoint_temperature"
+        },
+        "matched_night_count": {
+          "unit": "count",
+          "value": 2,
+          "source_class": "SYNTHETIC_TEST",
+          "source_locator": "INVENTED_FIXTURE:matched_night_count"
+        },
+        "drainage_loss": {
+          "unit": "L",
+          "value": 1,
+          "source_class": "SYNTHETIC_TEST",
+          "source_locator": "INVENTED_FIXTURE:drainage_loss"
+        }
+      }
+    },
+    {
+      "packet_id": "SYNTH-L4",
+      "lane": "L4",
+      "evidence_mode": "SYNTHETIC_TEST",
+      "ambient_condition_id": "SYNTH",
+      "system_boundary_id": "SYNTH-DELIVERY",
+      "time_window_id": "SYNTH-INTERVAL",
+      "intended_use": "irrigation-nonfood",
+      "metrics": {
+        "gross_collected": {
+          "unit": "L",
+          "value": 7,
+          "source_class": "SYNTHETIC_TEST",
+          "source_locator": "INVENTED_FIXTURE:gross_collected"
+        },
+        "net_usable": {
+          "unit": "L",
+          "value": 4,
+          "source_class": "SYNTHETIC_TEST",
+          "source_locator": "INVENTED_FIXTURE:net_usable"
+        },
+        "full_electric_energy": {
+          "unit": "kWh",
+          "value": 1,
+          "source_class": "SYNTHETIC_TEST",
+          "source_locator": "INVENTED_FIXTURE:full_electric_energy"
+        },
+        "full_thermal_energy": {
+          "unit": "kWh",
+          "value": 1,
+          "source_class": "SYNTHETIC_TEST",
+          "source_locator": "INVENTED_FIXTURE:full_thermal_energy"
+        },
+        "point_of_use_quality_review": {
+          "unit": "boolean",
+          "value": true,
+          "source_class": "SYNTHETIC_TEST",
+          "source_locator": "INVENTED_FIXTURE:point_of_use_quality_review"
+        },
+        "full_lifecycle_cost_review": {
+          "unit": "boolean",
+          "value": true,
+          "source_class": "SYNTHETIC_TEST",
+          "source_locator": "INVENTED_FIXTURE:full_lifecycle_cost_review"
+        },
+        "inlet_air_volume": {
+          "unit": "m3",
+          "value": 1,
+          "source_class": "SYNTHETIC_TEST",
+          "source_locator": "INVENTED_FIXTURE:inlet_air_volume"
+        },
+        "outlet_temperature": {
+          "unit": "degC",
+          "value": 20,
+          "source_class": "SYNTHETIC_TEST",
+          "source_locator": "INVENTED_FIXTURE:outlet_temperature"
+        },
+        "metered_full_system_energy": {
+          "unit": "kWh",
+          "value": 1,
+          "source_class": "SYNTHETIC_TEST",
+          "source_locator": "INVENTED_FIXTURE:metered_full_system_energy"
+        },
+        "external_water_added": {
+          "unit": "L",
+          "value": 1,
+          "source_class": "SYNTHETIC_TEST",
+          "source_locator": "INVENTED_FIXTURE:external_water_added"
+        }
+      }
+    },
+    {
+      "packet_id": "SYNTH-L5",
+      "lane": "L5",
+      "evidence_mode": "SYNTHETIC_TEST",
+      "ambient_condition_id": "SYNTH",
+      "system_boundary_id": "SYNTH-DELIVERY",
+      "time_window_id": "SYNTH-INTERVAL",
+      "intended_use": "irrigation-nonfood",
+      "metrics": {
+        "gross_collected": {
+          "unit": "L",
+          "value": 7,
+          "source_class": "SYNTHETIC_TEST",
+          "source_locator": "INVENTED_FIXTURE:gross_collected"
+        },
+        "net_usable": {
+          "unit": "L",
+          "value": 4,
+          "source_class": "SYNTHETIC_TEST",
+          "source_locator": "INVENTED_FIXTURE:net_usable"
+        },
+        "full_electric_energy": {
+          "unit": "kWh",
+          "value": 1,
+          "source_class": "SYNTHETIC_TEST",
+          "source_locator": "INVENTED_FIXTURE:full_electric_energy"
+        },
+        "full_thermal_energy": {
+          "unit": "kWh",
+          "value": 1,
+          "source_class": "SYNTHETIC_TEST",
+          "source_locator": "INVENTED_FIXTURE:full_thermal_energy"
+        },
+        "point_of_use_quality_review": {
+          "unit": "boolean",
+          "value": true,
+          "source_class": "SYNTHETIC_TEST",
+          "source_locator": "INVENTED_FIXTURE:point_of_use_quality_review"
+        },
+        "full_lifecycle_cost_review": {
+          "unit": "boolean",
+          "value": true,
+          "source_class": "SYNTHETIC_TEST",
+          "source_locator": "INVENTED_FIXTURE:full_lifecycle_cost_review"
+        },
+        "paired_control_yield": {
+          "unit": "L",
+          "value": 1,
+          "source_class": "SYNTHETIC_TEST",
+          "source_locator": "INVENTED_FIXTURE:paired_control_yield"
+        },
+        "candidate_yield": {
+          "unit": "L",
+          "value": 1,
+          "source_class": "SYNTHETIC_TEST",
+          "source_locator": "INVENTED_FIXTURE:candidate_yield"
+        },
+        "same_geometry_except_feature": {
+          "unit": "boolean",
+          "value": true,
+          "source_class": "SYNTHETIC_TEST",
+          "source_locator": "INVENTED_FIXTURE:same_geometry_except_feature"
+        },
+        "cycle_durability_count": {
+          "unit": "count",
+          "value": 2,
+          "source_class": "SYNTHETIC_TEST",
+          "source_locator": "INVENTED_FIXTURE:cycle_durability_count"
+        }
+      }
+    },
+    {
+      "packet_id": "SYNTH-L6",
+      "lane": "L6",
+      "evidence_mode": "SYNTHETIC_TEST",
+      "ambient_condition_id": "SYNTH",
+      "system_boundary_id": "SYNTH-DELIVERY",
+      "time_window_id": "SYNTH-INTERVAL",
+      "intended_use": "irrigation-nonfood",
+      "metrics": {
+        "gross_collected": {
+          "unit": "L",
+          "value": 7,
+          "source_class": "SYNTHETIC_TEST",
+          "source_locator": "INVENTED_FIXTURE:gross_collected"
+        },
+        "net_usable": {
+          "unit": "L",
+          "value": 4,
+          "source_class": "SYNTHETIC_TEST",
+          "source_locator": "INVENTED_FIXTURE:net_usable"
+        },
+        "full_electric_energy": {
+          "unit": "kWh",
+          "value": 1,
+          "source_class": "SYNTHETIC_TEST",
+          "source_locator": "INVENTED_FIXTURE:full_electric_energy"
+        },
+        "full_thermal_energy": {
+          "unit": "kWh",
+          "value": 1,
+          "source_class": "SYNTHETIC_TEST",
+          "source_locator": "INVENTED_FIXTURE:full_thermal_energy"
+        },
+        "point_of_use_quality_review": {
+          "unit": "boolean",
+          "value": true,
+          "source_class": "SYNTHETIC_TEST",
+          "source_locator": "INVENTED_FIXTURE:point_of_use_quality_review"
+        },
+        "full_lifecycle_cost_review": {
+          "unit": "boolean",
+          "value": true,
+          "source_class": "SYNTHETIC_TEST",
+          "source_locator": "INVENTED_FIXTURE:full_lifecycle_cost_review"
+        },
+        "fresh_input_water_vapor": {
+          "unit": "kg",
+          "value": 5,
+          "source_class": "SYNTHETIC_TEST",
+          "source_locator": "INVENTED_FIXTURE:fresh_input_water_vapor"
+        },
+        "total_claimed_new_capture": {
+          "unit": "kg",
+          "value": 3,
+          "source_class": "SYNTHETIC_TEST",
+          "source_locator": "INVENTED_FIXTURE:total_claimed_new_capture"
+        },
+        "renewable_delivered_energy": {
+          "unit": "kWh",
+          "value": 1,
+          "source_class": "SYNTHETIC_TEST",
+          "source_locator": "INVENTED_FIXTURE:renewable_delivered_energy"
+        },
+        "stored_energy_delta": {
+          "unit": "kWh",
+          "value": 1,
+          "source_class": "SYNTHETIC_TEST",
+          "source_locator": "INVENTED_FIXTURE:stored_energy_delta"
+        }
+      }
+    },
+    {
+      "packet_id": "SYNTH-L7",
+      "lane": "L7",
+      "evidence_mode": "SYNTHETIC_TEST",
+      "ambient_condition_id": "SYNTH",
+      "system_boundary_id": "SYNTH-DELIVERY",
+      "time_window_id": "SYNTH-INTERVAL",
+      "intended_use": "irrigation-nonfood",
+      "metrics": {
+        "gross_collected": {
+          "unit": "L",
+          "value": 7,
+          "source_class": "SYNTHETIC_TEST",
+          "source_locator": "INVENTED_FIXTURE:gross_collected"
+        },
+        "net_usable": {
+          "unit": "L",
+          "value": 4,
+          "source_class": "SYNTHETIC_TEST",
+          "source_locator": "INVENTED_FIXTURE:net_usable"
+        },
+        "full_electric_energy": {
+          "unit": "kWh",
+          "value": 1,
+          "source_class": "SYNTHETIC_TEST",
+          "source_locator": "INVENTED_FIXTURE:full_electric_energy"
+        },
+        "full_thermal_energy": {
+          "unit": "kWh",
+          "value": 1,
+          "source_class": "SYNTHETIC_TEST",
+          "source_locator": "INVENTED_FIXTURE:full_thermal_energy"
+        },
+        "point_of_use_quality_review": {
+          "unit": "boolean",
+          "value": true,
+          "source_class": "SYNTHETIC_TEST",
+          "source_locator": "INVENTED_FIXTURE:point_of_use_quality_review"
+        },
+        "full_lifecycle_cost_review": {
+          "unit": "boolean",
+          "value": true,
+          "source_class": "SYNTHETIC_TEST",
+          "source_locator": "INVENTED_FIXTURE:full_lifecycle_cost_review"
+        },
+        "null_control_present": {
+          "unit": "boolean",
+          "value": true,
+          "source_class": "SYNTHETIC_TEST",
+          "source_locator": "INVENTED_FIXTURE:null_control_present"
+        },
+        "mass_balance_error": {
+          "unit": "kg",
+          "value": 1,
+          "source_class": "SYNTHETIC_TEST",
+          "source_locator": "INVENTED_FIXTURE:mass_balance_error"
+        },
+        "replication_count": {
+          "unit": "count",
+          "value": 2,
+          "source_class": "SYNTHETIC_TEST",
+          "source_locator": "INVENTED_FIXTURE:replication_count"
+        },
+        "independent_review_document": {
+          "unit": "boolean",
+          "value": true,
+          "source_class": "SYNTHETIC_TEST",
+          "source_locator": "INVENTED_FIXTURE:independent_review_document"
+        }
+      }
+    },
+    {
+      "packet_id": "SYNTH-L8",
+      "lane": "L8",
+      "evidence_mode": "SYNTHETIC_TEST",
+      "ambient_condition_id": "SYNTH",
+      "system_boundary_id": "SYNTH-DELIVERY",
+      "time_window_id": "SYNTH-INTERVAL",
+      "intended_use": "irrigation-nonfood",
+      "metrics": {
+        "gross_collected": {
+          "unit": "L",
+          "value": 7,
+          "source_class": "SYNTHETIC_TEST",
+          "source_locator": "INVENTED_FIXTURE:gross_collected"
+        },
+        "net_usable": {
+          "unit": "L",
+          "value": 4,
+          "source_class": "SYNTHETIC_TEST",
+          "source_locator": "INVENTED_FIXTURE:net_usable"
+        },
+        "full_electric_energy": {
+          "unit": "kWh",
+          "value": 1,
+          "source_class": "SYNTHETIC_TEST",
+          "source_locator": "INVENTED_FIXTURE:full_electric_energy"
+        },
+        "full_thermal_energy": {
+          "unit": "kWh",
+          "value": 1,
+          "source_class": "SYNTHETIC_TEST",
+          "source_locator": "INVENTED_FIXTURE:full_thermal_energy"
+        },
+        "point_of_use_quality_review": {
+          "unit": "boolean",
+          "value": true,
+          "source_class": "SYNTHETIC_TEST",
+          "source_locator": "INVENTED_FIXTURE:point_of_use_quality_review"
+        },
+        "full_lifecycle_cost_review": {
+          "unit": "boolean",
+          "value": true,
+          "source_class": "SYNTHETIC_TEST",
+          "source_locator": "INVENTED_FIXTURE:full_lifecycle_cost_review"
+        },
+        "quality_acceptance_document": {
+          "unit": "boolean",
+          "value": true,
+          "source_class": "SYNTHETIC_TEST",
+          "source_locator": "INVENTED_FIXTURE:quality_acceptance_document"
+        },
+        "first_flush_loss": {
+          "unit": "L",
+          "value": 1,
+          "source_class": "SYNTHETIC_TEST",
+          "source_locator": "INVENTED_FIXTURE:first_flush_loss"
+        },
+        "delivered_water": {
+          "unit": "L",
+          "value": 1,
+          "source_class": "SYNTHETIC_TEST",
+          "source_locator": "INVENTED_FIXTURE:delivered_water"
+        },
+        "maintenance_hours": {
+          "unit": "h",
+          "value": 1,
+          "source_class": "SYNTHETIC_TEST",
+          "source_locator": "INVENTED_FIXTURE:maintenance_hours"
+        }
+      }
+    }
+  ],
+  "actual_blocked": [
+    {
+      "packet_id": "ACTUAL-L1",
+      "lane": "L1",
+      "evidence_mode": "DECLARED_OBSERVED_RECORD",
+      "ambient_condition_id": null,
+      "system_boundary_id": null,
+      "time_window_id": null,
+      "intended_use": "irrigation-nonfood",
+      "metrics": {
+        "gross_collected": null,
+        "net_usable": null,
+        "full_electric_energy": null,
+        "full_thermal_energy": null,
+        "point_of_use_quality_review": null,
+        "full_lifecycle_cost_review": null,
+        "fog_liquid_flux": null,
+        "rain_excluded": null,
+        "mesh_capture_fraction": null
+      }
+    },
+    {
+      "packet_id": "ACTUAL-L2",
+      "lane": "L2",
+      "evidence_mode": "DECLARED_OBSERVED_RECORD",
+      "ambient_condition_id": null,
+      "system_boundary_id": null,
+      "time_window_id": null,
+      "intended_use": "irrigation-nonfood",
+      "metrics": {
+        "gross_collected": null,
+        "net_usable": null,
+        "full_electric_energy": null,
+        "full_thermal_energy": null,
+        "point_of_use_quality_review": null,
+        "full_lifecycle_cost_review": null,
+        "cyclic_working_capacity": null,
+        "regeneration_energy": null,
+        "released_fraction": null,
+        "leachate_screen": null
+      }
+    },
+    {
+      "packet_id": "ACTUAL-L3",
+      "lane": "L3",
+      "evidence_mode": "DECLARED_OBSERVED_RECORD",
+      "ambient_condition_id": null,
+      "system_boundary_id": null,
+      "time_window_id": null,
+      "intended_use": "irrigation-nonfood",
+      "metrics": {
+        "gross_collected": null,
+        "net_usable": null,
+        "full_electric_energy": null,
+        "full_thermal_energy": null,
+        "point_of_use_quality_review": null,
+        "full_lifecycle_cost_review": null,
+        "surface_temperature": null,
+        "dewpoint_temperature": null,
+        "matched_night_count": null,
+        "drainage_loss": null
+      }
+    },
+    {
+      "packet_id": "ACTUAL-L4",
+      "lane": "L4",
+      "evidence_mode": "DECLARED_OBSERVED_RECORD",
+      "ambient_condition_id": null,
+      "system_boundary_id": null,
+      "time_window_id": null,
+      "intended_use": "irrigation-nonfood",
+      "metrics": {
+        "gross_collected": null,
+        "net_usable": null,
+        "full_electric_energy": null,
+        "full_thermal_energy": null,
+        "point_of_use_quality_review": null,
+        "full_lifecycle_cost_review": null,
+        "inlet_air_volume": null,
+        "outlet_temperature": null,
+        "metered_full_system_energy": null,
+        "external_water_added": null
+      }
+    },
+    {
+      "packet_id": "ACTUAL-L5",
+      "lane": "L5",
+      "evidence_mode": "DECLARED_OBSERVED_RECORD",
+      "ambient_condition_id": null,
+      "system_boundary_id": null,
+      "time_window_id": null,
+      "intended_use": "irrigation-nonfood",
+      "metrics": {
+        "gross_collected": null,
+        "net_usable": null,
+        "full_electric_energy": null,
+        "full_thermal_energy": null,
+        "point_of_use_quality_review": null,
+        "full_lifecycle_cost_review": null,
+        "paired_control_yield": null,
+        "candidate_yield": null,
+        "same_geometry_except_feature": null,
+        "cycle_durability_count": null
+      }
+    },
+    {
+      "packet_id": "ACTUAL-L6",
+      "lane": "L6",
+      "evidence_mode": "DECLARED_OBSERVED_RECORD",
+      "ambient_condition_id": null,
+      "system_boundary_id": null,
+      "time_window_id": null,
+      "intended_use": "irrigation-nonfood",
+      "metrics": {
+        "gross_collected": null,
+        "net_usable": null,
+        "full_electric_energy": null,
+        "full_thermal_energy": null,
+        "point_of_use_quality_review": null,
+        "full_lifecycle_cost_review": null,
+        "fresh_input_water_vapor": null,
+        "total_claimed_new_capture": null,
+        "renewable_delivered_energy": null,
+        "stored_energy_delta": null
+      }
+    },
+    {
+      "packet_id": "ACTUAL-L7",
+      "lane": "L7",
+      "evidence_mode": "DECLARED_OBSERVED_RECORD",
+      "ambient_condition_id": null,
+      "system_boundary_id": null,
+      "time_window_id": null,
+      "intended_use": "irrigation-nonfood",
+      "metrics": {
+        "gross_collected": null,
+        "net_usable": null,
+        "full_electric_energy": null,
+        "full_thermal_energy": null,
+        "point_of_use_quality_review": null,
+        "full_lifecycle_cost_review": null,
+        "null_control_present": null,
+        "mass_balance_error": null,
+        "replication_count": null,
+        "independent_review_document": null
+      }
+    },
+    {
+      "packet_id": "ACTUAL-L8",
+      "lane": "L8",
+      "evidence_mode": "DECLARED_OBSERVED_RECORD",
+      "ambient_condition_id": null,
+      "system_boundary_id": null,
+      "time_window_id": null,
+      "intended_use": "irrigation-nonfood",
+      "metrics": {
+        "gross_collected": null,
+        "net_usable": null,
+        "full_electric_energy": null,
+        "full_thermal_energy": null,
+        "point_of_use_quality_review": null,
+        "full_lifecycle_cost_review": null,
+        "quality_acceptance_document": null,
+        "first_flush_loss": null,
+        "delivered_water": null,
+        "maintenance_hours": null
+      }
+    }
+  ],
+  "checks": [
+    {
+      "name": "SYNTH-L1",
+      "passed": true
+    },
+    {
+      "name": "SYNTH-L2",
+      "passed": true
+    },
+    {
+      "name": "SYNTH-L3",
+      "passed": true
+    },
+    {
+      "name": "SYNTH-L4",
+      "passed": true
+    },
+    {
+      "name": "SYNTH-L5",
+      "passed": true
+    },
+    {
+      "name": "SYNTH-L6",
+      "passed": true
+    },
+    {
+      "name": "SYNTH-L7",
+      "passed": true
+    },
+    {
+      "name": "SYNTH-L8",
+      "passed": true
+    },
+    {
+      "name": "ACTUAL-L1",
+      "passed": true
+    },
+    {
+      "name": "ACTUAL-L2",
+      "passed": true
+    },
+    {
+      "name": "ACTUAL-L3",
+      "passed": true
+    },
+    {
+      "name": "ACTUAL-L4",
+      "passed": true
+    },
+    {
+      "name": "ACTUAL-L5",
+      "passed": true
+    },
+    {
+      "name": "ACTUAL-L6",
+      "passed": true
+    },
+    {
+      "name": "ACTUAL-L7",
+      "passed": true
+    },
+    {
+      "name": "ACTUAL-L8",
+      "passed": true
+    },
+    {
+      "name": "net exceeds gross",
+      "passed": true
+    },
+    {
+      "name": "shared vapor double counting",
+      "passed": true
+    },
+    {
+      "name": "doctrine cannot count as measurement",
+      "passed": true
+    },
+    {
+      "name": "quality control false",
+      "passed": true
+    },
+    {
+      "name": "unequal comparison",
+      "passed": true
+    },
+    {
+      "name": "matched comparison no rank",
+      "passed": true
+    },
+    {
+      "name": "unit check",
+      "passed": true
+    },
+    {
+      "name": "zero yield",
+      "passed": true
+    }
+  ]
+}

@@ -3,9 +3,9 @@ on:
   workflow_dispatch:
   push:
     branches: [main, master]
-    paths: ['scripts/aw_m02*','models/aw_m02*','.github/workflows/aw-machine-model.yml']
+    paths: ['scripts/aw_m02*','models/aw_m02*','scripts/aw_m04*','models/aw_m04*','.github/workflows/aw-machine-model.yml']
   pull_request:
-    paths: ['scripts/aw_m02*','models/aw_m02*','.github/workflows/aw-machine-model.yml']
+    paths: ['scripts/aw_m02*','models/aw_m02*','scripts/aw_m04*','models/aw_m04*','.github/workflows/aw-machine-model.yml']
 permissions:
   contents: read
 jobs:
@@ -15,4 +15,4 @@ jobs:
       # GitHub Actions checkout: https://github.com/actions/checkout/tree/11bd71901bbe5b1630ceea73d27597364c9af683
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
       - run: node --version
-      - run: node --test scripts/aw_m02_lcow.test.mjs scripts/aw_m02_mass.test.mjs scripts/aw_m02_capex.test.mjs
+      - run: node --test scripts/aw_m02_lcow.test.mjs scripts/aw_m02_mass.test.mjs scripts/aw_m02_capex.test.mjs scripts/aw_m04_evidence.test.mjs

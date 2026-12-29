@@ -95,3 +95,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M01C: [field and paired-device evidence](docs/AW_M01C_MACHINE_EVIDENCE_2026-12-29.md) with four new sources and bounded arithmetic; all real LCOW values remain unknown. AW-M01 remains IN_PROGRESS.
 
 - AW-M03A: [inverse cost screen](docs/AW_M03A_CAPEX_CEILING_2026-12-29.md) IN_PROGRESS; 24 synthetic cases, actual cost/threshold and actual usable yield remain blocked.
+
+- AW-M04A IN_PROGRESS: [Abhidhamma integration and evidence gates](docs/AW_M04A_ABHIDHAMMA_EVIDENCE_GATE_2026-12-29.md), all 8 lanes, 79 unknown actual slots, 24 synthetic checks; actual lab/safety/cost evidence remains open.

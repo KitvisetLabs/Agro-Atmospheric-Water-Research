@@ -105,3 +105,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M01C: deployment/paired-device evidence](docs/AW_M01C_MACHINE_EVIDENCE_2026-12-29.md) — four more sourced cases; gross device yield, mixed precipitation, external humidifier water and usable-water limits.
 
 - [AW-M03A: inverse lifecycle-capital threshold model](docs/AW_M03A_CAPEX_CEILING_2026-12-29.md) — synthetic affordability cases; no actual purchase prices or performance ranking.
+
+- [AW-M04A: Abhidhamma research integration and eight-lane evidence gate](docs/AW_M04A_ABHIDHAMMA_EVIDENCE_GATE_2026-12-29.md) — owner 15:09 scope addition; canonical text distinct from machine measurement and technical tests.

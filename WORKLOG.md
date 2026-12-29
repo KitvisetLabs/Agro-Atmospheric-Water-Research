@@ -40,3 +40,6 @@
 
 ## 2026-12-29 — AW-M03A inverse cost threshold
 - [Capital ceiling screen](docs/AW_M03A_CAPEX_CEILING_2026-12-29.md) evaluates 3 illustrative targets × 8 lanes, checks 18 feasible inversions (6 blocked), and 25 stored tests added to CI. No actual prices or measured performance; next real matched data and farmer thresholds.
+
+## 2026-12-29 — AW-M04A Abhidhamma integration and evidence-readiness contract
+- Owner requests all projects incorporate Abhidhamma. [Crosswalk and testable data gate](docs/AW_M04A_ABHIDHAMMA_EVIDENCE_GATE_2026-12-29.md): nine verified primary segment locations, eight lane-specific controls, 79 actual null slots, 24 synthetic checks. Doctrinal evidence cannot fulfill engineering measurement fields. Continue tests and independent field/quality review; no build authorization.

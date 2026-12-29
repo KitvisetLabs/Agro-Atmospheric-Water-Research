@@ -1,0 +1,17 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {evidenceGate,matchedReview} from './aw_m04_evidence.mjs';
+const reg=JSON.parse(readFileSync(new URL('../models/aw_m04_abhidhamma_crosswalk.json',import.meta.url),'utf8'));
+const f=JSON.parse(readFileSync(new URL('../models/aw_m04_evidence_fixtures.json',import.meta.url),'utf8'));
+const copy=x=>JSON.parse(JSON.stringify(x));
+for(const x of f.synthetic)test(x.packet_id,()=>assert.equal(evidenceGate(reg,x).status,'SYNTHETIC_SCHEMA_TEST_ONLY'));
+for(const x of f.actual_blocked)test(x.packet_id,()=>assert.equal(evidenceGate(reg,x).status,'BLOCKED_EVIDENCE'));
+test('net exceeds gross',()=>{let x=copy(f.synthetic[0]);x.metrics.net_usable.value=9;assert.ok(evidenceGate(reg,x).issues.includes('net exceeds gross'))});
+test('shared vapor double counting',()=>{let x=copy(f.synthetic[5]);x.metrics.total_claimed_new_capture.value=7;assert.ok(evidenceGate(reg,x).issues.includes('shared fresh vapor exceeded'))});
+test('doctrine cannot count as measurement',()=>{let x=copy(f.synthetic[0]);x.evidence_mode='DECLARED_OBSERVED_RECORD';x.metrics.fog_liquid_flux.source_class='TEXTUAL_DOCTRINAL';x.metrics.fog_liquid_flux.source_locator=reg.sources.P8.source_url;const r=evidenceGate(reg,x);assert.ok(r.issues.includes('source class fog_liquid_flux'));assert.ok(r.issues.includes('doctrinal locator fog_liquid_flux'))});
+test('quality control false',()=>{let x=copy(f.synthetic[1]);x.metrics.leachate_screen.value=false;assert.equal(evidenceGate(reg,x).status,'BLOCKED_EVIDENCE')});
+test('unequal comparison',()=>{let x=copy(f.synthetic[2]);x.ambient_condition_id='OTHER';assert.equal(matchedReview(reg,f.synthetic[0],x).status,'BLOCKED_COMPARISON')});
+test('matched comparison no rank',()=>assert.equal(matchedReview(reg,f.synthetic[0],f.synthetic[1]).status,'MATCHED_PACKET_SCHEMA_ONLY'));
+test('unit check',()=>{let x=copy(f.synthetic[4]);x.metrics.candidate_yield.unit='kg';assert.ok(evidenceGate(reg,x).issues.includes('unit candidate_yield'))});
+test('zero yield',()=>{let x=copy(f.synthetic[3]);x.metrics.net_usable.value=0;assert.ok(evidenceGate(reg,x).issues.includes('zero usable water, no LCOW'))});
