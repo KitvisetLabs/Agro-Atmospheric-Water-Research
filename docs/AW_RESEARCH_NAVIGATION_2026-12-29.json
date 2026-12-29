@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "6d448bd1ba879184b8f0074ebb9a1e7e8c62cd2e",
-  "coverage": "274 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "82c02b1e6e7bad9763b132d801b96e031a5fefd7",
+  "coverage": "279 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -3302,6 +3302,66 @@
       ],
       "scripts": [
         "scripts/aw_g03al_fakfak_weather_mix_cost.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03BP",
+      "document": "docs/AW_M03BP_DRUM_GEL_DEVICE_MASS_SCOPE.md",
+      "program": "AW-M03",
+      "records": [
+        "docs/aw_m03bp_drum_gel_device_mass_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03bp_drum_gel_device_mass_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01BJ",
+      "document": "docs/AW_M01BJ_ATOK_MESH_DOWNTIME.md",
+      "program": "AW-M01",
+      "records": [
+        "docs/aw_m01bj_atok_mesh_downtime.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01bj_atok_mesh_downtime.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02BK",
+      "document": "docs/AW_M02BK_KIRKUK_COLLECTION_SCOPE.md",
+      "program": "AW-M02",
+      "records": [
+        "docs/aw_m02bk_kirkuk_collection_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02bk_kirkuk_collection_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04AW",
+      "document": "docs/AW_M04AW_MICROBEAD_ACTUAL_ION_SCOPE.md",
+      "program": "AW-M04",
+      "records": [
+        "docs/aw_m04aw_microbead_actual_ion_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04aw_microbead_actual_ion_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03AM",
+      "document": "docs/AW_G03AM_KIRKUK_ANNUAL_COST_SCOPE.md",
+      "program": "AW-G03",
+      "records": [
+        "docs/aw_g03am_kirkuk_annual_cost_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03am_kirkuk_annual_cost_scope.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -7855,6 +7915,99 @@
         "actual_accepted_l"
       ],
       "declared_status": null
+    },
+    {
+      "path": "docs/aw_m03bp_drum_gel_device_mass_scope.json",
+      "blob": "e7280821ef0bdb1e2112f56c2dbf0e33fa07d20c",
+      "top_level_fields": [
+        "source",
+        "water_capture_kg_kg_h",
+        "release_kg_kg_h",
+        "daily_switches",
+        "outdoor_water_kg_kg_gel",
+        "outdoor_water_kg_kg_device",
+        "conditional_gel_mass_fraction",
+        "conditional_device_per_gel",
+        "actual_gel_mass",
+        "actual_device_mass",
+        "actual_accepted_water"
+      ],
+      "declared_status": null
+    },
+    {
+      "path": "docs/aw_m01bj_atok_mesh_downtime.json",
+      "blob": "68294b5e392879162436d126b95644860f8b2a02",
+      "top_level_fields": [
+        "source",
+        "visible_days",
+        "area_m2_each",
+        "reported_mean_l_m2_day",
+        "reported_terminal_l",
+        "derived_sum_visible_increment_l",
+        "conditional_terminal_over_visible_days",
+        "actual_full_period_fog_only",
+        "actual_accepted_l",
+        "actual_operating_days"
+      ],
+      "declared_status": null
+    },
+    {
+      "path": "docs/aw_m02bk_kirkuk_collection_scope.json",
+      "blob": "e466e4c35942c1d978858845d182fb14f1d8a739",
+      "top_level_fields": [
+        "source",
+        "november_average_accumulated_g_m2",
+        "september_table_max_g",
+        "reported_cost_usd_l",
+        "november_ratio",
+        "september_ratio",
+        "actual_modeled_overprediction",
+        "actual_uncollected_droplets",
+        "actual_water_accepted"
+      ],
+      "declared_status": null
+    },
+    {
+      "path": "docs/aw_m04aw_microbead_actual_ion_scope.json",
+      "blob": "0e7a67dd245885ef61d7d4175ede6d6af4e3d102",
+      "top_level_fields": [
+        "source",
+        "indoor_cycles",
+        "mean_released_g_g",
+        "mean_collected_g_g",
+        "conditional_liquid_recovery",
+        "outdoor_cycles",
+        "outdoor_collected_g",
+        "outdoor_day",
+        "outdoor_area_normalized_l_m2_day",
+        "indoor_capacity_l_m2_day",
+        "ion_panel",
+        "actual_accepted_l",
+        "actual_microbiology",
+        "actual_complete_water_quality"
+      ],
+      "declared_status": null
+    },
+    {
+      "path": "docs/aw_g03am_kirkuk_annual_cost_scope.json",
+      "blob": "7528bf38131e0a58f12edf5542bb757434515b42",
+      "top_level_fields": [
+        "source",
+        "capital_usd",
+        "reported_cost_usd_kg",
+        "interest",
+        "years",
+        "maintenance_fraction_fac",
+        "salvage_fraction_capital",
+        "annual_factor",
+        "implied_annual_kg",
+        "november_g_m2",
+        "internal_area_m2",
+        "conditional_november_annual_kg",
+        "actual_annual_output",
+        "actual_accepted_lcow"
+      ],
+      "declared_status": null
     }
   ],
   "snapshot_blob_index": {
@@ -8688,6 +8841,21 @@
     "scripts/aw_m04av_indoor_prediction_interval_scope.test.mjs": "a33f6094b68d5332a8a4b1eedd8c16808b9036b8",
     "docs/AW_G03AL_FAKFAK_WEATHER_MIX_COST.md": "6770d735456bc6b28c7f5d58f9ed94171feaab31",
     "docs/aw_g03al_fakfak_weather_mix_cost.json": "597600212319eeadc8ff6e04efe3014d2c1027d8",
-    "scripts/aw_g03al_fakfak_weather_mix_cost.test.mjs": "01a718e2ee97b000ae996507b3d8b8919e8ff5d1"
+    "scripts/aw_g03al_fakfak_weather_mix_cost.test.mjs": "01a718e2ee97b000ae996507b3d8b8919e8ff5d1",
+    "docs/AW_M03BP_DRUM_GEL_DEVICE_MASS_SCOPE.md": "8b2cc74da24cd943d7dafdfc2e89ec8e33f9cb4a",
+    "docs/aw_m03bp_drum_gel_device_mass_scope.json": "e7280821ef0bdb1e2112f56c2dbf0e33fa07d20c",
+    "scripts/aw_m03bp_drum_gel_device_mass_scope.test.mjs": "e719a5daa2c9d9f8b4b9fbbe5fe162c33c6571e7",
+    "docs/AW_M01BJ_ATOK_MESH_DOWNTIME.md": "ffa9fb7cc05a881e45d0efe1dd3c23163f03d782",
+    "docs/aw_m01bj_atok_mesh_downtime.json": "68294b5e392879162436d126b95644860f8b2a02",
+    "scripts/aw_m01bj_atok_mesh_downtime.test.mjs": "f16f33046a2054833428f35b66851916263eb2af",
+    "docs/AW_M02BK_KIRKUK_COLLECTION_SCOPE.md": "ad5db02c0e5f73c4f2b1171f795bd992ebe69a1f",
+    "docs/aw_m02bk_kirkuk_collection_scope.json": "e466e4c35942c1d978858845d182fb14f1d8a739",
+    "scripts/aw_m02bk_kirkuk_collection_scope.test.mjs": "7410f46b89a192b0b3a4aca39ef0ae0a740391d3",
+    "docs/AW_M04AW_MICROBEAD_ACTUAL_ION_SCOPE.md": "866fbe9198030614b7911906ba418252944c46cf",
+    "docs/aw_m04aw_microbead_actual_ion_scope.json": "0e7a67dd245885ef61d7d4175ede6d6af4e3d102",
+    "scripts/aw_m04aw_microbead_actual_ion_scope.test.mjs": "6878a8d2d726cc8695f8d0fe5f2b6fcf44555328",
+    "docs/AW_G03AM_KIRKUK_ANNUAL_COST_SCOPE.md": "d9eba71e28b99cb5d9a964975a3d4cb83575ade0",
+    "docs/aw_g03am_kirkuk_annual_cost_scope.json": "7528bf38131e0a58f12edf5542bb757434515b42",
+    "scripts/aw_g03am_kirkuk_annual_cost_scope.test.mjs": "81480045bb99e77584459c4651338217c207b4b0"
   }
 }
