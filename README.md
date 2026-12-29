@@ -338,3 +338,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-G03O: Durian trial replication denominator and production scaling shortfall](docs/AW_G03O_DURIAN_REPLICATE_DENOMINATOR_2026-12-29.md) — three units serve five seedlings each; per-plant service depends on unconfirmed reporting denominator and reservoir.
 
 - [AW-M03AD: Thai innovation register commercial AWG: storage versus production rating](docs/AW_M03AD_THAI_REGISTER_CAPACITY_2026-12-29.md) — official 2023 registry distinguishes 13.5 L tank and 17 L/day rated output; conditional hardware floor, not local quotation.
+
+- [AW-M04U: Thai public pilot: ppm observation does not identify accepted water quality](docs/AW_M04U_YALA_PILOT_QUALITY_SCOPE_2026-12-29.md) — official 2026 Yala pilot reports >100 L/day and two ppm readings, but unreported analyte identity, method, microbial and lifecycle data block acceptance.

@@ -404,3 +404,6 @@
 
 ## 2026-12-29 — AW-M03AD Thai innovation register commercial AWG: storage versus production rating
 - [Thai innovation register commercial AWG: storage versus production rating](docs/AW_M03AD_THAI_REGISTER_CAPACITY_2026-12-29.md): historical 53,000 THB including VAT delivery install, 17 L/day vs 13.5L tank, 280W nameplate; synthetic ten-year cost sensitivity.
+
+## 2026-12-29 — AW-M04U Thai public pilot: ppm observation does not identify accepted water quality
+- [Thai public pilot: ppm observation does not identify accepted water quality](docs/AW_M04U_YALA_PILOT_QUALITY_SCOPE_2026-12-29.md): public SBPAC observation, 19.33 ratio only of reported unnamed parameter, not purity or safety; Thai tap-water and WHO context separate.

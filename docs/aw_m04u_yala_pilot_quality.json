@@ -1,0 +1,32 @@
+{
+  "status": "public_agency_pilot_report_not_independent_lab_certification",
+  "source": "https://www.sbpac.go.th/home/?p=158978",
+  "date": "2026-02-05",
+  "reported_install_date": "2026-02-02",
+  "reported_output_gt_L_day": 100,
+  "reported_unnamed_ppm": [
+    0.12,
+    2.32
+  ],
+  "reported_trial_free": true,
+  "analyte_identity": null,
+  "lab_method": null,
+  "actual_paid_cost": null,
+  "actual_independent_daily_series": null,
+  "actual_local_L": null,
+  "actual_use_acceptance": null,
+  "controls": [
+    {
+      "sample": "syntheticA",
+      "tds": 10,
+      "microbial": "unknown",
+      "other_qualified_checks": null
+    },
+    {
+      "sample": "syntheticB",
+      "tds": 10,
+      "microbial": "reported_detected",
+      "other_qualified_checks": null
+    }
+  ]
+}

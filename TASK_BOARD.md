@@ -325,3 +325,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-G03O IN_PROGRESS: [Durian trial replication denominator and production scaling shortfall](docs/AW_G03O_DURIAN_REPLICATE_DENOMINATOR_2026-12-29.md); recover daily per-unit production, reservoir makeup and per-seedling allocation; public telemetry link returned error.
 
 - AW-M03AD IN_PROGRESS: [Thai innovation register commercial AWG: storage versus production rating](docs/AW_M03AD_THAI_REGISTER_CAPACITY_2026-12-29.md); compare actual field net liters, logged electricity, paid filters and replacement life against registered rating.
+
+- AW-M04U IN_PROGRESS: [Thai public pilot: ppm observation does not identify accepted water quality](docs/AW_M04U_YALA_PILOT_QUALITY_SCOPE_2026-12-29.md); obtain independently reported sample analyte, method and intended-use acceptance, daily volume and actual paid costs.

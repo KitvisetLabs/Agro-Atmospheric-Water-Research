@@ -390,3 +390,6 @@ Original source navigation tool; uses only existing indexed records and owner co
 
 ## AW-M03AD sources
 - Thai Bureau of the Budget, [Thai Innovation Register code 07020036](https://innovation.bb.go.th/item/07/0702/07020036), September 2566, developer PCI Inter PCL, [official detailed PDF](https://innovation.bb.go.th/PDF/07020036-277256.pdf), pp1–2, accessed 29 Dec 2026; factual official listing values only, no license inferred.
+
+## AW-M04U sources
+- Southern Border Provinces Administrative Centre (SBPAC), [5 Feb 2026 pilot field report](https://www.sbpac.go.th/home/?p=158978), accessed 29 Dec; Department of Health [2563 tap water criteria Table1](https://phld.anamai.moph.go.th/web-upload/15x38072a768285287a15bb4d29408f2b92/202411/m_document/39389/36430/file_download/a1fc015ae2dd182efdccaaa1bad369ef.pdf#page=7); WHO [drinking-water acceptability chapter updated fourth edition](https://cdn.who.int/media/docs/default-source/wash-documents/water-safety-and-quality/dwq-guidelines-4/gdwq_4ed_with_third-addenda_acceptability-aspects.pdf#page=10). Factual references only; rights not assumed.
