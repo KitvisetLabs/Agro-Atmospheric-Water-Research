@@ -1,0 +1,5 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+const read=()=>JSON.parse(readFileSync(new URL('../docs/aw_m03at_desiccant_heat_recovery.json',import.meta.url),'utf8'));
+const d=read(),[h,z]=d.cases;const saving=c=>c.base_kj_kg-c.extraction_kj_kg;const pass=(c,extra,r=1)=>r>0&&(c.extraction_kj_kg+extra)/r<c.base_kj_kg;test("separate source cases",()=>{assert(saving(h)===144);assert(saving(z)===166);assert(Math.abs(saving(h)/335-.4298507463)<1e-8);assert(Math.abs(saving(z)/280-.5928571429)<1e-8);assert(h.scope!==z.scope)});test("incremental auxiliary budget reversal",()=>{assert(pass(h,0));assert(!pass(h,144));assert(!pass(h,150));assert(pass(z,150));assert(!pass(z,166));assert(!pass(z,170))});test("conditional acceptance threshold",()=>{assert(Math.abs(h.extraction_kj_kg/h.base_kj_kg-.5701492537)<1e-8);assert(Math.abs(z.extraction_kj_kg/z.base_kj_kg-.4071428571)<1e-8);assert(!pass(h,0,.5));assert(pass(z,0,.5));assert(!pass(z,150,.9))});test("unit and scope",()=>{assert(Math.abs(114/3600-.0316666667)<1e-8);assert(!d.field_verified);assert(d.site_lcow===null);assert(d.unknown.length===4)})

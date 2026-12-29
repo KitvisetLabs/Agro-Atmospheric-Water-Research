@@ -1,0 +1,39 @@
+{
+  "status": "SOURCE_MODEL_CONDITIONAL",
+  "source": {
+    "authors": "Ahmed, Elbassoussi and Zubair",
+    "doi": "https://doi.org/10.1016/j.tsep.2025.104465",
+    "accessed": "2026-12-29",
+    "scope": "publisher abstract and highlights",
+    "data_availability": "on request"
+  },
+  "cases": [
+    {
+      "scope": "highlights, condition not established",
+      "base_kj_kg": 335,
+      "extraction_kj_kg": 191
+    },
+    {
+      "scope": "abstract, modeled zero enthalpy pinch",
+      "base_kj_kg": 280,
+      "extraction_kj_kg": 114
+    }
+  ],
+  "critical_pinch_kj_kg": 46,
+  "synthetic_extra_kj_kg": [
+    0,
+    144,
+    150,
+    166,
+    170
+  ],
+  "assumed_baseline_acceptance": 1,
+  "site_lcow": null,
+  "field_verified": false,
+  "unknown": [
+    "auxiliary energy boundary",
+    "complete model settings for highlights",
+    "measured water recovery and accepted fraction",
+    "CAPEX and maintenance"
+  ]
+}

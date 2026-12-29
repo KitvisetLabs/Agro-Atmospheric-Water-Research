@@ -437,3 +437,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M02AO IN_PROGRESS: [Wood sponge cogeneration: actual loaded power density versus endpoint product](docs/AW_M02AO_WOOD_SPONGE_COGENERATION_POWER_SCOPE_2026-12-29.md); Measure simultaneous loaded electrical yield, qualified water and area/time allocation before economic credit.
 
 - AW-M01AN IN_PROGRESS: [TEC humidity–dew point and battery boundary](docs/AW-M01AN-TEC-DEWPOINT-BATTERY-2026-12-29.md); obtain paired cold-surface trace and full solar/battery electricity plus accepted water.
+
+- AW-M03AT IN_PROGRESS: [Desiccant heat-recovery savings and boundary reversal](docs/AW-M03AT-DESICCANT-HEAT-RECOVERY-2026-12-29.md); obtain source boundary and paired auxiliary and recovered water measurements.

@@ -564,3 +564,6 @@ Original source navigation tool; uses only existing indexed records and owner co
 
 ## AW-M01AN sources
 - Pankaj Sangle, Kamalkishor Ambhore, Rushikesh Pawar, Unnati Nagargoje, Alemu Workie Kebede, Himadri Majumder (2026), Sustainable water extraction using Peltier-assisted atmospheric water recovery system, https://doi.org/10.1007/s42452-026-08467-7 (version of record 2026-03-26; accessed 2026-12-29; publisher text; precise reuse license not verified; citation/factual analysis only; no copied figures or code).
+
+## AW-M03AT sources
+- M. A. M. Ahmed, Muhammad H. Elbassoussi, Syed M. Zubair (2026), Innovative energy-efficient desiccant-based atmospheric-water-harvesting system for sustainable freshwater production: Numerical investigation and experimental validation, https://doi.org/10.1016/j.tsep.2025.104465; author institution https://pure.kfupm.edu.sa/en/publications/innovative-energy-efficient-desiccant-based-atmospheric-water-har/ ; accessed 2026-12-29; publisher OA abstract/highlights, exact license scope not independently verified; factual reference only, no code/text/figure imports.

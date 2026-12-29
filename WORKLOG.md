@@ -593,3 +593,6 @@
 
 ## 2026-12-29 — AW-M01AN TEC humidity–dew point and battery boundary
 - [TEC humidity–dew point and battery boundary](docs/AW-M01AN-TEC-DEWPOINT-BATTERY-2026-12-29.md): the source's low-humidity yield cannot be inferred from its stated typical depression alone; energy and water qualification remain open.
+
+## 2026-12-29 — AW-M03AT Desiccant heat-recovery savings and boundary reversal
+- [Desiccant heat-recovery savings and boundary reversal](docs/AW-M03AT-DESICCANT-HEAT-RECOVERY-2026-12-29.md): two modeled savings margins differ; unaccounted auxiliary and quality losses can overturn apparent savings.

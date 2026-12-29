@@ -450,3 +450,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M02AO: Wood sponge cogeneration: actual loaded power density versus endpoint product](docs/AW_M02AO_WOOD_SPONGE_COGENERATION_POWER_SCOPE_2026-12-29.md) — 2026 co-generation source separates open/short electrical endpoints, measured peak loaded density and collected water.
 
 - [AW-M01AN: TEC humidity–dew point and battery boundary](docs/AW-M01AN-TEC-DEWPOINT-BATTERY-2026-12-29.md) — one-hour tests, dew-point diagnostic and nominal battery limit.
+
+- [AW-M03AT: Desiccant heat-recovery savings and boundary reversal](docs/AW-M03AT-DESICCANT-HEAT-RECOVERY-2026-12-29.md) — separate model cases and incremental energy budget.
