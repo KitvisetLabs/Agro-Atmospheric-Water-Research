@@ -1,0 +1,33 @@
+{
+  "status": "reported_outdoor_summary_not_matched",
+  "film": {
+    "doi": "https://doi.org/10.1016/j.xcrp.2026.103203",
+    "reported_daytime_g_m2_day": 358,
+    "daytime_area_sides": 1,
+    "reported_subcooling_C": 8
+  },
+  "dew": {
+    "doi": "https://doi.org/10.1080/09593330.2024.2422552",
+    "winter_samples": 30,
+    "mean_L_m2": 0.13,
+    "pH_reported_range": [
+      7,
+      8.7
+    ],
+    "sulfate_meq_L": 0.55,
+    "nitrate_meq_L": 0.03
+  },
+  "synthetic": {
+    "demand_L": 20,
+    "film_acceptance": [
+      1,
+      0.5,
+      0.3
+    ],
+    "dew_acceptance": 1,
+    "assume_one_reported_window_per_day": true
+  },
+  "actual_local_L": null,
+  "actual_local_acceptance": null,
+  "actual_field_cost": null
+}

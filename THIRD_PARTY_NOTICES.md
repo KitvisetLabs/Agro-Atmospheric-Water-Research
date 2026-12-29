@@ -360,3 +360,6 @@ Original source navigation tool; uses only existing indexed records and owner co
 
 ## AW-M01AD sources
 - Mariia Savchenko, Hongru Tian, Thomas Beyna, Florian Zumbo, Jordy Queiros Campos, Guilhem Godeau, [Biomimetics 11(11),771](https://doi.org/10.3390/biomimetics11110771), 2026-10-23, §3.3 Table2/Fig10, accessed 2026-12-29. Publisher CC BY; factual numbers and original calculations only.
+
+## AW-M03AA sources
+- Zhizhong Cheng, Yaerim Lee, A. Alperen Günay, Jiang Guo, Sivasankaran Harish, Junichiro Shiomi, [Cell Reports Physical Science 7,103203](https://doi.org/10.1016/j.xcrp.2026.103203), 2026-04-15, publisher summary, Creative Commons subtype unverified. Shweta Singh, Suresh Pandian Elumalai, Sasmita Chand, Prangya Ranjan Rout, [Environmental Technology 46,2123–2131](https://doi.org/10.1080/09593330.2024.2422552), 2025 May, [author abstract at NLM](https://pubmed.ncbi.nlm.nih.gov/39495902/), rights unverified. Both accessed 2026-12-29, factual values only.

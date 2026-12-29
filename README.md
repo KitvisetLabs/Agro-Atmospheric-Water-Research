@@ -318,3 +318,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M02Y: Low-subcooling dew collector: drainage speed versus collected water](docs/AW_M02Y_DEW_DRAINAGE_TRADEOFF_2026-12-29.md) — actual seven-surface chamber trial separates initial drop shedding from collected volume; simple reference may win on cost.
 
 - [AW-M01AD: Five fog cycles reverse the initial surface ranking](docs/AW_M01AD_FOG_CYCLE_RETENTION_2026-12-29.md) — actual repeated generated-fog results show initial high-performance surface loses most relative yield.
+
+- [AW-M03AA: Daytime radiative film versus winter dew output: matched service boundary](docs/AW_M03AA_DAYTIME_FILM_DEW_BOUNDARY_2026-12-29.md) — outdoor reported day yield and winter dew sample yield imply very different footprint only under stated hypothetical repeatability.

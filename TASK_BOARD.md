@@ -305,3 +305,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M02Y IN_PROGRESS: [Low-subcooling dew collector: drainage speed versus collected water](docs/AW_M02Y_DEW_DRAINAGE_TRADEOFF_2026-12-29.md); compare paired low-flux outdoor collectors and accepted volume before selecting any coating.
 
 - AW-M01AD IN_PROGRESS: [Five fog cycles reverse the initial surface ranking](docs/AW_M01AD_FOG_CYCLE_RETENTION_2026-12-29.md); obtain full repeated field curve and quality evidence instead of extrapolating the first cycle.
+
+- AW-M03AA IN_PROGRESS: [Daytime radiative film versus winter dew output: matched service boundary](docs/AW_M03AA_DAYTIME_FILM_DEW_BOUNDARY_2026-12-29.md); retrieve complete time series, material prices and matched usable-yield denominator.
