@@ -1,0 +1,24 @@
+{
+  "source": "https://doi.org/10.1016/j.applthermaleng.2025.128933",
+  "preprint": "https://doi.org/10.2139/ssrn.5412656",
+  "site": "Tianjin",
+  "reported_yield_kg_kg_day": 1.14,
+  "reported_energy_kWh_kg": 1.71,
+  "reported_thermal_eff": 0.37,
+  "reported_cost_USD_L": 0.33,
+  "reported_temp_C": 25,
+  "reported_RH": 70,
+  "actual_tariff": null,
+  "actual_energy_boundary": null,
+  "actual_life": null,
+  "actual_quality": null,
+  "synthetic_tariffs": [
+    0.1,
+    0.25
+  ],
+  "synthetic_acceptance": [
+    1,
+    0.5
+  ],
+  "actual_local": null
+}

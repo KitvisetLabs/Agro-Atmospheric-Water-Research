@@ -237,3 +237,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M01V IN_PROGRESS: [Passive coating peak versus dry-day dataset denominator](docs/AW_M01V_DEW_COATING_DENOMINATOR_2026-12-29.md); obtain full daily volume/time records and rainfall flags before annual output or cost calculation.
 
 - AW-M04N IN_PROGRESS: [Agricultural fog chemistry and tracer-correction guard](docs/AW_M04N_TEA_FOG_CHEMISTRY_2026-12-29.md); obtain primary paired samples, matched volumes, soil exposure and analyte scope before intended-use quality decision.
+
+- AW-M03S IN_PROGRESS: [Silica-gel continuous system economic claim and energy threshold](docs/AW_M03S_SILICA_CONTINUOUS_COST_THRESHOLD_2026-12-29.md); retrieve itemized energy measurement and cost model, paid service life and water acceptance.

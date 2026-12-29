@@ -262,3 +262,6 @@
 
 ## 2026-12-29 — AW-M04N Agricultural fog chemistry and tracer-correction guard
 - [Agricultural fog chemistry and tracer-correction guard](docs/AW_M04N_TEA_FOG_CHEMISTRY_2026-12-29.md): actual agricultural fog/rain ion contrast, independent mass-load reversal and negative-source residual guard.
+
+## 2026-12-29 — AW-M03S Silica-gel continuous system economic claim and energy threshold
+- [Silica-gel continuous system economic claim and energy threshold](docs/AW_M03S_SILICA_CONTINUOUS_COST_THRESHOLD_2026-12-29.md): conditional electricity cost ceilings and two adverse tariff/acceptance scenarios derived from primary abstract.

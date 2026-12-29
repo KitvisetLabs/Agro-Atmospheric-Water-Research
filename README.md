@@ -248,3 +248,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M01V: Passive coating peak versus dry-day dataset denominator](docs/AW_M01V_DEW_COATING_DENOMINATOR_2026-12-29.md) — six-month source with 106 valid rain-excluded days; optimum yield not all-day mean.
 
 - [AW-M04N: Agricultural fog chemistry and tracer-correction guard](docs/AW_M04N_TEA_FOG_CHEMISTRY_2026-12-29.md) — primary agricultural site enrichment varies by ion; tracer negative residual means assumption failure, not negative water concentration.
+
+- [AW-M03S: Silica-gel continuous system economic claim and energy threshold](docs/AW_M03S_SILICA_CONTINUOUS_COST_THRESHOLD_2026-12-29.md) — actual source yield and energy value with conditional energy-price ceiling; cost model not actual market.

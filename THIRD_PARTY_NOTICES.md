@@ -258,3 +258,6 @@ Chiu et al., Advanced Functional Materials 36,e19108 (2026; online 2025), https:
 
 ## AW-M04N sources
 Wang, Lin, Chang, Huang & Lin, Environmental Science and Pollution Research 30,96474–96485 (2023), https://doi.org/10.1007/s11356-023-29263-5; author abstract https://pubmed.ncbi.nlm.nih.gov/37567991/; public abstract only, rights not licensed for reuse, facts and original tests.
+
+## AW-M03S sources
+Sadek, Li, Ahmed & Deng, Applied Thermal Engineering, https://doi.org/10.1016/j.applthermaleng.2025.128933; publisher abstract and author preprint https://doi.org/10.2139/ssrn.5412656; full license unverified, factual values and original calculations only.
