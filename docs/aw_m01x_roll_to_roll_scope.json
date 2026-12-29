@@ -1,0 +1,29 @@
+{
+  "source": "https://doi.org/10.1002/adfm.79912",
+  "version": "2026-11-27",
+  "source_uptake_g_g": [
+    1.3,
+    4.57
+  ],
+  "source_RH_pct": [
+    30,
+    90
+  ],
+  "reported_retention_pct_lower": 99,
+  "reported_retention_hours": 220,
+  "reported_manufacturing_area_m2_per_day_lower": 700,
+  "reported_material_cost_USD_m2_upper": 14,
+  "source_area_cost_exact": null,
+  "source_accepted_water_L_m2_day": null,
+  "source_field_lifetime": null,
+  "synthetic_area_cost_USD_m2": 14,
+  "synthetic_target_USD_L": [
+    0.01,
+    0.1
+  ],
+  "synthetic_acceptance": [
+    1,
+    0.5
+  ],
+  "actual_site": null
+}

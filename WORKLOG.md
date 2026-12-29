@@ -280,3 +280,6 @@
 
 ## 2026-12-29 — AW-M03U Recyclable polymer sorbent laboratory material-cost boundary
 - [Recyclable polymer sorbent laboratory material-cost boundary](docs/AW_M03U_POLYMER_LAB_COST_BOUNDARY_2026-12-29.md): source material cost and static humidity uptake normalized; distinct dynamic-cycle conditions and realistic cost prerequisites.
+
+## 2026-12-29 — AW-M01X Roll-to-roll sorbent manufacturing versus water throughput
+- [Roll-to-roll sorbent manufacturing versus water throughput](docs/AW_M01X_ROLL_TO_ROLL_SCOPE_2026-12-29.md): 220-hour capacity stability and manufacturing area/price cannot substitute water rate, conditional cost targets.

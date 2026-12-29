@@ -276,3 +276,6 @@ Cheng et al., Nature Water 4,348–359 (2026), https://doi.org/10.1038/s44221-02
 
 ## AW-M03U sources
 Zheng, Wang, Qian, Guo & Qiang, Macromolecular Rapid Communications 47,e70356 (2026), https://doi.org/10.1002/marc.70356; primary indexed PDF p9/11 https://pmc.ncbi.nlm.nih.gov/articles/PMC13489187/pdf/MARC-47-e70356.pdf#page=9; rights unverified, no chemical procedures or text copied.
+
+## AW-M01X sources
+Ji, Bian, Xie & Wang, Advanced Functional Materials e79912 (online 27 Nov 2026), https://doi.org/10.1002/adfm.79912; publisher abstract only, license unverified, no source figures or production instructions.

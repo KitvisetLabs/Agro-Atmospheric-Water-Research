@@ -1,0 +1,9 @@
+# AW-M01X — scalable membrane manufacturing is not a water production rate
+
+Ji, Bian, Xie & Wang (2026), [Advanced Functional Materials e79912](https://doi.org/10.1002/adfm.79912), online version of record 27 Nov; primary abstract only. Reported uptake range 1.30–4.57 g/g across 30–90% RH (3.515×), >99% capacity retained over 220h cycling (9.17 days continuous-equivalent), estimated manufacturing cost below $14/m² and production area rate above 700 m²/day. Outdoor qualitative result reported, quantitative accepted water rate unavailable in abstract. Distinguish area of material manufactured per day from liters/day of water; never multiply material cost by an unverified uptake conversion. Capacity retention alone does not show 220h continuously delivered water, service life or no leachate.
+
+At illustrative cost exactly $14/m² (not reported point), for material allocation alone to meet $0.01 per accepted L requires 1400 L/m² over effective life; $0.10 requires 140. At .5 accepted fraction need gross 2800/280 respectively, other costs excluded. If real material cost is lower this threshold changes; real gross and accepted volumes unknown, so no actual cost rank. No chemical or manufacturing process instructions imported.
+
+Method: [Paṭṭhāna §§27–31](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.1_root-pli-ms.json) motivates separating supply, material area, usable volume and paid life. Quantitative threshold shows necessary conditions unsupported by raw manufacturing output. See [AW-M03N](AW_M03N_MEMBRANE_PROJECTION_COST_2026-12-29.md) for separate membrane projection study. Next obtain source full area-specific field output, replacement and operating costs; no local site or cost claims.
+
+[JSON](aw_m01x_roll_to_roll_scope.json); `node --test scripts/aw_m01x.test.mjs`.
