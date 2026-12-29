@@ -1,0 +1,44 @@
+{
+  "treated_source": "https://doi.org/10.2166/aqua.2025.026",
+  "raw_source": "https://doi.org/10.2166/aqua.2025.297",
+  "period": "2022-11 to 2023-10",
+  "treated_n": 12,
+  "treated_pH": {
+    "min": 6.5,
+    "max": 9.62,
+    "mean": 7.44,
+    "above_source_8_5_count": 1,
+    "table3_group_counts": [
+      8,
+      2,
+      2
+    ],
+    "table3_max_upper": 9
+  },
+  "treated_ammonia": {
+    "min": 0,
+    "max": 8.4,
+    "mean": 2.73,
+    "above_source_1_5_count": 5
+  },
+  "EC_uS_cm": {
+    "treated": [
+      3.4,
+      17.76,
+      10.15
+    ],
+    "raw": [
+      63.03,
+      206.9,
+      123
+    ]
+  },
+  "TDS_max_mg_L": 8.71,
+  "Ca_max_mg_L": 106,
+  "coliform_result": "<1 MPN/100mL all",
+  "ecoli_result": "<1 MPN/100mL all",
+  "actual_paired_ids": null,
+  "actual_SAR": null,
+  "actual_site_release": null,
+  "actual_field_cost": null
+}

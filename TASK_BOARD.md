@@ -213,3 +213,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M01S IN_PROGRESS: [Steel fog mesh rate versus supplied fog fraction](docs/AW_M01S_STEEL_MESH_FOG_FRACTION_2026-12-29.md); obtain natural-fog paired collected volumes, coating durability, leachate and paid cost per accepted liter.
 
 - AW-M03Q IN_PROGRESS: [Continuous sorption global model screening and grid denominator](docs/AW_M03Q_GLOBAL_SORPTION_SCREEN_2026-12-29.md); obtain original implementation and grid weights; verify seasonal gate and separate local measured cost.
+
+- AW-M04L IN_PROGRESS: [Treated industrial AWG sample and irrigation denominator audit](docs/AW_M04L_TREATED_INDUSTRIAL_IRRIGATION_2026-12-29.md); obtain matched sampling identifiers, sodium, reference methods and soil-specific conditions; no treatment or crop decision yet.

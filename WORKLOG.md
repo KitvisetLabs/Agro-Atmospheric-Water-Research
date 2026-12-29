@@ -223,3 +223,6 @@
 
 ## 2026-12-29 — AW-M03Q Continuous sorption global model screening and grid denominator
 - [Continuous sorption global model screening and grid denominator](docs/AW_M03Q_GLOBAL_SORPTION_SCREEN_2026-12-29.md): source ambiguity and explicit synthetic truth table; land/district mismatch and conditional inclusion-exclusion.
+
+## 2026-12-29 — AW-M04L Treated industrial AWG sample and irrigation denominator audit
+- [Treated industrial AWG sample and irrigation denominator audit](docs/AW_M04L_TREATED_INDUSTRIAL_IRRIGATION_2026-12-29.md): actual treated sample pH/ammonia and raw comparator EC, bounded overlap and censoring; low salinity not sufficient for irrigation crosscheck.

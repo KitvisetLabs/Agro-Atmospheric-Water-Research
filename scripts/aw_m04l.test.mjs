@@ -1,0 +1,5 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+const read=()=>JSON.parse(readFileSync(new URL('../docs/aw_m04l_industrial_treated.json',import.meta.url),'utf8'));
+test('treated quality, overlap and source conflict checks',()=>{const d=read(),p=d.treated_pH,a=d.treated_ammonia,n=d.treated_n;assert(p.table3_group_counts.reduce((s,x)=>s+x,0)===n);assert(p.max>p.table3_max_upper);assert(p.mean<8.5&&p.max>8.5);assert(a.mean>1.5&&a.above_source_1_5_count===5);assert(Math.max(p.above_source_8_5_count,a.above_source_1_5_count)===5);assert(Math.min(n,p.above_source_8_5_count+a.above_source_1_5_count)===6);assert(Math.abs(100*5/12-41.6666666667)<1e-8);assert(Math.abs(100*6/12-50)<1e-8);assert(d.EC_uS_cm.treated[1]<d.EC_uS_cm.raw[0]);assert(d.Ca_max_mg_L>d.TDS_max_mg_L);assert(Math.abs(d.EC_uS_cm.treated[1]/1000-.01776)<1e-8);assert(d.coliform_result.startsWith('<1')&&d.ecoli_result.startsWith('<1'));assert(Math.abs((1-Math.pow(.05,1/n))-.2209221919)<1e-8);assert(d.actual_SAR===null&&d.actual_paired_ids===null&&d.actual_site_release===null&&d.actual_field_cost===null);});

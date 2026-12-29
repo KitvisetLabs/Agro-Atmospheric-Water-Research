@@ -222,3 +222,6 @@ Sartipizadeh et al., Advanced Engineering Materials 2025, 2402378, https://doi.o
 
 ## AW-M03Q sources
 Ying et al. iScience 28(4),112160 (2025), https://doi.org/10.1016/j.isci.2025.112160, public full text at https://pmc.ncbi.nlm.nih.gov/articles/PMC11964679/; exact license not verified, facts and independent checks only.
+
+## AW-M04L sources
+Mudau et al. AQUA 74(6), 422–434, https://doi.org/10.2166/aqua.2025.026, author-shared publication copy plus EPA bibliographic record https://hero.epa.gov/reference/13300522/; raw comparator AQUA 74(4),349–364 https://doi.org/10.2166/aqua.2025.297. Rights no bulk redistribution; numerical facts only.

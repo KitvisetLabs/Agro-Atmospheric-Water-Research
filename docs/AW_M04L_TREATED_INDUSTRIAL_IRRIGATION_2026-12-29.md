@@ -1,0 +1,11 @@
+# AW-M04L — treated AWG chemistry exception and soil-use boundary
+
+Mudau, Sibali, Mujuru & Matambo (2025), [AQUA 74(6), 422–434](https://doi.org/10.2166/aqua.2025.026), author-shared publication, pp.425,427,429,431 Tables 1,3,6; [EPA bibliography](https://hero.epa.gov/reference/13300522/). Twelve treated tank samples Nov 2022–Oct 2023. Raw study [AQUA 74(4),349–364](https://doi.org/10.2166/aqua.2025.297) sampled the same calendar interval; exact paired identities/treatment recovery not established here. No water release or local tests.
+
+Treated pH 6.50–9.62 (mean 7.44), 1/12 above the paper's 8.5 comparator; ammonia 0–8.4 mg/L (mean 2.73), 5/12 above its 1.5 comparator. Their union is 5–6/12 (41.67–50%) depending on unknown joint identity. Neither reference is independently adopted as local regulatory authority. Table 3 puts all 12 in classes terminating at 9.0, inconsistent with Table 1 maximum 9.62. Also reported calcium max 106 mg/L exceeds reported total dissolved solids max 8.71 mg/L; if same samples/physical total-solids convention applies this is incompatible. Preserve values, seek method, calibration, units and sample-specific data rather than silently correcting. EC treated 3.40–17.76 µS/cm vs raw 63.03–206.90: clear range separation in these reports, no paired removal or causal rate. Very low EC alone does not establish irrigation suitability; [AW-M04E](AW_M04E_IRRIGATION_REFERENCE_SCOPE_2026-12-29.md) outlines joint SAR/EC context. Sodium/SAR is unverified.
+
+Table 6 states <1 MPN/100mL for both indicators. Censoring is not zero concentration or proof for all pathogens. Even ideal independent binary sampling with zero detected failures in 12 gives one-sided 95% upper probability 0.2209; this illustrative model does not establish independence or safety.
+
+Method: [Paṭṭhāna §§27–31](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.1_root-pli-ms.json) motivates adverse conditions and separating treatment, chemistry, soil response and delivery. Empirical exceptions and logical union bounds narrow the claim. Next obtain paired identifiers, sodium/SAR, methods and site-specific soil review. No approval of drinking or irrigation use.
+
+[JSON](aw_m04l_industrial_treated.json); `node --test scripts/aw_m04l.test.mjs`.
