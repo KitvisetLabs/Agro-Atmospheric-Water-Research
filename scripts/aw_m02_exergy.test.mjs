@@ -1,0 +1,13 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {idealWork,numericIntegral} from './aw_m02_exergy.mjs';
+const rows=JSON.parse(readFileSync(new URL('../models/aw_m02_exergy_synthetic.json',import.meta.url),'utf8')).rows;
+for(const x of rows)test('RH'+x.input.relative_humidity_fraction+' removal'+x.input.recovery_fraction,()=>{const y=idealWork(x.input);assert.equal(y.status,x.result.status);assert.ok(Math.abs(y.flowthrough_min_work_kWh_per_kg-x.result.flowthrough_min_work_kWh_per_kg)<1e-10);if(x.quadrature_kWh_per_kg!==null){assert.ok(Math.abs(numericIntegral(x.input)-y.flowthrough_min_work_kWh_per_kg)<1e-8);}assert.equal(y.actual_device_energy,null);assert.equal(y.actual_usable_L,null);});
+test('saturated limiting zero',()=>assert.equal(rows[20].result.infinitesimal_kWh_per_kg,0));
+test('complete recovery finite minimum but separator no finite work',()=>assert.ok(rows.filter(r=>r.input.recovery_fraction===1).every(r=>r.result.constant_outlet_humidity_separator_kWh_per_kg===null&&Number.isFinite(r.result.flowthrough_min_work_kWh_per_kg))));
+test('zero inlet no water',()=>assert.equal(idealWork({...rows[0].input,relative_humidity_fraction:0}).status,'NO_INLET_VAPOR'));
+test('lower humidity more work',()=>assert.ok(rows[2].result.flowthrough_min_work_kWh_per_kg>rows[7].result.flowthrough_min_work_kWh_per_kg));
+test('larger recovery more mean work',()=>assert.ok(rows[3].result.flowthrough_min_work_kWh_per_kg>rows[2].result.flowthrough_min_work_kWh_per_kg));
+test('zero actual device energy or output claims',()=>assert.ok(rows.every(r=>r.result.actual_device_energy===null&&r.result.actual_usable_L===null)));
+test('percent form invalid',()=>assert.throws(()=>idealWork({...rows[0].input,relative_humidity_fraction:65})));

@@ -64,3 +64,6 @@
 
 ## 2026-12-29 — AW-M03E interval LCOW
 - [All-lane interval comparisons](docs/AW_M03E_LCOW_BOUNDS_2026-12-29.md) from earlier synthetic fixture bounds; 28 pairs and 12 checks, fail-closed on zero/unknown and unmatched basis; no real technology ranking. Next measured uncertainty and comparable evidence.
+
+## 2026-12-29 — AW-M02C vapor-separation exergy reference
+- [Theoretical work and finite-removal verification](docs/AW_M02C_EXERGY_REFERENCE_2026-12-29.md) from Swanson Eq2.2/3.1 and independent midpoint integration; 20 numeric checks, 7 controls. Heat/exergy/device electricity separate, no real output or cost result.

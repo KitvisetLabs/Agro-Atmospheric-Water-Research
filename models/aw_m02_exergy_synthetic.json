@@ -1,0 +1,508 @@
+{
+  "task_id": "AW-M02C",
+  "input_main": "e7ad2fc31a6d02c1138eeb2704d11e8ebe944aef",
+  "evidence": "IDEAL_EXERGY_MODEL_ONLY",
+  "rows": [
+    {
+      "input": {
+        "temperature_C": 30,
+        "relative_humidity_fraction": 0.15,
+        "pressure_kPa": 101.325,
+        "recovery_fraction": 0
+      },
+      "result": {
+        "status": "LIMIT_ONLY_NO_REMOVAL",
+        "infinitesimal_kWh_per_kg": 0.07372615351596623,
+        "flowthrough_min_work_kWh_per_kg": 0.07372615351596623,
+        "outlet_rh_fraction": 0.15,
+        "constant_outlet_humidity_separator_kWh_per_kg": 0.07372615351596623,
+        "actual_device_energy": null,
+        "actual_usable_L": null
+      },
+      "quadrature_kWh_per_kg": 0.07372615351596418
+    },
+    {
+      "input": {
+        "temperature_C": 30,
+        "relative_humidity_fraction": 0.15,
+        "pressure_kPa": 101.325,
+        "recovery_fraction": 0.1
+      },
+      "result": {
+        "status": "IDEAL_EXERGY_MODEL_ONLY",
+        "infinitesimal_kWh_per_kg": 0.07372615351596623,
+        "flowthrough_min_work_kWh_per_kg": 0.07572526989705451,
+        "outlet_rh_fraction": 0.13508485178602236,
+        "constant_outlet_humidity_separator_kWh_per_kg": 0.07779627082114432,
+        "actual_device_energy": null,
+        "actual_usable_L": null
+      },
+      "quadrature_kWh_per_kg": 0.07572526989598223
+    },
+    {
+      "input": {
+        "temperature_C": 30,
+        "relative_humidity_fraction": 0.15,
+        "pressure_kPa": 101.325,
+        "recovery_fraction": 0.5
+      },
+      "result": {
+        "status": "IDEAL_EXERGY_MODEL_ONLY",
+        "infinitesimal_kWh_per_kg": 0.07372615351596623,
+        "flowthrough_min_work_kWh_per_kg": 0.08559002167134319,
+        "outlet_rh_fraction": 0.07523629347742754,
+        "constant_outlet_humidity_separator_kWh_per_kg": 0.10054109451476026,
+        "actual_device_energy": null,
+        "actual_usable_L": null
+      },
+      "quadrature_kWh_per_kg": 0.08559002162308633
+    },
+    {
+      "input": {
+        "temperature_C": 30,
+        "relative_humidity_fraction": 0.15,
+        "pressure_kPa": 101.325,
+        "recovery_fraction": 0.9
+      },
+      "result": {
+        "status": "IDEAL_EXERGY_MODEL_ONLY",
+        "infinitesimal_kWh_per_kg": 0.07372615351596623,
+        "flowthrough_min_work_kWh_per_kg": 0.10253564364788317,
+        "outlet_rh_fraction": 0.015085280598531876,
+        "constant_outlet_humidity_separator_kWh_per_kg": 0.16298923109897323,
+        "actual_device_energy": null,
+        "actual_usable_L": null
+      },
+      "quadrature_kWh_per_kg": 0.10253564286611361
+    },
+    {
+      "input": {
+        "temperature_C": 30,
+        "relative_humidity_fraction": 0.15,
+        "pressure_kPa": 101.325,
+        "recovery_fraction": 1
+      },
+      "result": {
+        "status": "IDEAL_EXERGY_MODEL_ONLY",
+        "infinitesimal_kWh_per_kg": 0.07372615351596623,
+        "flowthrough_min_work_kWh_per_kg": 0.1124659892410871,
+        "outlet_rh_fraction": 0,
+        "constant_outlet_humidity_separator_kWh_per_kg": null,
+        "actual_device_energy": null,
+        "actual_usable_L": null
+      },
+      "quadrature_kWh_per_kg": null
+    },
+    {
+      "input": {
+        "temperature_C": 30,
+        "relative_humidity_fraction": 0.35,
+        "pressure_kPa": 101.325,
+        "recovery_fraction": 0
+      },
+      "result": {
+        "status": "LIMIT_ONLY_NO_REMOVAL",
+        "infinitesimal_kWh_per_kg": 0.04079834050132743,
+        "flowthrough_min_work_kWh_per_kg": 0.04079834050132743,
+        "outlet_rh_fraction": 0.35,
+        "constant_outlet_humidity_separator_kWh_per_kg": 0.04079834050132743,
+        "actual_device_energy": null,
+        "actual_usable_L": null
+      },
+      "quadrature_kWh_per_kg": 0.04079834050133055
+    },
+    {
+      "input": {
+        "temperature_C": 30,
+        "relative_humidity_fraction": 0.35,
+        "pressure_kPa": 101.325,
+        "recovery_fraction": 0.1
+      },
+      "result": {
+        "status": "IDEAL_EXERGY_MODEL_ONLY",
+        "infinitesimal_kWh_per_kg": 0.04079834050132743,
+        "flowthrough_min_work_kWh_per_kg": 0.04278117168199634,
+        "outlet_rh_fraction": 0.3154623583108471,
+        "constant_outlet_humidity_separator_kWh_per_kg": 0.04483587602885826,
+        "actual_device_energy": null,
+        "actual_usable_L": null
+      },
+      "quadrature_kWh_per_kg": 0.04278117168092414
+    },
+    {
+      "input": {
+        "temperature_C": 30,
+        "relative_humidity_fraction": 0.35,
+        "pressure_kPa": 101.325,
+        "recovery_fraction": 0.5
+      },
+      "result": {
+        "status": "IDEAL_EXERGY_MODEL_ONLY",
+        "infinitesimal_kWh_per_kg": 0.04079834050132743,
+        "flowthrough_min_work_kWh_per_kg": 0.05258055436207176,
+        "outlet_rh_fraction": 0.17629191374673667,
+        "constant_outlet_humidity_separator_kWh_per_kg": 0.06744968659622186,
+        "actual_device_energy": null,
+        "actual_usable_L": null
+      },
+      "quadrature_kWh_per_kg": 0.0525805543138195
+    },
+    {
+      "input": {
+        "temperature_C": 30,
+        "relative_humidity_fraction": 0.35,
+        "pressure_kPa": 101.325,
+        "recovery_fraction": 0.9
+      },
+      "result": {
+        "status": "IDEAL_EXERGY_MODEL_ONLY",
+        "infinitesimal_kWh_per_kg": 0.04079834050132743,
+        "flowthrough_min_work_kWh_per_kg": 0.06946043923314031,
+        "outlet_rh_fraction": 0.03546785203212458,
+        "constant_outlet_humidity_separator_kWh_per_kg": 0.12976570141804972,
+        "actual_device_energy": null,
+        "actual_usable_L": null
+      },
+      "quadrature_kWh_per_kg": 0.06946043845138472
+    },
+    {
+      "input": {
+        "temperature_C": 30,
+        "relative_humidity_fraction": 0.35,
+        "pressure_kPa": 101.325,
+        "recovery_fraction": 1
+      },
+      "result": {
+        "status": "IDEAL_EXERGY_MODEL_ONLY",
+        "infinitesimal_kWh_per_kg": 0.04079834050132743,
+        "flowthrough_min_work_kWh_per_kg": 0.07937429261559444,
+        "outlet_rh_fraction": 0,
+        "constant_outlet_humidity_separator_kWh_per_kg": null,
+        "actual_device_energy": null,
+        "actual_usable_L": null
+      },
+      "quadrature_kWh_per_kg": null
+    },
+    {
+      "input": {
+        "temperature_C": 30,
+        "relative_humidity_fraction": 0.65,
+        "pressure_kPa": 101.325,
+        "recovery_fraction": 0
+      },
+      "result": {
+        "status": "LIMIT_ONLY_NO_REMOVAL",
+        "infinitesimal_kWh_per_kg": 0.01674114850769355,
+        "flowthrough_min_work_kWh_per_kg": 0.016741148507693544,
+        "outlet_rh_fraction": 0.65,
+        "constant_outlet_humidity_separator_kWh_per_kg": 0.01674114850769355,
+        "actual_device_energy": null,
+        "actual_usable_L": null
+      },
+      "quadrature_kWh_per_kg": 0.016741148507694776
+    },
+    {
+      "input": {
+        "temperature_C": 30,
+        "relative_humidity_fraction": 0.65,
+        "pressure_kPa": 101.325,
+        "recovery_fraction": 0.1
+      },
+      "result": {
+        "status": "IDEAL_EXERGY_MODEL_ONLY",
+        "infinitesimal_kWh_per_kg": 0.01674114850769355,
+        "flowthrough_min_work_kWh_per_kg": 0.018699534809632923,
+        "outlet_rh_fraction": 0.5865966731812622,
+        "constant_outlet_humidity_separator_kWh_per_kg": 0.02072976009325957,
+        "actual_device_energy": null,
+        "actual_usable_L": null
+      },
+      "quadrature_kWh_per_kg": 0.01869953480856123
+    },
+    {
+      "input": {
+        "temperature_C": 30,
+        "relative_humidity_fraction": 0.65,
+        "pressure_kPa": 101.325,
+        "recovery_fraction": 0.5
+      },
+      "result": {
+        "status": "IDEAL_EXERGY_MODEL_ONLY",
+        "infinitesimal_kWh_per_kg": 0.01674114850769355,
+        "flowthrough_min_work_kWh_per_kg": 0.02840044982035442,
+        "outlet_rh_fraction": 0.3294841587411296,
+        "constant_outlet_humidity_separator_kWh_per_kg": 0.04314580369299632,
+        "actual_device_energy": null,
+        "actual_usable_L": null
+      },
+      "quadrature_kWh_per_kg": 0.028400449772114908
+    },
+    {
+      "input": {
+        "temperature_C": 30,
+        "relative_humidity_fraction": 0.65,
+        "pressure_kPa": 101.325,
+        "recovery_fraction": 0.9
+      },
+      "result": {
+        "status": "IDEAL_EXERGY_MODEL_ONLY",
+        "infinitesimal_kWh_per_kg": 0.01674114850769355,
+        "flowthrough_min_work_kWh_per_kg": 0.04518074967136165,
+        "outlet_rh_fraction": 0.06663231451891312,
+        "constant_outlet_humidity_separator_kWh_per_kg": 0.10526067197288617,
+        "actual_device_energy": null,
+        "actual_usable_L": null
+      },
+      "quadrature_kWh_per_kg": 0.04518074888964827
+    },
+    {
+      "input": {
+        "temperature_C": 30,
+        "relative_humidity_fraction": 0.65,
+        "pressure_kPa": 101.325,
+        "recovery_fraction": 1
+      },
+      "result": {
+        "status": "IDEAL_EXERGY_MODEL_ONLY",
+        "infinitesimal_kWh_per_kg": 0.01674114850769355,
+        "flowthrough_min_work_kWh_per_kg": 0.05506952961920157,
+        "outlet_rh_fraction": 0,
+        "constant_outlet_humidity_separator_kWh_per_kg": null,
+        "actual_device_energy": null,
+        "actual_usable_L": null
+      },
+      "quadrature_kWh_per_kg": null
+    },
+    {
+      "input": {
+        "temperature_C": 30,
+        "relative_humidity_fraction": 0.9,
+        "pressure_kPa": 101.325,
+        "recovery_fraction": 0
+      },
+      "result": {
+        "status": "LIMIT_ONLY_NO_REMOVAL",
+        "infinitesimal_kWh_per_kg": 0.004094535724569645,
+        "flowthrough_min_work_kWh_per_kg": 0.004094535724569646,
+        "outlet_rh_fraction": 0.9,
+        "constant_outlet_humidity_separator_kWh_per_kg": 0.004094535724569645,
+        "actual_device_energy": null,
+        "actual_usable_L": null
+      },
+      "quadrature_kWh_per_kg": 0.004094535724569489
+    },
+    {
+      "input": {
+        "temperature_C": 30,
+        "relative_humidity_fraction": 0.9,
+        "pressure_kPa": 101.325,
+        "recovery_fraction": 0.1
+      },
+      "result": {
+        "status": "IDEAL_EXERGY_MODEL_ONLY",
+        "infinitesimal_kWh_per_kg": 0.004094535724569645,
+        "flowthrough_min_work_kWh_per_kg": 0.006032535614657788,
+        "outlet_rh_fraction": 0.8130642943281615,
+        "constant_outlet_humidity_separator_kWh_per_kg": 0.008042330257230085,
+        "actual_device_energy": null,
+        "actual_usable_L": null
+      },
+      "quadrature_kWh_per_kg": 0.006032535613586781
+    },
+    {
+      "input": {
+        "temperature_C": 30,
+        "relative_humidity_fraction": 0.9,
+        "pressure_kPa": 101.325,
+        "recovery_fraction": 0.5
+      },
+      "result": {
+        "status": "IDEAL_EXERGY_MODEL_ONLY",
+        "infinitesimal_kWh_per_kg": 0.004094535724569645,
+        "flowthrough_min_work_kWh_per_kg": 0.015651011587176925,
+        "outlet_rh_fraction": 0.4586427129674914,
+        "constant_outlet_humidity_separator_kWh_per_kg": 0.03029241214481185,
+        "actual_device_energy": null,
+        "actual_usable_L": null
+      },
+      "quadrature_kWh_per_kg": 0.01565101153895426
+    },
+    {
+      "input": {
+        "temperature_C": 30,
+        "relative_humidity_fraction": 0.9,
+        "pressure_kPa": 101.325,
+        "recovery_fraction": 0.9
+      },
+      "result": {
+        "status": "IDEAL_EXERGY_MODEL_ONLY",
+        "infinitesimal_kWh_per_kg": 0.004094535724569645,
+        "flowthrough_min_work_kWh_per_kg": 0.03234741058280921,
+        "outlet_rh_fraction": 0.09315992840916483,
+        "constant_outlet_humidity_separator_kWh_per_kg": 0.0922368782322671,
+        "actual_device_energy": null,
+        "actual_usable_L": null
+      },
+      "quadrature_kWh_per_kg": 0.03234740980115143
+    },
+    {
+      "input": {
+        "temperature_C": 30,
+        "relative_humidity_fraction": 0.9,
+        "pressure_kPa": 101.325,
+        "recovery_fraction": 1
+      },
+      "result": {
+        "status": "IDEAL_EXERGY_MODEL_ONLY",
+        "infinitesimal_kWh_per_kg": 0.004094535724569645,
+        "flowthrough_min_work_kWh_per_kg": 0.04221498170887403,
+        "outlet_rh_fraction": 0,
+        "constant_outlet_humidity_separator_kWh_per_kg": null,
+        "actual_device_energy": null,
+        "actual_usable_L": null
+      },
+      "quadrature_kWh_per_kg": null
+    },
+    {
+      "input": {
+        "temperature_C": 30,
+        "relative_humidity_fraction": 1,
+        "pressure_kPa": 101.325,
+        "recovery_fraction": 0
+      },
+      "result": {
+        "status": "LIMIT_ONLY_NO_REMOVAL",
+        "infinitesimal_kWh_per_kg": 0,
+        "flowthrough_min_work_kWh_per_kg": 0,
+        "outlet_rh_fraction": 1,
+        "constant_outlet_humidity_separator_kWh_per_kg": 0,
+        "actual_device_energy": null,
+        "actual_usable_L": null
+      },
+      "quadrature_kWh_per_kg": 0
+    },
+    {
+      "input": {
+        "temperature_C": 30,
+        "relative_humidity_fraction": 1,
+        "pressure_kPa": 101.325,
+        "recovery_fraction": 0.1
+      },
+      "result": {
+        "status": "IDEAL_EXERGY_MODEL_ONLY",
+        "infinitesimal_kWh_per_kg": 0,
+        "flowthrough_min_work_kWh_per_kg": 0.0019298413287328288,
+        "outlet_rh_fraction": 0.9037846702739516,
+        "constant_outlet_humidity_separator_kWh_per_kg": 0.003931455700245197,
+        "actual_device_energy": null,
+        "actual_usable_L": null
+      },
+      "quadrature_kWh_per_kg": 0.001929841327662148
+    },
+    {
+      "input": {
+        "temperature_C": 30,
+        "relative_humidity_fraction": 1,
+        "pressure_kPa": 101.325,
+        "recovery_fraction": 0.5
+      },
+      "result": {
+        "status": "IDEAL_EXERGY_MODEL_ONLY",
+        "infinitesimal_kWh_per_kg": 0,
+        "flowthrough_min_work_kWh_per_kg": 0.011515243588776761,
+        "outlet_rh_fraction": 0.5106928345524203,
+        "constant_outlet_humidity_separator_kWh_per_kg": 0.026114855861994808,
+        "actual_device_energy": null,
+        "actual_usable_L": null
+      },
+      "quadrature_kWh_per_kg": 0.011515243540562409
+    },
+    {
+      "input": {
+        "temperature_C": 30,
+        "relative_humidity_fraction": 1,
+        "pressure_kPa": 101.325,
+        "recovery_fraction": 0.9
+      },
+      "result": {
+        "status": "IDEAL_EXERGY_MODEL_ONLY",
+        "infinitesimal_kWh_per_kg": 0,
+        "flowthrough_min_work_kWh_per_kg": 0.028177846242349487,
+        "outlet_rh_fraction": 0.10391642472954331,
+        "constant_outlet_humidity_separator_kWh_per_kg": 0.08799043910405248,
+        "actual_device_energy": null,
+        "actual_usable_L": null
+      },
+      "quadrature_kWh_per_kg": 0.02817784546071926
+    },
+    {
+      "input": {
+        "temperature_C": 30,
+        "relative_humidity_fraction": 1,
+        "pressure_kPa": 101.325,
+        "recovery_fraction": 1
+      },
+      "result": {
+        "status": "IDEAL_EXERGY_MODEL_ONLY",
+        "infinitesimal_kWh_per_kg": 0,
+        "flowthrough_min_work_kWh_per_kg": 0.03803685222730436,
+        "outlet_rh_fraction": 0,
+        "constant_outlet_humidity_separator_kWh_per_kg": null,
+        "actual_device_energy": null,
+        "actual_usable_L": null
+      },
+      "quadrature_kWh_per_kg": null
+    }
+  ],
+  "quadrature_cases": 20,
+  "extra_checks": [
+    {
+      "name": "saturated zero infinitesimal",
+      "passed": true
+    },
+    {
+      "name": "finite recovery exactly one finite work but separator unbounded",
+      "passed": true
+    },
+    {
+      "name": "dry air blocked",
+      "passed": true
+    },
+    {
+      "name": "RH lower more work at same recovery",
+      "passed": true
+    },
+    {
+      "name": "recovery raises mean work",
+      "passed": true
+    },
+    {
+      "name": "not electrical or actual water",
+      "passed": true
+    },
+    {
+      "name": "invalid percent rejected",
+      "passed": true
+    }
+  ],
+  "actual_cost": null,
+  "actual_device_energy": null,
+  "sources": [
+    {
+      "author": "Richard M. Swanson",
+      "year": 2023,
+      "doi_url": "https://doi.org/10.1016/j.heliyon.2023.e17062",
+      "edition": "Heliyon 9(6), e17062, Sections 2 and 3, equations 2.2/3.1 and appendix C1",
+      "rights": "CC BY-NC-ND 4.0, reference/math only, no figures/text/code copied",
+      "accessed": "2026-12-29"
+    },
+    {
+      "author": "Allen; Pereira; Raes; Smith",
+      "year": 1998,
+      "source_url": "https://www.fao.org/4/X0490E/x0490e07.htm",
+      "edition": "FAO-56 chapter 3 eq11, prior AW-M02B implementation",
+      "rights": "FAO copyright retained, mathematical relationship only",
+      "accessed": "2026-12-29"
+    }
+  ]
+}

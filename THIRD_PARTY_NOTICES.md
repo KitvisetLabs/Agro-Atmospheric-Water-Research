@@ -55,3 +55,6 @@ Do not interpret an empty table as confirmation that the repository contains no 
 - E023: A. Kaplan; I. Gozlan; D. Avisar (2025), [ACS ES&T Water 5(11), 6907–6917, publisher abstract and comparison discussion](https://doi.org/10.1021/acsestwater.5c00836): CC BY 4.0 per publisher; cited limited observations, no table/data copied. Accessed 2026-12-29.
 - E024: V. Campos; C. A. Tanaka; D. G. Marques; N. P. A. Granado (2025 online; npj Clean Water 9,2 (2026)), [version of record, abstract](https://doi.org/10.1038/s41545-025-00534-7): CC BY 4.0 publisher version, cite source; no imported dataset. Accessed 2026-12-29.
 - E025: Weixin Guan; Yaxuan Zhao; He Shan; Yan Zhe Wong; Chuxin Lei; Debapriyo Roy; Yuyang Wang; Xiaomeng Liu; Ghim Wei Ho; Keith P. Johnston; Guihua Yu (2026), [Nature Water, published June 9 2026, CrossMark current document](https://doi.org/10.1038/s44221-026-00645-6): version of record rights not fully verified, citation/limited facts only. Accessed 2026-12-29.
+
+## AW-M02C theoretical source
+- Richard M. Swanson (2023), [Heliyon 9 e17062](https://doi.org/10.1016/j.heliyon.2023.e17062), CC BY-NC-ND 4.0; citation and independently implemented mathematical facts only, no article material copied. Accessed 2026-12-29.
