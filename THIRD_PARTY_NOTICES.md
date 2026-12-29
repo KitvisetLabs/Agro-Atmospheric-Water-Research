@@ -348,3 +348,6 @@ Mupambwa, Handura, Howoses, Haulofu, Abaye, Miller, Kasarda, Maggs-Kölling, Mar
 
 ## AW-M04S sources
 Merlet, Doggaz, Ulanowski, Laporte, Abid & Lebental, Journal of Hazardous Materials Advances 23:101521 (Aug 2026), https://doi.org/10.1016/j.hazadv.2026.101521, publisher open access abstract, CC variant unverified; preprint https://doi.org/10.2139/ssrn.6888897 rights reserved; facts only.
+
+## AW-M02X sources
+Internal original method; relevant owner LM002 C28 p407 https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/6a58b3f03d14ec6a11d19d1a5a5c752a460698ad/datasets/drive-import/records/finance/LM-002-chulamani-financial-plan.jsonl#L407; see AW-M03D and AW-M03J. No third-party code or actual measurements.

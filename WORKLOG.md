@@ -358,3 +358,6 @@
 
 ## 2026-12-29 — AW-M04S Condensate contamination stress evidence and air-sensor nonidentification
 - [Condensate contamination stress evidence and air-sensor nonidentification](docs/AW_M04S_POLLUTION_QUALITY_GATES_2026-12-29.md): 2026 source pollutant observations plus adverse analytical proxy and denominator controls.
+
+## 2026-12-29 — AW-M02X Hybrid water supply reliability when shared failures are unknown
+- [Hybrid water supply reliability when shared failures are unknown](docs/AW_M02X_HYBRID_JOINT_FAILURE_2026-12-29.md): new original synthetic reliability gate with Fréchet bounds and finite joint table enumeration, extends reserve model.

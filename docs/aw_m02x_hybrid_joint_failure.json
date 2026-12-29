@@ -1,0 +1,16 @@
+{
+  "status": "SYNTHETIC_NOT_MEASURED",
+  "conditional_question": "at least one machine can independently meet the same fixed demand on a day",
+  "synthetic_days": 100,
+  "marginal_a_success": 70,
+  "marginal_b_success": 60,
+  "synthetic_service_target": 0.9,
+  "example_intersection_counts": [
+    30,
+    42,
+    60
+  ],
+  "actual_joint_delivery_series": null,
+  "actual_shared_cost": null,
+  "actual_local_reliability": null
+}

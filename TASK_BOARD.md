@@ -297,3 +297,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M04R IN_PROGRESS: [Namib fog gross-yield and usable-quality reversal](docs/AW_M04R_NAMIB_FOG_QUALITY_2026-12-29.md); compare treated accepted volumes and waste using matched source-water and energy balances, local agricultural limits.
 
 - AW-M04S IN_PROGRESS: [Condensate contamination stress evidence and air-sensor nonidentification](docs/AW_M04S_POLLUTION_QUALITY_GATES_2026-12-29.md); obtain paired field sample QA and independent water testing without creating hazardous exposure.
+
+- AW-M02X IN_PROGRESS: [Hybrid water supply reliability when shared failures are unknown](docs/AW_M02X_HYBRID_JOINT_FAILURE_2026-12-29.md); collect synchronized delivered-use measurements, joint failures, shared energy and storage, actual expense.
