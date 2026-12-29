@@ -571,3 +571,6 @@
 
 ## 2026-12-29 — AW-M04AB MXene bead water: differing analyte directions and mass-retention limits
 - [MXene bead water: differing analyte directions and mass-retention limits](docs/AW_M04AB_MXENE_BEAD_ANALYTE_CYCLE_SCOPE_2026-12-29.md): Source paired concentration changes and different bead solid retention; no unknown analyte or missing volume promoted.
+
+## 2026-12-29 — AW-M03AR Vibrating-fin VCR: efficiency versus instantaneous power and energy budget
+- [Vibrating-fin VCR: efficiency versus instantaneous power and energy budget](docs/AW_M03AR_VCR_AIRFLOW_POWER_BUDGET_SCOPE_2026-12-29.md): 97→161g/h, SEC1.79→1.59; inferred mean .174→.256kW, cap/energy budget distinct.

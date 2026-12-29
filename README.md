@@ -438,3 +438,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M02AN: MXene alginate field beads: uptake-to-liquid losses and improvement headroom](docs/AW_M02AN_MXENE_BEADS_FIELD_MASS_BALANCE_2026-12-29.md) — 2026 primary three nonconsecutive rooftop tests resolve uptake, released and liquid water; conditional desorption versus collection headroom.
 
 - [AW-M04AB: MXene bead water: differing analyte directions and mass-retention limits](docs/AW_M04AB_MXENE_BEAD_ANALYTE_CYCLE_SCOPE_2026-12-29.md) — Primary 2026 water before/after 20 cycles: Li decreases, Ti increases, low EC not every-analyte improvement.
+
+- [AW-M03AR: Vibrating-fin VCR: efficiency versus instantaneous power and energy budget](docs/AW_M03AR_VCR_AIRFLOW_POWER_BUDGET_SCOPE_2026-12-29.md) — 2026 publisher preview paired airflow outputs imply lower SEC but higher mean power; peak humid and vibration results separate.

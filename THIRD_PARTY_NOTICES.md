@@ -543,3 +543,6 @@ Original source navigation tool; uses only existing indexed records and owner co
 
 ## AW-M04AB sources
 - Tae Hui Park et al. (Chungnam National University and collaborators), Polymer Testing 163 (2026)109367, https://www.sciencedirect.com/science/article/pii/S0142941826002849, DOI 10.1016/j.polymertesting.2026.109367, CC BY 4.0 verified publisher license link, accessed 2026-12-29; source-specific data and original arithmetic only.
+
+## AW-M03AR sources
+- Muhammad I. Rashad, Anas M. Shishiny, Maya O. Mostafa, Youssef Mohab, Shehab Ahmed, Mohamed A. Farahat, J Water Process Engineering 81 (2026)109298, https://www.sciencedirect.com/science/article/abs/pii/S2214714425023712, DOI 10.1016/j.jwpe.2025.109298; Publisher preview only; redistribution rights unverified, citation and factual calculations only; accessed 2026-12-29. No full paper, figures or implementation copied.

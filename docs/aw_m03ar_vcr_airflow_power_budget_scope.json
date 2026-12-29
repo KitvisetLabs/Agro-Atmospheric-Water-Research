@@ -1,0 +1,54 @@
+{
+  "status": "SOURCE_PREVIEW_MATCHED_AIRFLOW_POWER_CONDITIONAL",
+  "research_owner": "Kanutsanan Pongpanna",
+  "source": {
+    "creator": "Muhammad I. Rashad, Anas M. Shishiny, Maya O. Mostafa, Youssef Mohab, Shehab Ahmed, Mohamed A. Farahat",
+    "doi": "10.1016/j.jwpe.2025.109298",
+    "url": "https://www.sciencedirect.com/science/article/abs/pii/S2214714425023712",
+    "license": "Publisher preview only; redistribution rights unverified, citation and factual calculations only",
+    "locator": "Abstract, conclusions and limitations preview",
+    "accessed": "2026-12-29"
+  },
+  "facts": {
+    "low_flow_kg_h": 0.097,
+    "high_flow_kg_h": 0.161,
+    "low_SEC_kWh_kg": 1.79,
+    "high_SEC_kWh_kg": 1.59,
+    "humid_peak_kg_h": 0.354,
+    "humid_peak_SEC": 0.885,
+    "humid_RH": 92,
+    "reported_vibration_SEC_range": [
+      0.79,
+      0.98
+    ],
+    "reported_vibration_SEC_reduction_pct_range": [
+      10,
+      30
+    ],
+    "direct_droplet_measurement": false,
+    "full_text_retrieved": false
+  },
+  "derived": {
+    "low_implied_kW": 0.17363,
+    "high_implied_kW": 0.25599,
+    "relative_power_change": 0.47434199159131474,
+    "relative_volume_change": 0.6597938144329898,
+    "relative_SEC_change": -0.11173184357541899,
+    "humid_implied_kW": 0.31329,
+    "synthetic_1kWh_budget_kg": [
+      0.5586592178770949,
+      0.6289308176100629
+    ],
+    "synthetic_200W_cap_admissible": [
+      true,
+      false
+    ]
+  },
+  "gates": {
+    "actual_startup_power": false,
+    "paired_vibration_effect_verified": false,
+    "actual_lifetime_or_cost": false,
+    "quality_verified": false,
+    "field_deployment": false
+  }
+}
