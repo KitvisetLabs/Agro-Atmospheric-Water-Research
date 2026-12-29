@@ -866,3 +866,6 @@
 
 ## 2026-12-29 — AW-G03AJ Sorbent capital amortization source-scope ambiguity
 - [Sorbent capital amortization source-scope ambiguity](docs/AW_G03AJ_SORBENT_AMORTIZATION_SCOPE.md): conditional ten-cycle $3.985/kg versus source $2.65; no correction.
+
+## 2026-12-29 — AW-M01BG Peru seasonal fog collector observed interval
+- [Peru seasonal fog collector observed interval](docs/AW_M01BG_PERU_SEASONAL_FOG_SCOPE.md): observed dry/rainy collection ratio .526; no annual extrapolation.

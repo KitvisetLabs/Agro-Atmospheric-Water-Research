@@ -611,3 +611,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M02BH IN_PROGRESS: [Passive solar device measured water recovery and area scope](docs/AW_M02BH_PASSIVE_DEVICE_RECOVERY.md); resolve effective area and exact fan boundary.
 
 - AW-G03AJ IN_PROGRESS: [Sorbent capital amortization source-scope ambiguity](docs/AW_G03AJ_SORBENT_AMORTIZATION_SCOPE.md); obtain cost calculation cycle denominator and matched useful life.
+
+- AW-M01BG IN_PROGRESS: [Peru seasonal fog collector observed interval](docs/AW_M01BG_PERU_SEASONAL_FOG_SCOPE.md); verify mesh area, precipitation attribution and accepted irrigation lots.

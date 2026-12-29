@@ -627,3 +627,5 @@ Use [CITATION.cff](CITATION.cff) for the owner-led original research repository 
 - [AW-M02BH: Passive solar device measured water recovery and area scope](docs/AW_M02BH_PASSIVE_DEVICE_RECOVERY.md) — field liquid recovery and outer footprint distinct from reported solar area.
 
 - [AW-G03AJ: Sorbent capital amortization source-scope ambiguity](docs/AW_G03AJ_SORBENT_AMORTIZATION_SCOPE.md) — reported sorbent cost and cycle count not full LCOW.
+
+- [AW-M01BG: Peru seasonal fog collector observed interval](docs/AW_M01BG_PERU_SEASONAL_FOG_SCOPE.md) — matched 16-day seasonal gross totals.

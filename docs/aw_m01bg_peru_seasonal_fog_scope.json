@@ -1,0 +1,20 @@
+{
+  "source": "https://doi.org/10.18687/LEIRD2024.1.1.367",
+  "days_each": 16,
+  "rainy_total_l": 140.15,
+  "dry_total_l": 73.7,
+  "rainy_daily_range": [
+    5.3,
+    16.4
+  ],
+  "dry_daily_range": [
+    1.8,
+    7.9
+  ],
+  "rainy_mean": 8.759375,
+  "dry_mean": 4.60625,
+  "dry_rainy_ratio": 0.5258651444880486,
+  "mesh_area": null,
+  "actual_accepted_l": null,
+  "annual_yield": null
+}
