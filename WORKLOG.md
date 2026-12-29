@@ -241,3 +241,6 @@
 
 ## 2026-12-29 — AW-M02Q Cold-dry desiccant wheel actual diurnal output
 - [Cold-dry desiccant wheel actual diurnal output](docs/AW_M02Q_WHEEL_DIURNAL_BOUNDARY_2026-12-29.md): actual diurnal volume normalized against sorbent mass; computed implied energy and lower air mass under explicit inventory assumptions.
+
+## 2026-12-29 — AW-M01U Hybrid fog fiber gross collection and mechanical tradeoff
+- [Hybrid fog fiber gross collection and mechanical tradeoff](docs/AW_M01U_HYBRID_FIBER_COLLECTION_BOUNDARY_2026-12-29.md): source lab rates and mechanical comparison, retention cost reversal independent of doctrine.

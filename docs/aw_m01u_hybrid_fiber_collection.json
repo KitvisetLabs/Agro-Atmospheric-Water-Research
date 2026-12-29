@@ -1,0 +1,32 @@
+{
+  "source": "https://doi.org/10.3390/polym18030425",
+  "duration_h": 2.5,
+  "saturation_h_approx": 1,
+  "gross_rate_mg_cm2_h": {
+    "hybrid": 127,
+    "TPU": 75,
+    "CA": 74
+  },
+  "rate_reported_variation": [
+    12,
+    2,
+    5
+  ],
+  "hybrid_gross_includes_retained": true,
+  "mechanical_MPa": {
+    "TPU": 0.96,
+    "hybrid": 1.02
+  },
+  "hybrid_toughness_relative_approx": 0.2,
+  "synthetic_collected_share": {
+    "hybrid": 0.5,
+    "TPU": 0.9
+  },
+  "actual_field": {
+    "yield": null,
+    "accepted_fraction": null,
+    "lifetime": null,
+    "cost": null,
+    "leachate": null
+  }
+}

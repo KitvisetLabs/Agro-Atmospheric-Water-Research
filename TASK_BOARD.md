@@ -225,3 +225,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M02P IN_PROGRESS: [Single-bed sorption annual-output source conflict](docs/AW_M02P_SINGLE_BED_ANNUAL_CONFLICT_2026-12-29.md); locate full article and original aggregation units before adopting annual production values; keep accepted yield unknown.
 
 - AW-M02Q IN_PROGRESS: [Cold-dry desiccant wheel actual diurnal output](docs/AW_M02Q_WHEEL_DIURNAL_BOUNDARY_2026-12-29.md); obtain full time series, energy boundary, water acceptance and paid local cost before annualization.
+
+- AW-M01U IN_PROGRESS: [Hybrid fog fiber gross collection and mechanical tradeoff](docs/AW_M01U_HYBRID_FIBER_COLLECTION_BOUNDARY_2026-12-29.md); verify directly collected fraction, weathered tensile behavior and water quality in matched natural fog before cost claim.

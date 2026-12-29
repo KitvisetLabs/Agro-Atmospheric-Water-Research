@@ -240,3 +240,6 @@ Palomba et al., Journal of Water Process Engineering 91,110566 (2026), https://d
 
 ## AW-M02Q sources
 Liu, Du, Zhang, Jiang & Wang, Device corrected proof available 19 Nov 2026, https://doi.org/10.1016/j.device.2026.101361; publisher preview only, license unverified; facts and independent calculations.
+
+## AW-M01U sources
+Knapczyk-Korczak, Marszalik, Gajek & Stachewicz, Polymers 18(3),425 (2026), https://doi.org/10.3390/polym18030425, open access CC BY; limited numerical facts only.

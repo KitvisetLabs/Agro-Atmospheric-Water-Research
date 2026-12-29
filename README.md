@@ -236,3 +236,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M02P: Single-bed sorption annual-output source conflict](docs/AW_M02P_SINGLE_BED_ANNUAL_CONFLICT_2026-12-29.md) — primary abstract conflicts with highlights and project summary by >2500x; neither annual rate is field measured.
 
 - [AW-M02Q: Cold-dry desiccant wheel actual diurnal output](docs/AW_M02Q_WHEEL_DIURNAL_BOUNDARY_2026-12-29.md) — actual 24-hour winter run separated from peak rate and minimum energy tests.
+
+- [AW-M01U: Hybrid fog fiber gross collection and mechanical tradeoff](docs/AW_M01U_HYBRID_FIBER_COLLECTION_BOUNDARY_2026-12-29.md) — actual retained-water-inclusive rate plus fivefold toughness loss, independent usable-output reversal.
