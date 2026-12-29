@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "fce23f61b4b94b09daa5507c932171255d05f96d",
-  "coverage": "172 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "bc96e5ce59e4c60967f87ee0c57632d9972bf0a2",
+  "coverage": "175 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -2078,6 +2078,42 @@
       ],
       "scripts": [
         "scripts/aw_g03x_kc_pg_acceptance_dependency_interval.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01AM",
+      "document": "docs/AW_M01AM_HIERARCHICAL_FILM_EVENT_DUTY_2026-12-29.md",
+      "program": "AW-M01",
+      "records": [
+        "docs/aw_m01am_hierarchical_film_event_duty.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01am_hierarchical_film_event_duty.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03AS",
+      "document": "docs/AW_M03AS_CONTINUOUS_LICL_FIELD_SOURCE_CONFLICT_2026-12-29.md",
+      "program": "AW-M03",
+      "records": [
+        "docs/aw_m03as_continuous_licl_field_source_conflict.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03as_continuous_licl_field_source_conflict.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02AO",
+      "document": "docs/AW_M02AO_WOOD_SPONGE_COGENERATION_POWER_SCOPE_2026-12-29.md",
+      "program": "AW-M02",
+      "records": [
+        "docs/aw_m02ao_wood_sponge_cogeneration_power_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02ao_wood_spong_cogeneration_power_scope.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -4979,6 +5015,45 @@
         "gates"
       ],
       "declared_status": "SYNTHETIC_DEPENDENCE_SENSITIVITY"
+    },
+    {
+      "path": "docs/aw_m01am_hierarchical_film_event_duty.json",
+      "blob": "d8be41bd6594914eace86b4d009980c64b9c2dfd",
+      "top_level_fields": [
+        "status",
+        "research_owner",
+        "source",
+        "facts",
+        "derived",
+        "gates"
+      ],
+      "declared_status": "FIELD_EVENT_DUTY_AND_LAB_SOURCE_ROLE"
+    },
+    {
+      "path": "docs/aw_m03as_continuous_licl_field_source_conflict.json",
+      "blob": "861ab73379a6a9f5d4f90fcc521eaa45baa5b28e",
+      "top_level_fields": [
+        "status",
+        "research_owner",
+        "source",
+        "facts",
+        "derived",
+        "gates"
+      ],
+      "declared_status": "FIELD_YIELD_SOURCE_SECTION_CONFLICT_HELD"
+    },
+    {
+      "path": "docs/aw_m02ao_wood_sponge_cogeneration_power_scope.json",
+      "blob": "39bd8e9f2a9eb3643ca07565129b119114a73df3",
+      "top_level_fields": [
+        "status",
+        "research_owner",
+        "source",
+        "facts",
+        "derived",
+        "gates"
+      ],
+      "declared_status": "COGENERATION_OUTPUT_AND_LOAD_SCOPE"
     }
   ],
   "snapshot_blob_index": {
@@ -5506,6 +5581,15 @@
     "scripts/aw_m03ar_vcr_airflow_power_budget_scope.test.mjs": "3f185aab00cf42809a1cc1e2ccbc5a015b32fd12",
     "docs/AW_G03X_KC_PG_ACCEPTANCE_DEPENDENCY_INTERVAL_2026-12-29.md": "68031d573ab3c13c24cb3378e934d83f91155dad",
     "docs/aw_g03x_kc_pg_acceptance_dependency_interval.json": "b6a822376264ca09a23cd659366bcf2572e8a570",
-    "scripts/aw_g03x_kc_pg_acceptance_dependency_interval.test.mjs": "b29c33892ca4c39c7d170e8b677cf2888f29b4a7"
+    "scripts/aw_g03x_kc_pg_acceptance_dependency_interval.test.mjs": "b29c33892ca4c39c7d170e8b677cf2888f29b4a7",
+    "docs/AW_M01AM_HIERARCHICAL_FILM_EVENT_DUTY_2026-12-29.md": "a97796a94220447bf6a89c945c97252a2e394ce0",
+    "docs/aw_m01am_hierarchical_film_event_duty.json": "d8be41bd6594914eace86b4d009980c64b9c2dfd",
+    "scripts/aw_m01am_hierarchical_film_event_duty.test.mjs": "43a29d592151a59b420d447fee6f58e7a00a73e4",
+    "docs/AW_M03AS_CONTINUOUS_LICL_FIELD_SOURCE_CONFLICT_2026-12-29.md": "a980ef4756b29984f38f6de8ef451e957c02a571",
+    "docs/aw_m03as_continuous_licl_field_source_conflict.json": "861ab73379a6a9f5d4f90fcc521eaa45baa5b28e",
+    "scripts/aw_m03as_continuous_licl_field_source_conflict.test.mjs": "7f6f89e2e95f2724dea747f9744e93a97e8e07c6",
+    "docs/AW_M02AO_WOOD_SPONGE_COGENERATION_POWER_SCOPE_2026-12-29.md": "c72dc82f8a110779ba0cb3ac8efce02d56ed68ff",
+    "docs/aw_m02ao_wood_sponge_cogeneration_power_scope.json": "39bd8e9f2a9eb3643ca07565129b119114a73df3",
+    "scripts/aw_m02ao_wood_spong_cogeneration_power_scope.test.mjs": "0f5588c879a4648b28b3c20d90d2ccf95448f33d"
   }
 }
