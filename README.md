@@ -167,3 +167,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M04G: particulate water-quality source and volume confound](docs/AW_M04G_PARTICULATE_QUALITY_MASS_2026-12-29.md) — site-dependent associations and mass/concentration synthetic counterexample.
 
 - [AW-M03H: robust daily delivery, mass vs cost](docs/AW_M03H_ROBUST_MASS_VS_COST_2026-12-29.md) — hypothetical exact optimization and source limitations, no actual local mixture.
+
+- [AW-M03I: owned solar opportunity-cost sensitivity](docs/AW_M03I_EXISTING_SOLAR_OPPORTUNITY_COST_2026-12-29.md) — model assumption verified and hypothetical ranking reversal, actual local price unknown.

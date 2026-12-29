@@ -128,3 +128,6 @@ Do not interpret an empty table as confirmation that the repository contains no 
 
 ## AW-M03H source reference
 - E055 Charles Harriman, Qia Ke, Thijs J. H. Vlugt, Ashlee J. Howarth, Cory M. Simon, [ACS Engineering Au 5(6),707–725 (2025)](https://doi.org/10.1021/acsengineeringau.5c00051), open hosted text, exact reuse grant unverified; cite authors' model concept/limited factual outputs, independently authored solver and invented inputs. Accessed 2026-12-29.
+
+## AW-M03I source extension
+- AW-M01-E004 Natalie Gayoso, Emily Moylan, Wenny Noha, Jingjing Wang, Anjali Mulchandani, [ACS ES&T Engineering 4(7),1769–1780 (2024)](https://doi.org/10.1021/acsestengg.4c00098), CC BY-NC-ND 4.0 article, source scenario facts and own hypothetical arithmetic, no source code or data copied. Accessed 2026-12-29.

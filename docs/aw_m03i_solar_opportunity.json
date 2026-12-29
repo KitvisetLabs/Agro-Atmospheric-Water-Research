@@ -1,0 +1,66 @@
+{
+  "task_id": "AW-M03I",
+  "input_main": "0a8129cd68fc896930aa67e94d5336d7d46b3660",
+  "source": {
+    "id": "AW-M01-E004",
+    "authors": "Natalie Gayoso, Emily Moylan, Wenny Noha, Jingjing Wang, Anjali Mulchandani",
+    "doi": "https://doi.org/10.1021/acsestengg.4c00098",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11250088/",
+    "version": "ACS ES&T Engineering 4(7),1769–1780 (2024), full article §§2.4,3.2–3.3, Figs.4–6, eqs.10–12",
+    "rights": "CC BY-NC-ND 4.0, limited source facts and independent calculations, no original code/data imported",
+    "accessed": "2026-12-29"
+  },
+  "reported_scenario_model": {
+    "existing_PV_electricity_operating_cost_USD_kWh": 0,
+    "grid_cost_USD_kWh": 0.13,
+    "monthly_analysis_existing_AWG": true,
+    "assumed_AWG_lifetime_years": 10,
+    "assumed_PV_lifetime_years": 25,
+    "annual_model": [
+      {
+        "climate": "arid",
+        "grid_USD_L": 0.17,
+        "existing_PV_USD_L": 0.09,
+        "new_PV_USD_L": 0.4,
+        "grid_less_existing_gap_USD_L": 0.08000000000000002,
+        "new_minus_grid_USD_L": 0.23
+      },
+      {
+        "climate": "temperate",
+        "grid_USD_L": 0.09,
+        "existing_PV_USD_L": 0.04,
+        "new_PV_USD_L": 0.17,
+        "grid_less_existing_gap_USD_L": 0.049999999999999996,
+        "new_minus_grid_USD_L": 0.08000000000000002
+      },
+      {
+        "climate": "tropical",
+        "grid_USD_L": 0.06,
+        "existing_PV_USD_L": 0.02,
+        "new_PV_USD_L": 0.1,
+        "grid_less_existing_gap_USD_L": 0.039999999999999994,
+        "new_minus_grid_USD_L": 0.04000000000000001
+      }
+    ]
+  },
+  "synthetic_opportunity_cost": {
+    "assumed_energy_kWh_L": 0.8,
+    "example_opportunity_prices_USD_kWh": [
+      0,
+      0.03,
+      0.1
+    ],
+    "tropical_base_existing_PV_USD_L": 0.02,
+    "tropical_grid_USD_L": 0.06,
+    "tropical_threshold_hypothetical_USD_kWh": 0.04999999999999999,
+    "example_results": [
+      0.02,
+      0.044,
+      0.10000000000000002
+    ]
+  },
+  "actual_local_energy_per_usable_L": null,
+  "actual_local_PV_opportunity_price": null,
+  "actual_current_installed_capital": null,
+  "actual_local_LCOW": null
+}

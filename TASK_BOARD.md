@@ -157,3 +157,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M04G IN_PROGRESS: [particulate quality study and EPA reference scope](docs/AW_M04G_PARTICULATE_QUALITY_MASS_2026-12-29.md), 10 checks, local quality/cost unknown.
 
 - AW-M03H IN_PROGRESS: [source and exact toy optimization](docs/AW_M03H_ROBUST_MASS_VS_COST_2026-12-29.md); 19 assertions, material-cost reversal and unknown-day hold, local LCOW unknown.
+
+- AW-M03I IN_PROGRESS: [E004 full cost source boundary](docs/AW_M03I_EXISTING_SOLAR_OPPORTUNITY_COST_2026-12-29.md), 17 assertions; actual paid/opportunity energy and local LCOW null.

@@ -133,3 +133,6 @@
 
 ## 2026-12-29 — AW-M03H mass and material cost objective reversal
 - [Harriman et al. 2025](https://doi.org/10.1021/acsengineeringau.5c00051), [source audit and original LP check](docs/AW_M03H_ROBUST_MASS_VS_COST_2026-12-29.md); source mixed/single examples, toy cost reversal and recovery, 19 assertions.
+
+## 2026-12-29 — AW-M03I PV opportunity cost
+- [Gayoso et al. 2024](https://doi.org/10.1021/acsestengg.4c00098), [source boundary and new test](docs/AW_M03I_EXISTING_SOLAR_OPPORTUNITY_COST_2026-12-29.md); owned PV $0/kWh assumption and hypothetical conditional cost reversal, 17 checks.
