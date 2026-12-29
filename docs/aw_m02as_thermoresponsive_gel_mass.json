@@ -1,0 +1,38 @@
+{
+  "status": "SOURCE_PREVIEW_MASS_BOUNDARY",
+  "source": {
+    "authors": "Lu et al.",
+    "doi": "https://doi.org/10.1016/j.seppur.2026.140336",
+    "accessed": "2026-12-29",
+    "scope": "abstract and section snippets"
+  },
+  "reported": {
+    "lab_uptake_g_g": [
+      0.58,
+      1.62
+    ],
+    "lab_release_fraction": 0.73,
+    "lab_release_h": 4,
+    "lcst_C": 38,
+    "surface_C": 66.2,
+    "lab_cycles": 10,
+    "field_uptake_g_g": 0.74,
+    "field_collected_g": 0.82
+  },
+  "synthetic": {
+    "no_previous_inventory": true,
+    "condensation_recovery": [
+      1,
+      0.8
+    ],
+    "lab_release_applies_to_field": false
+  },
+  "unknown": [
+    "field sorbent dry mass and matching uptake",
+    "field release fraction and retained inventory",
+    "condensation/storage recovery",
+    "whole solar/energy input and quality",
+    "long-run cyclic lifetime"
+  ],
+  "actual_lcow": null
+}

@@ -465,3 +465,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M01AQ IN_PROGRESS: [Thai TEC prototype actual low yield and arithmetic audit](docs/AW-M01AQ-KMUTNB-TEC-NEGATIVE-RESULT-2026-12-29.md); obtain duty-integrated electricity and natural-air mass balance; preserve low-yield result.
 
 - AW-M03AW IN_PROGRESS: [Thai TEC prototype budget versus accepted water cost sensitivity](docs/AW-M03AW-KMUTNB-TEC-BUDGET-BOUNDARY-2026-12-29.md); verify installed vs experimental component scope and separately meter actual lifetime cost.
+
+- AW-M02AS IN_PROGRESS: [Thermoresponsive gel release to collected-water mass balance](docs/AW-M02AS-THERMORESPONSIVE-GEL-MASS-2026-12-29.md); obtain exact dry mass, paired field cycle, condensation and retained water.

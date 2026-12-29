@@ -606,3 +606,6 @@ Original source navigation tool; uses only existing indexed records and owner co
 
 ## AW-M03AW sources
 - ชานนท์ พิการัตน์, เวทิศ วงชารี, สุนิธิ ดอกพรมลา, KMUTNB AM-2567-005, [project] https://mae.eng.kmutnb.ac.th/projects/cmoi2lo6s0010ncyrxlqtgt9l ; [thesis appendix A] https://mae.eng.kmutnb.ac.th/api/files/projects/cmoi2lo6s0010ncyrxlqtgt9l/FINAL-AM-2568-005-2a59fd80.Final_file.043011.pdf#page=102 and printed pp2,69–72 (accessed 2026-12-29; university copyright; factual citation/independent arithmetic only).
+
+## AW-M02AS sources
+- Xueying Lu, Zhihu Ma, Ling Gong, Qiuyue Fan, Zhen Zhao, Xu Li, Zhiming Liu (2026), Thermo-responsive photothermal hydrogel with hygroscopic networks for solar-driven atmospheric water harvesting, https://doi.org/10.1016/j.seppur.2026.140336 (publisher abstract and snippets, issue 21 December 2026, accessed 29 Dec; rights not verified; reference only).

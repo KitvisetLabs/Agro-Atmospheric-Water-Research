@@ -643,3 +643,6 @@
 
 ## 2026-12-29 — AW-M03AW Thai TEC prototype budget versus accepted water cost sensitivity
 - [Thai TEC prototype budget versus accepted water cost sensitivity](docs/AW-M03AW-KMUTNB-TEC-BUDGET-BOUNDARY-2026-12-29.md): source itemized 17,107 baht vs 10,000 budget; hypothetical capex per liter differs by factor168 when target is substituted for measured eight-hour yield.
+
+## 2026-12-29 — AW-M02AS Thermoresponsive gel release to collected-water mass balance
+- [Thermoresponsive gel release to collected-water mass balance](docs/AW-M02AS-THERMORESPONSIVE-GEL-MASS-2026-12-29.md): field total 0.82g not g/g; minimum sorbent mass conditional on no stored inventory, ten cycles not lifetime.
