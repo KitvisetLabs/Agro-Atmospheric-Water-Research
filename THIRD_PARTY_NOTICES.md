@@ -846,3 +846,6 @@ Muhlisah, Jusmawandi & Tarman (2025), [Fakfak Cloudfisher](https://doi.org/10.61
 
 ## AW-M01BI sources
 Muhlisah, Jusmawandi & Tarman (2025), [Fakfak Cloudfisher](https://doi.org/10.61132/konstruksi.v3i2.959), [Table2 pp187–188](https://journal.aritekin.or.id/index.php/Konstruksi/article/download/959/1182#page=10); original grouped aggregates only, reuse license unverified. Accessed 2026-12-29.
+
+## AW-M03BO sources
+Ma, Zhang, Wei, Wen, Duan, Gu, Lu, Xu, Hu & Qu (2026), [Surface charge modulated hydrogel for faster atmospheric water harvesting](https://doi.org/10.1016/j.watres.2026.125330), [PubMed author abstract](https://pubmed.ncbi.nlm.nih.gov/41610688/); source rights unverified, facts and original derivation. Accessed 2026-12-29.

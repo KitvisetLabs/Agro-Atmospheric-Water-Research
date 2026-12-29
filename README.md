@@ -641,3 +641,5 @@ Use [CITATION.cff](CITATION.cff) for the owner-led original research repository 
 - [AW-G03AK: Fakfak historical water purchase comparator](docs/AW_G03AK_FAKFAK_PAID_WATER_BOUND.md) — historical avoided purchase upper scenario for collected water.
 
 - [AW-M01BI: Fakfak nonrain weather-stratified collection](docs/AW_M01BI_FAKFAK_STRATIFIED_COLLECTION.md) — paired 11 cloudy and 14 clear recorded intervals.
+
+- [AW-M03BO: Surface-charge hydrogel uptake and cycle timing](docs/AW_M03BO_SURFACE_CHARGE_CYCLE_SCOPE.md) — measured material uptake and hypothetical full-cycle speedup separated.

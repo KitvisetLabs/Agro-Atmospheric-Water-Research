@@ -887,3 +887,6 @@
 
 ## 2026-12-29 — AW-M01BI Fakfak nonrain weather-stratified collection
 - [Fakfak nonrain weather-stratified collection](docs/AW_M01BI_FAKFAK_STRATIFIED_COLLECTION.md): both mesh contrasts preserved under visible weather strata, missing rain remains excluded.
+
+## 2026-12-29 — AW-M03BO Surface-charge hydrogel uptake and cycle timing
+- [Surface-charge hydrogel uptake and cycle timing](docs/AW_M03BO_SURFACE_CHARGE_CYCLE_SCOPE.md): 44% kinetics increase not 44% daily water gain.

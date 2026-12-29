@@ -625,3 +625,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-G03AK IN_PROGRESS: [Fakfak historical water purchase comparator](docs/AW_G03AK_FAKFAK_PAID_WATER_BOUND.md); obtain actual purchased input and matching accepted volume, current prices not inferred.
 
 - AW-M01BI IN_PROGRESS: [Fakfak nonrain weather-stratified collection](docs/AW_M01BI_FAKFAK_STRATIFIED_COLLECTION.md); verify independent weather classification and paid accepted batches.
+
+- AW-M03BO IN_PROGRESS: [Surface-charge hydrogel uptake and cycle timing](docs/AW_M03BO_SURFACE_CHARGE_CYCLE_SCOPE.md); obtain paired sorption-release-condensation actual schedule.
