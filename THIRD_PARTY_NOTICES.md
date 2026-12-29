@@ -873,3 +873,6 @@ Lee, Nah, Wang, Chi, Kim, Zhang & Yang (2025), [Highly Scalable, Raspberry-Like 
 
 ## AW-G03AM sources
 Danışmaz & Alhurmuzi (2024), [Kirkuk solar-powered single-slope apparatus](https://doi.org/10.1016/j.jrras.2024.100998), Table2 §3.6 eq36–44, publisher CC label subtype unverified; original reproduction no figures copied. Accessed 2026-12-30 ICT.
+
+## AW-M04AX sources
+Kaplan, Gozlan, Kira & Avisar (2024), [Interactions between volatile air pollutants and atmospheric water production](https://doi.org/10.1016/j.chemosphere.2024.143399), [author abstract](https://pubmed.ncbi.nlm.nih.gov/39321888/) and publisher section snippets; reuse license unverified. Original scenario only. Accessed 2026-12-30 ICT.

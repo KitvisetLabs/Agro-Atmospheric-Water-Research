@@ -1,0 +1,34 @@
+{
+  "source": "https://doi.org/10.1016/j.chemosphere.2024.143399",
+  "controlled_temperature_c": [
+    36,
+    9
+  ],
+  "controlled_rh_percent": [
+    45,
+    11
+  ],
+  "reported_transfer_drivers": [
+    "hydrogen_bond_formation",
+    "polarity",
+    "Henry_constant",
+    "solubility",
+    "relative_humidity"
+  ],
+  "scenario": {
+    "gross_l": [
+      1,
+      2
+    ],
+    "arbitrary_concentration_unit_l": [
+      1,
+      0.8
+    ],
+    "load": [
+      1,
+      1.6
+    ]
+  },
+  "actual_concentrations": null,
+  "actual_acceptance": null
+}

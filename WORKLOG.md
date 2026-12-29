@@ -914,3 +914,6 @@
 
 ## 2026-12-30 — AW-G03AM Kirkuk capital recovery and annual yield denominator audit
 - [Kirkuk capital recovery and annual yield denominator audit](docs/AW_G03AM_KIRKUK_ANNUAL_COST_SCOPE.md): reported costs imply ~22kg/year each from stated annual factor; November-area extrap distinct.
+
+## 2026-12-30 — AW-M04AX VOC transfer versus gross water generation gate
+- [VOC transfer versus gross water generation gate](docs/AW_M04AX_VOC_TRANSFER_SCOPE.md): source controlled and ambient comparisons; illustrative pollutant load not equivalent to concentration.

@@ -643,3 +643,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M04AW IN_PROGRESS: [Microbead device collected fraction and ion-panel limits](docs/AW_M04AW_MICROBEAD_ACTUAL_ION_SCOPE.md); obtain full independent chemistry, microbiology and cycle-specific accepted mass.
 
 - AW-G03AM IN_PROGRESS: [Kirkuk capital recovery and annual yield denominator audit](docs/AW_G03AM_KIRKUK_ANNUAL_COST_SCOPE.md); retrieve original daily quantity used in equation43 and accepted yearly yield.
+
+- AW-M04AX IN_PROGRESS: [VOC transfer versus gross water generation gate](docs/AW_M04AX_VOC_TRANSFER_SCOPE.md); pair measured air chemistry, condensate mass and intended-use qualification.

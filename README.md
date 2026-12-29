@@ -659,3 +659,5 @@ Use [CITATION.cff](CITATION.cff) for the owner-led original research repository 
 - [AW-M04AW: Microbead device collected fraction and ion-panel limits](docs/AW_M04AW_MICROBEAD_ACTUAL_ION_SCOPE.md) — released versus collected, one outdoor batch and limited ion analysis.
 
 - [AW-G03AM: Kirkuk capital recovery and annual yield denominator audit](docs/AW_G03AM_KIRKUK_ANNUAL_COST_SCOPE.md) — reproduced source annual cost factor and implied yield basis; no annual measured claim.
+
+- [AW-M04AX: VOC transfer versus gross water generation gate](docs/AW_M04AX_VOC_TRANSFER_SCOPE.md) — compound-specific transfer and humidity sensitivity, no universal air-water rule.
