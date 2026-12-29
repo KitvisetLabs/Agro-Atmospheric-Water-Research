@@ -514,3 +514,5 @@
 
 ## 2026-12-29 — AW-G03V Reciprocal inventory timing: retained stock is not delivered benefit
 - [Reciprocal inventory timing: retained stock is not delivered benefit](docs/AW_G03V_KC_PG_TIMING_STOCK_COST_BOUNDARY_2026-12-29.md): KC overflow falls320L, ending stock rises320L, served unchanged; PG same160 cost40 deliveries, recoverable stock hypothetical denominator80 vs60 yields2 vs2.667; no observed delivered benefit.
+
+- 2026-12-29 ICT: Research owner Kanutsanan Pongpanna; refreshed navigation at `99a63bf4d012c79e135f3c51d97f3bc070de16f6`; 154 packets, 471 blob identities, 156 records. Exact sources, quality and deployment boundaries retained. New commit messages carry owner attribution rather than asserting a digital signature.

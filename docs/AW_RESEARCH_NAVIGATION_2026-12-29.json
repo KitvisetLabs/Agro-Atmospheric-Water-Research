@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "6e4066e936f99c7dd9118033e786d26deeec2d7b",
-  "coverage": "149 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "99a63bf4d012c79e135f3c51d97f3bc070de16f6",
+  "coverage": "154 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -1802,6 +1802,66 @@
       ],
       "scripts": [
         "scripts/aw_g03u_kc_pg_storage_acceptance.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02AH",
+      "document": "docs/AW_M02AH_PEC_CYCLE_DUTY_BOUNDARY_2026-12-29.md",
+      "program": "AW-M02",
+      "records": [
+        "docs/aw_m02ah_pec_cycle_duty_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02ah_pec_cycle_duty_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03AL",
+      "document": "docs/AW_M03AL_ATACAMA_FIELD_COST_BOUNDARY_2026-12-29.md",
+      "program": "AW-M03",
+      "records": [
+        "docs/aw_m03al_atacama_field_cost_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03al_atacama_field_cost_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03AM",
+      "document": "docs/AW_M03AM_SUBSURFACE_POWER_PAYBACK_AUDIT_2026-12-29.md",
+      "program": "AW-M03",
+      "records": [
+        "docs/aw_m03am_subsurface_power_payback_audit.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03am_subsurface_power_payback_audit.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04Y",
+      "document": "docs/AW_M04Y_SUBSURFACE_EXPERIMENT_EVIDENCE_BOUNDARY_2026-12-29.md",
+      "program": "AW-M04",
+      "records": [
+        "docs/aw_m04y_subsurface_experiment_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04y_subsurface_experiment_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03V",
+      "document": "docs/AW_G03V_KC_PG_TIMING_STOCK_COST_BOUNDARY_2026-12-29.md",
+      "program": "AW-G03",
+      "records": [
+        "docs/aw_g03v_kc_pg_timing_stock_cost_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03v_kc_pg_timing_stock_cost_boundary.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -4398,6 +4458,74 @@
         "gates"
       ],
       "declared_status": "CROSS_REPO_PINNED_ARITHMETIC_SYNTHETIC_STORAGE"
+    },
+    {
+      "path": "docs/aw_m02ah_pec_cycle_duty_boundary.json",
+      "blob": "2c94bbcd57951262a07edf7964af70fa9e06aa3b",
+      "top_level_fields": [
+        "status",
+        "research_owner",
+        "source",
+        "lab",
+        "field",
+        "derived",
+        "gates"
+      ],
+      "declared_status": "SOURCE_LAB_AND_FIELD_DUTY_ARITHMETIC"
+    },
+    {
+      "path": "docs/aw_m03al_atacama_field_cost_boundary.json",
+      "blob": "727bf573f0cae862c03d2e5591953545cb4f27b1",
+      "top_level_fields": [
+        "status",
+        "research_owner",
+        "source",
+        "field",
+        "scenarios",
+        "result",
+        "gates"
+      ],
+      "declared_status": "FIELD_SOURCE_CAPEX_ONLY_HYPOTHETICAL"
+    },
+    {
+      "path": "docs/aw_m03am_subsurface_power_payback_audit.json",
+      "blob": "5d09558525f2d2f45765b51da8dea5dfdad1f45a",
+      "top_level_fields": [
+        "status",
+        "research_owner",
+        "source",
+        "facts",
+        "derived",
+        "gates"
+      ],
+      "declared_status": "SOURCE_SIMULATION_COST_CONFLICT_AUDIT"
+    },
+    {
+      "path": "docs/aw_m04y_subsurface_experiment_boundary.json",
+      "blob": "f8b4cb4eeb4cb1979f4f5089bc858bed6266a025",
+      "top_level_fields": [
+        "status",
+        "research_owner",
+        "source",
+        "reported",
+        "derived",
+        "gates"
+      ],
+      "declared_status": "EXPERIMENTAL_SOURCE_WITH_NONMATCHED_ROLES"
+    },
+    {
+      "path": "docs/aw_g03v_kc_pg_timing_stock_cost_boundary.json",
+      "blob": "4c7841ff231d5e5968f30d293ea4ab6e39e19215",
+      "top_level_fields": [
+        "status",
+        "research_owner",
+        "pins",
+        "KC",
+        "PG",
+        "result",
+        "gates"
+      ],
+      "declared_status": "EXACT_RECIPROCAL_SYNTHETIC_INVENTORY_COST_CONTROL"
     }
   ],
   "snapshot_blob_index": {
@@ -4856,6 +4984,21 @@
     "scripts/aw_m02ag_hydrogel_factorial_humidity.test.mjs": "37b9404a55a13b2af82600b311daf939f4ddacb6",
     "docs/AW_G03U_KC_PG_STORAGE_AND_ACCEPTANCE_2026-12-29.md": "75abc43ff2acda9d1a5d655aa6d87103ce3d1373",
     "docs/aw_g03u_kc_pg_storage_acceptance.json": "5b25f43ad3577bd15af69279c4d304458dbdaa35",
-    "scripts/aw_g03u_kc_pg_storage_acceptance.test.mjs": "d0fae2ca3afea6eda473c48267a3083d4d872aaa"
+    "scripts/aw_g03u_kc_pg_storage_acceptance.test.mjs": "d0fae2ca3afea6eda473c48267a3083d4d872aaa",
+    "docs/AW_M02AH_PEC_CYCLE_DUTY_BOUNDARY_2026-12-29.md": "4f029603bc5acdaaba7518cc7ed46f5782e988ba",
+    "docs/aw_m02ah_pec_cycle_duty_boundary.json": "2c94bbcd57951262a07edf7964af70fa9e06aa3b",
+    "scripts/aw_m02ah_pec_cycle_duty_boundary.test.mjs": "6073e83c15086ae22340074a5083d616758be6db",
+    "docs/AW_M03AL_ATACAMA_FIELD_COST_BOUNDARY_2026-12-29.md": "4fba0f63197e716632b28008b9c32a5821ef11bf",
+    "docs/aw_m03al_atacama_field_cost_boundary.json": "727bf573f0cae862c03d2e5591953545cb4f27b1",
+    "scripts/aw_m03al_atacama_field_cost_boundary.test.mjs": "5573a842a16b95eaf672801ea28994186e537261",
+    "docs/AW_M03AM_SUBSURFACE_POWER_PAYBACK_AUDIT_2026-12-29.md": "0b3762e11af9e62e8f68ed0d5fdf334e42a6f78d",
+    "docs/aw_m03am_subsurface_power_payback_audit.json": "5d09558525f2d2f45765b51da8dea5dfdad1f45a",
+    "scripts/aw_m03am_subsurface_power_payback_audit.test.mjs": "0a0c783deba32ceac395cd3b2d11f7c9acfe659d",
+    "docs/AW_M04Y_SUBSURFACE_EXPERIMENT_EVIDENCE_BOUNDARY_2026-12-29.md": "ba752edfebaaaae3f3b7b0592bea127535f62c72",
+    "docs/aw_m04y_subsurface_experiment_boundary.json": "f8b4cb4eeb4cb1979f4f5089bc858bed6266a025",
+    "scripts/aw_m04y_subsurface_experiment_boundary.test.mjs": "bfa8fcff613214d431ab2734fd8086be8dd63121",
+    "docs/AW_G03V_KC_PG_TIMING_STOCK_COST_BOUNDARY_2026-12-29.md": "92d8e9d331902fe314060d08b158d916d47270a3",
+    "docs/aw_g03v_kc_pg_timing_stock_cost_boundary.json": "4c7841ff231d5e5968f30d293ea4ab6e39e19215",
+    "scripts/aw_g03v_kc_pg_timing_stock_cost_boundary.test.mjs": "b514c709c231c6801968b3a7a98178ad01dc7f6c"
   }
 }
