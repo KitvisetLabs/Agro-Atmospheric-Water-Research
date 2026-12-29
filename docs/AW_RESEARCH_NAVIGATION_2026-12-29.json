@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "04e867528504e41149085d117ab4dfb6e0e86907",
-  "coverage": "201 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "1edb1b83b28d53393fbe3781fc6256216ce53656",
+  "coverage": "208 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -2426,6 +2426,90 @@
       ],
       "scripts": [
         "scripts/aw_m04ah_kutch_dew_quality.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01AU",
+      "document": "docs/AW-M01AU-ORIGAMI-FOG-ARRAY-SCALE-2026-12-29.md",
+      "program": "AW-M01",
+      "records": [
+        "docs/aw_m01au_origami_fog_array_scale.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01au_origami_fog_array_scale.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02AV",
+      "document": "docs/AW-M02AV-HPC-HYDROGEL-TIME-2026-12-29.md",
+      "program": "AW-M02",
+      "records": [
+        "docs/aw_m02av_hpc_hydrogel_time.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02av_hpc_hydrogel_time.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03Z",
+      "document": "docs/AW-G03Z-KOTHARA-COMMISSIONING-SCOPE-2026-12-29.md",
+      "program": "AW-G03",
+      "records": [
+        "docs/aw_g03z_kothara_commissioning_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03z_kothara_commissioning_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02AW",
+      "document": "docs/AW-M02AW-SALT-CARBON-HUMIDITY-2026-12-29.md",
+      "program": "AW-M02",
+      "records": [
+        "docs/aw_m02aw_salt_carbon_humidity.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02aw_salt_carbon_humidity.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03AZ",
+      "document": "docs/AW-M03AZ-KOTHARA-MIXED-SOURCE-BUDGET-2026-12-29.md",
+      "program": "AW-M03",
+      "records": [
+        "docs/aw_m03az_kothara_mixed_source_budget.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03az_kothara_mixed_source_budget.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04AI",
+      "document": "docs/AW-M04AI-VIETNAM-AQUAPONICS-CONDENSATE-2026-12-29.md",
+      "program": "AW-M04",
+      "records": [
+        "docs/aw_m04ai_vietnam_aquaponics_condensate.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04ai_vietnam_aquaponics_condensate.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03AA",
+      "document": "docs/AW-G03AA-BAAC-CONDENSATE-REUSE-2026-12-29.md",
+      "program": "AW-G03",
+      "records": [
+        "docs/aw_g03aa_baac_condensate_reuse.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03aa_baac_condensate_reuse.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -5739,6 +5823,145 @@
         "actual_accepted_fraction"
       ],
       "declared_status": null
+    },
+    {
+      "path": "docs/aw_m01au_origami_fog_array_scale.json",
+      "blob": "91d9419647539335c4be52b9470eb29ec9c4711d",
+      "top_level_fields": [
+        "status",
+        "source",
+        "peak_mg_cm2_h",
+        "stable_mg_cm2_h",
+        "stable_h",
+        "array_m2",
+        "array_h",
+        "array_g",
+        "relative_gain_planar",
+        "relative_gain_micro",
+        "germination_fraction",
+        "germination_days",
+        "actual_matched_scale_efficiency",
+        "actual_accepted_cost"
+      ],
+      "declared_status": "SOURCE_ABSTRACT_CONDITIONAL"
+    },
+    {
+      "path": "docs/aw_m02av_hpc_hydrogel_time.json",
+      "blob": "db86fa63604c168769b0a24ff313a1ed4e764e7c",
+      "top_level_fields": [
+        "status",
+        "source",
+        "uptake90_g_g",
+        "uptake90_c",
+        "adsorption40_saturation",
+        "adsorption_h",
+        "light_kw_m2",
+        "surface_c",
+        "release_fraction",
+        "release_h",
+        "cycles_reported",
+        "actual40_equilibrium",
+        "actual_liquid_yield",
+        "actual_lcow"
+      ],
+      "declared_status": "SOURCE_ABSTRACT"
+    },
+    {
+      "path": "docs/aw_g03z_kothara_commissioning_scope.json",
+      "blob": "4735b5e5ff2ed4a8750ca7ee477598abc0305345",
+      "top_level_fields": [
+        "status",
+        "source",
+        "project_year",
+        "report_year",
+        "commissioned_reported",
+        "installed_filter_capacity_lower_l_h",
+        "solar_power_planned",
+        "pouching_planned",
+        "mixed_dew_rain",
+        "actual_filter_throughput",
+        "actual_accepted_dew",
+        "actual_sales"
+      ],
+      "declared_status": "INSTITUTIONAL_STAGE_REPORT"
+    },
+    {
+      "path": "docs/aw_m02aw_salt_carbon_humidity.json",
+      "blob": "5106f6b855f494f2fdd325fd7fbe1b59f5fd2b3c",
+      "top_level_fields": [
+        "status",
+        "source",
+        "preprint",
+        "rh",
+        "uptake_g_g",
+        "light_kw_m2",
+        "surface_c",
+        "actual_release_duration",
+        "actual_field_liquid",
+        "actual_cost"
+      ],
+      "declared_status": "SOURCE_ABSTRACT"
+    },
+    {
+      "path": "docs/aw_m03az_kothara_mixed_source_budget.json",
+      "blob": "f71ce28987a4e2a0cee1817ddd9f97c6a1897e00",
+      "top_level_fields": [
+        "status",
+        "source",
+        "rated_process_l_day",
+        "rain_scenario_mm",
+        "dew_range_mm",
+        "dew_nights",
+        "actual_annual_processed",
+        "actual_accepted_dew",
+        "scenario_days",
+        "scenario_acceptance"
+      ],
+      "declared_status": "SOURCE_PREVIEW_SCENARIO"
+    },
+    {
+      "path": "docs/aw_m04ai_vietnam_aquaponics_condensate.json",
+      "blob": "e3fe20ca3b5754bb9889bc79a35a3b8c77d13973",
+      "top_level_fields": [
+        "status",
+        "source",
+        "published",
+        "issue_year",
+        "tanks",
+        "treatments",
+        "replicates",
+        "days",
+        "tank_l",
+        "hot_l_week",
+        "rain_l_week_upper_exclusive",
+        "ph",
+        "phosphate",
+        "fish_survival",
+        "plant_fresh_g_each",
+        "makeup_nitrate_r",
+        "equivalence_margin",
+        "actual_pangola_acceptance",
+        "actual_water_cost"
+      ],
+      "declared_status": "SOURCE_PRIMARY_ABSTRACT"
+    },
+    {
+      "path": "docs/aw_g03aa_baac_condensate_reuse.json",
+      "blob": "d9088cb9b881bb085c47f430818294d7bb464a0b",
+      "top_level_fields": [
+        "status",
+        "source",
+        "site",
+        "project_since",
+        "fy",
+        "reported_daily_generation_l",
+        "reported_annual_reused_l",
+        "actual_generation_days",
+        "actual_annual_generation_l",
+        "actual_use_fraction",
+        "actual_allocated_lcow"
+      ],
+      "declared_status": "INSTITUTIONAL_REPORTED_REUSE"
     }
   ],
   "snapshot_blob_index": {
@@ -6353,6 +6576,27 @@
     "scripts/aw_m02au_ionic_foam_rank.test.mjs": "e2c659072211dc373af6ae8e16b248e08f4faac7",
     "scripts/aw_m01at_kutch_ridge_scale.test.mjs": "e9dadd6b83c9c995ee177bfbf3cef0d7b1fed942",
     "scripts/aw_m03ay_kutch_dew_rain_cost.test.mjs": "c31478f91d15da0f86f2d493f88e1a2857f7c440",
-    "scripts/aw_m04ah_kutch_dew_quality.test.mjs": "c81529dea2e2cddb5d6710530123694713e48588"
+    "scripts/aw_m04ah_kutch_dew_quality.test.mjs": "c81529dea2e2cddb5d6710530123694713e48588",
+    "docs/AW-M01AU-ORIGAMI-FOG-ARRAY-SCALE-2026-12-29.md": "bbd39e6d4664c27624d8c8c995f94f3b388d2938",
+    "docs/aw_m01au_origami_fog_array_scale.json": "91d9419647539335c4be52b9470eb29ec9c4711d",
+    "scripts/aw_m01au_origami_fog_array_scale.test.mjs": "36bc05676497de70daf5976ecf76cbe20262eba0",
+    "docs/AW-M02AV-HPC-HYDROGEL-TIME-2026-12-29.md": "cd9508aacbd8388005ab44ae5643dfa5da02b2eb",
+    "docs/aw_m02av_hpc_hydrogel_time.json": "db86fa63604c168769b0a24ff313a1ed4e764e7c",
+    "scripts/aw_m02av_hpc_hydrogel_time.test.mjs": "88a72bd5d0a126c9e5bf9b9272b417233800d9f5",
+    "docs/AW-G03Z-KOTHARA-COMMISSIONING-SCOPE-2026-12-29.md": "6b7c3bdd90ffb083e8b1b3e817f55eef9347b088",
+    "docs/aw_g03z_kothara_commissioning_scope.json": "4735b5e5ff2ed4a8750ca7ee477598abc0305345",
+    "scripts/aw_g03z_kothara_commissioning_scope.test.mjs": "7657192ffb3a1afee197feec0c6d1cbd5159c766",
+    "docs/AW-M02AW-SALT-CARBON-HUMIDITY-2026-12-29.md": "96455e35546e2880d3251516c0564b3ce632f88c",
+    "docs/aw_m02aw_salt_carbon_humidity.json": "5106f6b855f494f2fdd325fd7fbe1b59f5fd2b3c",
+    "scripts/aw_m02aw_salt_carbon_humidity.test.mjs": "8bde42b2151dba4f8e2cace10b577f5dd726e923",
+    "docs/AW-M03AZ-KOTHARA-MIXED-SOURCE-BUDGET-2026-12-29.md": "0f061084bbece84142af1d0aa83618844c2c0c0d",
+    "docs/aw_m03az_kothara_mixed_source_budget.json": "f71ce28987a4e2a0cee1817ddd9f97c6a1897e00",
+    "scripts/aw_m03az_kothara_mixed_source_budget.test.mjs": "b4b33840e467eefcb62c26fc5ebe74b3a13d6d07",
+    "docs/AW-M04AI-VIETNAM-AQUAPONICS-CONDENSATE-2026-12-29.md": "63552b3d5b3bacf12bc877ed6421320b0c0a3e55",
+    "docs/aw_m04ai_vietnam_aquaponics_condensate.json": "e3fe20ca3b5754bb9889bc79a35a3b8c77d13973",
+    "scripts/aw_m04ai_vietnam_aquaponics_condensate.test.mjs": "8dee37294e83bddb4fd582abd7f949567b6e238c",
+    "docs/AW-G03AA-BAAC-CONDENSATE-REUSE-2026-12-29.md": "1caa0713d022d98ecc05960f9dbfd75f1d711226",
+    "docs/aw_g03aa_baac_condensate_reuse.json": "d9088cb9b881bb085c47f430818294d7bb464a0b",
+    "scripts/aw_g03aa_baac_condensate_reuse.test.mjs": "cce5441ec2f9b4ee45eb8f4017d1e513e8d5af8c"
   }
 }
