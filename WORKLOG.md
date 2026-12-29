@@ -585,3 +585,6 @@
 
 ## 2026-12-29 — AW-M03AS Continuous LiCl solar system: conflicting outdoor yield sections
 - [Continuous LiCl solar system: conflicting outdoor yield sections](docs/AW_M03AS_CONTINUOUS_LICL_FIELD_SOURCE_CONFLICT_2026-12-29.md): Two source section pairs preserved; seasonal change 28.6% vs5.7%, no selected winner.
+
+## 2026-12-29 — AW-M02AO Wood sponge cogeneration: actual loaded power density versus endpoint product
+- [Wood sponge cogeneration: actual loaded power density versus endpoint product](docs/AW_M02AO_WOOD_SPONGE_COGENERATION_POWER_SCOPE_2026-12-29.md): Peak2.9mW/m² only .0696Wh/m² hypothetical 24h ceiling; no actual electric power offset.

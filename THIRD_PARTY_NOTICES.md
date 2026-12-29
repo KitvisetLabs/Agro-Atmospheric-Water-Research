@@ -558,3 +558,6 @@ Original source navigation tool; uses only existing indexed records and owner co
 
 ## AW-M03AS sources
 - Leyang Guo, Jingsong Feng, Shengda Xu, Yanpeng Cui, Junjie Zhang, Yang Yang, Zichuang Wang, Ming Yang, Daolun Feng, Chemical Engineering Journal 549 (2026)182597, https://www.sciencedirect.com/science/article/pii/S1385894726100606, DOI 10.1016/j.cej.2026.182597, publisher abstract/intro preview only, rights unverified; accessed 2026-12-29. No protected expression, figures or source datasets copied.
+
+## AW-M02AO sources
+- Haoyu Ma, Shengnan Li, Shaowei Wang, Weisheng Yang, Jingquan Han, Research 9 (2026)1195, https://spj.science.org/doi/10.34133/research.1195, DOI 10.34133/research.1195, CC BY 4.0; https://pmc.ncbi.nlm.nih.gov/articles/PMC13009533/ ; accessed 2026-12-29. Selected facts and original calculations, no source figures or setup reproduced.

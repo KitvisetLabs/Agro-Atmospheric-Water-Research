@@ -1,0 +1,38 @@
+{
+  "status": "COGENERATION_OUTPUT_AND_LOAD_SCOPE",
+  "research_owner": "Kanutsanan Pongpanna",
+  "source": {
+    "creator": "Haoyu Ma, Shengnan Li, Shaowei Wang, Weisheng Yang, Jingquan Han",
+    "doi": "10.34133/research.1195",
+    "url": "https://spj.science.org/doi/10.34133/research.1195",
+    "license": "CC BY 4.0",
+    "locator": "Abstract, Fig4G, outdoor Fig5; PMC13009533",
+    "accessed": "2026-12-29"
+  },
+  "facts": {
+    "open_voltage_V": 0.43,
+    "short_current_A": 0.0000063,
+    "peak_power_density_W_m2": 0.0029,
+    "nominal_irradiance_W_m2": 1000,
+    "source_uptake_g_g": 1.45,
+    "source_RH": 60,
+    "source_temp_C": 25,
+    "condensate_cycles": 5,
+    "paired_field_energy_Wh": null,
+    "paired_water_kg": null
+  },
+  "derived": {
+    "open_short_product_W": 0.000002709,
+    "linear_source_model_peak_W": 6.7725e-7,
+    "peak_density_24h_ceiling_Wh_m2": 0.0696,
+    "peak_density_8h_ceiling_Wh_m2": 0.0232,
+    "conditional_peak_power_to_solar_ratio": 0.0000028999999999999998
+  },
+  "gates": {
+    "actual_load_product_from_Voc_Isc": false,
+    "full_energy_offset": false,
+    "complete_field_water_pair": false,
+    "quality_complete": false,
+    "LCOW": false
+  }
+}

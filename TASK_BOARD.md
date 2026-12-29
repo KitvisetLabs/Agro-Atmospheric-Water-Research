@@ -433,3 +433,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M01AM IN_PROGRESS: [Open-air hierarchical film: observed harvest window and artificial laboratory rate](docs/AW_M01AM_HIERARCHICAL_FILM_EVENT_DUTY_2026-12-29.md); Independently record natural event hours, evaporative loss and usable volume; no artificial fog transfer.
 
 - AW-M03AS IN_PROGRESS: [Continuous LiCl solar system: conflicting outdoor yield sections](docs/AW_M03AS_CONTINUOUS_LICL_FIELD_SOURCE_CONFLICT_2026-12-29.md); Inspect authorized full paper figure/area denominator and primary data before promotion.
+
+- AW-M02AO IN_PROGRESS: [Wood sponge cogeneration: actual loaded power density versus endpoint product](docs/AW_M02AO_WOOD_SPONGE_COGENERATION_POWER_SCOPE_2026-12-29.md); Measure simultaneous loaded electrical yield, qualified water and area/time allocation before economic credit.
