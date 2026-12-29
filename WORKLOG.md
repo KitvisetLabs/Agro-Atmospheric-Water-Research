@@ -1056,3 +1056,6 @@
 
 ## 2026-12-30 — AW-M01BT Eritrea project operator yield denominator ambiguity
 - [Eritrea project operator yield denominator ambiguity](docs/AW_M01BT_ERITREA_OPERATOR_DENOMINATOR.md): Operator records twenty 36m² screens, approximately 800,000 L across an eight-month rain/fog period, and 3,400 L/day with wording that could mean per screen. Collective r.
+
+## 2026-12-30 — AW-M02BU Membrane model energy and air co-product boundary
+- [Membrane model energy and air co-product boundary](docs/AW_M02BU_MEMBRANE_COPRODUCT_SCOPE.md): PAN/PDMS module experiments measured pressure/flow; abstract labels system energy estimates calculations. Air co-product energy 8.0 vs10.55 kJ/m³; calculated water energy.

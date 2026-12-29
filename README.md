@@ -751,3 +751,5 @@ Use [CITATION.cff](CITATION.cff) for the owner-led original research repository 
 - [AW-G03AV: Kashan reported mean vs rounded recovery economics](docs/AW_G03AV_KASHAN_RECOVERY_DENOMINATOR.md) — Kashan reported mean vs rounded recovery economics.
 
 - [AW-M01BT: Eritrea project operator yield denominator ambiguity](docs/AW_M01BT_ERITREA_OPERATOR_DENOMINATOR.md) — Eritrea project operator yield denominator ambiguity.
+
+- [AW-M02BU: Membrane model energy and air co-product boundary](docs/AW_M02BU_MEMBRANE_COPRODUCT_SCOPE.md) — Membrane model energy and air co-product boundary.

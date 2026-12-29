@@ -1,0 +1,30 @@
+{
+  "id": "AW-M02BU",
+  "owner": "Kanutsanan Pongpanna",
+  "source": "https://doi.org/10.1016/j.seppur.2019.03.034",
+  "access": "2026-12-30",
+  "water_kJ_kg": [
+    687.4,
+    1125
+  ],
+  "air_kJ_m3": [
+    8,
+    10.55
+  ],
+  "reported_saving_pct": [
+    38.9,
+    24.3
+  ],
+  "derived": {
+    "water_kWh_kg": [
+      0.19094444444444444,
+      0.3125
+    ],
+    "water_saving_pct": 38.897777777777776,
+    "air_saving_pct": 24.17061611374408
+  },
+  "class": "modeled_system_energy",
+  "actual_wallplug": null,
+  "actual_accepted": null,
+  "full_cost": null
+}

@@ -1011,3 +1011,6 @@ Miranzadeh et al. (2022), [primary PDF](https://www.deswater.com/DWT_articles/vo
 
 ## AW-M01BT sources
 Wasserstiftung [Eritrea project record](https://www.wasserstiftung.de/en/projects/eritrea-nefasit-und-arborobue/), 2005–2008 report; Fessehaye et al. (2015) [primary paper](https://doi.org/10.1659/MRD-JOURNAL-D-15-00013.1), cites prior test yields. Numerical facts and original calculations; no protected material copied.
+
+## AW-M02BU sources
+Baiwang Zhao, Liang-Yi Wang & Tai-Shung Chung (2019), [primary publisher abstract and snippets](https://doi.org/10.1016/j.seppur.2019.03.034), citation only; full-text rights not established.
