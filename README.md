@@ -370,3 +370,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M04V: Ecuador fog tower sampled water: source versus finished-water criteria](docs/AW_M04V_ECUADOR_RAW_QUALITY_GATE_2026-12-29.md) — actual Table6 reports raw sample color, pH and fecal indicators with censored COD; source-water and finished-water standards not interchangeable.
 
 - [AW-M01AH: Ecuador paired fog fibers: monthly totals and small cost margin](docs/AW_M01AH_ECUADOR_FIBER_COST_2026-12-29.md) — field monthly reported volumes favor jute slightly but nonsignificant study result and unknown duty/lifetime prevent categorical ranking.
+
+- [AW-M03AI: Hydrogel long-cycle durability, desorbed mass and cost floor](docs/AW_M03AI_HYDROGEL_LIFE_COST_2026-12-29.md) — actual 192 material cycles show stability yet released vapor assumes perfect capture; preliminary cost depends on device life and footprint performance.

@@ -1,0 +1,22 @@
+{
+  "status": "observed_material_durability_and_preliminary_cost_model",
+  "source": "https://doi.org/10.1038/s41467-026-71987-8",
+  "cycle_days": 96,
+  "cycles": 192,
+  "approx_desorbed_kg_m2_material": 500,
+  "model_device_USD_m2": [
+    50,
+    250
+  ],
+  "model_device_years": 20,
+  "model_L_device_m2_day": 2,
+  "model_hydrogel_USD_kg": [
+    0.4,
+    1.2
+  ],
+  "actual_condensed_water": null,
+  "actual_device_area_ratio": null,
+  "actual_lifetime": null,
+  "actual_local_L": null,
+  "actual_full_cost": null
+}

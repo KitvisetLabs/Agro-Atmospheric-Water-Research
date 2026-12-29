@@ -438,3 +438,6 @@ Original source navigation tool; uses only existing indexed records and owner co
 
 ## AW-M01AH sources
 - Fredi Portilla, Freddy Guamán, Bolívar Hernández, Paola Duque Sarango, [Emerging Research in Intelligent Systems, LNNS 1880 pp137–152](https://doi.org/10.1007/978-3-032-19845-7_10), 2026, [authors' institutional research record](https://pure.ups.edu.ec/en/publications/sustainable-fog-water-harvesting-in-the-ecuadorian-andes-a-compar-2/); publisher exclusive license, numerical facts only, accessed 29 Dec 2026.
+
+## AW-M03AI sources
+- Carlos D. Díaz-Marín, Chad T Wilson, Won Jun Song, Xiao-Yun Yan, Yuran Shi, Shucong Li, Chang Liu, Emily Lin, Yang Zhong, Lorenzo Masetti, Xuanhe Zhao, [Nature Communications 17:3783](https://doi.org/10.1038/s41467-026-71987-8), 7 May 2026, [primary article Fig5](https://pmc.ncbi.nlm.nih.gov/articles/PMC13153219/), accessed 29 Dec 2026; rights subtype unverified, numeric facts only.

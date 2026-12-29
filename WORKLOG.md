@@ -454,3 +454,6 @@
 
 ## 2026-12-29 — AW-M01AH Ecuador paired fog fibers: monthly totals and small cost margin
 - [Ecuador paired fog fibers: monthly totals and small cost margin](docs/AW_M01AH_ECUADOR_FIBER_COST_2026-12-29.md): three months 43.5 vs45.9 L, ratio1.05517, p=.3015; hypothetical 6% premium reverses unit cost.
+
+## 2026-12-29 — AW-M03AI Hydrogel long-cycle durability, desorbed mass and cost floor
+- [Hydrogel long-cycle durability, desorbed mass and cost floor](docs/AW_M03AI_HYDROGEL_LIFE_COST_2026-12-29.md): ~500kg/m2 hydrogel over96days vs modeled2L/m2 device/day; 20yr hardware-only cost50–250 USD/m2 yields .00342–.01712USD/L, half yield doubles.
