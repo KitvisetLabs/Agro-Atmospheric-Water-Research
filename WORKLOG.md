@@ -148,3 +148,6 @@
 
 ## 2026-12-29 — AW-M02J Sorption cycle scaling and supply boundary
 - [Sorption cycle scaling and supply boundary](docs/AW_M02J_CYCLE_SCALE_BOUNDARY_2026-12-29.md): Bhattacharjee et al. and Jiang et al. 2025, measured observations and scale extrapolations tested independently.
+
+## 2026-12-29 — AW-M03K Solar cogeneration energy accounting and source yield conflict
+- [Solar cogeneration energy accounting and source yield conflict](docs/AW_M03K_COGENERATION_ENERGY_BOUNDARY_2026-12-29.md): Firuzjaei, Jahanian and Rahimi-Esboo 2025 abstract; independent energy arithmetic and omitted-cost counterexample.

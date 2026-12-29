@@ -177,3 +177,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M03J: Concentrated field output and reliability nonidentifiability](docs/AW_M03J_FOG_EVENT_CONCENTRATION_2026-12-29.md) — actual concentration bound and exact counterexample on timing and reserve.
 
 - [AW-M02J: Sorption cycle scaling and supply boundary](docs/AW_M02J_CYCLE_SCALE_BOUNDARY_2026-12-29.md) — separate observed cycles from scale projections and off-grid energy.
+
+- [AW-M03K: Solar cogeneration energy accounting and source yield conflict](docs/AW_M03K_COGENERATION_ENERGY_BOUNDARY_2026-12-29.md) — source arithmetic and synthetic missing thermal input reverse cost comparison.

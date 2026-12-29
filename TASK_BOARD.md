@@ -167,3 +167,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M03J IN_PROGRESS: [Concentrated field output and reliability nonidentifiability](docs/AW_M03J_FOG_EVENT_CONCENTRATION_2026-12-29.md); four-collector Chile source and two equal-total synthetic permutations with distinct delivery; actual local reserve and quality null.
 
 - AW-M02J IN_PROGRESS: [Sorption cycle scaling and supply boundary](docs/AW_M02J_CYCLE_SCALE_BOUNDARY_2026-12-29.md); two primary publications; actual 5g eight-cycle laboratory vs 1kg sixteen-cycle model, PV performance six-day scope; local metrics null.
+
+- AW-M03K IN_PROGRESS: [Solar cogeneration energy accounting and source yield conflict](docs/AW_M03K_COGENERATION_ENERGY_BOUNDARY_2026-12-29.md); source daily yield vs stated percentage, energy units and conditional omitted-input threshold; no actual local cost.

@@ -144,3 +144,6 @@ Do not interpret an empty table as confirmation that the repository contains no 
 ## AW-M02J sources
 - E059 Atish Bhattacharjee, Md. Saidul Islam, Md. Sadequl Azam, Mahedi Hassan, [Results in Engineering 28,108326 (2025)](https://doi.org/10.1016/j.rineng.2025.108326), §4.4 and conclusion, open article with Creative Commons indicated, precise grant not checked; selected facts and independent calculations only, data by request not acquired.
 - E060 Fen Jiang, Qiongfen Yu, Ming Li, Zhijin Wang, Lei Shu, Shengnan Sun, Danya Zhan, Zhongfan Mo, Zhihao Song, Runfang Ma, Meidi Ding, Hui Yao, [Energy Conversion and Management (2025), article 120576](https://doi.org/10.1016/j.enconman.2025.120576), abstract and introduction, full article gated, citation and limited facts only. Accessed 2026-12-29.
+
+## AW-M03K sources
+- E061 Mohammad Rezaei Firuzjaei, O. Jahanian, M. Rahimi-Esboo, [Applied Thermal Engineering 279 C,127744 (2025)](https://doi.org/10.1016/j.applthermaleng.2025.127744), publisher abstract and introduction, full article gated, limited facts and independent calculations only, reuse not established. Accessed 2026-12-29.

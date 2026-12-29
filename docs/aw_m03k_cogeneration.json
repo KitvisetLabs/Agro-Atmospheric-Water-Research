@@ -1,0 +1,45 @@
+{
+  "source": {
+    "doi": "10.1016/j.applthermaleng.2025.127744",
+    "modeA": {
+      "daily_cc": 170,
+      "Wh_per_cc": 0.65,
+      "SMP_percent": 12,
+      "peak_cc_h": 23
+    },
+    "modeB": {
+      "daily_cc": 240,
+      "Wh_per_cc": 0.12,
+      "SMP_percent": 17,
+      "peak_cc_h": 77
+    },
+    "reported_volume_gain_percent": 34,
+    "source_energy_measurement_boundary": "abstract not sufficient for full cycle thermal and electrical attribution",
+    "site": "Babolsar, warm-humid Jun-Oct",
+    "full_cycle_thermal_energy": null
+  },
+  "derived": {
+    "volume_gain_fraction": 0.41176470588235303,
+    "SMP_relative_gain": 0.41666666666666674,
+    "peak_ratio": 3.347826086956522,
+    "reported_SEC_reduction": 0.8153846153846154,
+    "modeA_kWh_L": 0.65,
+    "modeB_kWh_L": 0.12,
+    "conditional_modeA_energy_Wh": 110.5,
+    "conditional_modeB_energy_Wh": 28.799999999999997
+  },
+  "synthetic": {
+    "electricity_cost_unit_per_kWh": 1,
+    "additional_input_cost_A_per_L": 0,
+    "additional_input_cost_B_per_L": 0.6,
+    "threshold_B_extra_per_L": 0.53,
+    "conditional_cost_A": 0.65,
+    "conditional_cost_B": 0.72
+  },
+  "local": {
+    "actual_useful_water": null,
+    "actual_all_energy": null,
+    "actual_price": null,
+    "actual_cost": null
+  }
+}
