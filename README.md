@@ -244,3 +244,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-G03F: Khon Kaen metered water fee and sponsor-cost boundary](docs/AW_G03F_KHON_KAEN_FEE_COST_AUDIT_2026-12-29.md) — historical existing-water fee is not full cost; source revenue totals and payback unsupported.
 
 - [AW-M02R: Starch-derived sorbent rate, outdoor output and cost units](docs/AW_M02R_STARCH_SORBENT_COST_BOUNDARY_2026-12-29.md) — source paired uptake kinetics and field output separated from ambiguous mass-based cost.
+
+- [AW-M01V: Passive coating peak versus dry-day dataset denominator](docs/AW_M01V_DEW_COATING_DENOMINATOR_2026-12-29.md) — six-month source with 106 valid rain-excluded days; optimum yield not all-day mean.

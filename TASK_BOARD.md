@@ -233,3 +233,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-G03F IN_PROGRESS: [Khon Kaen metered water fee and sponsor-cost boundary](docs/AW_G03F_KHON_KAEN_FEE_COST_AUDIT_2026-12-29.md); seek actual water deliveries, paid labor/capital and independent net margin for any farm comparator.
 
 - AW-M02R IN_PROGRESS: [Starch-derived sorbent rate, outdoor output and cost units](docs/AW_M02R_STARCH_SORBENT_COST_BOUNDARY_2026-12-29.md); verify full primary cost denominator, long-run cycling and specific analyte data; no local material rank.
+
+- AW-M01V IN_PROGRESS: [Passive coating peak versus dry-day dataset denominator](docs/AW_M01V_DEW_COATING_DENOMINATOR_2026-12-29.md); obtain full daily volume/time records and rainfall flags before annual output or cost calculation.

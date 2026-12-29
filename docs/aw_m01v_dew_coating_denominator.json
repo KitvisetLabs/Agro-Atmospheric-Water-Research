@@ -1,0 +1,23 @@
+{
+  "source": "https://doi.org/10.1002/adfm.202519108",
+  "institution": "https://www.sydney.edu.au/news-opinion/news/2025/11/03/cooling-paint-harvests-water-from-thin-air.html",
+  "period": "Feb–Jul 2024",
+  "valid_nonrain_days": 106,
+  "source_approx_frequency": 0.32,
+  "source_frequency_denominator_verified": false,
+  "calendar_full_month_days_synthetic": 182,
+  "source_optimum_L_m2_day": 0.39,
+  "source_sample_side_m": 0.2,
+  "source_solar_reflectance_paper": 0.96,
+  "source_solar_reflectance_institution_up_to": 0.97,
+  "source_emissivity": 0.95,
+  "source_coi": true,
+  "source_actual_total_L": null,
+  "source_mean_L_m2_day": null,
+  "actual_site": {
+    "life": null,
+    "quality": null,
+    "cost": null,
+    "accepted_L": null
+  }
+}

@@ -1,0 +1,5 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+const read=()=>JSON.parse(readFileSync(new URL('../docs/aw_m01v_dew_coating_denominator.json',import.meta.url),'utf8'));
+test('peak and denominator distinction',()=>{const d=read(),near=(a,b,t=.00001)=>Math.abs(a-b)<t;assert(d.valid_nonrain_days===106);assert(!d.source_frequency_denominator_verified);assert(near(d.valid_nonrain_days*d.source_approx_frequency,33.92));assert(near(d.calendar_full_month_days_synthetic*d.source_approx_frequency,58.24));assert(near(d.source_sample_side_m**2*d.source_optimum_L_m2_day,.0156));assert(near(d.source_optimum_L_m2_day*12,4.68));assert(near(d.source_approx_frequency*d.source_optimum_L_m2_day,.1248));assert(near(d.source_optimum_L_m2_day*365,142.35));assert(d.source_solar_reflectance_paper!==d.source_solar_reflectance_institution_up_to);assert(d.source_actual_total_L===null&&d.source_mean_L_m2_day===null);assert(d.source_coi);assert(Object.values(d.actual_site).every(x=>x===null));});

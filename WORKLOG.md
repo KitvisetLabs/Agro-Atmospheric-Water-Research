@@ -256,3 +256,6 @@
 
 ## 2026-12-29 — AW-M02R Starch-derived sorbent rate, outdoor output and cost units
 - [Starch-derived sorbent rate, outdoor output and cost units](docs/AW_M02R_STARCH_SORBENT_COST_BOUNDARY_2026-12-29.md): independent rate and equilibrium calculations, synthetic recovery and utilization cost sensitivity.
+
+## 2026-12-29 — AW-M01V Passive coating peak versus dry-day dataset denominator
+- [Passive coating peak versus dry-day dataset denominator](docs/AW_M01V_DEW_COATING_DENOMINATOR_2026-12-29.md): publisher figure-caption denominator vs institutional statement checked; bounded conditional yield and peak-only comparison.

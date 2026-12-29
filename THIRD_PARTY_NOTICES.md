@@ -252,3 +252,6 @@ Krailert Taweekul, Khon Kaen Agriculture Journal 48(2):453–460 (2020), https:/
 
 ## AW-M02R sources
 Wang et al., Separation and Purification Technology 382(1),135751 (2026), https://doi.org/10.1016/j.seppur.2025.135751, publisher preview, rights unverified; numerical facts/independent analysis only, no preparation details.
+
+## AW-M01V sources
+Chiu et al., Advanced Functional Materials 36,e19108 (2026; online 2025), https://doi.org/10.1002/adfm.202519108, publisher preview, University of Sydney report https://www.sydney.edu.au/news-opinion/news/2025/11/03/cooling-paint-harvests-water-from-thin-air.html. Article rights not confirmed; facts and independent math only.

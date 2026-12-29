@@ -1,0 +1,11 @@
+# AW-M01V — passive roof coating, optimum vs valid-day yield
+
+Chiu et al. (online 2025; issue 2026), [Advanced Functional Materials e19108](https://doi.org/10.1002/adfm.202519108), publisher abstract and Fig.5 caption preview, [University of Sydney source report](https://www.sydney.edu.au/news-opinion/news/2025/11/03/cooling-paint-harvests-water-from-thin-air.html). Six-month outdoor study Feb–Jul 2024, reported reflectance .96 and emissivity .95; institution describes reflectance up to .97 and optima up to .39 L/m²/day. The optical values may be different configurations, not a correction. Paper team disclosed financial interest in licensee; no independent commercial price or performance verification.
+
+Figure caption has 106 days of valid non-rain measurements. Institution describes dew collection over 32% of the year while field period was six months; exact denominator and count unresolved without daily records. Conditional examples: multiplying 0.32 by 106 yields ≈34 days; by 182 full calendar days in Feb–Jul 2024 yields ≈58 days. Neither is established count. Do not treat missing/rain-excluded dates as zero. If .39 were capped output on producing days and 32% referred to all days, average at most .1248 L/m²/day under those assumptions; no source-verified mean derived. 20×20 cm sample at optimum corresponds to 15.6 mL/day; 12 m² to 4.68 L/day peak if linear. 365×maximum=142.35 L/m² hypothetical, not field annual yield. No roof coverage, local safety or crop choice recommended.
+
+Publisher captions distinguish droplet release and subcooling thresholds; passively cooling below ambient is not itself condensing/collecting. Six-month durability is not full lifespan. [AW-M01Q](AW_M01Q_DEW_RAIN_SEPARATION_2026-12-29.md) separate rain/dew context.
+
+Method [Paṭṭhāna §§27–31](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.1_root-pli-ms.json): separate condition, event, collection, usable volume and economic consequence. Actual valid-day count and optimum claim prevent unqualified annualization. Next inspect primary daily volumes/rain flags, active auxiliary and material safety/life; local actuals remain null.
+
+[JSON](aw_m01v_dew_coating_denominator.json); `node --test scripts/aw_m01v.test.mjs`.
