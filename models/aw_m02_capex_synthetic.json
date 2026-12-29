@@ -1,0 +1,283 @@
+{
+  "task_id": "AW-M03A",
+  "evidence": "SYNTHETIC_MODEL_ONLY",
+  "source_fixture": "models/aw_m02_synthetic_fixtures.json",
+  "input_main": "ead74abfd32d4033675dab52ac776f51168924e0",
+  "rows": [
+    {
+      "lane": "L1",
+      "scenario_id": "LCOW-L1",
+      "targets": [
+        {
+          "target_thb_L": 0.75,
+          "status": "CAPEX_CEILING_MODEL_ONLY",
+          "capex_ceiling_thb": 5000,
+          "signed_headroom_thb": 5000,
+          "discounted_usable_L": 8000,
+          "pv_noncapital_thb": 1000,
+          "assumed_target_thb_per_L": 0.75,
+          "installed_capex_margin_thb": 1500
+        },
+        {
+          "target_thb_L": 1.5,
+          "status": "CAPEX_CEILING_MODEL_ONLY",
+          "capex_ceiling_thb": 11000,
+          "signed_headroom_thb": 11000,
+          "discounted_usable_L": 8000,
+          "pv_noncapital_thb": 1000,
+          "assumed_target_thb_per_L": 1.5,
+          "installed_capex_margin_thb": 7500
+        },
+        {
+          "target_thb_L": 3,
+          "status": "CAPEX_CEILING_MODEL_ONLY",
+          "capex_ceiling_thb": 23000,
+          "signed_headroom_thb": 23000,
+          "discounted_usable_L": 8000,
+          "pv_noncapital_thb": 1000,
+          "assumed_target_thb_per_L": 3,
+          "installed_capex_margin_thb": 19500
+        }
+      ]
+    },
+    {
+      "lane": "L2",
+      "scenario_id": "LCOW-L2",
+      "targets": [
+        {
+          "target_thb_L": 0.75,
+          "status": "OPERATING_COST_EXCEEDS_TARGET",
+          "capex_ceiling_thb": null,
+          "signed_headroom_thb": -1400,
+          "discounted_usable_L": 8000,
+          "pv_noncapital_thb": 7400,
+          "assumed_target_thb_per_L": 0.75,
+          "installed_capex_margin_thb": -7400
+        },
+        {
+          "target_thb_L": 1.5,
+          "status": "CAPEX_CEILING_MODEL_ONLY",
+          "capex_ceiling_thb": 4600,
+          "signed_headroom_thb": 4600,
+          "discounted_usable_L": 8000,
+          "pv_noncapital_thb": 7400,
+          "assumed_target_thb_per_L": 1.5,
+          "installed_capex_margin_thb": -1400
+        },
+        {
+          "target_thb_L": 3,
+          "status": "CAPEX_CEILING_MODEL_ONLY",
+          "capex_ceiling_thb": 16600,
+          "signed_headroom_thb": 16600,
+          "discounted_usable_L": 8000,
+          "pv_noncapital_thb": 7400,
+          "assumed_target_thb_per_L": 3,
+          "installed_capex_margin_thb": 10600
+        }
+      ]
+    },
+    {
+      "lane": "L3",
+      "scenario_id": "LCOW-L3",
+      "targets": [
+        {
+          "target_thb_L": 0.75,
+          "status": "OPERATING_COST_EXCEEDS_TARGET",
+          "capex_ceiling_thb": null,
+          "signed_headroom_thb": -250,
+          "discounted_usable_L": 1000,
+          "pv_noncapital_thb": 1000,
+          "assumed_target_thb_per_L": 0.75,
+          "installed_capex_margin_thb": -2750
+        },
+        {
+          "target_thb_L": 1.5,
+          "status": "CAPEX_CEILING_MODEL_ONLY",
+          "capex_ceiling_thb": 500,
+          "signed_headroom_thb": 500,
+          "discounted_usable_L": 1000,
+          "pv_noncapital_thb": 1000,
+          "assumed_target_thb_per_L": 1.5,
+          "installed_capex_margin_thb": -2000
+        },
+        {
+          "target_thb_L": 3,
+          "status": "CAPEX_CEILING_MODEL_ONLY",
+          "capex_ceiling_thb": 2000,
+          "signed_headroom_thb": 2000,
+          "discounted_usable_L": 1000,
+          "pv_noncapital_thb": 1000,
+          "assumed_target_thb_per_L": 3,
+          "installed_capex_margin_thb": -500
+        }
+      ]
+    },
+    {
+      "lane": "L4",
+      "scenario_id": "LCOW-L4",
+      "targets": [
+        {
+          "target_thb_L": 0.75,
+          "status": "CAPEX_CEILING_MODEL_ONLY",
+          "capex_ceiling_thb": 1000,
+          "signed_headroom_thb": 1000,
+          "discounted_usable_L": 8000,
+          "pv_noncapital_thb": 5000,
+          "assumed_target_thb_per_L": 0.75,
+          "installed_capex_margin_thb": -4000
+        },
+        {
+          "target_thb_L": 1.5,
+          "status": "CAPEX_CEILING_MODEL_ONLY",
+          "capex_ceiling_thb": 7000,
+          "signed_headroom_thb": 7000,
+          "discounted_usable_L": 8000,
+          "pv_noncapital_thb": 5000,
+          "assumed_target_thb_per_L": 1.5,
+          "installed_capex_margin_thb": 2000
+        },
+        {
+          "target_thb_L": 3,
+          "status": "CAPEX_CEILING_MODEL_ONLY",
+          "capex_ceiling_thb": 19000,
+          "signed_headroom_thb": 19000,
+          "discounted_usable_L": 8000,
+          "pv_noncapital_thb": 5000,
+          "assumed_target_thb_per_L": 3,
+          "installed_capex_margin_thb": 14000
+        }
+      ]
+    },
+    {
+      "lane": "L5",
+      "scenario_id": "LCOW-L5",
+      "targets": [
+        {
+          "target_thb_L": 0.75,
+          "status": "CAPEX_CEILING_MODEL_ONLY",
+          "capex_ceiling_thb": 2500,
+          "signed_headroom_thb": 2500,
+          "discounted_usable_L": 10000,
+          "pv_noncapital_thb": 5000,
+          "assumed_target_thb_per_L": 0.75,
+          "installed_capex_margin_thb": -3500
+        },
+        {
+          "target_thb_L": 1.5,
+          "status": "CAPEX_CEILING_MODEL_ONLY",
+          "capex_ceiling_thb": 10000,
+          "signed_headroom_thb": 10000,
+          "discounted_usable_L": 10000,
+          "pv_noncapital_thb": 5000,
+          "assumed_target_thb_per_L": 1.5,
+          "installed_capex_margin_thb": 4000
+        },
+        {
+          "target_thb_L": 3,
+          "status": "CAPEX_CEILING_MODEL_ONLY",
+          "capex_ceiling_thb": 25000,
+          "signed_headroom_thb": 25000,
+          "discounted_usable_L": 10000,
+          "pv_noncapital_thb": 5000,
+          "assumed_target_thb_per_L": 3,
+          "installed_capex_margin_thb": 19000
+        }
+      ]
+    },
+    {
+      "lane": "L6",
+      "scenario_id": "LCOW-L6",
+      "targets": [
+        {
+          "target_thb_L": 0.75,
+          "status": "CAPEX_CEILING_MODEL_ONLY",
+          "capex_ceiling_thb": 3800,
+          "signed_headroom_thb": 3800,
+          "discounted_usable_L": 8000,
+          "pv_noncapital_thb": 2200,
+          "assumed_target_thb_per_L": 0.75,
+          "installed_capex_margin_thb": -11200
+        },
+        {
+          "target_thb_L": 1.5,
+          "status": "CAPEX_CEILING_MODEL_ONLY",
+          "capex_ceiling_thb": 9800,
+          "signed_headroom_thb": 9800,
+          "discounted_usable_L": 8000,
+          "pv_noncapital_thb": 2200,
+          "assumed_target_thb_per_L": 1.5,
+          "installed_capex_margin_thb": -5200
+        },
+        {
+          "target_thb_L": 3,
+          "status": "CAPEX_CEILING_MODEL_ONLY",
+          "capex_ceiling_thb": 21800,
+          "signed_headroom_thb": 21800,
+          "discounted_usable_L": 8000,
+          "pv_noncapital_thb": 2200,
+          "assumed_target_thb_per_L": 3,
+          "installed_capex_margin_thb": 6800
+        }
+      ]
+    },
+    {
+      "lane": "L7",
+      "scenario_id": "LCOW-L7",
+      "targets": [
+        {
+          "target_thb_L": 0.75,
+          "status": "BLOCKED_DATA",
+          "capex_ceiling_thb": null
+        },
+        {
+          "target_thb_L": 1.5,
+          "status": "BLOCKED_DATA",
+          "capex_ceiling_thb": null
+        },
+        {
+          "target_thb_L": 3,
+          "status": "BLOCKED_DATA",
+          "capex_ceiling_thb": null
+        }
+      ]
+    },
+    {
+      "lane": "L8",
+      "scenario_id": "LCOW-L8",
+      "targets": [
+        {
+          "target_thb_L": 0.75,
+          "status": "OPERATING_COST_EXCEEDS_TARGET",
+          "capex_ceiling_thb": null,
+          "signed_headroom_thb": -625,
+          "discounted_usable_L": 6500,
+          "pv_noncapital_thb": 5500,
+          "assumed_target_thb_per_L": 0.75,
+          "installed_capex_margin_thb": -5625
+        },
+        {
+          "target_thb_L": 1.5,
+          "status": "CAPEX_CEILING_MODEL_ONLY",
+          "capex_ceiling_thb": 4250,
+          "signed_headroom_thb": 4250,
+          "discounted_usable_L": 6500,
+          "pv_noncapital_thb": 5500,
+          "assumed_target_thb_per_L": 1.5,
+          "installed_capex_margin_thb": -750
+        },
+        {
+          "target_thb_L": 3,
+          "status": "CAPEX_CEILING_MODEL_ONLY",
+          "capex_ceiling_thb": 14000,
+          "signed_headroom_thb": 14000,
+          "discounted_usable_L": 6500,
+          "pv_noncapital_thb": 5500,
+          "assumed_target_thb_per_L": 3,
+          "installed_capex_margin_thb": 9000
+        }
+      ]
+    }
+  ],
+  "real_target": null,
+  "real_cost": null
+}

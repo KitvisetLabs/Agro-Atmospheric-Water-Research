@@ -37,3 +37,6 @@
 
 ## 2026-12-29 — AW-M01C field and paired-device evidence
 - [Four more sources](docs/AW_M01C_MACHINE_EVIDENCE_2026-12-29.md) add actual field and controlled comparative results, separating precipitation sources and humidifier inputs. Recalculated two matched-condition TEC changes and partial supply energy (not whole-system). No local trials or cheapest claim; next full system evidence, first-flush quality and paired cost controls.
+
+## 2026-12-29 — AW-M03A inverse cost threshold
+- [Capital ceiling screen](docs/AW_M03A_CAPEX_CEILING_2026-12-29.md) evaluates 3 illustrative targets × 8 lanes, checks 18 feasible inversions (6 blocked), and 25 stored tests added to CI. No actual prices or measured performance; next real matched data and farmer thresholds.

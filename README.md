@@ -103,3 +103,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M02B: matched-condition mass-balance screens and negative controls](docs/AW_M02B_MASS_BALANCE_2026-12-29.md) — synthetic model, no real machine water, energy or cost claims.
 
 - [AW-M01C: deployment/paired-device evidence](docs/AW_M01C_MACHINE_EVIDENCE_2026-12-29.md) — four more sourced cases; gross device yield, mixed precipitation, external humidifier water and usable-water limits.
+
+- [AW-M03A: inverse lifecycle-capital threshold model](docs/AW_M03A_CAPEX_CEILING_2026-12-29.md) — synthetic affordability cases; no actual purchase prices or performance ranking.
