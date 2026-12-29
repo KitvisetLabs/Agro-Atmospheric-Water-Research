@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "cae0dba8b3b513b5d07f2130bfb5060154a7489a",
-  "coverage": "227 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "68064c0864b96eb3b727dbb2607ea212262ac30a",
+  "coverage": "232 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -2738,6 +2738,66 @@
       ],
       "scripts": [
         "scripts/aw_m03be_sand_still_accepted_cost_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03BF",
+      "document": "docs/AW_M03BF_SELF_REGULATING_WINDOWS.md",
+      "program": "AW-M03",
+      "records": [
+        "docs/aw_m03bf_self_regulating_windows.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03bf_self_regulating_windows.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02BA",
+      "document": "docs/AW_M02BA_MIL100_CYCLE_CAPACITY.md",
+      "program": "AW-M02",
+      "records": [
+        "docs/aw_m02ba_mil100_cycle_capacity.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02ba_mil100_cycle_capacity.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01AZ",
+      "document": "docs/AW_M01AZ_MOROCCO_MESH_SCOPE.md",
+      "program": "AW-M01",
+      "records": [
+        "docs/aw_m01az_morocco_mesh_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01az_morocco_mesh_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04AN",
+      "document": "docs/AW_M04AN_MOROCCO_FIRST_FLUSH.md",
+      "program": "AW-M04",
+      "records": [
+        "docs/aw_m04an_morocco_first_flush.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04an_morocco_first_flush.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03AE",
+      "document": "docs/AW_G03AE_FARM_SOURCE_ACCEPTANCE.md",
+      "program": "AW-G03",
+      "records": [
+        "docs/aw_g03ae_farm_source_acceptance.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03ae_farm_source_acceptance.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -6532,6 +6592,82 @@
         "actual_cash_payback"
       ],
       "declared_status": "SOURCE_MODEL_COST"
+    },
+    {
+      "path": "docs/aw_m03bf_self_regulating_windows.json",
+      "blob": "2e4058e571a82f931ff3e2e49438fd6c5df58110",
+      "top_level_fields": [
+        "doi",
+        "rows",
+        "acceptance",
+        "annual"
+      ],
+      "declared_status": null
+    },
+    {
+      "path": "docs/aw_m02ba_mil100_cycle_capacity.json",
+      "blob": "f943ca02b9e75ec3049a23e34a5ca5097c5d503b",
+      "top_level_fields": [
+        "doi",
+        "tempK",
+        "relativePressure",
+        "green",
+        "thermal",
+        "greenHysteresis",
+        "thermalHysteresisFirst",
+        "collection",
+        "longTerm"
+      ],
+      "declared_status": null
+    },
+    {
+      "path": "docs/aw_m01az_morocco_mesh_scope.json",
+      "blob": "c644b01ebc183c6513f9cf73a4c55bd3c5300476",
+      "top_level_fields": [
+        "doi",
+        "months",
+        "events",
+        "fogDays",
+        "observedDays",
+        "likelyRainEventFractions",
+        "likelyRainDayFractions",
+        "dualMeshFactor",
+        "dualGridFactor",
+        "actualFogOnly",
+        "actualCost"
+      ],
+      "declared_status": null
+    },
+    {
+      "path": "docs/aw_m04an_morocco_first_flush.json",
+      "blob": "fbd3671e4dab7bc9a5b954a5e8915cdad59e9039",
+      "top_level_fields": [
+        "doi",
+        "historicalNitrateLimit",
+        "first",
+        "steady",
+        "firstEventCount",
+        "steadyEventCount",
+        "distinctEvents",
+        "acceptedVolume",
+        "microbiology"
+      ],
+      "declared_status": null
+    },
+    {
+      "path": "docs/aw_g03ae_farm_source_acceptance.json",
+      "blob": "2607404cafa4981622313c3f7171cb6761c0018b",
+      "top_level_fields": [
+        "status",
+        "totalL",
+        "atmosphericOnlyL",
+        "qualityPassL",
+        "overlapLowerL",
+        "overlapUpperL",
+        "actualJoint",
+        "relativeCostBound"
+      ],
+      "declared_status": "synthetic"
     }
   ],
   "snapshot_blob_index": {
@@ -7224,6 +7360,21 @@
     "scripts/aw_m04am_mof_vcr_humidifier_origin.test.mjs": "84a5a303a3244985b57db88689f317fdc8758218",
     "docs/AW-M03BE-SAND-STILL-ACCEPTED-COST-SCOPE-2026-12-29.md": "a2df1c9edf8a22c20eeda135d8509d6a19f7db67",
     "docs/aw_m03be_sand_still_accepted_cost_scope.json": "2a55fb58d51a9e3b6680600b2cbe1772c09e1e69",
-    "scripts/aw_m03be_sand_still_accepted_cost_scope.test.mjs": "73c513c969954d59ec948d331c6e7952a0df88fa"
+    "scripts/aw_m03be_sand_still_accepted_cost_scope.test.mjs": "73c513c969954d59ec948d331c6e7952a0df88fa",
+    "docs/AW_M03BF_SELF_REGULATING_WINDOWS.md": "1b65e0d4e52f9c9d815a3945e371c49f7bca9b81",
+    "docs/aw_m03bf_self_regulating_windows.json": "2e4058e571a82f931ff3e2e49438fd6c5df58110",
+    "scripts/aw_m03bf_self_regulating_windows.test.mjs": "c632575875c586cf5cedfdff431b930b896a20ef",
+    "docs/AW_M02BA_MIL100_CYCLE_CAPACITY.md": "49a7d6250a066e96d01fdd1fbe060bedc14560f7",
+    "docs/aw_m02ba_mil100_cycle_capacity.json": "f943ca02b9e75ec3049a23e34a5ca5097c5d503b",
+    "scripts/aw_m02ba_mil100_cycle_capacity.test.mjs": "358b56afffe5c9104048f0e83c2bd4c9618f7808",
+    "docs/AW_M01AZ_MOROCCO_MESH_SCOPE.md": "52498a5c7109fc4e6fd2327d877ab8654ade618f",
+    "docs/aw_m01az_morocco_mesh_scope.json": "c644b01ebc183c6513f9cf73a4c55bd3c5300476",
+    "scripts/aw_m01az_morocco_mesh_scope.test.mjs": "f0cba4a800bc5938df7fe2ce9ccb2097e8933aa3",
+    "docs/AW_M04AN_MOROCCO_FIRST_FLUSH.md": "c52aeeb34250ae63c1fe697cf1c9b531d8384829",
+    "docs/aw_m04an_morocco_first_flush.json": "fbd3671e4dab7bc9a5b954a5e8915cdad59e9039",
+    "scripts/aw_m04an_morocco_first_flush.test.mjs": "e2283f97757be9dfab922e7ab14f8dcea2315956",
+    "docs/AW_G03AE_FARM_SOURCE_ACCEPTANCE.md": "05fe23e2c2b793f094cffd2574e0038cc906ac81",
+    "docs/aw_g03ae_farm_source_acceptance.json": "2607404cafa4981622313c3f7171cb6761c0018b",
+    "scripts/aw_g03ae_farm_source_acceptance.test.mjs": "eade33119620e932a81a1cad9b7f10e03ecd3e60"
   }
 }
