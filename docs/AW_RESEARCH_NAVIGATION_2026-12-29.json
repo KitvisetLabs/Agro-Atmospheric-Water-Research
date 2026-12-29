@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "5cbbe4ec214455714fb4766690a63b518b69f706",
-  "coverage": "184 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "1986c5891b046dc3de8659599e321ae62e0a4fb5",
+  "coverage": "188 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -2222,6 +2222,54 @@
       ],
       "scripts": [
         "scripts/check-aw-m03au-pcm-collector-cost.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03AV",
+      "document": "docs/AW-M03AV-DAC-WATER-CO-PRODUCT-2026-12-29.md",
+      "program": "AW-M03",
+      "records": [
+        "docs/aw_m03av_dac_water_co_product.json"
+      ],
+      "scripts": [
+        "scripts/check-aw-m03av-dac-water-co-product.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02AR",
+      "document": "docs/AW-M02AR-CAU10-MEMBRANE-SCOPE-2026-12-29.md",
+      "program": "AW-M02",
+      "records": [
+        "docs/aw_m02ar_cau10_membrane_scope.json"
+      ],
+      "scripts": [
+        "scripts/check-aw-m02ar-cau10-membrane-scope.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01AP",
+      "document": "docs/AW-M01AP-CACTUS-FOG-IRRIGATION-2026-12-29.md",
+      "program": "AW-M01",
+      "records": [
+        "docs/aw_m01ap_cactus_fog_irrigation.json"
+      ],
+      "scripts": [
+        "scripts/check-aw-m01ap-cactus-fog-irrigation.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04AE",
+      "document": "docs/AW-M04AE-BUILDING-FILM-SAFETY-COST-2026-12-29.md",
+      "program": "AW-M04",
+      "records": [
+        "docs/aw_m04ae_building_film_safety_cost.json"
+      ],
+      "scripts": [
+        "scripts/check-aw-m04ae-building-film-safety-cost.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -5285,6 +5333,62 @@
         "unknown"
       ],
       "declared_status": "SOURCE_PREVIEW_CONDITIONAL_COST"
+    },
+    {
+      "path": "docs/aw_m03av_dac_water_co_product.json",
+      "blob": "91ff7a5f6ecb7a3c4de850bdf94d0e325891e42a",
+      "top_level_fields": [
+        "status",
+        "source",
+        "reported",
+        "synthetic",
+        "unknown",
+        "actual_water_lcow",
+        "actual_carbon_removal"
+      ],
+      "declared_status": "SOURCE_PREVIEW_CO_PRODUCT_BOUNDARY"
+    },
+    {
+      "path": "docs/aw_m02ar_cau10_membrane_scope.json",
+      "blob": "e88672dfb2dd3866d4d0d4a8b6cc629aa9b99de9",
+      "top_level_fields": [
+        "status",
+        "source",
+        "derived",
+        "pressure_range",
+        "temperature_C",
+        "unknown",
+        "actual_lcow"
+      ],
+      "declared_status": "SOURCE_MATERIAL_SCOPE_CONFLICT"
+    },
+    {
+      "path": "docs/aw_m01ap_cactus_fog_irrigation.json",
+      "blob": "41f91b7c2e62f4583b1ecf2bdd202aea0be4c75a",
+      "top_level_fields": [
+        "status",
+        "source",
+        "reported",
+        "synthetic",
+        "unknown",
+        "actual_field_yield",
+        "actual_lcow"
+      ],
+      "declared_status": "SOURCE_PREVIEW_FOG_FIELD_BOUNDARY"
+    },
+    {
+      "path": "docs/aw_m04ae_building_film_safety_cost.json",
+      "blob": "b672f8f4dd9ecc2e39cab980cb7e7abb3319b3a8",
+      "top_level_fields": [
+        "status",
+        "source",
+        "reported",
+        "synthetic",
+        "unknown",
+        "actual_lcow",
+        "actual_payback"
+      ],
+      "declared_status": "SOURCE_BUILDING_FILM_DISTINCT_ENDPOINTS"
     }
   ],
   "snapshot_blob_index": {
@@ -5848,6 +5952,18 @@
     "scripts/check-aw-m04ad-colony-count-quality-boundary.mjs": "7a03cafc0c77b69fc3aa1a1de6599d954535ac0e",
     "docs/AW-M03AU-PCM-COLLECTOR-COST-2026-12-29.md": "21b55a13f87a99235f02b87ee6c564ef4a79a4f3",
     "docs/aw_m03au_pcm_collector_cost.json": "4637000c5240ce071c22101be9eb491ce2b2ef3f",
-    "scripts/check-aw-m03au-pcm-collector-cost.mjs": "ce31a4554354fee629d410cba05edfc606647593"
+    "scripts/check-aw-m03au-pcm-collector-cost.mjs": "ce31a4554354fee629d410cba05edfc606647593",
+    "docs/AW-M03AV-DAC-WATER-CO-PRODUCT-2026-12-29.md": "6b11e0da4c18519426d9eba6158ceb3dffe7b03d",
+    "docs/aw_m03av_dac_water_co_product.json": "91ff7a5f6ecb7a3c4de850bdf94d0e325891e42a",
+    "scripts/check-aw-m03av-dac-water-co-product.mjs": "9e283e5a5b41142c8afb39ea330356a261ea862f",
+    "docs/AW-M02AR-CAU10-MEMBRANE-SCOPE-2026-12-29.md": "645958cf8f358a2d00063ebd8f0c74723dc5181e",
+    "docs/aw_m02ar_cau10_membrane_scope.json": "e88672dfb2dd3866d4d0d4a8b6cc629aa9b99de9",
+    "scripts/check-aw-m02ar-cau10-membrane-scope.mjs": "0b0c784fa3400192cccfc49868c38b385a2ae640",
+    "docs/AW-M01AP-CACTUS-FOG-IRRIGATION-2026-12-29.md": "c682e32edad070abcb85e4ab434c7a8564cd405b",
+    "docs/aw_m01ap_cactus_fog_irrigation.json": "41f91b7c2e62f4583b1ecf2bdd202aea0be4c75a",
+    "scripts/check-aw-m01ap-cactus-fog-irrigation.mjs": "64a028bdf4b8b4d357e63180181b16e685773ebb",
+    "docs/AW-M04AE-BUILDING-FILM-SAFETY-COST-2026-12-29.md": "9c4cc9950216c77b8e21baf92d69e0bac1dc227e",
+    "docs/aw_m04ae_building_film_safety_cost.json": "b672f8f4dd9ecc2e39cab980cb7e7abb3319b3a8",
+    "scripts/check-aw-m04ae-building-film-safety-cost.mjs": "f74c474c931b7b631f6ebac55a176f5de152f07d"
   }
 }
