@@ -937,3 +937,6 @@
 
 ## 2026-12-30 — AW-M02BM Abu Dhabi active cooling seasonal energy and bypass boundary
 - [Abu Dhabi active cooling seasonal energy and bypass boundary](docs/AW_M02BM_ABUDHABI_PAIRED_ENERGY_SCOPE.md): Abu Dhabi active cooling seasonal energy and bypass boundary; reported observations and conditional checks, not a local result.
+
+## 2026-12-30 — AW-M03BR Portable silica-LiCl batch versus installed sorbent denominator
+- [Portable silica-LiCl batch versus installed sorbent denominator](docs/AW_M03BR_PORTABLE_BATCH_DENOMINATOR.md): Portable silica-LiCl batch versus installed sorbent denominator; reported observations and conditional checks, not a local result.

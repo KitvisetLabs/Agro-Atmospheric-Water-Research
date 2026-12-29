@@ -1,0 +1,22 @@
+{
+  "id": "AW-M03BR",
+  "status": "in_progress_source_scope",
+  "source": "https://doi.org/10.1016/j.energy.2024.130749",
+  "reported": {
+    "water_g": 1150,
+    "device_l": 7.5,
+    "basket_kg": 1.5,
+    "desorptions": 3,
+    "energy_kwh": 1.9,
+    "reported_g_l_device_day": 152.5,
+    "reported_sec": 1.7
+  },
+  "derived": {
+    "g_l_device_day": 153.33333333333334,
+    "conditional_kg_per_kg_one_basket": 0.7666666666666666,
+    "conditional_kg_per_kg_three_baskets": 0.25555555555555554,
+    "conditional_kwh_l": 1.6521739130434783
+  },
+  "actual_unique_sorbent_mass": null,
+  "actual_qualified_water": null
+}

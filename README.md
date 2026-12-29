@@ -673,3 +673,5 @@ Use [CITATION.cff](CITATION.cff) for the owner-led original research repository 
 - [AW-M01BL: Tenerife fog gauge, calendar and wet-hour scope](docs/AW_M01BL_TENERIFE_GAUGE_TIME_SCOPE.md) — Tenerife fog gauge, calendar and wet-hour scope.
 
 - [AW-M02BM: Abu Dhabi active cooling seasonal energy and bypass boundary](docs/AW_M02BM_ABUDHABI_PAIRED_ENERGY_SCOPE.md) — Abu Dhabi active cooling seasonal energy and bypass boundary.
+
+- [AW-M03BR: Portable silica-LiCl batch versus installed sorbent denominator](docs/AW_M03BR_PORTABLE_BATCH_DENOMINATOR.md) — Portable silica-LiCl batch versus installed sorbent denominator.
