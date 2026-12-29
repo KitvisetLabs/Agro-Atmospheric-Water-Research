@@ -1,0 +1,16 @@
+{
+  "status": "SOURCE_ABSTRACT",
+  "source": "https://doi.org/10.1021/acsapm.6c01872",
+  "uptake90_g_g": 2.52,
+  "uptake90_c": 25,
+  "adsorption40_saturation": 0.9,
+  "adsorption_h": 2,
+  "light_kw_m2": 1,
+  "surface_c": 48.4,
+  "release_fraction": 0.96,
+  "release_h": 10,
+  "cycles_reported": 10,
+  "actual40_equilibrium": null,
+  "actual_liquid_yield": null,
+  "actual_lcow": null
+}

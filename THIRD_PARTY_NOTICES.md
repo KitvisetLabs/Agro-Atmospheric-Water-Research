@@ -642,3 +642,6 @@ Sharan et al. 2011 Journal of Hydrology, https://doi.org/10.1016/j.jhydrol.2011.
 
 ## AW-M01AU sources
 Xinran Dong, Wei Liu, Yuxin Song, Xiongfeng Zhou, Cong Wang, Ji-An Duan, ACS Applied Materials & Interfaces (2026) 18, 25440–25450, https://doi.org/10.1021/acsami.6c01553, https://pubmed.ncbi.nlm.nih.gov/42014345/, accessed 2026-12-29. Publisher abstract only; no figure or text copy.
+
+## AW-M02AV sources
+Zheyi Zhu, Li Wang, Haojie Yu, Yuan Meng, Yalong Wang, Ying Zhang, ACS Applied Polymer Materials 8 (2026) 11857–11866 https://doi.org/10.1021/acsapm.6c01872, accessed 2026-12-29 publisher abstract; copyright ACS, metadata and independent calculations only.

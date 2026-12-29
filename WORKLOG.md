@@ -683,3 +683,6 @@
 
 ## 2026-12-29 — AW-M01AU Scallop origami fog array rate versus small-sample peak
 - [Scallop origami fog array rate versus small-sample peak](docs/AW-M01AU-ORIGAMI-FOG-ARRAY-SCALE-2026-12-29.md): unit conversion and conditional array ratio expose scale gap.
+
+## 2026-12-29 — AW-M02AV HPC hydrogel saturation and desorption time asymmetry
+- [HPC hydrogel saturation and desorption time asymmetry](docs/AW-M02AV-HPC-HYDROGEL-TIME-2026-12-29.md): conditional first-order time models with non-transfer guard.

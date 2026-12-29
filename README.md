@@ -502,3 +502,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M04AH: Kutch dew water quality and acceptance gates](docs/AW-M04AH-KUTCH-DEW-QUALITY-2026-12-29.md) — historic pH fails source comparator despite several ions within reported limits.
 
 - [AW-M01AU: Scallop origami fog array rate versus small-sample peak](docs/AW-M01AU-ORIGAMI-FOG-ARRAY-SCALE-2026-12-29.md) — Dong 2026 primary experiment: array output is not small-sample linear scaling.
+
+- [AW-M02AV: HPC hydrogel saturation and desorption time asymmetry](docs/AW-M02AV-HPC-HYDROGEL-TIME-2026-12-29.md) — Zhu 2026 independent absorption saturation and release time conditions.
