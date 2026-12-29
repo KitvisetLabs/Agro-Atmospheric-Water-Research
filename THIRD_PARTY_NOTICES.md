@@ -747,3 +747,6 @@ Chao, Liu, Zhou, Du, Wei, Yang, Yang, Wang, Zeng, Cui & Yan (2026), https://doi.
 
 ## AW-M03BH sources
 Tomáš Matuška, Vladimír Zmrhal, Bořivoj Šourek, Petr Wolf, Pavel Pelán (2020), https://doi.org/10.18086/eurosun.2020.12.05, primary proceedings PDF https://proceedings.ises.org/conference/eurosun2020/papers/eurosun2020-0095-Matuka.pdf §4, accessed 2026-12-29. Authors copyright, license not verified, facts only.
+
+## AW-M02BC sources
+Naima Oumous, Abdelghani Koukouch, Mohamed Asbik (2025), https://doi.org/10.1016/j.jece.2025.120000, Journal of Environmental Chemical Engineering 13(6), primary indexed publisher abstract, accessed 2026-12-29; rights unverified, facts and original arithmetic.

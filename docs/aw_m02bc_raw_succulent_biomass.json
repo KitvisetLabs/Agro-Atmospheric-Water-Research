@@ -1,0 +1,20 @@
+{
+  "doi": "10.1016/j.jece.2025.120000",
+  "speciesScreened": 9,
+  "highCondition": {
+    "temperatureC": 40,
+    "RH": 90,
+    "CR": 1.28,
+    "AC": 1.08,
+    "silica": 0.26
+  },
+  "moderateCondition": {
+    "temperatureC": 25,
+    "RH": 60,
+    "uptakeLower": 0.12,
+    "minutes": 150
+  },
+  "releaseAt65Lower": 0.85,
+  "actualPairedLiquid": null,
+  "actualCost": null
+}

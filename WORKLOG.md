@@ -788,3 +788,6 @@
 
 ## 2026-12-29 — AW-M03BH Sweihan autonomous sorption farm field energy and water
 - [Sweihan autonomous sorption farm field energy and water](docs/AW_M03BH_SWEIHAN_FIELD_AUTONOMOUS.md): field range, conditional area and PV system loss bounds.
+
+## 2026-12-29 — AW-M02BC Raw succulent biomass sorption compared with silica gel
+- [Raw succulent biomass sorption compared with silica gel](docs/AW_M02BC_RAW_SUCCULENT_BIOMASS.md): matched high RH uptake ratios and conditional release/cost counterexample.
