@@ -407,3 +407,6 @@
 
 ## 2026-12-29 — AW-M04U Thai public pilot: ppm observation does not identify accepted water quality
 - [Thai public pilot: ppm observation does not identify accepted water quality](docs/AW_M04U_YALA_PILOT_QUALITY_SCOPE_2026-12-29.md): public SBPAC observation, 19.33 ratio only of reported unnamed parameter, not purity or safety; Thai tap-water and WHO context separate.
+
+## 2026-12-29 — AW-M02AB Suranaree thermoelectric water thesis: five-run measured-versus-modeled recovery
+- [Suranaree thermoelectric water thesis: five-run measured-versus-modeled recovery](docs/AW_M02AB_SUT_PELTIER_RECOVERY_2026-12-29.md): actual measured 88.7mL vs calculated 138.28mL; assumed equal per-run historical electricity produces 91.27 THB/L pooled vs 65.02 best; daily extrapolation mismatch.

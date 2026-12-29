@@ -1,0 +1,25 @@
+{
+  "status": "historical_thai_lab_runs_actual_vs_calculated",
+  "source": "https://sutir.sut.ac.th/jspui/handle/123456789/6960",
+  "duration_h": 3,
+  "measured_mL": [
+    18.8,
+    18,
+    16.6,
+    10.4,
+    24.9
+  ],
+  "computed_mL": [
+    28.56,
+    27.96,
+    27.65,
+    25.15,
+    28.96
+  ],
+  "reported_best_cost_THB_per_run": 1.6191,
+  "reported_daily_best_extrapolated_mL": 196.8,
+  "actual_local_L": null,
+  "actual_accepted_water": null,
+  "actual_metered_paid_energy_each": null,
+  "actual_current_cost": null
+}

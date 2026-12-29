@@ -340,3 +340,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M03AD: Thai innovation register commercial AWG: storage versus production rating](docs/AW_M03AD_THAI_REGISTER_CAPACITY_2026-12-29.md) — official 2023 registry distinguishes 13.5 L tank and 17 L/day rated output; conditional hardware floor, not local quotation.
 
 - [AW-M04U: Thai public pilot: ppm observation does not identify accepted water quality](docs/AW_M04U_YALA_PILOT_QUALITY_SCOPE_2026-12-29.md) — official 2026 Yala pilot reports >100 L/day and two ppm readings, but unreported analyte identity, method, microbial and lifecycle data block acceptance.
+
+- [AW-M02AB: Suranaree thermoelectric water thesis: five-run measured-versus-modeled recovery](docs/AW_M02AB_SUT_PELTIER_RECOVERY_2026-12-29.md) — historical Thai five three-hour runs measured only 64.15% of model totals; best-run power-cost ranking not representative.
