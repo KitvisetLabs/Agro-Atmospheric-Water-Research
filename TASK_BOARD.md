@@ -399,3 +399,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M03AN IN_PROGRESS: [Heterogeneous organogel: first-day peak versus multi-day mass reconciliation](docs/AW_M03AN_ORGANOGEL_THREE_DAY_YIELD_AUDIT_2026-12-29.md); retrieve actual raw Fig6/Supplementary Note5, paired day quantities and source quality, usable output over time.
 
 - AW-M02AJ IN_PROGRESS: [Humidity-adaptable membrane: preloaded solution versus whole-cycle atmospheric intake](docs/AW_M02AJ_MEMBRANE_EQUIVALENT_RH_ENERGY_SCOPE_2026-12-29.md); verify actual absorption-regeneration coupled mass/energy and local fit-for-purpose quality.
+
+- AW-G03W IN_PROGRESS: [Reciprocal future inventory quality can reverse timing advantage](docs/AW_G03W_KC_PG_DIFFERENTIAL_FUTURE_QUALIFICATION_2026-12-29.md); Require independently paired inventory survival, quality and cost before operational comparison.

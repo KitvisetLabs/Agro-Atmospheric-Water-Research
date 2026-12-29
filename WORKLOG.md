@@ -528,3 +528,6 @@
 - [Humidity-adaptable membrane: preloaded solution versus whole-cycle atmospheric intake](docs/AW_M02AJ_MEMBRANE_EQUIVALENT_RH_ENERGY_SCOPE_2026-12-29.md): 6.27/2.41/.82 kg/m²/day equivalent outputs at69/35/19% RH; 9.9/10.4/8.9 kWh/m² incident imply1.58/4.32/10.85 kWh/kg; prepared solution, not demonstrated direct air net.
 
 - 2026-12-29 ICT: Research owner Kanutsanan Pongpanna; refreshed navigation at `520495fff3491e4bd6dfbe2dd596bd4b58d35be6`; 157 packets, 480 blob identities, 159 records. Exact sources, quality and deployment boundaries retained.
+
+## 2026-12-29 — AW-G03W Reciprocal future inventory quality can reverse timing advantage
+- [Reciprocal future inventory quality can reverse timing advantage](docs/AW_G03W_KC_PG_DIFFERENTIAL_FUTURE_QUALIFICATION_2026-12-29.md): Synthetic with higher retained stock yet lower future acceptable resource, no delivered benefit or observed cost transfer.

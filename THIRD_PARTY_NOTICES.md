@@ -501,3 +501,9 @@ Original source navigation tool; uses only existing indexed records and owner co
 
 ## AW-M02AJ sources
 - Yong Jin and Noreddine Ghaffour (2024), Device 2(8):100427 https://doi.org/10.1016/j.device.2024.100427 ; CC BY-NC 4.0 https://creativecommons.org/licenses/by-nc/4.0/ ; accessed 2026-12-29, Fig3/Table1 and Eq4–6. Limited facts and independent arithmetic, no apparatus instructions.
+
+## AW-G03W sources
+- KitvisetLabs research contributors: https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/2bf8f7da975e76a96ac0b8f6b3f457c1b9ef30a0/02-Design-and-Architecture/pre_feasibility/kc_awg_accepted_delivery_boundary_fixture.json, blob ef88323b863f08a2a80b5f91c1532e78204755c0; Project original synthetic data; prior source rights stay separate; accessed 2026-12-29.
+- KitvisetLabs research contributors: https://github.com/KitvisetLabs/Agro-Atmospheric-Water-Research/blob/99a63bf4d012c79e135f3c51d97f3bc070de16f6/docs/AW_G03V_KC_PG_TIMING_STOCK_COST_BOUNDARY_2026-12-29.md, blob 92d8e9d331902fe314060d08b158d916d47270a3; Project original synthetic data; prior source rights stay separate; accessed 2026-12-29.
+- KitvisetLabs research contributors: https://github.com/KitvisetLabs/Pangola-Grass/blob/be13e84edc3fd1bd1ab40bcc543e41a7d52bc088/research/operations/PG_AWG_G03V_STOCK_SERVICE_COST_SCOPE_2026-12-29.md, blob 3bf6487a4630b294d7a4995d86453c7145e87917; Project original synthetic data; prior source rights stay separate; accessed 2026-12-29.
+- KitvisetLabs research contributors: https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/cac198d9ae83e3177dd28c37276ab8e505702d34/research/integration/cross_project_integration_r05.json, blob f7ff06834bf23fc9a2dd32207699ca5d07b3ee68; Project original synthetic method; accessed 2026-12-29.

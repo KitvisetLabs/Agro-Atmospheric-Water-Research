@@ -1,0 +1,6 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+const read=()=>JSON.parse(readFileSync(new URL('../docs/aw_g03w_kc_pg_differential_future_qualification.json',import.meta.url),'utf8'));
+test('differential future acceptance reverses retained volume ordering',()=>{const {kc:k,pg:p}=read();assert(k.daily_stock>k.weekly_stock);assert(k.daily_stock*k.daily_future_fraction===k.daily_future);assert(k.weekly_stock*k.weekly_future_fraction===k.weekly_future);assert(k.daily_future-k.weekly_future===-130);assert(Math.abs(k.relative_qualification_threshold-k.weekly_stock/k.daily_stock)<1e-12);assert(p.early_stock*p.early_fraction===8&&p.late_stock*p.late_fraction===10);assert(p.early_future<p.late_future);assert(Math.abs(p.early_resource_cost-160/48)<1e-12&&p.late_resource_cost===3.2);assert(p.early_resource_cost>p.late_resource_cost)});
+test('today service and unknown actuals do not inherit future ranking',()=>{const {kc:k,pg:p,actual:a,gates:g}=read();assert(k.today_paid/(k.withdrawn_each*k.today_acceptance)===2);assert(p.paid_each/p.served_each===4);assert(Object.values(a).every(v=>v===null));assert(Object.values(g).every(v=>v===false))});
