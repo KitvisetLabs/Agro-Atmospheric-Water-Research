@@ -743,3 +743,6 @@
 
 ## 2026-12-29 — AW-M02AZ River-sand calcium chloride still capture-release-collection scope
 - [River-sand calcium chloride still capture-release-collection scope](docs/AW-M02AZ-SAND-CACL2-STILL-MASS-SCOPE-2026-12-29.md): unpaired reported stage maxima not measured closed-cycle mass balance.
+
+## 2026-12-29 — AW-M01AY Alto Hospicio fog field and modeled potential are distinct
+- [Alto Hospicio fog field and modeled potential are distinct](docs/AW-M01AY-ALTO-HOSPICIO-FOG-FIELD-MODEL-2026-12-29.md): field month peak not daily peak; model annual ranges not field observed.

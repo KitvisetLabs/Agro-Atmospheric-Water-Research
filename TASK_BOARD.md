@@ -529,3 +529,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M01AX IN_PROGRESS: [Saveh condensate sampling-event outlier denominator](docs/AW-M01AX-SAVEH-OUTLIER-DENOMINATOR-2026-12-29.md); obtain individual unit/event map and full denominator.
 
 - AW-M02AZ IN_PROGRESS: [River-sand calcium chloride still capture-release-collection scope](docs/AW-M02AZ-SAND-CACL2-STILL-MASS-SCOPE-2026-12-29.md); retrieve paired day mass inventory and solar exposure, treatment acceptance.
+
+- AW-M01AY IN_PROGRESS: [Alto Hospicio fog field and modeled potential are distinct](docs/AW-M01AY-ALTO-HOSPICIO-FOG-FIELD-MODEL-2026-12-29.md); obtain paired collector time series and candidate-site pilot before scale.

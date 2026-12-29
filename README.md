@@ -545,3 +545,5 @@ Use [CITATION.cff](CITATION.cff) for the owner-led original research repository 
 - [AW-M01AX: Saveh condensate sampling-event outlier denominator](docs/AW-M01AX-SAVEH-OUTLIER-DENOMINATOR-2026-12-29.md) — Saveh source describes 20 events vs two units excluded, cannot equate units with observations.
 
 - [AW-M02AZ: River-sand calcium chloride still capture-release-collection scope](docs/AW-M02AZ-SAND-CACL2-STILL-MASS-SCOPE-2026-12-29.md) — Safoui 2024 low-cost sand bed reports separate uptake, evaporation, liquid stages.
+
+- [AW-M01AY: Alto Hospicio fog field and modeled potential are distinct](docs/AW-M01AY-ALTO-HOSPICIO-FOG-FIELD-MODEL-2026-12-29.md) — Chile 2025 actual two SFC observations, different year and higher-altitude modeled yield.

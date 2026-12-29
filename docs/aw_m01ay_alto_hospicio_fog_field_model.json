@@ -1,0 +1,19 @@
+{
+  "status": "SOURCE_FIELD_AND_MODEL_DISTINCT",
+  "source": "https://doi.org/10.3389/fenvs.2025.1537058",
+  "field_years": [
+    2023,
+    2024
+  ],
+  "model_year": 2018,
+  "low_sr_zero": true,
+  "high_sr_month_peak_l_m2": 2.5,
+  "high_sr_peak_month_days": 30,
+  "high_sr_peak_10min_l_m2": 0.14,
+  "model_annual_range": [
+    0.2,
+    4.9
+  ],
+  "model_peak_daily": 10,
+  "actual_candidate_yield": null
+}

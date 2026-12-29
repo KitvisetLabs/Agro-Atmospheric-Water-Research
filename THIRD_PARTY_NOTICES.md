@@ -702,3 +702,6 @@ Hoseinzadeh, Zendeh-Nam, Parchekani 2026 https://doi.org/10.1016/j.dwt.2026.1017
 
 ## AW-M02AZ sources
 Rachid Safoui, Rachida Belaaribi, Omar Achahour, Abdeslam Elfanaoui, Ahmed Ihlal, Ammar Mouaky, Mohamed El Habib Amagour, Hicham Abou Oualid, Mohamed M. Awad, Engineering Research Express 6 045559 (2024), https://doi.org/10.1088/2631-8695/ad970a, publisher abstract accessed 2026-12-29; IOP all rights reserved, selected facts and independent arithmetic only.
+
+## AW-M01AY sources
+Virginia Carter, Nathalie Verbrugghe, Felipe Lobos-Roco, Camilo del Río, Francisco Albornoz, Ahmed Z. Khan, Frontiers in Environmental Science 13 (2025) https://doi.org/10.3389/fenvs.2025.1537058; direct article sections3.1/4.2 accessed 2026-12-29, CC BY, source facts and independent calculations.
