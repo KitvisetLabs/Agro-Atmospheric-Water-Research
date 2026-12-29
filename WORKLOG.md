@@ -899,3 +899,6 @@
 
 ## 2026-12-29 — AW-G03AL Fog collector weather mixture cost reversal
 - [Fog collector weather mixture cost reversal](docs/AW_G03AL_FAKFAK_WEATHER_MIX_COST.md): same absolute winner can reverse conditional cost rank under different weather mixes.
+
+## 2026-12-30 — AW-M03BP Drum biomass gel material versus device mass productivity
+- [Drum biomass gel material versus device mass productivity](docs/AW_M03BP_DRUM_GEL_DEVICE_MASS_SCOPE.md): conditional implied gel mass fraction .211% under same yield window.

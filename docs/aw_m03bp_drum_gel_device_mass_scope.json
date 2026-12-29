@@ -1,0 +1,13 @@
+{
+  "source": "https://doi.org/10.1002/adma.202403876",
+  "water_capture_kg_kg_h": 1.74,
+  "release_kg_kg_h": 1.98,
+  "daily_switches": 36,
+  "outdoor_water_kg_kg_gel": 8.96,
+  "outdoor_water_kg_kg_device": 0.01887,
+  "conditional_gel_mass_fraction": 0.0021060267857142857,
+  "conditional_device_per_gel": 474.82776894541604,
+  "actual_gel_mass": null,
+  "actual_device_mass": null,
+  "actual_accepted_water": null
+}

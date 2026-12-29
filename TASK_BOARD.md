@@ -633,3 +633,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M04AV IN_PROGRESS: [Indoor yield validation interval versus quality acceptance](docs/AW_M04AV_INDOOR_PREDICTION_INTERVAL_SCOPE.md); retrieve paired site validation and sample-level quality.
 
 - AW-G03AL IN_PROGRESS: [Fog collector weather mixture cost reversal](docs/AW_G03AL_FAKFAK_WEATHER_MIX_COST.md); measure real cost and intended-use qualification by weather stratum.
+
+- AW-M03BP IN_PROGRESS: [Drum biomass gel material versus device mass productivity](docs/AW_M03BP_DRUM_GEL_DEVICE_MASS_SCOPE.md); retrieve exact installed mass and power/collection inventory.

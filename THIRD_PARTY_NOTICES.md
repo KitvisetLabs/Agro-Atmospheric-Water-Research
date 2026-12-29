@@ -858,3 +858,6 @@ Zeng, Mojiri, Ananpattarachai, Farsad & Westerhoff (2024), [Water Research 265 1
 
 ## AW-G03AL sources
 Muhlisah, Jusmawandi & Tarman (2025), [Fakfak Cloudfisher](https://doi.org/10.61132/konstruksi.v3i2.959), [Table2 pp187–188](https://journal.aritekin.or.id/index.php/Konstruksi/article/download/959/1182#page=10). Original grouped arithmetic, reuse rights unverified. Accessed 2026-12-29.
+
+## AW-M03BP sources
+Zhou, Yan, Tang, Xu, Dai, Li, Chen & Si (2024), [Solar-Driven Drum-Type Atmospheric Water Harvester Based on Bio-Based Gels](https://doi.org/10.1002/adma.202403876), [author abstract](https://pubmed.ncbi.nlm.nih.gov/38739951/); reuse license unverified; original facts and arithmetic only. Accessed 2026-12-30 ICT.
