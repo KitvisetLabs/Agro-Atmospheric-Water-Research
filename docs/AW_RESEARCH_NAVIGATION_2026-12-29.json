@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "6ac541a95eafcf4ef09c8a5e4e73cebdefaec2d7",
-  "coverage": "241 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "d893717dab139e58f39fdafd37ec0bf0bc7ca4b3",
+  "coverage": "246 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -2906,6 +2906,66 @@
       ],
       "scripts": [
         "scripts/aw_g03af_greenhouse_cycle_timing.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03BI",
+      "document": "docs/AW_M03BI_WOOD_IONOGEL_ENERGY_SCOPE.md",
+      "program": "AW-M03",
+      "records": [
+        "docs/aw_m03bi_wood_ionogel_energy_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03bi_wood_ionogel_energy_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01BC",
+      "document": "docs/AW_M01BC_SCALED_SOLAR_FIELD_YIELD.md",
+      "program": "AW-M01",
+      "records": [
+        "docs/aw_m01bc_scaled_solar_field_yield.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01bc_scaled_solar_field_yield.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02BD",
+      "document": "docs/AW_M02BD_BIOMASS_COLLECTION_CROSSOVER.md",
+      "program": "AW-M02",
+      "records": [
+        "docs/aw_m02bd_biomass_collection_crossover.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02bd_biomass_collection_crossover.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04AQ",
+      "document": "docs/AW_M04AQ_KENYA_GRAVITY_MANUAL_SCOPE.md",
+      "program": "AW-M04",
+      "records": [
+        "docs/aw_m04aq_kenya_gravity_manual_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04aq_kenya_gravity_manual_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03AG",
+      "document": "docs/AW_G03AG_KENYA_EVENT_OVERLAP.md",
+      "program": "AW-G03",
+      "records": [
+        "docs/aw_g03ag_kenya_event_overlap.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03ag_kenya_event_overlap.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -6923,6 +6983,79 @@
         "actualStorage"
       ],
       "declared_status": null
+    },
+    {
+      "path": "docs/aw_m03bi_wood_ionogel_energy_scope.json",
+      "blob": "69d82bf2cbd64df673b45c2b61b75a131658f1bb",
+      "top_level_fields": [
+        "doi",
+        "reportedDailyG",
+        "solarAreaDailyL",
+        "sorptionEquilibriumHours",
+        "actualNightEnergy",
+        "actualTotalArea",
+        "actualQuality"
+      ],
+      "declared_status": null
+    },
+    {
+      "path": "docs/aw_m01bc_scaled_solar_field_yield.json",
+      "blob": "c1917ac3ceba1bcb431b2462f7c1a08dafad7b40",
+      "top_level_fields": [
+        "doi",
+        "labTempC",
+        "labRH",
+        "labUptake",
+        "fieldDailyG",
+        "fieldAreaL",
+        "matchedFieldSorbentMass",
+        "fieldAcceptedFraction",
+        "actualAnnual"
+      ],
+      "declared_status": null
+    },
+    {
+      "path": "docs/aw_m02bd_biomass_collection_crossover.json",
+      "blob": "67af3b7a3618a4b9dfacd6753d154167999f29da",
+      "top_level_fields": [
+        "straw",
+        "raw",
+        "actualRawCollected",
+        "actualSameConditions",
+        "actualPaidCost"
+      ],
+      "declared_status": null
+    },
+    {
+      "path": "docs/aw_m04aq_kenya_gravity_manual_scope.json",
+      "blob": "88985b409e1e8c68585be291c902bd6ab900df61",
+      "top_level_fields": [
+        "doi",
+        "highGrossLPerM2",
+        "lowGrossLPerM2",
+        "sourceIncludesManual",
+        "actualGravityFractions",
+        "actualQuality",
+        "illustrativeHighGravity",
+        "illustrativeLowGravity"
+      ],
+      "declared_status": null
+    },
+    {
+      "path": "docs/aw_g03ag_kenya_event_overlap.json",
+      "blob": "22685fb1ecefcf54b74b852f3f7d6de73595e9eb",
+      "top_level_fields": [
+        "doi",
+        "nights",
+        "eventHigh",
+        "eventLow",
+        "highGross",
+        "lowGross",
+        "actualJoint",
+        "actualAcceptedVolume",
+        "actualStorage"
+      ],
+      "declared_status": null
     }
   ],
   "snapshot_blob_index": {
@@ -7657,6 +7790,21 @@
     "scripts/aw_m04ap_greenhouse_acute_aging_scope.test.mjs": "d2e330409e6cec62aedc0d400ed5555486479b35",
     "docs/AW_G03AF_GREENHOUSE_CYCLE_TIMING.md": "bfe0200fcfcb52916591eb8a519746c2a482995d",
     "docs/aw_g03af_greenhouse_cycle_timing.json": "5167dd70abf68cc441dffd5b63f671be59ebde99",
-    "scripts/aw_g03af_greenhouse_cycle_timing.test.mjs": "b5ec85838ccbe7e47524041af3b8aa361ee25b0e"
+    "scripts/aw_g03af_greenhouse_cycle_timing.test.mjs": "b5ec85838ccbe7e47524041af3b8aa361ee25b0e",
+    "docs/AW_M03BI_WOOD_IONOGEL_ENERGY_SCOPE.md": "f104d3b7c0d96f68b1e735d2efe114298bd18125",
+    "docs/aw_m03bi_wood_ionogel_energy_scope.json": "69d82bf2cbd64df673b45c2b61b75a131658f1bb",
+    "scripts/aw_m03bi_wood_ionogel_energy_scope.test.mjs": "e6ef3a9a895707876c0c8895d407db5aca875b42",
+    "docs/AW_M01BC_SCALED_SOLAR_FIELD_YIELD.md": "3f2b103f93dfb77c8b3b188100be1cd12e18581c",
+    "docs/aw_m01bc_scaled_solar_field_yield.json": "c1917ac3ceba1bcb431b2462f7c1a08dafad7b40",
+    "scripts/aw_m01bc_scaled_solar_field_yield.test.mjs": "a3300177caf2f8fe631c64acf195d1ef087d7e54",
+    "docs/AW_M02BD_BIOMASS_COLLECTION_CROSSOVER.md": "2aca2c85763d1c6e877fd47e716e703c1792dd59",
+    "docs/aw_m02bd_biomass_collection_crossover.json": "67af3b7a3618a4b9dfacd6753d154167999f29da",
+    "scripts/aw_m02bd_biomass_collection_crossover.test.mjs": "ccfcf5f1d2573ec6e53450e717ce42732289a328",
+    "docs/AW_M04AQ_KENYA_GRAVITY_MANUAL_SCOPE.md": "2571bb39bdc1f71fe95f8b836bdaecc0c432aa84",
+    "docs/aw_m04aq_kenya_gravity_manual_scope.json": "88985b409e1e8c68585be291c902bd6ab900df61",
+    "scripts/aw_m04aq_kenya_gravity_manual_scope.test.mjs": "042ce290758eeb1d0fc4506468b784c8bced892b",
+    "docs/AW_G03AG_KENYA_EVENT_OVERLAP.md": "e33c4bda7f50b9443811b045cb8301a6b7215cc3",
+    "docs/aw_g03ag_kenya_event_overlap.json": "22685fb1ecefcf54b74b852f3f7d6de73595e9eb",
+    "scripts/aw_g03ag_kenya_event_overlap.test.mjs": "50753107a787aad46ddea3b2b756d7ffee36dae1"
   }
 }
