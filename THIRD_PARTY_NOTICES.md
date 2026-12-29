@@ -726,3 +726,6 @@ Roberto Di Pietro, Roberta De Salvo, Antonio Fotia, Andrea Frazzica, Vincenza Br
 
 ## AW-M01AZ sources
 Christian Schunk, Peter Trautwein, Herbert Hruschka, Ernst Frost, Leslie Dodson, Aissa Derhem, Jamila Bargach, Annette Menzel (2018), https://doi.org/10.4209/aaqr.2016.12.0528 pp.246,250–251, primary PDF https://aaqr.org/articles/aaqr-16-12-fog-0528.pdf accessed 2026-12-29. Copyright Taiwan Association for Aerosol Research; factual values only, license not resolved.
+
+## AW-M04AN sources
+Schunk et al. (2018), Christian Schunk, Peter Trautwein, Herbert Hruschka, Ernst Frost, Leslie Dodson, Aissa Derhem, Jamila Bargach, Annette Menzel, https://doi.org/10.4209/aaqr.2016.12.0528 pp.246,249–251 Table 3, accessed 2026-12-29; source copyright retained, license unresolved, numerical facts only.

@@ -561,3 +561,5 @@ Use [CITATION.cff](CITATION.cff) for the owner-led original research repository 
 - [AW-M02BA: MIL-100 Fe first-to-third cycle capacity versus release](docs/AW_M02BA_MIL100_CYCLE_CAPACITY.md) — matched 303 K sorption cycle evidence and conditional replacement cost.
 
 - [AW-M01AZ: Morocco fog mesh field ranking and mixed rain scope](docs/AW_M01AZ_MOROCCO_MESH_SCOPE.md) — 19-month operational comparative mesh study with rain and event denominators.
+
+- [AW-M04AN: First-flush nitrate sampling is not accepted volume](docs/AW_M04AN_MOROCCO_FIRST_FLUSH.md) — six mesh samples, historically reported nitrate screen, separate event and water-volume scope.

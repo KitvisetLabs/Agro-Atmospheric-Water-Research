@@ -545,3 +545,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M02BA IN_PROGRESS: [MIL-100 Fe first-to-third cycle capacity versus release](docs/AW_M02BA_MIL100_CYCLE_CAPACITY.md); measure desorbed and collected mass across long cycles.
 
 - AW-M01AZ IN_PROGRESS: [Morocco fog mesh field ranking and mixed rain scope](docs/AW_M01AZ_MOROCCO_MESH_SCOPE.md); compare matched pure-fog volumes and actual replacement costs.
+
+- AW-M04AN IN_PROGRESS: [First-flush nitrate sampling is not accepted volume](docs/AW_M04AN_MOROCCO_FIRST_FLUSH.md); obtain paired event quality/volume records and chemical/microbiological validation.

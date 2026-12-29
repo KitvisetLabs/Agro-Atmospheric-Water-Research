@@ -1,0 +1,25 @@
+{
+  "doi": "10.4209/aaqr.2016.12.0528",
+  "historicalNitrateLimit": 50,
+  "first": [
+    20,
+    200,
+    100,
+    160,
+    210,
+    120
+  ],
+  "steady": [
+    3.5,
+    3,
+    3,
+    3,
+    2.4,
+    3.5
+  ],
+  "firstEventCount": 1,
+  "steadyEventCount": 1,
+  "distinctEvents": true,
+  "acceptedVolume": null,
+  "microbiology": null
+}

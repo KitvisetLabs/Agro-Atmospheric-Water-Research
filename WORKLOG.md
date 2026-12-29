@@ -767,3 +767,6 @@
 
 ## 2026-12-29 — AW-M01AZ Morocco fog mesh field ranking and mixed rain scope
 - [Morocco fog mesh field ranking and mixed rain scope](docs/AW_M01AZ_MOROCCO_MESH_SCOPE.md): source event denominators and conditional material cost hurdle.
+
+## 2026-12-29 — AW-M04AN First-flush nitrate sampling is not accepted volume
+- [First-flush nitrate sampling is not accepted volume](docs/AW_M04AN_MOROCCO_FIRST_FLUSH.md): recomputed nitrate-only sample counts and held unknown accepted volume.
