@@ -979,3 +979,6 @@
 
 ## 2026-12-30 — AW-M01BO Dalmatia dew measured scraping versus passive drainage
 - [Dalmatia dew measured scraping versus passive drainage](docs/AW_M01BO_DALMATIA_SCRAPING_SCOPE.md): Dalmatia dew measured scraping versus passive drainage; source-scoped checks, no local evidence.
+
+## 2026-12-30 — AW-M02BP SAHU measured hour versus modeled campus throughput
+- [SAHU measured hour versus modeled campus throughput](docs/AW_M02BP_SAHU_OPERATING_TIME_SCOPE.md): SAHU measured hour versus modeled campus throughput; source-scoped checks, no local evidence.

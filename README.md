@@ -701,3 +701,5 @@ Use [CITATION.cff](CITATION.cff) for the owner-led original research repository 
 - [AW-G03AQ: Sorbent material-only lifetime sensitivity versus field day](docs/AW_G03AQ_ZHU_MATERIAL_LIFETIME_SCOPE.md) — Sorbent material-only lifetime sensitivity versus field day.
 
 - [AW-M01BO: Dalmatia dew measured scraping versus passive drainage](docs/AW_M01BO_DALMATIA_SCRAPING_SCOPE.md) — Dalmatia dew measured scraping versus passive drainage.
+
+- [AW-M02BP: SAHU measured hour versus modeled campus throughput](docs/AW_M02BP_SAHU_OPERATING_TIME_SCOPE.md) — SAHU measured hour versus modeled campus throughput.

@@ -685,3 +685,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-G03AQ IN_PROGRESS: [Sorbent material-only lifetime sensitivity versus field day](docs/AW_G03AQ_ZHU_MATERIAL_LIFETIME_SCOPE.md); Obtain observed field durability, annual collected yield, acceptance and all costs before comparing.
 
 - AW-M01BO IN_PROGRESS: [Dalmatia dew measured scraping versus passive drainage](docs/AW_M01BO_DALMATIA_SCRAPING_SCOPE.md); Measure matched yearly gravity and scrape, labor and accepted water at actual roof.
+
+- AW-M02BP IN_PROGRESS: [SAHU measured hour versus modeled campus throughput](docs/AW_M02BP_SAHU_OPERATING_TIME_SCOPE.md); Collect same clock/tank/weight/power logs with complete monthly accepted withdrawals.

@@ -936,3 +936,6 @@ Zhu et al. 2023 Communications Engineering DOI https://doi.org/10.1038/s44172-02
 
 ## AW-M01BO sources
 Muselli, Beysens, Mileta, Milimouk (2009), Atmospheric Research 92:455–463 DOI https://doi.org/10.1016/j.atmosres.2009.01.004, abstract and dew yield section. Publisher excerpts, facts only.
+
+## AW-M02BP sources
+Xiang Deng, Yiyun Shen, Senwang Yang, Jingyang Feng et al. (2024), Energy and Built Environment 5:309–315 DOI https://doi.org/10.1016/j.enbenv.2022.10.006 §3 Table2/Fig4. Open article, original arithmetic only.

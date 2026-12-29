@@ -1,0 +1,26 @@
+{
+  "id": "AW-M02BP",
+  "status": "in_progress_source_scope",
+  "source": "https://doi.org/10.1016/j.enbenv.2022.10.006",
+  "reported": {
+    "hour_kg": 1.6,
+    "avg_ml_min": 22.68,
+    "operating_minutes": [
+      8,
+      7,
+      7,
+      6
+    ],
+    "elapsed_min": 60,
+    "june_modeled_day_kg": 52.99,
+    "modeled_month_kg": 1589.7,
+    "units": 300,
+    "june_campus_modeled_kg": 476910
+  },
+  "derived": {
+    "volume_from_rate_ml": 1360.8,
+    "conditional_active_hour_kg": 3.4285714285714284
+  },
+  "actual_monthly_delivery": null,
+  "actual_power": null
+}
