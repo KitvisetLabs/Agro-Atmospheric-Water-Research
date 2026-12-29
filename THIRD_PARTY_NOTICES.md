@@ -624,3 +624,6 @@ Original source navigation tool; uses only existing indexed records and owner co
 
 ## AW-M04AG sources
 - Fu-Yao Zhong, Lu-Bin Zhong, Chen-Xi Li, George Zheng Chen, Chao-Yang Guo, Jun He, Yu-Ming Zheng (2026) author group, Recyclable hygroscopic hydrogels with dynamic networks enable efficient solar-driven atmospheric water harvesting, https://doi.org/10.1016/j.jece.2026.122980 ; institution https://nottingham-repository.worktribe.com/output/64115003/recyclable-hygroscopic-hydrogels-with-dynamic-networks-enable-efficient-solar-driven-atmospheric-water-harvesting (publisher preview accessed 2026-12-29; exact rights unverified, reference only).
+
+## AW-M01AS sources
+- Hamid Reza Ghorbani, Mohammad Reza Afghari, Aliyar Javadi, Junfei Ou, Seyed Farshid Chini (2026), Wettability gradient-driven enhancement of fog harvesting: Geometric optimization and dimensionless onset time modeling, https://doi.org/10.1016/j.surfin.2026.110187 (publisher preview accessed 2026-12-29; reuse licence unverified; reference only).

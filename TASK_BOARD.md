@@ -477,3 +477,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M03AX IN_PROGRESS: [Thermal-storage silica gel cost conflict and comparator guard](docs/AW-M03AX-TES-SILICA-COST-CONFLICT-2026-12-29.md); retrieve original economic table and matched water/quality cost basis.
 
 - AW-M04AG IN_PROGRESS: [Recyclable gel recoverable-material and net-water boundary](docs/AW-M04AG-DYNAMIC-GEL-RECYCLE-BOUNDARY-2026-12-29.md); obtain recovery fractions, spent liquor quality, input water and repeated reuse.
+
+- AW-M01AS IN_PROGRESS: [Fog harp onset versus integrated short-event efficiency](docs/AW-M01AS-FOG-HARP-ONSET-EVENT-2026-12-29.md); obtain measured post-onset rate and natural fog event distribution.

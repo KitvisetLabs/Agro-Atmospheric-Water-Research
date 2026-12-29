@@ -1,0 +1,35 @@
+{
+  "status": "SOURCE_PREVIEW_ARTIFICIAL_FOG_TIMING",
+  "source": {
+    "authors": "Ghorbani et al.",
+    "doi": "https://doi.org/10.1016/j.surfin.2026.110187",
+    "accessed": "2026-12-29",
+    "scope": "publisher abstract and section snippet"
+  },
+  "reported": {
+    "same_harp_gain": 0.23,
+    "overall_gain": 0.35,
+    "onset_reduction": 0.16,
+    "lab_air_speed_m_s": 3,
+    "lab_rh": 95,
+    "lab_fog": "generator deionized water"
+  },
+  "synthetic": {
+    "baseline_onset_min": 10,
+    "events_min": [
+      5,
+      9,
+      15,
+      60
+    ],
+    "same_post_onset_rate": true
+  },
+  "unknown": [
+    "actual baseline onset and per-event time series",
+    "post-onset collected flux",
+    "fog generator water and electricity",
+    "natural event duration and collection quality",
+    "coating durability and cost"
+  ],
+  "actual_lcow": null
+}

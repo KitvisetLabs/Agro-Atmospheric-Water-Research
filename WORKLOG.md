@@ -663,3 +663,6 @@
 
 ## 2026-12-29 — AW-M04AG Recyclable gel recoverable-material and net-water boundary
 - [Recyclable gel recoverable-material and net-water boundary](docs/AW-M04AG-DYNAMIC-GEL-RECYCLE-BOUNDARY-2026-12-29.md): recycling ability not complete material recovery, clean water or zero lifetime cost; new conditional makeup and water withdrawal controls.
+
+## 2026-12-29 — AW-M01AS Fog harp onset versus integrated short-event efficiency
+- [Fog harp onset versus integrated short-event efficiency](docs/AW-M01AS-FOG-HARP-ONSET-EVENT-2026-12-29.md): 23% same harp and35% overall are not multiplicative, earlier onset benefits short events more under explicit toy assumptions.

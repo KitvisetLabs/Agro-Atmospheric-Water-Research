@@ -490,3 +490,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M03AX: Thermal-storage silica gel cost conflict and comparator guard](docs/AW-M03AX-TES-SILICA-COST-CONFLICT-2026-12-29.md) — source highlights versus abstract conflict and equal-cost case.
 
 - [AW-M04AG: Recyclable gel recoverable-material and net-water boundary](docs/AW-M04AG-DYNAMIC-GEL-RECYCLE-BOUNDARY-2026-12-29.md) — material dissolution distinct from safe recovery and net qualified water.
+
+- [AW-M01AS: Fog harp onset versus integrated short-event efficiency](docs/AW-M01AS-FOG-HARP-ONSET-EVENT-2026-12-29.md) — separate source efficiency improvements and onset time.
