@@ -347,3 +347,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M02AD IN_PROGRESS: [Moss sorbent humidity claim and release fraction energy denominator](docs/AW_M02AD_MOSS_HUMIDITY_CONFLICT_2026-12-29.md); obtain corrected version and matched material loading, collected liquid and full input energy rather than use abstract value.
 
 - AW-G03Q IN_PROGRESS: [Greenhouse evaporative recycle: released mass versus net new atmospheric water](docs/AW_G03Q_GREENHOUSE_NEW_WATER_BOUNDARY_2026-12-29.md); measure initial/end stores, new atmospheric input, recycled ET, rain and delivered accepted volume separately.
+
+- AW-M03AG IN_PROGRESS: [Hybrid aero-sorption and desalination: field rate and life-cycle functional unit](docs/AW_M03AG_HYBRID_LCA_WATER_ORIGIN_2026-12-29.md); obtain separate feed-water source mass balances, actual daily output, material life, qualified acceptance and complete paid inventory.

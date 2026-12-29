@@ -439,3 +439,6 @@
 
 ## 2026-12-29 — AW-G03Q Greenhouse evaporative recycle: released mass versus net new atmospheric water
 - [Greenhouse evaporative recycle: released mass versus net new atmospheric water](docs/AW_G03Q_GREENHOUSE_NEW_WATER_BOUNDARY_2026-12-29.md): source sunny daily release 3.03g/g material, conditional 0/50/100% outside fraction yields 0/1.515/3.03, no net new measurement; greenhouse outcome limited.
+
+## 2026-12-29 — AW-M03AG Hybrid aero-sorption and desalination: field rate and life-cycle functional unit
+- [Hybrid aero-sorption and desalination: field rate and life-cycle functional unit](docs/AW_M03AG_HYBRID_LCA_WATER_ORIGIN_2026-12-29.md): reported 2.7±.3L/day/0.25m2; modeled 10L/m2/day ten years gives 36.5m3 and 17.4/36.5=.477 kg/m3 conditional; half new-air share doubles normalized burden.

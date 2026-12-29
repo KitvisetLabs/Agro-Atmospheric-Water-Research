@@ -1,0 +1,18 @@
+{
+  "status": "published_hybrid_output_report_and_model_not_atmospheric_share",
+  "source": "https://doi.org/10.1016/j.seppur.2025.135964",
+  "reported_area_m2": 0.25,
+  "reported_L_day": 2.7,
+  "reported_plus_minus": 0.3,
+  "reported_regeneration_MJ_kg": 1.7,
+  "model_functional_unit_L_m2_day": 10,
+  "model_years": 10,
+  "model_GWP_kg_m2": 17.4,
+  "model_sorbent_USD_m2": 42,
+  "printed_intensity_unit": "kg CO2eq m3 (as rendered)",
+  "actual_new_air_fraction": null,
+  "actual_local_L": null,
+  "actual_lifetime": null,
+  "actual_quality": null,
+  "actual_full_cost": null
+}

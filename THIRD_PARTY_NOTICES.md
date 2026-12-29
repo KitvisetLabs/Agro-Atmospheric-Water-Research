@@ -423,3 +423,6 @@ Original source navigation tool; uses only existing indexed records and owner co
 
 ## AW-G03Q sources
 - Menglu Wang et al, [CEJ 174452](https://doi.org/10.1016/j.cej.2026.174452), 1 Apr 2026, [repository pre-proof](https://orbi.uliege.be/bitstream/2268/342684/1/1-s2.0-S138589472601911X-main.pdf) §§2.4,3.4–3.5 pp8,20–23; rights unverified, facts only, accessed 29 Dec.
+
+## AW-M03AG sources
+- Q. Alkhawlani, Salah Sabeeh, Sameer Algburi, Majed Alsubih, Saiful Islam, Feryal Ibrahim Jabbar, [Separation and Purification Technology 382:135964](https://doi.org/10.1016/j.seppur.2025.135964), 26 Feb 2026, publisher abstract and LCA section preview, accessed 29 Dec 2026; rights unverified, facts only.
