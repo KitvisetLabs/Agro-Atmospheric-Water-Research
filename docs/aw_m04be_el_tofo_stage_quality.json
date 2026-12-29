@@ -1,0 +1,32 @@
+{
+  "id": "AW-M04BE",
+  "owner": "Kanutsanan Pongpanna",
+  "source": "https://doi.org/10.1175/1520-0450(1992)031%3C0275:TQOFWC%3E2.0.CO;2",
+  "access": "2026-12-30; publisher abstract; no source redistribution",
+  "historic_site": "El Tofo, Chile",
+  "small_collector": {
+    "samples": 15,
+    "excess_sulfate_pct": 89
+  },
+  "large_collector_m2": 48,
+  "first_flush": {
+    "trace_elements_tested": 24,
+    "some_exceed_historical_limits": true,
+    "exceedance_count": null
+  },
+  "storage": [
+    {
+      "capacity_L": 2000,
+      "reported_historical_acceptance": true
+    },
+    {
+      "capacity_L": 25000,
+      "reported_historical_acceptance": false,
+      "exception": "low pH"
+    }
+  ],
+  "capacity_ratio": 12.5,
+  "current_acceptance": null,
+  "paired_sample_comparability": null,
+  "first_flush_rejection_L": null
+}

@@ -987,3 +987,6 @@ Casallas, Pérez, Fajardo & Paez-Rueda (2021), https://doi.org/10.3390/electroni
 
 ## AW-M03BX sources
 Yinzhen Li, Jiewen Deng, Haoran Li (2024), https://doi.org/10.1016/j.applthermaleng.2024.123045; publisher abstract viewed 2026-12-30, numeric factual analysis, no fulltext redistribution.
+
+## AW-M04BE sources
+Schemenauer & Cereceda (1992), https://doi.org/10.1175/1520-0450(1992)031%3C0275:TQOFWC%3E2.0.CO;2; AMS publisher abstract viewed 2026-12-30; numeric facts only, no source redistribution.

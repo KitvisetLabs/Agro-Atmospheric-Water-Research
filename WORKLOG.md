@@ -1032,3 +1032,6 @@
 
 ## 2026-12-30 — AW-M03BX Bilayer hydrogel uptake and desorption variant mismatch
 - [Bilayer hydrogel uptake and desorption variant mismatch](docs/AW_M03BX_BILAYER_VARIANT_SEPARATION.md): fully carbonized 3.96g/g, half carbonized 98% desorption, no cross-variant yield.
+
+## 2026-12-30 — AW-M04BE El Tofo historical stage-specific quality and storage
+- [El Tofo historical stage-specific quality and storage](docs/AW_M04BE_EL_TOFO_STAGE_QUALITY.md): 48m² collector first-flush exceedances; 2000L tank historically acceptable; 25000L tank low pH.
