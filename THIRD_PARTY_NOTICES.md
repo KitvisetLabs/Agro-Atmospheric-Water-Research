@@ -672,3 +672,6 @@ Aviv Kaplan, Gefen Ronen-Eliraz, Stanislav Ratner, Yaron Aviv, Yitzhak Wolanov, 
 
 ## AW-M03BA sources
 Hosienzade, Shirzadifar, Nassiri, Eslami, Nematollahi 2026 https://doi.org/10.1016/j.rineng.2026.111846 Table6; CC BY-NC-ND4, numerical facts and original cost model only, access 2026-12-29.
+
+## AW-M02AY sources
+Leilei Zheng, Shen Li, Maochao Hou, Chengcheng Li, Yajie Zhong, Yue Xu, Mingxin Zhang, Zhongxin Liu, Wei Huang, Water Research https://doi.org/10.1016/j.watres.2025.125052, publisher preview accessed 2026-12-29; facts and independent calculations only.

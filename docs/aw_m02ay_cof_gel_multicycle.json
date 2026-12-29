@@ -1,0 +1,14 @@
+{
+  "status": "SOURCE_ABSTRACT",
+  "source": "https://doi.org/10.1016/j.watres.2025.125052",
+  "salt_wt_pct": 55,
+  "lab_max_uptake": 3.7,
+  "lab_rate": 1.2,
+  "outdoor_rh": 60,
+  "field_cycles_day": 6,
+  "field_l_kg_day": 3.2,
+  "cycles_leakage_report": 50,
+  "original_cof_retio": 11.6,
+  "actual_matched_recovery": null,
+  "actual_accepted_lcow": null
+}

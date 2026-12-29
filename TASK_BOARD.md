@@ -509,3 +509,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M04AJ IN_PROGRESS: [Industrial AWG contaminant overlap and conditional acceptance bounds](docs/AW-M04AJ-INDUSTRIAL-CONTAMINANT-OVERLAP-2026-12-29.md); retrieve actual sample-level analyte denominators and overlap before intended-use acceptance.
 
 - AW-M03BA IN_PROGRESS: [TEC paid time-cost crossover between measured output rows](docs/AW-M03BA-TEC-PAID-TIME-COST-CROSSOVER-2026-12-29.md); measure fixed recurring cost, real tariff and accepted fraction by row.
+
+- AW-M02AY IN_PROGRESS: [COF salt gel multicycle field average and laboratory peak scope](docs/AW-M02AY-COF-GEL-MULTICYCLE-2026-12-29.md); obtain cycle-specific capture/release/collection and measured salt leakage limits.

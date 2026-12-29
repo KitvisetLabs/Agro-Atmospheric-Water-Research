@@ -713,3 +713,6 @@
 
 ## 2026-12-29 — AW-M03BA TEC paid time-cost crossover between measured output rows
 - [TEC paid time-cost crossover between measured output rows](docs/AW-M03BA-TEC-PAID-TIME-COST-CROSSOVER-2026-12-29.md): energy-only and per-hour cost ranking can differ without conflicting data.
+
+## 2026-12-29 — AW-M02AY COF salt gel multicycle field average and laboratory peak scope
+- [COF salt gel multicycle field average and laboratory peak scope](docs/AW-M02AY-COF-GEL-MULTICYCLE-2026-12-29.md): mean per cycle not peak capacity or demonstrated recovery.
