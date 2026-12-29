@@ -1,0 +1,68 @@
+{
+  "status": "SYNTHETIC_DEPENDENCE_SENSITIVITY",
+  "research_owner": "Kanutsanan Pongpanna",
+  "sources": [
+    {
+      "creator": "KitvisetLabs research contributors",
+      "url": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/23dde19404bd5a1a903e7c726e519a309b6d2f96/02-Design-and-Architecture/pre_feasibility/kc_awg_interval_robust_acceptance_fixture.json",
+      "blob": "fb07ea7acee06a215d79224f1ff235dfcd4d70f0",
+      "license": "Project original synthetic controls; prior source-specific rights retained"
+    },
+    {
+      "creator": "KitvisetLabs research contributors",
+      "url": "https://github.com/KitvisetLabs/Pangola-Grass/blob/8827df30b0a4a7a57b4c284ca4727bde9dd35248/research/operations/PG_R5013_ACCEPTED_DM_INTERVAL_SCOPE_2026-12-29.md",
+      "blob": "cc5b5c398b2b8548937a6e71c4bedca3f195b2fa",
+      "license": "Project original synthetic controls; prior source-specific rights retained"
+    },
+    {
+      "creator": "KitvisetLabs research contributors",
+      "url": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/b95cda32e36ffc5b3038aee4522cc22776122518/research/integration/cross_project_integration_r07.json",
+      "blob": "1708bb69b8b99a62c87be835317395a2d6814477",
+      "license": "Project original synthetic controls; prior source-specific rights retained"
+    }
+  ],
+  "kc": {
+    "daily_stock": 3220,
+    "weekly_stock": 2900,
+    "interval": [
+      0.5,
+      0.6
+    ],
+    "independent_delta": [
+      -130,
+      482
+    ],
+    "common_delta": [
+      160,
+      192
+    ]
+  },
+  "pg": {
+    "fresh_cost_DM": 3.7226617031177294,
+    "hay_cost_DM": 2.824220515137822,
+    "interval": [
+      0.5,
+      0.8
+    ],
+    "independent_hay_minus_fresh": [
+      -3.9150477623131814,
+      0.9951139013784829
+    ],
+    "common_hay_minus_fresh": [
+      -1.7968823759598145,
+      -1.123051484974884
+    ]
+  },
+  "actual": {
+    "acceptance_correlation": null,
+    "actual_quantity": null,
+    "actual_prices": null,
+    "rights": null,
+    "safety": null
+  },
+  "gates": {
+    "actual_ranking": false,
+    "field_approval": false,
+    "unit_transfer": false
+  }
+}

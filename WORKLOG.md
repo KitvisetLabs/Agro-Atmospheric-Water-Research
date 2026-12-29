@@ -574,3 +574,6 @@
 
 ## 2026-12-29 — AW-M03AR Vibrating-fin VCR: efficiency versus instantaneous power and energy budget
 - [Vibrating-fin VCR: efficiency versus instantaneous power and energy budget](docs/AW_M03AR_VCR_AIRFLOW_POWER_BUDGET_SCOPE_2026-12-29.md): 97→161g/h, SEC1.79→1.59; inferred mean .174→.256kW, cap/energy budget distinct.
+
+## 2026-12-29 — AW-G03X Reciprocal robust ranking: independent versus shared acceptance dependency
+- [Reciprocal robust ranking: independent versus shared acceptance dependency](docs/AW_G03X_KC_PG_ACCEPTANCE_DEPENDENCY_INTERVAL_2026-12-29.md): Synthetic KC independent −130…482 vs shared +160…192; PG independent cost crosses zero, common fraction preserves cost ordering.

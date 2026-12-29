@@ -546,3 +546,9 @@ Original source navigation tool; uses only existing indexed records and owner co
 
 ## AW-M03AR sources
 - Muhammad I. Rashad, Anas M. Shishiny, Maya O. Mostafa, Youssef Mohab, Shehab Ahmed, Mohamed A. Farahat, J Water Process Engineering 81 (2026)109298, https://www.sciencedirect.com/science/article/abs/pii/S2214714425023712, DOI 10.1016/j.jwpe.2025.109298; Publisher preview only; redistribution rights unverified, citation and factual calculations only; accessed 2026-12-29. No full paper, figures or implementation copied.
+
+## AW-G03X sources
+- KitvisetLabs research contributors: https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/23dde19404bd5a1a903e7c726e519a309b6d2f96/02-Design-and-Architecture/pre_feasibility/kc_awg_interval_robust_acceptance_fixture.json, blob fb07ea7acee06a215d79224f1ff235dfcd4d70f0; Project original synthetic controls; prior source-specific rights retained, access 2026-12-29.
+- KitvisetLabs research contributors: https://github.com/KitvisetLabs/Pangola-Grass/blob/8827df30b0a4a7a57b4c284ca4727bde9dd35248/research/operations/PG_R5013_ACCEPTED_DM_INTERVAL_SCOPE_2026-12-29.md, blob cc5b5c398b2b8548937a6e71c4bedca3f195b2fa; Project original synthetic controls; prior source-specific rights retained, access 2026-12-29.
+- KitvisetLabs research contributors: https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/b95cda32e36ffc5b3038aee4522cc22776122518/research/integration/cross_project_integration_r07.json, blob 1708bb69b8b99a62c87be835317395a2d6814477; Project original synthetic controls; prior source-specific rights retained, access 2026-12-29.
+- Wiwat Chaichaum et al. DLD R5013 Table2 https://nutrition.dld.go.th/images/research/research2550/R5013.pdf#page=12, historical source reference-only rights; numerical premise as-is price IF.
