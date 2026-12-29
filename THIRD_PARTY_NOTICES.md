@@ -93,3 +93,6 @@ Do not interpret an empty table as confirmation that the repository contains no 
 ## AW-M04E sources
 - R.S. Ayers and D.W. Westcot, FAO, [Water Quality for Agriculture Paper 29 Rev.1 (1985, reprints 1989/1994)](https://www.fao.org/4/t0234e/t0234e00.htm), [Table 1 and assumptions](https://www.fao.org/4/t0234e/T0234E01.htm); all rights reserved, limited factual example subset and own analysis only. Accessed 2026-12-29.
 - กรมชลประทาน (RID), [surface-water class definition](https://water.rid.go.th/hwm/swq/sediment/RPSED/water-soil1.htm) and [wastewater-discharge reference](https://water.rid.go.th/hwm/imp/RidAreaUsing/info/Rule/rabaynum4.pdf); official scope citation, reuse not established. Accessed 2026-12-29.
+
+## AW-M02G source
+- E041 Xinyao Ji, He Shan, Jiazuo Zhou et al., [Nature Communications 17,6163 (2026)](https://doi.org/10.1038/s41467-026-72723-y) [PMC full article](https://pmc.ncbi.nlm.nih.gov/articles/PMC13365811/); CC BY-NC-ND 4.0, limited facts / independent derived arithmetic; no text/figures/table/adaptation or recipe copied. Accessed 2026-12-29.

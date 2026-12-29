@@ -103,3 +103,6 @@
 
 ## 2026-12-29 — AW-M04E quality interpretation counterexample
 - [FAO and Thai RID reference scopes](docs/AW_M04E_IRRIGATION_REFERENCE_SCOPE_2026-12-29.md); low salinity does not imply no infiltration restriction, synthetic fixtures, 24 checks; actual criteria/quality unresolved.
+
+## 2026-12-29 — AW-M02G source thermal storage counterexample
+- [Ji, Shan, Zhou et al. source audit](docs/AW_M02G_PCM_ALL_WEATHER_BOUNDARY_2026-12-29.md) (https://doi.org/10.1038/s41467-026-72723-y); 42°C adverse source condition, five-day mean and modeled cost distinct; 8 checks.

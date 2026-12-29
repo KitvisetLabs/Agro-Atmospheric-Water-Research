@@ -1,0 +1,48 @@
+{
+  "task_id": "AW-M02G",
+  "input_main": "f62d69e0ee0893d70900d9548fd9ed8f950cada8",
+  "source": {
+    "id": "E041",
+    "authors": "Xinyao Ji, He Shan, Jiazuo Zhou et al.",
+    "doi": "https://doi.org/10.1038/s41467-026-72723-y",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13365811/",
+    "version": "Nature Communications 17,6163 (7 May 2026), Figs. 4–6 and corresponding Results; PMC13365811",
+    "rights": "CC BY-NC-ND 4.0; limited reported numerical facts and original calculations only; no source text/figure/table, adaptation or fabrication procedure",
+    "accessed": "2026-12-29"
+  },
+  "reported": {
+    "thermal_storage_J_g": 155.51,
+    "stored_share_of_desorption_energy_fraction": 0.0881,
+    "dark_temperature_above_35C_duration_min": 15,
+    "light_simulation_min": 60,
+    "dark_simulation_min": 60,
+    "extreme_ambient_C": 42,
+    "extreme_condition_control_final_release_marginally_higher": true,
+    "stability_cycles": 50,
+    "xiamen_collected_L_kg_day": [
+      1.37,
+      0.96,
+      1.07,
+      1.18
+    ],
+    "harbin_collected_L_kg_day": 1.72,
+    "reported_aggregate_L_kg_day": 1.26,
+    "modeled_humid_LCOW_USD_L": [
+      0.14,
+      0.22
+    ],
+    "modeled_arid_LCOW_can_exceed_USD_L": 0.72,
+    "filtered_regions_excluded": true
+  },
+  "derived": {
+    "thermal_storage_kWh_kg": 0.04319722222222222,
+    "xiamen_mean": 1.145,
+    "all_five_reported_examples_mean": 1.26,
+    "arid_example_to_humid_upper_screen": 3.2727272727272725
+  },
+  "actual_local_night_output": null,
+  "actual_local_quality": null,
+  "actual_local_LCOW": null,
+  "actual_full_energy_boundary": null,
+  "actual_long_term_lifetime": null
+}
