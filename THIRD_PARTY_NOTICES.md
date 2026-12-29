@@ -720,3 +720,6 @@ Rachid Safoui et al. 2024 https://doi.org/10.1088/2631-8695/ad970a primary IOP a
 
 ## AW-M03BF sources
 Çağrı Kutlu, Mehmet Tahir Erdinc, Emmanuel Tapia-Brito (2026), https://doi.org/10.65582/aifsc.2026.015, Table 1 and §3.3, CC BY 4.0, accessed 2026-12-29; factual observations and original arithmetic.
+
+## AW-M02BA sources
+Roberto Di Pietro, Roberta De Salvo, Antonio Fotia, Andrea Frazzica, Vincenza Brancato and Elpida Piperopoulos, https://doi.org/10.1016/j.jwpe.2026.111046, §3.3, accessed 2026-12-29. Publisher factual results only; license not established, no copied article, graphics or code.

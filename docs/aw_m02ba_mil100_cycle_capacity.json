@@ -1,0 +1,23 @@
+{
+  "doi": "10.1016/j.jwpe.2026.111046",
+  "tempK": 303,
+  "relativePressure": 0.7,
+  "green": [
+    0.526,
+    0.497,
+    0.479
+  ],
+  "thermal": [
+    0.47,
+    0.405,
+    0.391
+  ],
+  "greenHysteresis": [
+    0.181,
+    0.143,
+    0.132
+  ],
+  "thermalHysteresisFirst": 0.085,
+  "collection": null,
+  "longTerm": null
+}

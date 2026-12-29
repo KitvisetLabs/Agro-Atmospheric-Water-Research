@@ -761,3 +761,6 @@
 
 ## 2026-12-29 — AW-M03BF Three measured self-regulating condensation windows
 - [Three measured self-regulating condensation windows](docs/AW_M03BF_SELF_REGULATING_WINDOWS.md): recomputed duration and energy pooling with negative inference controls.
+
+## 2026-12-29 — AW-M02BA MIL-100 Fe first-to-third cycle capacity versus release
+- [MIL-100 Fe first-to-third cycle capacity versus release](docs/AW_M02BA_MIL100_CYCLE_CAPACITY.md): three paired plateaus and exact loss/relative premium controls.

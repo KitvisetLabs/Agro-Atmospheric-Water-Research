@@ -541,3 +541,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M03BE IN_PROGRESS: [Sand solar still reported payback and accepted-volume economics](docs/AW-M03BE-SAND-STILL-ACCEPTED-COST-SCOPE-2026-12-29.md); retrieve capex, actual annual cycles, maintenance and handling cost assumptions.
 
 - AW-M03BF IN_PROGRESS: [Three measured self-regulating condensation windows](docs/AW_M03BF_SELF_REGULATING_WINDOWS.md); obtain matched whole-device tests and accepted-water yields.
+
+- AW-M02BA IN_PROGRESS: [MIL-100 Fe first-to-third cycle capacity versus release](docs/AW_M02BA_MIL100_CYCLE_CAPACITY.md); measure desorbed and collected mass across long cycles.
