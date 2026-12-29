@@ -363,3 +363,6 @@ Original source navigation tool; uses only existing indexed records and owner co
 
 ## AW-M03AA sources
 - Zhizhong Cheng, Yaerim Lee, A. Alperen Günay, Jiang Guo, Sivasankaran Harish, Junichiro Shiomi, [Cell Reports Physical Science 7,103203](https://doi.org/10.1016/j.xcrp.2026.103203), 2026-04-15, publisher summary, Creative Commons subtype unverified. Shweta Singh, Suresh Pandian Elumalai, Sasmita Chand, Prangya Ranjan Rout, [Environmental Technology 46,2123–2131](https://doi.org/10.1080/09593330.2024.2422552), 2025 May, [author abstract at NLM](https://pubmed.ncbi.nlm.nih.gov/39495902/), rights unverified. Both accessed 2026-12-29, factual values only.
+
+## AW-M04T sources
+- Original synthetic mass-balance model by KitvisetLabs; no borrowed data. Method inspiration Paṭṭhāna Pāli edition, [bilara-data pinned](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.1_root-pli-ms.json) §§27–31, ancient text, no translation copied, accessed 2026-12-29.

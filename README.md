@@ -320,3 +320,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M01AD: Five fog cycles reverse the initial surface ranking](docs/AW_M01AD_FOG_CYCLE_RETENTION_2026-12-29.md) — actual repeated generated-fog results show initial high-performance surface loses most relative yield.
 
 - [AW-M03AA: Daytime radiative film versus winter dew output: matched service boundary](docs/AW_M03AA_DAYTIME_FILM_DEW_BOUNDARY_2026-12-29.md) — outdoor reported day yield and winter dew sample yield imply very different footprint only under stated hypothetical repeatability.
+
+- [AW-M04T: Storage service depends on production chronology, not annual total](docs/AW_M04T_STORAGE_CHRONOLOGY_2026-12-29.md) — exhaustive time-order counterexamples show equal raw accepted production can serve different crop demand.

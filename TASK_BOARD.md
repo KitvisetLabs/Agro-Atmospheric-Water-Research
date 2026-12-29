@@ -307,3 +307,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M01AD IN_PROGRESS: [Five fog cycles reverse the initial surface ranking](docs/AW_M01AD_FOG_CYCLE_RETENTION_2026-12-29.md); obtain full repeated field curve and quality evidence instead of extrapolating the first cycle.
 
 - AW-M03AA IN_PROGRESS: [Daytime radiative film versus winter dew output: matched service boundary](docs/AW_M03AA_DAYTIME_FILM_DEW_BOUNDARY_2026-12-29.md); retrieve complete time series, material prices and matched usable-yield denominator.
+
+- AW-M04T IN_PROGRESS: [Storage service depends on production chronology, not annual total](docs/AW_M04T_STORAGE_CHRONOLOGY_2026-12-29.md); use paired daily accepted-volume and demand with starting stock, safe usable storage, losses and terminal inventory.

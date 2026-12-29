@@ -1,0 +1,89 @@
+{
+  "status": "synthetic_exhaustive_chronology_not_field",
+  "demand_per_day_L": 10,
+  "initial_L": 0,
+  "capacity_L": 10,
+  "accepted_production_multiset_L": [
+    20,
+    20,
+    0,
+    0
+  ],
+  "cases": [
+    {
+      "seq": [
+        20,
+        20,
+        0,
+        0
+      ],
+      "served": 30,
+      "short": 10,
+      "spill": 10,
+      "stock": 0
+    },
+    {
+      "seq": [
+        20,
+        0,
+        20,
+        0
+      ],
+      "served": 40,
+      "short": 0,
+      "spill": 0,
+      "stock": 0
+    },
+    {
+      "seq": [
+        0,
+        20,
+        20,
+        0
+      ],
+      "served": 30,
+      "short": 10,
+      "spill": 10,
+      "stock": 0
+    },
+    {
+      "seq": [
+        20,
+        0,
+        0,
+        20
+      ],
+      "served": 30,
+      "short": 10,
+      "spill": 0,
+      "stock": 10
+    },
+    {
+      "seq": [
+        0,
+        20,
+        0,
+        20
+      ],
+      "served": 30,
+      "short": 10,
+      "spill": 0,
+      "stock": 10
+    },
+    {
+      "seq": [
+        0,
+        0,
+        20,
+        20
+      ],
+      "served": 20,
+      "short": 20,
+      "spill": 10,
+      "stock": 10
+    }
+  ],
+  "actual_local_L": null,
+  "actual_storage_quality": null,
+  "actual_storage_cost": null
+}

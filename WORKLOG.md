@@ -373,3 +373,6 @@
 
 ## 2026-12-29 — AW-M03AA Daytime radiative film versus winter dew output: matched service boundary
 - [Daytime radiative film versus winter dew output: matched service boundary](docs/AW_M03AA_DAYTIME_FILM_DEW_BOUNDARY_2026-12-29.md): two original study summaries, separate day and event volume, bounded synthetic required area and acceptance crossover.
+
+## 2026-12-29 — AW-M04T Storage service depends on production chronology, not annual total
+- [Storage service depends on production chronology, not annual total](docs/AW_M04T_STORAGE_CHRONOLOGY_2026-12-29.md): six exact four-day permutations enumerated, served 20–40 L under same aggregate 40 L and nominal 10 L capacity; adverse empty-first and no-storage scenarios.
