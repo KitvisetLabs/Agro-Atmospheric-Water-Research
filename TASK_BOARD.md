@@ -217,3 +217,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M04L IN_PROGRESS: [Treated industrial AWG sample and irrigation denominator audit](docs/AW_M04L_TREATED_INDUSTRIAL_IRRIGATION_2026-12-29.md); obtain matched sampling identifiers, sodium, reference methods and soil-specific conditions; no treatment or crop decision yet.
 
 - AW-M01T IN_PROGRESS: [Solar thermoelectric energy and accepted-water boundary](docs/AW_M01T_SOLAR_TEC_INPUT_BOUNDARY_2026-12-29.md); get primary full run-specific power traces, samples and maintenance; no feasibility or quality commitment.
+
+- AW-G03E IN_PROGRESS: [Thai orchard paid water-efficiency payback discrepancy](docs/AW_G03E_ORCHARD_PAYBACK_AUDIT_2026-12-29.md); request no outreach; identify only eligible public raw data for paid cost/crop volume and separate actual Pangola irrigation.

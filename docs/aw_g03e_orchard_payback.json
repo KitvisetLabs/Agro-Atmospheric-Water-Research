@@ -1,0 +1,49 @@
+{
+  "source": "https://doi.org/10.63369/ijat.2026.22.5.2247-2256",
+  "primary_pdf": "https://li04.tci-thaijo.org/index.php/IJAT/article/download/13654/2757",
+  "years": [
+    2023,
+    2024
+  ],
+  "orchards": 2,
+  "one_orchard_each": true,
+  "trees": 40,
+  "installation": [
+    52500,
+    17000
+  ],
+  "annual_opex": [
+    3300,
+    11250
+  ],
+  "source_combined_payback_years": 2.75,
+  "source_opex_payback_years": 4.5,
+  "net_advantage": [
+    9005,
+    9795.2
+  ],
+  "WF_durian_2024": [
+    0.38,
+    0.55
+  ],
+  "WUE_durian_2024": [
+    0.00291,
+    0.00182
+  ],
+  "WF_mangosteen_2024": [
+    0.33,
+    0.46
+  ],
+  "WUE_mangosteen_2024": [
+    0.00306,
+    0.0217
+  ],
+  "WF_2024_mangosteen_star": "*",
+  "source_text_WF_all_p_lt_01": true,
+  "local": {
+    "actual_quote": null,
+    "local_accepted_volume": null,
+    "actual_Pangola_net": null,
+    "AWG_LCOW": null
+  }
+}

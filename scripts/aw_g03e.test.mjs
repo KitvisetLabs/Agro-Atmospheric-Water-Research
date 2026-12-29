@@ -1,0 +1,5 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+const read=()=>JSON.parse(readFileSync(new URL('../docs/aw_g03e_orchard_payback.json',import.meta.url),'utf8'));
+test('payback and reciprocal metric bounds',()=>{const d=read(),delta=d.installation[0]-d.installation[1],s=d.annual_opex[1]-d.annual_opex[0],b=(d.net_advantage[0]+d.net_advantage[1])/2,near=(a,b,t=.0001)=>Math.abs(a-b)<t;assert(delta===35500);assert(s===7950);assert(near(delta/s,4.4654088));assert(near(b,9400.1));assert(near(delta/b,3.77655556));assert(delta/b>d.source_combined_payback_years);assert(near(delta/d.source_combined_payback_years,12909.0909));assert(near(100*s/d.annual_opex[1],70.6666667));assert(d.WF_mangosteen_2024[0]<d.WF_mangosteen_2024[1]);assert(d.WUE_mangosteen_2024[0]<d.WUE_mangosteen_2024[1]);assert(near(d.WUE_mangosteen_2024[1]*1000*d.WF_mangosteen_2024[1],9.982));assert(near(d.WUE_durian_2024[0]*1000*d.WF_durian_2024[0],1.1058));assert(d.WF_2024_mangosteen_star==='*'&&d.source_text_WF_all_p_lt_01);assert(d.one_orchard_each&&d.orchards===2);assert(Object.values(d.local).every(x=>x===null));});

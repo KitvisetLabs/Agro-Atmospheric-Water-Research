@@ -228,3 +228,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M04L: Treated industrial AWG sample and irrigation denominator audit](docs/AW_M04L_TREATED_INDUSTRIAL_IRRIGATION_2026-12-29.md) — 12 treated samples show remaining exceptions and apparently inconsistent pH/solids classifications; no local release.
 
 - [AW-M01T: Solar thermoelectric energy and accepted-water boundary](docs/AW_M01T_SOLAR_TEC_INPUT_BOUNDARY_2026-12-29.md) — source water-to-input ratio and solar nameplate are different denominators; bacteria evidence retained.
+
+- [AW-G03E: Thai orchard paid water-efficiency payback discrepancy](docs/AW_G03E_ORCHARD_PAYBACK_AUDIT_2026-12-29.md) — published Thai orchard costs reproduced; combined payback and water-efficiency table disagree.

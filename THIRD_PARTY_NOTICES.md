@@ -228,3 +228,6 @@ Mudau et al. AQUA 74(6), 422–434, https://doi.org/10.2166/aqua.2025.026, autho
 
 ## AW-M01T sources
 Imran et al. Applied Thermal Engineering 259 (2025),124887, https://doi.org/10.1016/j.applthermaleng.2024.124887; publisher abstract/highlights (open access Creative Commons, exact variant unverified); numerical facts only.
+
+## AW-G03E sources
+Makhonpas et al. IJAT 22(5),2247–2256 (2026), https://doi.org/10.63369/ijat.2026.22.5.2247-2256; CC BY-NC-ND 4.0 publication, only limited factual data and independent analysis, no article or derivative table copied.
