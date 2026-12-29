@@ -410,3 +410,6 @@
 
 ## 2026-12-29 — AW-M02AB Suranaree thermoelectric water thesis: five-run measured-versus-modeled recovery
 - [Suranaree thermoelectric water thesis: five-run measured-versus-modeled recovery](docs/AW_M02AB_SUT_PELTIER_RECOVERY_2026-12-29.md): actual measured 88.7mL vs calculated 138.28mL; assumed equal per-run historical electricity produces 91.27 THB/L pooled vs 65.02 best; daily extrapolation mismatch.
+
+## 2026-12-29 — AW-M02AC Indonesian thermoelectric test and cross-study SEC comparability
+- [Indonesian thermoelectric test and cross-study SEC comparability](docs/AW_M02AC_INDONESIA_TEC_SEC_2026-12-29.md): 10685.4 kWh/m3→10.6854 kWh/L, observed 3.3–9.3 mL/h, natural inputs and regression cannot justify unbounded extrapolation.

@@ -342,3 +342,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M04U: Thai public pilot: ppm observation does not identify accepted water quality](docs/AW_M04U_YALA_PILOT_QUALITY_SCOPE_2026-12-29.md) — official 2026 Yala pilot reports >100 L/day and two ppm readings, but unreported analyte identity, method, microbial and lifecycle data block acceptance.
 
 - [AW-M02AB: Suranaree thermoelectric water thesis: five-run measured-versus-modeled recovery](docs/AW_M02AB_SUT_PELTIER_RECOVERY_2026-12-29.md) — historical Thai five three-hour runs measured only 64.15% of model totals; best-run power-cost ranking not representative.
+
+- [AW-M02AC: Indonesian thermoelectric test and cross-study SEC comparability](docs/AW_M02AC_INDONESIA_TEC_SEC_2026-12-29.md) — three-hour experiments measure high average SEC; 42.74× Thai field reported ratio is a boundary check, not a technology-wide comparison.

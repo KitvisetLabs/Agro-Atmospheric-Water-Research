@@ -329,3 +329,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M04U IN_PROGRESS: [Thai public pilot: ppm observation does not identify accepted water quality](docs/AW_M04U_YALA_PILOT_QUALITY_SCOPE_2026-12-29.md); obtain independently reported sample analyte, method and intended-use acceptance, daily volume and actual paid costs.
 
 - AW-M02AB IN_PROGRESS: [Suranaree thermoelectric water thesis: five-run measured-versus-modeled recovery](docs/AW_M02AB_SUT_PELTIER_RECOVERY_2026-12-29.md); compare prevailing local measured electricity and actual accepted water; do not transfer historical theoretical daily extrapolation.
+
+- AW-M02AC IN_PROGRESS: [Indonesian thermoelectric test and cross-study SEC comparability](docs/AW_M02AC_INDONESIA_TEC_SEC_2026-12-29.md); verify actual electrical and condensate time series, comparable conditions, intended-use acceptance and cost.

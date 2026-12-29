@@ -396,3 +396,6 @@ Original source navigation tool; uses only existing indexed records and owner co
 
 ## AW-M02AB sources
 - Aittitep Phungmuang (advisor Peerapong Uthansakul), 2016 Master thesis, Suranaree University of Technology, [repository](https://sutir.sut.ac.th/jspui/handle/123456789/6960) [full thesis](https://sutir.sut.ac.th/jspui/bitstream/123456789/6960/2/Fulltext.pdf), pp33–45, §4.3, accessed 29 Dec 2026; rights unverified, numeric facts and original analysis only.
+
+## AW-M02AC sources
+- Tri Ayodha Ajiwiguna, Nurwulan Fitriyanti, Mukhammad Ramdlan Kirom, Khoirul Tri Aprilianto, Muh Fahri Bahtiar, Alfiah Zalfa Tsabitah, Vigo Raihan Siradj, [J. Phys.: Conf. Ser. 3188 012024](https://doi.org/10.1088/1742-6596/3188/1/012024), 2026, [primary PDF](https://iopscience.iop.org/article/10.1088/1742-6596/3188/1/012024/pdf), pp3–5, CC BY 4.0, accessed 29 Dec. Hadkhuntod, Wanon & Muangsan [ETH 430201](https://doi.org/10.55003/ETH.430201) 2026, §4.4, numerical facts only.

@@ -1,0 +1,17 @@
+{
+  "status": "primary_natural_conditions_prototype_not_matched_cross_study",
+  "source": "https://doi.org/10.1088/1742-6596/3188/1/012024",
+  "runs_at_least": 25,
+  "duration_h": 3,
+  "reported_mL_hour": [
+    3.3,
+    9.3
+  ],
+  "avg_SEC_kWh_m3": 10685.4,
+  "thai_other_reported_energy_kWh_day": 0.3,
+  "thai_other_reported_awg_L_day": 1.2,
+  "actual_local_L": null,
+  "actual_matched_comparison": null,
+  "actual_quality": null,
+  "actual_full_cost": null
+}
