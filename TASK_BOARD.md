@@ -497,3 +497,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M02AW IN_PROGRESS: [Salt-confined biomass carbon humidity response and irradiance boundary](docs/AW-M02AW-SALT-CARBON-HUMIDITY-2026-12-29.md); retrieve matched release duration, heat and outdoor liquid, fabrication costs.
 
 - AW-M03AZ IN_PROGRESS: [Kothara rated processing versus source-specific annual budget](docs/AW-M03AZ-KOTHARA-MIXED-SOURCE-BUDGET-2026-12-29.md); measure actual source-specific catchment, storage losses, operating days and accepted output.
+
+- AW-M04AI IN_PROGRESS: [Vietnam aquaponics condensate trial equivalence and makeup demand](docs/AW-M04AI-VIETNAM-AQUAPONICS-CONDENSATE-2026-12-29.md); retrieve actual replicate outcome intervals, microbial scope and metered makeup.

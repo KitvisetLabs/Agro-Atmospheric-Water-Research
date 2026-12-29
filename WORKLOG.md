@@ -695,3 +695,6 @@
 
 ## 2026-12-29 — AW-M03AZ Kothara rated processing versus source-specific annual budget
 - [Kothara rated processing versus source-specific annual budget](docs/AW-M03AZ-KOTHARA-MIXED-SOURCE-BUDGET-2026-12-29.md): rain dominates hypothetical mixed annual input; rate is not annual yield.
+
+## 2026-12-29 — AW-M04AI Vietnam aquaponics condensate trial equivalence and makeup demand
+- [Vietnam aquaponics condensate trial equivalence and makeup demand](docs/AW-M04AI-VIETNAM-AQUAPONICS-CONDENSATE-2026-12-29.md): hot vs rainy supply variability and crop-specific acceptance scope.

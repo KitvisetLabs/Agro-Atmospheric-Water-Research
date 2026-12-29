@@ -510,3 +510,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M02AW: Salt-confined biomass carbon humidity response and irradiance boundary](docs/AW-M02AW-SALT-CARBON-HUMIDITY-2026-12-29.md) — Yin 2026 primary preprint and journal match, interpolation and two-sun boundary.
 
 - [AW-M03AZ: Kothara rated processing versus source-specific annual budget](docs/AW-M03AZ-KOTHARA-MIXED-SOURCE-BUDGET-2026-12-29.md) — 2017 primary paper separates 500L/day process rating and potential dew/rain inputs.
+
+- [AW-M04AI: Vietnam aquaponics condensate trial equivalence and makeup demand](docs/AW-M04AI-VIETNAM-AQUAPONICS-CONDENSATE-2026-12-29.md) — Dec25 2026 primary trial reported no significant outcome difference, not equivalence.

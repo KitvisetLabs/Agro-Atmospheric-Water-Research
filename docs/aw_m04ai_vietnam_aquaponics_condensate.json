@@ -1,0 +1,30 @@
+{
+  "status": "SOURCE_PRIMARY_ABSTRACT",
+  "source": "https://doi.org/10.35762/AER.2027006",
+  "published": "2026-12-25",
+  "issue_year": 2027,
+  "tanks": 9,
+  "treatments": 3,
+  "replicates": 3,
+  "days": 98,
+  "tank_l": 1000,
+  "hot_l_week": [
+    84,
+    93
+  ],
+  "rain_l_week_upper_exclusive": 40,
+  "ph": [
+    7.8,
+    8.2
+  ],
+  "phosphate": [
+    7.25,
+    7.5
+  ],
+  "fish_survival": 1,
+  "plant_fresh_g_each": 487.5,
+  "makeup_nitrate_r": -0.767,
+  "equivalence_margin": null,
+  "actual_pangola_acceptance": null,
+  "actual_water_cost": null
+}

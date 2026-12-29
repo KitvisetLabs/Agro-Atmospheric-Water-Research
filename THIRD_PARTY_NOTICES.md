@@ -654,3 +654,6 @@ Lu Yin, Xiaojiang Mu, Hongxia Luo, Yitong Wang, Fan Zhang, Zhimiao Lu, Xiaoyang 
 
 ## AW-M03AZ sources
 Girja Sharan, Anil Kumar Roy, Laurent Royon, Anne Mongruel, Daniel Beysens (2017) Journal of Cleaner Production 155 83–92, https://doi.org/10.1016/j.jclepro.2016.07.079, publisher preview access 2026-12-29. Historical contextual figures only; no article reproduction.
+
+## AW-M04AI sources
+Thi Hong Xuyen Huynh, Thi Ngoc Bich Tran, Hoang Lam Nguyen, Trung Tri Tran, Thi Kim Anh Nguyen, published Dec 25 2026, Applied Environmental Research 49(1), https://doi.org/10.35762/AER.2027006, https://ph01.tci-thaijo.org/index.php/aer/article/view/270624. CC BY-NC 4.0, original numeric fact summary only, no article redistribution; access 2026-12-29.
