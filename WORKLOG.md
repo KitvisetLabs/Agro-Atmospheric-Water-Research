@@ -604,3 +604,6 @@
 - [Multistage passive sorbent paired versus outdoor yield](docs/AW-M02AP-MULTISTAGE-LATENT-RECOVERY-2026-12-29.md): indoor relative gain is not a field comparison; incremental annual cost must be justified by qualified yield.
 
 - 2026-12-29 ICT: Research owner Kanutsanan Pongpanna; refreshed navigation at `517241a1a9ed5cda63c57505837c60c25af3d347`; 179 packets, 546 blob identities, 181 records. Exact sources, quality and deployment boundaries retained.
+
+## 2026-12-29 — AW-G03Y Na Phu proposed public supply and residual AWG service
+- [Na Phu proposed public supply and residual AWG service](docs/AW-G03Y-NA-PHU-PROPOSED-SUPPLY-2026-12-29.md): dated separate local proposal, no public liters counted; supplemental AWG sizing requires actual residual gap.

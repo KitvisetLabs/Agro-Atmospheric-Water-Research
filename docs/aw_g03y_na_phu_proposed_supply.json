@@ -1,0 +1,42 @@
+{
+  "status": "PUBLIC_PROPOSAL_NOT_COMMISSIONED",
+  "source": {
+    "creator": "Na Phu SAO; provincial irrigation office",
+    "url": "https://www.tambolnaphu.go.th/index.php/news-agency-activities/946-402",
+    "date": "2026-12-11",
+    "accessed": "2026-12-29",
+    "license": "reference only; all rights reserved"
+  },
+  "location": {
+    "province": "Maha Sarakham",
+    "district": "Yang Si Surat",
+    "subdistrict": "Na Phu",
+    "origin": "Lam Phang Chu, Ban Pa Pho Moo 10",
+    "receiving": "Nong Chum, Ban Lao Mak Kham"
+  },
+  "stage": "survey and preparation to request budget",
+  "actual": {
+    "approved": null,
+    "commissioned": null,
+    "eligible_allocation_L": null,
+    "qualified_supply_L": null,
+    "demand_L": null,
+    "accepted_awg_L": null,
+    "lcow": null
+  },
+  "synthetic": {
+    "demand_L": 100,
+    "existing_L": 40,
+    "awg_qualified_L": 25,
+    "future_public_qualified_L": [
+      0,
+      35,
+      60
+    ]
+  },
+  "not_same_as": [
+    "Nong Yai",
+    "Na Pho Buriram AWG test context",
+    "Na Phue Amnat Charoen"
+  ]
+}

@@ -456,3 +456,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M04AC: Condensate quality proxy false-pass stress](docs/AW-M04AC-CONDENSATE-QUALITY-PROXY-2026-12-29.md) — independent audit of conductivity, acidity and metal evidence.
 
 - [AW-M02AP: Multistage passive sorbent paired versus outdoor yield](docs/AW-M02AP-MULTISTAGE-LATENT-RECOVERY-2026-12-29.md) — indoor comparison distinguished from outdoor and conditional cost.
+
+- [AW-G03Y: Na Phu proposed public supply and residual AWG service](docs/AW-G03Y-NA-PHU-PROPOSED-SUPPLY-2026-12-29.md) — public survey not commissioned supply, residual-gaps comparator.

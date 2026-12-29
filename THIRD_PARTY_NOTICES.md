@@ -573,3 +573,6 @@ Original source navigation tool; uses only existing indexed records and owner co
 
 ## AW-M02AP sources
 - Wenjun Ying, Bowen Lin, Chunfeng Li, Shiqiang Su, Hua Zhang, Jiayun Wang (2025), A multistage solar-driven device for efficient atmospheric water harvesting via latent heat recovery, https://doi.org/10.1016/j.enconman.2025.120371 (accessed 2026-12-29; publisher preview, full text and licence not established; cite factual results only).
+
+## AW-G03Y sources
+- Na Phu Subdistrict Administrative Organization (ตำบลนาภู, อำเภอยางสีสุราช, มหาสารคาม) and provincial irrigation office, 11 December 2026 site survey notice, https://www.tambolnaphu.go.th/index.php/news-agency-activities/946-402 ; accessed 2026-12-29; official site all rights reserved, reference-only factual paraphrase, no media reused.
