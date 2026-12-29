@@ -1,0 +1,29 @@
+{
+  "id": "AW-M01BP",
+  "status": "in_progress_source_scope",
+  "source": "https://doi.org/10.1016/S0169-8095(02)00096-0",
+  "reported": [
+    {
+      "site": "Gobabeb",
+      "wet_l": 0.508,
+      "all_l": 0.104
+    },
+    {
+      "site": "Klipneus",
+      "wet_l": 3.308,
+      "all_l": 1.074
+    },
+    {
+      "site": "Swartbank",
+      "wet_l": 2.39,
+      "all_l": 0.774
+    }
+  ],
+  "derived": [
+    0.2047244094488189,
+    0.32466747279322855,
+    0.3238493723849372
+  ],
+  "actual_event_count": null,
+  "actual_local_accepted": null
+}

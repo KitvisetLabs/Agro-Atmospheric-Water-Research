@@ -693,3 +693,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M04BB IN_PROGRESS: [Jeddah condensate abstract and independent chemical/microbial results](docs/AW_M04BB_JEDDAH_ABSTRACT_RESULTS_QUALITY.md); Retrieve exact tables with sample identity/units; independent current criteria and treatment verification, no potable claim.
 
 - AW-G03AR IN_PROGRESS: [PAN-PDMS membrane model annual denominator and duty sensitivity](docs/AW_G03AR_MEMBRANE_MODEL_COST_DUTY.md); Acquire actual integrated device water and power, membrane replacement and matched duty/quality costs.
+
+- AW-M01BP IN_PROGRESS: [Namibia SFC wet-day and all-day rates differ](docs/AW_M01BP_NAMIBIA_WET_DAY_SCOPE.md); Measure actual wet-day/event and valid exposure counts, accepted volume separately.

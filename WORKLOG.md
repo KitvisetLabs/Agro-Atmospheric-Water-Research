@@ -993,3 +993,6 @@
 - [PAN-PDMS membrane model annual denominator and duty sensitivity](docs/AW_G03AR_MEMBRANE_MODEL_COST_DUTY.md): PAN-PDMS membrane model annual denominator and duty sensitivity; source-scoped checks, no local evidence.
 
 - AW-G03AR corrected two displayed arithmetic approximations in prose (underlying JSON/test unchanged): 8793.04 h and 0.77792 USD/L under the stated toy assumptions.
+
+## 2026-12-30 — AW-M01BP Namibia SFC wet-day and all-day rates differ
+- [Namibia SFC wet-day and all-day rates differ](docs/AW_M01BP_NAMIBIA_WET_DAY_SCOPE.md): Namibia SFC wet-day and all-day rates differ; source-scoped checks, no local evidence.

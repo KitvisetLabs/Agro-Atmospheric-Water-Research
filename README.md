@@ -709,3 +709,5 @@ Use [CITATION.cff](CITATION.cff) for the owner-led original research repository 
 - [AW-M04BB: Jeddah condensate abstract and independent chemical/microbial results](docs/AW_M04BB_JEDDAH_ABSTRACT_RESULTS_QUALITY.md) — Jeddah condensate abstract and independent chemical/microbial results.
 
 - [AW-G03AR: PAN-PDMS membrane model annual denominator and duty sensitivity](docs/AW_G03AR_MEMBRANE_MODEL_COST_DUTY.md) — PAN-PDMS membrane model annual denominator and duty sensitivity.
+
+- [AW-M01BP: Namibia SFC wet-day and all-day rates differ](docs/AW_M01BP_NAMIBIA_WET_DAY_SCOPE.md) — Namibia SFC wet-day and all-day rates differ.

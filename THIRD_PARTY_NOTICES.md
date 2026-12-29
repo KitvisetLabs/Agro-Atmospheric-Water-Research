@@ -948,3 +948,6 @@ Shareefa A. AlGhamdi, Deemah Alromi, Ebtihaj Jambi, Torki Alzughaibi et al. (202
 
 ## AW-G03AR sources
 Sepehr Sanaye, Pouya Rezvani Gil Kalaee, Javad Mahmoudimehr (2025), Cleaner Engineering and Technology 27:101003 DOI https://doi.org/10.1016/j.clet.2025.101003, zone2 optimum and Table11. Publisher open paper, values and original arithmetic only.
+
+## AW-M01BP sources
+Shanyengana, Henschel, Seely, Sanderson (2002), Atmospheric Research64:251–259 DOI https://doi.org/10.1016/S0169-8095(02)00096-0; [primary PDF p256](https://sadc-gla.org/sadcreports/NAM13Namibia%20fogwater.pdf#page=6). Copyright retained; numerical facts and derived only.
