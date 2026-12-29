@@ -876,3 +876,6 @@ Danışmaz & Alhurmuzi (2024), [Kirkuk solar-powered single-slope apparatus](htt
 
 ## AW-M04AX sources
 Kaplan, Gozlan, Kira & Avisar (2024), [Interactions between volatile air pollutants and atmospheric water production](https://doi.org/10.1016/j.chemosphere.2024.143399), [author abstract](https://pubmed.ncbi.nlm.nih.gov/39321888/) and publisher section snippets; reuse license unverified. Original scenario only. Accessed 2026-12-30 ICT.
+
+## AW-M02BL sources
+Agrawal & Kumar (2025), [Sorption based solar atmospheric water harvesting integrated with a direct evaporative cooler](https://doi.org/10.1016/j.jwpe.2025.108237), publisher preview, reuse license not established; facts and original sensitivity only. Accessed 2026-12-30 ICT.

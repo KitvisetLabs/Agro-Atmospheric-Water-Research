@@ -917,3 +917,6 @@
 
 ## 2026-12-30 — AW-M04AX VOC transfer versus gross water generation gate
 - [VOC transfer versus gross water generation gate](docs/AW_M04AX_VOC_TRANSFER_SCOPE.md): source controlled and ambient comparisons; illustrative pollutant load not equivalent to concentration.
+
+## 2026-12-30 — AW-M02BL Evaporatively cooled sorption water resource boundary
+- [Evaporatively cooled sorption water resource boundary](docs/AW_M02BL_EVAPORATIVE_COOLER_WATER_BOUND.md): 7.8 L/day peak and annual modeled5.21, saline cooling water amount absent preview.

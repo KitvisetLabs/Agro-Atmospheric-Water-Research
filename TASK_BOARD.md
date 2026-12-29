@@ -645,3 +645,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-G03AM IN_PROGRESS: [Kirkuk capital recovery and annual yield denominator audit](docs/AW_G03AM_KIRKUK_ANNUAL_COST_SCOPE.md); retrieve original daily quantity used in equation43 and accepted yearly yield.
 
 - AW-M04AX IN_PROGRESS: [VOC transfer versus gross water generation gate](docs/AW_M04AX_VOC_TRANSFER_SCOPE.md); pair measured air chemistry, condensate mass and intended-use qualification.
+
+- AW-M02BL IN_PROGRESS: [Evaporatively cooled sorption water resource boundary](docs/AW_M02BL_EVAPORATIVE_COOLER_WATER_BOUND.md); obtain net source water accounting and measured cooler makeup.

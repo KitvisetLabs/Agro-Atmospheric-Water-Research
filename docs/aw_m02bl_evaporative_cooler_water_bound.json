@@ -1,0 +1,22 @@
+{
+  "source": "https://doi.org/10.1016/j.jwpe.2025.108237",
+  "reported_peak_l_day": 7.8,
+  "annual_estimate_l_day": 5.21,
+  "collector_area_m2": 4.86,
+  "conditional_peak_l_m2_day": 1.604938271604938,
+  "conditional_average_l_m2_day": 1.0720164609053497,
+  "source_cooling_water": "underground saline water",
+  "toy_cooling_makeup_l": [
+    0,
+    3,
+    8
+  ],
+  "toy_total_water_balance_l": [
+    7.8,
+    4.8,
+    -0.2
+  ],
+  "actual_makeup_l": null,
+  "actual_water_origin_fraction": null,
+  "actual_accepted_l": null
+}

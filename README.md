@@ -661,3 +661,5 @@ Use [CITATION.cff](CITATION.cff) for the owner-led original research repository 
 - [AW-G03AM: Kirkuk capital recovery and annual yield denominator audit](docs/AW_G03AM_KIRKUK_ANNUAL_COST_SCOPE.md) — reproduced source annual cost factor and implied yield basis; no annual measured claim.
 
 - [AW-M04AX: VOC transfer versus gross water generation gate](docs/AW_M04AX_VOC_TRANSFER_SCOPE.md) — compound-specific transfer and humidity sensitivity, no universal air-water rule.
+
+- [AW-M02BL: Evaporatively cooled sorption water resource boundary](docs/AW_M02BL_EVAPORATIVE_COOLER_WATER_BOUND.md) — gross freshwater and evaporative cooler saline inputs are separate.
