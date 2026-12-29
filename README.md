@@ -280,3 +280,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M03W: Thai electricity surcharge and agricultural eligibility cost boundary](docs/AW_M03W_THAI_FT_COST_BOUNDARY_2026-12-29.md) — actual PEA dated tariff evidence with conditional surcharge-only stress; agricultural AWG eligibility unknown.
 
 - [AW-M01Z: Three-year fog collector cost and impact-area ranking reversal](docs/AW_M01Z_NIEBLAS_FOG_COST_RANKING_2026-12-29.md) — actual project reported monitoring and hardware costs show highest per-area output not automatically cheapest per usable liter.
+
+- [AW-M02U: Fog pilot arithmetic conflict changes reported efficiency rank](docs/AW_M02U_NIEBLAS_PILOT_RANK_CONFLICT_2026-12-29.md) — primary project interim report raw volume/area conflicts with printed rates, reversing traditional/innovative order.

@@ -306,3 +306,6 @@ PEA, official Ft Sep–Dec 2569 https://www.pea.co.th/sites/default/files/ft/202
 
 ## AW-M01Z sources
 LIFE NIEBLAS project Technical Manual (2024 & 2025 versions), printed pp21,23,26,30, https://lifenieblas.com/sites/default/files/documentacion/2025/LIFE%20NIEBLAS-Technical%20Manual_2025_w.pdf and https://lifenieblas.com/sites/default/files/documentacion/2024/Techcnical%20Manual%20LIFE%20NIEBLAS%20-ENG_0.pdf; rights unverified, reported factual numbers and original arithmetic only.
+
+## AW-M02U sources
+LIFE NIEBLAS Action C2 project implementation record https://lifenieblas.com/actions/execution-traditional-and-innovative-reforestation; same project's 2025 technical manual in AW-M01Z; linked final report not accessible this run, limited factual values only.

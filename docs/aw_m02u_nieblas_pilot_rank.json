@@ -1,0 +1,29 @@
+{
+  "source": "https://lifenieblas.com/actions/execution-traditional-and-innovative-reforestation",
+  "period": "Sep 2022–Feb 2023",
+  "records": {
+    "individual": {
+      "L": 4324,
+      "m2": 9.45,
+      "printed_L_m2": 458
+    },
+    "volumetric": {
+      "L": 2710,
+      "m2": 8,
+      "printed_L_m2": 313
+    },
+    "traditional": {
+      "L": 73190,
+      "m2": 88,
+      "printed_L_m2": 252
+    }
+  },
+  "other_period": {
+    "start": "Apr 2021",
+    "end": "Feb 2023",
+    "traditional_L": 77117
+  },
+  "actual_scope_resolution": null,
+  "actual_accepted_L": null,
+  "actual_local_L": null
+}

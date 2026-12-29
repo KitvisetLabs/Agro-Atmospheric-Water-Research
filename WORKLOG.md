@@ -313,3 +313,6 @@
 
 ## 2026-12-29 — AW-M01Z Three-year fog collector cost and impact-area ranking reversal
 - [Three-year fog collector cost and impact-area ranking reversal](docs/AW_M01Z_NIEBLAS_FOG_COST_RANKING_2026-12-29.md): Life Nieblas 2024/2025 manual facts and unit-cost rank under explicit lifetime assumptions.
+
+## 2026-12-29 — AW-M02U Fog pilot arithmetic conflict changes reported efficiency rank
+- [Fog pilot arithmetic conflict changes reported efficiency rank](docs/AW_M02U_NIEBLAS_PILOT_RANK_CONFLICT_2026-12-29.md): actual source reported interim meter totals, alternative arithmetic and unresolved rank; no field replication.

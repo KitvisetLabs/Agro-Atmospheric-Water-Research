@@ -1,0 +1,5 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+const read=()=>JSON.parse(readFileSync(new URL('../docs/aw_m02u_nieblas_pilot_rank.json',import.meta.url),'utf8'));
+test("paired source ratios preserve inconsistency",()=>{const d=read(),r=d.records,q=x=>x.L/x.m2;assert(Math.abs(q(r.individual)-457.56613756613757)<1e-9);assert(Math.round(q(r.individual))===r.individual.printed_L_m2);assert(q(r.volumetric)===338.75);assert(Math.abs(q(r.traditional)-831.7045454545455)<1e-9);assert(r.individual.printed_L_m2>r.volumetric.printed_L_m2&&r.volumetric.printed_L_m2>r.traditional.printed_L_m2);assert(q(r.traditional)>q(r.individual)&&q(r.individual)>q(r.volumetric));});test("infer denominator only as a diagnostic",()=>{const d=read(),r=d.records;assert(Math.abs(r.traditional.L/r.traditional.printed_L_m2-290.43650793650795)<1e-9);assert(r.traditional.L/r.traditional.printed_L_m2!==r.traditional.m2);assert(d.actual_scope_resolution===null&&d.actual_accepted_L===null&&d.actual_local_L===null);});
