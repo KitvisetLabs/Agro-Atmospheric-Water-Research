@@ -238,3 +238,6 @@
 
 ## 2026-12-29 — AW-M02P Single-bed sorption annual-output source conflict
 - [Single-bed sorption annual-output source conflict](docs/AW_M02P_SINGLE_BED_ANNUAL_CONFLICT_2026-12-29.md): source conflict reproducibly bounded and adsorption-only rate not treated as a full cycle.
+
+## 2026-12-29 — AW-M02Q Cold-dry desiccant wheel actual diurnal output
+- [Cold-dry desiccant wheel actual diurnal output](docs/AW_M02Q_WHEEL_DIURNAL_BOUNDARY_2026-12-29.md): actual diurnal volume normalized against sorbent mass; computed implied energy and lower air mass under explicit inventory assumptions.

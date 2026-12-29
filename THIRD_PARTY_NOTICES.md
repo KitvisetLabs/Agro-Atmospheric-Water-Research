@@ -237,3 +237,6 @@ Fotia et al. Energies 19(18),4302 (2026), https://doi.org/10.3390/en19184302, CC
 
 ## AW-M02P sources
 Palomba et al., Journal of Water Process Engineering 91,110566 (2026), https://doi.org/10.1016/j.jwpe.2026.110566; primary abstract/highlights and project page https://4tunates.eu/publication-experimental-investigation-of-a-sorption-based-atmospheric-water-harvesting-system-using-a-licl-cacl%E2%82%82-silica-gel-composite/; article open CC variant unverified, no text imported.
+
+## AW-M02Q sources
+Liu, Du, Zhang, Jiang & Wang, Device corrected proof available 19 Nov 2026, https://doi.org/10.1016/j.device.2026.101361; publisher preview only, license unverified; facts and independent calculations.

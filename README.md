@@ -234,3 +234,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M03R: Packed MOF theoretical hourly production and quoted-system costs](docs/AW_M03R_MOF_PACKED_COST_AUDIT_2026-12-29.md) — measured uptake versus modeled rates and component-price extrapolation with contradictions kept.
 
 - [AW-M02P: Single-bed sorption annual-output source conflict](docs/AW_M02P_SINGLE_BED_ANNUAL_CONFLICT_2026-12-29.md) — primary abstract conflicts with highlights and project summary by >2500x; neither annual rate is field measured.
+
+- [AW-M02Q: Cold-dry desiccant wheel actual diurnal output](docs/AW_M02Q_WHEEL_DIURNAL_BOUNDARY_2026-12-29.md) — actual 24-hour winter run separated from peak rate and minimum energy tests.

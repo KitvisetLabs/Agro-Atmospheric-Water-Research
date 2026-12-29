@@ -1,0 +1,5 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+const read=()=>JSON.parse(readFileSync(new URL('../docs/aw_m02q_wheel_diurnal.json',import.meta.url),'utf8'));
+test('winter run vs peak and normalized denominator',()=>{const d=read(),near=(a,b,t=.0001)=>Math.abs(a-b)<t;assert(near(d.winter_L/d.winter_hours,1.1875));assert(near(d.peak_L_h*d.winter_hours,51.6));assert(near(d.winter_L/(d.peak_L_h*d.winter_hours),.55232558));assert(near(d.winter_L*d.winter_SEC_kWh_L,74.1));assert(near(d.winter_L*d.min_SEC_kWh_L,58.14));assert(near(d.winter_L/d.source_loading_kg,9.047619));assert(near(d.winter_L/(d.winter_inlet_g_kg/1000),8906.25));assert(near(d.winter_L/24/(d.winter_inlet_g_kg/1000),371.09375));assert(d.winter_SEC_kWh_L>d.min_SEC_kWh_L);assert(!d.peak_min_joint_verified);assert(d.model_calibration_h!==d.winter_hours&&d.seasonal_cases===3);assert(d.actual_annual===null&&d.actual_accepted_L===null&&d.actual_local_all_cost===null);});

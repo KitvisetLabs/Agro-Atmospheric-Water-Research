@@ -1,0 +1,19 @@
+{
+  "source": "https://doi.org/10.1016/j.device.2026.101361",
+  "version": "in press corrected proof 2026-11-19",
+  "peak_L_h": 2.15,
+  "min_SEC_kWh_L": 2.04,
+  "winter_hours": 24,
+  "winter_L": 28.5,
+  "winter_SEC_kWh_L": 2.6,
+  "winter_thermal_efficiency_pct": 26.2,
+  "winter_temp_C_approx": 5,
+  "winter_inlet_g_kg": 3.2,
+  "source_loading_kg": 3.15,
+  "model_calibration_h": 2,
+  "seasonal_cases": 3,
+  "peak_min_joint_verified": false,
+  "actual_annual": null,
+  "actual_accepted_L": null,
+  "actual_local_all_cost": null
+}
