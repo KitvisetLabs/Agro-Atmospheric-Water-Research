@@ -1020,3 +1020,6 @@ Wenwen Wang, Yang, Pan, Dai, Ruzhu Wang & Ge (2022), [primary publisher abstract
 
 ## AW-M04BG sources
 Hosseinkhani & Kargari (2022), [primary publisher abstract and highlights](https://doi.org/10.1016/j.jclepro.2022.133177); numerical factual analysis; no full text redistribution.
+
+## AW-G03AW sources
+Wasserstiftung [project record](https://www.wasserstiftung.de/en/projects/eritrea-nefasit-und-arborobue/); exact [M01BT](https://github.com/KitvisetLabs/Agro-Atmospheric-Water-Research/blob/e9cbeaedaafe57121f1455327ff445c2dc6eedda/docs/AW_M01BT_ERITREA_OPERATOR_DENOMINATOR.md). Original calculation, no observed full cost.

@@ -1065,3 +1065,6 @@
 
 ## 2026-12-30 — AW-M04BG UV GAC MF NF condensate recovery and criterion scope
 - [UV GAC MF NF condensate recovery and criterion scope](docs/AW_M04BG_CONDENSATE_TREATMENT_STAGE_CUT.md): Laboratory HVAC condensate treatment: highlights up to89% recovery for BOD5≤5mg/L, 95% for≤10; abstract >97% recovery at different stage cuts while product BOD5 2.62mg/L,.
+
+## 2026-12-30 — AW-G03AW Eritrea whole-program budget versus usable seasonal output
+- [Eritrea whole-program budget versus usable seasonal output](docs/AW_G03AW_ERITREA_PROGRAM_BUDGET_SCOPE.md): Reported total program budget EUR77,000, January2005–December2008; reported 800,000L across eight-month rain/fog season. Quotient .09625 EUR/reported raw L is not capital.

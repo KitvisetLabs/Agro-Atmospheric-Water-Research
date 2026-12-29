@@ -1,0 +1,22 @@
+{
+  "id": "AW-G03AW",
+  "owner": "Kanutsanan Pongpanna",
+  "source": "https://www.wasserstiftung.de/en/projects/eritrea-nefasit-und-arborobue/",
+  "access": "2026-12-30",
+  "program_budget_EUR": 77000,
+  "mixed_total_L": 800000,
+  "period": "2005-2008 program; eight-month yield",
+  "toy": {
+    "q": 0.8,
+    "target": 0.05,
+    "raw_quotient": 0.09625,
+    "minimum_seasons": 3,
+    "cost_2": 0.06015625,
+    "cost_3": 0.04010416666666667,
+    "half_fog_minimum": 5
+  },
+  "actual_capital": null,
+  "actual_paid_cost": null,
+  "actual_lifetime": null,
+  "actual_accepted": null
+}

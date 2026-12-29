@@ -757,3 +757,5 @@ Use [CITATION.cff](CITATION.cff) for the owner-led original research repository 
 - [AW-M03BZ: ASLI continuous sorption reported hourly versus daily](docs/AW_M03BZ_ASLI_CONTINUOUS_DENOMINATOR.md) — ASLI continuous sorption reported hourly versus daily.
 
 - [AW-M04BG: UV GAC MF NF condensate recovery and criterion scope](docs/AW_M04BG_CONDENSATE_TREATMENT_STAGE_CUT.md) — UV GAC MF NF condensate recovery and criterion scope.
+
+- [AW-G03AW: Eritrea whole-program budget versus usable seasonal output](docs/AW_G03AW_ERITREA_PROGRAM_BUDGET_SCOPE.md) — Eritrea whole-program budget versus usable seasonal output.

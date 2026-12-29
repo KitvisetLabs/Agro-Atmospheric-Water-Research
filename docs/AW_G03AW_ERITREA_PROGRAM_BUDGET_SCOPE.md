@@ -1,0 +1,7 @@
+# AW-G03AW — Eritrea whole-program budget versus usable seasonal output
+
+Research owner: Kanutsanan Pongpanna. IN_PROGRESS. Wasserstiftung [project record](https://www.wasserstiftung.de/en/projects/eritrea-nefasit-und-arborobue/); exact [M01BT](https://github.com/KitvisetLabs/Agro-Atmospheric-Water-Research/blob/e9cbeaedaafe57121f1455327ff445c2dc6eedda/docs/AW_M01BT_ERITREA_OPERATOR_DENOMINATOR.md). Original calculation, no observed full cost.
+
+Reported total program budget EUR77,000, January2005–December2008; reported 800,000L across eight-month rain/fog season. Quotient .09625 EUR/reported raw L is not capital-only or annual cost, budget includes program scope and financing; not actual paid expenses. Toy accepted fraction .8, repeat exactly same 800,000L season, illustrative program-budget target .05 EUR/accepted L. Need ceil(77000/(800000×.8×.05))=3 equivalent seasons, 2 gives .06015625, 3 .04010417. No actual acceptance, lifespan or maintenance, no assumed free input. If only .5 of mixed volume were attributable to fog, toy cycles rise to5, not an observed attribution.
+
+Paṭṭhāna-inspired conditional analysis separates conditions, outcomes and unknowns; does not substitute for physical evidence. Input docs/aw_g03aw_eritrea_program_budget_scope.json. Reproduce `node --test scripts/aw_g03aw_eritrea_program_budget_scope.test.mjs`. Next: obtain actual costs, allocation, maintenance, usable season yield and source-separated budget.
