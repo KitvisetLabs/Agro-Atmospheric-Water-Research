@@ -117,3 +117,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M03C: low-cost sorbents and material cost boundary](docs/AW_M03C_SORBENT_BOUNDARY_2026-12-29.md) — four new primary studies and hypothetical lifetime sensitivity, not actual LCOW.
 
 - [AW-M03D: intermittent supply and field-inlet irrigation reserve](docs/AW_M03D_IRRIGATION_RESERVE_2026-12-29.md) — synthetic timing sensitivity, no approved tank or capacity.
+
+- [AW-M04B: quality reporting-limit and uncertainty gate](docs/AW_M04B_QUALITY_INTERVAL_2026-12-29.md) — contemporary source reports; no local standards, actual water quality or authorization.

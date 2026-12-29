@@ -58,3 +58,6 @@
 
 ## 2026-12-29 — AW-M03D irrigation reserve timing
 - [Six synthetic daily timing/capacity cases](docs/AW_M03D_IRRIGATION_RESERVE_2026-12-29.md), cross-repo KC R07 reference and distinct net field-inlet water. All conservation checks pass in memory; 11 stored tests; no actual capacity or safe-water claim.
+
+## 2026-12-29 — AW-M04B quality uncertainty gate
+- [Three newer source reports and 17 synthetic interval/schema tests](docs/AW_M04B_QUALITY_INTERVAL_2026-12-29.md): non-detect reporting bound not zero, straddle/unknown hold, point-of-use/lab/criterion classes distinct. No actual criteria, usable water or LCOW.

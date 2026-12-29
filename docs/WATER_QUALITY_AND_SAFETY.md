@@ -17,3 +17,6 @@ Select parameters with a qualified local laboratory based on site and materials.
 
 ## Stop criteria
 Stop use for irrigation if results exceed the applicable local or crop/soil-specific limits, if chemical leaching is suspected, or if microbial contamination is uncontrolled. Seek advice from Thai agricultural/water-quality authorities and qualified laboratories; document the applicable standard and version.
+
+## Bounded analytical evidence gate (AW-M04B)
+[AW-M04B](AW_M04B_QUALITY_INTERVAL_2026-12-29.md) adds a synthetic interval/upper-reporting-bound check to avoid treating non-detection as zero or passing a source-comparator result as local data. Arbitrary thresholds in fixtures are not actual water standards. Two-sided and microbial criteria must be independently specified; no automated water-use authorization. Actual point-of-use qualified review required.

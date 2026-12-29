@@ -107,3 +107,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M03C IN_PROGRESS: [sorbent costing boundaries](docs/AW_M03C_SORBENT_BOUNDARY_2026-12-29.md), four new studies, nine hypothetical scenarios and cost denominator test; actual cycle durability and usable water remain null.
 
 - AW-M03D IN_PROGRESS: [reserve timing screen](docs/AW_M03D_IRRIGATION_RESERVE_2026-12-29.md), six synthetic balances, real daily demand/supply/size/quality/lifecycle cost remain null.
+
+- AW-M04B IN_PROGRESS: [quality interval evidence gate](docs/AW_M04B_QUALITY_INTERVAL_2026-12-29.md), 3 primary sources and 17 synthetic tests; actual intended-use laboratory criteria and quality results null.

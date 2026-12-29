@@ -1,0 +1,803 @@
+{
+  "task_id": "AW-M04B",
+  "evidence": "SYNTHETIC_NO_REAL_STANDARDS",
+  "cases": [
+    {
+      "id": "measured within",
+      "record": {
+        "unit": "mg/L",
+        "source_locator": "SYNTHETIC_LAB_FIXTURE",
+        "source_class": "SYNTHETIC_TEST",
+        "result_kind": "MEASURED_INTERVAL",
+        "value": 5,
+        "absolute_uncertainty": 1
+      },
+      "criterion": {
+        "unit": "mg/L",
+        "standard_locator": "INVENTED_LIMIT_NOT_REAL_STANDARD",
+        "upper_limit": 10,
+        "source_class": "SYNTHETIC_TEST"
+      },
+      "expected": "WITHIN_DECLARED_LIMIT_INTERVAL",
+      "result": {
+        "status": "WITHIN_DECLARED_LIMIT_INTERVAL",
+        "lower": 4,
+        "upper": 6,
+        "unit": "mg/L",
+        "upper_limit": 10
+      }
+    },
+    {
+      "id": "measured exceed",
+      "record": {
+        "unit": "mg/L",
+        "source_locator": "SYNTHETIC_LAB_FIXTURE",
+        "source_class": "SYNTHETIC_TEST",
+        "result_kind": "MEASURED_INTERVAL",
+        "value": 12,
+        "absolute_uncertainty": 1
+      },
+      "criterion": {
+        "unit": "mg/L",
+        "standard_locator": "INVENTED_LIMIT_NOT_REAL_STANDARD",
+        "upper_limit": 10,
+        "source_class": "SYNTHETIC_TEST"
+      },
+      "expected": "EXCEEDS_LIMIT_INTERVAL",
+      "result": {
+        "status": "EXCEEDS_LIMIT_INTERVAL",
+        "lower": 11,
+        "upper": 13,
+        "unit": "mg/L",
+        "upper_limit": 10
+      }
+    },
+    {
+      "id": "measurement uncertainty straddles",
+      "record": {
+        "unit": "mg/L",
+        "source_locator": "SYNTHETIC_LAB_FIXTURE",
+        "source_class": "SYNTHETIC_TEST",
+        "result_kind": "MEASURED_INTERVAL",
+        "value": 9,
+        "absolute_uncertainty": 2
+      },
+      "criterion": {
+        "unit": "mg/L",
+        "standard_locator": "INVENTED_LIMIT_NOT_REAL_STANDARD",
+        "upper_limit": 10,
+        "source_class": "SYNTHETIC_TEST"
+      },
+      "expected": "UNRESOLVED_INTERVAL",
+      "result": {
+        "status": "UNRESOLVED_INTERVAL",
+        "lower": 7,
+        "upper": 11,
+        "unit": "mg/L",
+        "upper_limit": 10
+      }
+    },
+    {
+      "id": "nondetect upper below",
+      "record": {
+        "unit": "mg/L",
+        "source_locator": "SYNTHETIC_LAB_FIXTURE",
+        "source_class": "SYNTHETIC_TEST",
+        "result_kind": "CENSORED_UPPER",
+        "value": 5,
+        "absolute_uncertainty": 1,
+        "reporting_upper": 2
+      },
+      "criterion": {
+        "unit": "mg/L",
+        "standard_locator": "INVENTED_LIMIT_NOT_REAL_STANDARD",
+        "upper_limit": 10,
+        "source_class": "SYNTHETIC_TEST"
+      },
+      "expected": "WITHIN_DECLARED_LIMIT_INTERVAL",
+      "result": {
+        "status": "WITHIN_DECLARED_LIMIT_INTERVAL",
+        "lower": 0,
+        "upper": 2,
+        "unit": "mg/L",
+        "upper_limit": 10
+      }
+    },
+    {
+      "id": "nondetect upper above",
+      "record": {
+        "unit": "mg/L",
+        "source_locator": "SYNTHETIC_LAB_FIXTURE",
+        "source_class": "SYNTHETIC_TEST",
+        "result_kind": "CENSORED_UPPER",
+        "value": 5,
+        "absolute_uncertainty": 1,
+        "reporting_upper": 12
+      },
+      "criterion": {
+        "unit": "mg/L",
+        "standard_locator": "INVENTED_LIMIT_NOT_REAL_STANDARD",
+        "upper_limit": 10,
+        "source_class": "SYNTHETIC_TEST"
+      },
+      "expected": "UNRESOLVED_INTERVAL",
+      "result": {
+        "status": "UNRESOLVED_INTERVAL",
+        "lower": 0,
+        "upper": 12,
+        "unit": "mg/L",
+        "upper_limit": 10
+      }
+    },
+    {
+      "id": "missing reporting bound",
+      "record": {
+        "unit": "mg/L",
+        "source_locator": "SYNTHETIC_LAB_FIXTURE",
+        "source_class": "SYNTHETIC_TEST",
+        "result_kind": "CENSORED_UPPER",
+        "value": 5,
+        "absolute_uncertainty": 1,
+        "reporting_upper": null
+      },
+      "criterion": {
+        "unit": "mg/L",
+        "standard_locator": "INVENTED_LIMIT_NOT_REAL_STANDARD",
+        "upper_limit": 10,
+        "source_class": "SYNTHETIC_TEST"
+      },
+      "expected": "BLOCKED_RESULT",
+      "result": {
+        "status": "BLOCKED_RESULT"
+      }
+    },
+    {
+      "id": "wrong unit",
+      "record": {
+        "unit": "ug/L",
+        "source_locator": "SYNTHETIC_LAB_FIXTURE",
+        "source_class": "SYNTHETIC_TEST",
+        "result_kind": "MEASURED_INTERVAL",
+        "value": 5,
+        "absolute_uncertainty": 1
+      },
+      "criterion": {
+        "unit": "mg/L",
+        "standard_locator": "INVENTED_LIMIT_NOT_REAL_STANDARD",
+        "upper_limit": 10,
+        "source_class": "SYNTHETIC_TEST"
+      },
+      "expected": "BLOCKED_UNIT",
+      "result": {
+        "status": "BLOCKED_UNIT"
+      }
+    },
+    {
+      "id": "missing uncertainty",
+      "record": {
+        "unit": "mg/L",
+        "source_locator": "SYNTHETIC_LAB_FIXTURE",
+        "source_class": "SYNTHETIC_TEST",
+        "result_kind": "MEASURED_INTERVAL",
+        "value": 5,
+        "absolute_uncertainty": null
+      },
+      "criterion": {
+        "unit": "mg/L",
+        "standard_locator": "INVENTED_LIMIT_NOT_REAL_STANDARD",
+        "upper_limit": 10,
+        "source_class": "SYNTHETIC_TEST"
+      },
+      "expected": "BLOCKED_RESULT",
+      "result": {
+        "status": "BLOCKED_RESULT"
+      }
+    },
+    {
+      "id": "missing threshold",
+      "record": {
+        "unit": "mg/L",
+        "source_locator": "SYNTHETIC_LAB_FIXTURE",
+        "source_class": "SYNTHETIC_TEST",
+        "result_kind": "MEASURED_INTERVAL",
+        "value": 5,
+        "absolute_uncertainty": 1
+      },
+      "criterion": {
+        "unit": "mg/L",
+        "standard_locator": "INVENTED_LIMIT_NOT_REAL_STANDARD",
+        "upper_limit": null,
+        "source_class": "SYNTHETIC_TEST"
+      },
+      "expected": "BLOCKED_CRITERION",
+      "result": {
+        "status": "BLOCKED_CRITERION"
+      }
+    },
+    {
+      "id": "missing source",
+      "record": {
+        "unit": "mg/L",
+        "source_locator": null,
+        "source_class": "SYNTHETIC_TEST",
+        "result_kind": "MEASURED_INTERVAL",
+        "value": 5,
+        "absolute_uncertainty": 1
+      },
+      "criterion": {
+        "unit": "mg/L",
+        "standard_locator": "INVENTED_LIMIT_NOT_REAL_STANDARD",
+        "upper_limit": 10,
+        "source_class": "SYNTHETIC_TEST"
+      },
+      "expected": "BLOCKED_SOURCE",
+      "result": {
+        "status": "BLOCKED_SOURCE"
+      }
+    }
+  ],
+  "packets": [
+    {
+      "id": "synthetic schema only",
+      "packet": {
+        "evidence_mode": "SYNTHETIC",
+        "intended_use": "irrigation-nonfood",
+        "site_id": "INVENTED",
+        "sampling_point": "point_of_use",
+        "time_window": "INVENTED",
+        "lab_locator": "INVENTED_LAB",
+        "review_plan_locator": "INVENTED_REVIEW",
+        "required_analytes": [
+          "ILLUSTRATIVE_A",
+          "ILLUSTRATIVE_B"
+        ],
+        "criteria": {
+          "ILLUSTRATIVE_A": {
+            "unit": "mg/L",
+            "standard_locator": "INVENTED_LIMIT_NOT_REAL_STANDARD",
+            "upper_limit": 10,
+            "source_class": "SYNTHETIC_TEST"
+          },
+          "ILLUSTRATIVE_B": {
+            "unit": "mg/L",
+            "standard_locator": "INVENTED_LIMIT_NOT_REAL_STANDARD",
+            "upper_limit": 10,
+            "source_class": "SYNTHETIC_TEST"
+          }
+        },
+        "results": {
+          "ILLUSTRATIVE_A": {
+            "unit": "mg/L",
+            "source_locator": "SYNTHETIC_LAB_FIXTURE",
+            "source_class": "SYNTHETIC_TEST",
+            "result_kind": "MEASURED_INTERVAL",
+            "value": 5,
+            "absolute_uncertainty": 1
+          },
+          "ILLUSTRATIVE_B": {
+            "unit": "mg/L",
+            "source_locator": "SYNTHETIC_LAB_FIXTURE",
+            "source_class": "SYNTHETIC_TEST",
+            "result_kind": "CENSORED_UPPER",
+            "value": 5,
+            "absolute_uncertainty": 1,
+            "reporting_upper": 2
+          }
+        }
+      },
+      "expected": "SYNTHETIC_SCHEMA_PASS_ONLY",
+      "result": {
+        "status": "SYNTHETIC_SCHEMA_PASS_ONLY",
+        "blockers": [],
+        "rows": [
+          {
+            "analyte": "ILLUSTRATIVE_A",
+            "status": "WITHIN_DECLARED_LIMIT_INTERVAL",
+            "lower": 4,
+            "upper": 6,
+            "unit": "mg/L",
+            "upper_limit": 10
+          },
+          {
+            "analyte": "ILLUSTRATIVE_B",
+            "status": "WITHIN_DECLARED_LIMIT_INTERVAL",
+            "lower": 0,
+            "upper": 2,
+            "unit": "mg/L",
+            "upper_limit": 10
+          }
+        ],
+        "water_use_authorized": false,
+        "actual_usable_L": null
+      }
+    },
+    {
+      "id": "missing analyte",
+      "packet": {
+        "evidence_mode": "SYNTHETIC",
+        "intended_use": "irrigation-nonfood",
+        "site_id": "INVENTED",
+        "sampling_point": "point_of_use",
+        "time_window": "INVENTED",
+        "lab_locator": "INVENTED_LAB",
+        "review_plan_locator": "INVENTED_REVIEW",
+        "required_analytes": [
+          "ILLUSTRATIVE_A",
+          "ILLUSTRATIVE_B"
+        ],
+        "criteria": {
+          "ILLUSTRATIVE_A": {
+            "unit": "mg/L",
+            "standard_locator": "INVENTED_LIMIT_NOT_REAL_STANDARD",
+            "upper_limit": 10,
+            "source_class": "SYNTHETIC_TEST"
+          },
+          "ILLUSTRATIVE_B": {
+            "unit": "mg/L",
+            "standard_locator": "INVENTED_LIMIT_NOT_REAL_STANDARD",
+            "upper_limit": 10,
+            "source_class": "SYNTHETIC_TEST"
+          }
+        },
+        "results": {
+          "ILLUSTRATIVE_A": {
+            "unit": "mg/L",
+            "source_locator": "SYNTHETIC_LAB_FIXTURE",
+            "source_class": "SYNTHETIC_TEST",
+            "result_kind": "MEASURED_INTERVAL",
+            "value": 5,
+            "absolute_uncertainty": 1
+          }
+        }
+      },
+      "expected": "HOLD_FOR_QUALIFIED_REVIEW",
+      "result": {
+        "status": "HOLD_FOR_QUALIFIED_REVIEW",
+        "blockers": [
+          "ILLUSTRATIVE_B: BLOCKED_CRITERION"
+        ],
+        "rows": [
+          {
+            "analyte": "ILLUSTRATIVE_A",
+            "status": "WITHIN_DECLARED_LIMIT_INTERVAL",
+            "lower": 4,
+            "upper": 6,
+            "unit": "mg/L",
+            "upper_limit": 10
+          },
+          {
+            "analyte": "ILLUSTRATIVE_B",
+            "status": "BLOCKED_CRITERION"
+          }
+        ],
+        "water_use_authorized": false,
+        "actual_usable_L": null
+      }
+    },
+    {
+      "id": "not point of use",
+      "packet": {
+        "evidence_mode": "SYNTHETIC",
+        "intended_use": "irrigation-nonfood",
+        "site_id": "INVENTED",
+        "sampling_point": "raw_collector",
+        "time_window": "INVENTED",
+        "lab_locator": "INVENTED_LAB",
+        "review_plan_locator": "INVENTED_REVIEW",
+        "required_analytes": [
+          "ILLUSTRATIVE_A",
+          "ILLUSTRATIVE_B"
+        ],
+        "criteria": {
+          "ILLUSTRATIVE_A": {
+            "unit": "mg/L",
+            "standard_locator": "INVENTED_LIMIT_NOT_REAL_STANDARD",
+            "upper_limit": 10,
+            "source_class": "SYNTHETIC_TEST"
+          },
+          "ILLUSTRATIVE_B": {
+            "unit": "mg/L",
+            "standard_locator": "INVENTED_LIMIT_NOT_REAL_STANDARD",
+            "upper_limit": 10,
+            "source_class": "SYNTHETIC_TEST"
+          }
+        },
+        "results": {
+          "ILLUSTRATIVE_A": {
+            "unit": "mg/L",
+            "source_locator": "SYNTHETIC_LAB_FIXTURE",
+            "source_class": "SYNTHETIC_TEST",
+            "result_kind": "MEASURED_INTERVAL",
+            "value": 5,
+            "absolute_uncertainty": 1
+          },
+          "ILLUSTRATIVE_B": {
+            "unit": "mg/L",
+            "source_locator": "SYNTHETIC_LAB_FIXTURE",
+            "source_class": "SYNTHETIC_TEST",
+            "result_kind": "CENSORED_UPPER",
+            "value": 5,
+            "absolute_uncertainty": 1,
+            "reporting_upper": 2
+          }
+        }
+      },
+      "expected": "HOLD_FOR_QUALIFIED_REVIEW",
+      "result": {
+        "status": "HOLD_FOR_QUALIFIED_REVIEW",
+        "blockers": [
+          "wrong sampling boundary"
+        ],
+        "rows": [
+          {
+            "analyte": "ILLUSTRATIVE_A",
+            "status": "WITHIN_DECLARED_LIMIT_INTERVAL",
+            "lower": 4,
+            "upper": 6,
+            "unit": "mg/L",
+            "upper_limit": 10
+          },
+          {
+            "analyte": "ILLUSTRATIVE_B",
+            "status": "WITHIN_DECLARED_LIMIT_INTERVAL",
+            "lower": 0,
+            "upper": 2,
+            "unit": "mg/L",
+            "upper_limit": 10
+          }
+        ],
+        "water_use_authorized": false,
+        "actual_usable_L": null
+      }
+    },
+    {
+      "id": "potable excluded",
+      "packet": {
+        "evidence_mode": "SYNTHETIC",
+        "intended_use": "human_consumption",
+        "site_id": "INVENTED",
+        "sampling_point": "point_of_use",
+        "time_window": "INVENTED",
+        "lab_locator": "INVENTED_LAB",
+        "review_plan_locator": "INVENTED_REVIEW",
+        "required_analytes": [
+          "ILLUSTRATIVE_A",
+          "ILLUSTRATIVE_B"
+        ],
+        "criteria": {
+          "ILLUSTRATIVE_A": {
+            "unit": "mg/L",
+            "standard_locator": "INVENTED_LIMIT_NOT_REAL_STANDARD",
+            "upper_limit": 10,
+            "source_class": "SYNTHETIC_TEST"
+          },
+          "ILLUSTRATIVE_B": {
+            "unit": "mg/L",
+            "standard_locator": "INVENTED_LIMIT_NOT_REAL_STANDARD",
+            "upper_limit": 10,
+            "source_class": "SYNTHETIC_TEST"
+          }
+        },
+        "results": {
+          "ILLUSTRATIVE_A": {
+            "unit": "mg/L",
+            "source_locator": "SYNTHETIC_LAB_FIXTURE",
+            "source_class": "SYNTHETIC_TEST",
+            "result_kind": "MEASURED_INTERVAL",
+            "value": 5,
+            "absolute_uncertainty": 1
+          },
+          "ILLUSTRATIVE_B": {
+            "unit": "mg/L",
+            "source_locator": "SYNTHETIC_LAB_FIXTURE",
+            "source_class": "SYNTHETIC_TEST",
+            "result_kind": "CENSORED_UPPER",
+            "value": 5,
+            "absolute_uncertainty": 1,
+            "reporting_upper": 2
+          }
+        }
+      },
+      "expected": "HOLD_FOR_QUALIFIED_REVIEW",
+      "result": {
+        "status": "HOLD_FOR_QUALIFIED_REVIEW",
+        "blockers": [
+          "unsupported intended use"
+        ],
+        "rows": [
+          {
+            "analyte": "ILLUSTRATIVE_A",
+            "status": "WITHIN_DECLARED_LIMIT_INTERVAL",
+            "lower": 4,
+            "upper": 6,
+            "unit": "mg/L",
+            "upper_limit": 10
+          },
+          {
+            "analyte": "ILLUSTRATIVE_B",
+            "status": "WITHIN_DECLARED_LIMIT_INTERVAL",
+            "lower": 0,
+            "upper": 2,
+            "unit": "mg/L",
+            "upper_limit": 10
+          }
+        ],
+        "water_use_authorized": false,
+        "actual_usable_L": null
+      }
+    },
+    {
+      "id": "published comparator not site",
+      "packet": {
+        "evidence_mode": "DECLARED_SITE_LAB",
+        "intended_use": "irrigation-nonfood",
+        "site_id": "INVENTED",
+        "sampling_point": "point_of_use",
+        "time_window": "INVENTED",
+        "lab_locator": "INVENTED_LAB",
+        "review_plan_locator": "INVENTED_REVIEW",
+        "required_analytes": [
+          "ILLUSTRATIVE_A",
+          "ILLUSTRATIVE_B"
+        ],
+        "criteria": {
+          "ILLUSTRATIVE_A": {
+            "unit": "mg/L",
+            "standard_locator": "INVENTED_LIMIT_NOT_REAL_STANDARD",
+            "upper_limit": 10,
+            "source_class": "SYNTHETIC_TEST"
+          },
+          "ILLUSTRATIVE_B": {
+            "unit": "mg/L",
+            "standard_locator": "INVENTED_LIMIT_NOT_REAL_STANDARD",
+            "upper_limit": 10,
+            "source_class": "SYNTHETIC_TEST"
+          }
+        },
+        "results": {
+          "ILLUSTRATIVE_A": {
+            "unit": "mg/L",
+            "source_locator": "SYNTHETIC_LAB_FIXTURE",
+            "source_class": "PUBLISHED_RESULT",
+            "result_kind": "MEASURED_INTERVAL",
+            "value": 5,
+            "absolute_uncertainty": 1
+          },
+          "ILLUSTRATIVE_B": {
+            "unit": "mg/L",
+            "source_locator": "SYNTHETIC_LAB_FIXTURE",
+            "source_class": "SYNTHETIC_TEST",
+            "result_kind": "CENSORED_UPPER",
+            "value": 5,
+            "absolute_uncertainty": 1,
+            "reporting_upper": 2
+          }
+        }
+      },
+      "expected": "HOLD_FOR_QUALIFIED_REVIEW",
+      "result": {
+        "status": "HOLD_FOR_QUALIFIED_REVIEW",
+        "blockers": [
+          "wrong evidence class ILLUSTRATIVE_A",
+          "wrong criterion class ILLUSTRATIVE_A",
+          "wrong evidence class ILLUSTRATIVE_B",
+          "wrong criterion class ILLUSTRATIVE_B"
+        ],
+        "rows": [
+          {
+            "analyte": "ILLUSTRATIVE_A",
+            "status": "WITHIN_DECLARED_LIMIT_INTERVAL",
+            "lower": 4,
+            "upper": 6,
+            "unit": "mg/L",
+            "upper_limit": 10
+          },
+          {
+            "analyte": "ILLUSTRATIVE_B",
+            "status": "WITHIN_DECLARED_LIMIT_INTERVAL",
+            "lower": 0,
+            "upper": 2,
+            "unit": "mg/L",
+            "upper_limit": 10
+          }
+        ],
+        "water_use_authorized": false,
+        "actual_usable_L": null
+      }
+    },
+    {
+      "id": "ND upper crossing holds",
+      "packet": {
+        "evidence_mode": "SYNTHETIC",
+        "intended_use": "irrigation-nonfood",
+        "site_id": "INVENTED",
+        "sampling_point": "point_of_use",
+        "time_window": "INVENTED",
+        "lab_locator": "INVENTED_LAB",
+        "review_plan_locator": "INVENTED_REVIEW",
+        "required_analytes": [
+          "ILLUSTRATIVE_A",
+          "ILLUSTRATIVE_B"
+        ],
+        "criteria": {
+          "ILLUSTRATIVE_A": {
+            "unit": "mg/L",
+            "standard_locator": "INVENTED_LIMIT_NOT_REAL_STANDARD",
+            "upper_limit": 10,
+            "source_class": "SYNTHETIC_TEST"
+          },
+          "ILLUSTRATIVE_B": {
+            "unit": "mg/L",
+            "standard_locator": "INVENTED_LIMIT_NOT_REAL_STANDARD",
+            "upper_limit": 10,
+            "source_class": "SYNTHETIC_TEST"
+          }
+        },
+        "results": {
+          "ILLUSTRATIVE_A": {
+            "unit": "mg/L",
+            "source_locator": "SYNTHETIC_LAB_FIXTURE",
+            "source_class": "SYNTHETIC_TEST",
+            "result_kind": "MEASURED_INTERVAL",
+            "value": 5,
+            "absolute_uncertainty": 1
+          },
+          "ILLUSTRATIVE_B": {
+            "unit": "mg/L",
+            "source_locator": "SYNTHETIC_LAB_FIXTURE",
+            "source_class": "SYNTHETIC_TEST",
+            "result_kind": "CENSORED_UPPER",
+            "value": 5,
+            "absolute_uncertainty": 1,
+            "reporting_upper": 12
+          }
+        }
+      },
+      "expected": "HOLD_FOR_QUALIFIED_REVIEW",
+      "result": {
+        "status": "HOLD_FOR_QUALIFIED_REVIEW",
+        "blockers": [
+          "ILLUSTRATIVE_B: UNRESOLVED_INTERVAL"
+        ],
+        "rows": [
+          {
+            "analyte": "ILLUSTRATIVE_A",
+            "status": "WITHIN_DECLARED_LIMIT_INTERVAL",
+            "lower": 4,
+            "upper": 6,
+            "unit": "mg/L",
+            "upper_limit": 10
+          },
+          {
+            "analyte": "ILLUSTRATIVE_B",
+            "status": "UNRESOLVED_INTERVAL",
+            "lower": 0,
+            "upper": 12,
+            "unit": "mg/L",
+            "upper_limit": 10
+          }
+        ],
+        "water_use_authorized": false,
+        "actual_usable_L": null
+      }
+    },
+    {
+      "id": "missing review context",
+      "packet": {
+        "evidence_mode": "SYNTHETIC",
+        "intended_use": "irrigation-nonfood",
+        "site_id": "INVENTED",
+        "sampling_point": "point_of_use",
+        "time_window": "INVENTED",
+        "lab_locator": "INVENTED_LAB",
+        "review_plan_locator": null,
+        "required_analytes": [
+          "ILLUSTRATIVE_A",
+          "ILLUSTRATIVE_B"
+        ],
+        "criteria": {
+          "ILLUSTRATIVE_A": {
+            "unit": "mg/L",
+            "standard_locator": "INVENTED_LIMIT_NOT_REAL_STANDARD",
+            "upper_limit": 10,
+            "source_class": "SYNTHETIC_TEST"
+          },
+          "ILLUSTRATIVE_B": {
+            "unit": "mg/L",
+            "standard_locator": "INVENTED_LIMIT_NOT_REAL_STANDARD",
+            "upper_limit": 10,
+            "source_class": "SYNTHETIC_TEST"
+          }
+        },
+        "results": {
+          "ILLUSTRATIVE_A": {
+            "unit": "mg/L",
+            "source_locator": "SYNTHETIC_LAB_FIXTURE",
+            "source_class": "SYNTHETIC_TEST",
+            "result_kind": "MEASURED_INTERVAL",
+            "value": 5,
+            "absolute_uncertainty": 1
+          },
+          "ILLUSTRATIVE_B": {
+            "unit": "mg/L",
+            "source_locator": "SYNTHETIC_LAB_FIXTURE",
+            "source_class": "SYNTHETIC_TEST",
+            "result_kind": "CENSORED_UPPER",
+            "value": 5,
+            "absolute_uncertainty": 1,
+            "reporting_upper": 2
+          }
+        }
+      },
+      "expected": "HOLD_FOR_QUALIFIED_REVIEW",
+      "result": {
+        "status": "HOLD_FOR_QUALIFIED_REVIEW",
+        "blockers": [
+          "missing review_plan_locator"
+        ],
+        "rows": [
+          {
+            "analyte": "ILLUSTRATIVE_A",
+            "status": "WITHIN_DECLARED_LIMIT_INTERVAL",
+            "lower": 4,
+            "upper": 6,
+            "unit": "mg/L",
+            "upper_limit": 10
+          },
+          {
+            "analyte": "ILLUSTRATIVE_B",
+            "status": "WITHIN_DECLARED_LIMIT_INTERVAL",
+            "lower": 0,
+            "upper": 2,
+            "unit": "mg/L",
+            "upper_limit": 10
+          }
+        ],
+        "water_use_authorized": false,
+        "actual_usable_L": null
+      }
+    }
+  ],
+  "actual_quality_results": null,
+  "actual_local_criteria": null,
+  "actual_usable_L": null,
+  "input_main": "2d716df86b184c86c95a0eae54fff6f06fe85cce",
+  "source_register": [
+    {
+      "id": "E023",
+      "authors": "A. Kaplan; I. Gozlan; D. Avisar",
+      "year": 2025,
+      "doi": "https://doi.org/10.1021/acsestwater.5c00836",
+      "edition": "ACS ES&T Water 5(11), 6907–6917, publisher abstract and comparison discussion",
+      "rights": "CC BY 4.0 per publisher; cited limited observations, no table/data copied",
+      "finding": "controlled VOC exposure (selected compounds) with hygroscopic salts; comparison to prior methods normalized by regression to high-air-concentration reference; salt-harvested water lower VOC in reported comparison; not all pollutants assessed; measured compound/LOQ/actual site quality and treatment needed",
+      "actual_net_usable_L": null,
+      "accessed": "2026-12-29",
+      "actual_LCOW": null
+    },
+    {
+      "id": "E024",
+      "authors": "V. Campos; C. A. Tanaka; D. G. Marques; N. P. A. Granado",
+      "year": "2025 online; npj Clean Water 9,2 (2026)",
+      "doi": "https://doi.org/10.1038/s41545-025-00534-7",
+      "edition": "version of record, abstract",
+      "rights": "CC BY 4.0 publisher version, cite source; no imported dataset",
+      "finding": "PANSAP recycled-polymer hydrocell pilot, reported hybrid solar-electric yields 4–6 L/day from 25 modules at 0.90–1.25 kWh/L on study-specific basis; estimated >2500 cycles, not actual guaranteed lifespan; water swelling capacity is not vapor uptake",
+      "actual_net_usable_L": null,
+      "accessed": "2026-12-29",
+      "actual_LCOW": null
+    },
+    {
+      "id": "E025",
+      "authors": "Weixin Guan; Yaxuan Zhao; He Shan; Yan Zhe Wong; Chuxin Lei; Debapriyo Roy; Yuyang Wang; Xiaomeng Liu; Ghim Wei Ho; Keith P. Johnston; Guihua Yu",
+      "year": 2026,
+      "doi": "https://doi.org/10.1038/s44221-026-00645-6",
+      "edition": "Nature Water, published June 9 2026, CrossMark current document",
+      "rights": "version of record rights not fully verified, citation/limited facts only",
+      "finding": "field dual-module gel fabric reported Austin 1.3 L at ~62% RH, source-normalized 4.7 L/m²/day; Chihuahuan Desert 4.3 L/m²/day at ~26% RH; cloudy condition 310 mL per module; source area convention, energy and actual treated delivery needed",
+      "actual_net_usable_L": null,
+      "accessed": "2026-12-29",
+      "actual_LCOW": null
+    }
+  ]
+}

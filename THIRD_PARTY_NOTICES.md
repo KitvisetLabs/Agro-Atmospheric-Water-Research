@@ -50,3 +50,8 @@ Do not interpret an empty table as confirmation that the repository contains no 
 - E020: Vincenzo Gentile; Michael Bozlar; Forrest Meggers; Marco Simonetti, [Energy 254 (2022), 124295; final version, abstract](https://doi.org/10.1016/j.energy.2022.124295); reuse grant unverified, limited facts only. Accessed 2026-12-29.
 - E021: Veeresh Ayyagari; Yunho Hwang; Jungho Kim, [Energy 221 (2021),119726, abstract](https://doi.org/10.1016/j.energy.2020.119726); reuse grant unverified, limited facts only. Accessed 2026-12-29.
 - E022: Anshu Agrawal; Amit Kumar, [Energy Sources Part A 46(1), 2024; corrected publisher version, abstract](https://doi.org/10.1080/15567036.2024.2381632); reuse grant unverified, limited facts only. Accessed 2026-12-29.
+
+## AW-M04B new source references
+- E023: A. Kaplan; I. Gozlan; D. Avisar (2025), [ACS ES&T Water 5(11), 6907–6917, publisher abstract and comparison discussion](https://doi.org/10.1021/acsestwater.5c00836): CC BY 4.0 per publisher; cited limited observations, no table/data copied. Accessed 2026-12-29.
+- E024: V. Campos; C. A. Tanaka; D. G. Marques; N. P. A. Granado (2025 online; npj Clean Water 9,2 (2026)), [version of record, abstract](https://doi.org/10.1038/s41545-025-00534-7): CC BY 4.0 publisher version, cite source; no imported dataset. Accessed 2026-12-29.
+- E025: Weixin Guan; Yaxuan Zhao; He Shan; Yan Zhe Wong; Chuxin Lei; Debapriyo Roy; Yuyang Wang; Xiaomeng Liu; Ghim Wei Ho; Keith P. Johnston; Guihua Yu (2026), [Nature Water, published June 9 2026, CrossMark current document](https://doi.org/10.1038/s44221-026-00645-6): version of record rights not fully verified, citation/limited facts only. Accessed 2026-12-29.
