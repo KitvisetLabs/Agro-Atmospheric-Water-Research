@@ -531,3 +531,6 @@ Original source navigation tool; uses only existing indexed records and owner co
 
 ## AW-M02AL sources
 - Egils Ginters and Patriks Voldemars Ginters, Symmetry 2026 18(4)577, https://www.mdpi.com/2073-8994/18/4/577, DOI 10.3390/sym18040577, CC BY 4.0, accessed 2026-12-29. Linked source dataset DOI https://doi.org/10.5281/zenodo.17989000 not independently inspected or redistributed; selected facts only.
+
+## AW-M04AA sources
+- Thi Thuong Thuong Cao, Pierre Herckes, Derek Straub, Soumyadev Sarkar, Ferran Garcia-Pichel, mBio 17(6)e00463-26 (2026), https://journals.asm.org/doi/10.1128/mbio.00463-26, DOI 10.1128/mbio.00463-26, CC BY 4.0 publisher copyright, https://pmc.ncbi.nlm.nih.gov/articles/PMC13251464/ ; accessed 2026-12-29. Selected aggregate facts only.

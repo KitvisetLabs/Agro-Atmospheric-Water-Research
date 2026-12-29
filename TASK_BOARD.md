@@ -417,3 +417,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M03AQ IN_PROGRESS: [Chile VCR model: monthly SEC definitions versus annual energy-volume ratio](docs/AW_M03AQ_CHILE_SEC_AGGREGATION_AUDIT_2026-12-29.md); Request exact model time-step definition and hourly matched energy/volume, no field extrapolation.
 
 - AW-M02AL IN_PROGRESS: [Hybrid fog capture: peak-rate versus mean-rate energy denominator](docs/AW_M02AL_HYBRID_FOG_MEAN_PEAK_ENERGY_2026-12-29.md); Require measured natural fog event, source mass and power pairing plus qualified safety review.
+
+- AW-M04AA IN_PROGRESS: [Natural radiation fog microbiome: chemical disappearance is not microbiological safety](docs/AW_M04AA_NATURAL_FOG_MICROBIOME_SCOPE_2026-12-29.md); Record natural-fog source quality, post-treatment and storage outcomes separately under approved testing.

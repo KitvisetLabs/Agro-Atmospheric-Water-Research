@@ -557,3 +557,6 @@
 
 ## 2026-12-29 — AW-M02AL Hybrid fog capture: peak-rate versus mean-rate energy denominator
 - [Hybrid fog capture: peak-rate versus mean-rate energy denominator](docs/AW_M02AL_HYBRID_FOG_MEAN_PEAK_ENERGY_2026-12-29.md): Mean/peak output conditional SEC differ, published38.3 fits peak-range not mean-range using approximate stated area and power.
+
+## 2026-12-29 — AW-M04AA Natural radiation fog microbiome: chemical disappearance is not microbiological safety
+- [Natural radiation fog microbiome: chemical disappearance is not microbiological safety](docs/AW_M04AA_NATURAL_FOG_MICROBIOME_SCOPE_2026-12-29.md): Bulk reported formaldehyde removal unit conversion and microbiome compositional ratio, neither treatment nor safe-water proof.

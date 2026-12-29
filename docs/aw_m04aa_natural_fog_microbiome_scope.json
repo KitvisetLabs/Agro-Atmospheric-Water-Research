@@ -1,0 +1,42 @@
+{
+  "status": "NATURAL_FOG_MICROBIOME_NOT_FINISHED_WATER",
+  "research_owner": "Kanutsanan Pongpanna",
+  "source": {
+    "creator": "Thi Thuong Thuong Cao, Pierre Herckes, Derek Straub, Soumyadev Sarkar, Ferran Garcia-Pichel",
+    "doi": "10.1128/mbio.00463-26",
+    "url": "https://journals.asm.org/doi/10.1128/mbio.00463-26",
+    "license": "CC BY 4.0",
+    "locator": "Results Figs3,5 and discussion; PMC13251464",
+    "accessed": "2026-12-29"
+  },
+  "facts": {
+    "natural_events": 32,
+    "period_years": 2,
+    "fog_Methylobacterium_reads_pct_range": [
+      14,
+      50
+    ],
+    "interstitial_aerosol_reads_pct_max": 0.3,
+    "selective_viable_count_CFU_ml": 2620,
+    "initial_formaldehyde_uM_range": [
+      6,
+      25
+    ],
+    "bulk_incubation_mean_M_s": 2.9e-10,
+    "bulk_incubation_sd_M_s": 1.8e-10,
+    "reported_biological_activity_pct": 95,
+    "treated_water_microbiological_result": null
+  },
+  "derived": {
+    "mean_bulk_uM_day": 25.055999999999997,
+    "sd_bulk_uM_day": 15.552,
+    "min_relative_read_share_ratio_vs_aerosol_max": 46.66666666666667
+  },
+  "gates": {
+    "absolute_cell_ratio_from_reads": false,
+    "pathogen_count": false,
+    "finished_water_safety": false,
+    "chemical_treatment_claim": false,
+    "field_storage_transfer": false
+  }
+}
