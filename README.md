@@ -551,3 +551,5 @@ Use [CITATION.cff](CITATION.cff) for the owner-led original research repository 
 - [AW-M03BD: MOF-assisted compressor water gain does not offset active energy](docs/AW-M03BD-MOF-VCR-ENERGY-PENALTY-2026-12-29.md) — Al Hamadi 2026 primary adverse system outcome and exact conditional threshold.
 
 - [AW-G03AD: Alto Hospicio fog seasonal supply and demand distinction](docs/AW-G03AD-ALTO-HOSPICIO-FOG-STORAGE-SCOPE-2026-12-29.md) — source weekly versus annual demands; modeled zero in December requires separate inventory.
+
+- [AW-M04AM: Hybrid MOF humidified test water-origin and acceptance boundary](docs/AW-M04AM-MOF-VCR-HUMIDIFIER-ORIGIN-2026-12-29.md) — source identifies auxiliary ultrasonic humidifier and measurement mitigation, not mass provenance.

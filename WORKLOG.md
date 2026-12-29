@@ -752,3 +752,6 @@
 
 ## 2026-12-29 — AW-G03AD Alto Hospicio fog seasonal supply and demand distinction
 - [Alto Hospicio fog seasonal supply and demand distinction](docs/AW-G03AD-ALTO-HOSPICIO-FOG-STORAGE-SCOPE-2026-12-29.md): annual mean cannot guarantee weekly delivery, illustrative winter buffer only.
+
+## 2026-12-29 — AW-M04AM Hybrid MOF humidified test water-origin and acceptance boundary
+- [Hybrid MOF humidified test water-origin and acceptance boundary](docs/AW-M04AM-MOF-VCR-HUMIDIFIER-ORIGIN-2026-12-29.md): sensor artifact control cannot prove atmospheric origin or incremental usable water.

@@ -535,3 +535,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M03BD IN_PROGRESS: [MOF-assisted compressor water gain does not offset active energy](docs/AW-M03BD-MOF-VCR-ENERGY-PENALTY-2026-12-29.md); obtain matched humidity, water origin, recovery and cost by operating mode.
 
 - AW-G03AD IN_PROGRESS: [Alto Hospicio fog seasonal supply and demand distinction](docs/AW-G03AD-ALTO-HOSPICIO-FOG-STORAGE-SCOPE-2026-12-29.md); collect local candidate trial, demand series, rights and storage quality.
+
+- AW-M04AM IN_PROGRESS: [Hybrid MOF humidified test water-origin and acceptance boundary](docs/AW-M04AM-MOF-VCR-HUMIDIFIER-ORIGIN-2026-12-29.md); record external source water and matched net water separately, verify quality.

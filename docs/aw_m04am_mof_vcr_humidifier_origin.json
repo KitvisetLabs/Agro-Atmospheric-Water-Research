@@ -1,0 +1,31 @@
+{
+  "status": "SOURCE_CONTROL_ORIGIN_UNKNOWN",
+  "source": "https://doi.org/10.1016/j.rineng.2026.111854",
+  "humidifier_some_trials": true,
+  "mixed_node_m": 0.55,
+  "logging_s": 2,
+  "excess_peak_g": 9,
+  "source_closure_base": [
+    83.51,
+    90.42
+  ],
+  "source_closure_hybrid": [
+    84.79,
+    91.12
+  ],
+  "actual_external_increment_g": null,
+  "actual_net_atmospheric_increment_g": null,
+  "actual_accepted_fraction": null,
+  "synthetic_upper_external_g": [
+    0,
+    3,
+    9,
+    12
+  ],
+  "synthetic_net_lower_g": [
+    9,
+    6,
+    0,
+    0
+  ]
+}

@@ -711,3 +711,6 @@ Mubarak Al Hamadi, Sharul Sham Dol, Abdeen Osman, Anang Amin, Results in Enginee
 
 ## AW-G03AD sources
 Carter, Verbrugghe, Lobos-Roco, del Río, Albornoz, Khan (2025), CC BY primary paper https://doi.org/10.3389/fenvs.2025.1537058 §5.1–5.2, accessed 2026-12-29, fact and independent calculations.
+
+## AW-M04AM sources
+Al Hamadi, Dol, Osman, Amin 2026 https://doi.org/10.1016/j.rineng.2026.111854 §§2.3–2.5 and abstract, direct primary source accessed 2026-12-29; CC BY-NC-ND4, facts and own model.
