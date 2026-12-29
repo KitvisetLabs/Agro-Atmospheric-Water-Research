@@ -518,3 +518,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M01AV: TEC airflow maximum yield and best SEC are different rows](docs/AW-M01AV-TEC-AIRFLOW-ROW-SCOPE-2026-12-29.md) — Hosienzade 2026 Table 6 resolves abstract row mismatch without editing source.
 
 - [AW-M02AX: Carbonized pollen hydrogel release-rate interpretation](docs/AW-M02AX-POLLEN-HYDROGEL-RELEASE-2026-12-29.md) — Peng 2026 laboratory uptake and percentage-point desorption vs kinetic model.
+
+- [AW-M04AJ: Industrial AWG contaminant overlap and conditional acceptance bounds](docs/AW-M04AJ-INDUSTRIAL-CONTAMINANT-OVERLAP-2026-12-29.md) — Kaplan 2023 83 samples, distinct exceedance counts do not identify joint pass.

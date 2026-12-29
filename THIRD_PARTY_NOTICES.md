@@ -666,3 +666,6 @@ Mohammad Hosienzade, Alimohammad Shirzadifar, Seyed Mehdi Nassiri, Mohammad Esla
 
 ## AW-M02AX sources
 Ying Peng et al., Separation and Purification Technology 388 (2026) 136749 https://doi.org/10.1016/j.seppur.2026.136749; publisher preview accessed 2026-12-29, facts and original analysis only.
+
+## AW-M04AJ sources
+Aviv Kaplan, Gefen Ronen-Eliraz, Stanislav Ratner, Yaron Aviv, Yitzhak Wolanov, Dror Avisar (2023), Environmental Pollution 325 121447, https://doi.org/10.1016/j.envpol.2023.121447, https://pubmed.ncbi.nlm.nih.gov/36931490/, accessed 2026-12-29; publisher indexed abstract, facts and own arithmetic only.

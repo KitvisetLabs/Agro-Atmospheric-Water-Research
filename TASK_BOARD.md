@@ -505,3 +505,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M01AV IN_PROGRESS: [TEC airflow maximum yield and best SEC are different rows](docs/AW-M01AV-TEC-AIRFLOW-ROW-SCOPE-2026-12-29.md); obtain measured replicate power/output and quality, use same-row operating point.
 
 - AW-M02AX IN_PROGRESS: [Carbonized pollen hydrogel release-rate interpretation](docs/AW-M02AX-POLLEN-HYDROGEL-RELEASE-2026-12-29.md); obtain matched humidity, mass release and liquid collector, process energy.
+
+- AW-M04AJ IN_PROGRESS: [Industrial AWG contaminant overlap and conditional acceptance bounds](docs/AW-M04AJ-INDUSTRIAL-CONTAMINANT-OVERLAP-2026-12-29.md); retrieve actual sample-level analyte denominators and overlap before intended-use acceptance.

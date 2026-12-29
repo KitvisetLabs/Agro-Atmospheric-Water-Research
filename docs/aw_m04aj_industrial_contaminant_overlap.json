@@ -1,0 +1,23 @@
+{
+  "status": "SOURCE_ABSTRACT_CONDITIONAL_UNION",
+  "source": "https://doi.org/10.1016/j.envpol.2023.121447",
+  "total_samples": 83,
+  "analyte_params": 99,
+  "nickel_exceeds": 15,
+  "dcm_exceeds": 2,
+  "ammonia_report_percent": 61,
+  "ammonia_source_limit_mg_l": 0.5,
+  "assume_all_analytes_same_denominator": true,
+  "assume_nearest_integer_percent": true,
+  "conditional_ammonia_count": 51,
+  "conditional_any_exceeds": [
+    51,
+    68
+  ],
+  "conditional_pass_three": [
+    15,
+    32
+  ],
+  "actual_joint_pass": null,
+  "actual_accepted_fraction": null
+}

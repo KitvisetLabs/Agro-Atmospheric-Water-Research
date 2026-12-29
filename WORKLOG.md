@@ -707,3 +707,6 @@
 
 ## 2026-12-29 — AW-M02AX Carbonized pollen hydrogel release-rate interpretation
 - [Carbonized pollen hydrogel release-rate interpretation](docs/AW-M02AX-POLLEN-HYDROGEL-RELEASE-2026-12-29.md): 1.4 points/min aggregate is not fixed fractional rate or field yield.
+
+## 2026-12-29 — AW-M04AJ Industrial AWG contaminant overlap and conditional acceptance bounds
+- [Industrial AWG contaminant overlap and conditional acceptance bounds](docs/AW-M04AJ-INDUSTRIAL-CONTAMINANT-OVERLAP-2026-12-29.md): conditional union and complements, no universal compliance.
