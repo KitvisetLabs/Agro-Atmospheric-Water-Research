@@ -636,3 +636,6 @@ G. Sharan, O. Clus, S. Singh, M. Muselli, D. Beysens (2011), Journal of Hydrolog
 
 ## AW-M03AY sources
 Sharan et al. 2011 https://doi.org/10.1016/j.jhydrol.2011.05.019, https://www.desertcultivation.org/files/Dokument/stkond.pdf#page=10 section 4.5, accessed 2026-12-29. All rights reserved; facts only.
+
+## AW-M04AH sources
+Sharan et al. 2011 Journal of Hydrology, https://doi.org/10.1016/j.jhydrol.2011.05.019, https://www.desertcultivation.org/files/Dokument/stkond.pdf#page=10 Table 3, accessed 2026-12-29. All rights reserved; numeric facts only; no reproduction of table.

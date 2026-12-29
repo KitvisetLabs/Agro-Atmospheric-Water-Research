@@ -485,3 +485,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M01AT IN_PROGRESS: [Large dew ridge denominator audit and scale penalty](docs/AW-M01AT-KUTCH-RIDGE-SCALE-2026-12-29.md); obtain event-level paired values and drainage-loss measurements.
 
 - AW-M03AY IN_PROGRESS: [Kutch dew-only versus combined rain cost denominator](docs/AW-M03AY-KUTCH-DEW-RAIN-COST-2026-12-29.md); separate lifecycle cost allocation and accepted volume for each source.
+
+- AW-M04AH IN_PROGRESS: [Kutch dew water quality and acceptance gates](docs/AW-M04AH-KUTCH-DEW-QUALITY-2026-12-29.md); obtain repeat paired raw and treated tests by intended use.

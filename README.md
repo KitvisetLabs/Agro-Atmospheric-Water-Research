@@ -498,3 +498,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M01AT: Large dew ridge denominator audit and scale penalty](docs/AW-M01AT-KUTCH-RIDGE-SCALE-2026-12-29.md) — 2007 field data show distinct area denominators and ambiguous 42% source wording.
 
 - [AW-M03AY: Kutch dew-only versus combined rain cost denominator](docs/AW-M03AY-KUTCH-DEW-RAIN-COST-2026-12-29.md) — same historical model separates measured dew, assumed output and rain-only additions.
+
+- [AW-M04AH: Kutch dew water quality and acceptance gates](docs/AW-M04AH-KUTCH-DEW-QUALITY-2026-12-29.md) — historic pH fails source comparator despite several ions within reported limits.

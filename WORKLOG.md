@@ -677,3 +677,6 @@
 
 ## 2026-12-29 — AW-M03AY Kutch dew-only versus combined rain cost denominator
 - [Kutch dew-only versus combined rain cost denominator](docs/AW-M03AY-KUTCH-DEW-RAIN-COST-2026-12-29.md): combined price cannot be transferred to atmospheric dew-only.
+
+## 2026-12-29 — AW-M04AH Kutch dew water quality and acceptance gates
+- [Kutch dew water quality and acceptance gates](docs/AW-M04AH-KUTCH-DEW-QUALITY-2026-12-29.md): pH and TDS independent; no sterility from single historical sample.

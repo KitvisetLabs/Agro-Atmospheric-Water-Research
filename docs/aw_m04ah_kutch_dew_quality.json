@@ -1,0 +1,14 @@
+{
+  "source": "https://doi.org/10.1016/j.jhydrol.2011.05.019",
+  "sample_date": "2006-04",
+  "ph": 4.74,
+  "source_india_ph_low": 6.5,
+  "source_india_ph_high": 8.5,
+  "tds_mg_l": 660,
+  "other_site_tds_mg_l": 155,
+  "hardness_mg_l": 480,
+  "source_who_hardness": 500,
+  "coliform_report": "absent",
+  "actual_treated_pass": null,
+  "actual_accepted_fraction": null
+}
