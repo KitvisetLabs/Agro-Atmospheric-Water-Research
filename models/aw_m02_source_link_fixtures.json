@@ -1,0 +1,515 @@
+{
+  "task_id": "AW-M02E",
+  "input_main": "a96d176f674a3a25cd8f7e036e9430dd9eff6909",
+  "source": {
+    "id": "E027",
+    "authors": "Naima Oumous; Abdelghani Koukouch; Mohamed Asbik",
+    "doi": "https://doi.org/10.1016/j.jece.2025.120000",
+    "edition": "Journal of Environmental Chemical Engineering 13(6), 120000 (2025); abstract, section 2.5 and preliminary cycling",
+    "rights": "reuse terms unverified; limited facts/citations only, no article or data copied",
+    "accessed": "2026-12-29"
+  },
+  "comparisons": [
+    {
+      "id": "CR_over_silica_at_matched_high",
+      "a": {
+        "source_id": "E027",
+        "comparison_group": "HIGH_MATCHED_PUBLISHED",
+        "condition_id": "40C_RH90",
+        "material_mass_basis": "reported_g_water_per_g_material",
+        "metric_unit": "kg_water/kg_material",
+        "time_basis": "reported_capacity",
+        "stage": "adsorption",
+        "operator": "=",
+        "cycle_id": null,
+        "material_id": "CR",
+        "value": 1.28
+      },
+      "b": {
+        "source_id": "E027",
+        "comparison_group": "HIGH_MATCHED_PUBLISHED",
+        "condition_id": "40C_RH90",
+        "material_mass_basis": "reported_g_water_per_g_material",
+        "metric_unit": "kg_water/kg_material",
+        "time_basis": "reported_capacity",
+        "stage": "adsorption",
+        "operator": "=",
+        "cycle_id": null,
+        "material_id": "silica_gel",
+        "value": 0.26
+      },
+      "result": {
+        "status": "SOURCE_UPTAKE_RATIO_ONLY",
+        "ratio": 4.923076923076923,
+        "usable_water": null
+      }
+    },
+    {
+      "id": "AC_over_silica_at_matched_high",
+      "a": {
+        "source_id": "E027",
+        "comparison_group": "HIGH_MATCHED_PUBLISHED",
+        "condition_id": "40C_RH90",
+        "material_mass_basis": "reported_g_water_per_g_material",
+        "metric_unit": "kg_water/kg_material",
+        "time_basis": "reported_capacity",
+        "stage": "adsorption",
+        "operator": "=",
+        "cycle_id": null,
+        "material_id": "AC",
+        "value": 1.08
+      },
+      "b": {
+        "source_id": "E027",
+        "comparison_group": "HIGH_MATCHED_PUBLISHED",
+        "condition_id": "40C_RH90",
+        "material_mass_basis": "reported_g_water_per_g_material",
+        "metric_unit": "kg_water/kg_material",
+        "time_basis": "reported_capacity",
+        "stage": "adsorption",
+        "operator": "=",
+        "cycle_id": null,
+        "material_id": "silica_gel",
+        "value": 0.26
+      },
+      "result": {
+        "status": "SOURCE_UPTAKE_RATIO_ONLY",
+        "ratio": 4.153846153846154,
+        "usable_water": null
+      }
+    },
+    {
+      "id": "moderate_kinetics_vs_high",
+      "a": {
+        "source_id": "E027",
+        "comparison_group": "MODERATE_KINETICS",
+        "condition_id": "25C_RH60",
+        "material_mass_basis": "reported_g_water_per_g_material",
+        "metric_unit": "kg_water/kg_material",
+        "time_basis": "150min",
+        "stage": "adsorption",
+        "operator": ">",
+        "cycle_id": null,
+        "material_id": "CR",
+        "value": 0.12
+      },
+      "b": {
+        "source_id": "E027",
+        "comparison_group": "HIGH_MATCHED_PUBLISHED",
+        "condition_id": "40C_RH90",
+        "material_mass_basis": "reported_g_water_per_g_material",
+        "metric_unit": "kg_water/kg_material",
+        "time_basis": "reported_capacity",
+        "stage": "adsorption",
+        "operator": "=",
+        "cycle_id": null,
+        "material_id": "silica_gel",
+        "value": 0.26
+      },
+      "result": {
+        "status": "BLOCKED_UNMATCHED",
+        "reason": "comparison_group",
+        "ratio": null,
+        "usable_water": null
+      }
+    },
+    {
+      "id": "lower_bound_not_exact",
+      "a": {
+        "source_id": "E027",
+        "comparison_group": "MODERATE_KINETICS",
+        "condition_id": "25C_RH60",
+        "material_mass_basis": "reported_g_water_per_g_material",
+        "metric_unit": "kg_water/kg_material",
+        "time_basis": "150min",
+        "stage": "adsorption",
+        "operator": ">",
+        "cycle_id": null,
+        "material_id": "CR",
+        "value": 0.12
+      },
+      "b": {
+        "source_id": "E027",
+        "comparison_group": "MODERATE_KINETICS",
+        "condition_id": "25C_RH60",
+        "material_mass_basis": "reported_g_water_per_g_material",
+        "metric_unit": "kg_water/kg_material",
+        "time_basis": "150min",
+        "stage": "adsorption",
+        "operator": "=",
+        "cycle_id": null,
+        "material_id": "CR",
+        "value": 0.1
+      },
+      "result": {
+        "status": "BLOCKED_NONEXACT_OR_WRONG_STAGE",
+        "ratio": null,
+        "usable_water": null
+      }
+    },
+    {
+      "id": "unequal_mass_basis",
+      "a": {
+        "source_id": "E027",
+        "comparison_group": "HIGH_MATCHED_PUBLISHED",
+        "condition_id": "40C_RH90",
+        "material_mass_basis": "reported_g_water_per_g_material",
+        "metric_unit": "kg_water/kg_material",
+        "time_basis": "reported_capacity",
+        "stage": "adsorption",
+        "operator": "=",
+        "cycle_id": null,
+        "material_id": "CR",
+        "value": 1.28
+      },
+      "b": {
+        "source_id": "E027",
+        "comparison_group": "HIGH_MATCHED_PUBLISHED",
+        "condition_id": "40C_RH90",
+        "material_mass_basis": "kg_salt_only",
+        "metric_unit": "kg_water/kg_material",
+        "time_basis": "reported_capacity",
+        "stage": "adsorption",
+        "operator": "=",
+        "cycle_id": null,
+        "material_id": "silica_gel",
+        "value": 0.26
+      },
+      "result": {
+        "status": "BLOCKED_UNMATCHED",
+        "reason": "material_mass_basis",
+        "ratio": null,
+        "usable_water": null
+      }
+    }
+  ],
+  "recoveries": [
+    {
+      "id": "actual_source_missing_collection",
+      "ads": {
+        "source_id": "E027",
+        "comparison_group": "HIGH_MATCHED_PUBLISHED",
+        "condition_id": "40C_RH90",
+        "material_mass_basis": "reported_g_water_per_g_material",
+        "metric_unit": "kg_water/kg_material",
+        "time_basis": "reported_capacity",
+        "stage": "adsorption",
+        "operator": "=",
+        "cycle_id": null,
+        "material_id": "CR",
+        "value": 1.28
+      },
+      "release": {
+        "source_id": "E027",
+        "cycle_id": null,
+        "material_id": "CR",
+        "material_mass_basis": "reported_g_water_per_g_material",
+        "stage": "released_fraction_of_that_adsorbed_mass",
+        "metric_unit": "fraction",
+        "operator": ">",
+        "value": 0.85,
+        "condition_id": "65C_REGEN_CASE_UNLINKED"
+      },
+      "collection": null,
+      "result": {
+        "status": "BLOCKED_MISSING_LINK",
+        "collected_kg_per_kg_material": null,
+        "net_usable_L": null
+      }
+    },
+    {
+      "id": "actual_cross_condition_fake_link_rejected",
+      "ads": {
+        "source_id": "E027",
+        "comparison_group": "HIGH_MATCHED_PUBLISHED",
+        "condition_id": "40C_RH90",
+        "material_mass_basis": "reported_g_water_per_g_material",
+        "metric_unit": "kg_water/kg_material",
+        "time_basis": "reported_capacity",
+        "stage": "adsorption",
+        "operator": "=",
+        "cycle_id": null,
+        "material_id": "CR",
+        "value": 1.28
+      },
+      "release": {
+        "source_id": "E027",
+        "cycle_id": null,
+        "material_id": "CR",
+        "material_mass_basis": "reported_g_water_per_g_material",
+        "stage": "released_fraction_of_that_adsorbed_mass",
+        "metric_unit": "fraction",
+        "operator": ">",
+        "value": 0.85,
+        "condition_id": "65C_REGEN_CASE_UNLINKED"
+      },
+      "collection": {
+        "source_id": "E027",
+        "cycle_id": "ONE_MATCHED_CYCLE",
+        "material_id": "FICTITIOUS",
+        "material_mass_basis": "reported_g_water_per_g_material",
+        "stage": "collected_fraction_of_that_released_mass",
+        "metric_unit": "fraction",
+        "operator": "=",
+        "value": 0.9
+      },
+      "result": {
+        "status": "BLOCKED_UNLINKED_RUN",
+        "reason": "cycle_id",
+        "collected_kg_per_kg_material": null,
+        "net_usable_L": null
+      }
+    },
+    {
+      "id": "synthetic_linked",
+      "ads": {
+        "source_id": "SYNTHETIC",
+        "comparison_group": "HIGH_MATCHED_PUBLISHED",
+        "condition_id": "40C_RH90",
+        "material_mass_basis": "reported_g_water_per_g_material",
+        "metric_unit": "kg_water/kg_material",
+        "time_basis": "reported_capacity",
+        "stage": "adsorption",
+        "operator": "=",
+        "cycle_id": "ONE_MATCHED_CYCLE",
+        "material_id": "FICTITIOUS",
+        "value": 0.5
+      },
+      "release": {
+        "source_id": "SYNTHETIC",
+        "cycle_id": "ONE_MATCHED_CYCLE",
+        "material_id": "FICTITIOUS",
+        "material_mass_basis": "reported_g_water_per_g_material",
+        "stage": "released_fraction_of_that_adsorbed_mass",
+        "metric_unit": "fraction",
+        "operator": "=",
+        "value": 0.8
+      },
+      "collection": {
+        "source_id": "SYNTHETIC",
+        "cycle_id": "ONE_MATCHED_CYCLE",
+        "material_id": "FICTITIOUS",
+        "material_mass_basis": "reported_g_water_per_g_material",
+        "stage": "collected_fraction_of_that_released_mass",
+        "metric_unit": "fraction",
+        "operator": "=",
+        "value": 0.9
+      },
+      "result": {
+        "status": "LINKED_COLLECTION_ARITHMETIC_ONLY",
+        "collected_kg_per_kg_material": 0.36000000000000004,
+        "net_usable_L": null
+      }
+    },
+    {
+      "id": "wrong_synthetic_cycle",
+      "ads": {
+        "source_id": "SYNTHETIC",
+        "comparison_group": "HIGH_MATCHED_PUBLISHED",
+        "condition_id": "40C_RH90",
+        "material_mass_basis": "reported_g_water_per_g_material",
+        "metric_unit": "kg_water/kg_material",
+        "time_basis": "reported_capacity",
+        "stage": "adsorption",
+        "operator": "=",
+        "cycle_id": "ONE_MATCHED_CYCLE",
+        "material_id": "FICTITIOUS",
+        "value": 0.5
+      },
+      "release": {
+        "source_id": "SYNTHETIC",
+        "cycle_id": "OTHER",
+        "material_id": "FICTITIOUS",
+        "material_mass_basis": "reported_g_water_per_g_material",
+        "stage": "released_fraction_of_that_adsorbed_mass",
+        "metric_unit": "fraction",
+        "operator": "=",
+        "value": 0.8
+      },
+      "collection": {
+        "source_id": "SYNTHETIC",
+        "cycle_id": "ONE_MATCHED_CYCLE",
+        "material_id": "FICTITIOUS",
+        "material_mass_basis": "reported_g_water_per_g_material",
+        "stage": "collected_fraction_of_that_released_mass",
+        "metric_unit": "fraction",
+        "operator": "=",
+        "value": 0.9
+      },
+      "result": {
+        "status": "BLOCKED_UNLINKED_RUN",
+        "reason": "cycle_id",
+        "collected_kg_per_kg_material": null,
+        "net_usable_L": null
+      }
+    },
+    {
+      "id": "wrong_synthetic_species",
+      "ads": {
+        "source_id": "SYNTHETIC",
+        "comparison_group": "HIGH_MATCHED_PUBLISHED",
+        "condition_id": "40C_RH90",
+        "material_mass_basis": "reported_g_water_per_g_material",
+        "metric_unit": "kg_water/kg_material",
+        "time_basis": "reported_capacity",
+        "stage": "adsorption",
+        "operator": "=",
+        "cycle_id": "ONE_MATCHED_CYCLE",
+        "material_id": "FICTITIOUS",
+        "value": 0.5
+      },
+      "release": {
+        "source_id": "SYNTHETIC",
+        "cycle_id": "ONE_MATCHED_CYCLE",
+        "material_id": "OTHER",
+        "material_mass_basis": "reported_g_water_per_g_material",
+        "stage": "released_fraction_of_that_adsorbed_mass",
+        "metric_unit": "fraction",
+        "operator": "=",
+        "value": 0.8
+      },
+      "collection": {
+        "source_id": "SYNTHETIC",
+        "cycle_id": "ONE_MATCHED_CYCLE",
+        "material_id": "FICTITIOUS",
+        "material_mass_basis": "reported_g_water_per_g_material",
+        "stage": "collected_fraction_of_that_released_mass",
+        "metric_unit": "fraction",
+        "operator": "=",
+        "value": 0.9
+      },
+      "result": {
+        "status": "BLOCKED_UNLINKED_RUN",
+        "reason": "material_id",
+        "collected_kg_per_kg_material": null,
+        "net_usable_L": null
+      }
+    },
+    {
+      "id": "release_as_uptake_wrong_stage",
+      "ads": {
+        "source_id": "SYNTHETIC",
+        "comparison_group": "HIGH_MATCHED_PUBLISHED",
+        "condition_id": "40C_RH90",
+        "material_mass_basis": "reported_g_water_per_g_material",
+        "metric_unit": "kg_water/kg_material",
+        "time_basis": "reported_capacity",
+        "stage": "adsorption",
+        "operator": "=",
+        "cycle_id": "ONE_MATCHED_CYCLE",
+        "material_id": "FICTITIOUS",
+        "value": 0.5
+      },
+      "release": {
+        "source_id": "SYNTHETIC",
+        "cycle_id": "ONE_MATCHED_CYCLE",
+        "material_id": "FICTITIOUS",
+        "material_mass_basis": "reported_g_water_per_g_material",
+        "stage": "adsorption",
+        "metric_unit": "fraction",
+        "operator": "=",
+        "value": 0.8
+      },
+      "collection": {
+        "source_id": "SYNTHETIC",
+        "cycle_id": "ONE_MATCHED_CYCLE",
+        "material_id": "FICTITIOUS",
+        "material_mass_basis": "reported_g_water_per_g_material",
+        "stage": "collected_fraction_of_that_released_mass",
+        "metric_unit": "fraction",
+        "operator": "=",
+        "value": 0.9
+      },
+      "result": {
+        "status": "BLOCKED_STAGE_OR_UNIT",
+        "collected_kg_per_kg_material": null,
+        "net_usable_L": null
+      }
+    },
+    {
+      "id": "nonexact_release",
+      "ads": {
+        "source_id": "SYNTHETIC",
+        "comparison_group": "HIGH_MATCHED_PUBLISHED",
+        "condition_id": "40C_RH90",
+        "material_mass_basis": "reported_g_water_per_g_material",
+        "metric_unit": "kg_water/kg_material",
+        "time_basis": "reported_capacity",
+        "stage": "adsorption",
+        "operator": "=",
+        "cycle_id": "ONE_MATCHED_CYCLE",
+        "material_id": "FICTITIOUS",
+        "value": 0.5
+      },
+      "release": {
+        "source_id": "SYNTHETIC",
+        "cycle_id": "ONE_MATCHED_CYCLE",
+        "material_id": "FICTITIOUS",
+        "material_mass_basis": "reported_g_water_per_g_material",
+        "stage": "released_fraction_of_that_adsorbed_mass",
+        "metric_unit": "fraction",
+        "operator": ">",
+        "value": 0.8
+      },
+      "collection": {
+        "source_id": "SYNTHETIC",
+        "cycle_id": "ONE_MATCHED_CYCLE",
+        "material_id": "FICTITIOUS",
+        "material_mass_basis": "reported_g_water_per_g_material",
+        "stage": "collected_fraction_of_that_released_mass",
+        "metric_unit": "fraction",
+        "operator": "=",
+        "value": 0.9
+      },
+      "result": {
+        "status": "BLOCKED_NONEXACT_OR_INVALID",
+        "collected_kg_per_kg_material": null,
+        "net_usable_L": null
+      }
+    },
+    {
+      "id": "invalid_fraction",
+      "ads": {
+        "source_id": "SYNTHETIC",
+        "comparison_group": "HIGH_MATCHED_PUBLISHED",
+        "condition_id": "40C_RH90",
+        "material_mass_basis": "reported_g_water_per_g_material",
+        "metric_unit": "kg_water/kg_material",
+        "time_basis": "reported_capacity",
+        "stage": "adsorption",
+        "operator": "=",
+        "cycle_id": "ONE_MATCHED_CYCLE",
+        "material_id": "FICTITIOUS",
+        "value": 0.5
+      },
+      "release": {
+        "source_id": "SYNTHETIC",
+        "cycle_id": "ONE_MATCHED_CYCLE",
+        "material_id": "FICTITIOUS",
+        "material_mass_basis": "reported_g_water_per_g_material",
+        "stage": "released_fraction_of_that_adsorbed_mass",
+        "metric_unit": "fraction",
+        "operator": "=",
+        "value": 1.1
+      },
+      "collection": {
+        "source_id": "SYNTHETIC",
+        "cycle_id": "ONE_MATCHED_CYCLE",
+        "material_id": "FICTITIOUS",
+        "material_mass_basis": "reported_g_water_per_g_material",
+        "stage": "collected_fraction_of_that_released_mass",
+        "metric_unit": "fraction",
+        "operator": "=",
+        "value": 0.9
+      },
+      "result": {
+        "status": "BLOCKED_NONEXACT_OR_INVALID",
+        "collected_kg_per_kg_material": null,
+        "net_usable_L": null
+      }
+    }
+  ],
+  "checks_passed": 14,
+  "actual_net_usable_L": null,
+  "actual_cost": null
+}

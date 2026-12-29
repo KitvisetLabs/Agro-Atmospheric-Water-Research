@@ -61,3 +61,6 @@ Do not interpret an empty table as confirmation that the repository contains no 
 
 ## AW-M02D source method re-audit
 - V. Campos; C.A. Tanaka; D.G. Marques; N.P.A. Granado, [npj Clean Water 9,2](https://doi.org/10.1038/s41545-025-00534-7), CC BY 4.0. Source Methods/Results cited, scope interpretation and synthetic tests original, no article material copied. Accessed 2026-12-29.
+
+## AW-M02E source
+- Naima Oumous; Abdelghani Koukouch; Mohamed Asbik (2025), [JECE 13(6),120000](https://doi.org/10.1016/j.jece.2025.120000), reuse grant unverified; citation and independent bounded calculation only, no text/tables/data imported. Accessed 2026-12-29.

@@ -117,3 +117,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M02D IN_PROGRESS: [E024 boundary revision and separate energy ledger](docs/AW_M02D_ENERGY_BOUNDARY_REVISION_2026-12-29.md), original source Methods checked; study SEC grid/desorption-only when PV assists; 8 fixtures/14 checks, actual full-cycle energy/usable water unknown.
 
 - AW-M03F IN_PROGRESS [material-cost reversal](docs/AW_M03F_COUNTEREXAMPLE_COST_REVERSAL_2026-12-29.md) six synthetic comparisons, quality/lifetime counterexamples, actual life and usable water unknown.
+
+- AW-M02E IN_PROGRESS: [biomass conditional source linkage](docs/AW_M02E_BIOMASS_CONDITIONAL_LINK_2026-12-29.md); 5 comparison/8 recovery tests and real published matched uptake ratio only, no linked actual usable water. Local residue hypothesis untested.

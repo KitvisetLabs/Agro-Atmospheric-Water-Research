@@ -127,3 +127,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M02D: E024 energy scope revision](docs/AW_M02D_ENERGY_BOUNDARY_REVISION_2026-12-29.md) — distinguish purchased grid electricity, delivered PV, full-cycle energy and usable water; no actual LCOW.
 
 - [AW-M03F: cost reversal counterexample](docs/AW_M03F_COUNTEREXAMPLE_COST_REVERSAL_2026-12-29.md) — lower material price alone doesn't guarantee lower usable-water cost; synthetic scenarios only.
+
+- [AW-M02E: novel biomass sorbent conditions and capture-to-release gate](docs/AW_M02E_BIOMASS_CONDITIONAL_LINK_2026-12-29.md) — source result and negative tests; no net yield/LCOW claim.

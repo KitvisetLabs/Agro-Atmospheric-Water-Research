@@ -73,3 +73,6 @@
 
 ## 2026-12-29 — AW-M03F counterexample to low-price guarantee
 - [Claim → alternatives → negative tests → narrow conclusion](docs/AW_M03F_COUNTEREXAMPLE_COST_REVERSAL_2026-12-29.md) using prior LCOW model, hypothetical quality loss/replacement reversals and data-blocked cases; six in-memory scenario results and 12 stored tests. Actual ranking null; continue all 8 lanes and real evidence.
+
+## 2026-12-29 — AW-M02E inexpensive biomass evidence condition linkage
+- [Primary plant sorbent study and blocked scope transfer](docs/AW_M02E_BIOMASS_CONDITIONAL_LINK_2026-12-29.md): matched high-condition uptake arithmetic, distinct moderate/regen cases, avoid unsupported product; 14 synthetic/source checks. Conditional method yields narrowed evidence, real recovery/quality/lifetime unknown.
