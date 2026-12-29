@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "af44de17f69ea360c513b0a95ea5a0b0e378dd38",
-  "coverage": "126 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "3e6c5760d36d61e7db8abbda2611af1d055a4dc2",
+  "coverage": "138 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -1526,6 +1526,150 @@
       ],
       "scripts": [
         "scripts/aw_m03ae_corrected_sorbent_source.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03P",
+      "document": "docs/AW_G03P_PANGOLA_SILAGE_WATER_BOUNDARY_2026-12-29.md",
+      "program": "AW-G03",
+      "records": [
+        "docs/aw_g03p_pangola_silage_water.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03p_pangola_silage_water.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01AG",
+      "document": "docs/AW_M01AG_TUBULAR_BRAID_AREA_2026-12-29.md",
+      "program": "AW-M01",
+      "records": [
+        "docs/aw_m01ag_tubular_braid_area.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01ag_tubular_braid_area.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03AF",
+      "document": "docs/AW_M03AF_CO_PRODUCT_ALLOCATION_2026-12-29.md",
+      "program": "AW-M03",
+      "records": [
+        "docs/aw_m03af_co_product_allocation.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03af_co_product_allocation.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02AD",
+      "document": "docs/AW_M02AD_MOSS_HUMIDITY_CONFLICT_2026-12-29.md",
+      "program": "AW-M02",
+      "records": [
+        "docs/aw_m02ad_moss_humidity_conflict.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02ad_moss_humidity_conflict.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03Q",
+      "document": "docs/AW_G03Q_GREENHOUSE_NEW_WATER_BOUNDARY_2026-12-29.md",
+      "program": "AW-G03",
+      "records": [
+        "docs/aw_g03q_greenhouse_new_water.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03q_greenhouse_new_water.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03AG",
+      "document": "docs/AW_M03AG_HYBRID_LCA_WATER_ORIGIN_2026-12-29.md",
+      "program": "AW-M03",
+      "records": [
+        "docs/aw_m03ag_hybrid_lca_origin.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03ag_hybrid_lca_origin.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03R",
+      "document": "docs/AW_G03R_KC_DISTRICT_SOURCE_GATE_2026-12-29.md",
+      "program": "AW-G03",
+      "records": [
+        "docs/aw_g03r_kc_district_source_gate.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03r_kc_district_source_gate.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03AH",
+      "document": "docs/AW_M03AH_ECUADOR_TOWER_PROJECTION_2026-12-29.md",
+      "program": "AW-M03",
+      "records": [
+        "docs/aw_m03ah_ecuador_tower_projection.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03ah_ecuador_tower_projection.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04V",
+      "document": "docs/AW_M04V_ECUADOR_RAW_QUALITY_GATE_2026-12-29.md",
+      "program": "AW-M04",
+      "records": [
+        "docs/aw_m04v_ecuador_raw_quality_gate.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04v_ecuador_raw_quality_gate.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01AH",
+      "document": "docs/AW_M01AH_ECUADOR_FIBER_COST_2026-12-29.md",
+      "program": "AW-M01",
+      "records": [
+        "docs/aw_m01ah_ecuador_fiber_cost.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01ah_ecuador_fiber_cost.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03AI",
+      "document": "docs/AW_M03AI_HYDROGEL_LIFE_COST_2026-12-29.md",
+      "program": "AW-M03",
+      "records": [
+        "docs/aw_m03ai_hydrogel_life_cost.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03ai_hydrogel_life_cost.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02AE",
+      "document": "docs/AW_M02AE_SORBENT_DUTY_KPI_2026-12-29.md",
+      "program": "AW-M02",
+      "records": [
+        "docs/aw_m02ae_sorbent_duty_kpi.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02ae_sorbent_duty_kpi.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -3730,6 +3874,246 @@
         "actual_quality"
       ],
       "declared_status": "current_publisher_abstract_and_crossmark_update"
+    },
+    {
+      "path": "docs/aw_g03p_pangola_silage_water.json",
+      "blob": "29b1f672a4fc96b9730161e3d64e9d558f019a1d",
+      "top_level_fields": [
+        "status",
+        "source",
+        "pg_commit",
+        "reported_fresh_kg_year",
+        "reported_fresh_THB_year",
+        "reported_listed_silage_THB_kg",
+        "synthetic",
+        "actual_water_cost_in_reported_silage",
+        "actual_saleable_mass",
+        "actual_local_L",
+        "actual_margin"
+      ],
+      "declared_status": "cross_repo_historical_cost_inputs_and_synthetic_sensitivity"
+    },
+    {
+      "path": "docs/aw_m01ag_tubular_braid_area.json",
+      "blob": "7d30c86b80c461411cfbc6466fa1722badb861b4",
+      "top_level_fields": [
+        "status",
+        "source",
+        "test_count",
+        "duration_h",
+        "best_frame",
+        "gain_over_raschel_pct",
+        "first_drop_time_reduction_pct",
+        "best_cover_normalized",
+        "actual_local_L",
+        "actual_field_life",
+        "actual_paid_cost",
+        "actual_quality"
+      ],
+      "declared_status": "controlled_fog_lab_report_not_field"
+    },
+    {
+      "path": "docs/aw_m03af_co_product_allocation.json",
+      "blob": "940ac45e550ee648a17e1d167498dc02837a59fe",
+      "top_level_fields": [
+        "status",
+        "source",
+        "reported_MJ_kg",
+        "reported_model_USD_m3",
+        "synthetic_USD_kWh",
+        "model_allocation_method",
+        "actual_local_L",
+        "actual_energy_kWh",
+        "actual_cost"
+      ],
+      "declared_status": "co_product_process_model_not_measured"
+    },
+    {
+      "path": "docs/aw_m02ad_moss_humidity_conflict.json",
+      "blob": "7161d1cdcd27be0ff29ee1aeb93d73bced8c35fe",
+      "top_level_fields": [
+        "status",
+        "source",
+        "abstract_uptake_g_g",
+        "abstract_RH_pct",
+        "body_uptake",
+        "release",
+        "release_duration_h",
+        "actual_net_water",
+        "actual_local_L",
+        "actual_energy_kWh",
+        "actual_quality"
+      ],
+      "declared_status": "source_abstract_body_humidity_conflict"
+    },
+    {
+      "path": "docs/aw_g03q_greenhouse_new_water.json",
+      "blob": "a084b03ec787d07aae0cdd1fd13e9cd287d65fb6",
+      "top_level_fields": [
+        "status",
+        "source",
+        "trial_days",
+        "seedlings_per_device",
+        "reported_growth_cm",
+        "sunny_release_g_g_day",
+        "first_reported_drip_day",
+        "material_cost_USD_per_unit_approx",
+        "synthetic_external_share",
+        "actual_initial_stock",
+        "actual_end_stock",
+        "actual_external_share",
+        "actual_net_new_water",
+        "actual_local_L",
+        "actual_quality"
+      ],
+      "declared_status": "greenhouse_observed_release_multi_source_no_net_attribution"
+    },
+    {
+      "path": "docs/aw_m03ag_hybrid_lca_origin.json",
+      "blob": "0eede505bb80ade834e26cf35ee830aeaf08dd19",
+      "top_level_fields": [
+        "status",
+        "source",
+        "reported_area_m2",
+        "reported_L_day",
+        "reported_plus_minus",
+        "reported_regeneration_MJ_kg",
+        "model_functional_unit_L_m2_day",
+        "model_years",
+        "model_GWP_kg_m2",
+        "model_sorbent_USD_m2",
+        "printed_intensity_unit",
+        "actual_new_air_fraction",
+        "actual_local_L",
+        "actual_lifetime",
+        "actual_quality",
+        "actual_full_cost"
+      ],
+      "declared_status": "published_hybrid_output_report_and_model_not_atmospheric_share"
+    },
+    {
+      "path": "docs/aw_g03r_kc_district_source_gate.json",
+      "blob": "8f45b48b38d1bbb57b5ec17c35f9eff3a53e2d39",
+      "top_level_fields": [
+        "status",
+        "source",
+        "KC_R49",
+        "KC_R50",
+        "well_counts",
+        "table22_area_rai",
+        "na_phu_literal",
+        "actual_local_L",
+        "actual_asset_count",
+        "actual_site_supply",
+        "actual_crop_demand",
+        "visual_verified",
+        "site_scope"
+      ],
+      "declared_status": "cross_repo_provisional_extraction_conflicts_not_local_supply"
+    },
+    {
+      "path": "docs/aw_m03ah_ecuador_tower_projection.json",
+      "blob": "2488d75d3a1b6f11bb6d981917f8e8a216c88e5c",
+      "top_level_fields": [
+        "status",
+        "source",
+        "reported_tower_L_day",
+        "reported_mesh_m2",
+        "table2_crop_m3",
+        "table7_demand_m3_year",
+        "text_demand_m3_year",
+        "table7_unit_yield_m3_year",
+        "planned_units",
+        "planned_cost_USD",
+        "conclusion_supply_m3_year",
+        "conclusion_surplus_m3",
+        "actual_local_L",
+        "actual_field_year",
+        "actual_accepted_L",
+        "actual_lifetime_cost"
+      ],
+      "declared_status": "primary_community_trial_and_projection_conflict"
+    },
+    {
+      "path": "docs/aw_m04v_ecuador_raw_quality_gate.json",
+      "blob": "800999757cc9a57b71d5ad5e34687f763cff6726",
+      "top_level_fields": [
+        "status",
+        "source",
+        "sample",
+        "printed_finished_color_max",
+        "printed_source_color_max",
+        "printed_source_pH",
+        "printed_source_fecal_max",
+        "printed_finished_fecal",
+        "printed_source_COD_max_exclusive",
+        "conductivity_comparator_unit",
+        "actual_post_treatment_water",
+        "actual_quality_acceptance",
+        "actual_local_L"
+      ],
+      "declared_status": "actual_reported_raw_sample_not_finished_water"
+    },
+    {
+      "path": "docs/aw_m01ah_ecuador_fiber_cost.json",
+      "blob": "372f8582f9742fdb6b13cfbdfc6bcd04e3faa4de",
+      "top_level_fields": [
+        "status",
+        "source",
+        "area_each_m2",
+        "months",
+        "saran_L",
+        "jute_L",
+        "reported_p",
+        "reported_pH",
+        "synthetic_full_calendar_days",
+        "actual_operating_days",
+        "actual_local_L",
+        "actual_cost",
+        "actual_quality"
+      ],
+      "declared_status": "published_field_abstract_monthly_values"
+    },
+    {
+      "path": "docs/aw_m03ai_hydrogel_life_cost.json",
+      "blob": "a65e7642c1c977452be26ecf8f7657d7dcf39522",
+      "top_level_fields": [
+        "status",
+        "source",
+        "cycle_days",
+        "cycles",
+        "approx_desorbed_kg_m2_material",
+        "model_device_USD_m2",
+        "model_device_years",
+        "model_L_device_m2_day",
+        "model_hydrogel_USD_kg",
+        "actual_condensed_water",
+        "actual_device_area_ratio",
+        "actual_lifetime",
+        "actual_local_L",
+        "actual_full_cost"
+      ],
+      "declared_status": "observed_material_durability_and_preliminary_cost_model"
+    },
+    {
+      "path": "docs/aw_m02ae_sorbent_duty_kpi.json",
+      "blob": "4f10925fbbae1a9c0d056ceee3da9ccb94fd1363",
+      "top_level_fields": [
+        "status",
+        "source",
+        "correction",
+        "correction_date",
+        "source_daily_cycle_range",
+        "source_life_years",
+        "hydrogel_source",
+        "observed_cycles",
+        "observed_days",
+        "actual_local_cycle_severity",
+        "actual_field_life",
+        "actual_local_L",
+        "actual_quality"
+      ],
+      "declared_status": "source_guideline_and_reported_material_cycle_boundary"
     }
   ],
   "snapshot_blob_index": {
@@ -4119,6 +4503,42 @@
     "scripts/aw_m01af_paper_field_duty.test.mjs": "f7ce0e1ed397baf1c7709f06b49ad467ec9be6c9",
     "docs/AW_M03AE_CORRECTED_SORBENT_SOURCE_2026-12-29.md": "bb5656da3b6b8a4d668072d614e33ac46aaa064f",
     "docs/aw_m03ae_corrected_sorbent_source.json": "30d014e890977d3d20eb3035799e6ebaa2a82b6b",
-    "scripts/aw_m03ae_corrected_sorbent_source.test.mjs": "47d2b5346fabe443530c5a65a0c6e511313c041d"
+    "scripts/aw_m03ae_corrected_sorbent_source.test.mjs": "47d2b5346fabe443530c5a65a0c6e511313c041d",
+    "docs/AW_G03P_PANGOLA_SILAGE_WATER_BOUNDARY_2026-12-29.md": "e8d3345790bda35062578d1f5c4f4ab844dd7fe2",
+    "docs/aw_g03p_pangola_silage_water.json": "29b1f672a4fc96b9730161e3d64e9d558f019a1d",
+    "scripts/aw_g03p_pangola_silage_water.test.mjs": "3a33b201b186ad107bc424121b896be9d45ec01b",
+    "docs/AW_M01AG_TUBULAR_BRAID_AREA_2026-12-29.md": "7cfac1e12c033495f6615a36aa5709150035104e",
+    "docs/aw_m01ag_tubular_braid_area.json": "7d30c86b80c461411cfbc6466fa1722badb861b4",
+    "scripts/aw_m01ag_tubular_braid_area.test.mjs": "ab727a918faec7ea4da5e2d2b9f9291a052ebe31",
+    "docs/AW_M03AF_CO_PRODUCT_ALLOCATION_2026-12-29.md": "5462dfd5c308571e81bdcd3c3c4fd52cb3e9a5a4",
+    "docs/aw_m03af_co_product_allocation.json": "940ac45e550ee648a17e1d167498dc02837a59fe",
+    "scripts/aw_m03af_co_product_allocation.test.mjs": "b15eee33e446a9ea985a2d8c6811e7a982120a91",
+    "docs/AW_M02AD_MOSS_HUMIDITY_CONFLICT_2026-12-29.md": "6fa7fb1c40b720f50d12b4fd79740d9ae4194c4f",
+    "docs/aw_m02ad_moss_humidity_conflict.json": "7161d1cdcd27be0ff29ee1aeb93d73bced8c35fe",
+    "scripts/aw_m02ad_moss_humidity_conflict.test.mjs": "f49b37fdbdae857df9566de32f5aaa2575b23922",
+    "docs/AW_G03Q_GREENHOUSE_NEW_WATER_BOUNDARY_2026-12-29.md": "aaa7dda52f90f5f1ccd8d1a1744dee2e8417bf3e",
+    "docs/aw_g03q_greenhouse_new_water.json": "a084b03ec787d07aae0cdd1fd13e9cd287d65fb6",
+    "scripts/aw_g03q_greenhouse_new_water.test.mjs": "9adc86e3f65d1ad20c9259480017d5ee404c7382",
+    "docs/AW_M03AG_HYBRID_LCA_WATER_ORIGIN_2026-12-29.md": "2b71d0e2da5bd6df55c8bfba0e865edeef079692",
+    "docs/aw_m03ag_hybrid_lca_origin.json": "0eede505bb80ade834e26cf35ee830aeaf08dd19",
+    "scripts/aw_m03ag_hybrid_lca_origin.test.mjs": "17700deef5b520f42423a31c89550e8c2333b677",
+    "docs/AW_G03R_KC_DISTRICT_SOURCE_GATE_2026-12-29.md": "8c68d6a76642d0980ae1980624e732126c0ab83d",
+    "docs/aw_g03r_kc_district_source_gate.json": "8f45b48b38d1bbb57b5ec17c35f9eff3a53e2d39",
+    "scripts/aw_g03r_kc_district_source_gate.test.mjs": "b7651d9869d869d35711308c71410caf36749369",
+    "docs/AW_M03AH_ECUADOR_TOWER_PROJECTION_2026-12-29.md": "9a1d27de4773828da19a8879f546b06053769755",
+    "docs/aw_m03ah_ecuador_tower_projection.json": "2488d75d3a1b6f11bb6d981917f8e8a216c88e5c",
+    "scripts/aw_m03ah_ecuador_tower_projection.test.mjs": "d137c82cba850003d6a35089cd23b61b30ee15ff",
+    "docs/AW_M04V_ECUADOR_RAW_QUALITY_GATE_2026-12-29.md": "4a989024e9c8ee1cac4befbd44b2477770269baf",
+    "docs/aw_m04v_ecuador_raw_quality_gate.json": "800999757cc9a57b71d5ad5e34687f763cff6726",
+    "scripts/aw_m04v_ecuador_raw_quality_gate.test.mjs": "4a076d98f9cfb028b51e0aaed347d2637d772a6e",
+    "docs/AW_M01AH_ECUADOR_FIBER_COST_2026-12-29.md": "c99c7534b1c2f74f18f598bb500bcad034d7ea3e",
+    "docs/aw_m01ah_ecuador_fiber_cost.json": "372f8582f9742fdb6b13cfbdfc6bcd04e3faa4de",
+    "scripts/aw_m01ah_ecuador_fiber_cost.test.mjs": "8dd41887f96aed400d8d8d9fcbb0768c4a86913a",
+    "docs/AW_M03AI_HYDROGEL_LIFE_COST_2026-12-29.md": "da106cba63eedb0f9533c330f64ca269aac69c34",
+    "docs/aw_m03ai_hydrogel_life_cost.json": "a65e7642c1c977452be26ecf8f7657d7dcf39522",
+    "scripts/aw_m03ai_hydrogel_life_cost.test.mjs": "c382fb6ceba4989b231b0bd8df36a96b403d433b",
+    "docs/AW_M02AE_SORBENT_DUTY_KPI_2026-12-29.md": "dde0ced3dccf93d350078600d24f116e9ee49b98",
+    "docs/aw_m02ae_sorbent_duty_kpi.json": "4f10925fbbae1a9c0d056ceee3da9ccb94fd1363",
+    "scripts/aw_m02ae_sorbent_duty_kpi.test.mjs": "0b9339b0f0b5c54819ed5e1aa8615b5aee531c19"
   }
 }
