@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "a292fb522c6d8ef3ca2dbc08dda1bb5485477c0e",
-  "coverage": "143 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "6e4066e936f99c7dd9118033e786d26deeec2d7b",
+  "coverage": "149 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -1730,6 +1730,78 @@
       ],
       "scripts": [
         "scripts/aw_g03t_pg_utilization_usable_output.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01AJ",
+      "document": "docs/AW_M01AJ_HAIRY_WIRE_EVENT_DURATION_2026-12-29.md",
+      "program": "AW-M01",
+      "records": [
+        "docs/aw_m01aj_hairy_wire_event_duration.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01aj_hairy_wire_event_duration.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03AK",
+      "document": "docs/AW_M03AK_FOLDED_MESH_MATERIAL_DENOMINATOR_2026-12-29.md",
+      "program": "AW-M03",
+      "records": [
+        "docs/aw_m03ak_folded_mesh_material_denominator.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03ak_folded_mesh_material_denominator.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02AF",
+      "document": "docs/AW_M02AF_SAWE_CAPTURE_COLLECTION_IRRIGATION_2026-12-29.md",
+      "program": "AW-M02",
+      "records": [
+        "docs/aw_m02af_sawe_capture_collection_irrigation.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02af_sawe_capture_collection_irrigation.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04X",
+      "document": "docs/AW_M04X_AIR_FILTER_ANALYTE_TRADEOFF_2026-12-29.md",
+      "program": "AW-M04",
+      "records": [
+        "docs/aw_m04x_air_filter_analyte_tradeoff.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04x_air_filter_analyte_tradeoff.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02AG",
+      "document": "docs/AW_M02AG_HYDROGEL_FACTORIAL_HUMIDITY_2026-12-29.md",
+      "program": "AW-M02",
+      "records": [
+        "docs/aw_m02ag_hydrogel_factorial_humidity.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02ag_hydrogel_factorial_humidity.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03U",
+      "document": "docs/AW_G03U_KC_PG_STORAGE_AND_ACCEPTANCE_2026-12-29.md",
+      "program": "AW-G03",
+      "records": [
+        "docs/aw_g03u_kc_pg_storage_acceptance.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03u_kc_pg_storage_acceptance.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -4244,6 +4316,88 @@
         "gates"
       ],
       "declared_status": "EXACT_CROSS_PROJECT_DERIVATION_SYNTHETIC_QUALITY"
+    },
+    {
+      "path": "docs/aw_m01aj_hairy_wire_event_duration.json",
+      "blob": "c318653209a2e2d097b26114cf844c302cb8284f",
+      "top_level_fields": [
+        "status",
+        "source",
+        "lab",
+        "fixture",
+        "results",
+        "gates"
+      ],
+      "declared_status": "PUBLISHED_LAB_FACTS_SYNTHETIC_EVENT_DURATION"
+    },
+    {
+      "path": "docs/aw_m03ak_folded_mesh_material_denominator.json",
+      "blob": "dbbb04e682ee5bee753fbb06b7d422fde3f1f210",
+      "top_level_fields": [
+        "status",
+        "source",
+        "lab",
+        "scenario",
+        "result",
+        "gates"
+      ],
+      "declared_status": "PUBLISHED_LAB_FACTS_WITH_IDEAL_AREA_COUNTEREXAMPLE"
+    },
+    {
+      "path": "docs/aw_m02af_sawe_capture_collection_irrigation.json",
+      "blob": "1d234676acec31eced056d00839b356cb03bfde7",
+      "top_level_fields": [
+        "status",
+        "source",
+        "lab",
+        "field",
+        "crop",
+        "result",
+        "gates"
+      ],
+      "declared_status": "SOURCE_FIELD_AND_CONTROLLED_CROP_WITH_BOUNDARIES"
+    },
+    {
+      "path": "docs/aw_m04x_air_filter_analyte_tradeoff.json",
+      "blob": "4e860c03c23c77795f2493e55731e696a68dd6a6",
+      "top_level_fields": [
+        "status",
+        "source",
+        "source_fact",
+        "scenario",
+        "result",
+        "gates"
+      ],
+      "declared_status": "ABSTRACT_SOURCE_MULTIANALYTE_CONTROL"
+    },
+    {
+      "path": "docs/aw_m02ag_hydrogel_factorial_humidity.json",
+      "blob": "e27f083e3826ec89f82121cd65948d79386c0d94",
+      "top_level_fields": [
+        "status",
+        "source",
+        "order",
+        "uptake",
+        "period",
+        "release",
+        "result",
+        "gates"
+      ],
+      "declared_status": "MATCHED_PRIMARY_MEANS_DESCRIPTIVE_FACTORIAL"
+    },
+    {
+      "path": "docs/aw_g03u_kc_pg_storage_acceptance.json",
+      "blob": "5b25f43ad3577bd15af69279c4d304458dbdaa35",
+      "top_level_fields": [
+        "status",
+        "pins",
+        "source",
+        "fixture",
+        "results",
+        "PG",
+        "gates"
+      ],
+      "declared_status": "CROSS_REPO_PINNED_ARITHMETIC_SYNTHETIC_STORAGE"
     }
   ],
   "snapshot_blob_index": {
@@ -4684,6 +4838,24 @@
     "scripts/aw_m04w_mexico_condensate_quality_reuse.test.mjs": "e9646722b69fe778ed6d2683bca29e1608615f8a",
     "docs/AW_G03T_PG_UTILIZATION_USABLE_OUTPUT_2026-12-29.md": "8881108bae2bb4feda635f9ee122d1bef5b8fea5",
     "docs/aw_g03t_pg_utilization_usable_output.json": "c90846ace174c62fd6e9361f20341bf6ee3fdc3f",
-    "scripts/aw_g03t_pg_utilization_usable_output.test.mjs": "6d2647f77bdd39a58dbc104b555524772a80786c"
+    "scripts/aw_g03t_pg_utilization_usable_output.test.mjs": "6d2647f77bdd39a58dbc104b555524772a80786c",
+    "docs/AW_M01AJ_HAIRY_WIRE_EVENT_DURATION_2026-12-29.md": "30a619b522fe82f22fe3d45dd65e1e7b24ca6e2a",
+    "docs/aw_m01aj_hairy_wire_event_duration.json": "c318653209a2e2d097b26114cf844c302cb8284f",
+    "scripts/aw_m01aj_hairy_wire_event_duration.test.mjs": "ec71099549a612d77b4e57cb21fd96269bff4841",
+    "docs/AW_M03AK_FOLDED_MESH_MATERIAL_DENOMINATOR_2026-12-29.md": "23777ab84dbbafbe663690647db9d6699add7ecd",
+    "docs/aw_m03ak_folded_mesh_material_denominator.json": "dbbb04e682ee5bee753fbb06b7d422fde3f1f210",
+    "scripts/aw_m03ak_folded_mesh_material_denominator.test.mjs": "84d85f9ce8911210a85b651d00473894e2c86890",
+    "docs/AW_M02AF_SAWE_CAPTURE_COLLECTION_IRRIGATION_2026-12-29.md": "d5143e1c3ad7222ee544fcccf60d32eed20f2c6f",
+    "docs/aw_m02af_sawe_capture_collection_irrigation.json": "1d234676acec31eced056d00839b356cb03bfde7",
+    "scripts/aw_m02af_sawe_capture_collection_irrigation.test.mjs": "ba7a2419638394be40b4f700fb9b5fdc7bfa6417",
+    "docs/AW_M04X_AIR_FILTER_ANALYTE_TRADEOFF_2026-12-29.md": "cc4f37011e496f84086ad5a79298ccb95fb35fae",
+    "docs/aw_m04x_air_filter_analyte_tradeoff.json": "4e860c03c23c77795f2493e55731e696a68dd6a6",
+    "scripts/aw_m04x_air_filter_analyte_tradeoff.test.mjs": "3a7a9d76d972cac7c31c94f7bceb0b40f31d4305",
+    "docs/AW_M02AG_HYDROGEL_FACTORIAL_HUMIDITY_2026-12-29.md": "a8b008b41aade5823b36da2e354b9dc688c24f1a",
+    "docs/aw_m02ag_hydrogel_factorial_humidity.json": "e27f083e3826ec89f82121cd65948d79386c0d94",
+    "scripts/aw_m02ag_hydrogel_factorial_humidity.test.mjs": "37b9404a55a13b2af82600b311daf939f4ddacb6",
+    "docs/AW_G03U_KC_PG_STORAGE_AND_ACCEPTANCE_2026-12-29.md": "75abc43ff2acda9d1a5d655aa6d87103ce3d1373",
+    "docs/aw_g03u_kc_pg_storage_acceptance.json": "5b25f43ad3577bd15af69279c4d304458dbdaa35",
+    "scripts/aw_g03u_kc_pg_storage_acceptance.test.mjs": "d0fae2ca3afea6eda473c48267a3083d4d872aaa"
   }
 }
