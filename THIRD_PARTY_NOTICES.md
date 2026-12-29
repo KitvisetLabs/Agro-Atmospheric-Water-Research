@@ -58,3 +58,6 @@ Do not interpret an empty table as confirmation that the repository contains no 
 
 ## AW-M02C theoretical source
 - Richard M. Swanson (2023), [Heliyon 9 e17062](https://doi.org/10.1016/j.heliyon.2023.e17062), CC BY-NC-ND 4.0; citation and independently implemented mathematical facts only, no article material copied. Accessed 2026-12-29.
+
+## AW-M02D source method re-audit
+- V. Campos; C.A. Tanaka; D.G. Marques; N.P.A. Granado, [npj Clean Water 9,2](https://doi.org/10.1038/s41545-025-00534-7), CC BY 4.0. Source Methods/Results cited, scope interpretation and synthetic tests original, no article material copied. Accessed 2026-12-29.

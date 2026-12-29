@@ -1,0 +1,265 @@
+{
+  "task_id": "AW-M02D",
+  "input_main": "fffc6ef5483322d73a0c17a348ffc0501b7c799a",
+  "evidence": "SYNTHETIC_TESTS_AND_SOURCE_BOUNDARY_AUDIT",
+  "rows": [
+    {
+      "id": "SYNTH_GRID_PLUS_PV",
+      "input": {
+        "measurement_boundary": "same_device_input_full_cycle",
+        "grid_to_device_kWh": 4,
+        "pv_to_device_kWh": 6,
+        "other_electric_to_device_kWh": 0,
+        "thermal_to_device_kWh": 2,
+        "gross_collected_L": 10,
+        "net_usable_L": 8,
+        "qualified_point_of_use_review": true
+      },
+      "result": {
+        "status": "DECLARED_ENERGY_LEDGER_ONLY",
+        "missing_electric": [],
+        "grid_gross_kWh_L": 0.4,
+        "total_electric_kWh": 10,
+        "total_electric_gross_kWh_L": 1,
+        "total_electric_usable_kWh_L": 1.25,
+        "total_thermal_usable_kWh_L": 0.25,
+        "actual_lcow": null
+      }
+    },
+    {
+      "id": "SYNTH_GRID_ZERO_PV_PRESENT",
+      "input": {
+        "measurement_boundary": "same_device_input_full_cycle",
+        "grid_to_device_kWh": 0,
+        "pv_to_device_kWh": 10,
+        "other_electric_to_device_kWh": 0,
+        "thermal_to_device_kWh": 2,
+        "gross_collected_L": 10,
+        "net_usable_L": 8,
+        "qualified_point_of_use_review": true
+      },
+      "result": {
+        "status": "DECLARED_ENERGY_LEDGER_ONLY",
+        "missing_electric": [],
+        "grid_gross_kWh_L": 0,
+        "total_electric_kWh": 10,
+        "total_electric_gross_kWh_L": 1,
+        "total_electric_usable_kWh_L": 1.25,
+        "total_thermal_usable_kWh_L": 0.25,
+        "actual_lcow": null
+      }
+    },
+    {
+      "id": "SYNTH_PV_UNKNOWN",
+      "input": {
+        "measurement_boundary": "same_device_input_full_cycle",
+        "grid_to_device_kWh": 4,
+        "pv_to_device_kWh": null,
+        "other_electric_to_device_kWh": 0,
+        "thermal_to_device_kWh": 2,
+        "gross_collected_L": 10,
+        "net_usable_L": 8,
+        "qualified_point_of_use_review": true
+      },
+      "result": {
+        "status": "INCOMPLETE_FULL_SYSTEM",
+        "missing_electric": [
+          "pv_to_device_kWh"
+        ],
+        "grid_gross_kWh_L": 0.4,
+        "total_electric_kWh": null,
+        "total_electric_gross_kWh_L": null,
+        "total_electric_usable_kWh_L": null,
+        "total_thermal_usable_kWh_L": 0.25,
+        "actual_lcow": null
+      }
+    },
+    {
+      "id": "SYNTH_QUALITY_UNKNOWN",
+      "input": {
+        "measurement_boundary": "same_device_input_full_cycle",
+        "grid_to_device_kWh": 4,
+        "pv_to_device_kWh": 6,
+        "other_electric_to_device_kWh": 0,
+        "thermal_to_device_kWh": 2,
+        "gross_collected_L": 10,
+        "net_usable_L": null,
+        "qualified_point_of_use_review": false
+      },
+      "result": {
+        "status": "INCOMPLETE_FULL_SYSTEM",
+        "missing_electric": [],
+        "grid_gross_kWh_L": 0.4,
+        "total_electric_kWh": 10,
+        "total_electric_gross_kWh_L": 1,
+        "total_electric_usable_kWh_L": null,
+        "total_thermal_usable_kWh_L": null,
+        "actual_lcow": null
+      }
+    },
+    {
+      "id": "SYNTH_THERMAL_UNKNOWN",
+      "input": {
+        "measurement_boundary": "same_device_input_full_cycle",
+        "grid_to_device_kWh": 4,
+        "pv_to_device_kWh": 6,
+        "other_electric_to_device_kWh": 0,
+        "thermal_to_device_kWh": null,
+        "gross_collected_L": 10,
+        "net_usable_L": 8,
+        "qualified_point_of_use_review": true
+      },
+      "result": {
+        "status": "INCOMPLETE_FULL_SYSTEM",
+        "missing_electric": [],
+        "grid_gross_kWh_L": 0.4,
+        "total_electric_kWh": 10,
+        "total_electric_gross_kWh_L": 1,
+        "total_electric_usable_kWh_L": 1.25,
+        "total_thermal_usable_kWh_L": null,
+        "actual_lcow": null
+      }
+    },
+    {
+      "id": "SYNTH_NET_ZERO",
+      "input": {
+        "measurement_boundary": "same_device_input_full_cycle",
+        "grid_to_device_kWh": 4,
+        "pv_to_device_kWh": 6,
+        "other_electric_to_device_kWh": 0,
+        "thermal_to_device_kWh": 2,
+        "gross_collected_L": 10,
+        "net_usable_L": 0,
+        "qualified_point_of_use_review": true
+      },
+      "result": {
+        "status": "INCOMPLETE_FULL_SYSTEM",
+        "missing_electric": [],
+        "grid_gross_kWh_L": 0.4,
+        "total_electric_kWh": 10,
+        "total_electric_gross_kWh_L": 1,
+        "total_electric_usable_kWh_L": null,
+        "total_thermal_usable_kWh_L": null,
+        "actual_lcow": null
+      }
+    },
+    {
+      "id": "SYNTH_PARTIAL_DESORPTION_NOT_FULL",
+      "input": {
+        "measurement_boundary": "grid_desorption_only",
+        "grid_to_device_kWh": 4,
+        "pv_to_device_kWh": 6,
+        "other_electric_to_device_kWh": 0,
+        "thermal_to_device_kWh": 2,
+        "gross_collected_L": 10,
+        "net_usable_L": 8,
+        "qualified_point_of_use_review": true
+      },
+      "result": {
+        "status": "PARTIAL_BOUNDARY_ONLY",
+        "grid_gross_kWh_L": null,
+        "total_electric_gross_kWh_L": null,
+        "total_electric_usable_kWh_L": null,
+        "total_thermal_usable_kWh_L": null,
+        "actual_lcow": null
+      }
+    },
+    {
+      "id": "E024_SOURCE_INCOMPLETE",
+      "input": {
+        "measurement_boundary": "grid_desorption_only",
+        "grid_to_device_kWh": null,
+        "pv_to_device_kWh": null,
+        "other_electric_to_device_kWh": null,
+        "thermal_to_device_kWh": null,
+        "gross_collected_L": null,
+        "net_usable_L": null,
+        "qualified_point_of_use_review": false
+      },
+      "result": {
+        "status": "PARTIAL_BOUNDARY_ONLY",
+        "grid_gross_kWh_L": null,
+        "total_electric_gross_kWh_L": null,
+        "total_electric_usable_kWh_L": null,
+        "total_thermal_usable_kWh_L": null,
+        "actual_lcow": null
+      }
+    }
+  ],
+  "tests": [
+    {
+      "name": "total is grid + PV",
+      "passed": true
+    },
+    {
+      "name": "grid gross denominator",
+      "passed": true
+    },
+    {
+      "name": "net != gross",
+      "passed": true
+    },
+    {
+      "name": "zero grid not zero energy",
+      "passed": true
+    },
+    {
+      "name": "unknown PV blocks total",
+      "passed": true
+    },
+    {
+      "name": "quality missing holds usable intensity",
+      "passed": true
+    },
+    {
+      "name": "thermal separate",
+      "passed": true
+    },
+    {
+      "name": "unknown thermal not zero",
+      "passed": true
+    },
+    {
+      "name": "zero usable no intensity",
+      "passed": true
+    },
+    {
+      "name": "partial stage cannot rank",
+      "passed": true
+    },
+    {
+      "name": "source energy not full",
+      "passed": true
+    },
+    {
+      "name": "negative energy rejected",
+      "passed": true
+    },
+    {
+      "name": "net greater than gross rejected",
+      "passed": true
+    },
+    {
+      "name": "no actual LCOW",
+      "passed": true
+    }
+  ],
+  "source_revision": {
+    "source_id": "E024",
+    "creators": "V. Campos; C. A. Tanaka; D. G. Marques; N. P. A. Granado",
+    "doi": "https://doi.org/10.1038/s41545-025-00534-7",
+    "edition": "npj Clean Water 9,2 (2026); final article Methods Electrical energy consumption",
+    "rights": "CC BY 4.0 article, citation/independent audit only",
+    "retrieved": "2026-12-29",
+    "prior_record": "AW-M04B E024 stated study-specific 0.90–1.25 kWh/L; now methods explicitly define grid draw during 6h desorption when PV assists",
+    "reported_desorption_grid_kWh_L_mean": 0.99,
+    "reported_desorption_grid_kWh_L_plus_minus": 0.27,
+    "reported_yield_L_day_mean": 5.6,
+    "reported_yield_L_day_plus_minus": 1,
+    "actual_pv_delivered_kWh": null,
+    "actual_full_cycle_electric_kWh": null,
+    "actual_full_thermal_kWh": null,
+    "actual_point_of_use_usable_L": null,
+    "actual_LCOW": null
+  }
+}

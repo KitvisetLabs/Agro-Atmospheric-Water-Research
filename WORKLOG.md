@@ -67,3 +67,6 @@
 
 ## 2026-12-29 — AW-M02C vapor-separation exergy reference
 - [Theoretical work and finite-removal verification](docs/AW_M02C_EXERGY_REFERENCE_2026-12-29.md) from Swanson Eq2.2/3.1 and independent midpoint integration; 20 numeric checks, 7 controls. Heat/exergy/device electricity separate, no real output or cost result.
+
+## 2026-12-29 — AW-M02D revise E024 evidence scope through the Abhidhamma research method
+- [Claim → alternative → source Methods → narrower conclusion → next check](docs/AW_M02D_ENERGY_BOUNDARY_REVISION_2026-12-29.md): grid draw during desorption when PV assistance is present; full device energy not established. Eight cases and 14 negative/positive checks; no measured actual energy, usable water, or cost.

@@ -123,3 +123,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M03E: conservative LCOW range comparison across all 28 lane pairs](docs/AW_M03E_LCOW_BOUNDS_2026-12-29.md) — synthetic uncertainty, no actual ranking.
 
 - [AW-M02C: reversible exergy and finite recovery](docs/AW_M02C_EXERGY_REFERENCE_2026-12-29.md) — 25 ideal states, independent quadrature; no new physics or measured energy.
+
+- [AW-M02D: E024 energy scope revision](docs/AW_M02D_ENERGY_BOUNDARY_REVISION_2026-12-29.md) — distinguish purchased grid electricity, delivered PV, full-cycle energy and usable water; no actual LCOW.

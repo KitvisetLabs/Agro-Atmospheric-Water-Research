@@ -19,3 +19,6 @@ Abhidhamma: Dhammasaṅgaṇī [Kusalattika, ds1.1:1.1–3.1](https://github.com
 
 ### Next handoff
 Qualified local laboratory and agricultural expert determine full analyte set, applicable criteria/version for stated intended irrigation use, sampling plan, uncertainty, contamination handling, material aging, treatment/control and stopping threshold before testing. Link sourced criteria and actual observed quality to mutually exclusive net usable water losses; do not rank published machine classes or calculate actual LCOW from partial outcomes. No unreviewed physical experiment or potable-water use.
+
+## E024 follow-up — scope correction 2026-12-29
+See [AW-M02D](AW_M02D_ENERGY_BOUNDARY_REVISION_2026-12-29.md): the publisher Methods explicitly specifies grid electricity during desorption when PV assistance is used, not total full-cycle energy. Original reported values preserved; total PV/grid/thermal and usable-water costs remain unknown.
