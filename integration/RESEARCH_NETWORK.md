@@ -25,3 +25,6 @@ Enable useful two-way collaboration with all relevant KitvisetLabs repositories 
 
 ## Non-negotiable safeguards
 No cross-repository claim transfer without checking context and evidence level. No simulation result presented as field performance. No unapproved external spending, hazardous experiment, or deployment.
+
+## Pangola interface AW-G03A (2026-12-29)
+The [historical study and demand screen](../docs/AW_G03A_FARMER_DEMAND_2026-12-29.md) documents source/limitations. Pangola repo may provide crop/stage and site identifier (privacy-safe), `irrigated_area_m2`, `net_root_zone_deficit_mm_day` (after effective rain and available moisture), `field_application_efficiency`, `other_water_available_at_field_inlet_L_day`, demand daily/time window, intended-use water quality, measurement Method/source version, actual marginal water productivity/value only when independently measured. AWG returns `required_usable_L_day`, verified actual output at same field inlet/time boundary and cost-per-usable-L with uncertainty; unknown is null. No assumed overlap of sites, no water-only effect from combined management, no transfer of wastewater quality assessments. Current interface is synthetic; cite both source records before actual integration.

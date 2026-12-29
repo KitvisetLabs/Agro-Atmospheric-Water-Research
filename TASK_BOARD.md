@@ -99,3 +99,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M04A IN_PROGRESS: [Abhidhamma integration and evidence gates](docs/AW_M04A_ABHIDHAMMA_EVIDENCE_GATE_2026-12-29.md), all 8 lanes, 79 unknown actual slots, 24 synthetic checks; actual lab/safety/cost evidence remains open.
 
 - AW-M01D IN_PROGRESS: [Thai direct cooling and indoor sorbent](docs/AW_M01D_THAI_MODEL_VS_INDOOR_2026-12-29.md): independently test COP discrepancy and published energy-only cost boundaries. Actual full costs and usable yield unknown.
+
+- G-03/AW-M03B IN_PROGRESS: [net irrigation demand and supply-scale screens](docs/AW_G03A_FARMER_DEMAND_2026-12-29.md), six synthetic cases and Pangola historical use-case source, actual field metrics null; continue all 8 machine families.

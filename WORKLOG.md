@@ -46,3 +46,6 @@
 
 ## 2026-12-29 — AW-M01D source-specific comparison
 - [Thai direct cooling model and indoor sorbent observation](docs/AW_M01D_THAI_MODEL_VS_INDOOR_2026-12-29.md) separated; verified historical tariff, 71/77 modeled energy ceiling, and 20% fixed-condition COP sensitivity vs source 6% prose. Indoor measured yield/energy cited with DOC limit. No matched real field comparison, no current price or LCOW.
+
+## 2026-12-29 — AW-G03A farmer demand and machine scope
+- [Demand screen and cross-repo evidence handoff](docs/AW_G03A_FARMER_DEMAND_2026-12-29.md): cite actual historical Kalasin study without attributing combined-management yield to water, six synthetic scale cases and 16 checks. Actual water deficit, usable device yield and costs null; next paired use-case evidence.

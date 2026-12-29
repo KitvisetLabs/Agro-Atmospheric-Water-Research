@@ -109,3 +109,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M04A: Abhidhamma research integration and eight-lane evidence gate](docs/AW_M04A_ABHIDHAMMA_EVIDENCE_GATE_2026-12-29.md) — owner 15:09 scope addition; canonical text distinct from machine measurement and technical tests.
 
 - [AW-M01D: Thai direct-cooling model vs indoor sorbent evidence](docs/AW_M01D_THAI_MODEL_VS_INDOOR_2026-12-29.md) — COP arithmetic discrepancy, energy-only not LCOW, no comparable real local data.
+
+- [AW-G03A: farmer water-demand and alternative module/collector scale screen](docs/AW_G03A_FARMER_DEMAND_2026-12-29.md) — synthetic demand scenarios and historical Pangola study boundary, no actual sizing or price claim.

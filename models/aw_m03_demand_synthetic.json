@@ -1,0 +1,316 @@
+{
+  "task_id": "AW-G03A",
+  "evidence": "SYNTHETIC_ONLY",
+  "input_main": "f1dab8cf351598281e172f16afbb04547bbf6409",
+  "rows": [
+    {
+      "input": {
+        "scenario_id": "NURSERY_10M2",
+        "irrigated_area_m2": 10,
+        "net_root_zone_deficit_mm_day": 3,
+        "field_application_efficiency": 0.8,
+        "other_water_available_at_field_inlet_L_day": 0,
+        "ambient_condition_id": "SYNTHETIC"
+      },
+      "demand": {
+        "status": "MODEL_ONLY_DEMAND",
+        "ambient_condition_id": "SYNTHETIC",
+        "root_zone_required_L_day": 30,
+        "field_inlet_required_L_day": 37.5,
+        "other_water_credited_L_day": 0,
+        "awg_usable_required_L_day": 37.5
+      },
+      "supply": {
+        "input": {
+          "ambient_condition_id": "SYNTHETIC",
+          "yield_boundary": "net_usable_at_field_inlet",
+          "net_usable_per_module_L_day": 20,
+          "net_usable_collector_L_m2_day": 1
+        },
+        "result": {
+          "status": "MODEL_ONLY_ALTERNATIVE_SCALES",
+          "modules_required": 2,
+          "collector_area_m2": 37.5,
+          "required_usable_L_day": 37.5,
+          "actual_device_count": null,
+          "actual_area": null,
+          "actual_lcow": null
+        }
+      }
+    },
+    {
+      "input": {
+        "scenario_id": "RAI_1MM",
+        "irrigated_area_m2": 1600,
+        "net_root_zone_deficit_mm_day": 1,
+        "field_application_efficiency": 0.8,
+        "other_water_available_at_field_inlet_L_day": 0,
+        "ambient_condition_id": "SYNTHETIC"
+      },
+      "demand": {
+        "status": "MODEL_ONLY_DEMAND",
+        "ambient_condition_id": "SYNTHETIC",
+        "root_zone_required_L_day": 1600,
+        "field_inlet_required_L_day": 2000,
+        "other_water_credited_L_day": 0,
+        "awg_usable_required_L_day": 2000
+      },
+      "supply": {
+        "input": {
+          "ambient_condition_id": "SYNTHETIC",
+          "yield_boundary": "net_usable_at_field_inlet",
+          "net_usable_per_module_L_day": 20,
+          "net_usable_collector_L_m2_day": 1
+        },
+        "result": {
+          "status": "MODEL_ONLY_ALTERNATIVE_SCALES",
+          "modules_required": 100,
+          "collector_area_m2": 2000,
+          "required_usable_L_day": 2000,
+          "actual_device_count": null,
+          "actual_area": null,
+          "actual_lcow": null
+        }
+      }
+    },
+    {
+      "input": {
+        "scenario_id": "RAI_3MM",
+        "irrigated_area_m2": 1600,
+        "net_root_zone_deficit_mm_day": 3,
+        "field_application_efficiency": 0.8,
+        "other_water_available_at_field_inlet_L_day": 0,
+        "ambient_condition_id": "SYNTHETIC"
+      },
+      "demand": {
+        "status": "MODEL_ONLY_DEMAND",
+        "ambient_condition_id": "SYNTHETIC",
+        "root_zone_required_L_day": 4800,
+        "field_inlet_required_L_day": 6000,
+        "other_water_credited_L_day": 0,
+        "awg_usable_required_L_day": 6000
+      },
+      "supply": {
+        "input": {
+          "ambient_condition_id": "SYNTHETIC",
+          "yield_boundary": "net_usable_at_field_inlet",
+          "net_usable_per_module_L_day": 20,
+          "net_usable_collector_L_m2_day": 1
+        },
+        "result": {
+          "status": "MODEL_ONLY_ALTERNATIVE_SCALES",
+          "modules_required": 300,
+          "collector_area_m2": 6000,
+          "required_usable_L_day": 6000,
+          "actual_device_count": null,
+          "actual_area": null,
+          "actual_lcow": null
+        }
+      }
+    },
+    {
+      "input": {
+        "scenario_id": "RAI_5MM",
+        "irrigated_area_m2": 1600,
+        "net_root_zone_deficit_mm_day": 5,
+        "field_application_efficiency": 0.8,
+        "other_water_available_at_field_inlet_L_day": 0,
+        "ambient_condition_id": "SYNTHETIC"
+      },
+      "demand": {
+        "status": "MODEL_ONLY_DEMAND",
+        "ambient_condition_id": "SYNTHETIC",
+        "root_zone_required_L_day": 8000,
+        "field_inlet_required_L_day": 10000,
+        "other_water_credited_L_day": 0,
+        "awg_usable_required_L_day": 10000
+      },
+      "supply": {
+        "input": {
+          "ambient_condition_id": "SYNTHETIC",
+          "yield_boundary": "net_usable_at_field_inlet",
+          "net_usable_per_module_L_day": 20,
+          "net_usable_collector_L_m2_day": 1
+        },
+        "result": {
+          "status": "MODEL_ONLY_ALTERNATIVE_SCALES",
+          "modules_required": 500,
+          "collector_area_m2": 10000,
+          "required_usable_L_day": 10000,
+          "actual_device_count": null,
+          "actual_area": null,
+          "actual_lcow": null
+        }
+      }
+    },
+    {
+      "input": {
+        "scenario_id": "RAI_SUPPLEMENT",
+        "irrigated_area_m2": 1600,
+        "net_root_zone_deficit_mm_day": 3,
+        "field_application_efficiency": 0.8,
+        "other_water_available_at_field_inlet_L_day": 1500,
+        "ambient_condition_id": "SYNTHETIC"
+      },
+      "demand": {
+        "status": "MODEL_ONLY_DEMAND",
+        "ambient_condition_id": "SYNTHETIC",
+        "root_zone_required_L_day": 4800,
+        "field_inlet_required_L_day": 6000,
+        "other_water_credited_L_day": 1500,
+        "awg_usable_required_L_day": 4500
+      },
+      "supply": {
+        "input": {
+          "ambient_condition_id": "SYNTHETIC",
+          "yield_boundary": "net_usable_at_field_inlet",
+          "net_usable_per_module_L_day": 20,
+          "net_usable_collector_L_m2_day": 1
+        },
+        "result": {
+          "status": "MODEL_ONLY_ALTERNATIVE_SCALES",
+          "modules_required": 225,
+          "collector_area_m2": 4500,
+          "required_usable_L_day": 4500,
+          "actual_device_count": null,
+          "actual_area": null,
+          "actual_lcow": null
+        }
+      }
+    },
+    {
+      "input": {
+        "scenario_id": "RAI_NO_RESIDUAL",
+        "irrigated_area_m2": 1600,
+        "net_root_zone_deficit_mm_day": 1,
+        "field_application_efficiency": 0.8,
+        "other_water_available_at_field_inlet_L_day": 3000,
+        "ambient_condition_id": "SYNTHETIC"
+      },
+      "demand": {
+        "status": "MODEL_ONLY_DEMAND",
+        "ambient_condition_id": "SYNTHETIC",
+        "root_zone_required_L_day": 1600,
+        "field_inlet_required_L_day": 2000,
+        "other_water_credited_L_day": 2000,
+        "awg_usable_required_L_day": 0
+      },
+      "supply": {
+        "input": {
+          "ambient_condition_id": "SYNTHETIC",
+          "yield_boundary": "net_usable_at_field_inlet",
+          "net_usable_per_module_L_day": 20,
+          "net_usable_collector_L_m2_day": 1
+        },
+        "result": {
+          "status": "NO_RESIDUAL_DEMAND",
+          "modules_required": 0,
+          "collector_area_m2": 0,
+          "required_usable_L_day": 0,
+          "actual_device_count": null,
+          "actual_area": null,
+          "actual_lcow": null
+        }
+      }
+    }
+  ],
+  "checks": [
+    {
+      "name": "1mm_rai_80percent",
+      "passed": true
+    },
+    {
+      "name": "3mm_rai_80percent",
+      "passed": true
+    },
+    {
+      "name": "3mm_rai_20L_module",
+      "passed": true
+    },
+    {
+      "name": "3mm_rai_1L_area",
+      "passed": true
+    },
+    {
+      "name": "5mm_rai",
+      "passed": true
+    },
+    {
+      "name": "other supply credit",
+      "passed": true
+    },
+    {
+      "name": "no residual",
+      "passed": true
+    },
+    {
+      "name": "nursery module rounded up",
+      "passed": true
+    },
+    {
+      "name": "null actual field demand",
+      "passed": true
+    },
+    {
+      "name": "reject unmatched conditions",
+      "passed": true
+    },
+    {
+      "name": "reject gross yield",
+      "passed": true
+    },
+    {
+      "name": "zero output no scale",
+      "passed": true
+    },
+    {
+      "name": "unknown output no scale",
+      "passed": true
+    },
+    {
+      "name": "invalid efficiency",
+      "passed": true
+    },
+    {
+      "name": "unknown actual LCOW",
+      "passed": true
+    },
+    {
+      "name": "caller cannot override declared demand ambient",
+      "passed": true
+    }
+  ],
+  "actual_field_inputs": {
+    "site_id": null,
+    "area_m2": null,
+    "crop_stage": null,
+    "deficit_mm_day": null,
+    "efficiency": null,
+    "other_verified_inlet_L_day": null,
+    "awg_net_usable_L_day": null,
+    "actual_cost": null
+  },
+  "historical_source": {
+    "title": "Return from Commercial Grass Production of Small Holder Farmers in Kalasin Province",
+    "authors": [
+      "Ratchaneevan Vorachinda",
+      "Jirat Bunsanpan",
+      "Nukul Khanchan",
+      "Suttipong Budsapun",
+      "Pichet Mahasan",
+      "Bunsong Lerdratanapong"
+    ],
+    "url": "https://journal.rmutp.ac.th/wp-content/uploads/2014/06/Special-Food_Agriculture-Inter-35.pdf",
+    "study_year": 2007,
+    "edition": "RMUTP Research Journal Special Issue, 4th RMUT International Conference, pp 294–301",
+    "locator": "methods p295–296, Table 2 p298, discussion p299",
+    "rights": "Publication rights unverified; source citation, limited facts and independent comparison only",
+    "Pangola_dry_t_ha_rainfed": 9.98,
+    "Pangola_dry_t_ha_intensive": 57.34,
+    "derived_intensive_to_rainfed_ratio": 5.745490981963928,
+    "confounds": "weekly treated wastewater during drought, more postharvest management/urea, weed control and cuts; no metered water volume identified",
+    "marginal_water_value_THB_L": null,
+    "marginal_water_productivity_kg_L": null,
+    "accessed": "2026-12-29"
+  }
+}
