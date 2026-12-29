@@ -381,3 +381,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M04X IN_PROGRESS: [Air filtration: pollutant-specific tradeoff and residual hold](docs/AW_M04X_AIR_FILTER_ANALYTE_TRADEOFF_2026-12-29.md); obtain full thesis, paired concentrations, volume and pressure/energy measurements before filter or cost ranking.
 
 - AW-M02AG IN_PROGRESS: [Matched hydrogel compositions: humidity and uptake-release interaction](docs/AW_M02AG_HYDROGEL_FACTORIAL_HUMIDITY_2026-12-29.md); obtain raw uncertainty, full-cycle collected output/cost across all 4 compositions and matched RH.
+
+- AW-G03U IN_PROGRESS: [Reciprocal KC condensate storage and Pangola acceptance gates](docs/AW_G03U_KC_PG_STORAGE_AND_ACCEPTANCE_2026-12-29.md); retrieve actual transfer/withdrawal series, use approval and accepted quantities rather than nominal volume.

@@ -494,3 +494,6 @@
 
 ## 2026-12-29 — AW-M02AG Matched hydrogel compositions: humidity and uptake-release interaction
 - [Matched hydrogel compositions: humidity and uptake-release interaction](docs/AW_M02AG_HYDROGEL_FACTORIAL_HUMIDITY_2026-12-29.md): Four-cell uptake interaction +0.171 g/g at90% RH and +0.30 at30%; 12h/24h ratios ~74% vs97%, same half-release grouping does not identify field output.
+
+## 2026-12-29 — AW-G03U Reciprocal KC condensate storage and Pangola acceptance gates
+- [Reciprocal KC condensate storage and Pangola acceptance gates](docs/AW_G03U_KC_PG_STORAGE_AND_ACCEPTANCE_2026-12-29.md): KC gross fill 6.35/103.85 days not residence; synthetic isolated two-week 5-day versus7-day schedules overflow1500/3580L; PG both .8 quality fractions retain 19-use threshold.

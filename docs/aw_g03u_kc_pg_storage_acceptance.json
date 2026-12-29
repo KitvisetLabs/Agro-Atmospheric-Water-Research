@@ -1,0 +1,70 @@
+{
+  "status": "CROSS_REPO_PINNED_ARITHMETIC_SYNTHETIC_STORAGE",
+  "pins": [
+    {
+      "repository": "KitvisetLabs/Ketskaew-Chulamani-Research",
+      "commit": "87c49fc307187c408aefdc79731d3aba4f3d1927",
+      "path": "02-Design-and-Architecture/pre_feasibility/mexico_condensate_storage_boundary_fixture.json",
+      "blob": "f3649223403c8664d39747c3961d556b4a93b26c",
+      "url": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/87c49fc307187c408aefdc79731d3aba4f3d1927/02-Design-and-Architecture/pre_feasibility/mexico_condensate_storage_boundary_fixture.json"
+    },
+    {
+      "repository": "KitvisetLabs/Pangola-Grass",
+      "commit": "decd0f99084633fdf560db46a428c8e28c41fa87",
+      "path": "research/operations/PG_AWG_G03T_UTILIZATION_OUTPUT_SCOPE_2026-12-29.md",
+      "blob": "b139fd0d4584f08796b7705482352532e56d865d",
+      "url": "https://github.com/KitvisetLabs/Pangola-Grass/blob/decd0f99084633fdf560db46a428c8e28c41fa87/research/operations/PG_AWG_G03T_UTILIZATION_OUTPUT_SCOPE_2026-12-29.md"
+    }
+  ],
+  "source": {
+    "creator": "Woo-García et al.",
+    "doi": "10.3390/su18168427",
+    "gross_L_day": 520,
+    "primary_L": 3300,
+    "cistern_L": 54000,
+    "allocated_L_week": 400,
+    "license": "CC BY 4.0"
+  },
+  "fixture": {
+    "weeks": 2,
+    "initial_L": 0,
+    "operation_days_week": [
+      5,
+      7
+    ],
+    "weekly_end_withdrawal_L": 400,
+    "isolated_primary_no_cistern_transfer": true,
+    "potable_assumption": false
+  },
+  "results": {
+    "nominal_primary_fill_days": 6.346153846153846,
+    "nominal_cistern_fill_days": 103.84615384615384,
+    "simulated_overflow_L": [
+      1500,
+      3580
+    ],
+    "simulated_end_L": [
+      2900,
+      2900
+    ],
+    "served_L": [
+      800,
+      800
+    ],
+    "paired_fraction_uses": 19
+  },
+  "PG": {
+    "reusable_capital_THB": 400.2,
+    "nominal_reusable_kg": 15.43,
+    "single_cost_THB": 13.29,
+    "nominal_single_kg": 9.65,
+    "both_accepted_fraction_synthetic": 0.8
+  },
+  "gates": {
+    "local_supply": false,
+    "actual_overflow": false,
+    "actual_residence": false,
+    "actual_quality": false,
+    "actual_use": false
+  }
+}

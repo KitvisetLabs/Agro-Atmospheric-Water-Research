@@ -474,3 +474,6 @@ Original source navigation tool; uses only existing indexed records and owner co
 
 ## AW-M02AG sources
 - Tae Hui Park, In Beom Heo, Jin Man Kim, Sua Choi, Kang Moo Huh, Chaeyeong Son, Kyung Jin Lee, Jeongin Lim, Seulki Song, Jun-Hwan Bang, Yonghee Lee, Taek Seung Lee, Hyeong Min Jin, Polymer Testing 163:109367 (2026), https://doi.org/10.1016/j.polymertesting.2026.109367 ; §3.2–3.3 Fig.3–4, precise CC BY 4.0 verified https://creativecommons.org/licenses/by/4.0/ (publisher license link), accessed 2026-12-29. Selected facts and original factorial arithmetic.
+
+## AW-G03U sources
+- Woo-García et al., Sustainability (2026) 18(16)8427 https://doi.org/10.3390/su18168427 CC BY 4.0; reciprocal KitvisetLabs KC 87c49fc307187c408aefdc79731d3aba4f3d1927; PG decd0f99084633fdf560db46a428c8e28c41fa87; DLD2009 authors จีระศักดิ์ ชอบแต่ง, สมพล ไวปัญญา, วารุณี พานิชผล https://nutrition.dld.go.th/images/research/research2552.pdf#page=152 rights unverified. Source facts and original synthetic arithmetic, accessed 2026-12-29.
