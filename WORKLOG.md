@@ -523,3 +523,6 @@
 ## 2026-12-29 — AW-M03AN Heterogeneous organogel: first-day peak versus multi-day mass reconciliation
 - [Heterogeneous organogel: first-day peak versus multi-day mass reconciliation](docs/AW_M03AN_ORGANOGEL_THREE_DAY_YIELD_AUDIT_2026-12-29.md): Daily5.215+2.173+.815=8.203g vs printed8.703; 2.86 first-day leads conditional mean1.50 vs1.59 L/kg/d, third day15.63% first; no lifetime claim.
 - 2026-12-29 ICT: AW-M03AN license corrected to CC BY-NC-ND 4.0 from publisher version PDF p14, original fact-only arithmetic unchanged; research owner Kanutsanan Pongpanna.
+
+## 2026-12-29 — AW-M02AJ Humidity-adaptable membrane: preloaded solution versus whole-cycle atmospheric intake
+- [Humidity-adaptable membrane: preloaded solution versus whole-cycle atmospheric intake](docs/AW_M02AJ_MEMBRANE_EQUIVALENT_RH_ENERGY_SCOPE_2026-12-29.md): 6.27/2.41/.82 kg/m²/day equivalent outputs at69/35/19% RH; 9.9/10.4/8.9 kWh/m² incident imply1.58/4.32/10.85 kWh/kg; prepared solution, not demonstrated direct air net.

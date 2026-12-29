@@ -498,3 +498,6 @@ Original source navigation tool; uses only existing indexed records and owner co
 
 ## AW-M03AN sources
 - Ruiheng Han, Xianzhang Wu, Yuan Zhu, Weiqing Yang, Jianshan Chen, Yan Qing, Peng Xiao, Tao Chen, Nature Communications 17:4571 (2026) https://doi.org/10.1038/s41467-026-71259-5 ; publisher open access corrected version22 May2026, CC BY-NC-ND 4.0 verified in publisher version PDF page14 https://creativecommons.org/licenses/by-nc-nd/4.0/ ; accessed 2026-12-29. Limited factual observations and independent original arithmetic; no adapted source content.
+
+## AW-M02AJ sources
+- Yong Jin and Noreddine Ghaffour (2024), Device 2(8):100427 https://doi.org/10.1016/j.device.2024.100427 ; CC BY-NC 4.0 https://creativecommons.org/licenses/by-nc/4.0/ ; accessed 2026-12-29, Fig3/Table1 and Eq4–6. Limited facts and independent arithmetic, no apparatus instructions.

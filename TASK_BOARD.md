@@ -397,3 +397,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M02AI IN_PROGRESS: [Dynamic multistage sorption: vapor gains and condensate break-even](docs/AW_M02AI_DYNAMIC_MULTISTAGE_VAPOR_GATE_2026-12-29.md); verify per-stage inventory, new atmospheric source, recovered liquid volume and energy before LCOW.
 
 - AW-M03AN IN_PROGRESS: [Heterogeneous organogel: first-day peak versus multi-day mass reconciliation](docs/AW_M03AN_ORGANOGEL_THREE_DAY_YIELD_AUDIT_2026-12-29.md); retrieve actual raw Fig6/Supplementary Note5, paired day quantities and source quality, usable output over time.
+
+- AW-M02AJ IN_PROGRESS: [Humidity-adaptable membrane: preloaded solution versus whole-cycle atmospheric intake](docs/AW_M02AJ_MEMBRANE_EQUIVALENT_RH_ENERGY_SCOPE_2026-12-29.md); verify actual absorption-regeneration coupled mass/energy and local fit-for-purpose quality.

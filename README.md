@@ -410,3 +410,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M02AI: Dynamic multistage sorption: vapor gains and condensate break-even](docs/AW_M02AI_DYNAMIC_MULTISTAGE_VAPOR_GATE_2026-12-29.md) — 2026 dynamic-stage outdoor vapor evidence with liquid-recovery counterexamples.
 
 - [AW-M03AN: Heterogeneous organogel: first-day peak versus multi-day mass reconciliation](docs/AW_M03AN_ORGANOGEL_THREE_DAY_YIELD_AUDIT_2026-12-29.md) — 2026 primary multi-day field output totals conflict and first-day denominator; material reuse distinct from field life.
+
+- [AW-M02AJ: Humidity-adaptable membrane: preloaded solution versus whole-cycle atmospheric intake](docs/AW_M02AJ_MEMBRANE_EQUIVALENT_RH_ENERGY_SCOPE_2026-12-29.md) — 2024 primary lab distillation and solar equivalent output, no direct full-cycle atmospheric intake proof.

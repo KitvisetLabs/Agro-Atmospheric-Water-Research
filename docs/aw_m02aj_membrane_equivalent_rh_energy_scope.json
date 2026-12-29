@@ -1,0 +1,75 @@
+{
+  "status": "LAB_DISTILLATION_EQUIVALENT_HUMIDITY_BOUNDARY",
+  "research_owner": "Kanutsanan Pongpanna",
+  "source": {
+    "creator": "Yong Jin, Noreddine Ghaffour",
+    "doi": "10.1016/j.device.2024.100427",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2666998624002709",
+    "license": "CC BY-NC 4.0",
+    "locator": "Fig3, Eq4–6, Table1, water production experiment",
+    "accessed": "2026-12-29"
+  },
+  "source_facts": {
+    "equivalent_RH_pct": [
+      69,
+      35,
+      19
+    ],
+    "output_kg_m2_day": [
+      6.27,
+      2.41,
+      0.82
+    ],
+    "solar_kWh_m2": [
+      9.9,
+      10.4,
+      8.9
+    ],
+    "cycles": [
+      4,
+      3,
+      2
+    ],
+    "prepared_solution": true,
+    "ambient_intake_measured": null,
+    "solar_area_cm2": 186.75,
+    "mid_case_collected_g": 45,
+    "mid_one_cycle_g": 14.97,
+    "experimental_SP_e7": [
+      3.27,
+      1.23,
+      0.54
+    ],
+    "theoretical_SP_e7": [
+      14.4,
+      4.54,
+      2.46
+    ]
+  },
+  "result": {
+    "incident_kWh_kg": [
+      1.5789473684210529,
+      4.3153526970954355,
+      10.853658536585368
+    ],
+    "WP_e7": [
+      1.759259259259259,
+      0.6436965811965812,
+      0.2559300873907615
+    ],
+    "mid_gross_kg_m2": 2.4096385542168672,
+    "mid_repeated_equivalent_kg_m2": 2.404819277108434,
+    "SP_fraction": [
+      0.22708333333333333,
+      0.2709251101321586,
+      0.21951219512195125
+    ]
+  },
+  "gates": {
+    "whole_cycle": false,
+    "net_atmospheric_mass": false,
+    "whole_energy": false,
+    "field_quality": false,
+    "LCOW": false
+  }
+}
