@@ -2,4 +2,4 @@
 
 Agrawal and Kumar (2025), [primary article](https://doi.org/10.1016/j.jwpe.2025.108237), reports peak 7.8 L/day with highlight USD 0.084/L and abstract USD 0.087/L; annual modeled 5.21 L/day and USD 0.125/L. The nominal products are 0.6552, 0.6786 and 0.65125 USD/day. If (solely as a hypothetical) each represents the same fixed daily expense and each printed value rounds to nearest displayed decimal, multiply lower and upper positive endpoints. Peak highlight [0.647125,0.663325], abstract [0.670375,0.686875], annual [0.6480225,0.6544825] USD/day. Highlight overlaps annual; abstract does not. This identifies a reconciliation question, not an error finding or correction; different scopes can legitimately give different costs. Actual cooler makeup, accepted water, comparable annual costs and full accounting remain unknown. Preserve all source values; no affordability or potable output conclusion.
 
-Records: `data/aw_g03an_cost_display_interval_scope.json`; test: `scripts/aw_g03an_cost_display_interval_scope.test.mjs`.
+Records: `docs/aw_g03an_cost_display_interval_scope.json`; test: `scripts/aw_g03an_cost_display_interval_scope.test.mjs`.

@@ -1,0 +1,32 @@
+{
+  "id": "AW-G03AN",
+  "status": "conditional_counterexample_not_actual_cost",
+  "source": "https://doi.org/10.1016/j.jwpe.2025.108237",
+  "reported": {
+    "peak_l_day": 7.8,
+    "highlight_usd_l": 0.084,
+    "abstract_usd_l": 0.087,
+    "annual_model_l_day": 5.21,
+    "annual_model_usd_l": 0.125
+  },
+  "rounding_assumption": "nearest displayed decimal independently: ±0.05 peak L, ±0.005 annual L, ±0.0005 USD/L; hypothetical common fixed USD/day only",
+  "daily_intervals": {
+    "highlight": [
+      0.647125,
+      0.663325
+    ],
+    "abstract": [
+      0.670375,
+      0.686875
+    ],
+    "annual": [
+      0.6480225,
+      0.6544825
+    ]
+  },
+  "limits": [
+    "no same fixed cost stated",
+    "annual modeled not observed",
+    "actual makeup water and accepted quality unresolved"
+  ]
+}
