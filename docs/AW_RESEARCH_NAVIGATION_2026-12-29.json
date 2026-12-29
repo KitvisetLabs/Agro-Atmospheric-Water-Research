@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "73207c04e9c39a57284a88467712c0649d6dbd34",
-  "coverage": "324 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "14bd07955d65e914aab4afe196943a57ad14b6c1",
+  "coverage": "329 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -3902,6 +3902,66 @@
       ],
       "scripts": [
         "scripts/aw_g03av_kashan_recovery_denominator.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01BT",
+      "document": "docs/AW_M01BT_ERITREA_OPERATOR_DENOMINATOR.md",
+      "program": "AW-M01",
+      "records": [
+        "docs/aw_m01bt_eritrea_operator_denominator.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01bt_eritrea_operator_denominator.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02BU",
+      "document": "docs/AW_M02BU_MEMBRANE_COPRODUCT_SCOPE.md",
+      "program": "AW-M02",
+      "records": [
+        "docs/aw_m02bu_membrane_coproduct_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02bu_membrane_coproduct_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03BZ",
+      "document": "docs/AW_M03BZ_ASLI_CONTINUOUS_DENOMINATOR.md",
+      "program": "AW-M03",
+      "records": [
+        "docs/aw_m03bz_asli_continuous_denominator.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03bz_asli_continuous_denominator.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04BG",
+      "document": "docs/AW_M04BG_CONDENSATE_TREATMENT_STAGE_CUT.md",
+      "program": "AW-M04",
+      "records": [
+        "docs/aw_m04bg_condensate_treatment_stage_cut.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04bg_condensate_treatment_stage_cut.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03AW",
+      "document": "docs/AW_G03AW_ERITREA_PROGRAM_BUDGET_SCOPE.md",
+      "program": "AW-G03",
+      "records": [
+        "docs/aw_g03aw_eritrea_program_budget_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03aw_eritrea_program_budget_scope.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -9254,6 +9314,103 @@
         "full_lcow"
       ],
       "declared_status": "in_progress_source_scope"
+    },
+    {
+      "path": "docs/aw_m01bt_eritrea_operator_denominator.json",
+      "blob": "9f28d539bd56e23576bc70f5b6b02ecf6937ae82",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "source",
+        "access",
+        "collector_count",
+        "area_each_m2",
+        "total_L",
+        "reported_rate",
+        "season_months",
+        "derived",
+        "earlier_SFC",
+        "actual_rate_scope",
+        "fog_only",
+        "accepted"
+      ],
+      "declared_status": "in_progress_source_scope"
+    },
+    {
+      "path": "docs/aw_m02bu_membrane_coproduct_scope.json",
+      "blob": "c30aee76c661ccc209e94eaf61bfe3c386e8e279",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "source",
+        "access",
+        "water_kJ_kg",
+        "air_kJ_m3",
+        "reported_saving_pct",
+        "derived",
+        "class",
+        "actual_wallplug",
+        "actual_accepted",
+        "full_cost"
+      ],
+      "declared_status": "in_progress_source_scope"
+    },
+    {
+      "path": "docs/aw_m03bz_asli_continuous_denominator.json",
+      "blob": "9fe12c4a22543c3f3de0b96e4b8cd2f2125a994f",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "source",
+        "access",
+        "daily_kg",
+        "hourly_kg",
+        "highlight_g_g_h",
+        "thermal_efficiency",
+        "regen_C",
+        "derived",
+        "actual_duty",
+        "sorbent_mass",
+        "accepted",
+        "electrical_sec"
+      ],
+      "declared_status": "in_progress_source_scope"
+    },
+    {
+      "path": "docs/aw_m04bg_condensate_treatment_stage_cut.json",
+      "blob": "f187535a053fbcedb056ea51f7215294a9b9af55",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "source",
+        "access",
+        "recovery",
+        "product_abstract",
+        "toy",
+        "paired_conditions",
+        "actual_intended_use_acceptance",
+        "actual_cost"
+      ],
+      "declared_status": "in_progress_source_scope"
+    },
+    {
+      "path": "docs/aw_g03aw_eritrea_program_budget_scope.json",
+      "blob": "ce072b71741a29daf988077cf139e4b229277fdc",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "source",
+        "access",
+        "program_budget_EUR",
+        "mixed_total_L",
+        "period",
+        "toy",
+        "actual_capital",
+        "actual_paid_cost",
+        "actual_lifetime",
+        "actual_accepted"
+      ],
+      "declared_status": "in_progress_source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -10237,6 +10394,21 @@
     "scripts/aw_m04bf_kashan_metal_decimal_scope.test.mjs": "7a57795899571517c532b6315d515e9482475546",
     "docs/AW_G03AV_KASHAN_RECOVERY_DENOMINATOR.md": "7d9d165260af4b6e6d761a11527535f479fbc4fb",
     "docs/aw_g03av_kashan_recovery_denominator.json": "ea45c7084880b0704afc9974b9bffd6187d1c086",
-    "scripts/aw_g03av_kashan_recovery_denominator.test.mjs": "6778a44754979ed596350b06309761bf74e319ec"
+    "scripts/aw_g03av_kashan_recovery_denominator.test.mjs": "6778a44754979ed596350b06309761bf74e319ec",
+    "docs/AW_M01BT_ERITREA_OPERATOR_DENOMINATOR.md": "80ae4ba5200f566c5501f93870744ba96f9ffb9c",
+    "docs/aw_m01bt_eritrea_operator_denominator.json": "9f28d539bd56e23576bc70f5b6b02ecf6937ae82",
+    "scripts/aw_m01bt_eritrea_operator_denominator.test.mjs": "f6e6d9c7780dffc64102cef0f1f5f657b03d7c7a",
+    "docs/AW_M02BU_MEMBRANE_COPRODUCT_SCOPE.md": "15c18b8c48b1410a06c934deda7595eac4bed9b9",
+    "docs/aw_m02bu_membrane_coproduct_scope.json": "c30aee76c661ccc209e94eaf61bfe3c386e8e279",
+    "scripts/aw_m02bu_membrane_coproduct_scope.test.mjs": "7bc3238f146160ce160cd2cfcccd1324c41fb842",
+    "docs/AW_M03BZ_ASLI_CONTINUOUS_DENOMINATOR.md": "42b30963fdd16e75e61d38bc58ab3ba976031295",
+    "docs/aw_m03bz_asli_continuous_denominator.json": "9fe12c4a22543c3f3de0b96e4b8cd2f2125a994f",
+    "scripts/aw_m03bz_asli_continuous_denominator.test.mjs": "1afb939db7c4b9b4880cbc42c6135b12294980ce",
+    "docs/AW_M04BG_CONDENSATE_TREATMENT_STAGE_CUT.md": "15405ee84c4bbb350880aabcbc15a525c1497ca2",
+    "docs/aw_m04bg_condensate_treatment_stage_cut.json": "f187535a053fbcedb056ea51f7215294a9b9af55",
+    "scripts/aw_m04bg_condensate_treatment_stage_cut.test.mjs": "94e0371eeb617c156c5040738f68e448e87a6607",
+    "docs/AW_G03AW_ERITREA_PROGRAM_BUDGET_SCOPE.md": "011e97c8b08591d04647eccb67419afccf97858c",
+    "docs/aw_g03aw_eritrea_program_budget_scope.json": "ce072b71741a29daf988077cf139e4b229277fdc",
+    "scripts/aw_g03aw_eritrea_program_budget_scope.test.mjs": "8b1a45da53b0a17a8589408f11513a31dbed4031"
   }
 }
