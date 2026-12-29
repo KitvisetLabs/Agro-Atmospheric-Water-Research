@@ -1,0 +1,32 @@
+{
+  "status": "primary_thai_prototype_and_published_model_scope_audit",
+  "source": "https://www.reca.or.th/wp-content/uploads/2025/05/J-REC-Vol-1-2568.pdf",
+  "capex_THB": 100000,
+  "salvage_THB": 10000,
+  "life_years": 10,
+  "days_year": 300,
+  "hours_day": 12,
+  "scenario_L_hour": [
+    1.5,
+    2.5
+  ],
+  "scenario_THB_L": [
+    1,
+    4
+  ],
+  "historical_kWh_THB": 4.2,
+  "reported_SEC_kWh_L": [
+    0.56,
+    0.95
+  ],
+  "reported_payback_years": [
+    2.22,
+    9.25
+  ],
+  "power_high_kW": 1.523,
+  "source_labor_THB_day": 340,
+  "source_labor_excluded": true,
+  "actual_local_L": null,
+  "actual_local_cost": null,
+  "actual_quality": null
+}

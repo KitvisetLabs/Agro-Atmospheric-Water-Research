@@ -395,3 +395,6 @@
 
 ## 2026-12-29 — AW-G03N Thai durian AWG payback: purchased-water savings versus unspecified benefits
 - [Thai durian AWG payback: purchased-water savings versus unspecified benefits](docs/AW_G03N_DURIAN_PAYBACK_BOUNDARY_2026-12-29.md): 4500 THB material vs 700L/year and .2–.5 THB/L water-only payback 12.86–32.14y; source 2.5–3y requires additional economic benefits.
+
+## 2026-12-29 — AW-M03AC Maejo Thai vapor-compression trial: economic payback upper-bound audit
+- [Maejo Thai vapor-compression trial: economic payback upper-bound audit](docs/AW_M03AC_MAEJO_PAYBACK_UPPER_BOUND_2026-12-29.md): 100k CAPEX max modeled 9000L * 4 THB = 36k gross; no-cost 2.78y exceeds 2.22y. Min SEC .56×4.2=2.352 THB/L, power and paid labor sensitivity.

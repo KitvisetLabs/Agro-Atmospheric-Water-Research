@@ -381,3 +381,6 @@ Original source navigation tool; uses only existing indexed records and owner co
 
 ## AW-G03N sources
 - Panisara Hadkhuntod, Samran Wanon, Rojjana Muangsan, [Engineering and Technology Horizons 43(2):430201](https://doi.org/10.55003/ETH.430201), 24 Apr 2026, [publisher PDF](https://ph01.tci-thaijo.org/index.php/lej/article/download/265651/175869/1064067) pp10–11 §4.5, CC BY-NC-ND 4.0; numerical facts only, original arithmetic, accessed 29 Dec.
+
+## AW-M03AC sources
+- Tirawat Wongsatiam, Samerkawn Tantikul, Kittikorn Sasujit, Surapol Riyana, Yanakorn Sutasamalee, Phontakorn Liamkloub, Lalita Petchaihan, Nigran Homdoung (Maejo University), [Design and development of atmospheric water generation using vapor compression cycle system, J-REC 2568, pp7–19](https://www.reca.or.th/wp-content/uploads/2025/05/J-REC-Vol-1-2568.pdf#page=9), §§4–5 Table2–3, accessed 29 Dec 2026, printed economic base year 2567; rights unverified, factual numbers only.

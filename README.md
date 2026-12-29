@@ -332,3 +332,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M02AA: Thai durian fog-AWG field trial: paired statistics consistency gate](docs/AW_M02AA_DURIAN_PAIRED_STATS_2026-12-29.md) — 90-day actual Thai experiment reports promising hybrid water but printed SD and paired t statistic are incompatible under matched samples.
 
 - [AW-G03N: Thai durian AWG payback: purchased-water savings versus unspecified benefits](docs/AW_G03N_DURIAN_PAYBACK_BOUNDARY_2026-12-29.md) — Thai field prototype material cost and historical truck-water comparator imply much longer water-only payback than source estimate.
+
+- [AW-M03AC: Maejo Thai vapor-compression trial: economic payback upper-bound audit](docs/AW_M03AC_MAEJO_PAYBACK_UPPER_BOUND_2026-12-29.md) — primary Thai prototype and model assumptions conflict with headline payback even under zero operating costs.
