@@ -279,3 +279,6 @@ Zheng, Wang, Qian, Guo & Qiang, Macromolecular Rapid Communications 47,e70356 (2
 
 ## AW-M01X sources
 Ji, Bian, Xie & Wang, Advanced Functional Materials e79912 (online 27 Nov 2026), https://doi.org/10.1002/adfm.79912; publisher abstract only, license unverified, no source figures or production instructions.
+
+## AW-G03H sources
+Cao, Xu & Zhang, Colloids and Surfaces A 749,141408 (2026), https://doi.org/10.1016/j.colsurfa.2026.141408; Bai et al., CEJ 503,158156 (2025), https://doi.org/10.1016/j.cej.2024.158156; public author abstracts, rights unverified, limited factual derivations only.

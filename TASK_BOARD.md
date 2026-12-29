@@ -251,3 +251,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M03U IN_PROGRESS: [Recyclable polymer sorbent laboratory material-cost boundary](docs/AW_M03U_POLYMER_LAB_COST_BOUNDARY_2026-12-29.md); validate real paid waste processing, recovery fraction, field device lifetime and qualified testing.
 
 - AW-M01X IN_PROGRESS: [Roll-to-roll sorbent manufacturing versus water throughput](docs/AW_M01X_ROLL_TO_ROLL_SCOPE_2026-12-29.md); obtain measured accepted L per material area, downtime, aging, full manufacturing and deployed expense.
+
+- AW-G03H IN_PROGRESS: [Direct soil hydration and heat mitigation source boundaries](docs/AW_G03H_SOIL_HYDRATION_HEAT_BOUNDARY_2026-12-29.md); verify independent root-zone received volume and soil response with matched exposure and lifespan.

@@ -1,0 +1,35 @@
+{
+  "source_cao": "https://doi.org/10.1016/j.colsurfa.2026.141408",
+  "cao_laboratory_capacity_g_g": 2.9,
+  "cao_outdoor_night_capture_g_g": 0.9,
+  "cao_laboratory_heat_reduction_C_max": 17.1,
+  "cao_reported_germination": [
+    {
+      "pct": 80,
+      "day": 6,
+      "group": "covered"
+    },
+    {
+      "pct": 50,
+      "day": 7,
+      "group": "uncovered"
+    }
+  ],
+  "cao_sample_n": null,
+  "cao_actual_root_zone_L": null,
+  "source_bai": "https://doi.org/10.1016/j.cej.2024.158156",
+  "bai_released_kg_m2": 0.81,
+  "bai_reported_annual_equivalence_pct": 51,
+  "bai_reported_day_mm": 0.81,
+  "bai_actual_annual_L": null,
+  "synthetic_days": [
+    365,
+    120
+  ],
+  "actual_site": {
+    "root_zone_water": null,
+    "lifetime": null,
+    "cost": null,
+    "quality": null
+  }
+}

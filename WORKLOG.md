@@ -283,3 +283,6 @@
 
 ## 2026-12-29 — AW-M01X Roll-to-roll sorbent manufacturing versus water throughput
 - [Roll-to-roll sorbent manufacturing versus water throughput](docs/AW_M01X_ROLL_TO_ROLL_SCOPE_2026-12-29.md): 220-hour capacity stability and manufacturing area/price cannot substitute water rate, conditional cost targets.
+
+## 2026-12-29 — AW-G03H Direct soil hydration and heat mitigation source boundaries
+- [Direct soil hydration and heat mitigation source boundaries](docs/AW_G03H_SOIL_HYDRATION_HEAT_BOUNDARY_2026-12-29.md): primary radish and hydrogel direct irrigation source checks; annualized and unequal observation interval limits.
