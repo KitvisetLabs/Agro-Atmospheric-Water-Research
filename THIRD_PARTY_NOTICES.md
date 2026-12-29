@@ -285,3 +285,6 @@ Cao, Xu & Zhang, Colloids and Surfaces A 749,141408 (2026), https://doi.org/10.1
 
 ## AW-M03V sources
 Agrawal & Kumar, Environmental Progress & Sustainable Energy 43,e14458 (2024), https://doi.org/10.1002/ep.14458; publisher abstract, all rights reserved; factual figures and new arithmetic only.
+
+## AW-M02S sources
+Guo, Feng, Xu, Cui, Zhang, Yang, Wang, Yang & Feng, Chemical Engineering Journal 182597 (1 Dec 2026), https://doi.org/10.1016/j.cej.2026.182597; indexed publisher abstract/introduction, rights unverified; factual values and independent calculations only.

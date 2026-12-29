@@ -1,0 +1,27 @@
+{
+  "source": "https://doi.org/10.1016/j.cej.2026.182597",
+  "publisher": "https://www.sciencedirect.com/science/article/pii/S1385894726100606",
+  "field_months": 2,
+  "abstract_scalable_L_m2_day": {
+    "summer": 16.8,
+    "autumn": 12
+  },
+  "intro_shanghai_L_m2_day": {
+    "summer": 6.51,
+    "autumn": 6.14
+  },
+  "intro_claim_pct_decrease": 5,
+  "lab_radiant_efficiency_pct": [
+    50.3,
+    80.4
+  ],
+  "lab_90RH_rate_range": [
+    0.94,
+    0.99
+  ],
+  "lab_30RH_rate": 0.33,
+  "actual_absolute_water_L": null,
+  "matched_area_definition": null,
+  "actual_usable_fraction": null,
+  "actual_local_L": null
+}

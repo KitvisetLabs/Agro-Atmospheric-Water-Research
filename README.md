@@ -266,3 +266,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-G03H: Direct soil hydration and heat mitigation source boundaries](docs/AW_G03H_SOIL_HYDRATION_HEAT_BOUNDARY_2026-12-29.md) — two primary crop-context studies separate outdoor atmospheric capture, direct soil release and annual rainfall equivalence.
 
 - [AW-M03V: Condenser comparison with net-water and paid auxiliary boundary](docs/AW_M03V_CONDENSER_NET_WATER_COST_2026-12-29.md) — reported maximum output and cost advantage tested against unreported auxiliary-water debit.
+
+- [AW-M02S: Continuous passive sorption field scale and denominator discrepancy](docs/AW_M02S_CONTINUOUS_FIELD_SCALE_2026-12-29.md) — December 2026 primary abstract and introduction report different seasonal yields; preserve both.

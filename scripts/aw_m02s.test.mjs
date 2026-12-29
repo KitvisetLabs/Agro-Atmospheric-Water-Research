@@ -1,0 +1,5 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+const read=()=>JSON.parse(readFileSync(new URL('../docs/aw_m02s_continuous_field_scale.json',import.meta.url),'utf8'));
+test("different field claims cannot be collapsed",()=>{const d=read(),a=d.abstract_scalable_L_m2_day,i=d.intro_shanghai_L_m2_day;assert(Math.abs(a.summer/i.summer-2.5806451612903225)<1e-9);assert(Math.abs(a.autumn/i.autumn-1.954397394136808)<1e-9);assert(Math.abs((a.summer-a.autumn)/a.summer-2/7)<1e-9);assert(Math.abs((i.summer-i.autumn)/i.summer-0.0568356374807988)<1e-9);assert((a.summer-a.autumn)/a.summer>.25);assert((i.summer-i.autumn)/i.summer<.06);});test("conditional sizing and efficiency cannot certify output",()=>{const d=read();assert(Math.abs(d.lab_radiant_efficiency_pct[1]-d.lab_radiant_efficiency_pct[0]-30.1)<1e-9);assert(Math.abs(1/d.abstract_scalable_L_m2_day.autumn-1/12)<1e-9);assert(1/d.intro_shanghai_L_m2_day.autumn>1/d.abstract_scalable_L_m2_day.autumn);assert(d.matched_area_definition===null&&d.actual_absolute_water_L===null&&d.actual_local_L===null);});
