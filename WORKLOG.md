@@ -508,3 +508,6 @@
 
 ## 2026-12-29 — AW-M03AM Subsurface condensation model: power saving and investment reconciliation
 - [Subsurface condensation model: power saving and investment reconciliation](docs/AW_M03AM_SUBSURFACE_POWER_PAYBACK_AUDIT_2026-12-29.md): 50.2/345=14.55% consumed not saved; 85.45% complement; 64-case payback improvement33.3%, not stated86%; high capital sum11900 vs12400.
+
+## 2026-12-29 — AW-M04Y Subsurface prototype: energy wording and coliform exception
+- [Subsurface prototype: energy wording and coliform exception](docs/AW_M04Y_SUBSURFACE_EXPERIMENT_EVIDENCE_BOUNDARY_2026-12-29.md): 2025 source abstract says10–15% lower vs body10–15% of VCC; extrema .16/1.38=11.59%; nominal PV and max output cannot be combined as same observed day; total coliform1 vs source zero.

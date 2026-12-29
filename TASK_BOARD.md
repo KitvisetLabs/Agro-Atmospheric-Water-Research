@@ -389,3 +389,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M03AL IN_PROGRESS: [Atacama and Cambridge: device cost versus realized useful output](docs/AW_M03AL_ATACAMA_FIELD_COST_BOUNDARY_2026-12-29.md); obtain matched device and sorbent cost, actual service cycles, labor and quality-qualified field water.
 
 - AW-M03AM IN_PROGRESS: [Subsurface condensation model: power saving and investment reconciliation](docs/AW_M03AM_SUBSURFACE_POWER_PAYBACK_AUDIT_2026-12-29.md); reconcile power definition, measured energy/water, cost totals and real soil heat recovery before local feasibility.
+
+- AW-M04Y IN_PROGRESS: [Subsurface prototype: energy wording and coliform exception](docs/AW_M04Y_SUBSURFACE_EXPERIMENT_EVIDENCE_BOUNDARY_2026-12-29.md); obtain paired measured energy, daily output, treatment stage and microbial tests.

@@ -1,0 +1,6 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+const read=()=>JSON.parse(readFileSync(new URL('../docs/aw_m04y_subsurface_experiment_boundary.json',import.meta.url),'utf8'));
+test('percentage consumed differs from percentage reduction',()=>{const d=read(),f=d.reported,r=d.derived;assert(Math.abs(f.geothermal_kWh_kg[1]/f.VCC_kWh_kg[1]*100-r.max_max_ratio_pct)<1e-9);assert(r.max_max_ratio_pct>10&&r.max_max_ratio_pct<15&&100-r.max_max_ratio_pct>80);assert(Math.abs(f.geothermal_kWh_kg[0]/f.VCC_kWh_kg[1]*100-r.min_max_ratio_pct)<1e-10);assert(Math.abs(f.geothermal_kWh_kg[1]/f.VCC_kWh_kg[0]*100-r.max_min_ratio_pct)<1e-10);assert(f.wording_abstract!==f.wording_body);});
+test('illustrative energy bound and microbial stage cannot be promoted',()=>{const d=read(),f=d.reported,r=d.derived;assert(Math.abs(f.nominal_PV_W/1000*24-r.nameplate_24h_upper_kWh)<1e-12);assert(f.geothermal_kWh_kg.every((x,i)=>Math.abs(x*f.max_L_day-r.synthetic_day_energy_kWh[i])<1e-10&&r.synthetic_day_energy_kWh[i]>r.nameplate_24h_upper_kWh));assert(f.sample_total_coliform_CFU_100mL>f.source_comparator_coliform&&f.claimed_postUV_elimination_paired_count===null);assert(Object.values(d.gates).every(x=>!x));});

@@ -486,3 +486,6 @@ Original source navigation tool; uses only existing indexed records and owner co
 
 ## AW-M03AM sources
 - Mohammadreza Hasandust Rostami (2026), Case Studies in Thermal Engineering 78:107646 https://doi.org/10.1016/j.csite.2026.107646 ; CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ ; accessed 2026-12-29; limited mathematical facts and independent arithmetic. No construction, excavation or installation procedure.
+
+## AW-M04Y sources
+- Mohammadreza Hasandust Rostami, Gholamhassan Najafi, Saeid Minaei, Mohammad Hadi Khoshtaghaza (2025), Case Studies in Thermal Engineering 72:106378 https://doi.org/10.1016/j.csite.2025.106378 ; CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ ; accessed 2026-12-29. Source facts and original arithmetic only; no installation or water-treatment prescription.

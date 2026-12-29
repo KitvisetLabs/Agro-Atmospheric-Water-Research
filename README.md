@@ -402,3 +402,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M03AL: Atacama and Cambridge: device cost versus realized useful output](docs/AW_M03AL_ATACAMA_FIELD_COST_BOUNDARY_2026-12-29.md) — 2025 primary field comparison separates urban maximum and desert rate, cost-only life uncertainty and contaminant hold.
 
 - [AW-M03AM: Subsurface condensation model: power saving and investment reconciliation](docs/AW_M03AM_SUBSURFACE_POWER_PAYBACK_AUDIT_2026-12-29.md) — Primary 2026 modeled geothermal comparator; equation and cost denominator discrepancies hold field claims.
+
+- [AW-M04Y: Subsurface prototype: energy wording and coliform exception](docs/AW_M04Y_SUBSURFACE_EXPERIMENT_EVIDENCE_BOUNDARY_2026-12-29.md) — 2025 experimental companion versus 2026 modeled comparison, source-specific power and quality conflicts.
