@@ -744,3 +744,6 @@ Abhash Shukla, Sunil, Ajay D. Thakur, Rishi Raj (2024), https://doi.org/10.1016/
 
 ## AW-M04AO sources
 Chao, Liu, Zhou, Du, Wei, Yang, Yang, Wang, Zeng, Cui & Yan (2026), https://doi.org/10.1002/advs.76145 §2.3–2.4, PMC v2 CC BY 4.0 https://pmc.ncbi.nlm.nih.gov/articles/PMC13336636/ accessed 2026-12-29. Facts and original calculations only.
+
+## AW-M03BH sources
+Tomáš Matuška, Vladimír Zmrhal, Bořivoj Šourek, Petr Wolf, Pavel Pelán (2020), https://doi.org/10.18086/eurosun.2020.12.05, primary proceedings PDF https://proceedings.ises.org/conference/eurosun2020/papers/eurosun2020-0095-Matuka.pdf §4, accessed 2026-12-29. Authors copyright, license not verified, facts only.

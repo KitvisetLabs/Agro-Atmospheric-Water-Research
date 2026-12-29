@@ -557,3 +557,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M03BG IN_PROGRESS: [Humidifier-assisted net water and added power boundary](docs/AW_M03BG_HUMIDIFIER_NET_POWER.md); recover paired electrical and net water traces, source/quality closure.
 
 - AW-M04AO IN_PROGRESS: [Indoor plant endpoint scope and evidence gate](docs/AW_M04AO_FILM_PLANT_ENDPOINTS.md); obtain actual paired control data, lot quality and agronomic scope.
+
+- AW-M03BH IN_PROGRESS: [Sweihan autonomous sorption farm field energy and water](docs/AW_M03BH_SWEIHAN_FIELD_AUTONOMOUS.md); recover daily registered volumes and synchronized energy/time records.

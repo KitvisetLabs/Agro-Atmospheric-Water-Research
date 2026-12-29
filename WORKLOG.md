@@ -785,3 +785,6 @@
 
 ## 2026-12-29 — AW-M04AO Indoor plant endpoint scope and evidence gate
 - [Indoor plant endpoint scope and evidence gate](docs/AW_M04AO_FILM_PLANT_ENDPOINTS.md): non-inferiority and plant evidence alternatives, no quality certification.
+
+## 2026-12-29 — AW-M03BH Sweihan autonomous sorption farm field energy and water
+- [Sweihan autonomous sorption farm field energy and water](docs/AW_M03BH_SWEIHAN_FIELD_AUTONOMOUS.md): field range, conditional area and PV system loss bounds.

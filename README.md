@@ -573,3 +573,5 @@ Use [CITATION.cff](CITATION.cff) for the owner-led original research repository 
 - [AW-M03BG: Humidifier-assisted net water and added power boundary](docs/AW_M03BG_HUMIDIFIER_NET_POWER.md) — net overflow evidence distinguished from gross recirculation and electrical threshold.
 
 - [AW-M04AO: Indoor plant endpoint scope and evidence gate](docs/AW_M04AO_FILM_PLANT_ENDPOINTS.md) — plant growth endpoints separate from chemical and crop acceptance.
+
+- [AW-M03BH: Sweihan autonomous sorption farm field energy and water](docs/AW_M03BH_SWEIHAN_FIELD_AUTONOMOUS.md) — two-week field output separate from annual target and power range.

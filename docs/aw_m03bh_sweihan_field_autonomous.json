@@ -1,0 +1,28 @@
+{
+  "doi": "10.18086/eurosun.2020.12.05",
+  "year2019": true,
+  "observationWeeks": 2,
+  "waterDailyApprox": 80,
+  "waterRange": [
+    50,
+    120
+  ],
+  "annualTarget": 100,
+  "operatingKW": [
+    5,
+    11
+  ],
+  "pvFieldEfficiency": [
+    0.12,
+    0.14
+  ],
+  "pvSystemEfficiency": [
+    0.1,
+    0.11
+  ],
+  "nominalPVT": 77,
+  "nominalThermal": 22,
+  "nominalPV": 20,
+  "actualDailyKwh": null,
+  "actualAnnualWater": null
+}
