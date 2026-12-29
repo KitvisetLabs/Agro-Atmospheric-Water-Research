@@ -677,3 +677,5 @@ Use [CITATION.cff](CITATION.cff) for the owner-led original research repository 
 - [AW-M03BR: Portable silica-LiCl batch versus installed sorbent denominator](docs/AW_M03BR_PORTABLE_BATCH_DENOMINATOR.md) — Portable silica-LiCl batch versus installed sorbent denominator.
 
 - [AW-M04AY: Falda Verde transport changes independent water quality endpoints](docs/AW_M04AY_FALDA_VERDE_TRANSPORT_QUALITY.md) — Falda Verde transport changes independent water quality endpoints.
+
+- [AW-G03AO: Seasonal dual-unit conditional accepted-cost crossover](docs/AW_G03AO_DUAL_ACCEPTED_COST_CROSSOVER.md) — Seasonal dual-unit conditional accepted-cost crossover.

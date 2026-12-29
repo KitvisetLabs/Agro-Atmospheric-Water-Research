@@ -1,0 +1,20 @@
+{
+  "id": "AW-G03AO",
+  "status": "in_progress_source_scope",
+  "source": "https://doi.org/10.1016/j.cscee.2024.100855",
+  "reported": {
+    "single_l": 467,
+    "single_sec": 0.58,
+    "dual_l": 1143,
+    "dual_sec": 0.31
+  },
+  "toy": {
+    "electricity_usd_kwh": 0.1,
+    "single_acceptance": 1,
+    "dual_acceptance": 0.5,
+    "same_daily_fixed_cost_threshold": 10.215904306220105
+  },
+  "actual_fixed_cost": null,
+  "actual_treatment": null,
+  "actual_acceptance": null
+}

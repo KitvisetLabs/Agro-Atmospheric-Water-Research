@@ -943,3 +943,6 @@
 
 ## 2026-12-30 — AW-M04AY Falda Verde transport changes independent water quality endpoints
 - [Falda Verde transport changes independent water quality endpoints](docs/AW_M04AY_FALDA_VERDE_TRANSPORT_QUALITY.md): Falda Verde transport changes independent water quality endpoints; reported observations and conditional checks, not a local result.
+
+## 2026-12-30 — AW-G03AO Seasonal dual-unit conditional accepted-cost crossover
+- [Seasonal dual-unit conditional accepted-cost crossover](docs/AW_G03AO_DUAL_ACCEPTED_COST_CROSSOVER.md): Seasonal dual-unit conditional accepted-cost crossover; reported observations and conditional checks, not a local result.

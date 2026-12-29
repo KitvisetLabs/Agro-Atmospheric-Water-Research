@@ -900,3 +900,6 @@ Chen, Deng, Yang, Shao, Du, Wang (2024), Energy 293:130749, https://doi.org/10.1
 
 ## AW-M04AY sources
 Bonnail, Cunha Lima, Martínez Turrieta (2018), Environmental Science and Pollution Research 25:18204–18212, https://doi.org/10.1007/s11356-018-2278-6; author abstract https://pubmed.ncbi.nlm.nih.gov/29797192/. Metadata and directional facts only, full text rights unverified.
+
+## AW-G03AO sources
+Khalaf et al. (2024), original primary source DOI https://doi.org/10.1016/j.cscee.2024.100855 §2/conclusion. Derived counterfactuals only; no real tariff or actual costs.
