@@ -1,0 +1,18 @@
+{
+  "status": "SOURCE_PREVIEW_SCENARIO",
+  "source": "https://doi.org/10.1016/j.jclepro.2016.07.079",
+  "rated_process_l_day": 500,
+  "rain_scenario_mm": 300,
+  "dew_range_mm": [
+    20,
+    25
+  ],
+  "dew_nights": [
+    100,
+    115
+  ],
+  "actual_annual_processed": null,
+  "actual_accepted_dew": null,
+  "scenario_days": 365,
+  "scenario_acceptance": 1
+}

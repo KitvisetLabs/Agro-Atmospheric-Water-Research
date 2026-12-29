@@ -495,3 +495,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-G03Z IN_PROGRESS: [Kothara commissioned dew-and-rain plant stage and filtration capacity](docs/AW-G03Z-KOTHARA-COMMISSIONING-SCOPE-2026-12-29.md); obtain actual separately metered dew/rain production, treatment logs and commercial sales.
 
 - AW-M02AW IN_PROGRESS: [Salt-confined biomass carbon humidity response and irradiance boundary](docs/AW-M02AW-SALT-CARBON-HUMIDITY-2026-12-29.md); retrieve matched release duration, heat and outdoor liquid, fabrication costs.
+
+- AW-M03AZ IN_PROGRESS: [Kothara rated processing versus source-specific annual budget](docs/AW-M03AZ-KOTHARA-MIXED-SOURCE-BUDGET-2026-12-29.md); measure actual source-specific catchment, storage losses, operating days and accepted output.

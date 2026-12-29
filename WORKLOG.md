@@ -692,3 +692,6 @@
 
 ## 2026-12-29 — AW-M02AW Salt-confined biomass carbon humidity response and irradiance boundary
 - [Salt-confined biomass carbon humidity response and irradiance boundary](docs/AW-M02AW-SALT-CARBON-HUMIDITY-2026-12-29.md): humidity response not universal linear and 2-sun heater not ambient solar.
+
+## 2026-12-29 — AW-M03AZ Kothara rated processing versus source-specific annual budget
+- [Kothara rated processing versus source-specific annual budget](docs/AW-M03AZ-KOTHARA-MIXED-SOURCE-BUDGET-2026-12-29.md): rain dominates hypothetical mixed annual input; rate is not annual yield.

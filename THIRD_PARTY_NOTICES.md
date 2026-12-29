@@ -651,3 +651,6 @@ DA-IICT NAAC Self Study Report 2015 printed p308–309 https://www.daiict.ac.in/
 
 ## AW-M02AW sources
 Lu Yin, Xiaojiang Mu, Hongxia Luo, Yitong Wang, Fan Zhang, Zhimiao Lu, Xiaoyang Wang, Lei Miao, Materials Today Physics 64 (2026) 102109, https://doi.org/10.1016/j.mtphys.2026.102109; author SSRN preprint https://doi.org/10.2139/ssrn.6269364, accessed 2026-12-29. Journal preview and preprint abstract only, no redistribution.
+
+## AW-M03AZ sources
+Girja Sharan, Anil Kumar Roy, Laurent Royon, Anne Mongruel, Daniel Beysens (2017) Journal of Cleaner Production 155 83–92, https://doi.org/10.1016/j.jclepro.2016.07.079, publisher preview access 2026-12-29. Historical contextual figures only; no article reproduction.
