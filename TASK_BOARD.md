@@ -525,3 +525,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M04AL IN_PROGRESS: [Saveh condensate joint microbial indicators and acidity scope](docs/AW-M04AL-SAVEH-CONDENSATE-JOINT-QUALITY-2026-12-29.md); verify analyte sample denominators, exact cross-tabs and treatment endpoints.
 
 - AW-M03BC IN_PROGRESS: [Horus campus condensate extrapolation and HVAC energy allocation](docs/AW-M03BC-HORUS-HVAC-ENERGY-ALLOCATION-2026-12-29.md); obtain actual aggregate meter, operational days and marginal recovery energy.
+
+- AW-M01AX IN_PROGRESS: [Saveh condensate sampling-event outlier denominator](docs/AW-M01AX-SAVEH-OUTLIER-DENOMINATOR-2026-12-29.md); obtain individual unit/event map and full denominator.

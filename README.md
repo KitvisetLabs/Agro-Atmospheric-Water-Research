@@ -541,3 +541,5 @@ Use [CITATION.cff](CITATION.cff) for the owner-led original research repository 
 - [AW-M04AL: Saveh condensate joint microbial indicators and acidity scope](docs/AW-M04AL-SAVEH-CONDENSATE-JOINT-QUALITY-2026-12-29.md) — 2026 primary measured overlap of two microbial indicators differs from individual prevalence.
 
 - [AW-M03BC: Horus campus condensate extrapolation and HVAC energy allocation](docs/AW-M03BC-HORUS-HVAC-ENERGY-ALLOCATION-2026-12-29.md) — Egypt 2025 institution estimate single-room-derived building extrapolation.
+
+- [AW-M01AX: Saveh condensate sampling-event outlier denominator](docs/AW-M01AX-SAVEH-OUTLIER-DENOMINATOR-2026-12-29.md) — Saveh source describes 20 events vs two units excluded, cannot equate units with observations.

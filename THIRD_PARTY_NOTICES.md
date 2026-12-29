@@ -696,3 +696,6 @@ Edris Hoseinzadeh, Aida Zendeh-Nam, Ahmad Parchekani (2026), Desalination and Wa
 
 ## AW-M03BC sources
 Amr Elbrashy, Kambiz Vafai, Abdullah Elshennawy, Manar Ayman, Ahmed Elgebaly, Maher Rashad, Water Resources Management 39 (2025) 5289–5312 https://doi.org/10.1007/s11269-025-04203-9, version of record https://d-nb.info/1370167601/34#page=1, accessed 2026-12-29. Authors' open access paper, numeric facts and original calculations only.
+
+## AW-M01AX sources
+Hoseinzadeh, Zendeh-Nam, Parchekani 2026 https://doi.org/10.1016/j.dwt.2026.101712 section3.1, accessed 2026-12-29; source facts and own arithmetic.

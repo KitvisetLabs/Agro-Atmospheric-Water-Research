@@ -737,3 +737,6 @@
 
 ## 2026-12-29 — AW-M03BC Horus campus condensate extrapolation and HVAC energy allocation
 - [Horus campus condensate extrapolation and HVAC energy allocation](docs/AW-M03BC-HORUS-HVAC-ENERGY-ALLOCATION-2026-12-29.md): full HVAC input versus allocated recovery share kept separate.
+
+## 2026-12-29 — AW-M01AX Saveh condensate sampling-event outlier denominator
+- [Saveh condensate sampling-event outlier denominator](docs/AW-M01AX-SAVEH-OUTLIER-DENOMINATOR-2026-12-29.md): conditional removal calculation differs from prose and does not justify correction.

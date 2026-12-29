@@ -1,0 +1,13 @@
+{
+  "status": "SOURCE_EVENT_UNIT_SCOPE",
+  "source": "https://doi.org/10.1016/j.dwt.2026.101712",
+  "events": 20,
+  "mean_ml": 322.5,
+  "min_ml": 50,
+  "max_ml": 500,
+  "warm_days": 120,
+  "low_units": 2,
+  "reported_excluded_mean_ml": 342,
+  "actual_unit_event_mapping": null,
+  "actual_daily_accepted": null
+}
