@@ -413,3 +413,6 @@
 
 ## 2026-12-29 — AW-M02AC Indonesian thermoelectric test and cross-study SEC comparability
 - [Indonesian thermoelectric test and cross-study SEC comparability](docs/AW_M02AC_INDONESIA_TEC_SEC_2026-12-29.md): 10685.4 kWh/m3→10.6854 kWh/L, observed 3.3–9.3 mL/h, natural inputs and regression cannot justify unbounded extrapolation.
+
+## 2026-12-29 — AW-M01AE Thai evidence families and machine-readable comparison readiness
+- [Thai evidence families and machine-readable comparison readiness](docs/AW_M01AE_THAI_EVIDENCE_READINESS_2026-12-29.md): actual 7 exact linked blobs and 5 unique source families; all local outcome gates unknown, no doubled trial counts.

@@ -1,0 +1,95 @@
+{
+  "status": "thai_reference_readiness_matrix_not_local_validation",
+  "snapshot_commit": "263619b46078480ea7cae236ead424ebea887c34",
+  "records": [
+    {
+      "path": "docs/aw_m02aa_durian_paired_stats.json",
+      "blob": "a0182498ddbaa37413f46d1c590aae08047baa5d",
+      "status": "published_thai_field_paired_statistics_conflict",
+      "source": "https://doi.org/10.55003/ETH.430201"
+    },
+    {
+      "path": "docs/aw_g03n_durian_payback_boundary.json",
+      "blob": "9ea058fd594191e5837acf3677406494ce3a5524",
+      "status": "published_thai_field_cost_inputs_conditional_payback_audit",
+      "source": "https://doi.org/10.55003/ETH.430201"
+    },
+    {
+      "path": "docs/aw_g03o_durian_replicate_denominator.json",
+      "blob": "fa9449f1e998274b10f5775d4863225d90c87b91",
+      "status": "source_replication_and_ambiguous_volume_denominator",
+      "source": "https://doi.org/10.55003/ETH.430201"
+    },
+    {
+      "path": "docs/aw_m03ac_maejo_payback_upper_bound.json",
+      "blob": "be3cef8d60ce6dfde47f25b1b59b15ae3b9138ee",
+      "status": "primary_thai_prototype_and_published_model_scope_audit",
+      "source": "https://www.reca.or.th/wp-content/uploads/2025/05/J-REC-Vol-1-2568.pdf"
+    },
+    {
+      "path": "docs/aw_m03ad_thai_register_capacity.json",
+      "blob": "ba956e3c1a9a818315046673f099dbd1bfefa392",
+      "status": "dated_official_registry_rated_not_measured",
+      "source": "https://innovation.bb.go.th/item/07/0702/07020036"
+    },
+    {
+      "path": "docs/aw_m04u_yala_pilot_quality.json",
+      "blob": "ae92c46d40d8ce2a6687512e4fef422fb589d75f",
+      "status": "public_agency_pilot_report_not_independent_lab_certification",
+      "source": "https://www.sbpac.go.th/home/?p=158978"
+    },
+    {
+      "path": "docs/aw_m02ab_sut_peltier_recovery.json",
+      "blob": "344ee9bc19033154b9947a4b02e551a209e736e0",
+      "status": "historical_thai_lab_runs_actual_vs_calculated",
+      "source": "https://sutir.sut.ac.th/jspui/handle/123456789/6960"
+    }
+  ],
+  "disjoint_families": [
+    {
+      "key": "durian_90_day",
+      "records": [
+        0,
+        1,
+        2
+      ],
+      "role": "field_study_with_conflicts"
+    },
+    {
+      "key": "maejo",
+      "records": [
+        3
+      ],
+      "role": "prototype_plus_economic_model"
+    },
+    {
+      "key": "thai_register",
+      "records": [
+        4
+      ],
+      "role": "dated_rating"
+    },
+    {
+      "key": "yala",
+      "records": [
+        5
+      ],
+      "role": "agency_pilot_report"
+    },
+    {
+      "key": "sut",
+      "records": [
+        6
+      ],
+      "role": "historical_short_lab_runs"
+    }
+  ],
+  "local_actual": {
+    "quantity": null,
+    "accepted_fraction": null,
+    "full_paid_cost": null,
+    "lifetime": null,
+    "matched_demand": null
+  },
+  "admission": "No family meets local evidence requirements; do not count three analyses of same durian experiment as independent trials."
+}

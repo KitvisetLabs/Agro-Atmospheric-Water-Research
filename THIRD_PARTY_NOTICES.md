@@ -399,3 +399,6 @@ Original source navigation tool; uses only existing indexed records and owner co
 
 ## AW-M02AC sources
 - Tri Ayodha Ajiwiguna, Nurwulan Fitriyanti, Mukhammad Ramdlan Kirom, Khoirul Tri Aprilianto, Muh Fahri Bahtiar, Alfiah Zalfa Tsabitah, Vigo Raihan Siradj, [J. Phys.: Conf. Ser. 3188 012024](https://doi.org/10.1088/1742-6596/3188/1/012024), 2026, [primary PDF](https://iopscience.iop.org/article/10.1088/1742-6596/3188/1/012024/pdf), pp3–5, CC BY 4.0, accessed 29 Dec. Hadkhuntod, Wanon & Muangsan [ETH 430201](https://doi.org/10.55003/ETH.430201) 2026, §4.4, numerical facts only.
+
+## AW-M01AE sources
+- Direct original sources: Hadkhuntod et al [ETH430201](https://doi.org/10.55003/ETH.430201); Wongsatiam et al [J-REC 2568](https://www.reca.or.th/wp-content/uploads/2025/05/J-REC-Vol-1-2568.pdf#page=9); Thai Bureau of Budget [Register 07020036](https://innovation.bb.go.th/item/07/0702/07020036); SBPAC [Yala pilot](https://www.sbpac.go.th/home/?p=158978); Phungmuang [SUT thesis](https://sutir.sut.ac.th/jspui/handle/123456789/6960). Rights and versions as described in each referenced packet; original crosswalk, no source text copied.
