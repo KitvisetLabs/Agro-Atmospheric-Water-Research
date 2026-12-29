@@ -745,3 +745,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-G03AW IN_PROGRESS: [Eritrea whole-program budget versus usable seasonal output](docs/AW_G03AW_ERITREA_PROGRAM_BUDGET_SCOPE.md); obtain actual costs, allocation, maintenance, usable season yield and source-separated budget.
 
 - AW-M01BU IN_PROGRESS: [Bolivia flow-meter month versus daily denominator](docs/AW_M01BU_BOLIVIA_FLOWMETER_CALENDAR_SCOPE.md); obtain exact meter-day coverage, precipitation separation and actual metered sink volumes.
+
+- AW-M02BV IN_PROGRESS: [Internally cooled sorbent thermal energy and net-water boundary](docs/AW_M02BV_INTERNAL_COOLING_HEAT_SCOPE.md); obtain matched heat/electricity and consumptive cooling-water mass balance.

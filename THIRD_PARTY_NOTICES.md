@@ -1026,3 +1026,6 @@ Wasserstiftung [project record](https://www.wasserstiftung.de/en/projects/eritre
 
 ## AW-M01BU sources
 Zabalketa, ICO, Wasserstiftung & Munich Re Foundation (2024), [primary project report](https://www.munichre-foundation.org/content/dam/munichre/foundation/publications/fog-nets/FOG-WATER-BOLIVIA_eng.pdf/_jcr_content/renditions/original./FOG-WATER-BOLIVIA_eng.pdf#page=48), printed pp46–49 Table5 and flowmeter result; [project page](https://www.munichre-foundation.org/en/climate-adaptation/archive/fognets/bolivia-review-2024.html); citation and facts only.
+
+## AW-M02BV sources
+Feng, Ge, Li, Wang & Ge (2024), [publisher abstract and snippets](https://doi.org/10.1016/j.watres.2024.122293); original numerical interpretation, rights unconfirmed for full text.

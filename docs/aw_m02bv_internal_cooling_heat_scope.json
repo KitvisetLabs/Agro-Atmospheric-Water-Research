@@ -1,0 +1,51 @@
+{
+  "id": "AW-M02BV",
+  "owner": "Kanutsanan Pongpanna",
+  "source": "https://doi.org/10.1016/j.watres.2024.122293",
+  "access": "2026-12-30",
+  "reported": {
+    "gain": [
+      1.75,
+      9.96
+    ],
+    "desorb_C": [
+      45,
+      62
+    ],
+    "productivity": [
+      0.77,
+      3.98
+    ],
+    "thermal_MJ_kg": [
+      7.7,
+      30.4
+    ],
+    "RH": [
+      20,
+      80
+    ]
+  },
+  "converted_thermal_kWh_kg": [
+    2.138888888888889,
+    8.444444444444445
+  ],
+  "toy": {
+    "gross": 1,
+    "q": 0.8,
+    "cooling_loss_cases": [
+      0,
+      0.4,
+      0.8,
+      1
+    ],
+    "net_sink": [
+      0.8,
+      0.4,
+      0,
+      -0.2
+    ]
+  },
+  "actual_electric_SEC": null,
+  "actual_cooling_loss": null,
+  "actual_accepted": null
+}

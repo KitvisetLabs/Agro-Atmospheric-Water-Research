@@ -761,3 +761,5 @@ Use [CITATION.cff](CITATION.cff) for the owner-led original research repository 
 - [AW-G03AW: Eritrea whole-program budget versus usable seasonal output](docs/AW_G03AW_ERITREA_PROGRAM_BUDGET_SCOPE.md) — Eritrea whole-program budget versus usable seasonal output.
 
 - [AW-M01BU: Bolivia flow-meter month versus daily denominator](docs/AW_M01BU_BOLIVIA_FLOWMETER_CALENDAR_SCOPE.md) — Bolivia flow-meter month versus daily denominator.
+
+- [AW-M02BV: Internally cooled sorbent thermal energy and net-water boundary](docs/AW_M02BV_INTERNAL_COOLING_HEAT_SCOPE.md) — Internally cooled sorbent thermal energy and net-water boundary.

@@ -1071,3 +1071,6 @@
 
 ## 2026-12-30 — AW-M01BU Bolivia flow-meter month versus daily denominator
 - [Bolivia flow-meter month versus daily denominator](docs/AW_M01BU_BOLIVIA_FLOWMETER_CALENDAR_SCOPE.md): Veladero School flowmeter 35704L October2022 over102.6m² and128 users; report1190L/day corresponds 30 days, whereas calendar October31 gives1151.742 L/day, 11.2255L/m²/da.
+
+## 2026-12-30 — AW-M02BV Internally cooled sorbent thermal energy and net-water boundary
+- [Internally cooled sorbent thermal energy and net-water boundary](docs/AW_M02BV_INTERNAL_COOLING_HEAT_SCOPE.md): Coated adsorber internal cooling reported productivity gain1.75–9.96×, 45–62°C desorption; system range0.77–3.98 L/kg sorbent/day and thermal7.7–30.4 MJ/kg over20–80%RH. .
