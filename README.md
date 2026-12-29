@@ -717,3 +717,5 @@ Use [CITATION.cff](CITATION.cff) for the owner-led original research repository 
 - [AW-M03BV: Pollen shell sorbent paired outdoor capture and liquid](docs/AW_M03BV_POLLEN_PAIRED_CAPTURE_RELEASE.md) — Pollen shell sorbent paired outdoor capture and liquid.
 
 - [AW-M04BC: Namibia fog TDS measured range and unmeasured fluoride](docs/AW_M04BC_NAMIBIA_TDS_FLUORIDE_SCOPE.md) — Namibia fog TDS measured range and unmeasured fluoride.
+
+- [AW-G03AS: Commercial AWG warm-dry modeled fixed-cost crossover](docs/AW_G03AS_BAGHERI_FIXED_ENERGY_CROSSOVER.md) — Commercial AWG warm-dry modeled fixed-cost crossover.

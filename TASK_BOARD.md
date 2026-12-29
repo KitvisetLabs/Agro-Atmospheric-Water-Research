@@ -701,3 +701,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M03BV IN_PROGRESS: [Pollen shell sorbent paired outdoor capture and liquid](docs/AW_M03BV_POLLEN_PAIRED_CAPTURE_RELEASE.md); Get exact repeated cycle mass, total device and collected water quality at point of use.
 
 - AW-M04BC IN_PROGRESS: [Namibia fog TDS measured range and unmeasured fluoride](docs/AW_M04BC_NAMIBIA_TDS_FLUORIDE_SCOPE.md); Measure paired pre/post flush analytes and independent microbial/end-use eligibility, record discarded liters.
+
+- AW-G03AS IN_PROGRESS: [Commercial AWG warm-dry modeled fixed-cost crossover](docs/AW_G03AS_BAGHERI_FIXED_ENERGY_CROSSOVER.md); Compare matched seasonal measured liters/full cost and carry zero-yield energy as unallocated until observed.

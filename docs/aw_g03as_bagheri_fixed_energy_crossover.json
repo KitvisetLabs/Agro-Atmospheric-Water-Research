@@ -1,0 +1,29 @@
+{
+  "id": "AW-G03AS",
+  "status": "in_progress_source_scope",
+  "source": "https://doi.org/10.1016/j.wri.2018.08.001",
+  "reported": {
+    "A2": {
+      "l_h": 0.12,
+      "sec": 4.77
+    },
+    "A3": {
+      "l_h": 0.11,
+      "sec": 4.66
+    },
+    "reported_yield_accuracy_kg_h": 0.01,
+    "historic_tariff_CAD_kwh": 0.1127
+  },
+  "toy": {
+    "common_fixed_cad_h": [
+      0,
+      0.03
+    ]
+  },
+  "derived": {
+    "threshold": 0.01636403999999991
+  },
+  "actual_tariff": null,
+  "actual_annual_lcow": null,
+  "actual_accepted": null
+}

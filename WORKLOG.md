@@ -1005,3 +1005,6 @@
 
 ## 2026-12-30 — AW-M04BC Namibia fog TDS measured range and unmeasured fluoride
 - [Namibia fog TDS measured range and unmeasured fluoride](docs/AW_M04BC_NAMIBIA_TDS_FLUORIDE_SCOPE.md): Namibia fog TDS measured range and unmeasured fluoride; source-scoped checks, no local evidence.
+
+## 2026-12-30 — AW-G03AS Commercial AWG warm-dry modeled fixed-cost crossover
+- [Commercial AWG warm-dry modeled fixed-cost crossover](docs/AW_G03AS_BAGHERI_FIXED_ENERGY_CROSSOVER.md): Commercial AWG warm-dry modeled fixed-cost crossover; source-scoped checks, no local evidence.

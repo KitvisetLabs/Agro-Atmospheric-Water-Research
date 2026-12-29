@@ -960,3 +960,6 @@ Kunjuan Lu, Chenjue Liu, Jing Liu, Yi He, Xinlong Tian, Zhongxin Liu, Yang Cao, 
 
 ## AW-M04BC sources
 Shanyengana et al. (2002), DOI https://doi.org/10.1016/S0169-8095(02)00096-0, [primary PDF p257 Table1](https://sadc-gla.org/sadcreports/NAM13Namibia%20fogwater.pdf#page=7); publisher copyright retained, selected facts only.
+
+## AW-G03AS sources
+Farshid Bagheri (2018), Water Resources and Industry20:23–28 DOI https://doi.org/10.1016/j.wri.2018.08.001 Tables2/3 and uncertainty. Open publisher; numeric facts and derived only.
