@@ -1,0 +1,21 @@
+{
+  "source": "https://doi.org/10.1016/j.coldregions.2026.104864",
+  "period_start": "2022-12-22",
+  "period_end": "2023-03-20",
+  "active_nights": 61,
+  "frost_nights": 59,
+  "dew_nights": 2,
+  "reported_cumulative_improvement_pct": 59.3,
+  "weak_dew_gain_pct_range": [
+    18,
+    35
+  ],
+  "night_cooling_C_range": [
+    0.5,
+    1.1
+  ],
+  "synthetic_cost_ratio": 1.5,
+  "actual_cumulative_L": null,
+  "actual_missing_nights_reason": null,
+  "actual_local_L": null
+}

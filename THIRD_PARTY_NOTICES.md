@@ -336,3 +336,6 @@ Nie, Xia, Yuan, Bai & Zhang, Journal of Colloid and Interface Science 724(3):141
 
 ## AW-M03Z sources
 Chao, Liu, Zhou, Wei, Li, Yang, Wang, Du & Yan, Chemical Engineering Journal 534,175276 (15 Apr 2026), https://doi.org/10.1016/j.cej.2026.175276, indexed publisher abstract and highlights; rights unverified, facts only.
+
+## AW-M01AA sources
+Forouzandeh, Ghaneian, Abouee Mehrizi, Fallahzadeh & Ebrahimi, Cold Regions Science and Technology 246:104864 (May 2026), https://doi.org/10.1016/j.coldregions.2026.104864; indexed abstract and section snippets, rights unverified and numerical facts only.

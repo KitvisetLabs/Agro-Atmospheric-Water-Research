@@ -346,3 +346,6 @@
 
 ## 2026-12-29 — AW-M03Z Nanoporous membrane outdoor yield versus projected annual material cost
 - [Nanoporous membrane outdoor yield versus projected annual material cost](docs/AW_M03Z_NANOPOROUS_STORAGE_COST_2026-12-29.md): actual outdoor average and projected global annual yield imply 4.72x denominator difference; independent lower-bound cost.
+
+## 2026-12-29 — AW-M01AA Cold-region frost-dominant passive collector return versus dew transfer
+- [Cold-region frost-dominant passive collector return versus dew transfer](docs/AW_M01AA_FROST_DEW_TRANSFER_2026-12-29.md): primary field panel conditions, active-night selection and frost/dew premium reversal.

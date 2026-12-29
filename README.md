@@ -302,3 +302,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [Shared owner corpus 29-source routing](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/c1e3f4e121d39ab66fe93091290ad785daf9537e/research/LM-COMMON-CORPUS-29-R01.md) — use exact public source/record locators from the common corpus; AW-M03X and AW-G03L are substantive local integrations, never a substitute for field evidence or authorization.
 
 - [AW-M03Z: Nanoporous membrane outdoor yield versus projected annual material cost](docs/AW_M03Z_NANOPOROUS_STORAGE_COST_2026-12-29.md) — 2026 membrane storage result separated from global annual projection and price of material.
+
+- [AW-M01AA: Cold-region frost-dominant passive collector return versus dew transfer](docs/AW_M01AA_FROST_DEW_TRANSFER_2026-12-29.md) — 61 valid winter nights dominated by frost; material premium supported only under same accepted yield and duty.
