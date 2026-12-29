@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "d9506eab6b244c2db33cee377e6a223ea81ae6ff",
-  "coverage": "260 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "36bb4a0fcacfcf2926ede6fced7f89527379e627",
+  "coverage": "264 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -3134,6 +3134,54 @@
       ],
       "scripts": [
         "scripts/aw_g03ai_dual_utility_accepted_cost.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03BM",
+      "document": "docs/AW_M03BM_EARLY_HYDROGEL_FIELD_SCALE.md",
+      "program": "AW-M03",
+      "records": [
+        "docs/aw_m03bm_early_hydrogel_field_scale.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03bm_early_hydrogel_field_scale.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02BH",
+      "document": "docs/AW_M02BH_PASSIVE_DEVICE_RECOVERY.md",
+      "program": "AW-M02",
+      "records": [
+        "docs/aw_m02bh_passive_device_recovery.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02bh_passive_device_recovery.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03AJ",
+      "document": "docs/AW_G03AJ_SORBENT_AMORTIZATION_SCOPE.md",
+      "program": "AW-G03",
+      "records": [
+        "docs/aw_g03aj_sorbent_amortization_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03aj_sorbent_amortization_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01BG",
+      "document": "docs/AW_M01BG_PERU_SEASONAL_FOG_SCOPE.md",
+      "program": "AW-M01",
+      "records": [
+        "docs/aw_m01bg_peru_seasonal_fog_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01bg_peru_seasonal_fog_scope.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -7450,6 +7498,78 @@
         "actual_lcow"
       ],
       "declared_status": null
+    },
+    {
+      "path": "docs/aw_m03bm_early_hydrogel_field_scale.json",
+      "blob": "a58785e1716ac4a38a30c6882bfb385aadc14193",
+      "top_level_fields": [
+        "source",
+        "dry_sorbent_g",
+        "collected_g",
+        "release_hours",
+        "conditional_target_g",
+        "conditional_required_sorbent_g",
+        "material_cost_estimate_usd",
+        "actual_daily_output",
+        "actual_accepted_cost"
+      ],
+      "declared_status": null
+    },
+    {
+      "path": "docs/aw_m02bh_passive_device_recovery.json",
+      "blob": "0e9aa3e773f013b1572a1126c0ef7a70a1a20c50",
+      "top_level_fields": [
+        "source",
+        "outer_m",
+        "dry_sorbent_g",
+        "device_mass_g",
+        "field_gain_g",
+        "field_liquid_ml",
+        "early_liquid_ml",
+        "field_range_g_day",
+        "reported_area_values",
+        "conditional_recovery",
+        "conditional_outer_area_max_ml_m2_day",
+        "actual_solar_area_m2",
+        "actual_accepted_l"
+      ],
+      "declared_status": null
+    },
+    {
+      "path": "docs/aw_g03aj_sorbent_amortization_scope.json",
+      "blob": "f652b249535e87af8cefaf3a0829c097500f9ce0",
+      "top_level_fields": [
+        "source",
+        "reported_sorbent_cost_for_kg_capacity_usd",
+        "reported_cycling_stability_cycles",
+        "reported_cost_usd_per_kg",
+        "conditional_cost_at_equal_10_cycles",
+        "conditional_cycle_equivalent",
+        "conditional_15_cycles_cost",
+        "actual_cost_basis",
+        "actual_lifetime",
+        "actual_accepted_lcow"
+      ],
+      "declared_status": null
+    },
+    {
+      "path": "docs/aw_m01bg_peru_seasonal_fog_scope.json",
+      "blob": "4f0e1ae1518c566ad36a2f002f84b0b4a2703ec9",
+      "top_level_fields": [
+        "source",
+        "days_each",
+        "rainy_total_l",
+        "dry_total_l",
+        "rainy_daily_range",
+        "dry_daily_range",
+        "rainy_mean",
+        "dry_mean",
+        "dry_rainy_ratio",
+        "mesh_area",
+        "actual_accepted_l",
+        "annual_yield"
+      ],
+      "declared_status": null
     }
   ],
   "snapshot_blob_index": {
@@ -8241,6 +8361,18 @@
     "scripts/aw_m01bf_braid_cover_cost.test.mjs": "98ce52a2ef31d69bcc00c4b4e48c2270f4607167",
     "docs/AW_G03AI_DUAL_UTILITY_ACCEPTED_COST.md": "b84bc516cc96f50b28fa98c3946951df6d69513c",
     "docs/aw_g03ai_dual_utility_accepted_cost.json": "b52d1e7a691a65ad0d92ce91e4d5b29c10492f48",
-    "scripts/aw_g03ai_dual_utility_accepted_cost.test.mjs": "b41298790862025c3a568974a454609638e4d7fc"
+    "scripts/aw_g03ai_dual_utility_accepted_cost.test.mjs": "b41298790862025c3a568974a454609638e4d7fc",
+    "docs/AW_M03BM_EARLY_HYDROGEL_FIELD_SCALE.md": "3c44cff723a466958246620f8b2aca3d7dd18127",
+    "docs/aw_m03bm_early_hydrogel_field_scale.json": "a58785e1716ac4a38a30c6882bfb385aadc14193",
+    "scripts/aw_m03bm_early_hydrogel_field_scale.test.mjs": "b8c5f433ccb3d9da666fe6700113c1b9d9c77f59",
+    "docs/AW_M02BH_PASSIVE_DEVICE_RECOVERY.md": "4d785c1d2d65ea1a099265d8af9e0e7e92a17474",
+    "docs/aw_m02bh_passive_device_recovery.json": "0e9aa3e773f013b1572a1126c0ef7a70a1a20c50",
+    "scripts/aw_m02bh_passive_device_recovery.test.mjs": "a5ae498e01e97fe8de3c65d378efe825952c37ef",
+    "docs/AW_G03AJ_SORBENT_AMORTIZATION_SCOPE.md": "aedd4f9e7f1086ac797bb3728aef248f0889cbb1",
+    "docs/aw_g03aj_sorbent_amortization_scope.json": "f652b249535e87af8cefaf3a0829c097500f9ce0",
+    "scripts/aw_g03aj_sorbent_amortization_scope.test.mjs": "c29d04a298bef31be98a0afece0b00ac8e75be1a",
+    "docs/AW_M01BG_PERU_SEASONAL_FOG_SCOPE.md": "295480fa29ab0073b0017e3513b688c8af8cc136",
+    "docs/aw_m01bg_peru_seasonal_fog_scope.json": "4f0e1ae1518c566ad36a2f002f84b0b4a2703ec9",
+    "scripts/aw_m01bg_peru_seasonal_fog_scope.test.mjs": "99c84967cc9e7b59feb9d21dbeb27ab236f41c15"
   }
 }
