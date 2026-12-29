@@ -84,3 +84,8 @@ Do not interpret an empty table as confirmation that the repository contains no 
 ## AW-M01I references
 - E033 Rafael Espino, Aaron Llanos, Mario Aylas, Harold Castro, Franz Carrasco, Mauricio Matos, [ETASR 16(5),39797–39803 (2026)](https://doi.org/10.48084/etasr.20234), CC BY 4.0 publication; limited facts/independent calculations. Accessed 2026-12-29.
 - E034 Seyedmahmood Kia, Ali Jahangiri, Mohammad Ameri, [Results in Engineering 110960 (2026)](https://doi.org/10.1016/j.rineng.2026.110960); Creative Commons indicated, exact license unverified; cite facts only. Accessed 2026-12-29.
+
+## AW-M02F sources
+- E035 Ngoc Thuy Nguyen, Van Danh Truong, Xuan Khoi Nguyen, Duong Khai Nguyen, Gia Bao Vo Nguyen, Nhu Huynh N. Le, DongQuy Hoang, [Article date 2026-10-21; Water Research 309 Part A,127184, print issue 2027-01-15; PMID 42925756, publisher abstract](https://doi.org/10.1016/j.watres.2026.127184); reuse permission not established, facts/citation only. Accessed 2026-12-29.
+- E036 Lizheng Jin, Zheng Yang, Qing Liu, Jingyi Sun, Boyu Liu, Zheyu Gui, Yue Wu, Kangxin Zhu, Lvfu Song, Xi Chen, Xin Zheng, Sai Wu, Zhehong Shen, Hao Chen, Yajun Pang, [Chemical Engineering Journal 524,169134 (2025), publisher abstract](https://doi.org/10.1016/j.cej.2025.169134); reuse permission not established, facts/citation only. Accessed 2026-12-29.
+- E037 G. Raveesh, R. Goyal, S.K. Tyagi, [Separation and Purification Technology 356 Part A,129820 (2025), abstract and conflict disclosure](https://doi.org/10.1016/j.seppur.2024.129820); reuse permission not established; patent pending disclosed, facts/citation only. Accessed 2026-12-29.

@@ -97,3 +97,6 @@
 
 ## 2026-12-29 — AW-M01I active condensation field and controlled tests
 - [Source audit](docs/AW_M01I_ACTIVE_COOLING_COMPARISON_2026-12-29.md) from Espino et al. (https://doi.org/10.48084/etasr.20234) and Kia et al. (https://doi.org/10.1016/j.rineng.2026.110960); six paired strict range separations, source inconsistencies preserved, 21 checks.
+
+## 2026-12-29 — AW-M02F agriculture residue actual source limits
+- [Primary source evidence and test](docs/AW_M02F_AGRICULTURAL_RESIDUE_EVIDENCE_2026-12-29.md) from Nguyen et al. (https://doi.org/10.1016/j.watres.2026.127184), Jin et al. (https://doi.org/10.1016/j.cej.2025.169134), Raveesh et al. (https://doi.org/10.1016/j.seppur.2024.129820); actual linked outdoor straw gross ratio .5589, unmatched output rejected, 15 checks.

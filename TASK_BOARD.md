@@ -133,3 +133,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M04D IN_PROGRESS: four persisted source regression groups (53 in-memory assertions), source JSON change paths added to existing model CI. Original primary-source evidence/rights stay in each packet; actual local values remain null.
 
 - AW-M01I IN_PROGRESS: [active-condensation source audit](docs/AW_M01I_ACTIVE_COOLING_COMPARISON_2026-12-29.md), 21 test assertions; source numeric disagreements and boundary restrictions; actual local LCOW null.
+
+- AW-M02F IN_PROGRESS: [rice husk, straw, bagasse primary studies](docs/AW_M02F_AGRICULTURAL_RESIDUE_EVIDENCE_2026-12-29.md); 15 source/missingness assertions, only matched gross collection derived; actual material, quality, local LCOW null.

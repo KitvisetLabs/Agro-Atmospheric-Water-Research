@@ -1,0 +1,81 @@
+{
+  "task_id": "AW-M02F",
+  "input_main": "fb81a69224861f91ea1f0cf0491881ba12517209",
+  "sources": [
+    {
+      "id": "E035",
+      "authors": "Ngoc Thuy Nguyen, Van Danh Truong, Xuan Khoi Nguyen, Duong Khai Nguyen, Gia Bao Vo Nguyen, Nhu Huynh N. Le, DongQuy Hoang",
+      "doi": "https://doi.org/10.1016/j.watres.2026.127184",
+      "version": "Article date 2026-10-21; Water Research 309 Part A,127184, print issue 2027-01-15; PMID 42925756, publisher abstract",
+      "rights": "reuse permission not established, facts/citation only",
+      "accessed": "2026-12-29"
+    },
+    {
+      "id": "E036",
+      "authors": "Lizheng Jin, Zheng Yang, Qing Liu, Jingyi Sun, Boyu Liu, Zheyu Gui, Yue Wu, Kangxin Zhu, Lvfu Song, Xi Chen, Xin Zheng, Sai Wu, Zhehong Shen, Hao Chen, Yajun Pang",
+      "doi": "https://doi.org/10.1016/j.cej.2025.169134",
+      "version": "Chemical Engineering Journal 524,169134 (2025), publisher abstract",
+      "rights": "reuse permission not established, facts/citation only",
+      "accessed": "2026-12-29"
+    },
+    {
+      "id": "E037",
+      "authors": "G. Raveesh, R. Goyal, S.K. Tyagi",
+      "doi": "https://doi.org/10.1016/j.seppur.2024.129820",
+      "version": "Separation and Purification Technology 356 Part A,129820 (2025), abstract and conflict disclosure",
+      "rights": "reuse permission not established; patent pending disclosed, facts/citation only",
+      "accessed": "2026-12-29"
+    }
+  ],
+  "rice_husk": {
+    "liquid_uptake_percent": 614,
+    "vapor_low_percent": 3.86,
+    "vapor_high_percent": 50.32,
+    "rh_range_percent": [
+      45,
+      90
+    ],
+    "desorbed_fraction_reported_lower_bound": 0.96,
+    "blank_comparison_approx_factor": 1.75,
+    "blank_absolute_L": null,
+    "water_quality_verification": null
+  },
+  "straw": {
+    "outdoor_adsorbed_kg_per_kg": 0.81,
+    "condensed_fraction_of_adsorbed": 0.69,
+    "other_range_uptake_kg_kg": [
+      0.5,
+      1.29
+    ],
+    "rh_range_percent": [
+      30,
+      90
+    ],
+    "evaporation_rate_kg_m2_h": 0.82
+  },
+  "bagasse": {
+    "uptake_kg_kg": 1.2,
+    "rh_percent": 60,
+    "temp_C": 25,
+    "kinetic_fraction_lower_bound": 0.8,
+    "kinetic_duration_min": 90,
+    "desorbed_1sun_lower_bound": 0.93,
+    "desorbed_half_sun_lower_bound": 0.85,
+    "desorption_duration_min": 60,
+    "matching_conditions_and_collected_water": null
+  },
+  "derived": {
+    "rice_liquid_uptake_kg_kg": 6.14,
+    "rice_vapor_uptake_kg_kg": [
+      0.0386,
+      0.5032
+    ],
+    "straw_outdoor_collected_kg_kg": 0.5589,
+    "straw_adsorbed_not_collected_kg_kg": 0.25110000000000005,
+    "bagasse_90min_strict_lower_kg_kg": 0.96
+  },
+  "actual_local_residue_supply_cost": null,
+  "actual_local_usable_water": null,
+  "actual_local_LCOW": null,
+  "actual_pangola_material_test": null
+}
