@@ -246,3 +246,6 @@ Knapczyk-Korczak, Marszalik, Gajek & Stachewicz, Polymers 18(3),425 (2026), http
 
 ## AW-M04M sources
 Beiderwieden, Wrzesinsky & Klemm, HESS 9,185–191 (2005), https://doi.org/10.5194/hess-9-185-2005; CC BY-NC-SA 2.5 source, only limited numerical facts and independent arithmetic.
+
+## AW-G03F sources
+Krailert Taweekul, Khon Kaen Agriculture Journal 48(2):453–460 (2020), https://doi.org/10.14456/kaj.2020.41; publisher PDF https://ag2.kku.ac.th/kaj/PDF.cfm?filename=21_171_48_2+1.pdf&id=4191&keeptrack=10; rights unverified, independent factual analysis only.

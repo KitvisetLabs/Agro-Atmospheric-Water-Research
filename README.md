@@ -240,3 +240,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M01U: Hybrid fog fiber gross collection and mechanical tradeoff](docs/AW_M01U_HYBRID_FIBER_COLLECTION_BOUNDARY_2026-12-29.md) — actual retained-water-inclusive rate plus fivefold toughness loss, independent usable-output reversal.
 
 - [AW-M04M: Tropical fog versus rain chemistry censoring and exposure](docs/AW_M04M_TROPICAL_FOG_RAIN_CHEMISTRY_2026-12-29.md) — field samples excluded after dry periods, distinct intervals and censored analyte yield different chemical risks.
+
+- [AW-G03F: Khon Kaen metered water fee and sponsor-cost boundary](docs/AW_G03F_KHON_KAEN_FEE_COST_AUDIT_2026-12-29.md) — historical existing-water fee is not full cost; source revenue totals and payback unsupported.

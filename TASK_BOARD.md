@@ -229,3 +229,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M01U IN_PROGRESS: [Hybrid fog fiber gross collection and mechanical tradeoff](docs/AW_M01U_HYBRID_FIBER_COLLECTION_BOUNDARY_2026-12-29.md); verify directly collected fraction, weathered tensile behavior and water quality in matched natural fog before cost claim.
 
 - AW-M04M IN_PROGRESS: [Tropical fog versus rain chemistry censoring and exposure](docs/AW_M04M_TROPICAL_FOG_RAIN_CHEMISTRY_2026-12-29.md); measure paired source volumes, first-flush and analytes with sample-level IDs; no local approval.
+
+- AW-G03F IN_PROGRESS: [Khon Kaen metered water fee and sponsor-cost boundary](docs/AW_G03F_KHON_KAEN_FEE_COST_AUDIT_2026-12-29.md); seek actual water deliveries, paid labor/capital and independent net margin for any farm comparator.

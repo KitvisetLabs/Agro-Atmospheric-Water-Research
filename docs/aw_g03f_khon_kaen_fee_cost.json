@@ -1,0 +1,42 @@
+{
+  "source": "https://doi.org/10.14456/kaj.2020.41",
+  "site_source": "https://li01.tci-thaijo.org/index.php/agkasetkaj/article/view/251226",
+  "study_period": "2017-07 to 2018-06",
+  "households": 135,
+  "fee_Baht_m3": [
+    5,
+    2
+  ],
+  "sponsored_capital_Baht": 3238000,
+  "labor_contributed": true,
+  "reported_average_income_before": 16340,
+  "reported_average_income_after": 26563,
+  "abstract_total": 3586758,
+  "body_total": 3886758,
+  "village_counts": [
+    31,
+    32,
+    28,
+    44
+  ],
+  "village_means": [
+    28170,
+    27136,
+    27819,
+    26127
+  ],
+  "village_totals": [
+    782674,
+    870756,
+    781336,
+    1451992
+  ],
+  "synthetic_recovery_years": 10,
+  "local_actual": {
+    "price": null,
+    "deliveries": null,
+    "water_source": null,
+    "LCOW": null,
+    "net_margin": null
+  }
+}

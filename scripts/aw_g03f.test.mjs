@@ -1,0 +1,5 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+const read=()=>JSON.parse(readFileSync(new URL('../docs/aw_g03f_khon_kaen_fee_cost.json',import.meta.url),'utf8'));
+test('paid fee and revenue scope',()=>{const d=read(),sum=x=>x.reduce((a,b)=>a+b,0);assert(sum(d.village_counts)===d.households);assert(sum(d.village_totals)===d.body_total);assert(d.body_total-d.abstract_total===300000);assert(d.reported_average_income_after*d.households===3586005);assert(d.abstract_total-d.reported_average_income_after*d.households===753);assert(sum(d.village_counts.map((n,i)=>n*d.village_means[i]))===3670142);assert(d.village_totals[3]-44*d.village_means[3]===302404);assert(d.reported_average_income_after-d.reported_average_income_before===10223);assert(d.households*10223===1380105);assert(d.sponsored_capital_Baht/(d.households*10223)>2);assert(d.fee_Baht_m3[1]/1000===.002);assert(1-d.fee_Baht_m3[1]/d.fee_Baht_m3[0]===.6);assert(d.sponsored_capital_Baht/d.synthetic_recovery_years/d.fee_Baht_m3[1]===161900);assert(d.labor_contributed);assert(Object.values(d.local_actual).every(x=>x===null));});
