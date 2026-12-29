@@ -1,0 +1,5 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+const read=()=>JSON.parse(readFileSync(new URL('../docs/aw_m03v_condenser_net_water.json',import.meta.url),'utf8'));
+test("paired output and price products are conditional",()=>{const d=read(),a=d.air,w=d.water;assert(Math.abs(w.max_L_day-a.L_day-.79)<1e-9);assert(Math.abs(w.max_L_day/a.L_day-1.417989417989418)<1e-9);assert(Math.abs(a.L_day*a.cost_USD_L-.3591)<1e-9);assert(Math.abs(w.max_L_day*w.cost_USD_L-.3752)<1e-9);assert(w.overall_pct>a.overall_pct);});test("unmeasured makeup reverses net ranking and price",()=>{const d=read(),a=d.air,w=d.water;const net=x=>w.max_L_day-x;assert(net(0)>a.L_day);assert(Math.abs(net(.79)-a.L_day)<1e-9);assert(net(1)<a.L_day);assert(w.max_L_day*w.cost_USD_L/net(.5)<a.cost_USD_L);assert(w.max_L_day*w.cost_USD_L/net(.79)>a.cost_USD_L);assert((w.max_L_day*w.cost_USD_L+.1)/net(0)<a.cost_USD_L);assert((w.max_L_day*w.cost_USD_L+.1)/net(.5)>a.cost_USD_L);assert(d.actual_cooling_makeup_L===null&&d.actual_accepted_L===null&&d.actual_local_L===null);});

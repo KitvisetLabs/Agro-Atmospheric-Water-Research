@@ -1,0 +1,33 @@
+{
+  "source": "https://doi.org/10.1002/ep.14458",
+  "source_date": "2024-07-23",
+  "source_scope": "publisher abstract; full data unavailable",
+  "air": {
+    "L_day": 1.89,
+    "cost_USD_L": 0.19,
+    "thermal_pct": 21.66,
+    "overall_pct": 2.24,
+    "exergy_pct": 6.51
+  },
+  "water": {
+    "max_L_day": 2.68,
+    "cost_USD_L": 0.14,
+    "thermal_pct": 25.65,
+    "overall_pct": 3.34,
+    "exergy_pct": 9.13
+  },
+  "synthetic_makeup_L_day": [
+    0,
+    0.5,
+    0.79,
+    1
+  ],
+  "synthetic_cost_daily": [
+    0,
+    0.1
+  ],
+  "actual_cooling_makeup_L": null,
+  "actual_accepted_L": null,
+  "actual_cost_components": null,
+  "actual_local_L": null
+}

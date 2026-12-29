@@ -253,3 +253,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M01X IN_PROGRESS: [Roll-to-roll sorbent manufacturing versus water throughput](docs/AW_M01X_ROLL_TO_ROLL_SCOPE_2026-12-29.md); obtain measured accepted L per material area, downtime, aging, full manufacturing and deployed expense.
 
 - AW-G03H IN_PROGRESS: [Direct soil hydration and heat mitigation source boundaries](docs/AW_G03H_SOIL_HYDRATION_HEAT_BOUNDARY_2026-12-29.md); verify independent root-zone received volume and soil response with matched exposure and lifespan.
+
+- AW-M03V IN_PROGRESS: [Condenser comparison with net-water and paid auxiliary boundary](docs/AW_M03V_CONDENSER_NET_WATER_COST_2026-12-29.md); measure matched whole-system input, accepted water, cooling makeup and duty.

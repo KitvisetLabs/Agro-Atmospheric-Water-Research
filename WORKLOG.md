@@ -286,3 +286,6 @@
 
 ## 2026-12-29 — AW-G03H Direct soil hydration and heat mitigation source boundaries
 - [Direct soil hydration and heat mitigation source boundaries](docs/AW_G03H_SOIL_HYDRATION_HEAT_BOUNDARY_2026-12-29.md): primary radish and hydrogel direct irrigation source checks; annualized and unequal observation interval limits.
+
+## 2026-12-29 — AW-M03V Condenser comparison with net-water and paid auxiliary boundary
+- [Condenser comparison with net-water and paid auxiliary boundary](docs/AW_M03V_CONDENSER_NET_WATER_COST_2026-12-29.md): publisher abstract paired values, original net-water/cost sensitivity and null local evidence.
