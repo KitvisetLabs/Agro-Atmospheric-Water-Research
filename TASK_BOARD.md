@@ -423,3 +423,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M02AM IN_PROGRESS: [Cellulose stabilized salt: mass-fraction retention versus absolute mass and cycle duty](docs/AW_M02AM_CELLULOSE_SALT_RETENTION_MASS_SCOPE_2026-12-29.md); Measure total dry mass after each cycle, salt in output and internally transferred mass; pair energy and liquid recovery.
 
 - AW-M02AN IN_PROGRESS: [MXene alginate field beads: uptake-to-liquid losses and improvement headroom](docs/AW_M02AN_MXENE_BEADS_FIELD_MASS_BALANCE_2026-12-29.md); Independently measure residue and uncollected liquid, scale and lifetime under real ambient condition.
+
+- AW-M04AB IN_PROGRESS: [MXene bead water: differing analyte directions and mass-retention limits](docs/AW_M04AB_MXENE_BEAD_ANALYTE_CYCLE_SCOPE_2026-12-29.md); Pair liquid volumes per assay, full samples, independent use-specific microbiological and toxicological acceptance.

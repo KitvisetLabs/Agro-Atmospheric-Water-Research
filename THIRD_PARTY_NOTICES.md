@@ -540,3 +540,6 @@ Original source navigation tool; uses only existing indexed records and owner co
 
 ## AW-M02AN sources
 - Tae Hui Park et al. (Chungnam National University and collaborators), Polymer Testing 163 (2026)109367, https://www.sciencedirect.com/science/article/pii/S0142941826002849, DOI 10.1016/j.polymertesting.2026.109367, CC BY 4.0 verified publisher license link, accessed 2026-12-29. Individual numeric facts and independent calculations only.
+
+## AW-M04AB sources
+- Tae Hui Park et al. (Chungnam National University and collaborators), Polymer Testing 163 (2026)109367, https://www.sciencedirect.com/science/article/pii/S0142941826002849, DOI 10.1016/j.polymertesting.2026.109367, CC BY 4.0 verified publisher license link, accessed 2026-12-29; source-specific data and original arithmetic only.

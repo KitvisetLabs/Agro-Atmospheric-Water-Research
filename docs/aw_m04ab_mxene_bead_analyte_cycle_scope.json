@@ -1,0 +1,53 @@
+{
+  "status": "ANALYTE_SPECIFIC_CYCLING_WATER_QUALITY_HELD",
+  "research_owner": "Kanutsanan Pongpanna",
+  "source": {
+    "creator": "Tae Hui Park et al. (Chungnam National University and collaborators)",
+    "doi": "10.1016/j.polymertesting.2026.109367",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0142941826002849",
+    "license": "CC BY 4.0",
+    "locator": "§3.4 Fig5(f), Table S6/S9 as reported",
+    "accessed": "2026-12-29"
+  },
+  "facts": {
+    "water_Li_mg_L": [
+      0.242,
+      0.137
+    ],
+    "water_Ti_mg_L": [
+      0.011,
+      0.018
+    ],
+    "bead_Li_retained_pct": 97.5,
+    "bead_Ti_reported_pct": 100.3,
+    "bead_Ca_mg_kg": [
+      3596,
+      3316
+    ],
+    "water_Al_LOQ_mg_L": 0.01,
+    "water_Al_detected": false,
+    "water_EC_uS_cm": 85.98,
+    "tap_EC_uS_cm": 186.5,
+    "water_pH": 6.31,
+    "water_TOC_mg_L": 14.9,
+    "water_Cl_mg_L": 109,
+    "water_F_mg_L": 0.16,
+    "water_Na_mg_L": 15.73,
+    "paired_collected_volume_for_pre_post": null,
+    "microbiological_result": null
+  },
+  "derived": {
+    "Li_relative_change": -0.43388429752066104,
+    "Ti_relative_change": 0.6363636363636362,
+    "Ca_ratio": 0.9221357063403782,
+    "EC_relative": 0.4610187667560322,
+    "Ti_to_Li_ratio_change": 2.890510948905109
+  },
+  "gates": {
+    "leached_mass_established": false,
+    "all_analytes_improve": false,
+    "complete_safety": false,
+    "field_agriculture_use": false,
+    "LCOW": false
+  }
+}

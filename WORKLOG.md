@@ -568,3 +568,6 @@
 
 ## 2026-12-29 — AW-M02AN MXene alginate field beads: uptake-to-liquid losses and improvement headroom
 - [MXene alginate field beads: uptake-to-liquid losses and improvement headroom](docs/AW_M02AN_MXENE_BEADS_FIELD_MASS_BALANCE_2026-12-29.md): 1.77 uptake,1.19 release,.97 liquid g/g, two derived losses; separate feasible ceiling scenarios not predictions.
+
+## 2026-12-29 — AW-M04AB MXene bead water: differing analyte directions and mass-retention limits
+- [MXene bead water: differing analyte directions and mass-retention limits](docs/AW_M04AB_MXENE_BEAD_ANALYTE_CYCLE_SCOPE_2026-12-29.md): Source paired concentration changes and different bead solid retention; no unknown analyte or missing volume promoted.
