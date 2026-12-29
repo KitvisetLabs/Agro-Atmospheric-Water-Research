@@ -878,3 +878,6 @@
 
 ## 2026-12-29 — AW-M02BI Internal cooling thermal versus electric work boundary
 - [Internal cooling thermal versus electric work boundary](docs/AW_M02BI_INTERNAL_COOLING_THERMAL_SCOPE.md): 2.139–8.444 kWh thermal/kg not electrical SEC.
+
+## 2026-12-29 — AW-M03BN Cellulose composite mass-loss leakage boundary
+- [Cellulose composite mass-loss leakage boundary](docs/AW_M03BN_CELLULOSE_MASS_LOSS_SCOPE.md): CaCl2 apparent dry mass reduction 152.6% and184.8% of uptake; source observes leakage.

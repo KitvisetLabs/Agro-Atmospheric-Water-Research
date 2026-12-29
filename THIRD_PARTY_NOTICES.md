@@ -837,3 +837,6 @@ Muhlisah, Jusmawandi & Tarman (2025), [Potensi Pengembangan Teknologi Cloudfishe
 
 ## AW-M02BI sources
 Feng, L. Ge, Li, Wang & T. Ge (2024), [Internally-cooled atmospheric water harvesting enabling improved productivity](https://doi.org/10.1016/j.watres.2024.122293), [PubMed author abstract](https://pubmed.ncbi.nlm.nih.gov/39167972/); license unverified, facts and original arithmetic only. Accessed 2026-12-29.
+
+## AW-M03BN sources
+Repin, Gablina, Repina, Cherednichenko, Li, Gushchina, Ivanov, Melnikov, Fakhrullin & Vinokurov (2025), [Cellulose-Based Composite Materials for Fresh Water Extraction from Atmospheric Air](https://doi.org/10.3390/polym17030328), [Table4 §3.4](https://www.mdpi.com/2073-4360/17/3/328), CC BY4.0; original calculation, no table copied. Accessed 2026-12-29.

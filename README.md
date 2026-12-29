@@ -635,3 +635,5 @@ Use [CITATION.cff](CITATION.cff) for the owner-led original research repository 
 - [AW-M01BH: Fakfak fog observed days versus excluded rain](docs/AW_M01BH_FAKFAK_RAIN_EXCLUSION.md) — actual daily scope and contradictory nominal duration.
 
 - [AW-M02BI: Internal cooling thermal versus electric work boundary](docs/AW_M02BI_INTERNAL_COOLING_THERMAL_SCOPE.md) — thermal MJ/kg conversion kept separate from electrical input.
+
+- [AW-M03BN: Cellulose composite mass-loss leakage boundary](docs/AW_M03BN_CELLULOSE_MASS_LOSS_SCOPE.md) — mass reduction exceeding uptake cannot be interpreted as recovered water.

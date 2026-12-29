@@ -1,0 +1,24 @@
+{
+  "source": "https://doi.org/10.3390/polym17030328",
+  "temperature_c": 55,
+  "rh_percent": 8,
+  "cc_mass_loss_per_uptake": [
+    1.526,
+    1.848
+  ],
+  "cc_reported_spread": [
+    0.038,
+    0.043
+  ],
+  "ionic_liquid_mass_loss_per_uptake": [
+    0.747,
+    0.948
+  ],
+  "conditional_extra_loss_min_per_uptake": [
+    0.526,
+    0.848
+  ],
+  "actual_salt_loss": null,
+  "actual_collected_water": null,
+  "actual_accepted_l": null
+}
