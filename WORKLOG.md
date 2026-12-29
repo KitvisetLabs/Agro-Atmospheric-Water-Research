@@ -908,3 +908,6 @@
 
 ## 2026-12-30 — AW-M02BK Kirkuk solar still simulated versus collected water
 - [Kirkuk solar still simulated versus collected water](docs/AW_M02BK_KIRKUK_COLLECTION_SCOPE.md): November silica112 vs composite73g/m², September table maxima25/29g not directly comparable.
+
+## 2026-12-30 — AW-M04AW Microbead device collected fraction and ion-panel limits
+- [Microbead device collected fraction and ion-panel limits](docs/AW_M04AW_MICROBEAD_ACTUAL_ION_SCOPE.md): 10-cycle mean collection .50/.69, outdoor6.82g over five cycles.

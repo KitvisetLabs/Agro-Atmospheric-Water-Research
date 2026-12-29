@@ -867,3 +867,6 @@ Tan, Estanislao, Gregorio & Navea (2019), [The potential of fog harvesting in tr
 
 ## AW-M02BK sources
 Danışmaz & Alhurmuzi (2024), [Theoretical and experimental study of atmospheric water generation employing desiccant materials](https://doi.org/10.1016/j.jrras.2024.100998), publisher §§4.1–4.3 Table3, open CC label subtype unverified; original arithmetic. Accessed 2026-12-30 ICT.
+
+## AW-M04AW sources
+Lee, Nah, Wang, Chi, Kim, Zhang & Yang (2025), [Highly Scalable, Raspberry-Like Microbeads](https://doi.org/10.1002/adfm.202506725), publisher Figures6–7 text; reuse terms not confirmed, original arithmetic only. Accessed 2026-12-30 ICT.

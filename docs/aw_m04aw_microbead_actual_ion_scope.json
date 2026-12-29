@@ -1,0 +1,22 @@
+{
+  "source": "https://doi.org/10.1002/adfm.202506725",
+  "indoor_cycles": 10,
+  "mean_released_g_g": 0.69,
+  "mean_collected_g_g": 0.5,
+  "conditional_liquid_recovery": 0.7246376811594203,
+  "outdoor_cycles": 5,
+  "outdoor_collected_g": 6.82,
+  "outdoor_day": "2024-12-30",
+  "outdoor_area_normalized_l_m2_day": 0.51,
+  "indoor_capacity_l_m2_day": 2.39,
+  "ion_panel": [
+    "Li",
+    "Na",
+    "K",
+    "Mg",
+    "Ca"
+  ],
+  "actual_accepted_l": null,
+  "actual_microbiology": null,
+  "actual_complete_water_quality": null
+}

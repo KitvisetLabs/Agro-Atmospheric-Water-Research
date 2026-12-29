@@ -639,3 +639,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M01BJ IN_PROGRESS: [Atok equal-area fog field increment and downtime scope](docs/AW_M01BJ_ATOK_MESH_DOWNTIME.md); obtain original rain-separated series and complete operational days.
 
 - AW-M02BK IN_PROGRESS: [Kirkuk solar still simulated versus collected water](docs/AW_M02BK_KIRKUK_COLLECTION_SCOPE.md); retrieve matched same-hour recovery and actual annual operating schedule.
+
+- AW-M04AW IN_PROGRESS: [Microbead device collected fraction and ion-panel limits](docs/AW_M04AW_MICROBEAD_ACTUAL_ION_SCOPE.md); obtain full independent chemistry, microbiology and cycle-specific accepted mass.
