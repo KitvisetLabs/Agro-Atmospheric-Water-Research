@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "5676a2b427b095234600c4b66f926cda45ccdf77",
-  "coverage": "167 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "fce23f61b4b94b09daa5507c932171255d05f96d",
+  "coverage": "172 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -2018,6 +2018,66 @@
       ],
       "scripts": [
         "scripts/aw_m04aa_natural_fog_microbiome_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02AM",
+      "document": "docs/AW_M02AM_CELLULOSE_SALT_RETENTION_MASS_SCOPE_2026-12-29.md",
+      "program": "AW-M02",
+      "records": [
+        "docs/aw_m02am_cellulose_salt_retention_mass_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02am_cellulose_salt_retention_mass_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02AN",
+      "document": "docs/AW_M02AN_MXENE_BEADS_FIELD_MASS_BALANCE_2026-12-29.md",
+      "program": "AW-M02",
+      "records": [
+        "docs/aw_m02an_mxene_beads_field_mass_balance.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02an_mxene_beads_field_mass_balance.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04AB",
+      "document": "docs/AW_M04AB_MXENE_BEAD_ANALYTE_CYCLE_SCOPE_2026-12-29.md",
+      "program": "AW-M04",
+      "records": [
+        "docs/aw_m04ab_mxene_bead_analyte_cycle_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04ab_mxene_bead_analyte_cycle_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03AR",
+      "document": "docs/AW_M03AR_VCR_AIRFLOW_POWER_BUDGET_SCOPE_2026-12-29.md",
+      "program": "AW-M03",
+      "records": [
+        "docs/aw_m03ar_vcr_airflow_power_budget_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03ar_vcr_airflow_power_budget_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03X",
+      "document": "docs/AW_G03X_KC_PG_ACCEPTANCE_DEPENDENCY_INTERVAL_2026-12-29.md",
+      "program": "AW-G03",
+      "records": [
+        "docs/aw_g03x_kc_pg_acceptance_dependency_interval.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03x_kc_pg_acceptance_dependency_interval.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -4853,6 +4913,72 @@
         "gates"
       ],
       "declared_status": "NATURAL_FOG_MICROBIOME_NOT_FINISHED_WATER"
+    },
+    {
+      "path": "docs/aw_m02am_cellulose_salt_retention_mass_scope.json",
+      "blob": "4360a429ce934d5cb7221e6c8893404d4913448d",
+      "top_level_fields": [
+        "status",
+        "research_owner",
+        "source",
+        "facts",
+        "derived",
+        "gates"
+      ],
+      "declared_status": "MATERIAL_CAPACITY_AND_SALT_MASS_SCOPE"
+    },
+    {
+      "path": "docs/aw_m02an_mxene_beads_field_mass_balance.json",
+      "blob": "e649f6bb6c50653b4ad049b6263a59f649ba1667",
+      "top_level_fields": [
+        "status",
+        "research_owner",
+        "source",
+        "facts",
+        "derived",
+        "gates"
+      ],
+      "declared_status": "FIELD_SMALL_BEAD_MASS_BALANCE"
+    },
+    {
+      "path": "docs/aw_m04ab_mxene_bead_analyte_cycle_scope.json",
+      "blob": "404f3cbd5654327acc0e1291d5a318bc2d4dd333",
+      "top_level_fields": [
+        "status",
+        "research_owner",
+        "source",
+        "facts",
+        "derived",
+        "gates"
+      ],
+      "declared_status": "ANALYTE_SPECIFIC_CYCLING_WATER_QUALITY_HELD"
+    },
+    {
+      "path": "docs/aw_m03ar_vcr_airflow_power_budget_scope.json",
+      "blob": "df242449c328d69eed048aa6c13bcd87e0f16d49",
+      "top_level_fields": [
+        "status",
+        "research_owner",
+        "source",
+        "facts",
+        "derived",
+        "gates"
+      ],
+      "declared_status": "SOURCE_PREVIEW_MATCHED_AIRFLOW_POWER_CONDITIONAL"
+    },
+    {
+      "path": "docs/aw_g03x_kc_pg_acceptance_dependency_interval.json",
+      "blob": "b6a822376264ca09a23cd659366bcf2572e8a570",
+      "top_level_fields": [
+        "status",
+        "research_owner",
+        "sources",
+        "kc",
+        "pg",
+        "actual",
+        "gates"
+      ],
+      "declared_status": "SYNTHETIC_DEPENDENCE_SENSITIVITY"
     }
   ],
   "snapshot_blob_index": {
@@ -5365,6 +5491,21 @@
     "scripts/aw_m02al_hybrid_fog_mean_peak_energy.test.mjs": "57f3c292795a516ea54060b58c135ae51e022ec4",
     "docs/AW_M04AA_NATURAL_FOG_MICROBIOME_SCOPE_2026-12-29.md": "cbc8d8774e226fd8c3f776c676e1034bba22f9fb",
     "docs/aw_m04aa_natural_fog_microbiome_scope.json": "bc80664859f2ba2808e3516a1a4fc392f151d387",
-    "scripts/aw_m04aa_natural_fog_microbiome_scope.test.mjs": "8e239d7d01e926e4ceeb0ba8d4a7b1456985a75b"
+    "scripts/aw_m04aa_natural_fog_microbiome_scope.test.mjs": "8e239d7d01e926e4ceeb0ba8d4a7b1456985a75b",
+    "docs/AW_M02AM_CELLULOSE_SALT_RETENTION_MASS_SCOPE_2026-12-29.md": "0246f4a1dc9e0baaf1b53b4e1761870bbd0c4f71",
+    "docs/aw_m02am_cellulose_salt_retention_mass_scope.json": "4360a429ce934d5cb7221e6c8893404d4913448d",
+    "scripts/aw_m02am_cellulose_salt_retention_mass_scope.test.mjs": "55a55ee293d812d187fc0d1eb655d0951b233ba4",
+    "docs/AW_M02AN_MXENE_BEADS_FIELD_MASS_BALANCE_2026-12-29.md": "19c06d55679e695df123e57e2963ab788d2e3103",
+    "docs/aw_m02an_mxene_beads_field_mass_balance.json": "e649f6bb6c50653b4ad049b6263a59f649ba1667",
+    "scripts/aw_m02an_mxene_beads_field_mass_balance.test.mjs": "06fdb698ee3413cb097103b54df33e695ad30dd7",
+    "docs/AW_M04AB_MXENE_BEAD_ANALYTE_CYCLE_SCOPE_2026-12-29.md": "2b12e4d6674d7ae2789af0b52fe14869e490c6ea",
+    "docs/aw_m04ab_mxene_bead_analyte_cycle_scope.json": "404f3cbd5654327acc0e1291d5a318bc2d4dd333",
+    "scripts/aw_m04ab_mxene_bead_analyte_cycle_scope.test.mjs": "2d9876faaf1eec6e0963061c0e94a4319fcf468c",
+    "docs/AW_M03AR_VCR_AIRFLOW_POWER_BUDGET_SCOPE_2026-12-29.md": "dba74e4651076e0ac8c05e007e76356b706868c5",
+    "docs/aw_m03ar_vcr_airflow_power_budget_scope.json": "df242449c328d69eed048aa6c13bcd87e0f16d49",
+    "scripts/aw_m03ar_vcr_airflow_power_budget_scope.test.mjs": "3f185aab00cf42809a1cc1e2ccbc5a015b32fd12",
+    "docs/AW_G03X_KC_PG_ACCEPTANCE_DEPENDENCY_INTERVAL_2026-12-29.md": "68031d573ab3c13c24cb3378e934d83f91155dad",
+    "docs/aw_g03x_kc_pg_acceptance_dependency_interval.json": "b6a822376264ca09a23cd659366bcf2572e8a570",
+    "scripts/aw_g03x_kc_pg_acceptance_dependency_interval.test.mjs": "b29c33892ca4c39c7d170e8b677cf2888f29b4a7"
   }
 }
