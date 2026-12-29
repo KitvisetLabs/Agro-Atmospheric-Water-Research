@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "644c811e924f58bf14ee3bd90ce95b0655b26771",
-  "coverage": "269 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "6d448bd1ba879184b8f0074ebb9a1e7e8c62cd2e",
+  "coverage": "274 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -3242,6 +3242,66 @@
       ],
       "scripts": [
         "scripts/aw_g03ak_fakfak_paid_water_bound.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01BI",
+      "document": "docs/AW_M01BI_FAKFAK_STRATIFIED_COLLECTION.md",
+      "program": "AW-M01",
+      "records": [
+        "docs/aw_m01bi_fakfak_stratified_collection.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01bi_fakfak_stratified_collection.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03BO",
+      "document": "docs/AW_M03BO_SURFACE_CHARGE_CYCLE_SCOPE.md",
+      "program": "AW-M03",
+      "records": [
+        "docs/aw_m03bo_surface_charge_cycle_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03bo_surface_charge_cycle_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02BJ",
+      "document": "docs/AW_M02BJ_ISLAMABAD_TEC_RH_SCOPE.md",
+      "program": "AW-M02",
+      "records": [
+        "docs/aw_m02bj_islamabad_tec_rh_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02bj_islamabad_tec_rh_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04AV",
+      "document": "docs/AW_M04AV_INDOOR_PREDICTION_INTERVAL_SCOPE.md",
+      "program": "AW-M04",
+      "records": [
+        "docs/aw_m04av_indoor_prediction_interval_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04av_indoor_prediction_interval_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03AL",
+      "document": "docs/AW_G03AL_FAKFAK_WEATHER_MIX_COST.md",
+      "program": "AW-G03",
+      "records": [
+        "docs/aw_g03al_fakfak_weather_mix_cost.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03al_fakfak_weather_mix_cost.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -7713,6 +7773,88 @@
         "actual_current_price"
       ],
       "declared_status": null
+    },
+    {
+      "path": "docs/aw_m01bi_fakfak_stratified_collection.json",
+      "blob": "6a3cff36658f2526619bf162df633d37e2fd6bbc",
+      "top_level_fields": [
+        "source",
+        "cloudy",
+        "clear",
+        "reported_nonrain_totals_ml",
+        "rain_excluded_days",
+        "actual_accepted_l",
+        "causal_effect"
+      ],
+      "declared_status": null
+    },
+    {
+      "path": "docs/aw_m03bo_surface_charge_cycle_scope.json",
+      "blob": "53d6fc846255fb37e3d252fdeddbbd7d4e9977b8",
+      "top_level_fields": [
+        "source",
+        "reported_kinetics_ratio",
+        "uptake_g_g",
+        "uptake_hours",
+        "average_uptake_g_g_h",
+        "toy_sorption_fraction",
+        "toy_cycle_speedup",
+        "actual_release_time",
+        "actual_accepted_water",
+        "actual_energy"
+      ],
+      "declared_status": null
+    },
+    {
+      "path": "docs/aw_m02bj_islamabad_tec_rh_scope.json",
+      "blob": "9106f46fd62d1c1bbe9712cac74e74d5d1595108",
+      "top_level_fields": [
+        "source",
+        "rh_percent",
+        "recorded_ml_h",
+        "high_rh_temperature_c",
+        "low_rh_temperature_c",
+        "rate_ratio",
+        "toy_operating_hours",
+        "toy_gross_l",
+        "actual_device_energy",
+        "actual_accepted_l",
+        "actual_lcow"
+      ],
+      "declared_status": null
+    },
+    {
+      "path": "docs/aw_m04av_indoor_prediction_interval_scope.json",
+      "blob": "d9a4fa616206c65b10aebb278c38b757ec77e147",
+      "top_level_fields": [
+        "source",
+        "office_validation_count",
+        "inside_interval_count",
+        "nominal_prediction_coverage",
+        "observed_inside_fraction",
+        "toy_prob_at_least_two_outside",
+        "actual_iid",
+        "actual_accepted_fraction",
+        "actual_general_coverage"
+      ],
+      "declared_status": null
+    },
+    {
+      "path": "docs/aw_g03al_fakfak_weather_mix_cost.json",
+      "blob": "597600212319eeadc8ff6e04efe3014d2c1027d8",
+      "top_level_fields": [
+        "source",
+        "stratum_mean_65_ml",
+        "stratum_mean_85_ml",
+        "toy_cost_ratio_65_85",
+        "cloud_share_crossover",
+        "observed_nonrain_cloud_share",
+        "gross_ratio_observed_nonrain",
+        "actual_cost",
+        "actual_weather_distribution",
+        "actual_accepted_l"
+      ],
+      "declared_status": null
     }
   ],
   "snapshot_blob_index": {
@@ -8531,6 +8673,21 @@
     "scripts/aw_m03bn_cellulose_mass_loss_scope.test.mjs": "36fa0f2f422d45672d65a8ce058f8049c5f108a4",
     "docs/AW_G03AK_FAKFAK_PAID_WATER_BOUND.md": "51eab12f60e83f192b669a97e2e3314d0ee3c1c7",
     "docs/aw_g03ak_fakfak_paid_water_bound.json": "75cf861876bac9196a7b9dcaa8f462de173712db",
-    "scripts/aw_g03ak_fakfak_paid_water_bound.test.mjs": "d67bab41094573f753134a8993ea2c66252ba21c"
+    "scripts/aw_g03ak_fakfak_paid_water_bound.test.mjs": "d67bab41094573f753134a8993ea2c66252ba21c",
+    "docs/AW_M01BI_FAKFAK_STRATIFIED_COLLECTION.md": "22bc5bc54cc77e9487e0136a64ef26d6b94e5b6f",
+    "docs/aw_m01bi_fakfak_stratified_collection.json": "6a3cff36658f2526619bf162df633d37e2fd6bbc",
+    "scripts/aw_m01bi_fakfak_stratified_collection.test.mjs": "d5b5b43fa30ee5a52f219af675beddb85f928d60",
+    "docs/AW_M03BO_SURFACE_CHARGE_CYCLE_SCOPE.md": "1489315783a531d733f11e9341651ace4f435be4",
+    "docs/aw_m03bo_surface_charge_cycle_scope.json": "53d6fc846255fb37e3d252fdeddbbd7d4e9977b8",
+    "scripts/aw_m03bo_surface_charge_cycle_scope.test.mjs": "b5b48a90b2cfd9dee9989d5fc23ddf056f65e70b",
+    "docs/AW_M02BJ_ISLAMABAD_TEC_RH_SCOPE.md": "c49aa23a45c3ad6c46ac092a6a10cd6aba3f60b3",
+    "docs/aw_m02bj_islamabad_tec_rh_scope.json": "9106f46fd62d1c1bbe9712cac74e74d5d1595108",
+    "scripts/aw_m02bj_islamabad_tec_rh_scope.test.mjs": "581c73a9e48b0bc77fb170423e645d8490574ef6",
+    "docs/AW_M04AV_INDOOR_PREDICTION_INTERVAL_SCOPE.md": "4c954c28b9c3979cfd6fcfc722abcd457307a751",
+    "docs/aw_m04av_indoor_prediction_interval_scope.json": "d9a4fa616206c65b10aebb278c38b757ec77e147",
+    "scripts/aw_m04av_indoor_prediction_interval_scope.test.mjs": "a33f6094b68d5332a8a4b1eedd8c16808b9036b8",
+    "docs/AW_G03AL_FAKFAK_WEATHER_MIX_COST.md": "6770d735456bc6b28c7f5d58f9ed94171feaab31",
+    "docs/aw_g03al_fakfak_weather_mix_cost.json": "597600212319eeadc8ff6e04efe3014d2c1027d8",
+    "scripts/aw_g03al_fakfak_weather_mix_cost.test.mjs": "01a718e2ee97b000ae996507b3d8b8919e8ff5d1"
   }
 }
