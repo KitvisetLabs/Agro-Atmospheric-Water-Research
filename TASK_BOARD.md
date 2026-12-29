@@ -205,3 +205,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M02N IN_PROGRESS: [Capillary interfacial enthalpy and rate boundary](docs/AW_M02N_CAPILLARY_ENTHALPY_BOUNDARY_2026-12-29.md); actual source distinction and conservation counterexample, no material recipe or physical claim.
 
 - AW-M04K IN_PROGRESS: [Raw condensate barium mean and exceedance nonidentifiability](docs/AW_M04K_BARIUM_MEAN_GUARD_2026-12-29.md); source reference ambiguity, actual microbial range and exact synthetic count bounds; no treatment or release.
+
+- AW-G03D IN_PROGRESS: [Thai irrigation adoption cost and conditional willingness audit](docs/AW_G03D_THAI_PUMP_COMPARATOR_2026-12-29.md); collect independently eligible source-water availability, delivered volume and paid costs before comparing actual AWG supplement.

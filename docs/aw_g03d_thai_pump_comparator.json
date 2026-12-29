@@ -1,0 +1,81 @@
+{
+  "source": "https://doi.org/10.3390/w17060858",
+  "source_section": "2.3,2.6,Tables 1,2,4,4 discussion",
+  "survey_year": 2022,
+  "conditional_payback_lt_years": 5,
+  "conditional_low_interest": true,
+  "bid_representatives_usd": [
+    429,
+    1286,
+    2286,
+    2857
+  ],
+  "north": {
+    "total": 127,
+    "yes": 96,
+    "bids": [
+      12,
+      62,
+      17,
+      5
+    ],
+    "shared": 11
+  },
+  "northeast": {
+    "total": 83,
+    "yes": 64,
+    "bids": [
+      21,
+      17,
+      14,
+      12
+    ],
+    "shared": 27
+  },
+  "reported_mean_yes_usd": [
+    1438,
+    1518,
+    1470
+  ],
+  "basic_price_usd": 1036,
+  "one_ha": {
+    "parts": [
+      1846,
+      1564,
+      390,
+      589
+    ],
+    "printed": 4389,
+    "provenance": "actual installation"
+  },
+  "two_ha": {
+    "parts": [
+      1845,
+      3128,
+      780,
+      1178
+    ],
+    "printed": 6932,
+    "provenance": "estimate"
+  },
+  "four_ha": {
+    "parts": [
+      2769,
+      6256,
+      1560,
+      2356
+    ],
+    "printed": 12941,
+    "provenance": "estimate"
+  },
+  "source_basic_scope": "five vendor website average; no storage/distribution in table",
+  "source_exchange_thb_usd": 35,
+  "local_actual": {
+    "quote": null,
+    "financed_purchase": null,
+    "source_water_availability": null,
+    "delivered_L": null,
+    "LCOW": null
+  },
+  "pangola": "https://github.com/KitvisetLabs/Pangola-Grass/blob/0421c6bd5f595ca2992a7a4249bfbf28b880fc36/research/operations/PG_AWG_DLD_2024_PAID_WATER_BUDGET_STRESS_2026-12-29.md"
+}

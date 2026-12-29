@@ -216,3 +216,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M02N: Capillary interfacial enthalpy and rate boundary](docs/AW_M02N_CAPILLARY_ENTHALPY_BOUNDARY_2026-12-29.md) — source headline rates vs mean and theoretical extrapolations, interfacial heat not total energy.
 
 - [AW-M04K: Raw condensate barium mean and exceedance nonidentifiability](docs/AW_M04K_BARIUM_MEAN_GUARD_2026-12-29.md) — actual water chemistry abstract and official comparator scope; mean cannot imply sample clearance.
+
+- [AW-G03D: Thai irrigation adoption cost and conditional willingness audit](docs/AW_G03D_THAI_PUMP_COMPARATOR_2026-12-29.md) — historical Thai pump comparator is not AWG production or a present quote; exact grouped survey reconstruction and cost scope.

@@ -210,3 +210,6 @@ Do not interpret an empty table as confirmation that the repository contains no 
 ## AW-M04K sources
 - E084 Garrett E. Stanley, [Atmospheric Water Generation: Bacterial and Inorganic Chemical Quality (March 2025), AFIT-ENV-MS-25-M-244](https://scholar.afit.edu/etd/8265/), thesis abstract, public release distribution unlimited per repository, full PDF endpoint failed; no individual data copied, civilian water research scope only.
 - E085 US EPA, [National Primary Drinking Water Regulations](https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations), Barium 2 mg/L public drinking water comparator. E086 WHO, [fourth edition incorporating first, second and third addenda, chemical fact sheets, barium p374–375](https://cdn.who.int/media/docs/default-source/wash-documents/water-safety-and-quality/dwq-guidelines-4/gdwq_4ed_with_third-addenda_chemical-fact-sheets.pdf#page=19), guideline 1.3 mg/L; WHO hardness guidance separate. Official references limited contextual facts, no local legal applicability. Accessed 2026-12-29.
+
+## AW-G03D sources
+Luangchosiri et al., Water 17(6), 858 (2025), https://doi.org/10.3390/w17060858, CC BY 4.0, numerical facts and independent arithmetic only; Pangola research crosslink at pinned commit, no import.
