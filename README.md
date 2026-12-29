@@ -408,3 +408,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-G03V: Reciprocal inventory timing: retained stock is not delivered benefit](docs/AW_G03V_KC_PG_TIMING_STOCK_COST_BOUNDARY_2026-12-29.md) — Exact KC and PG extensions of prior AWG timing, new inventory-value vs delivery calculation.
 
 - [AW-M02AI: Dynamic multistage sorption: vapor gains and condensate break-even](docs/AW_M02AI_DYNAMIC_MULTISTAGE_VAPOR_GATE_2026-12-29.md) — 2026 dynamic-stage outdoor vapor evidence with liquid-recovery counterexamples.
+
+- [AW-M03AN: Heterogeneous organogel: first-day peak versus multi-day mass reconciliation](docs/AW_M03AN_ORGANOGEL_THREE_DAY_YIELD_AUDIT_2026-12-29.md) — 2026 primary multi-day field output totals conflict and first-day denominator; material reuse distinct from field life.

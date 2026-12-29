@@ -495,3 +495,6 @@ Original source navigation tool; uses only existing indexed records and owner co
 
 ## AW-M02AI sources
 - Mengyue Zeng, Jie Yu, He Shan, Fengyue Wang et al. (2026), Advanced Functional Materials 36:e75255 https://doi.org/10.1002/adfm.75255 ; publisher version 11 April 2026, abstract only, exact reuse rights not established; accessed 2026-12-29. Limited facts and original scenario arithmetic; no source content redistribution.
+
+## AW-M03AN sources
+- Ruiheng Han, Xianzhang Wu, Yuan Zhu, Weiqing Yang, Jianshan Chen, Yan Qing, Peng Xiao, Tao Chen, Nature Communications 17:4571 (2026) https://doi.org/10.1038/s41467-026-71259-5 ; publisher open access corrected version22 May2026, CC BY 4.0 standard publisher license; accessed 2026-12-29. Limited source facts and independent arithmetic.

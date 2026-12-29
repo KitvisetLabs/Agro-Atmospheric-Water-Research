@@ -519,3 +519,6 @@
 
 ## 2026-12-29 — AW-M02AI Dynamic multistage sorption: vapor gains and condensate break-even
 - [Dynamic multistage sorption: vapor gains and condensate break-even](docs/AW_M02AI_DYNAMIC_MULTISTAGE_VAPOR_GATE_2026-12-29.md): 3.95 kg/m² vapor over5h; static inferred2.904, single1.452; dynamic needs >73.53% relative collection if static fully recovered; 65% scenario loses.
+
+## 2026-12-29 — AW-M03AN Heterogeneous organogel: first-day peak versus multi-day mass reconciliation
+- [Heterogeneous organogel: first-day peak versus multi-day mass reconciliation](docs/AW_M03AN_ORGANOGEL_THREE_DAY_YIELD_AUDIT_2026-12-29.md): Daily5.215+2.173+.815=8.203g vs printed8.703; 2.86 first-day leads conditional mean1.50 vs1.59 L/kg/d, third day15.63% first; no lifetime claim.

@@ -1,0 +1,41 @@
+{
+  "status": "SOURCE_FIELD_DAILY_MASS_CONFLICT",
+  "research_owner": "Kanutsanan Pongpanna",
+  "source": {
+    "creator": "Ruiheng Han, Xianzhang Wu, Yuan Zhu, Weiqing Yang, Jianshan Chen, Yan Qing, Peng Xiao, Tao Chen",
+    "doi": "10.1038/s41467-026-71259-5",
+    "url": "https://www.nature.com/articles/s41467-026-71259-5",
+    "version": "22 May 2026",
+    "license": "CC BY 4.0",
+    "locator": "Demonstration of outdoor tests, Fig.6d–f and Supplementary Note5 as cited",
+    "accessed": "2026-12-29"
+  },
+  "source_facts": {
+    "daily_g": [
+      5.215,
+      2.173,
+      0.815
+    ],
+    "reported_total_g": 8.703,
+    "first_day_L_kg_day": 2.86,
+    "collection_eff_pct_separate": 86,
+    "GO_interlayer_reuse_cycles": 15,
+    "GO_reuse_period_days": 45,
+    "raw_series_obtained": false
+  },
+  "derived": {
+    "daily_sum_g": 8.203,
+    "reported_minus_sum_g": 0.5,
+    "inferred_sorbent_mass_g": 1.8234265734265735,
+    "conditional_mean_using_sum": 1.4995576861617128,
+    "conditional_mean_using_printed_total": 1.5909606903163949,
+    "day3_fraction": 0.15627996164908917
+  },
+  "gates": {
+    "confirmed_total": false,
+    "actual_sorbent_mass": false,
+    "field_lifetime": false,
+    "actual_all_quality": false,
+    "LCOW": false
+  }
+}
