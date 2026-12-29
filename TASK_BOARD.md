@@ -599,3 +599,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M04AT IN_PROGRESS: [Nanocomposite uptake versus microbiological acceptance](docs/AW_M04AT_NANOCOMPOSITE_ACCEPTANCE.md); obtain collected volume, leachate and complete quality panel.
 
 - AW-M03BL IN_PROGRESS: [Dynamic polymer cyclic uptake versus recovered output](docs/AW_M03BL_DYNAMIC_POLYMER_UPTAKE.md); check cycle relaxation and liquid recovery.
+
+- AW-M02BG IN_PROGRESS: [Dual-utility water and space cooling pooled energy](docs/AW_M02BG_DUAL_UTILITY_POOLING.md); obtain independent power and cooling reference.

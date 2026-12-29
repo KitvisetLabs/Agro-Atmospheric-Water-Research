@@ -848,3 +848,6 @@
 
 ## 2026-12-29 — AW-M03BL Dynamic polymer cyclic uptake versus recovered output
 - [Dynamic polymer cyclic uptake versus recovered output](docs/AW_M03BL_DYNAMIC_POLYMER_UPTAKE.md): quantified conditional capacity and throughput hurdle.
+
+## 2026-12-29 — AW-M02BG Dual-utility water and space cooling pooled energy
+- [Dual-utility water and space cooling pooled energy](docs/AW_M02BG_DUAL_UTILITY_POOLING.md): derived pooled SEC and cost allocation caveat.

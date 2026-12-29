@@ -807,3 +807,6 @@ Fu, Chen, Du, Jiang, Zhu, Lyu, Liu, Gu & Shang (2026), [High quality atmospheric
 
 ## AW-M03BL sources
 Dale, Schweng, Gerbaud & Woodward (2026), [Sulfonated, Disulfide-Bridged Polymer Networks for Atmospheric Water Harvesting](https://doi.org/10.1002/smll.73271), Small 22 e73271. Publisher open access, exact reuse license not verified; original arithmetic only. Accessed 2026-12-29.
+
+## AW-M02BG sources
+Tiwari, Raveesh, Mani & Mukkavilli (2025), [A novel dual-utility atmospheric water generation system for simultaneous water generation and space cooling](https://doi.org/10.1002/ep.70099), EPSE 44 e70099. Publisher abstract; rights not established; no text, data file, or plots copied. Accessed 2026-12-29.

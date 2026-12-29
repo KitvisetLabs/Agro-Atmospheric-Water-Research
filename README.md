@@ -615,3 +615,5 @@ Use [CITATION.cff](CITATION.cff) for the owner-led original research repository 
 - [AW-M04AT: Nanocomposite uptake versus microbiological acceptance](docs/AW_M04AT_NANOCOMPOSITE_ACCEPTANCE.md) — equilibrium uptake and single-organism viability separate.
 
 - [AW-M03BL: Dynamic polymer cyclic uptake versus recovered output](docs/AW_M03BL_DYNAMIC_POLYMER_UPTAKE.md) — cycling capacity ratio under defined RH.
+
+- [AW-M02BG: Dual-utility water and space cooling pooled energy](docs/AW_M02BG_DUAL_UTILITY_POOLING.md) — two day SEC pooled by collected volume.
