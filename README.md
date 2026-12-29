@@ -583,3 +583,5 @@ Use [CITATION.cff](CITATION.cff) for the owner-led original research repository 
 - [AW-M04AP: Greenhouse sorbent quality acute and aging endpoints](docs/AW_M04AP_GREENHOUSE_ACUTE_AGING_SCOPE.md) — acute leachate endpoint, short crop trial and humid-air aging are independent tests.
 
 - [AW-G03AF: Greenhouse cycle schedule throughput and storage](docs/AW_G03AF_GREENHOUSE_CYCLE_TIMING.md) — conditional phase-rate hurdle under differently scheduled sunny and cloudy operation.
+
+- [AW-M03BI: Wood ionogel all-day yield denominator and night energy](docs/AW_M03BI_WOOD_IONOGEL_ENERGY_SCOPE.md) — actual one-day liquid mass and normalized solar area, night electricity unresolved.

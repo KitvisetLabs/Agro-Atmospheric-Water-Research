@@ -567,3 +567,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M04AP IN_PROGRESS: [Greenhouse sorbent quality acute and aging endpoints](docs/AW_M04AP_GREENHOUSE_ACUTE_AGING_SCOPE.md); obtain raw full intended-use analytes, chronic tests and repeated lot output.
 
 - AW-G03AF IN_PROGRESS: [Greenhouse cycle schedule throughput and storage](docs/AW_G03AF_GREENHOUSE_CYCLE_TIMING.md); measure per-phase mass and power plus joint new-water origin.
+
+- AW-M03BI IN_PROGRESS: [Wood ionogel all-day yield denominator and night energy](docs/AW_M03BI_WOOD_IONOGEL_ENERGY_SCOPE.md); obtain total physical footprint and measured night joule/heater energy.

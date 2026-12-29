@@ -759,3 +759,6 @@ Menglu Wang, Buchun Liu, Enke Liu, Saud-uz Zafar, Joost Wellens, Marie-Laure Fau
 
 ## AW-G03AF sources
 Wang, Liu, Liu, Zafar, Wellens, Fauconnier, De Clerck, Mei (2026), https://doi.org/10.1016/j.cej.2026.174452 §3.4 primary institutional pre-proof https://orbi.uliege.be/bitstream/2268/342684/1/1-s2.0-S138589472601911X-main.pdf, accessed 2026-12-29; references/facts only, rights unverified.
+
+## AW-M03BI sources
+Feifei Pei, Jiqing Lu, Lin Li, Jie Yan, Tian Bai, Haijiao Yu, Dong Wang, Guangping Han, Wanli Cheng (2025), https://doi.org/10.1016/j.jcis.2025.138505; primary publisher abstract and PubMed https://pubmed.ncbi.nlm.nih.gov/40706370/ accessed 2026-12-29. Rights unverified, factual values and original arithmetic only.

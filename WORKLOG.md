@@ -800,3 +800,6 @@
 
 ## 2026-12-29 — AW-G03AF Greenhouse cycle schedule throughput and storage
 - [Greenhouse cycle schedule throughput and storage](docs/AW_G03AF_GREENHOUSE_CYCLE_TIMING.md): original 24h phase ledger and hypothetical equal-output throughput condition.
+
+## 2026-12-29 — AW-M03BI Wood ionogel all-day yield denominator and night energy
+- [Wood ionogel all-day yield denominator and night energy](docs/AW_M03BI_WOOD_IONOGEL_ENERGY_SCOPE.md): conditional implied area and auxiliary energy cost reversal.
