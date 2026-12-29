@@ -371,3 +371,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M04W IN_PROGRESS: [Mexico institutional condensate: residue and delivered-water boundary](docs/AW_M04W_MEXICO_CONDENSATE_QUALITY_REUSE_2026-12-29.md); measure stage-paired aqueous quality, actual withdrawals and incremental cooling/recovery costs.
 
 - AW-G03T IN_PROGRESS: [Cross-project utilization and usable-output break-even](docs/AW_G03T_PG_UTILIZATION_USABLE_OUTPUT_2026-12-29.md); establish actual lifetime, quality-qualified output, failure days and cost before ranking.
+
+- AW-M01AJ IN_PROGRESS: [Fog wire collection onset versus steady reservoir yield](docs/AW_M01AJ_HAIRY_WIRE_EVENT_DURATION_2026-12-29.md); obtain actual onset times, reservoir fractions and local fog event chronology before cost or lifetime rank.

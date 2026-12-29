@@ -384,3 +384,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M04W: Mexico institutional condensate: residue and delivered-water boundary](docs/AW_M04W_MEXICO_CONDENSATE_QUALITY_REUSE_2026-12-29.md) — 520 L/day recovered as existing HVAC by-product; dry-residue XRF and use allocation do not qualify water.
 
 - [AW-G03T: Cross-project utilization and usable-output break-even](docs/AW_G03T_PG_UTILIZATION_USABLE_OUTPUT_2026-12-29.md) — Reciprocal Pangola and water lifetime economics control, differentiated species and quality.
+
+- [AW-M01AJ: Fog wire collection onset versus steady reservoir yield](docs/AW_M01AJ_HAIRY_WIRE_EVENT_DURATION_2026-12-29.md) — Source lab reservoir rates and synthetic short-event counterexample.

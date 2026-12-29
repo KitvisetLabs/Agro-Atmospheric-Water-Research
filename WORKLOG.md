@@ -479,3 +479,6 @@
 - [Cross-project utilization and usable-output break-even](docs/AW_G03T_PG_UTILIZATION_USABLE_OUTPUT_2026-12-29.md): Ruzi container comparator break-even changes from 19 to 24 assumed uses when usable DM is 80%; dew roughened wiped raw gain disappears below 76.31% comparative usable recovery.
 
 - 2026-12-29 ICT: Refreshed navigation at `a292fb522c6d8ef3ca2dbc08dda1bb5485477c0e`; 143 packets, 438 blob identities, 145 records. Corrected PLOS Water author full names against author metadata; unchanged experimental evidence.
+
+## 2026-12-29 — AW-M01AJ Fog wire collection onset versus steady reservoir yield
+- [Fog wire collection onset versus steady reservoir yield](docs/AW_M01AJ_HAIRY_WIRE_EVENT_DURATION_2026-12-29.md): 6.36 versus 2.45 g/h steady; 12 vs4 min hypothetical onset reverses advantage at 15 min, break-even ≈17.01 min.

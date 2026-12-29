@@ -459,3 +459,6 @@ Original source navigation tool; uses only existing indexed records and owner co
 
 ## AW-G03T sources
 - KitvisetLabs Pangola-Grass source commit 7b93e46f16b795c4fb2056c502e8a754037429f2; primary จีระศักดิ์ ชอบแต่ง, สมพล ไวปัญญา, วารุณี พานิชผล DLD2009 https://nutrition.dld.go.th/images/research/research2552.pdf#page=152 ; public PDF rights unverified. Kord et al. 2025 https://doi.org/10.1016/j.agrformet.2025.110891 CC BY-NC; source facts and original arithmetic only, 2026-12-29.
+
+## AW-M01AJ sources
+- Leyun Feng, Wonjae Choi, Kyoo-Chul Park (2025), Droplet 4:e166 https://doi.org/10.1002/dro2.166 ; publisher text, precise redistribution license unverified; factual values and original calculations only; accessed 2026-12-29.

@@ -1,0 +1,53 @@
+{
+  "status": "PUBLISHED_LAB_FACTS_SYNTHETIC_EVENT_DURATION",
+  "source": {
+    "creator": "Leyun Feng, Wonjae Choi, Kyoo-Chul Park",
+    "doi": "10.1002/dro2.166",
+    "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/dro2.166",
+    "license": "precise redistribution license unverified",
+    "locator": "Fig 2a, Fig 3c, Fig 4e–f",
+    "accessed": "2026-12-29"
+  },
+  "lab": {
+    "steady_g_hour": {
+      "hairy": 6.36,
+      "smooth_outer": 2.45,
+      "smooth_core": 1.95,
+      "mesh": 3.23
+    },
+    "steady_sample_minutes": 30,
+    "early_deposition_ratio": 3.6,
+    "onset_within_minutes": 15,
+    "hairy_later_than_smooth": true,
+    "explicit_actual_onset_minutes": null
+  },
+  "fixture": {
+    "hairy_onset_min": 12,
+    "smooth_onset_min": 4,
+    "events_min": [
+      15,
+      30
+    ],
+    "assumptions": "zero reservoir output until onset; steady rate thereafter; independent dry starts; no prewetting credit"
+  },
+  "results": {
+    "steady_ratio_outer": 2.595918367346939,
+    "steady_ratio_mesh": 1.9690402476780187,
+    "break_even_minutes": 17.01278772378517,
+    "hairy_g": [
+      0.318,
+      1.908
+    ],
+    "smooth_g": [
+      0.4491666666666667,
+      1.0616666666666668
+    ]
+  },
+  "gates": {
+    "local_weather": false,
+    "actual_onset_data": false,
+    "field_life": false,
+    "qualified_output": false,
+    "LCOW": false
+  }
+}
