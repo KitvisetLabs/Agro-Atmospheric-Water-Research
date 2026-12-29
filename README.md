@@ -619,3 +619,5 @@ Use [CITATION.cff](CITATION.cff) for the owner-led original research repository 
 - [AW-M02BG: Dual-utility water and space cooling pooled energy](docs/AW_M02BG_DUAL_UTILITY_POOLING.md) — two day SEC pooled by collected volume.
 
 - [AW-M01BF: Fog braid projected-solid cost crossover](docs/AW_M01BF_BRAID_COVER_COST.md) — cost crossover for B5 versus B6 same frame.
+
+- [AW-G03AI: Dual utility acceptance and avoided cooling cost gate](docs/AW_G03AI_DUAL_UTILITY_ACCEPTED_COST.md) — quality-denominator and cooling allocation sensitivity.

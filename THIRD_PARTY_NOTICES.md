@@ -813,3 +813,6 @@ Tiwari, Raveesh, Mani & Mukkavilli (2025), [A novel dual-utility atmospheric wat
 
 ## AW-M01BF sources
 Shakersoureh, Mirdehghan, Safarjohari & Nosraty (2026), [Hollow tubular braided textile structures for fog-water harvesting](https://doi.org/10.1016/j.rineng.2026.112707), Tables 2–3; Creative Commons label subtype unverified; original derived analysis. Accessed 2026-12-29.
+
+## AW-G03AI sources
+Tiwari et al. (2025), [dual utility AWG](https://doi.org/10.1002/ep.70099), abstract; derived scenario, no reuse license established. Accessed 2026-12-29.

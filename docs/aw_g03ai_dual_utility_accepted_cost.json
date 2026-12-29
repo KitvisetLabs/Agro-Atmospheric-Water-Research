@@ -1,0 +1,50 @@
+{
+  "source": "https://doi.org/10.1002/ep.70099",
+  "upstream": "AW-M02BG",
+  "volumes_l": [
+    195.73,
+    92.63
+  ],
+  "sec": [
+    0.49,
+    1.04
+  ],
+  "implied_total_energy_kwh": 192.2429,
+  "rounding_pooled_sec": [
+    0.6616767235400194,
+    0.6716767235400194
+  ],
+  "scenarios": [
+    {
+      "q": [
+        1,
+        1
+      ],
+      "sec": 0.6666767235400194
+    },
+    {
+      "q": [
+        0.8,
+        1
+      ],
+      "sec": 0.7713968717648286
+    },
+    {
+      "q": [
+        1,
+        0.8
+      ],
+      "sec": 0.7124487647961338
+    },
+    {
+      "q": [
+        0,
+        0
+      ],
+      "sec": null
+    }
+  ],
+  "actual_acceptance": null,
+  "measured_avoided_kwh": null,
+  "actual_lcow": null
+}

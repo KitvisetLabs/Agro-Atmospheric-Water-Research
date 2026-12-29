@@ -603,3 +603,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M02BG IN_PROGRESS: [Dual-utility water and space cooling pooled energy](docs/AW_M02BG_DUAL_UTILITY_POOLING.md); obtain independent power and cooling reference.
 
 - AW-M01BF IN_PROGRESS: [Fog braid projected-solid cost crossover](docs/AW_M01BF_BRAID_COVER_COST.md); measure mass, cost and lifetime rather than proportional cover proxy.
+
+- AW-G03AI IN_PROGRESS: [Dual utility acceptance and avoided cooling cost gate](docs/AW_G03AI_DUAL_UTILITY_ACCEPTED_COST.md); paired accepted batch and verified displaced cooling input.
