@@ -391,3 +391,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M03AM IN_PROGRESS: [Subsurface condensation model: power saving and investment reconciliation](docs/AW_M03AM_SUBSURFACE_POWER_PAYBACK_AUDIT_2026-12-29.md); reconcile power definition, measured energy/water, cost totals and real soil heat recovery before local feasibility.
 
 - AW-M04Y IN_PROGRESS: [Subsurface prototype: energy wording and coliform exception](docs/AW_M04Y_SUBSURFACE_EXPERIMENT_EVIDENCE_BOUNDARY_2026-12-29.md); obtain paired measured energy, daily output, treatment stage and microbial tests.
+
+- AW-G03V IN_PROGRESS: [Reciprocal inventory timing: retained stock is not delivered benefit](docs/AW_G03V_KC_PG_TIMING_STOCK_COST_BOUNDARY_2026-12-29.md); measure paid inputs, inventory loss, usable withdrawals, and value of remaining stock separately.

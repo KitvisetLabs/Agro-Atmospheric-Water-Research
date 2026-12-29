@@ -489,3 +489,6 @@ Original source navigation tool; uses only existing indexed records and owner co
 
 ## AW-M04Y sources
 - Mohammadreza Hasandust Rostami, Gholamhassan Najafi, Saeid Minaei, Mohammad Hadi Khoshtaghaza (2025), Case Studies in Thermal Engineering 72:106378 https://doi.org/10.1016/j.csite.2025.106378 ; CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ ; accessed 2026-12-29. Source facts and original arithmetic only; no installation or water-treatment prescription.
+
+## AW-G03V sources
+- KitvisetLabs KC 68810d02b9d954549824311396ae854b3baceb9b and PG 3bbcfe0f510ebd1e6d07b495cf9fe9e01427d58a original fixtures; Woo-García et al. https://doi.org/10.3390/su18168427 CC BY 4.0. Factual source links, independent scenario arithmetic, 2026-12-29.

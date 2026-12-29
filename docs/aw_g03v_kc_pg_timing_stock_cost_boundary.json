@@ -1,0 +1,110 @@
+{
+  "status": "EXACT_RECIPROCAL_SYNTHETIC_INVENTORY_COST_CONTROL",
+  "research_owner": "Kanutsanan Pongpanna",
+  "pins": [
+    {
+      "repository": "KitvisetLabs/Ketskaew-Chulamani-Research",
+      "commit": "68810d02b9d954549824311396ae854b3baceb9b",
+      "path": "02-Design-and-Architecture/pre_feasibility/kc_awg_withdrawal_timing_boundary_fixture.json",
+      "blob": "c80dc6253bb2c959dd386ad9ec756ce40ba779db",
+      "url": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/68810d02b9d954549824311396ae854b3baceb9b/02-Design-and-Architecture/pre_feasibility/kc_awg_withdrawal_timing_boundary_fixture.json"
+    },
+    {
+      "repository": "KitvisetLabs/Pangola-Grass",
+      "commit": "3bbcfe0f510ebd1e6d07b495cf9fe9e01427d58a",
+      "path": "datasets/derived/pg-awg-g03u-inventory-timing-v1.json",
+      "blob": "ce732f827f5a3978ca74dd39fb69fc629d93ffa2",
+      "url": "https://github.com/KitvisetLabs/Pangola-Grass/blob/3bbcfe0f510ebd1e6d07b495cf9fe9e01427d58a/datasets/derived/pg-awg-g03u-inventory-timing-v1.json"
+    }
+  ],
+  "KC": {
+    "weekly_end": [
+      5200,
+      800,
+      1500,
+      2900
+    ],
+    "daily": [
+      5200,
+      800,
+      1180,
+      3220
+    ],
+    "units": "L and synthetic"
+  },
+  "PG": {
+    "capacity": 60,
+    "cost_per_incoming": 2,
+    "sequences": [
+      [
+        [
+          30,
+          20
+        ],
+        [
+          30,
+          20
+        ],
+        [
+          20,
+          0
+        ]
+      ],
+      [
+        [
+          30,
+          0
+        ],
+        [
+          30,
+          0
+        ],
+        [
+          20,
+          40
+        ]
+      ]
+    ],
+    "units": "arbitrary stock; not water or Pangola efficiency"
+  },
+  "result": {
+    "KC_overflow_delta": -320,
+    "KC_ending_delta": 320,
+    "KC_served_delta": 0,
+    "PG_incoming": [
+      80,
+      80
+    ],
+    "PG_served": [
+      40,
+      40
+    ],
+    "PG_overflow": [
+      0,
+      20
+    ],
+    "PG_ending": [
+      40,
+      20
+    ],
+    "PG_paid": [
+      160,
+      160
+    ],
+    "PG_paid_per_served": [
+      4,
+      4
+    ],
+    "PG_paid_per_retained_plus_served": [
+      2,
+      2.6666666666666665
+    ]
+  },
+  "gates": {
+    "qualified_ending_stock": false,
+    "actual_sale": false,
+    "actual_supply": false,
+    "actual_cost": false,
+    "LCOW": false
+  }
+}

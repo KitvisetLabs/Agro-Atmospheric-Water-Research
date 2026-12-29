@@ -511,3 +511,6 @@
 
 ## 2026-12-29 — AW-M04Y Subsurface prototype: energy wording and coliform exception
 - [Subsurface prototype: energy wording and coliform exception](docs/AW_M04Y_SUBSURFACE_EXPERIMENT_EVIDENCE_BOUNDARY_2026-12-29.md): 2025 source abstract says10–15% lower vs body10–15% of VCC; extrema .16/1.38=11.59%; nominal PV and max output cannot be combined as same observed day; total coliform1 vs source zero.
+
+## 2026-12-29 — AW-G03V Reciprocal inventory timing: retained stock is not delivered benefit
+- [Reciprocal inventory timing: retained stock is not delivered benefit](docs/AW_G03V_KC_PG_TIMING_STOCK_COST_BOUNDARY_2026-12-29.md): KC overflow falls320L, ending stock rises320L, served unchanged; PG same160 cost40 deliveries, recoverable stock hypothetical denominator80 vs60 yields2 vs2.667; no observed delivered benefit.

@@ -1,0 +1,6 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+const read=()=>JSON.parse(readFileSync(new URL('../docs/aw_g03v_kc_pg_timing_stock_cost_boundary.json',import.meta.url),'utf8'));
+test('KC reciprocal: less overflow adds stock, not delivery',()=>{const d=read(),k=d.KC,r=d.result;for(const a of [k.weekly_end,k.daily])assert(a[0]===a[1]+a[2]+a[3]);assert(k.daily[2]-k.weekly_end[2]===r.KC_overflow_delta&&k.daily[3]-k.weekly_end[3]===r.KC_ending_delta&&k.daily[1]-k.weekly_end[1]===r.KC_served_delta);assert(r.KC_served_delta===0);});
+test('PG analogue: stock cannot be counted as actually delivered',()=>{const d=read(),p=d.PG,r=d.result;p.sequences.forEach((s,i)=>{let stock=0,served=0,loss=0,input=0;for(const [a,b] of s){input+=a;stock+=a;let l=Math.max(0,stock-p.capacity);loss+=l;stock-=l;let v=Math.min(b,stock);served+=v;stock-=v}assert(input===r.PG_incoming[i]&&served===r.PG_served[i]&&stock===r.PG_ending[i]&&loss===r.PG_overflow[i]);assert(input===stock+served+loss);let paid=input*p.cost_per_incoming;assert(paid===r.PG_paid[i]&&paid/served===r.PG_paid_per_served[i]);assert(Math.abs(paid/(served+stock)-r.PG_paid_per_retained_plus_served[i])<1e-10);});assert(Object.values(d.gates).every(x=>!x));});
