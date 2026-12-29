@@ -651,3 +651,6 @@
 - [Satun island AWG adoption versus delivered quality evidence](docs/AW-M04AF-SATUN-ISLAND-DEPLOYMENT-GATE-2026-12-29.md): two reported pilot installations are distinct from proven operation, and Yala output or ppm cannot transfer across sites.
 
 - 2026-12-29 ICT: Research owner Kanutsanan Pongpanna; refreshed navigation at `17f851e7f2024150d89e82ae57cef96bba42a949`; 192 packets, 585 blob identities, 194 records. Exact sources, quality and deployment boundaries retained.
+
+## 2026-12-29 — AW-M02AT Photothermal interpenetrating hydrogel field yield and durability scope
+- [Photothermal interpenetrating hydrogel field yield and durability scope](docs/AW-M02AT-ADPP-LI-FIELD-DURABILITY-2026-12-29.md): field daily 1.76 L/kg is distinct from 4.1 g/g uptake and 89.5% release; voltage is not electrical credit.

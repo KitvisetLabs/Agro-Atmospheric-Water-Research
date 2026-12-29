@@ -1,0 +1,34 @@
+{
+  "status": "SOURCE_PREVIEW_FIELD_AND_LAB_SCOPE",
+  "source": {
+    "authors": "Yu et al.",
+    "doi": "https://doi.org/10.1016/j.solmat.2026.114603",
+    "accessed": "2026-12-29",
+    "scope": "publisher preview"
+  },
+  "reported": {
+    "uptake_g_g": 4.1,
+    "uptake_rh_pct": 90,
+    "release_fraction": 0.895,
+    "release_min": 70,
+    "capacity_retained": 0.92,
+    "cycles": 60,
+    "field_L_kg_d": 1.76,
+    "voltage_V": 0.63,
+    "voltage_RH": 67
+  },
+  "synthetic": {
+    "paired_conditions_assumed": false,
+    "water_density_kg_L": 1,
+    "additional_cycles": 60
+  },
+  "unknown": [
+    "same cycle uptake and liquid",
+    "energy and load/current-voltage history",
+    "field conditions and tested duration",
+    "salt migration and water quality",
+    "long term lifetime"
+  ],
+  "actual_lcow": null,
+  "actual_power_W": null
+}

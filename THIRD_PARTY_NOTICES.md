@@ -612,3 +612,6 @@ Original source navigation tool; uses only existing indexed records and owner co
 
 ## AW-M04AF sources
 - Southern Border Provinces Administrative Centre (ศอ.บต.) public relations, 2 March 2026, official island AWG installation notice, https://www.sbpac.go.th/home/?p=160385 ; earlier Yala press notice https://www.sbpac.go.th/home/?p=158978 ; WHO Water Safety Plan Manual second edition (2023) https://www.who.int/publications/i/item/9789240067691 (accessed 2026-12-29, official reference only; no images, full text or private details reused).
+
+## AW-M02AT sources
+- Jiaxue Yu, Debing Wang, Yunfeng Wang, Yifan Li, Weilong Wei, Huaqing Xie, Wei Yu, Lingling Wang (2026), Photothermal-hygroscopic hydrogel with interpenetrating network for solar-driven atmospheric water harvesting, https://doi.org/10.1016/j.solmat.2026.114603 (publisher abstract/snippets accessed 2026-12-29; rights not verified, reference only).

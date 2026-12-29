@@ -469,3 +469,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M02AS IN_PROGRESS: [Thermoresponsive gel release to collected-water mass balance](docs/AW-M02AS-THERMORESPONSIVE-GEL-MASS-2026-12-29.md); obtain exact dry mass, paired field cycle, condensation and retained water.
 
 - AW-M04AF IN_PROGRESS: [Satun island AWG adoption versus delivered quality evidence](docs/AW-M04AF-SATUN-ISLAND-DEPLOYMENT-GATE-2026-12-29.md); seek school-level metered yield/energy, quality chain and lifecycle economics.
+
+- AW-M02AT IN_PROGRESS: [Photothermal interpenetrating hydrogel field yield and durability scope](docs/AW-M02AT-ADPP-LI-FIELD-DURABILITY-2026-12-29.md); obtain paired dry mass, power-load trace and qualified liquid across cycles.
