@@ -528,3 +528,6 @@ Original source navigation tool; uses only existing indexed records and owner co
 
 ## AW-M03AQ sources
 - Cristian Cuevas, Aitor Cendoya, Daniel Sacasas, Matias Pezo, Processes 2025 13(9)3003, https://www.mdpi.com/2227-9717/13/9/3003, DOI 10.3390/pr13093003, CC BY 4.0, accessed 2026-12-29. Selected Table2 numeric facts and original transformations only.
+
+## AW-M02AL sources
+- Egils Ginters and Patriks Voldemars Ginters, Symmetry 2026 18(4)577, https://www.mdpi.com/2073-8994/18/4/577, DOI 10.3390/sym18040577, CC BY 4.0, accessed 2026-12-29. Linked source dataset DOI https://doi.org/10.5281/zenodo.17989000 not independently inspected or redistributed; selected facts only.

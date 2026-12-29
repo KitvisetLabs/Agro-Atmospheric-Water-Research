@@ -428,3 +428,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M03AP: Malaysia TEC field volume: cost-model day count and lifetime denominator](docs/AW_M03AP_MALAYSIA_FIELD_DUTY_COST_AUDIT_2026-12-29.md) — 2021 actual tropical 48h yield; economic model used first-day volume and 365-day electricity against 350-day water.
 
 - [AW-M03AQ: Chile VCR model: monthly SEC definitions versus annual energy-volume ratio](docs/AW_M03AQ_CHILE_SEC_AGGREGATION_AUDIT_2026-12-29.md) — 2025 primary 12-month modeled Copiapó table; annual total ratio differs from unweighted published SEC, monthly rounding cannot resolve.
+
+- [AW-M02AL: Hybrid fog capture: peak-rate versus mean-rate energy denominator](docs/AW_M02AL_HYBRID_FOG_MEAN_PEAK_ENERGY_2026-12-29.md) — 2026 generated-liquid fog experiment; reported collector SEC conditional on paired rate and area, no outdoor production claim.

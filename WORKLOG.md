@@ -554,3 +554,6 @@
 
 ## 2026-12-29 — AW-M03AQ Chile VCR model: monthly SEC definitions versus annual energy-volume ratio
 - [Chile VCR model: monthly SEC definitions versus annual energy-volume ratio](docs/AW_M03AQ_CHILE_SEC_AGGREGATION_AUDIT_2026-12-29.md): Table2 37,946L and21,250kWh, ratio .560 vs .583 mean, monthly SEC role and cost discrepancy.
+
+## 2026-12-29 — AW-M02AL Hybrid fog capture: peak-rate versus mean-rate energy denominator
+- [Hybrid fog capture: peak-rate versus mean-rate energy denominator](docs/AW_M02AL_HYBRID_FOG_MEAN_PEAK_ENERGY_2026-12-29.md): Mean/peak output conditional SEC differ, published38.3 fits peak-range not mean-range using approximate stated area and power.

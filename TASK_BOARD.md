@@ -415,3 +415,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M03AP IN_PROGRESS: [Malaysia TEC field volume: cost-model day count and lifetime denominator](docs/AW_M03AP_MALAYSIA_FIELD_DUTY_COST_AUDIT_2026-12-29.md); Pair complete metered energy, actual uptime life, maintenance and usable water quality.
 
 - AW-M03AQ IN_PROGRESS: [Chile VCR model: monthly SEC definitions versus annual energy-volume ratio](docs/AW_M03AQ_CHILE_SEC_AGGREGATION_AUDIT_2026-12-29.md); Request exact model time-step definition and hourly matched energy/volume, no field extrapolation.
+
+- AW-M02AL IN_PROGRESS: [Hybrid fog capture: peak-rate versus mean-rate energy denominator](docs/AW_M02AL_HYBRID_FOG_MEAN_PEAK_ENERGY_2026-12-29.md); Require measured natural fog event, source mass and power pairing plus qualified safety review.
