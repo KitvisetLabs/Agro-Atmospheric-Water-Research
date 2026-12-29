@@ -1,0 +1,51 @@
+{
+  "source": {
+    "doi": "10.1051/epjpv/2023032",
+    "observed": {
+      "Sept_chiller_kWh": 134,
+      "Oct_chiller_kWh": 132,
+      "monthly_mean_kWh": 133,
+      "observed_best_month_more_than_L": 30,
+      "extrapolated_month_L": 60,
+      "high_day_L_lower_bound": 1.9,
+      "high_day_sensor_saturated": true,
+      "low_day_L": 0.7
+    },
+    "model": {
+      "capex": 2615,
+      "opex": 13.62,
+      "n": 25,
+      "r": 0.04,
+      "water": 720,
+      "pv": 705,
+      "SEC": 2.22,
+      "tariff": 0.063,
+      "lowTariff": 0.022,
+      "base_reported_USD_L": 0.33,
+      "low_tariff_reported_USD_L": 0.28,
+      "modified_share_for_half_pv_percent": 0.22,
+      "source_model_inputs": "per panel; grid-connected, assumed annual water and PV",
+      "actual_year_lifetime": null
+    }
+  },
+  "derived": {
+    "CRF": 0.06401196278645459,
+    "annualized_CAPEX": 167.39128268657873,
+    "chiller_annual_kWh": 1598.4,
+    "net_import_kWh": 893.4000000000001,
+    "PV_to_chiller_ratio": 0.441066066066066,
+    "source_base_break_even_USD_L": 0.32957705928691494,
+    "source_low_tariff_USD_L": 0.2787028926202483,
+    "asymmetric_tariff_USD_L": 0.36972289262024827,
+    "source_SEC_from_measured_and_estimated": 2.216666666666667,
+    "half_pv_output_fraction_awg": 0.220533033033033,
+    "illustrative_half_water_fixed_energy_cost": 0.6591541185738298
+  },
+  "local": {
+    "actual_yield": null,
+    "actual_lifetime": null,
+    "actual_export_tariff": null,
+    "actual_quality": null,
+    "LCOW": null
+  }
+}

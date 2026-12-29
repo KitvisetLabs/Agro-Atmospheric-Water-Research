@@ -206,3 +206,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M02M: Water-electricity cogeneration output credit boundary](docs/AW_M02M_WATER_ELECTRICITY_CREDIT_2026-12-29.md) — power-density vs daily water, time and area distinguish actual recovered energy.
 
 - [AW-G03C: Thai DLD Pangola water-demand envelope and break-even provenance](docs/AW_G03C_DLD_PANGOLA_WATER_REQUIREMENT_2026-12-29.md) — official 2024 guideline water budget and historical economics, not measured field demand.
+
+- [AW-M03O: PV water cogeneration actual-model NPV reproduction](docs/AW_M03O_PV_AWG_NPV_REPRODUCTION_2026-12-29.md) — historical source economic model independently reproduced, censored water and unequal tariffs tested.

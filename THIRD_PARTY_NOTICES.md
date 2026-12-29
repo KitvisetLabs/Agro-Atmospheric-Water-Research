@@ -194,3 +194,6 @@ Do not interpret an empty table as confirmation that the repository contains no 
 ## AW-G03C sources
 - E078 คณะทำงานการสร้างเมนูอาชีพเพื่อพัฒนาศักยภาพฟื้นฟูรายได้ให้แก่เกษตรกร; กรมปศุสัตว์, [เมนูอาชีพเพื่อพัฒนาศักยภาพฟื้นฟูรายได้ให้แก่เกษตรกร, เมษายน 2567, topic 27 pp.77–79](https://phrae.web.cpd.go.th/images/2024/sheet/Career%20Menu.pdf#page=82). Official guidance/illustrative economics, not measured crop water demand or transaction. Limited facts and original arithmetic; rights unverified.
 - E079 กรมปศุสัตว์, จิระวัชร เข็มสวัสดิ์, วิรัช สุขสราญ, ฉายแสง ไผ่แก้ว, เกียรติศักดิ์ กล่ำเอม, เกียรติสุรักษ์ โกศลสวัสดิ์, [พืชอาหารสัตว์พันธุ์ดี, third revised print 2546, ISBN 974-682-012-5 pp20–21](https://nutrition.dld.go.th/images/knowledge/23.pdf#page=25); DLD copyright, historical guidance and selected facts only. Accessed 2026-12-29.
+
+## AW-M03O sources
+- E080 Jim Joseph John, Nithin Sha Najeeb, Harry Apostoleris, Kaushal Chapaneri, Gerhard Mathiak, Muhammad Alam, [EPJ Photovoltaics 15,1 (2024)](https://doi.org/10.1051/epjpv/2023032), [version-of-record PDF mirror](https://pdfs.semanticscholar.org/d53f/340fb6a4bc2321cad97a0801a389f899104d.pdf), CC BY 4.0 source, Fig5, §4/Table1; selected facts and independent numerical reconstruction; no design instructions or graphics. Accessed 2026-12-29.

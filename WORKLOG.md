@@ -196,3 +196,6 @@
 
 ## 2026-12-29 — AW-G03C Thai DLD Pangola water-demand envelope and break-even provenance
 - [Thai DLD Pangola water-demand envelope and break-even provenance](docs/AW_G03C_DLD_PANGOLA_WATER_REQUIREMENT_2026-12-29.md): DLD Career Menu April 2024 pp.77–79 and DLD forage guide 2003 pp20–21; independent rai-depth and historical margin thresholds.
+
+## 2026-12-29 — AW-M03O PV water cogeneration actual-model NPV reproduction
+- [PV water cogeneration actual-model NPV reproduction](docs/AW_M03O_PV_AWG_NPV_REPRODUCTION_2026-12-29.md): John et al. 2024 Fig5/Table1 NPV inputs and two adverse scenarios; no new physical test.
