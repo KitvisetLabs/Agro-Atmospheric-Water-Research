@@ -1,0 +1,17 @@
+{
+  "source": "https://doi.org/10.1016/j.jhydrol.2011.05.019",
+  "large_l": 6545,
+  "area_m2": 850,
+  "trough_m2": 170,
+  "small_totals_ml": [
+    16682,
+    16406,
+    16756,
+    16348
+  ],
+  "december_missing": true,
+  "source_fraction": 0.42,
+  "source_lower": 0.42,
+  "source_daily_label": 7.7,
+  "actual_trough_contribution": null
+}

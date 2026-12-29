@@ -494,3 +494,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M01AS: Fog harp onset versus integrated short-event efficiency](docs/AW-M01AS-FOG-HARP-ONSET-EVENT-2026-12-29.md) — separate source efficiency improvements and onset time.
 
 - [AW-M02AU: Ionic foams reverse lab uptake and outdoor water ranking](docs/AW-M02AU-IONIC-FOAM-RANK-2026-12-29.md) — Kong 2026 paired formulation lab uptake versus independently reported field daily output.
+
+- [AW-M01AT: Large dew ridge denominator audit and scale penalty](docs/AW-M01AT-KUTCH-RIDGE-SCALE-2026-12-29.md) — 2007 field data show distinct area denominators and ambiguous 42% source wording.

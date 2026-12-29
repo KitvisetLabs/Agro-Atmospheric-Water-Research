@@ -481,3 +481,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M01AS IN_PROGRESS: [Fog harp onset versus integrated short-event efficiency](docs/AW-M01AS-FOG-HARP-ONSET-EVENT-2026-12-29.md); obtain measured post-onset rate and natural fog event distribution.
 
 - AW-M02AU IN_PROGRESS: [Ionic foams reverse lab uptake and outdoor water ranking](docs/AW-M02AU-IONIC-FOAM-RANK-2026-12-29.md); obtain paired mass histories, measured release, collection and salt concentration.
+
+- AW-M01AT IN_PROGRESS: [Large dew ridge denominator audit and scale penalty](docs/AW-M01AT-KUTCH-RIDGE-SCALE-2026-12-29.md); obtain event-level paired values and drainage-loss measurements.

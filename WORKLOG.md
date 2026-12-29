@@ -671,3 +671,6 @@
 
 ## 2026-12-29 — AW-M02AU Ionic foams reverse lab uptake and outdoor water ranking
 - [Ionic foams reverse lab uptake and outdoor water ranking](docs/AW-M02AU-IONIC-FOAM-RANK-2026-12-29.md): opposite ranking; conditional normalized cost threshold without claiming recovery.
+
+## 2026-12-29 — AW-M01AT Large dew ridge denominator audit and scale penalty
+- [Large dew ridge denominator audit and scale penalty](docs/AW-M01AT-KUTCH-RIDGE-SCALE-2026-12-29.md): annual-like total cannot be daily; trough exclusion changes denominator, not observed volume.
