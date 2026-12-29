@@ -411,3 +411,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M04Z IN_PROGRESS: [Indoor TEC irrigation: fresh versus dry roots and excluded quality samples](docs/AW_M04Z_TEC_IRRIGATION_ENDPOINT_QUALITY_2026-12-29.md); Retain raw samples and matched dose, dry matter, microbiological and long-term assessment.
 
 - AW-M01AL IN_PROGRESS: [TPMS condenser treatment: retained mass, drainage and blank correction](docs/AW_M01AL_TPMS_COATING_DRAINAGE_BLANK_2026-12-29.md); Require randomized replicated matched cooling, blank subtraction, actual liquid capture and whole wall power.
+
+- AW-M03AP IN_PROGRESS: [Malaysia TEC field volume: cost-model day count and lifetime denominator](docs/AW_M03AP_MALAYSIA_FIELD_DUTY_COST_AUDIT_2026-12-29.md); Pair complete metered energy, actual uptime life, maintenance and usable water quality.

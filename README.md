@@ -424,3 +424,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M04Z: Indoor TEC irrigation: fresh versus dry roots and excluded quality samples](docs/AW_M04Z_TEC_IRRIGATION_ENDPOINT_QUALITY_2026-12-29.md) — Actual 2019 plant trial: fresh-root significance does not establish dry biomass, EC does not dominate chemistry, excluded results held.
 
 - [AW-M01AL: TPMS condenser treatment: retained mass, drainage and blank correction](docs/AW_M01AL_TPMS_COATING_DRAINAGE_BLANK_2026-12-29.md) — 2026 experiment combined retained + beaker mass; single trials, changed cooling, unquantified blank and fan limit.
+
+- [AW-M03AP: Malaysia TEC field volume: cost-model day count and lifetime denominator](docs/AW_M03AP_MALAYSIA_FIELD_DUTY_COST_AUDIT_2026-12-29.md) — 2021 actual tropical 48h yield; economic model used first-day volume and 365-day electricity against 350-day water.

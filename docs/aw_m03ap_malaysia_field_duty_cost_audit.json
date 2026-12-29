@@ -1,0 +1,51 @@
+{
+  "status": "FIELD_VOLUME_MODEL_COST_SCOPE",
+  "research_owner": "Kanutsanan Pongpanna",
+  "source": {
+    "creator": "Ali Riahi et al. (Universiti Sains Malaysia and NAHRIM)",
+    "doi": "10.3390/su13031399",
+    "url": "https://www.mdpi.com/2071-1050/13/3/1399",
+    "license": "CC BY 4.0",
+    "locator": "Sections 2.2, 3.2–3.4, conclusion, Tables1–6",
+    "accessed": "2026-12-29"
+  },
+  "facts": {
+    "first24_L": 3.432,
+    "total48_L": 6.997,
+    "modeled_daily_L": 3.432,
+    "model_days_y": 350,
+    "life_y": 5,
+    "fixed_USD": 291.01,
+    "annual_maint_USD": 87.2,
+    "annual_energy_USD": 415.17,
+    "energy_price_RM_kWh": 0.2,
+    "table_annual_power_cost_RM": 1752,
+    "table_assumed_kW": 1,
+    "TEC_units": 18,
+    "TEC_rating_W": 60,
+    "fan_rating_W": 1.44,
+    "axial_fan_W": 55,
+    "actual_wall_energy": null,
+    "reported_life_volume_L": 6006,
+    "reported_life_cost_USD": 2802.86,
+    "reported_USD_L": 0.466
+  },
+  "derived": {
+    "day2_L": 3.565,
+    "two_day_mean_L": 3.4985,
+    "modeled_day_energy_annual_hours": 8760,
+    "five_y_volume_using_2_day_mean": 6122.375,
+    "unadjusted_USD_L": 0.46667665667665664,
+    "mean_volume_only_USD_L": 0.4578059984891484,
+    "same_duty_energy_model_USD_L": 0.44387204244927997,
+    "component_rating_sum_W": 1160.92,
+    "quality_acceptance_75pct_synthetic_USD_L": 0.5918293899323733
+  },
+  "gates": {
+    "metered_energy": false,
+    "multi_year_life": false,
+    "actual_maintenance": false,
+    "water_quality_complete": false,
+    "actual_LCOW": false
+  }
+}

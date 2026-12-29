@@ -548,3 +548,6 @@
 
 ## 2026-12-29 — AW-M01AL TPMS condenser treatment: retained mass, drainage and blank correction
 - [TPMS condenser treatment: retained mass, drainage and blank correction](docs/AW_M01AL_TPMS_COATING_DRAINAGE_BLANK_2026-12-29.md): Source range and directional coating outcomes plus synthetic drainage/blank rank reversals.
+
+## 2026-12-29 — AW-M03AP Malaysia TEC field volume: cost-model day count and lifetime denominator
+- [Malaysia TEC field volume: cost-model day count and lifetime denominator](docs/AW_M03AP_MALAYSIA_FIELD_DUTY_COST_AUDIT_2026-12-29.md): 6.997 L/48h vs model first3.432; historical cost 0.466 reconciled and conditional duty sensitivity.

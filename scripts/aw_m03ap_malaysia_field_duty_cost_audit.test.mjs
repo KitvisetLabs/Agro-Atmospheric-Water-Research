@@ -1,0 +1,6 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+const read=()=>JSON.parse(readFileSync(new URL('../docs/aw_m03ap_malaysia_field_duty_cost_audit.json',import.meta.url),'utf8'));
+test('first-day and 48-hour volume roles plus duty mismatch',()=>{const {facts:f,derived:d}=read();assert(Math.abs(f.total48_L-f.first24_L-d.day2_L)<1e-12);assert(Math.abs(d.two_day_mean_L-3.4985)<1e-12);assert(f.modeled_daily_L*f.model_days_y*f.life_y===6006);assert(d.modeled_day_energy_annual_hours===8760);assert(d.modeled_day_energy_annual_hours!==24*f.model_days_y);assert(Math.abs(d.component_rating_sum_W-1160.92)<1e-9)});
+test('historical cost and conditional sensitivity stay distinct from actual LCOW',()=>{const {facts:f,derived:d,gates:g}=read();const c=f.fixed_USD+(f.annual_maint_USD+f.annual_energy_USD)*f.life_y;assert(Math.abs(c-f.reported_life_cost_USD)<1e-9);assert(Math.abs(c/f.reported_life_volume_L-d.unadjusted_USD_L)<1e-12);assert(d.mean_volume_only_USD_L<d.unadjusted_USD_L&&d.same_duty_energy_model_USD_L<d.mean_volume_only_USD_L);assert(d.quality_acceptance_75pct_synthetic_USD_L>d.unadjusted_USD_L);assert(f.actual_wall_energy===null&&Object.values(g).every(v=>!v))});

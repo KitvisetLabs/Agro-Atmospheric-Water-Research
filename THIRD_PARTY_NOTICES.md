@@ -522,3 +522,6 @@ Original source navigation tool; uses only existing indexed records and owner co
 
 ## AW-M01AL sources
 - Fatema Tuz Zohra, Hribhu Chowdhury, Bahram Asiabanpour, J. Manuf. Mater. Process. 2026 10(9)342, https://www.mdpi.com/2504-4494/10/9/342, DOI 10.3390/jmmp10090342, CC BY 4.0 publisher footer, accessed 2026-12-29; source numerical facts and original controls only.
+
+## AW-M03AP sources
+- Ali Riahi et al. (Universiti Sains Malaysia and NAHRIM), Sustainability 2021 13(3)1399, https://www.mdpi.com/2071-1050/13/3/1399, DOI 10.3390/su13031399, CC BY 4.0 publisher footer, accessed 2026-12-29. Numeric facts and original arithmetic; not today's price.
