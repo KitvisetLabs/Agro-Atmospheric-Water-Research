@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Please cite original owner-led research materials and the exact commit used; credit third-party sources and contributors separately under their original terms."
+authors:
+  - given-names: Kanutsanan
+    family-names: Pongpanna
+title: "Agro-Atmospheric-Water-Research: Owner-led research repository"
+repository-code: https://github.com/KitvisetLabs/Agro-Atmospheric-Water-Research
+type: software

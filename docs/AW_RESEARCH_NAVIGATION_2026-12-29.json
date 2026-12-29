@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "1edb1b83b28d53393fbe3781fc6256216ce53656",
-  "coverage": "208 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "da651af01692561eb372fe0ea111c76708e494ba",
+  "coverage": "215 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -2510,6 +2510,90 @@
       ],
       "scripts": [
         "scripts/aw_g03aa_baac_condensate_reuse.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01AV",
+      "document": "docs/AW-M01AV-TEC-AIRFLOW-ROW-SCOPE-2026-12-29.md",
+      "program": "AW-M01",
+      "records": [
+        "docs/aw_m01av_tec_airflow_row_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01av_tec_airflow_row_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02AX",
+      "document": "docs/AW-M02AX-POLLEN-HYDROGEL-RELEASE-2026-12-29.md",
+      "program": "AW-M02",
+      "records": [
+        "docs/aw_m02ax_pollen_hydrogel_release.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02ax_pollen_hydrogel_release.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04AJ",
+      "document": "docs/AW-M04AJ-INDUSTRIAL-CONTAMINANT-OVERLAP-2026-12-29.md",
+      "program": "AW-M04",
+      "records": [
+        "docs/aw_m04aj_industrial_contaminant_overlap.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04aj_industrial_contaminant_overlap.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03BA",
+      "document": "docs/AW-M03BA-TEC-PAID-TIME-COST-CROSSOVER-2026-12-29.md",
+      "program": "AW-M03",
+      "records": [
+        "docs/aw_m03ba_tec_paid_time_cost_crossover.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03ba_tec_paid_time_cost_crossover.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02AY",
+      "document": "docs/AW-M02AY-COF-GEL-MULTICYCLE-2026-12-29.md",
+      "program": "AW-M02",
+      "records": [
+        "docs/aw_m02ay_cof_gel_multicycle.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02ay_cof_gel_multicycle.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03AB",
+      "document": "docs/AW-G03AB-PATTANI-LIBRARY-CONDENSATE-2026-12-29.md",
+      "program": "AW-G03",
+      "records": [
+        "docs/aw_g03ab_pattani_library_condensate.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03ab_pattani_library_condensate.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01AW",
+      "document": "docs/AW-M01AW-PELTIER-CONDITION-ROWS-2026-12-29.md",
+      "program": "AW-M01",
+      "records": [
+        "docs/aw_m01aw_peltier_condition_rows.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01aw_peltier_condition_rows.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -5962,6 +6046,132 @@
         "actual_allocated_lcow"
       ],
       "declared_status": "INSTITUTIONAL_REPORTED_REUSE"
+    },
+    {
+      "path": "docs/aw_m01av_tec_airflow_row_scope.json",
+      "blob": "491aa6cafc655491afa19d4541e4479d546f9a45",
+      "top_level_fields": [
+        "status",
+        "source",
+        "controlled_t_c",
+        "rh",
+        "abstract",
+        "rows",
+        "control_yield",
+        "control_comparison_p",
+        "actual_accepted_fraction"
+      ],
+      "declared_status": "SOURCE_TABLE_SCOPE_CONFLICT"
+    },
+    {
+      "path": "docs/aw_m02ax_pollen_hydrogel_release.json",
+      "blob": "766410fb7bcfa21a33912ca8c7aecb0b1539469b",
+      "top_level_fields": [
+        "status",
+        "source",
+        "uptake_g_g",
+        "uptake_h",
+        "light_kw_m2",
+        "residual_fraction",
+        "release_min",
+        "reported_avg_pct_points_min",
+        "actual_paired_liquid",
+        "actual_cost"
+      ],
+      "declared_status": "SOURCE_ABSTRACT"
+    },
+    {
+      "path": "docs/aw_m04aj_industrial_contaminant_overlap.json",
+      "blob": "ae168bd0706c84daaaf1445a8d316a343897833e",
+      "top_level_fields": [
+        "status",
+        "source",
+        "total_samples",
+        "analyte_params",
+        "nickel_exceeds",
+        "dcm_exceeds",
+        "ammonia_report_percent",
+        "ammonia_source_limit_mg_l",
+        "assume_all_analytes_same_denominator",
+        "assume_nearest_integer_percent",
+        "conditional_ammonia_count",
+        "conditional_any_exceeds",
+        "conditional_pass_three",
+        "actual_joint_pass",
+        "actual_accepted_fraction"
+      ],
+      "declared_status": "SOURCE_ABSTRACT_CONDITIONAL_UNION"
+    },
+    {
+      "path": "docs/aw_m03ba_tec_paid_time_cost_crossover.json",
+      "blob": "a2d6ec231edac7e071b66d5d0d1102b03e1d41e0",
+      "top_level_fields": [
+        "status",
+        "source",
+        "a",
+        "b",
+        "toy_tariff_usd_kwh",
+        "threshold_usd_hour",
+        "actual_tariff",
+        "actual_fixed_cost",
+        "actual_accepted_fraction"
+      ],
+      "declared_status": "CONDITIONAL_PAID_TIME_COST"
+    },
+    {
+      "path": "docs/aw_m02ay_cof_gel_multicycle.json",
+      "blob": "33ce0313477f1bea6c066656921ccdc219caeb81",
+      "top_level_fields": [
+        "status",
+        "source",
+        "salt_wt_pct",
+        "lab_max_uptake",
+        "lab_rate",
+        "outdoor_rh",
+        "field_cycles_day",
+        "field_l_kg_day",
+        "cycles_leakage_report",
+        "original_cof_retio",
+        "actual_matched_recovery",
+        "actual_accepted_lcow"
+      ],
+      "declared_status": "SOURCE_ABSTRACT"
+    },
+    {
+      "path": "docs/aw_g03ab_pattani_library_condensate.json",
+      "blob": "bcf187cb9bc735e32eeb9495f70bffc10c886d71",
+      "top_level_fields": [
+        "status",
+        "source",
+        "condensate_l_h",
+        "reported_l_day",
+        "hours_day",
+        "before_printed",
+        "after_printed",
+        "first_after_readings",
+        "reported_savings_day",
+        "reported_power_before_w",
+        "reported_power_after_w",
+        "actual_meter_verified",
+        "actual_net_saving",
+        "actual_irrigation_available"
+      ],
+      "declared_status": "SOURCE_INDEXED_TABLE_SCOPE_CONFLICT"
+    },
+    {
+      "path": "docs/aw_m01aw_peltier_condition_rows.json",
+      "blob": "51cea2af1e784e4462b2b1ebd285756f9fdd1943",
+      "top_level_fields": [
+        "status",
+        "source",
+        "rows",
+        "highlight_scenarios",
+        "abstract_rows",
+        "first_modeled_l_day",
+        "actual_pair_energy",
+        "actual_accepted"
+      ],
+      "declared_status": "SOURCE_ABSTRACT_CASE_ROWS"
     }
   ],
   "snapshot_blob_index": {
@@ -6597,6 +6807,27 @@
     "scripts/aw_m04ai_vietnam_aquaponics_condensate.test.mjs": "8dee37294e83bddb4fd582abd7f949567b6e238c",
     "docs/AW-G03AA-BAAC-CONDENSATE-REUSE-2026-12-29.md": "1caa0713d022d98ecc05960f9dbfd75f1d711226",
     "docs/aw_g03aa_baac_condensate_reuse.json": "d9088cb9b881bb085c47f430818294d7bb464a0b",
-    "scripts/aw_g03aa_baac_condensate_reuse.test.mjs": "cce5441ec2f9b4ee45eb8f4017d1e513e8d5af8c"
+    "scripts/aw_g03aa_baac_condensate_reuse.test.mjs": "cce5441ec2f9b4ee45eb8f4017d1e513e8d5af8c",
+    "docs/AW-M01AV-TEC-AIRFLOW-ROW-SCOPE-2026-12-29.md": "6498da6905a7773420a01597cf7acc647ea73904",
+    "docs/aw_m01av_tec_airflow_row_scope.json": "491aa6cafc655491afa19d4541e4479d546f9a45",
+    "scripts/aw_m01av_tec_airflow_row_scope.test.mjs": "b3e9e21cd801050799b3d7f34953e1aa8fd4b5cb",
+    "docs/AW-M02AX-POLLEN-HYDROGEL-RELEASE-2026-12-29.md": "46931f7174f9821ddc3fec1508480190194c28bd",
+    "docs/aw_m02ax_pollen_hydrogel_release.json": "766410fb7bcfa21a33912ca8c7aecb0b1539469b",
+    "scripts/aw_m02ax_pollen_hydrogel_release.test.mjs": "38b88646a59d32ba46258464f2d0cbd25faecd71",
+    "docs/AW-M04AJ-INDUSTRIAL-CONTAMINANT-OVERLAP-2026-12-29.md": "99f7689a2a7225504a4d58375fbe785644fc1e28",
+    "docs/aw_m04aj_industrial_contaminant_overlap.json": "ae168bd0706c84daaaf1445a8d316a343897833e",
+    "scripts/aw_m04aj_industrial_contaminant_overlap.test.mjs": "d967f75ed433c12cde2ecdaa8e0865b033f0462e",
+    "docs/AW-M03BA-TEC-PAID-TIME-COST-CROSSOVER-2026-12-29.md": "e62fa25b0ffea3bb0f3a673c404a865b317579c8",
+    "docs/aw_m03ba_tec_paid_time_cost_crossover.json": "a2d6ec231edac7e071b66d5d0d1102b03e1d41e0",
+    "scripts/aw_m03ba_tec_paid_time_cost_crossover.test.mjs": "498ab4d21db8d8c0b47c7cb2e4f7fb5b78089dfe",
+    "docs/AW-M02AY-COF-GEL-MULTICYCLE-2026-12-29.md": "ac28e5e0329944b56cd768b68de700431954444d",
+    "docs/aw_m02ay_cof_gel_multicycle.json": "33ce0313477f1bea6c066656921ccdc219caeb81",
+    "scripts/aw_m02ay_cof_gel_multicycle.test.mjs": "34e3e7cb7f2662aad9ddfa75c5424459ced363be",
+    "docs/AW-G03AB-PATTANI-LIBRARY-CONDENSATE-2026-12-29.md": "cd8b27d4005e0390e9870b6c019dd0413b0756ff",
+    "docs/aw_g03ab_pattani_library_condensate.json": "bcf187cb9bc735e32eeb9495f70bffc10c886d71",
+    "scripts/aw_g03ab_pattani_library_condensate.test.mjs": "2e2c3bdc888a06e233aa5c29e3e9b87071c790df",
+    "docs/AW-M01AW-PELTIER-CONDITION-ROWS-2026-12-29.md": "d69957375f4294ad43bcaf4eb2c80cd462eeaff6",
+    "docs/aw_m01aw_peltier_condition_rows.json": "51cea2af1e784e4462b2b1ebd285756f9fdd1943",
+    "scripts/aw_m01aw_peltier_condition_rows.test.mjs": "35cd3b26f71037bd00c647ae495a4ce04bbe6b8b"
   }
 }
