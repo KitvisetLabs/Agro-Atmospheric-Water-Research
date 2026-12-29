@@ -810,3 +810,6 @@ Dale, Schweng, Gerbaud & Woodward (2026), [Sulfonated, Disulfide-Bridged Polymer
 
 ## AW-M02BG sources
 Tiwari, Raveesh, Mani & Mukkavilli (2025), [A novel dual-utility atmospheric water generation system for simultaneous water generation and space cooling](https://doi.org/10.1002/ep.70099), EPSE 44 e70099. Publisher abstract; rights not established; no text, data file, or plots copied. Accessed 2026-12-29.
+
+## AW-M01BF sources
+Shakersoureh, Mirdehghan, Safarjohari & Nosraty (2026), [Hollow tubular braided textile structures for fog-water harvesting](https://doi.org/10.1016/j.rineng.2026.112707), Tables 2–3; Creative Commons label subtype unverified; original derived analysis. Accessed 2026-12-29.

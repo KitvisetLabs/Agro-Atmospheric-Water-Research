@@ -601,3 +601,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M03BL IN_PROGRESS: [Dynamic polymer cyclic uptake versus recovered output](docs/AW_M03BL_DYNAMIC_POLYMER_UPTAKE.md); check cycle relaxation and liquid recovery.
 
 - AW-M02BG IN_PROGRESS: [Dual-utility water and space cooling pooled energy](docs/AW_M02BG_DUAL_UTILITY_POOLING.md); obtain independent power and cooling reference.
+
+- AW-M01BF IN_PROGRESS: [Fog braid projected-solid cost crossover](docs/AW_M01BF_BRAID_COVER_COST.md); measure mass, cost and lifetime rather than proportional cover proxy.

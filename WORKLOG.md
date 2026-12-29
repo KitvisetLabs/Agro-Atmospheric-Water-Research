@@ -851,3 +851,6 @@
 
 ## 2026-12-29 — AW-M02BG Dual-utility water and space cooling pooled energy
 - [Dual-utility water and space cooling pooled energy](docs/AW_M02BG_DUAL_UTILITY_POOLING.md): derived pooled SEC and cost allocation caveat.
+
+## 2026-12-29 — AW-M01BF Fog braid projected-solid cost crossover
+- [Fog braid projected-solid cost crossover](docs/AW_M01BF_BRAID_COVER_COST.md): source table 2/3 matched cover and volumes, actual crossover unresolved.

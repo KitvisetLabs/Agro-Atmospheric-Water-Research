@@ -1,0 +1,23 @@
+{
+  "source": "https://doi.org/10.1016/j.rineng.2026.112707",
+  "b5": {
+    "cf": 0.39,
+    "ml": 30.5,
+    "spread": 0.2
+  },
+  "b6": {
+    "cf": 0.48,
+    "ml": 36.4,
+    "spread": 0.2
+  },
+  "relative_cover": 1.2307692307692308,
+  "relative_volume": 1.1934426229508197,
+  "crossover": 0.1929595827900914,
+  "conditional_spread_crossover": [
+    0.10989010989011042,
+    0.2881118881118879
+  ],
+  "actual_material_mass": null,
+  "actual_cost": null,
+  "accepted_water": null
+}
