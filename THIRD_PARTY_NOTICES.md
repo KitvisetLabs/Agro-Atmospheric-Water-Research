@@ -134,3 +134,6 @@ Do not interpret an empty table as confirmation that the repository contains no 
 
 ## AW-M01M sources
 - E056 Amin Kanooni and Mohammad Reza Kohan, [Scientific Reports (2024)](https://doi.org/10.1038/s41598-024-70637-7), [PMC full article](https://pmc.ncbi.nlm.nih.gov/articles/PMC11344784/), field results, laboratory results and cost section; limited factual observations and independent calculations, source data by request not obtained, license grant not independently established. Accessed 2026-12-29.
+
+## AW-M04H sources
+- E057 Ritwick Ghosh, Adrien Baut, Giorgio Belleri, Michael Kappl, Hans-Jürgen Butt, Thomas M. Schutzius, [Nature Sustainability 6,1663–1672 (2023)](https://doi.org/10.1038/s41893-023-01159-9), [institutional PDF](https://escholarship.org/content/qt8qc0842p/qt8qc0842p_noSplash_cf574800b483960ab7b78c8af2aec21a.pdf), selected facts and independent arithmetic only, precise reuse grant not checked; no recipe, source graphics or supplementary data copied. Accessed 2026-12-29.

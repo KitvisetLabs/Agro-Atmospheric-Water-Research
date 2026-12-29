@@ -139,3 +139,6 @@
 
 ## 2026-12-29 — AW-M01M Fog brush field and laboratory boundary
 - [Fog brush field and laboratory boundary](docs/AW_M01M_FOG_BRUSH_FIELD_BOUNDARY_2026-12-29.md): Kanooni and Kohan 2024 primary source, field vs laboratory comparison and conditional collector-only cost break-even.
+
+## 2026-12-29 — AW-M04H Simultaneous fog treatment concentration boundary
+- [Simultaneous fog treatment concentration boundary](docs/AW_M04H_FOG_TREATMENT_CONCENTRATION_2026-12-29.md): Ghosh et al. 2023 pp. 1667–1669, original arithmetic and adverse tests.

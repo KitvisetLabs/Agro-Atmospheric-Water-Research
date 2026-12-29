@@ -1,0 +1,13 @@
+# AW-M04H — simultaneous fog collection and treatment boundary
+
+L1/L5/L6/L8, AW-M04. [Ghosh et al., Nature Sustainability 6, 1663–1672 (2023)](https://doi.org/10.1038/s41893-023-01159-9), [institutional PDF](https://escholarship.org/content/qt8qc0842p/qt8qc0842p_noSplash_cf574800b483960ab7b78c8af2aec21a.pdf), pp. 1667–1669, Figs 3–4, text and methods.
+
+- The reported laboratory fog capture efficiencies for uncoated and two reactive surfaces were 5.6%, 8.0% and 3.8%. The reported relative comparison for the two coated surfaces is about +50%; independently 8/3.8−1=110.5%, or +4.2 percentage points. Preserve disagreement; another denominator or rounding cannot be established from these summary values.
+- Methyl-orange concentration was reduced by 91% at 0.5 ppm, 65% at 7 ppm and 14% at 25 ppm (laboratory). Independent implied residual concentrations are 0.045, 2.45 and 21.5 ppm respectively. At 25 ppm, total organic carbon reduction was 12% rather than 14% dye signal decline; TOC and dye are distinct outcomes even when measured in the same experiment. At 7 ppm, TOC reduction 60%. Missing TOC at 0.5 ppm here is not zero. These are reported analytical tests, not approved health thresholds.
+- Sunny outdoor controlled-fog tunnel tests report 94% at 0.5 ppm vs 39% at 25 ppm, residuals 0.03 and 15.25 ppm respectively. Outdoor exposure is not an ambient fog harvest trial. Cloudy tests used prior UV activation; the source does not establish zero total energy or health protection in all conditions. A generalized >85% headline cannot be treated as an invariant concentration removal factor. Source dye tests and separate model contaminant tests do not establish pathogen, metal, or coating-release safety of local water.
+
+## Conditional method and handoff
+
+[Paṭṭhāna 1.1 §§27.1,34.1](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.1_root-pli-ms.json) motivates tracing conditions and rival explanations, not chemical evidence. Challenge the high-removal claim with concentration, method, stage and activation conditions; the adverse data narrow it to the reported analyte/setups. For follow-up use matched independent ambient samples, complete qualified intended-use panels, energy and replacement records, unknowns retained. No experimental preparation steps, safety release or local cost/ranking asserted.
+
+[Machine-readable facts and arithmetic](aw_m04h_fog_treatment.json); `node --test scripts/aw_m04_fog_treatment.test.mjs`. This repository performed the arithmetic, not the original experiment.

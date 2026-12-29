@@ -161,3 +161,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M03I IN_PROGRESS: [E004 full cost source boundary](docs/AW_M03I_EXISTING_SOLAR_OPPORTUNITY_COST_2026-12-29.md), 17 assertions; actual paid/opportunity energy and local LCOW null.
 
 - AW-M01M IN_PROGRESS: [Fog brush field and laboratory boundary](docs/AW_M01M_FOG_BRUSH_FIELD_BOUNDARY_2026-12-29.md); matched field totals, source contradictions and economic threshold; actual local quality, maintenance and LCOW null.
+
+- AW-M04H IN_PROGRESS: [Simultaneous fog treatment concentration boundary](docs/AW_M04H_FOG_TREATMENT_CONCENTRATION_2026-12-29.md); three source reduction measurements plus remaining concentration checks; local criteria, electricity and LCOW null.

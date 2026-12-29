@@ -1,0 +1,65 @@
+{
+  "source": {
+    "doi": "10.1038/s41893-023-01159-9",
+    "capture_percent": {
+      "uncoated": 5.6,
+      "coating_A": 8,
+      "coating_B": 3.8
+    },
+    "text_comparison_percent_approx": 50,
+    "lab": [
+      {
+        "input_ppm": 0.5,
+        "dye_reduction": 0.91,
+        "toc_reduction": null
+      },
+      {
+        "input_ppm": 7,
+        "dye_reduction": 0.65,
+        "toc_reduction": 0.6
+      },
+      {
+        "input_ppm": 25,
+        "dye_reduction": 0.14,
+        "toc_reduction": 0.12
+      }
+    ],
+    "outdoor_high_uv": [
+      {
+        "input_ppm": 0.5,
+        "dye_reduction": 0.94
+      },
+      {
+        "input_ppm": 25,
+        "dye_reduction": 0.39
+      }
+    ],
+    "outdoor_low_uv": {
+      "preactivated": true,
+      "controlled_fog": true
+    },
+    "full_cycle_energy": null,
+    "ambient_fog_water_quality": null
+  },
+  "derived": {
+    "relative_A_vs_B": 1.1052631578947367,
+    "absolute_pp_A_vs_B": 4.2,
+    "lab_remaining_ppm": [
+      0.045,
+      2.45,
+      21.5
+    ],
+    "high_uv_remaining_ppm": [
+      0.03,
+      15.25
+    ],
+    "toc_remaining_fraction_at_25": 0.88
+  },
+  "local": {
+    "actual_safe_water": null,
+    "criteria": null,
+    "activation_energy": null,
+    "lifetime": null,
+    "lcow": null
+  }
+}
