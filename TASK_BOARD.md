@@ -221,3 +221,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-G03E IN_PROGRESS: [Thai orchard paid water-efficiency payback discrepancy](docs/AW_G03E_ORCHARD_PAYBACK_AUDIT_2026-12-29.md); request no outreach; identify only eligible public raw data for paid cost/crop volume and separate actual Pangola irrigation.
 
 - AW-M03R IN_PROGRESS: [Packed MOF theoretical hourly production and quoted-system costs](docs/AW_M03R_MOF_PACKED_COST_AUDIT_2026-12-29.md); verify source table and quote interval; obtain collected water, whole energy and device life before independent LCOW.
+
+- AW-M02P IN_PROGRESS: [Single-bed sorption annual-output source conflict](docs/AW_M02P_SINGLE_BED_ANNUAL_CONFLICT_2026-12-29.md); locate full article and original aggregation units before adopting annual production values; keep accepted yield unknown.

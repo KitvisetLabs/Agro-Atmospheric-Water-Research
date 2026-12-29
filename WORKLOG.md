@@ -235,3 +235,6 @@
 
 ## 2026-12-29 — AW-M03R Packed MOF theoretical hourly production and quoted-system costs
 - [Packed MOF theoretical hourly production and quoted-system costs](docs/AW_M03R_MOF_PACKED_COST_AUDIT_2026-12-29.md): observed uptake/kinetics separated from modeled water and explicit cost omissions, arithmetic and conditional rank guard.
+
+## 2026-12-29 — AW-M02P Single-bed sorption annual-output source conflict
+- [Single-bed sorption annual-output source conflict](docs/AW_M02P_SINGLE_BED_ANNUAL_CONFLICT_2026-12-29.md): source conflict reproducibly bounded and adsorption-only rate not treated as a full cycle.

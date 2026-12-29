@@ -1,0 +1,29 @@
+{
+  "source": "https://doi.org/10.1016/j.jwpe.2026.110566",
+  "project_source": "https://4tunates.eu/publication-experimental-investigation-of-a-sorption-based-atmospheric-water-harvesting-system-using-a-licl-cacl%E2%82%82-silica-gel-composite/",
+  "reported_annual_abstract_L_kg": 900,
+  "reported_annual_highlights_L_kg": [
+    0.2,
+    0.35
+  ],
+  "project_same_as_highlights": true,
+  "annual_output_is_model": true,
+  "uptake_g_g": [
+    0.42,
+    0.72
+  ],
+  "working_capacity_g_g": [
+    0.35,
+    0.56
+  ],
+  "ads_time_min": [
+    18,
+    22
+  ],
+  "source_up_to_cycles_per_hour": 3,
+  "synthetic_other_stage_min": 10,
+  "actual_annual": null,
+  "actual_desorption_time": null,
+  "actual_condensation_efficiency": null,
+  "actual_local_LCOW": null
+}

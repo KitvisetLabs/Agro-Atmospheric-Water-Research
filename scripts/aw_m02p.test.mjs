@@ -1,0 +1,5 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+const read=()=>JSON.parse(readFileSync(new URL('../docs/aw_m02p_single_bed_annual.json',import.meta.url),'utf8'));
+test('annual conflict and cycle boundary',()=>{const d=read(),near=(a,b,t=.0001)=>Math.abs(a-b)<t;assert(near(d.reported_annual_abstract_L_kg/d.reported_annual_highlights_L_kg[0],4500));assert(near(d.reported_annual_abstract_L_kg/d.reported_annual_highlights_L_kg[1],2571.428571));assert(near(d.reported_annual_abstract_L_kg/365,2.465753));assert(d.project_same_as_highlights&&d.annual_output_is_model);assert(near(d.uptake_g_g[1]/d.uptake_g_g[0],1.714286));assert(near(d.working_capacity_g_g[1]/d.working_capacity_g_g[0],1.6));assert(60/d.ads_time_min[1]<d.source_up_to_cycles_per_hour);assert(60/(d.ads_time_min[0]+d.synthetic_other_stage_min)<3);assert(60/(d.ads_time_min[1]+d.synthetic_other_stage_min)<3);assert(d.actual_annual===null&&d.actual_desorption_time===null&&d.actual_condensation_efficiency===null&&d.actual_local_LCOW===null);});

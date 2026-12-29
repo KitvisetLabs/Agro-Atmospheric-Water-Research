@@ -232,3 +232,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-G03E: Thai orchard paid water-efficiency payback discrepancy](docs/AW_G03E_ORCHARD_PAYBACK_AUDIT_2026-12-29.md) — published Thai orchard costs reproduced; combined payback and water-efficiency table disagree.
 
 - [AW-M03R: Packed MOF theoretical hourly production and quoted-system costs](docs/AW_M03R_MOF_PACKED_COST_AUDIT_2026-12-29.md) — measured uptake versus modeled rates and component-price extrapolation with contradictions kept.
+
+- [AW-M02P: Single-bed sorption annual-output source conflict](docs/AW_M02P_SINGLE_BED_ANNUAL_CONFLICT_2026-12-29.md) — primary abstract conflicts with highlights and project summary by >2500x; neither annual rate is field measured.
