@@ -457,3 +457,6 @@
 
 ## 2026-12-29 — AW-M03AI Hydrogel long-cycle durability, desorbed mass and cost floor
 - [Hydrogel long-cycle durability, desorbed mass and cost floor](docs/AW_M03AI_HYDROGEL_LIFE_COST_2026-12-29.md): ~500kg/m2 hydrogel over96days vs modeled2L/m2 device/day; 20yr hardware-only cost50–250 USD/m2 yields .00342–.01712USD/L, half yield doubles.
+
+## 2026-12-29 — AW-M02AE Sorbent lifetime cycles: methodological correction and duty mismatch
+- [Sorbent lifetime cycles: methodological correction and duty mismatch](docs/AW_M02AE_SORBENT_DUTY_KPI_2026-12-29.md): guideline 5–100 cycles/day 10y=18250–365000; observed hydrogel192 cycles/96 days not equivalent; hypothetical count at different duty covers only1.92–38.4 days.

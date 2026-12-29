@@ -441,3 +441,6 @@ Original source navigation tool; uses only existing indexed records and owner co
 
 ## AW-M03AI sources
 - Carlos D. Díaz-Marín, Chad T Wilson, Won Jun Song, Xiao-Yun Yan, Yuran Shi, Shucong Li, Chang Liu, Emily Lin, Yang Zhong, Lorenzo Masetti, Xuanhe Zhao, [Nature Communications 17:3783](https://doi.org/10.1038/s41467-026-71987-8), 7 May 2026, [primary article Fig5](https://pmc.ncbi.nlm.nih.gov/articles/PMC13153219/), accessed 29 Dec 2026; rights subtype unverified, numeric facts only.
+
+## AW-M02AE sources
+- Simon Ponton, David Brassard, Andres Felipe Sanchez Rendon, Seyedemad Alavitabari, Richard Boudreault, Émilie Bédard, Pierre-Luc Girard-Lauriault, Jason Robert Tavares, [AESR e202500258](https://doi.org/10.1002/aesr.202500258), online 2025/vol7 2026, [correction](https://doi.org/10.1002/aesr.70254) 18 Aug 2026, Table1 footnotes and §3.2; [institutional record](https://publications.polymtl.ca/68890/). Díaz-Marín et al [Nature Communications 17:3783](https://doi.org/10.1038/s41467-026-71987-8), Fig5. Rights subtype unverified, original numeric/method comparison only, accessed 29 Dec.

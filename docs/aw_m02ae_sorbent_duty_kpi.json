@@ -1,0 +1,18 @@
+{
+  "status": "source_guideline_and_reported_material_cycle_boundary",
+  "source": "https://doi.org/10.1002/aesr.202500258",
+  "correction": "https://doi.org/10.1002/aesr.70254",
+  "correction_date": "2026-08-18",
+  "source_daily_cycle_range": [
+    5,
+    100
+  ],
+  "source_life_years": 10,
+  "hydrogel_source": "https://doi.org/10.1038/s41467-026-71987-8",
+  "observed_cycles": 192,
+  "observed_days": 96,
+  "actual_local_cycle_severity": null,
+  "actual_field_life": null,
+  "actual_local_L": null,
+  "actual_quality": null
+}
