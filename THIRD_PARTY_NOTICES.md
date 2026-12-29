@@ -351,3 +351,6 @@ Merlet, Doggaz, Ulanowski, Laporte, Abid & Lebental, Journal of Hazardous Materi
 
 ## AW-M02X sources
 Internal original method; relevant owner LM002 C28 p407 https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/6a58b3f03d14ec6a11d19d1a5a5c752a460698ad/datasets/drive-import/records/finance/LM-002-chulamani-financial-plan.jsonl#L407; see AW-M03D and AW-M03J. No third-party code or actual measurements.
+
+## AW-M01AC
+Original source navigation tool; uses only existing indexed records and owner corpus reference, no external code copied. Source-specific rights remain with their records.

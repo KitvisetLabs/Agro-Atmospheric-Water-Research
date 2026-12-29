@@ -312,3 +312,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M04S: Condensate contamination stress evidence and air-sensor nonidentification](docs/AW_M04S_POLLUTION_QUALITY_GATES_2026-12-29.md) — extreme exposure primary source reports multiple analyte exceptions; air proxy cannot certify accepted water.
 
 - [AW-M02X: Hybrid water supply reliability when shared failures are unknown](docs/AW_M02X_HYBRID_JOINT_FAILURE_2026-12-29.md) — two-machine portfolio cannot promise service from separate marginal success rates; exact joint dependence bounds and adverse scenarios.
+
+- [AW-M01AC: Corpus field query and explicit missingness](docs/AW_M01AC_CORPUS_QUERY_2026-12-29.md) — actual exact-source field classification and runnable research retrieval tool.

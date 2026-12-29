@@ -1,0 +1,8 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {classifyRecord,queryRecords,queryCurrent,readSnapshotRecord} from './query_aw_corpus.mjs';
+const idx=()=>JSON.parse(readFileSync(new URL('../docs/AW_RESEARCH_NAVIGATION_2026-12-29.json',import.meta.url),'utf8'));
+test('null distinct from absent, zero and false',()=>{assert.equal(classifyRecord({x:null},'x'),'null');assert.equal(classifyRecord({x:0},'x'),'defined');assert.equal(classifyRecord({x:false},'x'),'defined');assert.equal(classifyRecord({},'x'),'missing');assert.equal(classifyRecord([], 'x'),'invalid');});
+test('query indexed actual records and no local-evidence promotion',()=>{const i=idx(),r=queryCurrent('actual_local_L');assert.equal(r.scanned,new Set(i.entries.flatMap(e=>e.records)).size);assert.equal(Object.values(r.counts).reduce((a,b)=>a+b,0),r.scanned);for(const id of ['AW-M03V','AW-M02S','AW-M02U','AW-M03X']){assert.ok(r.rows.some(x=>x.packet_ids.includes(id)&&x.state==='null'));}const m=queryCurrent('actual_local_L','AW-M03');assert.ok(m.rows.every(x=>x.packet_ids.every(id=>id.startsWith('AW-M03'))));assert.equal(queryCurrent('ZZZ_not_a_field').counts.missing,r.scanned);});
+test('fail closed on malicious path, stale bytes or invalid field',()=>{const i=idx(),r=i.record_index[0];assert.throws(()=>readSnapshotRecord(r.path,'0'.repeat(40)));assert.throws(()=>readSnapshotRecord('../README.md','0'.repeat(40)));assert.throws(()=>queryCurrent('../x'));assert.throws(()=>queryCurrent('actual_local_L','AW-M05'));const e=JSON.parse(JSON.stringify(i));e.entries[0].records=['../README.md'];assert.throws(()=>queryRecords(e,'x',null,()=>({})));});

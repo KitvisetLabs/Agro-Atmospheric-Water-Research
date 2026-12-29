@@ -361,3 +361,6 @@
 
 ## 2026-12-29 — AW-M02X Hybrid water supply reliability when shared failures are unknown
 - [Hybrid water supply reliability when shared failures are unknown](docs/AW_M02X_HYBRID_JOINT_FAILURE_2026-12-29.md): new original synthetic reliability gate with Fréchet bounds and finite joint table enumeration, extends reserve model.
+
+## 2026-12-29 — AW-M01AC corpus query
+- [Original query and actual example](docs/AW_M01AC_CORPUS_QUERY_2026-12-29.md): 7 direct V8 checks, four exact indexed source values null. Actual full query tests CI pending; no new performance claim.
