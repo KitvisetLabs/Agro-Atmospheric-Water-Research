@@ -1,0 +1,57 @@
+{
+  "task_id": "AW-M01G",
+  "input_main": "752525984e0deacbff62560ff48c095807aa1ca7",
+  "source_id": "E030",
+  "source": {
+    "authors": "Wan-Chuan Xu, Rui Jin, Wei-Wei Fang et al.",
+    "doi": "https://doi.org/10.1038/s41467-026-79345-4",
+    "version": "Nature Communications Article in Press, published 16 December 2026; PDF pp.1,5,7–9; Fig.3,5,6; supplement not independently accessed",
+    "rights": "CC BY-NC-ND 4.0 publication; patent CN119633779B disclosed; citation/limited factual observations, no copied text, figures, data table or process recipe; no commercialization rights inferred",
+    "accessed": "2026-12-29"
+  },
+  "theory": {
+    "rh_percent": 30,
+    "cycles_per_day": 61,
+    "liters_per_kg_day": 33.3,
+    "bed_area_l_m2_day": 0.46
+  },
+  "field": {
+    "gross_L_day": 1.162,
+    "mass_kg_approx": 0.11,
+    "reported_L_kg_day": 10.56,
+    "reported_device_L_m3_day": 4.98,
+    "mean_temperature_C": 12.4,
+    "rh_abstract_pdf_percent": 70.1,
+    "rh_body_percent": 70.4,
+    "rh_range_percent": [
+      45,
+      85.9
+    ],
+    "energy_reported_kWh_gross_L": 6.43,
+    "material_reported_USD_kg": 3.46
+  },
+  "indoor": {
+    "gross_water_L_approx": 0.0446,
+    "mass_kg_approx": 0.00221,
+    "reported_L_kg_day": 20.18,
+    "rh_range_percent": [
+      18.7,
+      27
+    ]
+  },
+  "derived": {
+    "field_mass_check": 10.563636363636363,
+    "field_to_theory_ratio": 0.31711711711711715,
+    "field_theory_relative_gap": 0.6828828828828828,
+    "reported_energy_times_output_kWh_day": 7.471659999999999,
+    "reported_material_cost_times_mass_USD": 0.3806,
+    "indoor_mass_check_L_kg_day": 20.18099547511312,
+    "theory_bed_mass_per_m2_kg": 0.013813813813813816
+  },
+  "checks_passed": 8,
+  "actual_quality_gate": null,
+  "actual_local_LCOW": null,
+  "actual_local_device_output": null,
+  "actual_source_full_energy_boundary_verified": false,
+  "actual_device_lifetime": null
+}

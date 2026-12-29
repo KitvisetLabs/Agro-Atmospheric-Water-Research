@@ -131,3 +131,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M02E: novel biomass sorbent conditions and capture-to-release gate](docs/AW_M02E_BIOMASS_CONDITIONAL_LINK_2026-12-29.md) — source result and negative tests; no net yield/LCOW claim.
 
 - [AW-M01F: membrane alternatives and concentration counterexample](docs/AW_M01F_MEMBRANES_2026-12-29.md) — distinguish source model, measured rate and economic estimate; no universal cost ranking.
+
+- [AW-M01G: recent hydrogel material-to-device scale and cost audit](docs/AW_M01G_HYDROGEL_SCALE_COST_2026-12-29.md) — theoretical 33.3 vs published field 10.56 L/kg/day; energy and lifetime still separate.

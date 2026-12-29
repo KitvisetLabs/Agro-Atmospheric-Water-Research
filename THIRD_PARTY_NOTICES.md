@@ -68,3 +68,6 @@ Do not interpret an empty table as confirmation that the repository contains no 
 ## AW-M01F references
 - D. Bergmair; S.J. Metz; H.C. de Lange; A.A. van Steenhoven, [Desalination 339 (2014),26–33, abstract/system analysis](https://doi.org/10.1016/j.desal.2014.02.007); publication reuse grant unverified; citation/limited facts and arithmetic only. Accessed 2026-12-29.
 - Mengjie Xu; Qianqian Jin; Yeben Gong; Yahui Sun; Wei Wu; Chong Zhai, [Applied Thermal Engineering 288 (2026),129659, abstract/summary](https://doi.org/10.1016/j.applthermaleng.2025.129659); publication reuse grant unverified; citation/limited facts and arithmetic only. Accessed 2026-12-29.
+
+## AW-M01G source
+- E030 Wan-Chuan Xu, Rui Jin, Wei-Wei Fang et al., [Nature Communications, Article in Press, December 16 2026](https://doi.org/10.1038/s41467-026-79345-4), CC BY-NC-ND 4.0; patent CN119633779B disclosed. Citation and independently derived facts only; no copied figures/table/text, recipes or commercial reuse permission. Accessed 2026-12-29.

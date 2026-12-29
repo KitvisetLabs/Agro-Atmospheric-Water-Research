@@ -79,3 +79,6 @@
 
 ## 2026-12-29 — AW-M01F membrane energy and concentration boundary
 - [Two source-attributed studies](docs/AW_M01F_MEMBRANES_2026-12-29.md): modeled energy-unit cross-check, conditional experimental productivity decline and reciprocal cost estimate; neither proves low delivered cost. 5 arithmetic assertions, no actual usable yield/price.
+
+## 2026-12-29 — AW-M01G material-rate counterexample
+- [Xu, Jin, Fang et al. source audit](docs/AW_M01G_HYDROGEL_SCALE_COST_2026-12-29.md); reported field 1.162 L/day and 6.43 kWh/gross L; record theoretical/field denominator separately; 8 checks, no actual local costs.
