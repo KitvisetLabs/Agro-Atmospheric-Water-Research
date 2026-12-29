@@ -627,3 +627,6 @@ Original source navigation tool; uses only existing indexed records and owner co
 
 ## AW-M01AS sources
 - Hamid Reza Ghorbani, Mohammad Reza Afghari, Aliyar Javadi, Junfei Ou, Seyed Farshid Chini (2026), Wettability gradient-driven enhancement of fog harvesting: Geometric optimization and dimensionless onset time modeling, https://doi.org/10.1016/j.surfin.2026.110187 (publisher preview accessed 2026-12-29; reuse licence unverified; reference only).
+
+## AW-M02AU sources
+Hao Kong et al., Chemical Engineering Journal 546 (2026) 180479, https://doi.org/10.1016/j.cej.2026.180479, publisher preview accessed 2026-12-29; facts and original analysis only, no article or code redistribution.

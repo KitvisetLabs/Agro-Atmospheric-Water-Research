@@ -492,3 +492,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M04AG: Recyclable gel recoverable-material and net-water boundary](docs/AW-M04AG-DYNAMIC-GEL-RECYCLE-BOUNDARY-2026-12-29.md) — material dissolution distinct from safe recovery and net qualified water.
 
 - [AW-M01AS: Fog harp onset versus integrated short-event efficiency](docs/AW-M01AS-FOG-HARP-ONSET-EVENT-2026-12-29.md) — separate source efficiency improvements and onset time.
+
+- [AW-M02AU: Ionic foams reverse lab uptake and outdoor water ranking](docs/AW-M02AU-IONIC-FOAM-RANK-2026-12-29.md) — Kong 2026 paired formulation lab uptake versus independently reported field daily output.

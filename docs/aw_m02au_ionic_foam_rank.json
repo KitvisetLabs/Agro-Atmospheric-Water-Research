@@ -1,0 +1,17 @@
+{
+  "source": "https://doi.org/10.1016/j.cej.2026.180479",
+  "pam": {
+    "lab": 4.7,
+    "field": 1.01
+  },
+  "pdm": {
+    "lab": 4.4,
+    "field": 1.12
+  },
+  "rh": 90,
+  "salt_wt_pct": 20,
+  "cycles": 50,
+  "actual_recovery": null,
+  "actual_cost": null,
+  "conditional_ratio": 1.108910891089109
+}
