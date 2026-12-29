@@ -863,3 +863,6 @@
 
 ## 2026-12-29 — AW-M02BH Passive solar device measured water recovery and area scope
 - [Passive solar device measured water recovery and area scope](docs/AW_M02BH_PASSIVE_DEVICE_RECOVERY.md): source p8–9 measured 147.73g gain and 89mL liquid; gross field range distinct from normalized claims.
+
+## 2026-12-29 — AW-G03AJ Sorbent capital amortization source-scope ambiguity
+- [Sorbent capital amortization source-scope ambiguity](docs/AW_G03AJ_SORBENT_AMORTIZATION_SCOPE.md): conditional ten-cycle $3.985/kg versus source $2.65; no correction.

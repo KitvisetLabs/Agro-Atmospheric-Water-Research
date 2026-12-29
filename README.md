@@ -625,3 +625,5 @@ Use [CITATION.cff](CITATION.cff) for the owner-led original research repository 
 - [AW-M03BM: Early hydrogel prototype field scaling boundary](docs/AW_M03BM_EARLY_HYDROGEL_FIELD_SCALE.md) — measured single release and conditional material scaling.
 
 - [AW-M02BH: Passive solar device measured water recovery and area scope](docs/AW_M02BH_PASSIVE_DEVICE_RECOVERY.md) — field liquid recovery and outer footprint distinct from reported solar area.
+
+- [AW-G03AJ: Sorbent capital amortization source-scope ambiguity](docs/AW_G03AJ_SORBENT_AMORTIZATION_SCOPE.md) — reported sorbent cost and cycle count not full LCOW.

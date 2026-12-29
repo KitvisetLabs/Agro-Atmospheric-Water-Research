@@ -1,0 +1,12 @@
+{
+  "source": "https://doi.org/10.1002/ntls.20220038",
+  "reported_sorbent_cost_for_kg_capacity_usd": 39.85,
+  "reported_cycling_stability_cycles": 10,
+  "reported_cost_usd_per_kg": 2.65,
+  "conditional_cost_at_equal_10_cycles": 3.985,
+  "conditional_cycle_equivalent": 15.037735849056604,
+  "conditional_15_cycles_cost": 2.6566666666666667,
+  "actual_cost_basis": null,
+  "actual_lifetime": null,
+  "actual_accepted_lcow": null
+}

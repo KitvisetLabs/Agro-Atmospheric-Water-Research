@@ -609,3 +609,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M03BM IN_PROGRESS: [Early hydrogel prototype field scaling boundary](docs/AW_M03BM_EARLY_HYDROGEL_FIELD_SCALE.md); obtain independent cyclic throughput and material cost basis.
 
 - AW-M02BH IN_PROGRESS: [Passive solar device measured water recovery and area scope](docs/AW_M02BH_PASSIVE_DEVICE_RECOVERY.md); resolve effective area and exact fan boundary.
+
+- AW-G03AJ IN_PROGRESS: [Sorbent capital amortization source-scope ambiguity](docs/AW_G03AJ_SORBENT_AMORTIZATION_SCOPE.md); obtain cost calculation cycle denominator and matched useful life.

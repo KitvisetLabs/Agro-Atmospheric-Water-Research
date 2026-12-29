@@ -822,3 +822,6 @@ Li, Shi, Alsaedi, Wu, Shi & Wang (2018), [Hybrid Hydrogel with High Water Vapor 
 
 ## AW-M02BH sources
 C. Li, Pan, Ying, Shan, R. Wang, Zhang & J. Wang (2022/2023), [Atmospheric water harvesting with scale-up potentials using natural sunlight and passive cooling](https://doi.org/10.1002/ntls.20220038), [publisher PDF mirror, pp8–9](https://d-nb.info/1275663605/34#page=9), CC BY notice; original arithmetic, no figures copied. Accessed 2026-12-29.
+
+## AW-G03AJ sources
+C. Li, Pan, Ying, Shan, R. Wang, Zhang & J. Wang (2022/2023), [Atmospheric water harvesting with scale-up potentials](https://doi.org/10.1002/ntls.20220038), [PDF p9](https://d-nb.info/1275663605/34#page=9), CC BY notice. Original analysis only. Accessed 2026-12-29.
