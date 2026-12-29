@@ -733,3 +733,5 @@ Use [CITATION.cff](CITATION.cff) for the owner-led original research repository 
 - [AW-M01BR: La Chimba fog event concentration and storage boundary](docs/AW_M01BR_LA_CHIMBA_EVENT_CONCENTRATION.md) — seasonal measured yield cannot establish firm daily supply.
 
 - [AW-M02BS: TEC separate throughput and efficiency optima with abstract discrepancy](docs/AW_M02BS_CASALLAS_TEC_OPTIMA.md) — measured test 8 versus 11 distinguish output and energy.
+
+- [AW-M03BX: Bilayer hydrogel uptake and desorption variant mismatch](docs/AW_M03BX_BILAYER_VARIANT_SEPARATION.md) — do not multiply metrics of different materials.

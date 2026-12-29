@@ -1029,3 +1029,6 @@
 
 ## 2026-12-30 — AW-M02BS TEC separate throughput and efficiency optima with abstract discrepancy
 - [TEC separate throughput and efficiency optima with abstract discrepancy](docs/AW_M02BS_CASALLAS_TEC_OPTIMA.md): 3.3mL/h at 29.88W versus 2.7mL/h at 12.51W; SEC 9.055 vs 4.633 kWh/L.
+
+## 2026-12-30 — AW-M03BX Bilayer hydrogel uptake and desorption variant mismatch
+- [Bilayer hydrogel uptake and desorption variant mismatch](docs/AW_M03BX_BILAYER_VARIANT_SEPARATION.md): fully carbonized 3.96g/g, half carbonized 98% desorption, no cross-variant yield.

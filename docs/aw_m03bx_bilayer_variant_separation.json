@@ -1,0 +1,24 @@
+{
+  "id": "AW-M03BX",
+  "owner": "Kanutsanan Pongpanna",
+  "source": "https://doi.org/10.1016/j.applthermaleng.2024.123045",
+  "access": "2026-12-30; publisher abstract; rights not established for redistribution",
+  "fully_carbonized": {
+    "uptake_g_g": 3.96,
+    "RH_pct": 90,
+    "C": 25,
+    "relative_vs_monolayer": 1.2
+  },
+  "half_carbonized": {
+    "desorption_fraction": 0.98,
+    "illumination": "1 sun",
+    "uptake_g_g": null
+  },
+  "derived": {
+    "monolayer_uptake_implied": 3.3000000000000003,
+    "cross_variant_product_invalid": 3.8808
+  },
+  "matched_collected_L_kg": null,
+  "acceptance": null,
+  "cycle_life": null
+}

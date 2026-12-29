@@ -984,3 +984,6 @@ Carvajal, Mora-Carreño, Sandoval & Espinoza (2022), https://doi.org/10.1016/j.j
 
 ## AW-M02BS sources
 Casallas, Pérez, Fajardo & Paez-Rueda (2021), https://doi.org/10.3390/electronics10020141; publisher open access CC BY, numeric original analysis, accessed 2026-12-30.
+
+## AW-M03BX sources
+Yinzhen Li, Jiewen Deng, Haoran Li (2024), https://doi.org/10.1016/j.applthermaleng.2024.123045; publisher abstract viewed 2026-12-30, numeric factual analysis, no fulltext redistribution.
