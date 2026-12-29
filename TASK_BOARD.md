@@ -451,3 +451,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M02AQ IN_PROGRESS: [Foamed hydrogel fan-assisted yield and electricity break-even](docs/AW-M02AQ-FOAMED-HYDROGEL-FAN-BUDGET-2026-12-29.md); meter actual fan and solar inputs, accepted liters and per-cycle durability.
 
 - AW-M04AD IN_PROGRESS: [Disinfection claim vs organism-specific verification](docs/AW-M04AD-COLONY-COUNT-QUALITY-BOUNDARY-2026-12-29.md); obtain organism-specific sampling and chemical byproduct evidence; no experimental high-voltage work.
+
+- AW-M03AU IN_PROGRESS: [PCM collector cost and multi-metric confounding](docs/AW-M03AU-PCM-COLLECTOR-COST-2026-12-29.md); get same-sorbent PCM on/off full cost and night collection series.

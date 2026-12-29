@@ -585,3 +585,6 @@ Original source navigation tool; uses only existing indexed records and owner co
 
 ## AW-M04AD sources
 - Xinjie Ma, Yue Lin, Zhenhui Chen, Jiaqi Li, Ming Yang, Daolun Feng (2026), Corona discharge condensation with hydrophobic surface for enhanced droplet nucleation enables efficient and bactericidal atmospheric water harvesting, https://doi.org/10.1016/j.jece.2025.120512 (publisher preview accessed 2026-12-29, rights not established, factual reference only). WHO, Guidelines for drinking-water quality, fourth edition incorporating first–third addenda, microbial aspects Table 7.10, https://cdn.who.int/media/docs/default-source/wash-documents/water-safety-and-quality/dwq-guidelines-4/gdwq_4ed_with_third-addenda_microbial-aspects.pdf#page=41 (accessed 2026-12-29; reference only, no reproduced table).
+
+## AW-M03AU sources
+- Anshu Agrawal and Amit Kumar (2025), Experimental comparison and 6E analyses of double-ended evacuated tube collector based atmospheric water harvesting with and without PCM, https://doi.org/10.1016/j.solmat.2024.113343 (publisher preview accessed 2026-12-29; rights not established, factual comparison only).

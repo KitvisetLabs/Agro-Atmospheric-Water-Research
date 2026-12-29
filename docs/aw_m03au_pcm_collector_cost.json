@@ -1,0 +1,43 @@
+{
+  "status": "SOURCE_PREVIEW_CONDITIONAL_COST",
+  "source": {
+    "authors": "Agrawal and Kumar",
+    "doi": "https://doi.org/10.1016/j.solmat.2024.113343",
+    "accessed": "2026-12-29",
+    "scope": "abstract and field-method snippets"
+  },
+  "reported": {
+    "collector_m2": 4.86,
+    "mass_each_kg": 25,
+    "pcm_silica": {
+      "max_L_d": 4.25,
+      "usd_L": 0.11,
+      "thermal_pct": 30.06,
+      "overall_pct": 9.71,
+      "exergy_pct": 7.98
+    },
+    "no_pcm_sieve": {
+      "max_L_d": 4.4,
+      "usd_L": 0.092,
+      "thermal_pct": 18.27,
+      "overall_pct": 10.21,
+      "exergy_pct": 2.84
+    }
+  },
+  "synthetic": {
+    "pcm_acceptance": 1,
+    "other_acceptance": [
+      0.8,
+      0.9,
+      1
+    ]
+  },
+  "actual_local_lcow": null,
+  "unknown": [
+    "same sorbent paired PCM contrast",
+    "annual delivered volume behind source cost",
+    "night share and storage lifetime",
+    "paired quality and acceptance",
+    "local paid cost"
+  ]
+}

@@ -618,3 +618,6 @@
 
 ## 2026-12-29 — AW-M04AD Disinfection claim vs organism-specific verification
 - [Disinfection claim vs organism-specific verification](docs/AW-M04AD-COLONY-COUNT-QUALITY-BOUNDARY-2026-12-29.md): 75% reported count reduction is 0.602 log, not a verified fecal indicator or actual drinking-water qualification; peak energy boundary unresolved.
+
+## 2026-12-29 — AW-M03AU PCM collector cost and multi-metric confounding
+- [PCM collector cost and multi-metric confounding](docs/AW-M03AU-PCM-COLLECTOR-COST-2026-12-29.md): thermal and exergy favor one configuration, overall efficiency and reported cost another, acceptance/duty could reverse rank.

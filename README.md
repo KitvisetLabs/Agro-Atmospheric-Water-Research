@@ -464,3 +464,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M02AQ: Foamed hydrogel fan-assisted yield and electricity break-even](docs/AW-M02AQ-FOAMED-HYDROGEL-FAN-BUDGET-2026-12-29.md) — new source preview paired lab gain and fan budget.
 
 - [AW-M04AD: Disinfection claim vs organism-specific verification](docs/AW-M04AD-COLONY-COUNT-QUALITY-BOUNDARY-2026-12-29.md) — source colony reduction is not drinking-water qualification.
+
+- [AW-M03AU: PCM collector cost and multi-metric confounding](docs/AW-M03AU-PCM-COLLECTOR-COST-2026-12-29.md) — historical field maxima compare different sorbents and storage, not isolated PCM effect.

@@ -1,0 +1,5 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+const read=()=>JSON.parse(readFileSync(new URL('../docs/aw_m03au_pcm_collector_cost.json',import.meta.url),'utf8'));
+const d=read(),r=d.reported,a=r.pcm_silica,b=r.no_pcm_sieve;test("collector area and dry sorbent maximum",()=>{assert(Math.abs(a.max_L_d/r.collector_m2-.8744855967)<1e-9);assert(Math.abs(b.max_L_d/r.collector_m2-.9053497942)<1e-9);assert(a.max_L_d/r.mass_each_kg===.17);assert(Math.abs(b.max_L_d/r.mass_each_kg-.176)<1e-9)});test("different metric rankings",()=>{assert(a.thermal_pct>b.thermal_pct&&a.exergy_pct>b.exergy_pct);assert(a.overall_pct<b.overall_pct);assert(a.max_L_d<b.max_L_d);assert(a.usd_L>b.usd_L)});test("conditional accepted cost inversion",()=>{assert(Math.abs(b.usd_L/a.usd_L-.8363636364)<1e-9);assert(b.usd_L/.8>a.usd_L);assert(b.usd_L/.9<a.usd_L)});test("no isolated PCM or site claim",()=>{assert(d.actual_local_lcow===null);assert(d.unknown.length===5)})
