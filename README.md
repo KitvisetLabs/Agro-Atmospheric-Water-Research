@@ -715,3 +715,5 @@ Use [CITATION.cff](CITATION.cff) for the owner-led original research repository 
 - [AW-M02BQ: Active refrigeration climate yield and implied power contrast](docs/AW_M02BQ_PATEL_CLIMATE_POWER_SCOPE.md) — Active refrigeration climate yield and implied power contrast.
 
 - [AW-M03BV: Pollen shell sorbent paired outdoor capture and liquid](docs/AW_M03BV_POLLEN_PAIRED_CAPTURE_RELEASE.md) — Pollen shell sorbent paired outdoor capture and liquid.
+
+- [AW-M04BC: Namibia fog TDS measured range and unmeasured fluoride](docs/AW_M04BC_NAMIBIA_TDS_FLUORIDE_SCOPE.md) — Namibia fog TDS measured range and unmeasured fluoride.

@@ -957,3 +957,6 @@ Jatin Patel, Krunal Patel, Anurag Mudgal, Hitesh Panchal, Kishor Kumar Sadasivun
 
 ## AW-M03BV sources
 Kunjuan Lu, Chenjue Liu, Jing Liu, Yi He, Xinlong Tian, Zhongxin Liu, Yang Cao, Yijun Shen, Wei Huang, Kexi Zhang (2022), ACS AMI14:33032–33040 DOI https://doi.org/10.1021/acsami.2c04845 primary author abstract https://pubmed.ncbi.nlm.nih.gov/35839436/; numerical facts only.
+
+## AW-M04BC sources
+Shanyengana et al. (2002), DOI https://doi.org/10.1016/S0169-8095(02)00096-0, [primary PDF p257 Table1](https://sadc-gla.org/sadcreports/NAM13Namibia%20fogwater.pdf#page=7); publisher copyright retained, selected facts only.

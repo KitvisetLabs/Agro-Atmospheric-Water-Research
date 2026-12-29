@@ -1,0 +1,30 @@
+{
+  "id": "AW-M04BC",
+  "status": "in_progress_source_scope",
+  "source": "https://doi.org/10.1016/S0169-8095(02)00096-0",
+  "reported": {
+    "tds_mean": 334,
+    "tds_range": [
+      68,
+      932
+    ],
+    "narrative_approx": [
+      70,
+      1000
+    ],
+    "historic_group_A_limit": 1050,
+    "fluoride": "not analysed",
+    "nitrate": "<0.5",
+    "conductivity_mS_m_range": [
+      10,
+      140
+    ]
+  },
+  "toy": {
+    "tds_pass": true,
+    "fluoride_pass": null,
+    "microbial_pass": null
+  },
+  "actual_accepted": null,
+  "actual_flush_fraction": null
+}

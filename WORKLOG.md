@@ -1002,3 +1002,6 @@
 
 ## 2026-12-30 — AW-M03BV Pollen shell sorbent paired outdoor capture and liquid
 - [Pollen shell sorbent paired outdoor capture and liquid](docs/AW_M03BV_POLLEN_PAIRED_CAPTURE_RELEASE.md): Pollen shell sorbent paired outdoor capture and liquid; source-scoped checks, no local evidence.
+
+## 2026-12-30 — AW-M04BC Namibia fog TDS measured range and unmeasured fluoride
+- [Namibia fog TDS measured range and unmeasured fluoride](docs/AW_M04BC_NAMIBIA_TDS_FLUORIDE_SCOPE.md): Namibia fog TDS measured range and unmeasured fluoride; source-scoped checks, no local evidence.
