@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "2937391454217c624c430c394b2b349d70310c85",
-  "coverage": "294 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "5c17862db04428d1c3493fff8cb42ec2c9b4ac72",
+  "coverage": "299 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -3542,6 +3542,66 @@
       ],
       "scripts": [
         "scripts/aw_g03ap_babol_air_only_cost_bound.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01BN",
+      "document": "docs/AW_M01BN_MIRLEFT_DEW_EVENT_SCOPE.md",
+      "program": "AW-M01",
+      "records": [
+        "docs/aw_m01bn_mirleft_dew_event_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01bn_mirleft_dew_event_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02BO",
+      "document": "docs/AW_M02BO_FAHU_RATED_CAPACITY_ENERGY.md",
+      "program": "AW-M02",
+      "records": [
+        "docs/aw_m02bo_fahu_rated_capacity_energy.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02bo_fahu_rated_capacity_energy.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03BT",
+      "document": "docs/AW_M03BT_ZHU_RELEASE_COLLECTION_SCOPE.md",
+      "program": "AW-M03",
+      "records": [
+        "docs/aw_m03bt_zhu_release_collection_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03bt_zhu_release_collection_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04BA",
+      "document": "docs/AW_M04BA_NANJING_PH_ION_SCOPE.md",
+      "program": "AW-M04",
+      "records": [
+        "docs/aw_m04ba_nanjing_ph_ion_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04ba_nanjing_ph_ion_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03AQ",
+      "document": "docs/AW_G03AQ_ZHU_MATERIAL_LIFETIME_SCOPE.md",
+      "program": "AW-G03",
+      "records": [
+        "docs/aw_g03aq_zhu_material_lifetime_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03aq_zhu_material_lifetime_scope.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -8411,6 +8471,82 @@
         "actual_cpl"
       ],
       "declared_status": "in_progress_source_scope"
+    },
+    {
+      "path": "docs/aw_m01bn_mirleft_dew_event_scope.json",
+      "blob": "ca0033c7071461225071b17bf90ce92e724946c4",
+      "top_level_fields": [
+        "id",
+        "status",
+        "source",
+        "reported",
+        "derived",
+        "actual_common_area_yield",
+        "actual_accepted"
+      ],
+      "declared_status": "in_progress_source_scope"
+    },
+    {
+      "path": "docs/aw_m02bo_fahu_rated_capacity_energy.json",
+      "blob": "c03462d2c85f723a041cc5387b0c2f20a5f7dfb0",
+      "top_level_fields": [
+        "id",
+        "status",
+        "source",
+        "reported",
+        "conversion",
+        "toy",
+        "actual_electric_kwh",
+        "actual_accepted",
+        "actual_tr"
+      ],
+      "declared_status": "in_progress_source_scope"
+    },
+    {
+      "path": "docs/aw_m03bt_zhu_release_collection_scope.json",
+      "blob": "083f78be898bf8d54c920ad9567e68750d02a0b3",
+      "top_level_fields": [
+        "id",
+        "status",
+        "source",
+        "reported",
+        "derived",
+        "actual_exact_capture_denominator",
+        "actual_qualified_water"
+      ],
+      "declared_status": "in_progress_source_scope"
+    },
+    {
+      "path": "docs/aw_m04ba_nanjing_ph_ion_scope.json",
+      "blob": "fa63da077aca2049be79444754de62704b3fb927",
+      "top_level_fields": [
+        "id",
+        "status",
+        "source",
+        "reported",
+        "derived",
+        "toy",
+        "actual_numeric_ion_rows",
+        "actual_microbiology",
+        "actual_accepted"
+      ],
+      "declared_status": "in_progress_source_scope"
+    },
+    {
+      "path": "docs/aw_g03aq_zhu_material_lifetime_scope.json",
+      "blob": "b5f40536e7f8bb60532d3b660ddb7a8e9f196ed0",
+      "top_level_fields": [
+        "id",
+        "status",
+        "source",
+        "reported",
+        "toy",
+        "derived",
+        "actual_field_life",
+        "actual_full_lcow",
+        "actual_accepted"
+      ],
+      "declared_status": "in_progress_source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -9304,6 +9440,21 @@
     "scripts/aw_m04az_monduver_dry_deposition_scope.test.mjs": "1dca1ede3fa0b2c5ba707600395e122c0657da33",
     "docs/AW_G03AP_BABOL_AIR_ONLY_COST_BOUND.md": "b51bacba5f980f91d16b1d6a07d6cab46a01e27d",
     "docs/aw_g03ap_babol_air_only_cost_bound.json": "315978855c488dc71fba29d7c18a940a1cb11c4a",
-    "scripts/aw_g03ap_babol_air_only_cost_bound.test.mjs": "c541165a60695cc7a4956abf20c5da8342c02d14"
+    "scripts/aw_g03ap_babol_air_only_cost_bound.test.mjs": "c541165a60695cc7a4956abf20c5da8342c02d14",
+    "docs/AW_M01BN_MIRLEFT_DEW_EVENT_SCOPE.md": "cf5a04be3810eb1e82b523579e3b7444e160208e",
+    "docs/aw_m01bn_mirleft_dew_event_scope.json": "ca0033c7071461225071b17bf90ce92e724946c4",
+    "scripts/aw_m01bn_mirleft_dew_event_scope.test.mjs": "783247746ceacd79a9f64a7e7d6cbae0f53c9d66",
+    "docs/AW_M02BO_FAHU_RATED_CAPACITY_ENERGY.md": "abb9377776ffffa73ebd3565d9daeb7714e16d8b",
+    "docs/aw_m02bo_fahu_rated_capacity_energy.json": "c03462d2c85f723a041cc5387b0c2f20a5f7dfb0",
+    "scripts/aw_m02bo_fahu_rated_capacity_energy.test.mjs": "717dfc556961a4c59f2dbe68f7470adb936f8a8c",
+    "docs/AW_M03BT_ZHU_RELEASE_COLLECTION_SCOPE.md": "f97fedfb6364021d994437a375e597bb64ecf274",
+    "docs/aw_m03bt_zhu_release_collection_scope.json": "083f78be898bf8d54c920ad9567e68750d02a0b3",
+    "scripts/aw_m03bt_zhu_release_collection_scope.test.mjs": "9bc18beac881d7d71aad8ed30bf4185602e9fb00",
+    "docs/AW_M04BA_NANJING_PH_ION_SCOPE.md": "0943e055a945c43929932319b8c044fd99ea08f8",
+    "docs/aw_m04ba_nanjing_ph_ion_scope.json": "fa63da077aca2049be79444754de62704b3fb927",
+    "scripts/aw_m04ba_nanjing_ph_ion_scope.test.mjs": "ef6d1a1a4ac1b6debed074844b63ae9cb735a635",
+    "docs/AW_G03AQ_ZHU_MATERIAL_LIFETIME_SCOPE.md": "3d13fc27a33a397972875ecf330a1616f9d2cd05",
+    "docs/aw_g03aq_zhu_material_lifetime_scope.json": "b5f40536e7f8bb60532d3b660ddb7a8e9f196ed0",
+    "scripts/aw_g03aq_zhu_material_lifetime_scope.test.mjs": "3b75366e4f6d28fef50e5fa18783a36b1b0c708b"
   }
 }
