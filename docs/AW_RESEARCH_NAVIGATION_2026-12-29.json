@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "576d417cffb7c0665698145904ac33275259d9b4",
-  "coverage": "236 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "6ac541a95eafcf4ef09c8a5e4e73cebdefaec2d7",
+  "coverage": "241 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -2846,6 +2846,66 @@
       ],
       "scripts": [
         "scripts/aw_m04ao_film_plant_endpoints.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03BH",
+      "document": "docs/AW_M03BH_SWEIHAN_FIELD_AUTONOMOUS.md",
+      "program": "AW-M03",
+      "records": [
+        "docs/aw_m03bh_sweihan_field_autonomous.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03bh_sweihan_field_autonomous.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02BC",
+      "document": "docs/AW_M02BC_RAW_SUCCULENT_BIOMASS.md",
+      "program": "AW-M02",
+      "records": [
+        "docs/aw_m02bc_raw_succulent_biomass.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02bc_raw_succulent_biomass.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01BB",
+      "document": "docs/AW_M01BB_DESERT_PROTOTYPE_STAGE.md",
+      "program": "AW-M01",
+      "records": [
+        "docs/aw_m01bb_desert_prototype_stage.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01bb_desert_prototype_stage.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04AP",
+      "document": "docs/AW_M04AP_GREENHOUSE_ACUTE_AGING_SCOPE.md",
+      "program": "AW-M04",
+      "records": [
+        "docs/aw_m04ap_greenhouse_acute_aging_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04ap_greenhouse_acute_aging_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03AF",
+      "document": "docs/AW_G03AF_GREENHOUSE_CYCLE_TIMING.md",
+      "program": "AW-G03",
+      "records": [
+        "docs/aw_g03af_greenhouse_cycle_timing.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03af_greenhouse_cycle_timing.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -6782,6 +6842,87 @@
         "syntheticControlRoots"
       ],
       "declared_status": null
+    },
+    {
+      "path": "docs/aw_m03bh_sweihan_field_autonomous.json",
+      "blob": "086c7e433cd3f6e90e7aeb62ec6751331ebb59f2",
+      "top_level_fields": [
+        "doi",
+        "year2019",
+        "observationWeeks",
+        "waterDailyApprox",
+        "waterRange",
+        "annualTarget",
+        "operatingKW",
+        "pvFieldEfficiency",
+        "pvSystemEfficiency",
+        "nominalPVT",
+        "nominalThermal",
+        "nominalPV",
+        "actualDailyKwh",
+        "actualAnnualWater"
+      ],
+      "declared_status": null
+    },
+    {
+      "path": "docs/aw_m02bc_raw_succulent_biomass.json",
+      "blob": "e7533666b483de88872df9a482b64f60a3b38cdc",
+      "top_level_fields": [
+        "doi",
+        "speciesScreened",
+        "highCondition",
+        "moderateCondition",
+        "releaseAt65Lower",
+        "actualPairedLiquid",
+        "actualCost"
+      ],
+      "declared_status": null
+    },
+    {
+      "path": "docs/aw_m01bb_desert_prototype_stage.json",
+      "blob": "36981d634dec36cc768f9d83492e437efe683853",
+      "top_level_fields": [
+        "doi2024",
+        "doi2020",
+        "nominalAirM3H",
+        "modelCondensationLDay",
+        "modelContinuousSorptionLDay",
+        "designAutonomousAnnualLDay",
+        "fieldAutumnApproxLDay",
+        "matchedActualDuty",
+        "actualCost"
+      ],
+      "declared_status": null
+    },
+    {
+      "path": "docs/aw_m04ap_greenhouse_acute_aging_scope.json",
+      "blob": "0a769a384fd4d2909b396351cace239898466bc5",
+      "top_level_fields": [
+        "doi",
+        "acuteMinutes",
+        "acuteInhibition",
+        "greenhouseDays",
+        "humidAirExposureYears",
+        "cycleCount",
+        "actualLongTermWaterQuality",
+        "actualFieldLifetime",
+        "syntheticLaterInhibition"
+      ],
+      "declared_status": null
+    },
+    {
+      "path": "docs/aw_g03af_greenhouse_cycle_timing.json",
+      "blob": "5167dd70abf68cc441dffd5b63f671be59ebde99",
+      "top_level_fields": [
+        "doi",
+        "sunnySchedule",
+        "cloudySchedule",
+        "sunnyReleaseGgDay",
+        "cloudyActualRelease",
+        "newWaterFraction",
+        "actualStorage"
+      ],
+      "declared_status": null
     }
   ],
   "snapshot_blob_index": {
@@ -7501,6 +7642,21 @@
     "scripts/aw_m03bg_humidifier_net_power.test.mjs": "c93188b2ef9aa1d59aa18e8f341c9d41834a74e9",
     "docs/AW_M04AO_FILM_PLANT_ENDPOINTS.md": "eda1adc3a1505e67b4fb8fb25b97336ab7d464a8",
     "docs/aw_m04ao_film_plant_endpoints.json": "18aa828b8c53019f2fce788a1ad687a36f67d69d",
-    "scripts/aw_m04ao_film_plant_endpoints.test.mjs": "faaa884aa73896fc2c54abe85b149e9e60e40dbd"
+    "scripts/aw_m04ao_film_plant_endpoints.test.mjs": "faaa884aa73896fc2c54abe85b149e9e60e40dbd",
+    "docs/AW_M03BH_SWEIHAN_FIELD_AUTONOMOUS.md": "533837f5aa2a4b9b5e1df921e4daec7db2c32567",
+    "docs/aw_m03bh_sweihan_field_autonomous.json": "086c7e433cd3f6e90e7aeb62ec6751331ebb59f2",
+    "scripts/aw_m03bh_sweihan_field_autonomous.test.mjs": "69deeea6b9db9d325ba9ddd7dabfbe54d986a5d6",
+    "docs/AW_M02BC_RAW_SUCCULENT_BIOMASS.md": "b3ed9c3731cce256f0fb9ecf45377e7e6442d313",
+    "docs/aw_m02bc_raw_succulent_biomass.json": "e7533666b483de88872df9a482b64f60a3b38cdc",
+    "scripts/aw_m02bc_raw_succulent_biomass.test.mjs": "7e189af137a573529445dc2db8f840066a67a8f2",
+    "docs/AW_M01BB_DESERT_PROTOTYPE_STAGE.md": "0e7a2ef484946915a84abb94716f45fd6aa62f10",
+    "docs/aw_m01bb_desert_prototype_stage.json": "36981d634dec36cc768f9d83492e437efe683853",
+    "scripts/aw_m01bb_desert_prototype_stage.test.mjs": "a582532f7ad9cce6c827051b0c221f5eb330f113",
+    "docs/AW_M04AP_GREENHOUSE_ACUTE_AGING_SCOPE.md": "26fe762d960285845de284680ab5e0715c6783e9",
+    "docs/aw_m04ap_greenhouse_acute_aging_scope.json": "0a769a384fd4d2909b396351cace239898466bc5",
+    "scripts/aw_m04ap_greenhouse_acute_aging_scope.test.mjs": "d2e330409e6cec62aedc0d400ed5555486479b35",
+    "docs/AW_G03AF_GREENHOUSE_CYCLE_TIMING.md": "bfe0200fcfcb52916591eb8a519746c2a482995d",
+    "docs/aw_g03af_greenhouse_cycle_timing.json": "5167dd70abf68cc441dffd5b63f671be59ebde99",
+    "scripts/aw_g03af_greenhouse_cycle_timing.test.mjs": "b5ec85838ccbe7e47524041af3b8aa361ee25b0e"
   }
 }
