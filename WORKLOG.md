@@ -722,3 +722,6 @@
 
 ## 2026-12-29 — AW-M01AW Five Peltier temperature-humidity rows and rank reversal controls
 - [Five Peltier temperature-humidity rows and rank reversal controls](docs/AW-M01AW-PELTIER-CONDITION-ROWS-2026-12-29.md): rank by RH or temperature alone does not explain observed five-case yield.
+
+## 2026-12-29 — AW-M04AK Thai condensate mixing-water concrete test boundary
+- [Thai condensate mixing-water concrete test boundary](docs/AW-M04AK-THAI-CONDENSATE-CONCRETE-SCOPE-2026-12-29.md): conditional numerical differences do not establish real building structural approval.

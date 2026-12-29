@@ -681,3 +681,6 @@ Leilei Zheng, Shen Li, Maochao Hou, Chengcheng Li, Yajie Zhong, Yue Xu, Mingxin 
 
 ## AW-M01AW sources
 Parisa Heidarnejad, Egemen Sulukan, Abdullah Dedecan, Ali Kose, Furkan Yildirim, Thermal Science and Engineering Progress 69 (2026) 104411 https://doi.org/10.1016/j.tsep.2025.104411; university research record https://research.itu.edu.tr/en/publications/enhancing-efficiency-in-peltier-cooled-atmospheric-water-harvesti/, accessed 2026-12-29; publisher abstract and facts only.
+
+## AW-M04AK sources
+ภิญญดา ปาลิเอกวุฒิ / Pinyada Paliekkawut and ณรงค์ศักดิ์ เย็นประเสริฐ / Narongsak Yenprasert, RMUT Suvarnabhumi 2012 research report https://research.rmutsb.ac.th/fullpaper/2555/25552391441127.pdf#page=3, direct PDF abstract accessed 2026-12-29; rights unverified, source numerical facts only.

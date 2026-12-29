@@ -1,0 +1,22 @@
+{
+  "status": "HISTORICAL_PRIMARY_LAB_SCOPE",
+  "source": "https://research.rmutsb.ac.th/fullpaper/2555/25552391441127.pdf#page=3",
+  "age_days": 7,
+  "control_strength_kg_cm2": 291,
+  "test_strength_kg_cm2": 295,
+  "control_set_min": [
+    108,
+    232
+  ],
+  "test_set_min": [
+    95,
+    224
+  ],
+  "source_ph": 6.72,
+  "source_cl_mg_l": 2.66,
+  "source_sulfate_mg_l": 3.41,
+  "source_alkali_mg_l": 0.17,
+  "source_ss_mg_l": 9.99,
+  "actual_kc_structural_acceptance": null,
+  "actual_potable_acceptance": null
+}

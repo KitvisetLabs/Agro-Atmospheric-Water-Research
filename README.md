@@ -531,3 +531,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 
 ## Cite original research
 Use [CITATION.cff](CITATION.cff) for the owner-led original research repository and cite the exact commit/packet used. Credit all third-party authors and contributors separately according to document-level notices and original rights. No DOI, release, or publication date is asserted. Metadata shape checked against [upstream CFF 1.2.0 schema](https://github.com/citation-file-format/citation-file-format/blob/396f738fb025b1d8acdb02a56ffc923f95dc8999/schema.json); display is not verified.
+
+- [AW-M04AK: Thai condensate mixing-water concrete test boundary](docs/AW-M04AK-THAI-CONDENSATE-CONCRETE-SCOPE-2026-12-29.md) — 2012 RMUT test distinct seven-day strength and setting endpoints.

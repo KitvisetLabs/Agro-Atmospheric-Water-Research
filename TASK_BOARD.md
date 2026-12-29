@@ -515,3 +515,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-G03AB IN_PROGRESS: [Pattani library condensate reuse and meter-row discrepancy](docs/AW-G03AB-PATTANI-LIBRARY-CONDENSATE-2026-12-29.md); visually verify original meter rows, paired loads and water actually diverted.
 
 - AW-M01AW IN_PROGRESS: [Five Peltier temperature-humidity rows and rank reversal controls](docs/AW-M01AW-PELTIER-CONDITION-ROWS-2026-12-29.md); retrieve independent modeled-vs-measured rows and full energy data.
+
+- AW-M04AK IN_PROGRESS: [Thai condensate mixing-water concrete test boundary](docs/AW-M04AK-THAI-CONDENSATE-CONCRETE-SCOPE-2026-12-29.md); retrieve full tested batches, variation, current applicable specifications and eligible use review.
