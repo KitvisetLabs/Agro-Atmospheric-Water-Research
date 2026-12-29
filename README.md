@@ -763,3 +763,5 @@ Use [CITATION.cff](CITATION.cff) for the owner-led original research repository 
 - [AW-M01BU: Bolivia flow-meter month versus daily denominator](docs/AW_M01BU_BOLIVIA_FLOWMETER_CALENDAR_SCOPE.md) — Bolivia flow-meter month versus daily denominator.
 
 - [AW-M02BV: Internally cooled sorbent thermal energy and net-water boundary](docs/AW_M02BV_INTERNAL_COOLING_HEAT_SCOPE.md) — Internally cooled sorbent thermal energy and net-water boundary.
+
+- [AW-M03CA: Macroporous aerogel capture-release versus estimated yield](docs/AW_M03CA_AEROGEL_CYCLE_DAY_ESTIMATE.md) — Macroporous aerogel capture-release versus estimated yield.

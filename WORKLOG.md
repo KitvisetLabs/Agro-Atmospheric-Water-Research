@@ -1074,3 +1074,6 @@
 
 ## 2026-12-30 — AW-M02BV Internally cooled sorbent thermal energy and net-water boundary
 - [Internally cooled sorbent thermal energy and net-water boundary](docs/AW_M02BV_INTERNAL_COOLING_HEAT_SCOPE.md): Coated adsorber internal cooling reported productivity gain1.75–9.96×, 45–62°C desorption; system range0.77–3.98 L/kg sorbent/day and thermal7.7–30.4 MJ/kg over20–80%RH. .
+
+## 2026-12-30 — AW-M03CA Macroporous aerogel capture-release versus estimated yield
+- [Macroporous aerogel capture-release versus estimated yield](docs/AW_M03CA_AEROGEL_CYCLE_DAY_ESTIMATE.md): Reported 1.229g/g after4h at45%RH/25°C, 97.7% release in2h one sun. Ideal repeated capture/release upper bookkeeping 1.229×.977=1.200733g/g/cycle, four sequential 6h cycl.

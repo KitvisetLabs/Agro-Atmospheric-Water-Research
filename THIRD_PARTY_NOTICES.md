@@ -1029,3 +1029,6 @@ Zabalketa, ICO, Wasserstiftung & Munich Re Foundation (2024), [primary project r
 
 ## AW-M02BV sources
 Feng, Ge, Li, Wang & Ge (2024), [publisher abstract and snippets](https://doi.org/10.1016/j.watres.2024.122293); original numerical interpretation, rights unconfirmed for full text.
+
+## AW-M03CA sources
+Kaimin Deng, Mengyao Zhu et al. (2024), [publisher abstract](https://doi.org/10.1016/j.jcis.2023.11.128); facts only, no protected article reused.

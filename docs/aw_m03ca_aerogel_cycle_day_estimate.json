@@ -1,0 +1,21 @@
+{
+  "id": "AW-M03CA",
+  "owner": "Kanutsanan Pongpanna",
+  "source": "https://doi.org/10.1016/j.jcis.2023.11.128",
+  "access": "2026-12-30",
+  "uptake_g_g": 1.229,
+  "release_fraction": 0.977,
+  "adsorb_h": 4,
+  "release_h": 2,
+  "estimated_daily_kg_kg": 4.65,
+  "derived": {
+    "release_g_g": 1.200733,
+    "ideal_cycles": 4,
+    "ideal_day": 4.802932,
+    "ratio": 0.9681586164451215,
+    "illumination_h": 8
+  },
+  "observed_daily_collected": null,
+  "actual_cycles": null,
+  "accepted": null
+}

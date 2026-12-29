@@ -747,3 +747,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M01BU IN_PROGRESS: [Bolivia flow-meter month versus daily denominator](docs/AW_M01BU_BOLIVIA_FLOWMETER_CALENDAR_SCOPE.md); obtain exact meter-day coverage, precipitation separation and actual metered sink volumes.
 
 - AW-M02BV IN_PROGRESS: [Internally cooled sorbent thermal energy and net-water boundary](docs/AW_M02BV_INTERNAL_COOLING_HEAT_SCOPE.md); obtain matched heat/electricity and consumptive cooling-water mass balance.
+
+- AW-M03CA IN_PROGRESS: [Macroporous aerogel capture-release versus estimated yield](docs/AW_M03CA_AEROGEL_CYCLE_DAY_ESTIMATE.md); measure collection and thermal/irradiance duty cycles at same field conditions.
