@@ -1062,3 +1062,6 @@
 
 ## 2026-12-30 — AW-M03BZ ASLI continuous sorption reported hourly versus daily
 - [ASLI continuous sorption reported hourly versus daily](docs/AW_M03BZ_ASLI_CONTINUOUS_DENOMINATOR.md): Two bed ASLI system reports 8.3kg/day, .67kg/h, 90°C regeneration, thermal efficiency32.6%. Highlight separately reports .67 g water/g sorbent/h at31°C 66–93% RH, abstrac.
+
+## 2026-12-30 — AW-M04BG UV GAC MF NF condensate recovery and criterion scope
+- [UV GAC MF NF condensate recovery and criterion scope](docs/AW_M04BG_CONDENSATE_TREATMENT_STAGE_CUT.md): Laboratory HVAC condensate treatment: highlights up to89% recovery for BOD5≤5mg/L, 95% for≤10; abstract >97% recovery at different stage cuts while product BOD5 2.62mg/L,.

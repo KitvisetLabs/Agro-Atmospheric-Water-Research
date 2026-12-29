@@ -739,3 +739,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M02BU IN_PROGRESS: [Membrane model energy and air co-product boundary](docs/AW_M02BU_MEMBRANE_COPRODUCT_SCOPE.md); obtain experimental whole-device electric metering and co-product allocation before LCOW ranking.
 
 - AW-M03BZ IN_PROGRESS: [ASLI continuous sorption reported hourly versus daily](docs/AW_M03BZ_ASLI_CONTINUOUS_DENOMINATOR.md); retrieve per-cycle and full-day traces, actual sorbent mass, electricity/heat accounting and quality.
+
+- AW-M04BG IN_PROGRESS: [UV GAC MF NF condensate recovery and criterion scope](docs/AW_M04BG_CONDENSATE_TREATMENT_STAGE_CUT.md); obtain paired stage-cut analytical samples including metals and microbial limits, actual waste handling and energy.

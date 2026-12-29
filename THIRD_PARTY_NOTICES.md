@@ -1017,3 +1017,6 @@ Baiwang Zhao, Liang-Yi Wang & Tai-Shung Chung (2019), [primary publisher abstrac
 
 ## AW-M03BZ sources
 Wenwen Wang, Yang, Pan, Dai, Ruzhu Wang & Ge (2022), [primary publisher abstract/conclusion](https://doi.org/10.1016/j.enconman.2022.115745); numeric facts and original calculations; rights not established for redistribution.
+
+## AW-M04BG sources
+Hosseinkhani & Kargari (2022), [primary publisher abstract and highlights](https://doi.org/10.1016/j.jclepro.2022.133177); numerical factual analysis; no full text redistribution.

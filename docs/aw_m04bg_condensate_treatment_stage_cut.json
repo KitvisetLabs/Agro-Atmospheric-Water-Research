@@ -1,0 +1,32 @@
+{
+  "id": "AW-M04BG",
+  "owner": "Kanutsanan Pongpanna",
+  "source": "https://doi.org/10.1016/j.jclepro.2022.133177",
+  "access": "2026-12-30",
+  "recovery": {
+    "BOD5_le5": 0.89,
+    "BOD5_le10": 0.95,
+    "abstract_lower": 0.97
+  },
+  "product_abstract": {
+    "BOD5": 2.62,
+    "TDS": 2.58,
+    "turbidity": 0.22
+  },
+  "toy": {
+    "feed": 100,
+    "permeate": [
+      89,
+      95,
+      97
+    ],
+    "residual": [
+      11,
+      5,
+      3
+    ]
+  },
+  "paired_conditions": null,
+  "actual_intended_use_acceptance": null,
+  "actual_cost": null
+}
