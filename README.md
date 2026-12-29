@@ -643,3 +643,5 @@ Use [CITATION.cff](CITATION.cff) for the owner-led original research repository 
 - [AW-M01BI: Fakfak nonrain weather-stratified collection](docs/AW_M01BI_FAKFAK_STRATIFIED_COLLECTION.md) — paired 11 cloudy and 14 clear recorded intervals.
 
 - [AW-M03BO: Surface-charge hydrogel uptake and cycle timing](docs/AW_M03BO_SURFACE_CHARGE_CYCLE_SCOPE.md) — measured material uptake and hypothetical full-cycle speedup separated.
+
+- [AW-M02BJ: Solar thermoelectric generator RH throughput boundary](docs/AW_M02BJ_ISLAMABAD_TEC_RH_SCOPE.md) — observed rates at lower and moderate RH, no full system energy inference.

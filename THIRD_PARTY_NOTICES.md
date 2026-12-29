@@ -849,3 +849,6 @@ Muhlisah, Jusmawandi & Tarman (2025), [Fakfak Cloudfisher](https://doi.org/10.61
 
 ## AW-M03BO sources
 Ma, Zhang, Wei, Wen, Duan, Gu, Lu, Xu, Hu & Qu (2026), [Surface charge modulated hydrogel for faster atmospheric water harvesting](https://doi.org/10.1016/j.watres.2026.125330), [PubMed author abstract](https://pubmed.ncbi.nlm.nih.gov/41610688/); source rights unverified, facts and original derivation. Accessed 2026-12-29.
+
+## AW-M02BJ sources
+Ahmed, Kumar, N. Shahzad, Waqas, Hussain, R. Shahzad, Iqbal & M.I. Shahzad (2025), [Experimental study of solar-powered atmospheric water generator for extracting potable water from air](https://doi.org/10.1016/j.cherd.2025.06.015), publisher preview, reuse license unverified. Original arithmetic only. Accessed 2026-12-29.

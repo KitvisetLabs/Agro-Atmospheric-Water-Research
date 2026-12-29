@@ -890,3 +890,6 @@
 
 ## 2026-12-29 — AW-M03BO Surface-charge hydrogel uptake and cycle timing
 - [Surface-charge hydrogel uptake and cycle timing](docs/AW_M03BO_SURFACE_CHARGE_CYCLE_SCOPE.md): 44% kinetics increase not 44% daily water gain.
+
+## 2026-12-29 — AW-M02BJ Solar thermoelectric generator RH throughput boundary
+- [Solar thermoelectric generator RH throughput boundary](docs/AW_M02BJ_ISLAMABAD_TEC_RH_SCOPE.md): gross rate ratio51/23 with conditional fixed input sensitivity.

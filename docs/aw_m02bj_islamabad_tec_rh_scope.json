@@ -1,0 +1,22 @@
+{
+  "source": "https://doi.org/10.1016/j.cherd.2025.06.015",
+  "rh_percent": [
+    35,
+    65
+  ],
+  "recorded_ml_h": [
+    11.5,
+    25.5
+  ],
+  "high_rh_temperature_c": 35,
+  "low_rh_temperature_c": null,
+  "rate_ratio": 2.217391304347826,
+  "toy_operating_hours": 8,
+  "toy_gross_l": [
+    0.092,
+    0.204
+  ],
+  "actual_device_energy": null,
+  "actual_accepted_l": null,
+  "actual_lcow": null
+}
