@@ -834,3 +834,6 @@ Zeng, Mojiri, Ananpattarachai, Farsad & Westerhoff (2024), [Sorption-based atmos
 
 ## AW-M01BH sources
 Muhlisah, Jusmawandi & Tarman (2025), [Potensi Pengembangan Teknologi Cloudfisher ... Fakfak](https://doi.org/10.61132/konstruksi.v3i2.959), [PDF Table2 pp187–188](https://journal.aritekin.or.id/index.php/Konstruksi/article/download/959/1182#page=10). License not verified, only derived aggregates and facts. Accessed 2026-12-29.
+
+## AW-M02BI sources
+Feng, L. Ge, Li, Wang & T. Ge (2024), [Internally-cooled atmospheric water harvesting enabling improved productivity](https://doi.org/10.1016/j.watres.2024.122293), [PubMed author abstract](https://pubmed.ncbi.nlm.nih.gov/39167972/); license unverified, facts and original arithmetic only. Accessed 2026-12-29.

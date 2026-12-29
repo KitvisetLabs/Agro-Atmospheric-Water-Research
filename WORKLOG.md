@@ -875,3 +875,6 @@
 
 ## 2026-12-29 — AW-M01BH Fakfak fog observed days versus excluded rain
 - [Fakfak fog observed days versus excluded rain](docs/AW_M01BH_FAKFAK_RAIN_EXCLUSION.md): visible 36 dated rows,25 nonrain and 11 excluded; printed duration39.
+
+## 2026-12-29 — AW-M02BI Internal cooling thermal versus electric work boundary
+- [Internal cooling thermal versus electric work boundary](docs/AW_M02BI_INTERNAL_COOLING_THERMAL_SCOPE.md): 2.139–8.444 kWh thermal/kg not electrical SEC.

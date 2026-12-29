@@ -1,0 +1,27 @@
+{
+  "source": "https://doi.org/10.1016/j.watres.2024.122293",
+  "productivity_l_kg_sorbent_day": [
+    0.77,
+    3.98
+  ],
+  "improvement_ratio": [
+    1.75,
+    9.96
+  ],
+  "thermal_mj_kg_water": [
+    7.7,
+    30.4
+  ],
+  "thermal_kwh_kg_water": [
+    2.138888888888889,
+    8.444444444444445
+  ],
+  "hypothetical_heat_price_per_kwh": 0.03,
+  "hypothetical_heat_cost_kg": [
+    0.06416666666666666,
+    0.25333333333333335
+  ],
+  "electric_kwh_kg": null,
+  "cooling_makeup_water": null,
+  "actual_total_cost": null
+}
