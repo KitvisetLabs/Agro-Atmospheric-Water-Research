@@ -470,3 +470,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M03AV: Solar AWG and direct-air-carbon co-product boundary](docs/AW-M03AV-DAC-WATER-CO-PRODUCT-2026-12-29.md) — separate solar energy, water yield and conditional carbon product.
 
 - [AW-M02AR: CAU-10 mixed-linker humidity tradeoff and membrane scope](docs/AW-M02AR-CAU10-MEMBRANE-SCOPE-2026-12-29.md) — powder table and actual membrane prose distinguish adsorption from liquid.
+
+- [AW-M01AP: Cactus fog crop delivery and incoming-flux boundary](docs/AW-M01AP-CACTUS-FOG-IRRIGATION-2026-12-29.md) — wind-tunnel fog flux not field irrigation or dew calendar rate.

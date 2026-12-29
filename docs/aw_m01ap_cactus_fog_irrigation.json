@@ -1,0 +1,33 @@
+{
+  "status": "SOURCE_PREVIEW_FOG_FIELD_BOUNDARY",
+  "source": {
+    "authors": "Guo et al.",
+    "doi": "https://doi.org/10.1002/adfm.78356",
+    "accessed": "2026-12-29",
+    "scope": "abstract; no matched underlying data"
+  },
+  "reported": {
+    "tunnel_kg_m2_h": 152,
+    "capture_fraction": 0.49,
+    "condensation_g_m2_h": 895.6
+  },
+  "synthetic": {
+    "assuming_common_area_and_capture_boundary": true,
+    "air_speed_m_s": [
+      1,
+      2,
+      5
+    ],
+    "fog_event_h": 1,
+    "calendar_h": 24
+  },
+  "unknown": [
+    "projected area and actual capture efficiency definition",
+    "inlet liquid-water content and air flux",
+    "natural event prevalence and root-zone balance",
+    "soil vapor versus atmospheric origin",
+    "field crop water and cost"
+  ],
+  "actual_field_yield": null,
+  "actual_lcow": null
+}

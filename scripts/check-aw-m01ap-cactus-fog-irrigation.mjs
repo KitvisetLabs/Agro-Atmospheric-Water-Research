@@ -1,0 +1,5 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+const read=()=>JSON.parse(readFileSync(new URL('../docs/aw_m01ap_cactus_fog_irrigation.json',import.meta.url),'utf8'));
+const d=read(),r=d.reported;const inlet=r.tunnel_kg_m2_h/r.capture_fraction;test("implied flux only at common area",()=>{assert(Math.abs(inlet-310.2040816)<1e-6);assert(d.synthetic.assuming_common_area_and_capture_boundary)});test("hypothetical incoming fog concentrations",()=>{const c=d.synthetic.air_speed_m_s.map(v=>inlet*1000/(3600*v));assert(c[0]>86&&c[0]<87);assert(c[1]>43&&c[1]<44);assert(c[2]>17&&c[2]<18)});test("fog event and condensation separate",()=>{assert(Math.abs(r.condensation_g_m2_h/1000-.8956)<1e-9);assert(r.tunnel_kg_m2_h*d.synthetic.fog_event_h===152);assert(r.tunnel_kg_m2_h*d.synthetic.calendar_h===3648);assert(d.actual_field_yield===null)});test("site cost and root balance unknown",()=>{assert(d.actual_lcow===null);assert(d.unknown.length===5)})

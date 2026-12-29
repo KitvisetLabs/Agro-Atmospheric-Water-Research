@@ -594,3 +594,6 @@ Original source navigation tool; uses only existing indexed records and owner co
 
 ## AW-M02AR sources
 - Sarah A. Alabbad, Mohamed Essalhi, Rawan A. Bashanaini, Nadeem Baig, Mahmoud M. Abdelnaby (2026), Amine-Functionalized CAU-10–Based Electrospun Hygroscopic Membrane for Atmospheric Water Harvesting, https://doi.org/10.1002/asia.70881, https://pmc.ncbi.nlm.nih.gov/articles/PMC13378632/ (Table 1, Figure 11 prose and conclusion, accessed 2026-12-29; Wiley copyright, no verified redistribution licence, reference and original derived arithmetic only).
+
+## AW-M01AP sources
+- X. Guo, G. Qian, C. Li, S. Liu, L. Jiang, Z. Dong (2026), Cactus-Mimetic Atmospheric Water Harvester for Fog Collection, Condensation, and Direct Irrigation, https://doi.org/10.1002/adfm.78356 (Wiley abstract accessed 2026-12-29; source data on request, rights not established, factual citation only).

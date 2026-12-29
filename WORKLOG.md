@@ -629,3 +629,6 @@
 
 ## 2026-12-29 — AW-M02AR CAU-10 mixed-linker humidity tradeoff and membrane scope
 - [CAU-10 mixed-linker humidity tradeoff and membrane scope](docs/AW-M02AR-CAU10-MEMBRANE-SCOPE-2026-12-29.md): higher low-pressure uptake coexists with lower illustrative span; abstract and body material scope conflict preserved.
+
+## 2026-12-29 — AW-M01AP Cactus fog crop delivery and incoming-flux boundary
+- [Cactus fog crop delivery and incoming-flux boundary](docs/AW-M01AP-CACTUS-FOG-IRRIGATION-2026-12-29.md): reported collection flux and capture fraction imply a conditional inlet flux; soil-temperature condensation is distinct and not additive without paired provenance.
