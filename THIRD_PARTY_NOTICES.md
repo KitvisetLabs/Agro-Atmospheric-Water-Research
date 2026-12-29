@@ -843,3 +843,6 @@ Repin, Gablina, Repina, Cherednichenko, Li, Gushchina, Ivanov, Melnikov, Fakhrul
 
 ## AW-G03AK sources
 Muhlisah, Jusmawandi & Tarman (2025), [Fakfak Cloudfisher](https://doi.org/10.61132/konstruksi.v3i2.959), PDF p179 narrative purchase comparator and Table2 pp187–188. License unverified, original calculations only. Accessed 2026-12-29.
+
+## AW-M01BI sources
+Muhlisah, Jusmawandi & Tarman (2025), [Fakfak Cloudfisher](https://doi.org/10.61132/konstruksi.v3i2.959), [Table2 pp187–188](https://journal.aritekin.or.id/index.php/Konstruksi/article/download/959/1182#page=10); original grouped aggregates only, reuse license unverified. Accessed 2026-12-29.

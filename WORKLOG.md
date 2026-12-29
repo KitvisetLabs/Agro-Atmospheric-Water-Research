@@ -884,3 +884,6 @@
 
 ## 2026-12-29 — AW-G03AK Fakfak historical water purchase comparator
 - [Fakfak historical water purchase comparator](docs/AW_G03AK_FAKFAK_PAID_WATER_BOUND.md): historical cited 100–200k IDR per500L, distinct observed fog litres.
+
+## 2026-12-29 — AW-M01BI Fakfak nonrain weather-stratified collection
+- [Fakfak nonrain weather-stratified collection](docs/AW_M01BI_FAKFAK_STRATIFIED_COLLECTION.md): both mesh contrasts preserved under visible weather strata, missing rain remains excluded.

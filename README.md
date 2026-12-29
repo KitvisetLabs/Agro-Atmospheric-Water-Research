@@ -639,3 +639,5 @@ Use [CITATION.cff](CITATION.cff) for the owner-led original research repository 
 - [AW-M03BN: Cellulose composite mass-loss leakage boundary](docs/AW_M03BN_CELLULOSE_MASS_LOSS_SCOPE.md) — mass reduction exceeding uptake cannot be interpreted as recovered water.
 
 - [AW-G03AK: Fakfak historical water purchase comparator](docs/AW_G03AK_FAKFAK_PAID_WATER_BOUND.md) — historical avoided purchase upper scenario for collected water.
+
+- [AW-M01BI: Fakfak nonrain weather-stratified collection](docs/AW_M01BI_FAKFAK_STRATIFIED_COLLECTION.md) — paired 11 cloudy and 14 clear recorded intervals.

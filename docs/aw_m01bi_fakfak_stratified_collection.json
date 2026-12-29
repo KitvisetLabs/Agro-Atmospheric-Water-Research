@@ -1,0 +1,32 @@
+{
+  "source": "https://doi.org/10.61132/konstruksi.v3i2.959",
+  "cloudy": {
+    "days": 11,
+    "totals_ml": [
+      946,
+      420
+    ],
+    "means_ml": [
+      86,
+      38.18181818181818
+    ]
+  },
+  "clear": {
+    "days": 14,
+    "totals_ml": [
+      544,
+      236
+    ],
+    "means_ml": [
+      38.857142857142854,
+      16.857142857142858
+    ]
+  },
+  "reported_nonrain_totals_ml": [
+    1490,
+    656
+  ],
+  "rain_excluded_days": 11,
+  "actual_accepted_l": null,
+  "causal_effect": null
+}
