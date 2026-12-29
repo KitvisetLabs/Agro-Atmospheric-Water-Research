@@ -1,0 +1,36 @@
+{
+  "status": "CONDITIONAL_PROTOTYPE_COST_NOT_MARKET",
+  "source": {
+    "authors": "Pikarut, Wongcharee, Dokpromla",
+    "project": "KMUTNB academic 2024",
+    "url": "https://mae.eng.kmutnb.ac.th/projects/cmoi2lo6s0010ncyrxlqtgt9l",
+    "accessed": "2026-12-29",
+    "scope": "printed p2, appendix A81–84, Table4.4"
+  },
+  "reported": {
+    "budget_THB": 10000,
+    "appendix_list_total_THB": 17107,
+    "thermometer_line_THB": 2675,
+    "mean_window_L": 0.1192,
+    "target_L_per_day": 20,
+    "reported_total_W": 274.6089,
+    "pump5V_current_A": 0.1153,
+    "pump5V_printed_W": 0.7765
+  },
+  "synthetic": {
+    "days_year": 300,
+    "years": 5,
+    "acceptance": 1,
+    "tariff_THB_kwh": 4,
+    "operation_h": 8,
+    "discount_rate": 0
+  },
+  "unknown": [
+    "eligible installed equipment cost and omitted materials",
+    "actual electricity and tariff",
+    "replacement labor and service days",
+    "accepted water quality",
+    "actual delivered lifetime"
+  ],
+  "actual_lcow": null
+}

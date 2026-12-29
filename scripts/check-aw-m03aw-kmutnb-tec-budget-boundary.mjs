@@ -1,0 +1,5 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+const read=()=>JSON.parse(readFileSync(new URL('../docs/aw_m03aw_kmutnb_tec_budget_boundary.json',import.meta.url),'utf8'));
+const d=read(),r=d.reported,s=d.synthetic;const days=s.days_year*s.years;const liters=r.mean_window_L*days;test("historical list exceeds budget",()=>{assert(r.appendix_list_total_THB-r.budget_THB===7107);assert(r.appendix_list_total_THB-r.thermometer_line_THB===14432);assert(Math.abs(5*r.pump5V_current_A-r.pump5V_printed_W+.2)<1e-9)});test("conditional capital-only denominator",()=>{assert(Math.abs(liters-178.8)<1e-9);assert(r.target_L_per_day*days===30000);assert(Math.abs(r.appendix_list_total_THB/liters-95.6767338)<1e-6);assert(r.appendix_list_total_THB/(r.target_L_per_day*days)<.571);assert(r.target_L_per_day/r.mean_window_L>167)});test("conditional energy-only cost",()=>{const e=r.reported_total_W*s.operation_h/1000/r.mean_window_L;assert(Math.abs(e*s.tariff_THB_kwh-73.7205101)<1e-6);assert(r.appendix_list_total_THB/liters+e*s.tariff_THB_kwh>169);assert(d.actual_lcow===null);assert(d.unknown.length===5)})

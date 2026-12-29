@@ -476,3 +476,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M04AE: Building sorbent film durability and economic quality gate](docs/AW-M04AE-BUILDING-FILM-SAFETY-COST-2026-12-29.md) — durability endpoints distinct; dehumidification and water payback separate.
 
 - [AW-M01AQ: Thai TEC prototype actual low yield and arithmetic audit](docs/AW-M01AQ-KMUTNB-TEC-NEGATIVE-RESULT-2026-12-29.md) — Thai primary thesis three eight-hour trials and source arithmetic.
+
+- [AW-M03AW: Thai TEC prototype budget versus accepted water cost sensitivity](docs/AW-M03AW-KMUTNB-TEC-BUDGET-BOUNDARY-2026-12-29.md) — source appendix budget and conditional lifetime yield; not local market price.

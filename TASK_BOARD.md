@@ -463,3 +463,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M04AE IN_PROGRESS: [Building sorbent film durability and economic quality gate](docs/AW-M04AE-BUILDING-FILM-SAFETY-COST-2026-12-29.md); verify source accounting, actual site moisture and accepted irrigation water.
 
 - AW-M01AQ IN_PROGRESS: [Thai TEC prototype actual low yield and arithmetic audit](docs/AW-M01AQ-KMUTNB-TEC-NEGATIVE-RESULT-2026-12-29.md); obtain duty-integrated electricity and natural-air mass balance; preserve low-yield result.
+
+- AW-M03AW IN_PROGRESS: [Thai TEC prototype budget versus accepted water cost sensitivity](docs/AW-M03AW-KMUTNB-TEC-BUDGET-BOUNDARY-2026-12-29.md); verify installed vs experimental component scope and separately meter actual lifetime cost.

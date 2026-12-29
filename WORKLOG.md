@@ -640,3 +640,6 @@
 
 ## 2026-12-29 — AW-M01AQ Thai TEC prototype actual low yield and arithmetic audit
 - [Thai TEC prototype actual low yield and arithmetic audit](docs/AW-M01AQ-KMUTNB-TEC-NEGATIVE-RESULT-2026-12-29.md): three eight-hour mean119.2 mL, actual versus computed 85.94% not printed92.03%, no 20L/day success.
+
+## 2026-12-29 — AW-M03AW Thai TEC prototype budget versus accepted water cost sensitivity
+- [Thai TEC prototype budget versus accepted water cost sensitivity](docs/AW-M03AW-KMUTNB-TEC-BUDGET-BOUNDARY-2026-12-29.md): source itemized 17,107 baht vs 10,000 budget; hypothetical capex per liter differs by factor168 when target is substituted for measured eight-hour yield.
