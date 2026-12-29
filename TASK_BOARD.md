@@ -737,3 +737,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M01BT IN_PROGRESS: [Eritrea project operator yield denominator ambiguity](docs/AW_M01BT_ERITREA_OPERATOR_DENOMINATOR.md); retrieve metered site-level totals, season dates, weather-source separation and quality.
 
 - AW-M02BU IN_PROGRESS: [Membrane model energy and air co-product boundary](docs/AW_M02BU_MEMBRANE_COPRODUCT_SCOPE.md); obtain experimental whole-device electric metering and co-product allocation before LCOW ranking.
+
+- AW-M03BZ IN_PROGRESS: [ASLI continuous sorption reported hourly versus daily](docs/AW_M03BZ_ASLI_CONTINUOUS_DENOMINATOR.md); retrieve per-cycle and full-day traces, actual sorbent mass, electricity/heat accounting and quality.

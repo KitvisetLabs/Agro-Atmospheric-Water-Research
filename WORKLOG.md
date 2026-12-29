@@ -1059,3 +1059,6 @@
 
 ## 2026-12-30 — AW-M02BU Membrane model energy and air co-product boundary
 - [Membrane model energy and air co-product boundary](docs/AW_M02BU_MEMBRANE_COPRODUCT_SCOPE.md): PAN/PDMS module experiments measured pressure/flow; abstract labels system energy estimates calculations. Air co-product energy 8.0 vs10.55 kJ/m³; calculated water energy.
+
+## 2026-12-30 — AW-M03BZ ASLI continuous sorption reported hourly versus daily
+- [ASLI continuous sorption reported hourly versus daily](docs/AW_M03BZ_ASLI_CONTINUOUS_DENOMINATOR.md): Two bed ASLI system reports 8.3kg/day, .67kg/h, 90°C regeneration, thermal efficiency32.6%. Highlight separately reports .67 g water/g sorbent/h at31°C 66–93% RH, abstrac.

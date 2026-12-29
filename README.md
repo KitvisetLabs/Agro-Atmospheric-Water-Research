@@ -753,3 +753,5 @@ Use [CITATION.cff](CITATION.cff) for the owner-led original research repository 
 - [AW-M01BT: Eritrea project operator yield denominator ambiguity](docs/AW_M01BT_ERITREA_OPERATOR_DENOMINATOR.md) — Eritrea project operator yield denominator ambiguity.
 
 - [AW-M02BU: Membrane model energy and air co-product boundary](docs/AW_M02BU_MEMBRANE_COPRODUCT_SCOPE.md) — Membrane model energy and air co-product boundary.
+
+- [AW-M03BZ: ASLI continuous sorption reported hourly versus daily](docs/AW_M03BZ_ASLI_CONTINUOUS_DENOMINATOR.md) — ASLI continuous sorption reported hourly versus daily.

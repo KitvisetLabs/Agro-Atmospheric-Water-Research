@@ -1014,3 +1014,6 @@ Wasserstiftung [Eritrea project record](https://www.wasserstiftung.de/en/project
 
 ## AW-M02BU sources
 Baiwang Zhao, Liang-Yi Wang & Tai-Shung Chung (2019), [primary publisher abstract and snippets](https://doi.org/10.1016/j.seppur.2019.03.034), citation only; full-text rights not established.
+
+## AW-M03BZ sources
+Wenwen Wang, Yang, Pan, Dai, Ruzhu Wang & Ge (2022), [primary publisher abstract/conclusion](https://doi.org/10.1016/j.enconman.2022.115745); numeric facts and original calculations; rights not established for redistribution.
