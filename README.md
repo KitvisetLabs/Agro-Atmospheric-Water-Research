@@ -268,3 +268,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M03V: Condenser comparison with net-water and paid auxiliary boundary](docs/AW_M03V_CONDENSER_NET_WATER_COST_2026-12-29.md) — reported maximum output and cost advantage tested against unreported auxiliary-water debit.
 
 - [AW-M02S: Continuous passive sorption field scale and denominator discrepancy](docs/AW_M02S_CONTINUOUS_FIELD_SCALE_2026-12-29.md) — December 2026 primary abstract and introduction report different seasonal yields; preserve both.
+
+- [AW-M01Y: Fog-day economics versus calendar-day feasibility](docs/AW_M01Y_FOG_DAY_COST_BOUNDARY_2026-12-29.md) — measured fog occurrence and estimated yield distinguish calendar-day productivity, cost multiplier.

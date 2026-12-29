@@ -292,3 +292,6 @@
 
 ## 2026-12-29 — AW-M02S Continuous passive sorption field scale and denominator discrepancy
 - [Continuous passive sorption field scale and denominator discrepancy](docs/AW_M02S_CONTINUOUS_FIELD_SCALE_2026-12-29.md): paired source claims expose a greater than twofold summer denominator ambiguity; no site transfer.
+
+## 2026-12-29 — AW-M01Y Fog-day economics versus calendar-day feasibility
+- [Fog-day economics versus calendar-day feasibility](docs/AW_M01Y_FOG_DAY_COST_BOUNDARY_2026-12-29.md): seven-week occurrence with 6 fog days changes denominator by 8.17; unit-price scenario not measured.

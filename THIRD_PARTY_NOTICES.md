@@ -288,3 +288,6 @@ Agrawal & Kumar, Environmental Progress & Sustainable Energy 43,e14458 (2024), h
 
 ## AW-M02S sources
 Guo, Feng, Xu, Cui, Zhang, Yang, Wang, Yang & Feng, Chemical Engineering Journal 182597 (1 Dec 2026), https://doi.org/10.1016/j.cej.2026.182597; indexed publisher abstract/introduction, rights unverified; factual values and independent calculations only.
+
+## AW-M01Y sources
+Alzahrani & Abdelbaki, Journal of Umm Al-Qura University for Engineering and Architecture 17,596–616 (2026; online 18 Nov 2025), https://doi.org/10.1007/s43995-025-00250-w, publisher open access preview, license variant unverified; limited facts only.

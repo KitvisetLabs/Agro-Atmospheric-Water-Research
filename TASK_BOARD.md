@@ -257,3 +257,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M03V IN_PROGRESS: [Condenser comparison with net-water and paid auxiliary boundary](docs/AW_M03V_CONDENSER_NET_WATER_COST_2026-12-29.md); measure matched whole-system input, accepted water, cooling makeup and duty.
 
 - AW-M02S IN_PROGRESS: [Continuous passive sorption field scale and denominator discrepancy](docs/AW_M02S_CONTINUOUS_FIELD_SCALE_2026-12-29.md); trace absolute collected volume, area convention, dates and auxiliary water.
+
+- AW-M01Y IN_PROGRESS: [Fog-day economics versus calendar-day feasibility](docs/AW_M01Y_FOG_DAY_COST_BOUNDARY_2026-12-29.md); obtain actual collector volume across all calendar days and paid cost.

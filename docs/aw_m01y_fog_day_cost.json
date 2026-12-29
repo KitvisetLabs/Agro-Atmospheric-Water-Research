@@ -1,0 +1,20 @@
+{
+  "source": "https://doi.org/10.1007/s43995-025-00250-w",
+  "sites": 6,
+  "weeks": 7,
+  "best_site_fog_days": 6,
+  "estimated_L_m2_fog_day": 2,
+  "source_scenario_USD_L": [
+    0.05,
+    0.1
+  ],
+  "estimated_initial_mesh_USD_m2": [
+    10,
+    15
+  ],
+  "source_collection_measured": false,
+  "synthetic_assume_zero_nonfog": true,
+  "actual_accepted_L": null,
+  "actual_cost": null,
+  "local_actual": null
+}
