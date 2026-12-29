@@ -792,3 +792,6 @@ Jiangbo Wu, Tao Ma, Xiaoze Du, Shujun Liu, Qincheng Bi (2026), https://doi.org/1
 
 ## AW-M02BF sources
 Zepeng Wang, Zhongbao Liu, Shuyi Yao, Mengwei Li, Fanzhao Kong, Linna Hu, Dafeng Yang, Zhipeng Qie (2025), https://doi.org/10.1016/j.applthermaleng.2025.129010 primary publisher abstract, accessed 2026-12-29. Rights unverified, facts and original calculation only.
+
+## AW-M04AS sources
+Md Abid Afridi, Md Nayeem Hasan Kashem, Fariha Afnan, Rutwik Joshi, Md Nur Islam Sarker Nayan, Sunghyun Nam, Wei Li (2026), https://doi.org/10.1021/acs.langmuir.6c03167 author abstract https://pubmed.ncbi.nlm.nih.gov/42916804/, accessed 2026-12-29. Rights unverified, facts only.

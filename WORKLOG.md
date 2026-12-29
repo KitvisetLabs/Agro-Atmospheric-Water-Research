@@ -833,3 +833,6 @@
 
 ## 2026-12-29 — AW-M02BF Monolithic hydrogel sorption kinetics and cycle duration
 - [Monolithic hydrogel sorption kinetics and cycle duration](docs/AW_M02BF_MONOLITHIC_KINETICS_SCOPE.md): derived conditional half times and finite window fractions.
+
+## 2026-12-29 — AW-M04AS Fungal sorbent collected variability and quality boundary
+- [Fungal sorbent collected variability and quality boundary](docs/AW_M04AS_FUNGUS_FILM_COLLECTION_SCOPE.md): derived conditional cost range and matched-stage negative gate.

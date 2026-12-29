@@ -605,3 +605,5 @@ Use [CITATION.cff](CITATION.cff) for the owner-led original research repository 
 - [AW-M01BE: Dual-mode dew and sorption peak reconciliation](docs/AW_M01BE_DUAL_MODE_DAILY_PEAK_SCOPE.md) — separate dew area, sorbent mass and reported combined daily total.
 
 - [AW-M02BF: Monolithic hydrogel sorption kinetics and cycle duration](docs/AW_M02BF_MONOLITHIC_KINETICS_SCOPE.md) — material time constants compared to separate device cycle duration.
+
+- [AW-M04AS: Fungal sorbent collected variability and quality boundary](docs/AW_M04AS_FUNGUS_FILM_COLLECTION_SCOPE.md) — ambient collected liquid and variability distinct from biocompatibility and sorption.

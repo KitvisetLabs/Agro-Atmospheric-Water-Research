@@ -1,0 +1,24 @@
+{
+  "doi": "10.1021/acs.langmuir.6c03167",
+  "uptake": [
+    0.76,
+    1.57,
+    2.39
+  ],
+  "uptakeRH": [
+    25,
+    50,
+    70
+  ],
+  "uptakeHours": 28,
+  "release": [
+    0.835,
+    0.949
+  ],
+  "releaseHours": 12,
+  "ambientCollection": 0.305,
+  "spread": 0.0927,
+  "spreadType": null,
+  "actualQuality": null,
+  "actualCost": null
+}

@@ -589,3 +589,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M01BE IN_PROGRESS: [Dual-mode dew and sorption peak reconciliation](docs/AW_M01BE_DUAL_MODE_DAILY_PEAK_SCOPE.md); recover matched day/night collection and actual net energy and area.
 
 - AW-M02BF IN_PROGRESS: [Monolithic hydrogel sorption kinetics and cycle duration](docs/AW_M02BF_MONOLITHIC_KINETICS_SCOPE.md); measure phase-resolved actual uptake, collected liquid and useful lifetime.
+
+- AW-M04AS IN_PROGRESS: [Fungal sorbent collected variability and quality boundary](docs/AW_M04AS_FUNGUS_FILM_COLLECTION_SCOPE.md); verify actual variability statistic, water analytes and material production cost.
