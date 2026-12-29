@@ -453,3 +453,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M04AD IN_PROGRESS: [Disinfection claim vs organism-specific verification](docs/AW-M04AD-COLONY-COUNT-QUALITY-BOUNDARY-2026-12-29.md); obtain organism-specific sampling and chemical byproduct evidence; no experimental high-voltage work.
 
 - AW-M03AU IN_PROGRESS: [PCM collector cost and multi-metric confounding](docs/AW-M03AU-PCM-COLLECTOR-COST-2026-12-29.md); get same-sorbent PCM on/off full cost and night collection series.
+
+- AW-M03AV IN_PROGRESS: [Solar AWG and direct-air-carbon co-product boundary](docs/AW-M03AV-DAC-WATER-CO-PRODUCT-2026-12-29.md); verify capture-to-storage, separate cost, accepted water and matched joint performance.

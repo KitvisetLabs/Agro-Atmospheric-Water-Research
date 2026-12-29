@@ -466,3 +466,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M04AD: Disinfection claim vs organism-specific verification](docs/AW-M04AD-COLONY-COUNT-QUALITY-BOUNDARY-2026-12-29.md) — source colony reduction is not drinking-water qualification.
 
 - [AW-M03AU: PCM collector cost and multi-metric confounding](docs/AW-M03AU-PCM-COLLECTOR-COST-2026-12-29.md) — historical field maxima compare different sorbents and storage, not isolated PCM effect.
+
+- [AW-M03AV: Solar AWG and direct-air-carbon co-product boundary](docs/AW-M03AV-DAC-WATER-CO-PRODUCT-2026-12-29.md) — separate solar energy, water yield and conditional carbon product.

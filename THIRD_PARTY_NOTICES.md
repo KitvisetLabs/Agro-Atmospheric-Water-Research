@@ -588,3 +588,6 @@ Original source navigation tool; uses only existing indexed records and owner co
 
 ## AW-M03AU sources
 - Anshu Agrawal and Amit Kumar (2025), Experimental comparison and 6E analyses of double-ended evacuated tube collector based atmospheric water harvesting with and without PCM, https://doi.org/10.1016/j.solmat.2024.113343 (publisher preview accessed 2026-12-29; rights not established, factual comparison only).
+
+## AW-M03AV sources
+- Hyungseop Ahn, Seonggon Kim, Ronghuan Xu, Minjae Kim, Yong Tae Kang (2026), Solar-driven integrated device for simultaneous direct air capture and atmospheric water harvesting, https://doi.org/10.1016/j.cej.2026.174348 (publisher abstract and section snippets accessed 2026-12-29; rights not established, reference only).

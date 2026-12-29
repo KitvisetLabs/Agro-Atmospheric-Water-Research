@@ -1,0 +1,37 @@
+{
+  "status": "SOURCE_PREVIEW_CO_PRODUCT_BOUNDARY",
+  "source": {
+    "authors": "Ahn et al.",
+    "doi": "https://doi.org/10.1016/j.cej.2026.174348",
+    "accessed": "2026-12-29",
+    "scope": "publisher abstract and snippets"
+  },
+  "reported": {
+    "water_L_m2_d": 0.89,
+    "energy_kwh_per_L": 5.77,
+    "co2_uptake_mmol_g": 2.16,
+    "co2_desorption_fraction": 0.92,
+    "co2_model_cost_usd_t": [
+      82,
+      204
+    ]
+  },
+  "synthetic": {
+    "co2_molar_mass_g_mol": 44.01,
+    "paired_adsorption_desorption_assumed": true,
+    "water_only_cost_allocation_factors": [
+      0,
+      0.5,
+      1
+    ]
+  },
+  "unknown": [
+    "matched simultaneous water and carbon flow",
+    "net permanent capture beyond desorption",
+    "full lifecycle cost and verified co-product value",
+    "water treatment and quality",
+    "delivery energy"
+  ],
+  "actual_water_lcow": null,
+  "actual_carbon_removal": null
+}
