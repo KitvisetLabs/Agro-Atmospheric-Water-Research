@@ -519,3 +519,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M04AK IN_PROGRESS: [Thai condensate mixing-water concrete test boundary](docs/AW-M04AK-THAI-CONDENSATE-CONCRETE-SCOPE-2026-12-29.md); retrieve full tested batches, variation, current applicable specifications and eligible use review.
 
 - AW-G03AC IN_PROGRESS: [Suranaree hospital modeled water withdrawal versus consumption](docs/AW-G03AC-SUT-HOSPITAL-HVAC-WATER-SCOPE-2026-12-29.md); obtain actual separate measured streams before site transfer.
+
+- AW-M03BB IN_PROGRESS: [Thai split HVAC condensate energy efficiency rounding audit](docs/AW-M03BB-RMUTR-HVAC-COP-EER-ROUNDING-2026-12-29.md); obtain raw averaging and water/energy accounting before cost credit.

@@ -535,3 +535,5 @@ Use [CITATION.cff](CITATION.cff) for the owner-led original research repository 
 - [AW-M04AK: Thai condensate mixing-water concrete test boundary](docs/AW-M04AK-THAI-CONDENSATE-CONCRETE-SCOPE-2026-12-29.md) — 2012 RMUT test distinct seven-day strength and setting endpoints.
 
 - [AW-G03AC: Suranaree hospital modeled water withdrawal versus consumption](docs/AW-G03AC-SUT-HOSPITAL-HVAC-WATER-SCOPE-2026-12-29.md) — Thai 2019–2020 simulation separates tower withdrawal and consumption, condensate mixture not generation.
+
+- [AW-M03BB: Thai split HVAC condensate energy efficiency rounding audit](docs/AW-M03BB-RMUTR-HVAC-COP-EER-ROUNDING-2026-12-29.md) — Thai 2026 reported efficiency gain and rounded averages differ in EER.

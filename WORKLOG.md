@@ -728,3 +728,6 @@
 
 ## 2026-12-29 — AW-G03AC Suranaree hospital modeled water withdrawal versus consumption
 - [Suranaree hospital modeled water withdrawal versus consumption](docs/AW-G03AC-SUT-HOSPITAL-HVAC-WATER-SCOPE-2026-12-29.md): exact modeled ratio5/6 and recycling energy denominator distinct AWG.
+
+## 2026-12-29 — AW-M03BB Thai split HVAC condensate energy efficiency rounding audit
+- [Thai split HVAC condensate energy efficiency rounding audit](docs/AW-M03BB-RMUTR-HVAC-COP-EER-ROUNDING-2026-12-29.md): COP rounding compatible, EER percentage outside simple rounding interval.

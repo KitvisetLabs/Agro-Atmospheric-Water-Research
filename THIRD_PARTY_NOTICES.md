@@ -687,3 +687,6 @@ Parisa Heidarnejad, Egemen Sulukan, Abdullah Dedecan, Ali Kose, Furkan Yildirim,
 
 ## AW-G03AC sources
 Andreas Prasetyadi and Atit Koonsrisuk, Suranaree Journal of Science and Technology 27(4) 010020, received 2019, https://www.thaiscience.info/Journals/Article/SJST/10994788.pdf#page=1, accessed 2026-12-29; source model numerical facts only, rights unverified.
+
+## AW-M03BB sources
+Chanwit Wittayavirote and Chanon Bunmephiphit, Rajamangala University of Technology Rattanakosin, Journal of Renewable Energy and Smart Grid Technology 2026, https://doi.org/10.69650/rast.2026.266343, https://ph01.tci-thaijo.org/index.php/RAST/article/view/266343, accessed 2026-12-29; factual numerical observations only.
