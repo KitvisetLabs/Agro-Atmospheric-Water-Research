@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "5e7f3850b4b6978f029cb2e232ba22dac83818ef",
-  "coverage": "255 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "d9506eab6b244c2db33cee377e6a223ea81ae6ff",
+  "coverage": "260 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -3074,6 +3074,66 @@
       ],
       "scripts": [
         "scripts/aw_g03ah_tec_area_cost_threshold.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04AT",
+      "document": "docs/AW_M04AT_NANOCOMPOSITE_ACCEPTANCE.md",
+      "program": "AW-M04",
+      "records": [
+        "docs/aw_m04at_nanocomposite_acceptance.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04at_nanocomposite_acceptance.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03BL",
+      "document": "docs/AW_M03BL_DYNAMIC_POLYMER_UPTAKE.md",
+      "program": "AW-M03",
+      "records": [
+        "docs/aw_m03bl_dynamic_polymer_uptake.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03bl_dynamic_polymer_uptake.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02BG",
+      "document": "docs/AW_M02BG_DUAL_UTILITY_POOLING.md",
+      "program": "AW-M02",
+      "records": [
+        "docs/aw_m02bg_dual_utility_pooling.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02bg_dual_utility_pooling.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01BF",
+      "document": "docs/AW_M01BF_BRAID_COVER_COST.md",
+      "program": "AW-M01",
+      "records": [
+        "docs/aw_m01bf_braid_cover_cost.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01bf_braid_cover_cost.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03AI",
+      "document": "docs/AW_G03AI_DUAL_UTILITY_ACCEPTED_COST.md",
+      "program": "AW-G03",
+      "records": [
+        "docs/aw_g03ai_dual_utility_accepted_cost.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03ai_dual_utility_accepted_cost.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -7304,6 +7364,92 @@
         "actualAccepted"
       ],
       "declared_status": null
+    },
+    {
+      "path": "docs/aw_m04at_nanocomposite_acceptance.json",
+      "blob": "5ef4bd57a8c2a43cc97c25118d924eaea6f17309",
+      "top_level_fields": [
+        "source",
+        "rh",
+        "equilibrium_g_g",
+        "salt_mass_fraction",
+        "irradiance_w_m2",
+        "e_coli_viability",
+        "log_reduction_conditional",
+        "actual_collected_g_g",
+        "accepted_liters",
+        "leachate",
+        "quality_panel"
+      ],
+      "declared_status": null
+    },
+    {
+      "path": "docs/aw_m03bl_dynamic_polymer_uptake.json",
+      "blob": "e6490406f31114b61d2e3c2c2acba0146296b473",
+      "top_level_fields": [
+        "source",
+        "temperature_c",
+        "at30rh_g_g",
+        "at90rh_initial_g_g",
+        "at90rh_after_cycles_g_g",
+        "capacity_ratio",
+        "minimum_relative_cycle_frequency",
+        "collected_water",
+        "cycle_duration",
+        "field_durability"
+      ],
+      "declared_status": null
+    },
+    {
+      "path": "docs/aw_m02bg_dual_utility_pooling.json",
+      "blob": "9527bf0ce718f747f6331527250d66329f65d2d8",
+      "top_level_fields": [
+        "source",
+        "volumes_l",
+        "sec_kwh_l",
+        "implied_kwh",
+        "pooled_sec",
+        "simple_mean_sec",
+        "room_m3",
+        "temperature_reduction_c_at_least",
+        "actual_cooling_kwh",
+        "accepted_l"
+      ],
+      "declared_status": null
+    },
+    {
+      "path": "docs/aw_m01bf_braid_cover_cost.json",
+      "blob": "ef2082a1dcc2215b3eba535c108a5bf817bad9f9",
+      "top_level_fields": [
+        "source",
+        "b5",
+        "b6",
+        "relative_cover",
+        "relative_volume",
+        "crossover",
+        "conditional_spread_crossover",
+        "actual_material_mass",
+        "actual_cost",
+        "accepted_water"
+      ],
+      "declared_status": null
+    },
+    {
+      "path": "docs/aw_g03ai_dual_utility_accepted_cost.json",
+      "blob": "b52d1e7a691a65ad0d92ce91e4d5b29c10492f48",
+      "top_level_fields": [
+        "source",
+        "upstream",
+        "volumes_l",
+        "sec",
+        "implied_total_energy_kwh",
+        "rounding_pooled_sec",
+        "scenarios",
+        "actual_acceptance",
+        "measured_avoided_kwh",
+        "actual_lcow"
+      ],
+      "declared_status": null
     }
   ],
   "snapshot_blob_index": {
@@ -8080,6 +8226,21 @@
     "scripts/aw_m03bk_cellulose_aerogel_field_scope.test.mjs": "de10f9e96ba18d65f89610321d2c9bb170b00ffe",
     "docs/AW_G03AH_TEC_AREA_COST_THRESHOLD.md": "40398b2c257024dfeb37f0aa98c73e9a3b620d3d",
     "docs/aw_g03ah_tec_area_cost_threshold.json": "9c0fe37ebc11b2ed747f9ecba6e729bff80a8b75",
-    "scripts/aw_g03ah_tec_area_cost_threshold.test.mjs": "7efc264dad3bc26c87cc3d0b4d5840da33423063"
+    "scripts/aw_g03ah_tec_area_cost_threshold.test.mjs": "7efc264dad3bc26c87cc3d0b4d5840da33423063",
+    "docs/AW_M04AT_NANOCOMPOSITE_ACCEPTANCE.md": "b053b64925316e0efd870af97436a6c32df4a368",
+    "docs/aw_m04at_nanocomposite_acceptance.json": "5ef4bd57a8c2a43cc97c25118d924eaea6f17309",
+    "scripts/aw_m04at_nanocomposite_acceptance.test.mjs": "c3c98ae9b76744469cddd4c36a382c0114bbb499",
+    "docs/AW_M03BL_DYNAMIC_POLYMER_UPTAKE.md": "a7b281079a95fe57538e11f88f29a47c3cdc3a22",
+    "docs/aw_m03bl_dynamic_polymer_uptake.json": "e6490406f31114b61d2e3c2c2acba0146296b473",
+    "scripts/aw_m03bl_dynamic_polymer_uptake.test.mjs": "8072ec729ea2dd18da3e7e796a65c7da8d7e7a31",
+    "docs/AW_M02BG_DUAL_UTILITY_POOLING.md": "f8c9fcfa03d81d5702fccb85b4e9d12ba98f03b9",
+    "docs/aw_m02bg_dual_utility_pooling.json": "9527bf0ce718f747f6331527250d66329f65d2d8",
+    "scripts/aw_m02bg_dual_utility_pooling.test.mjs": "10e51497879b84c3124657a0edd39af053035f70",
+    "docs/AW_M01BF_BRAID_COVER_COST.md": "64003ab49d9919c8f8b216423836766652e4c157",
+    "docs/aw_m01bf_braid_cover_cost.json": "ef2082a1dcc2215b3eba535c108a5bf817bad9f9",
+    "scripts/aw_m01bf_braid_cover_cost.test.mjs": "98ce52a2ef31d69bcc00c4b4e48c2270f4607167",
+    "docs/AW_G03AI_DUAL_UTILITY_ACCEPTED_COST.md": "b84bc516cc96f50b28fa98c3946951df6d69513c",
+    "docs/aw_g03ai_dual_utility_accepted_cost.json": "b52d1e7a691a65ad0d92ce91e4d5b29c10492f48",
+    "scripts/aw_g03ai_dual_utility_accepted_cost.test.mjs": "b41298790862025c3a568974a454609638e4d7fc"
   }
 }
