@@ -1,0 +1,118 @@
+{
+  "task_id": "AW-M01D",
+  "input_main": "936fbb245fb4825e902ce34268cb4f1842d42cad",
+  "source_notes": {
+    "E013": {
+      "authors": "Ronnachart Munsin; Pracha Yeunyongkul; Nawee Nuntapap; Jirasak Panya; Surapin Promdan; Sawat Kesai; Rawat Kumwan; Jeerawich Narkpakdee; Autanan Wannachai; Orasa Sirasakamol; Kittisak Jantanasakulwong; Thatchapol Chungcharoen; Nuttapong Ruttanadech",
+      "year": 2023,
+      "doi": "https://doi.org/10.54644/jte.74.2023.1332",
+      "locators": "sections 2.2–2.4, 3.3, figures 7–8 text, conclusion",
+      "edition": "JTE 74 pp17–26",
+      "rights": "CC BY-NC 4.0; https://creativecommons.org/licenses/by-nc/4.0/ ; no paper text, figures or tables copied; limited facts and own arithmetic only",
+      "evidence": "PUBLISHED_ENGINEERING_MODEL_NOT_MEASURED",
+      "reported": {
+        "mhi_min": 0.452,
+        "mhi_mean": 0.548,
+        "mhi_max": 0.595,
+        "sites_above_half": 71,
+        "site_total": 77,
+        "rate_L_h": [
+          0.97,
+          1.3
+        ],
+        "tariff_USD_per_kWh": 0.135,
+        "COP": [
+          4,
+          5
+        ],
+        "coil_reference_C": 4,
+        "nominal_device_label_kW": 1.5,
+        "energy_cost_upper_for_COP4_USD_L": 0.047,
+        "reported_approx_COP5_reduction_percent": 6
+      },
+      "derived": [
+        {
+          "mhi": 0.452,
+          "assumed_latent_heat_kJ_kg": 2450,
+          "assumed_density_kg_L": 1,
+          "assumed_cooling_capacity_kW": 1.5,
+          "ideal_gross_L_h": 0.9962448979591837,
+          "energy_kWh_L_COP4": 0.376413470993117,
+          "energy_kWh_L_COP5": 0.3011307767944936,
+          "energy_only_USD_L_COP4": 0.0508158185840708,
+          "energy_only_USD_L_COP5": 0.040652654867256645,
+          "relative_reduction": 0.19999999999999996,
+          "absolute_difference_kWh_L": 0.07528269419862338,
+          "actual_net_usable_L": null,
+          "actual_LCOW": null
+        },
+        {
+          "mhi": 0.548,
+          "assumed_latent_heat_kJ_kg": 2450,
+          "assumed_density_kg_L": 1,
+          "assumed_cooling_capacity_kW": 1.5,
+          "ideal_gross_L_h": 1.2078367346938776,
+          "energy_kWh_L_COP4": 0.3104724249797242,
+          "energy_kWh_L_COP5": 0.24837793998377936,
+          "energy_only_USD_L_COP4": 0.04191377737226277,
+          "energy_only_USD_L_COP5": 0.033531021897810216,
+          "relative_reduction": 0.20000000000000007,
+          "absolute_difference_kWh_L": 0.06209448499594486,
+          "actual_net_usable_L": null,
+          "actual_LCOW": null
+        },
+        {
+          "mhi": 0.595,
+          "assumed_latent_heat_kJ_kg": 2450,
+          "assumed_density_kg_L": 1,
+          "assumed_cooling_capacity_kW": 1.5,
+          "ideal_gross_L_h": 1.3114285714285714,
+          "energy_kWh_L_COP4": 0.2859477124183007,
+          "energy_kWh_L_COP5": 0.22875816993464054,
+          "energy_only_USD_L_COP4": 0.0386029411764706,
+          "energy_only_USD_L_COP5": 0.030882352941176475,
+          "relative_reduction": 0.20000000000000007,
+          "absolute_difference_kWh_L": 0.05718954248366015,
+          "actual_net_usable_L": null,
+          "actual_LCOW": null
+        }
+      ],
+      "discrepancy": "At fixed MHI and latent heat, eq 6 gives 20% relative energy reduction from COP4 to COP5, not 6% stated in prose; mean absolute difference ~0.062 kWh/L. Preserve source claim; do not assume authors intended absolute rather than relative. Eq.8 unit conversion and exact heat basis need verification; approximate independent gross flow not exact paper reconstruction.",
+      "missing": "actual local machine and duty, net usable water, total energy, actual Thai tariff and lifetime costs"
+    },
+    "E014": {
+      "authors": "Chao Zeng; Amin Mojiri; Jirapat Ananpattarachai; Alireza Farsad; Paul Westerhoff",
+      "year": 2024,
+      "doi": "https://doi.org/10.1016/j.watres.2024.122227",
+      "edition": "Water Research 265 122227; author manuscript https://pmc.ncbi.nlm.nih.gov/articles/PMC12118538/ released 2025-09-01",
+      "locators": "results 3.1 and abstract",
+      "rights": "author manuscript access; reuse license not established; citation + limited facts / new arithmetic only",
+      "evidence": "PUBLISHED_INDOOR_OBSERVATION_NOT_AGRICULTURAL_FIELD",
+      "reported": {
+        "indoor_yield_L_day_range": [
+          2.5,
+          5.2
+        ],
+        "median_L_day": 3.6,
+        "energy_factor_L_kWh_range": [
+          0.23,
+          0.48
+        ],
+        "median_L_kWh": 0.33,
+        "assumed_USD_per_kWh": 0.15,
+        "residential_DOC_median_mg_L": 32.6
+      },
+      "derived": {
+        "reported_median_L_kWh": 0.33,
+        "reciprocal_kWh_L": 3.0303030303030303,
+        "historical_assumed_tariff_USD_kWh": 0.15,
+        "energy_only_USD_L": 0.45454545454545453,
+        "actual_usable_L": null,
+        "actual_LCOW": null
+      },
+      "missing": "actual agriculture deployment, actual treatment performance, point-of-use usable yield and lifecycle cost"
+    }
+  },
+  "actual_net_usable_L": null,
+  "actual_LCOW": null
+}

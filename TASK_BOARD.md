@@ -97,3 +97,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M03A: [inverse cost screen](docs/AW_M03A_CAPEX_CEILING_2026-12-29.md) IN_PROGRESS; 24 synthetic cases, actual cost/threshold and actual usable yield remain blocked.
 
 - AW-M04A IN_PROGRESS: [Abhidhamma integration and evidence gates](docs/AW_M04A_ABHIDHAMMA_EVIDENCE_GATE_2026-12-29.md), all 8 lanes, 79 unknown actual slots, 24 synthetic checks; actual lab/safety/cost evidence remains open.
+
+- AW-M01D IN_PROGRESS: [Thai direct cooling and indoor sorbent](docs/AW_M01D_THAI_MODEL_VS_INDOOR_2026-12-29.md): independently test COP discrepancy and published energy-only cost boundaries. Actual full costs and usable yield unknown.

@@ -107,3 +107,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M03A: inverse lifecycle-capital threshold model](docs/AW_M03A_CAPEX_CEILING_2026-12-29.md) — synthetic affordability cases; no actual purchase prices or performance ranking.
 
 - [AW-M04A: Abhidhamma research integration and eight-lane evidence gate](docs/AW_M04A_ABHIDHAMMA_EVIDENCE_GATE_2026-12-29.md) — owner 15:09 scope addition; canonical text distinct from machine measurement and technical tests.
+
+- [AW-M01D: Thai direct-cooling model vs indoor sorbent evidence](docs/AW_M01D_THAI_MODEL_VS_INDOOR_2026-12-29.md) — COP arithmetic discrepancy, energy-only not LCOW, no comparable real local data.

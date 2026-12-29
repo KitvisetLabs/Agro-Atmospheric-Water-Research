@@ -43,3 +43,6 @@
 
 ## 2026-12-29 — AW-M04A Abhidhamma integration and evidence-readiness contract
 - Owner requests all projects incorporate Abhidhamma. [Crosswalk and testable data gate](docs/AW_M04A_ABHIDHAMMA_EVIDENCE_GATE_2026-12-29.md): nine verified primary segment locations, eight lane-specific controls, 79 actual null slots, 24 synthetic checks. Doctrinal evidence cannot fulfill engineering measurement fields. Continue tests and independent field/quality review; no build authorization.
+
+## 2026-12-29 — AW-M01D source-specific comparison
+- [Thai direct cooling model and indoor sorbent observation](docs/AW_M01D_THAI_MODEL_VS_INDOOR_2026-12-29.md) separated; verified historical tariff, 71/77 modeled energy ceiling, and 20% fixed-condition COP sensitivity vs source 6% prose. Indoor measured yield/energy cited with DOC limit. No matched real field comparison, no current price or LCOW.
