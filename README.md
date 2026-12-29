@@ -153,3 +153,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M01J: biomimetic direct soil moisture/capture evidence](docs/AW_M01J_BIOMULCH_CAPTURE_RETENTION_2026-12-29.md) — capture vs existing-water retention, separate source effects and machine boundaries.
 
 - [AW-M01K: passive dew condensation and gravity collection](docs/AW_M01K_DEW_CONDENSATION_COLLECTION_2026-12-29.md) — actual colder setup loses in output, material outlier retained.
+
+- [AW-M02H: high-flux sorption and greenhouse recycling source boundaries](docs/AW_M02H_HIGH_FLUX_BOUNDARY_AUDIT_2026-12-29.md) — distinct field reports, latent-load screen, water source unresolved.

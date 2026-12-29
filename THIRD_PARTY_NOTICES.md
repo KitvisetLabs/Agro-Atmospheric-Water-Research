@@ -103,3 +103,8 @@ Do not interpret an empty table as confirmation that the repository contains no 
 ## AW-M01K source references
 - E043 Xin Huang, Shuwang Wu, Jyotirmoy Mandal, Aryan Zaveri, Pengju Shi, Ximin He, Aaswath P. Raman, [Communications Materials Article in Press 2026](https://doi.org/10.1038/s43246-026-01318-3) CC BY 4.0, limited facts and independent arithmetic. Accessed 2026-12-29.
 - E044 Jung-Jun Lin, Ming-Chee Wu, [Applied Thermal Engineering 280(1),127989 (2025)](https://doi.org/10.1016/j.applthermaleng.2025.127989), reuse grant unverified, citation and factual observations only. Accessed 2026-12-29.
+
+## AW-M02H source references
+- E045 Leyang Guo, Jingsong Feng, Shengda Xu, Yanpeng Cui, Junjie Zhang, Yang Yang, Zichuang Wang, Ming Yang, Daolun Feng, [Chemical Engineering Journal 549,182597 (1 Dec 2026), publisher abstract/highlights/introduction](https://doi.org/10.1016/j.cej.2026.182597), reuse grant not verified, citation and limited factual observations only. Accessed 2026-12-29.
+- E046 Tao Ma, Jiangbo Wu, Xiaoze Du, Shujun Liu, Qincheng Bi, [ACS Applied Materials & Interfaces 17(30),43553–43564 (2025), publisher abstract](https://doi.org/10.1021/acsami.5c07189), publisher copyright, full article gated; limited facts only. Accessed 2026-12-29.
+- E032 Francisco Albornoz et al., [Sustainability 15(22),15720 (2023), crop-model latent heat only](https://doi.org/10.3390/su152215720), CC BY 4.0 article; limited factual reference only. Accessed 2026-12-29.

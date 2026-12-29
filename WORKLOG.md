@@ -112,3 +112,6 @@
 
 ## 2026-12-29 — AW-M01K passive dew collection boundary
 - [Huang et al. and Lin/Wu audit](docs/AW_M01K_DEW_CONDENSATION_COLLECTION_2026-12-29.md) (https://doi.org/10.1038/s43246-026-01318-3; https://doi.org/10.1016/j.applthermaleng.2025.127989): pinned droplets and colder-but-lower-output case, independent conversion and surface-context limits; 9 checks.
+
+## 2026-12-29 — AW-M02H high-flux report contrast
+- [Guo et al. and Ma et al. source audit](docs/AW_M02H_HIGH_FLUX_BOUNDARY_AUDIT_2026-12-29.md) (https://doi.org/10.1016/j.cej.2026.182597; https://doi.org/10.1021/acsami.5c07189): unlike field pairs and source/latent boundary; 13 checks, no local cost claim.

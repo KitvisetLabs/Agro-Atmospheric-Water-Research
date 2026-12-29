@@ -1,0 +1,70 @@
+{
+  "task_id": "AW-M02H",
+  "input_main": "d4cd9529170cb6f0abc19772e1fbb2df2d8c9394",
+  "sources": [
+    {
+      "id": "E045",
+      "authors": "Leyang Guo, Jingsong Feng, Shengda Xu, Yanpeng Cui, Junjie Zhang, Yang Yang, Zichuang Wang, Ming Yang, Daolun Feng",
+      "doi": "https://doi.org/10.1016/j.cej.2026.182597",
+      "version": "Chemical Engineering Journal 549,182597 (1 Dec 2026), publisher abstract/highlights/introduction",
+      "rights": "reuse grant not verified, citation and limited factual observations only",
+      "accessed": "2026-12-29"
+    },
+    {
+      "id": "E046",
+      "authors": "Tao Ma, Jiangbo Wu, Xiaoze Du, Shujun Liu, Qincheng Bi",
+      "doi": "https://doi.org/10.1021/acsami.5c07189",
+      "version": "ACS Applied Materials & Interfaces 17(30),43553–43564 (2025), publisher abstract",
+      "rights": "publisher copyright, full article gated; limited facts only",
+      "accessed": "2026-12-29"
+    },
+    {
+      "id": "E032",
+      "authors": "Francisco Albornoz et al.",
+      "doi": "https://doi.org/10.3390/su152215720",
+      "version": "Sustainability 15(22),15720 (2023), crop-model latent heat only",
+      "rights": "CC BY 4.0 article; limited factual reference only",
+      "accessed": "2026-12-29"
+    }
+  ],
+  "reported_guo": {
+    "abstract_scaled_summer_L_m2_day": 16.8,
+    "abstract_scaled_autumn_L_m2_day": 12,
+    "intro_summer_L_m2_day": 6.51,
+    "intro_autumn_L_m2_day": 6.14,
+    "efficiency_initial_pct": 50.3,
+    "efficiency_improved_pct": 80.4,
+    "lab_rate_90RH_range_L_m2_h": [
+      0.94,
+      0.99
+    ],
+    "lab_rate_30RH_L_m2_h": 0.33,
+    "area_footprint_relationship": null
+  },
+  "reported_ma": {
+    "lab_max_L_m2_day": 7.53,
+    "lab_operating_hours": 6,
+    "greenhouse_night_L_m2_day": 4.08,
+    "production_material_cost_USD_m2": 5.23,
+    "emissivity_loss_after_3months_pct": 1,
+    "contact_angle_variation_after_3months_max_pct": 5,
+    "actual_external_water_origin_fraction": null
+  },
+  "illustrative_latent_reference_kJ_kg": 2260,
+  "derived": {
+    "guo_summer_abstract_to_intro": 2.580645161290323,
+    "guo_autumn_abstract_to_intro": 1.954397394136808,
+    "guo_abstract_seasonal_drop_fraction": 0.2857142857142857,
+    "guo_intro_seasonal_drop_fraction": 0.056835637480798784,
+    "guo_efficiency_change_percentage_points": 30.10000000000001,
+    "guo_efficiency_relative_gain": 0.598409542743539,
+    "ma_greenhouse_to_lab_yield_ratio": 0.5418326693227091,
+    "ma_lab_rate_L_m2_h": 1.2550000000000001,
+    "ma_lab_latent_process_load_kW_m2": 0.7878611111111111,
+    "guo_abstract_summer_latent_process_kWh_m2_day": 10.546666666666667
+  },
+  "actual_full_energy_boundary": null,
+  "actual_area_scaling": null,
+  "actual_new_atmospheric_usable_water": null,
+  "actual_local_LCOW": null
+}
