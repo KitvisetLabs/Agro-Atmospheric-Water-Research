@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "3e6c5760d36d61e7db8abbda2611af1d055a4dc2",
-  "coverage": "138 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "a292fb522c6d8ef3ca2dbc08dda1bb5485477c0e",
+  "coverage": "143 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -1670,6 +1670,66 @@
       ],
       "scripts": [
         "scripts/aw_m02ae_sorbent_duty_kpi.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01AI",
+      "document": "docs/AW_M01AI_DEW_WIPING_INCREMENTAL_COST_2026-12-29.md",
+      "program": "AW-M01",
+      "records": [
+        "docs/aw_m01ai_dew_wiping_cost.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01ai_dew_wiping_cost.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03AJ",
+      "document": "docs/AW_M03AJ_MEMBRANE_SEASONAL_WEIGHTING_2026-12-29.md",
+      "program": "AW-M03",
+      "records": [
+        "docs/aw_m03aj_membrane_seasonal_weighting.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03aj_membrane_seasonal_weighting.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03S",
+      "document": "docs/AW_G03S_CAPACITY_RELIABILITY_SERVICE_2026-12-29.md",
+      "program": "AW-G03",
+      "records": [
+        "docs/aw_g03s_capacity_reliability_service.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03s_capacity_reliability_service.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04W",
+      "document": "docs/AW_M04W_MEXICO_CONDENSATE_QUALITY_REUSE_2026-12-29.md",
+      "program": "AW-M04",
+      "records": [
+        "docs/aw_m04w_mexico_condensate_quality_reuse.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04w_mexico_condensate_quality_reuse.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03T",
+      "document": "docs/AW_G03T_PG_UTILIZATION_USABLE_OUTPUT_2026-12-29.md",
+      "program": "AW-G03",
+      "records": [
+        "docs/aw_g03t_pg_utilization_usable_output.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03t_pg_utilization_usable_output.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -4114,6 +4174,76 @@
         "actual_quality"
       ],
       "declared_status": "source_guideline_and_reported_material_cycle_boundary"
+    },
+    {
+      "path": "docs/aw_m01ai_dew_wiping_cost.json",
+      "blob": "0f3bfc08512b7e82e113068c6fd6053763fb9b85",
+      "top_level_fields": [
+        "status",
+        "source",
+        "field",
+        "scenario",
+        "results",
+        "gates"
+      ],
+      "declared_status": "SOURCE_DERIVED_PARTIAL_WITH_SYNTHETIC_COST"
+    },
+    {
+      "path": "docs/aw_m03aj_membrane_seasonal_weighting.json",
+      "blob": "9388c87ce68dc2f2b5af003a3b850b8750718e7a",
+      "top_level_fields": [
+        "status",
+        "source",
+        "model",
+        "synthetic",
+        "result",
+        "gates"
+      ],
+      "declared_status": "MODEL_SOURCE_PLUS_SYNTHETIC_WEIGHTING_NOT_FIELD"
+    },
+    {
+      "path": "docs/aw_g03s_capacity_reliability_service.json",
+      "blob": "e4634eb20041015bc5d64dac090996211a036c69",
+      "top_level_fields": [
+        "status",
+        "source",
+        "source_capacities_L_daily",
+        "normalized_threshold",
+        "threshold_L",
+        "reported_source_example_3L_large_pct",
+        "correct_example_3L_large_pct",
+        "source_evidence",
+        "synthetic",
+        "result",
+        "gates"
+      ],
+      "declared_status": "SOURCE_METHOD_AND_SYNTHETIC_SERVICE_CONTROL"
+    },
+    {
+      "path": "docs/aw_m04w_mexico_condensate_quality_reuse.json",
+      "blob": "cc9f8ffea4c704e7ab3855f359f1e1bf01b46a12",
+      "top_level_fields": [
+        "status",
+        "source",
+        "field",
+        "derived",
+        "synthetic",
+        "gates"
+      ],
+      "declared_status": "SOURCE_FIELD_RECOVERY_NOT_QUALIFIED_USE"
+    },
+    {
+      "path": "docs/aw_g03t_pg_utilization_usable_output.json",
+      "blob": "c90846ace174c62fd6e9361f20341bf6ee3fdc3f",
+      "top_level_fields": [
+        "status",
+        "source_pins",
+        "ruzi",
+        "dew",
+        "r",
+        "gates"
+      ],
+      "declared_status": "EXACT_CROSS_PROJECT_DERIVATION_SYNTHETIC_QUALITY"
     }
   ],
   "snapshot_blob_index": {
@@ -4539,6 +4669,21 @@
     "scripts/aw_m03ai_hydrogel_life_cost.test.mjs": "c382fb6ceba4989b231b0bd8df36a96b403d433b",
     "docs/AW_M02AE_SORBENT_DUTY_KPI_2026-12-29.md": "dde0ced3dccf93d350078600d24f116e9ee49b98",
     "docs/aw_m02ae_sorbent_duty_kpi.json": "4f10925fbbae1a9c0d056ceee3da9ccb94fd1363",
-    "scripts/aw_m02ae_sorbent_duty_kpi.test.mjs": "0b9339b0f0b5c54819ed5e1aa8615b5aee531c19"
+    "scripts/aw_m02ae_sorbent_duty_kpi.test.mjs": "0b9339b0f0b5c54819ed5e1aa8615b5aee531c19",
+    "docs/AW_M01AI_DEW_WIPING_INCREMENTAL_COST_2026-12-29.md": "ec87a5bad5be3a19695049340fa44416c2aad265",
+    "docs/aw_m01ai_dew_wiping_cost.json": "0f3bfc08512b7e82e113068c6fd6053763fb9b85",
+    "scripts/aw_m01ai_dew_wiping_cost.test.mjs": "d1d883437b3b5f869d6d592e8241df3eb6e12893",
+    "docs/AW_M03AJ_MEMBRANE_SEASONAL_WEIGHTING_2026-12-29.md": "bf661e203a773ad9ad0b80e36db6a2cf4252061f",
+    "docs/aw_m03aj_membrane_seasonal_weighting.json": "9388c87ce68dc2f2b5af003a3b850b8750718e7a",
+    "scripts/aw_m03aj_membrane_seasonal_weighting.test.mjs": "e55f960f7a710506db86b486277d94c60e88e800",
+    "docs/AW_G03S_CAPACITY_RELIABILITY_SERVICE_2026-12-29.md": "8f074471d5d4d4e9402c2de604d8fe01d231d0c3",
+    "docs/aw_g03s_capacity_reliability_service.json": "e4634eb20041015bc5d64dac090996211a036c69",
+    "scripts/aw_g03s_capacity_reliability_service.test.mjs": "6f3a0e0d283b4b0a28e9d2c58da8bd086ff80009",
+    "docs/AW_M04W_MEXICO_CONDENSATE_QUALITY_REUSE_2026-12-29.md": "d98150bab076a78f50c522dc39d6853d866e6f7b",
+    "docs/aw_m04w_mexico_condensate_quality_reuse.json": "cc9f8ffea4c704e7ab3855f359f1e1bf01b46a12",
+    "scripts/aw_m04w_mexico_condensate_quality_reuse.test.mjs": "e9646722b69fe778ed6d2683bca29e1608615f8a",
+    "docs/AW_G03T_PG_UTILIZATION_USABLE_OUTPUT_2026-12-29.md": "8881108bae2bb4feda635f9ee122d1bef5b8fea5",
+    "docs/aw_g03t_pg_utilization_usable_output.json": "c90846ace174c62fd6e9361f20341bf6ee3fdc3f",
+    "scripts/aw_g03t_pg_utilization_usable_output.test.mjs": "6d2647f77bdd39a58dbc104b555524772a80786c"
   }
 }
