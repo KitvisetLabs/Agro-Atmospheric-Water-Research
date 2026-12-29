@@ -231,3 +231,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M04M IN_PROGRESS: [Tropical fog versus rain chemistry censoring and exposure](docs/AW_M04M_TROPICAL_FOG_RAIN_CHEMISTRY_2026-12-29.md); measure paired source volumes, first-flush and analytes with sample-level IDs; no local approval.
 
 - AW-G03F IN_PROGRESS: [Khon Kaen metered water fee and sponsor-cost boundary](docs/AW_G03F_KHON_KAEN_FEE_COST_AUDIT_2026-12-29.md); seek actual water deliveries, paid labor/capital and independent net margin for any farm comparator.
+
+- AW-M02R IN_PROGRESS: [Starch-derived sorbent rate, outdoor output and cost units](docs/AW_M02R_STARCH_SORBENT_COST_BOUNDARY_2026-12-29.md); verify full primary cost denominator, long-run cycling and specific analyte data; no local material rank.

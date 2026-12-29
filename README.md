@@ -242,3 +242,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M04M: Tropical fog versus rain chemistry censoring and exposure](docs/AW_M04M_TROPICAL_FOG_RAIN_CHEMISTRY_2026-12-29.md) — field samples excluded after dry periods, distinct intervals and censored analyte yield different chemical risks.
 
 - [AW-G03F: Khon Kaen metered water fee and sponsor-cost boundary](docs/AW_G03F_KHON_KAEN_FEE_COST_AUDIT_2026-12-29.md) — historical existing-water fee is not full cost; source revenue totals and payback unsupported.
+
+- [AW-M02R: Starch-derived sorbent rate, outdoor output and cost units](docs/AW_M02R_STARCH_SORBENT_COST_BOUNDARY_2026-12-29.md) — source paired uptake kinetics and field output separated from ambiguous mass-based cost.

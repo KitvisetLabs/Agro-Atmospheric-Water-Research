@@ -253,3 +253,6 @@
 
 ## 2026-12-29 — AW-G03F Khon Kaen metered water fee and sponsor-cost boundary
 - [Khon Kaen metered water fee and sponsor-cost boundary](docs/AW_G03F_KHON_KAEN_FEE_COST_AUDIT_2026-12-29.md): primary Thai irrigation fee and contradictory income accounting independently checked without free-input assumptions.
+
+## 2026-12-29 — AW-M02R Starch-derived sorbent rate, outdoor output and cost units
+- [Starch-derived sorbent rate, outdoor output and cost units](docs/AW_M02R_STARCH_SORBENT_COST_BOUNDARY_2026-12-29.md): independent rate and equilibrium calculations, synthetic recovery and utilization cost sensitivity.

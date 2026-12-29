@@ -1,0 +1,9 @@
+# AW-M02R — low-cost starch sorbent: paired kinetics and full pathway
+
+Wang et al. (2026), [Separation and Purification Technology 382,135751](https://doi.org/10.1016/j.seppur.2025.135751), publisher preview of abstract/introduction/highlights. Initial uptake 6.2→13.93 mg/g/min (+124.68%) and saturation .93→1.47 g/g (+58.06%). If initial slope stayed constant, saturation would require 150 vs 105.53 min; not observed time since kinetics can slow. Another source sentence gives 1.43 g/g at 20°C, 80% RH; conditions differ or reconciliation needed, not blended. Compact outdoor study at mean RH34.78%, 19.7°C; intro reports .99 kg/m²/day outdoor water yield, not full annual field test. No recipe or chemistry settings imported.
+
+Highlight quotes $0.46/kg with water-vapor capture potential, but mass denominator and included processing costs not verified from full paper. If it refers to cost/kg dry sorbent, and each hypothetical 1.47 kg water/kg cycle accepts half, allocated material alone costs $0.62585 per kg accepted with 1 cycle, $0.00626 with 100; with 100 and full recovery $0.00313. If it instead refers to USD/kg water, those computations are inapplicable. Neither interpretation is asserted as source's full LCOW. Source says tested water met drinking references, sample panel/limits unavailable; no universal safety or local approval.
+
+Method [Paṭṭhāna §§27–31](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.1_root-pli-ms.json) inspires separating capture, release, lifetime, accepted water and monetary denominators. Conditional estimates narrow low-cost claim. Next obtain exact mass basis, paid processing/energy, observed cycling and quality analytes; no material selection.
+
+[JSON](aw_m02r_starch_sorbent_cost.json); `node --test scripts/aw_m02r.test.mjs`.

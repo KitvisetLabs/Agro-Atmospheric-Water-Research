@@ -249,3 +249,6 @@ Beiderwieden, Wrzesinsky & Klemm, HESS 9,185–191 (2005), https://doi.org/10.51
 
 ## AW-G03F sources
 Krailert Taweekul, Khon Kaen Agriculture Journal 48(2):453–460 (2020), https://doi.org/10.14456/kaj.2020.41; publisher PDF https://ag2.kku.ac.th/kaj/PDF.cfm?filename=21_171_48_2+1.pdf&id=4191&keeptrack=10; rights unverified, independent factual analysis only.
+
+## AW-M02R sources
+Wang et al., Separation and Purification Technology 382(1),135751 (2026), https://doi.org/10.1016/j.seppur.2025.135751, publisher preview, rights unverified; numerical facts/independent analysis only, no preparation details.
