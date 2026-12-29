@@ -1,0 +1,16 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {materialCostScreen} from './aw_m03_material_cost.mjs';
+const r=JSON.parse(readFileSync(new URL('../models/aw_m03_material_cost_synthetic.json',import.meta.url),'utf8')),rows=r.rows;
+test('recompute nine hypothetical cases',()=>{for(const x of rows)assert.deepEqual(materialCostScreen(x.input),x.result)});
+test('collected ratio check',()=>assert.ok(Math.abs(rows[0].input.collected_water_kg_per_kg_material_per_cycle-.564516129032258)<1e-12));
+test('single cycle check',()=>assert.ok(Math.abs(rows[2].result.material_only_USD_per_usable_kg-1.01/(2.8/4.96))<1e-12));
+test('amortization only',()=>assert.ok(Math.abs(rows[5].result.material_only_USD_per_usable_kg*10-rows[2].result.material_only_USD_per_usable_kg)<1e-12));
+test('loss fraction doubles cost',()=>assert.ok(Math.abs(rows[0].result.material_only_USD_per_usable_kg-2*rows[2].result.material_only_USD_per_usable_kg)<1e-12));
+test('capacity not captured water',()=>assert.equal(materialCostScreen({...rows[0].input,evidence_boundary:'uptake_capacity'}).status,'BLOCKED_CAPTURE_ONLY'));
+test('unknown lifetime',()=>assert.equal(materialCostScreen({...rows[0].input,hypothetical_completed_cycles:null}).status,'BLOCKED_DATA'));
+test('zero useful fraction',()=>assert.equal(materialCostScreen({...rows[0].input,hypothetical_usable_fraction:0}).status,'NO_HYPOTHETICAL_USABLE_WATER'));
+test('invalid fraction',()=>assert.throws(()=>materialCostScreen({...rows[0].input,hypothetical_usable_fraction:1.1})));
+test('actual unknowns',()=>assert.ok(rows.every(x=>x.result.actual_lcow===null&&x.result.actual_cycles===null&&x.result.actual_usable_fraction===null)));
+test('Jute normalization',()=>{const s=r.sources.find(x=>x.id==='E022');assert.ok(Math.abs(s.reported.gross_L_day/s.reported.composite_mass_kg-s.calculated.gross_L_kg_composite_day)<1e-12);assert.ok(Math.abs(s.reported.gross_L_day/s.reported.solar_area_m2-s.calculated.gross_L_solar_m2_day)<1e-12);});

@@ -113,3 +113,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-G03A: farmer water-demand and alternative module/collector scale screen](docs/AW_G03A_FARMER_DEMAND_2026-12-29.md) — synthetic demand scenarios and historical Pangola study boundary, no actual sizing or price claim.
 
 - [AW-M01E: passive dew field evidence and scale/denominator checks](docs/AW_M01E_PASSIVE_DEW_2026-12-29.md) — source-reported gross only; useful output, field cost and matched comparison unknown.
+
+- [AW-M03C: low-cost sorbents and material cost boundary](docs/AW_M03C_SORBENT_BOUNDARY_2026-12-29.md) — four new primary studies and hypothetical lifetime sensitivity, not actual LCOW.

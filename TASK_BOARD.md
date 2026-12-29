@@ -103,3 +103,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - G-03/AW-M03B IN_PROGRESS: [net irrigation demand and supply-scale screens](docs/AW_G03A_FARMER_DEMAND_2026-12-29.md), six synthetic cases and Pangola historical use-case source, actual field metrics null; continue all 8 machine families.
 
 - AW-M01E IN_PROGRESS: [four passive dew studies](docs/AW_M01E_PASSIVE_DEW_2026-12-29.md), gross normalization, negative lab-to-field results and scale check; real local usable water/LCOW absent.
+
+- AW-M03C IN_PROGRESS: [sorbent costing boundaries](docs/AW_M03C_SORBENT_BOUNDARY_2026-12-29.md), four new studies, nine hypothetical scenarios and cost denominator test; actual cycle durability and usable water remain null.

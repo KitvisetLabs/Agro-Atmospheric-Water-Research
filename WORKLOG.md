@@ -52,3 +52,6 @@
 
 ## 2026-12-29 — AW-M01E passive dew source and denominator audit
 - [Four primary passive dew studies](docs/AW_M01E_PASSIVE_DEW_2026-12-29.md) and normalized gross calendar values; mixed-origin, event-day denominator, unmatched scale controls. 12 in-memory checks; 13 CI tests specified. No usable-water or cost claim.
+
+## 2026-12-29 — AW-M03C low-cost sorbent boundaries
+- [Four published studies and material sensitivity](docs/AW_M03C_SORBENT_BOUNDARY_2026-12-29.md) separate material cost, uptake, collected mass, solar area, thermal input and usable water. Nine hypothetical scenarios, 10 in-memory checks; real lifetime, quality and LCOW unknown.

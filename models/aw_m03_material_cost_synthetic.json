@@ -1,0 +1,300 @@
+{
+  "task_id": "AW-M03C",
+  "input_main": "d410ae275e7be21ec024f5de5f8552543b8d8a08",
+  "rows": [
+    {
+      "input": {
+        "material_USD_per_kg": 1.01,
+        "collected_water_kg_per_kg_material_per_cycle": 0.564516129032258,
+        "hypothetical_completed_cycles": 1,
+        "hypothetical_usable_fraction": 0.5,
+        "evidence_boundary": "collected_not_capacity"
+      },
+      "result": {
+        "status": "MODEL_ONLY_MATERIAL_COST",
+        "material_only_USD_per_usable_kg": 3.5782857142857147,
+        "hypothetical_usable_kg_per_kg_material": 0.282258064516129,
+        "actual_lcow": null,
+        "actual_cycles": null,
+        "actual_usable_fraction": null
+      }
+    },
+    {
+      "input": {
+        "material_USD_per_kg": 1.01,
+        "collected_water_kg_per_kg_material_per_cycle": 0.564516129032258,
+        "hypothetical_completed_cycles": 1,
+        "hypothetical_usable_fraction": 0.8,
+        "evidence_boundary": "collected_not_capacity"
+      },
+      "result": {
+        "status": "MODEL_ONLY_MATERIAL_COST",
+        "material_only_USD_per_usable_kg": 2.2364285714285717,
+        "hypothetical_usable_kg_per_kg_material": 0.45161290322580644,
+        "actual_lcow": null,
+        "actual_cycles": null,
+        "actual_usable_fraction": null
+      }
+    },
+    {
+      "input": {
+        "material_USD_per_kg": 1.01,
+        "collected_water_kg_per_kg_material_per_cycle": 0.564516129032258,
+        "hypothetical_completed_cycles": 1,
+        "hypothetical_usable_fraction": 1,
+        "evidence_boundary": "collected_not_capacity"
+      },
+      "result": {
+        "status": "MODEL_ONLY_MATERIAL_COST",
+        "material_only_USD_per_usable_kg": 1.7891428571428574,
+        "hypothetical_usable_kg_per_kg_material": 0.564516129032258,
+        "actual_lcow": null,
+        "actual_cycles": null,
+        "actual_usable_fraction": null
+      }
+    },
+    {
+      "input": {
+        "material_USD_per_kg": 1.01,
+        "collected_water_kg_per_kg_material_per_cycle": 0.564516129032258,
+        "hypothetical_completed_cycles": 10,
+        "hypothetical_usable_fraction": 0.5,
+        "evidence_boundary": "collected_not_capacity"
+      },
+      "result": {
+        "status": "MODEL_ONLY_MATERIAL_COST",
+        "material_only_USD_per_usable_kg": 0.3578285714285715,
+        "hypothetical_usable_kg_per_kg_material": 2.82258064516129,
+        "actual_lcow": null,
+        "actual_cycles": null,
+        "actual_usable_fraction": null
+      }
+    },
+    {
+      "input": {
+        "material_USD_per_kg": 1.01,
+        "collected_water_kg_per_kg_material_per_cycle": 0.564516129032258,
+        "hypothetical_completed_cycles": 10,
+        "hypothetical_usable_fraction": 0.8,
+        "evidence_boundary": "collected_not_capacity"
+      },
+      "result": {
+        "status": "MODEL_ONLY_MATERIAL_COST",
+        "material_only_USD_per_usable_kg": 0.22364285714285717,
+        "hypothetical_usable_kg_per_kg_material": 4.516129032258064,
+        "actual_lcow": null,
+        "actual_cycles": null,
+        "actual_usable_fraction": null
+      }
+    },
+    {
+      "input": {
+        "material_USD_per_kg": 1.01,
+        "collected_water_kg_per_kg_material_per_cycle": 0.564516129032258,
+        "hypothetical_completed_cycles": 10,
+        "hypothetical_usable_fraction": 1,
+        "evidence_boundary": "collected_not_capacity"
+      },
+      "result": {
+        "status": "MODEL_ONLY_MATERIAL_COST",
+        "material_only_USD_per_usable_kg": 0.17891428571428575,
+        "hypothetical_usable_kg_per_kg_material": 5.64516129032258,
+        "actual_lcow": null,
+        "actual_cycles": null,
+        "actual_usable_fraction": null
+      }
+    },
+    {
+      "input": {
+        "material_USD_per_kg": 1.01,
+        "collected_water_kg_per_kg_material_per_cycle": 0.564516129032258,
+        "hypothetical_completed_cycles": 100,
+        "hypothetical_usable_fraction": 0.5,
+        "evidence_boundary": "collected_not_capacity"
+      },
+      "result": {
+        "status": "MODEL_ONLY_MATERIAL_COST",
+        "material_only_USD_per_usable_kg": 0.035782857142857144,
+        "hypothetical_usable_kg_per_kg_material": 28.2258064516129,
+        "actual_lcow": null,
+        "actual_cycles": null,
+        "actual_usable_fraction": null
+      }
+    },
+    {
+      "input": {
+        "material_USD_per_kg": 1.01,
+        "collected_water_kg_per_kg_material_per_cycle": 0.564516129032258,
+        "hypothetical_completed_cycles": 100,
+        "hypothetical_usable_fraction": 0.8,
+        "evidence_boundary": "collected_not_capacity"
+      },
+      "result": {
+        "status": "MODEL_ONLY_MATERIAL_COST",
+        "material_only_USD_per_usable_kg": 0.02236428571428572,
+        "hypothetical_usable_kg_per_kg_material": 45.16129032258064,
+        "actual_lcow": null,
+        "actual_cycles": null,
+        "actual_usable_fraction": null
+      }
+    },
+    {
+      "input": {
+        "material_USD_per_kg": 1.01,
+        "collected_water_kg_per_kg_material_per_cycle": 0.564516129032258,
+        "hypothetical_completed_cycles": 100,
+        "hypothetical_usable_fraction": 1,
+        "evidence_boundary": "collected_not_capacity"
+      },
+      "result": {
+        "status": "MODEL_ONLY_MATERIAL_COST",
+        "material_only_USD_per_usable_kg": 0.017891428571428572,
+        "hypothetical_usable_kg_per_kg_material": 56.4516129032258,
+        "actual_lcow": null,
+        "actual_cycles": null,
+        "actual_usable_fraction": null
+      }
+    }
+  ],
+  "checks": [
+    {
+      "name": "reported one-test recovered ratio",
+      "passed": true
+    },
+    {
+      "name": "single hypothetical cycle fraction1",
+      "passed": true
+    },
+    {
+      "name": "amortization 10x not proof",
+      "passed": true
+    },
+    {
+      "name": "fraction 0.5 doubles per hypothetical usable kg",
+      "passed": true
+    },
+    {
+      "name": "capacity boundary rejected",
+      "passed": true
+    },
+    {
+      "name": "unknown lifetime blocks",
+      "passed": true
+    },
+    {
+      "name": "zero usable fraction blocks",
+      "passed": true
+    },
+    {
+      "name": "invalid fraction rejected",
+      "passed": true
+    },
+    {
+      "name": "no actual quality/lifetime/cost",
+      "passed": true
+    },
+    {
+      "name": "Jute gross normalization",
+      "passed": true
+    }
+  ],
+  "actual_lcow": null,
+  "actual_net_usable_water": null,
+  "sources": [
+    {
+      "id": "E019",
+      "creators": "Fangfang Deng; Chenxi Wang; Chengjie Xiang; Ruzhu Wang",
+      "doi": "https://doi.org/10.1016/j.nanoen.2021.106642",
+      "edition": "Nano Energy 90 part B (2021), 106642, abstract/highlights",
+      "rights": "publication reuse grant unverified; citation/limited facts only",
+      "reported": {
+        "adsorbent_cost_USD_kg": 1.01,
+        "material_only_claim_USD_kg_water": 0.84,
+        "adsorption_kg_per_kg_range": [
+          0.5,
+          1.2
+        ],
+        "adsorbent_mass_g": 4.96,
+        "collected_water_g": 2.8,
+        "interval_h": 5,
+        "T_C": 23,
+        "RH_percent": 50
+      },
+      "calculated": {
+        "collected_kg_per_kg": 0.564516129032258,
+        "one_cycle_material_only_USD_per_collected_kg": 1.7891428571428574
+      },
+      "missing": "material cost scope, durable cycle count, safe usable fraction, full system energy and lifecycle cost",
+      "accessed": "2026-12-29",
+      "actual_LCOW": null,
+      "actual_net_usable_L": null
+    },
+    {
+      "id": "E020",
+      "creators": "Vincenzo Gentile; Michael Bozlar; Forrest Meggers; Marco Simonetti",
+      "doi": "https://doi.org/10.1016/j.energy.2022.124295",
+      "edition": "Energy 254 (2022), 124295; final version, abstract",
+      "rights": "reuse grant unverified, limited facts only",
+      "reported": {
+        "solar_field_gross_L_per_m2_day": [
+          1.5,
+          3.3
+        ],
+        "regeneration_max_C": 57,
+        "dewpoint_C": [
+          2,
+          8
+        ],
+        "ambient_C": [
+          20,
+          35
+        ],
+        "thermal_kWh_per_condensed_L": [
+          1,
+          3
+        ]
+      },
+      "missing": "solar field actual installation/irradiance, thermal vs electric balance, cost, usable quality, field replication",
+      "accessed": "2026-12-29",
+      "actual_LCOW": null,
+      "actual_net_usable_L": null
+    },
+    {
+      "id": "E021",
+      "creators": "Veeresh Ayyagari; Yunho Hwang; Jungho Kim",
+      "doi": "https://doi.org/10.1016/j.energy.2020.119726",
+      "edition": "Energy 221 (2021),119726, abstract",
+      "rights": "reuse grant unverified, limited facts only",
+      "reported": {
+        "solar_area_gross_L_per_m2_day": 1.9,
+        "salt_uptake_kg_per_kg_at_T25_RH79": 0.34,
+        "salt_uptake_kg_per_kg_at_T25_RH65": 0.29
+      },
+      "missing": "whole system thermal/electrical energy, salt leaching and actual usable yield, lifecycle cost",
+      "accessed": "2026-12-29",
+      "actual_LCOW": null,
+      "actual_net_usable_L": null
+    },
+    {
+      "id": "E022",
+      "creators": "Anshu Agrawal; Amit Kumar",
+      "doi": "https://doi.org/10.1080/15567036.2024.2381632",
+      "edition": "Energy Sources Part A 46(1), 2024; corrected publisher version, abstract",
+      "rights": "reuse grant unverified, limited facts only",
+      "reported": {
+        "gross_L_day": 5.85,
+        "composite_mass_kg": 12,
+        "solar_area_m2": 4.86,
+        "reported_cost_USD_L": 0.086
+      },
+      "calculated": {
+        "gross_L_kg_composite_day": 0.4875,
+        "gross_L_solar_m2_day": 1.2037037037037035
+      },
+      "missing": "matching ambient, exact cost basis, delivered heat and auxiliaries, quality/long-term yield, observed safe net output",
+      "accessed": "2026-12-29",
+      "actual_LCOW": null,
+      "actual_net_usable_L": null
+    }
+  ]
+}
