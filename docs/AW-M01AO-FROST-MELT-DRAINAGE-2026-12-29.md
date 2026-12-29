@@ -1,0 +1,9 @@
+# AW-M01AO — Frost-melt capture versus full-cycle energy and drainage
+
+Research owner: Kanutsanan Pongpanna. Active AW-M01 phase-change and biomimetic recovery. Jiayao Wang et al., [primary research](https://doi.org/10.1016/j.icheatmasstransfer.2026.112094), October 2026; abstract and snippets accessed 29 Dec 2026. No full access or reuse license confirmed, factual citation only.
+
+The source uses controlled chamber, TEC cooling and circulating heat dissipation; it reports specific water collection 725.88 g/kWh, about five times a same-area conventional condensation comparator. Inversion yields 1.3776 kWh/kg of actual collected mass at the reported boundary. If the ratio were *exactly* five (not source precision), the inferred comparator would use 6.8882 kWh/kg. The incremental uncounted energy budget would be about 5.5106 kWh/kg under unchanged acceptance, with +4 maintaining and +6 reversing the apparent advantage. This is sensitivity only; no full chamber, heating/melting, circulating or repeated frost-cycle energy boundary available. Ordinary ice fusion requires about 333.5 kJ/kg (0.09264 kWh thermal/kg), not that amount of electrical energy automatically; heat recovery and ambient melting may supply part of this heat. The source's short transport times (cone 1.75 s, guidance 3 s, hybrid 5 s) are not whole-frost growth, melt, evacuation and reset timing; they do not establish hourly water yield.
+
+## Handoff
+
+`aw_m01ao_frost_melt_drainage.json`; run `node --test scripts/check-aw-m01ao-frost-melt-drainage.mjs`. Obtain matched conventional and frost cycles (same area, incoming moisture and whole metered energy), retained water/ice mass, actual drained liquid, full downtime and water suitability. A favorable surface test is not a farmer LCOW or field result. Retain cold-phase losses and unknown capacity.

@@ -1,0 +1,34 @@
+{
+  "status": "SOURCE_PREVIEW_CONDITIONAL",
+  "source": {
+    "authors": "Wang et al.",
+    "doi": "https://doi.org/10.1016/j.icheatmasstransfer.2026.112094",
+    "accessed": "2026-12-29",
+    "scope": "abstract and section snippets"
+  },
+  "reported": {
+    "g_per_kwh": 725.88,
+    "approx_comparison_factor": 5,
+    "cone_transport_s": 1.75,
+    "surface_guidance_s": 3,
+    "combined_collection_s": 5
+  },
+  "synthetic": {
+    "factor_exact_for_illustration": true,
+    "net_extra_kwh_per_kg": [
+      0,
+      1,
+      4,
+      6
+    ],
+    "fusion_heat_kj_per_kg": 333.5
+  },
+  "unknown": [
+    "coincident cold/warm stage metering",
+    "chamber air conditioning boundary",
+    "full cycle time",
+    "actual ice-to-liquid recovery",
+    "chemical/microbial grade"
+  ],
+  "actual_lcow": null
+}

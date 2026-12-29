@@ -445,3 +445,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M02AP IN_PROGRESS: [Multistage passive sorbent paired versus outdoor yield](docs/AW-M02AP-MULTISTAGE-LATENT-RECOVERY-2026-12-29.md); obtain per-stage mass, heat and field matched comparison.
 
 - AW-G03Y IN_PROGRESS: [Na Phu proposed public supply and residual AWG service](docs/AW-G03Y-NA-PHU-PROPOSED-SUPPLY-2026-12-29.md); promote only on verified project completion, eligible allocation and quality.
+
+- AW-M01AO IN_PROGRESS: [Frost-melt capture versus full-cycle energy and drainage](docs/AW-M01AO-FROST-MELT-DRAINAGE-2026-12-29.md); obtain repeated total energy, frost melt recovery and full water balance.

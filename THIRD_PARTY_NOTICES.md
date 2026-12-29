@@ -576,3 +576,6 @@ Original source navigation tool; uses only existing indexed records and owner co
 
 ## AW-G03Y sources
 - Na Phu Subdistrict Administrative Organization (ตำบลนาภู, อำเภอยางสีสุราช, มหาสารคาม) and provincial irrigation office, 11 December 2026 site survey notice, https://www.tambolnaphu.go.th/index.php/news-agency-activities/946-402 ; accessed 2026-12-29; official site all rights reserved, reference-only factual paraphrase, no media reused.
+
+## AW-M01AO sources
+- Jiayao Wang, Hanchi Liu, Huaiyuan Wang, Xuefeng Tian, Yuanwei Lu, Tao Qi, Hanling Ya, Zhibin Qu, Wei Zhou, Fei Sun, Jihui Gao, Guangbo Zhao (2026), Enhanced droplet detachment and actual water collection in atmospheric water harvesting via frost-melt regulation and 2D/3D Laplace hybrid structure, https://doi.org/10.1016/j.icheatmasstransfer.2026.112094 (publisher preview accessed 2026-12-29; exact rights not established; reference only, no imported images, code or full dataset).

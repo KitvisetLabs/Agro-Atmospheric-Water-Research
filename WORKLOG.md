@@ -609,3 +609,6 @@
 - [Na Phu proposed public supply and residual AWG service](docs/AW-G03Y-NA-PHU-PROPOSED-SUPPLY-2026-12-29.md): dated separate local proposal, no public liters counted; supplemental AWG sizing requires actual residual gap.
 
 - 2026-12-29 ICT: Research owner Kanutsanan Pongpanna; refreshed navigation at `1bf7a11fd726504ed197780383c43c6ee6808e19`; 180 packets, 549 blob identities, 182 records. Exact sources, quality and deployment boundaries retained.
+
+## 2026-12-29 — AW-M01AO Frost-melt capture versus full-cycle energy and drainage
+- [Frost-melt capture versus full-cycle energy and drainage](docs/AW-M01AO-FROST-MELT-DRAINAGE-2026-12-29.md): reported specific liquid collection is promising but drainage seconds do not measure full-cycle time or cost.

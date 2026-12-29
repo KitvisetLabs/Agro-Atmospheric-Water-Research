@@ -458,3 +458,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M02AP: Multistage passive sorbent paired versus outdoor yield](docs/AW-M02AP-MULTISTAGE-LATENT-RECOVERY-2026-12-29.md) — indoor comparison distinguished from outdoor and conditional cost.
 
 - [AW-G03Y: Na Phu proposed public supply and residual AWG service](docs/AW-G03Y-NA-PHU-PROPOSED-SUPPLY-2026-12-29.md) — public survey not commissioned supply, residual-gaps comparator.
+
+- [AW-M01AO: Frost-melt capture versus full-cycle energy and drainage](docs/AW-M01AO-FROST-MELT-DRAINAGE-2026-12-29.md) — source actual collection metric separated from melt and chamber duty.
