@@ -1,0 +1,182 @@
+{
+  "task_id": "AW-M03H",
+  "input_main": "0ba9d530252e3c10dd8477a8b343547868075705",
+  "source": {
+    "id": "E055",
+    "authors": "Charles Harriman, Qia Ke, Thijs J. H. Vlugt, Ashlee J. Howarth, Cory M. Simon",
+    "doi": "https://doi.org/10.1021/acsengineeringau.5c00051",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12715802/",
+    "version": "ACS Engineering Au 5(6),707–725 (2025), §3.3–3.6 and 5.2",
+    "rights": "open hosted article; exact reuse grant not verified; cite model concept and facts, own code and synthetic inputs only",
+    "accessed": "2026-12-29"
+  },
+  "reported_model": {
+    "chihuahuan_early_june_mixture_mass_reduction_approx": 0.4,
+    "sonoran_early_june_single_optimal": true,
+    "sonoran_august_mixture_reduction": 0.002,
+    "perturbed_time_horizon_days": 10,
+    "failed_days_range": [
+      1,
+      3
+    ],
+    "mean_worst_day_shortfall_fraction": 0.08,
+    "equilibrium_collection_assumed": 1,
+    "field_mass_vs_predicted_ratio": 2.1
+  },
+  "synthetic_cases": [
+    {
+      "id": "mass-mix",
+      "coeff": [
+        [
+          2,
+          0.5
+        ],
+        [
+          0.5,
+          2
+        ]
+      ],
+      "demand": [
+        1,
+        1
+      ],
+      "objective": [
+        1,
+        1
+      ],
+      "expect": [
+        0.4,
+        0.4
+      ],
+      "value": 0.8
+    },
+    {
+      "id": "material-cost-reversal",
+      "coeff": [
+        [
+          2,
+          0.5
+        ],
+        [
+          0.5,
+          2
+        ]
+      ],
+      "demand": [
+        1,
+        1
+      ],
+      "objective": [
+        1,
+        10
+      ],
+      "expect": [
+        2,
+        0
+      ],
+      "value": 2
+    },
+    {
+      "id": "dominant-single",
+      "coeff": [
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "demand": [
+        1,
+        1
+      ],
+      "objective": [
+        1,
+        1
+      ],
+      "expect": [
+        0.5,
+        0
+      ],
+      "value": 0.5
+    },
+    {
+      "id": "lower-recovery",
+      "coeff": [
+        [
+          1,
+          0.25
+        ],
+        [
+          0.25,
+          1
+        ]
+      ],
+      "demand": [
+        1,
+        1
+      ],
+      "objective": [
+        1,
+        1
+      ],
+      "expect": [
+        0.8,
+        0.8
+      ],
+      "value": 1.6
+    },
+    {
+      "id": "zero-day-impossible",
+      "coeff": [
+        [
+          2,
+          0.5
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "demand": [
+        1,
+        1
+      ],
+      "objective": [
+        1,
+        1
+      ],
+      "expect": null,
+      "value": null
+    },
+    {
+      "id": "unknown-day",
+      "coeff": [
+        [
+          2,
+          0.5
+        ],
+        [
+          null,
+          2
+        ]
+      ],
+      "demand": [
+        1,
+        1
+      ],
+      "objective": [
+        1,
+        1
+      ],
+      "expect": null,
+      "value": null
+    }
+  ],
+  "actual_mof_price": null,
+  "actual_local_measured_delivery_matrix": null,
+  "actual_local_qualified_water_quality": null,
+  "actual_local_LCOW": null
+}

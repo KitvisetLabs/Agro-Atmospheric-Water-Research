@@ -165,3 +165,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M01L: recent MOF extreme desert field evidence](docs/AW_M01L_MOF_EXTREME_DESERT_COMPARISON_2026-12-29.md) — lab/field denominator and use conditions, actual local cost unknown.
 
 - [AW-M04G: particulate water-quality source and volume confound](docs/AW_M04G_PARTICULATE_QUALITY_MASS_2026-12-29.md) — site-dependent associations and mass/concentration synthetic counterexample.
+
+- [AW-M03H: robust daily delivery, mass vs cost](docs/AW_M03H_ROBUST_MASS_VS_COST_2026-12-29.md) — hypothetical exact optimization and source limitations, no actual local mixture.

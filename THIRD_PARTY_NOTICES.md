@@ -125,3 +125,6 @@ Do not interpret an empty table as confirmation that the repository contains no 
 ## AW-M04G sources
 - E052 Matthew Russell, Alex Webster, Carl Abadam, Katelin Fisher, Stephanie Campbell, Carmen Atchley, Kana Radius, Paris Eisenman, Ashley Apodaca-Sparks, Astrid Gonzaga, Rui Liu, Patrick Hudson, Anjali Mulchandani, [Water Research 286,124213 (2025)](https://doi.org/10.1016/j.watres.2025.124213); Creative Commons indicated, precise grant unverified; factual observations only, data by request not acquired. Accessed 2026-12-29.
 - E053 US EPA [secondary drinking-water standards](https://www.epa.gov/sdwa/secondary-drinking-water-standards-guidance-nuisance-chemicals); E054 US EPA [SWTR turbidity guidance](https://www.epa.gov/sites/default/files/2020-06/documents/swtr_turbidity_gm_final_508.pdf); official context only, no local application claimed. Accessed 2026-12-29.
+
+## AW-M03H source reference
+- E055 Charles Harriman, Qia Ke, Thijs J. H. Vlugt, Ashlee J. Howarth, Cory M. Simon, [ACS Engineering Au 5(6),707–725 (2025)](https://doi.org/10.1021/acsengineeringau.5c00051), open hosted text, exact reuse grant unverified; cite authors' model concept/limited factual outputs, independently authored solver and invented inputs. Accessed 2026-12-29.
