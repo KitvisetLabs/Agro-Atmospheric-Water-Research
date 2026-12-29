@@ -1,0 +1,17 @@
+{
+  "doi": "10.1016/j.applthermaleng.2024.122486",
+  "humidifierKW": 0.16,
+  "startupL": 0.25,
+  "arid": {
+    "temperatureC": 49,
+    "RH": 12
+  },
+  "warmDry": {
+    "temperatureC": 35,
+    "RH": 21,
+    "maxReportedGain": 0.7
+  },
+  "actualBaselineKW": null,
+  "actualNetSeries": null,
+  "quality": null
+}

@@ -553,3 +553,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M01BA IN_PROGRESS: [Directional radiative cooling and day/night yield scope](docs/AW_M01BA_DIRECTIONAL_COOLING_YIELD.md); measure matched area, cycle mass and long-term collected water.
 
 - AW-M02BB IN_PROGRESS: [Bifunctional film chamber moisture inventory comparison](docs/AW_M02BB_FILM_SEALED_CHAMBER.md); measure replenished air and independent mass/collection balance.
+
+- AW-M03BG IN_PROGRESS: [Humidifier-assisted net water and added power boundary](docs/AW_M03BG_HUMIDIFIER_NET_POWER.md); recover paired electrical and net water traces, source/quality closure.

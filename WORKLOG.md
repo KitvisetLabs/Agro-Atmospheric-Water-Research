@@ -779,3 +779,6 @@
 
 ## 2026-12-29 — AW-M02BB Bifunctional film chamber moisture inventory comparison
 - [Bifunctional film chamber moisture inventory comparison](docs/AW_M02BB_FILM_SEALED_CHAMBER.md): source chamber moisture stock and conditional matched comparator mass.
+
+## 2026-12-29 — AW-M03BG Humidifier-assisted net water and added power boundary
+- [Humidifier-assisted net water and added power boundary](docs/AW_M03BG_HUMIDIFIER_NET_POWER.md): source added power and conditional SEC break-even.
