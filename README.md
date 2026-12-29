@@ -199,3 +199,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M03N: Membrane storage long-run projection and cost boundary](docs/AW_M03N_MEMBRANE_PROJECTION_COST_2026-12-29.md) — source field rate versus annual extrapolation and material-only sensitivity.
 
 - [AW-M01P: Fog harp scaling plateau and field comparison scope](docs/AW_M01P_FOG_HARP_SCALE_BOUNDARY_2026-12-29.md) — paired laboratory and two-year field studies identify nonlinear scale and contextual rankings.
+
+- [AW-M01Q: Dew versus rain collection rank reversal](docs/AW_M01Q_DEW_RAIN_SEPARATION_2026-12-29.md) — field measured distinct dew and rain totals and combined-source reversal.

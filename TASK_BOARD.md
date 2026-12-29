@@ -189,3 +189,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M03N IN_PROGRESS: [Membrane storage long-run projection and cost boundary](docs/AW_M03N_MEMBRANE_PROJECTION_COST_2026-12-29.md); source calendar/storage context and toy usable-yield/cost thresholds; actual material life/paid cost null.
 
 - AW-M01P IN_PROGRESS: [Fog harp scaling plateau and field comparison scope](docs/AW_M01P_FOG_HARP_SCALE_BOUNDARY_2026-12-29.md); actual layer plateau/source field ratios and synthetic cost/time sensitivity, actual local quantity and quality null.
+
+- AW-M01Q IN_PROGRESS: [Dew versus rain collection rank reversal](docs/AW_M01Q_DEW_RAIN_SEPARATION_2026-12-29.md); 75-day primary source and independent ratios; pure dew output, source averaging and local usability distinct.

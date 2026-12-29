@@ -184,3 +184,6 @@
 
 ## 2026-12-29 — AW-M01P Fog harp scaling plateau and field comparison scope
 - [Fog harp scaling plateau and field comparison scope](docs/AW_M01P_FOG_HARP_SCALE_BOUNDARY_2026-12-29.md): Regalado et al. 2025 companion studies, source-reported laboratory and field results; original arithmetic.
+
+## 2026-12-29 — AW-M01Q Dew versus rain collection rank reversal
+- [Dew versus rain collection rank reversal](docs/AW_M01Q_DEW_RAIN_SEPARATION_2026-12-29.md): Kord et al. 2024 primary field observations and source-specific collection differences; rain not attributed to AWG.

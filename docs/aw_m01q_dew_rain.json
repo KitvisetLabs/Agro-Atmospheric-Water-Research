@@ -1,0 +1,35 @@
+{
+  "source": {
+    "doi": "10.1016/j.agrformet.2024.110180",
+    "period_days": 75,
+    "dew_events": 43,
+    "standard_dew_mm": 3.4,
+    "rough_dew_mm": 3.4,
+    "wire_dew_mm": 3,
+    "ridge_dew_mm": 2.7,
+    "reported_mean_wire_dew_reduction": 0.16,
+    "reported_mean_ridge_dew_reduction": 0.24,
+    "standard_rain_mm": 52,
+    "wire_rain_mm": 56.3,
+    "gravity_collection": true,
+    "modeled_overestimate_reported": true,
+    "raw_day_series": null
+  },
+  "derived": {
+    "standard_dew_per_elapsed_day": 0.04533333333333333,
+    "standard_dew_per_dew_event": 0.07906976744186046,
+    "wire_total_dew_reduction": 0.11764705882352944,
+    "ridge_total_dew_reduction": 0.2058823529411764,
+    "wire_rain_gain": 0.08269230769230762,
+    "wire_vs_standard_dew_mm": -0.4,
+    "wire_vs_standard_rain_mm": 4.3,
+    "combined_standard_mm": 55.4,
+    "combined_wire_mm": 59.3,
+    "combined_gain_mm": 3.9
+  },
+  "local": {
+    "actual_dry_day": null,
+    "actual_usable_water": null,
+    "LCOW": null
+  }
+}

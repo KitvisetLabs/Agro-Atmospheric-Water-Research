@@ -184,3 +184,6 @@ Do not interpret an empty table as confirmation that the repository contains no 
 ## AW-M01P sources
 - E074 Carlos M. Regalado, Carlos Fariña Carballo, María Teresa Arencibia, [Journal of Water Process Engineering 75,107884 (2025)](https://doi.org/10.1016/j.jwpe.2025.107884), publisher abstract/highlights.
 - E075 Carlos M. Regalado, Carlos Fariña Carballo, Axel Ritter, Saúl Oliva Cabrera, Gilberto M. Martel, Carmelo A. Mena, Gustavo Viera Ruiz, [JWPE 75,107902 (2025)](https://doi.org/10.1016/j.jwpe.2025.107902), abstract, introduction and conclusion snippets. Full papers gated, rights not established, limited factual comparisons and own calculations only, no figures or geometry instructions. Accessed 2026-12-29.
+
+## AW-M01Q sources
+- E076 S.M.Z. Kord, J. Tuure, M. Räsänen, S. Galambosi, L. Alakukku, [Agricultural and Forest Meteorology 356,110180 (2024)](https://doi.org/10.1016/j.agrformet.2024.110180), publisher abstract and [University of Helsinki scholarly record](https://researchportal.helsinki.fi/en/publications/geometry-and-surface-manipulation-impact-on-passive-dew-and-rain-/), data by request not acquired, reuse grant unverified; limited facts and independent calculations. Accessed 2026-12-29.
