@@ -334,3 +334,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-G03N: Thai durian AWG payback: purchased-water savings versus unspecified benefits](docs/AW_G03N_DURIAN_PAYBACK_BOUNDARY_2026-12-29.md) — Thai field prototype material cost and historical truck-water comparator imply much longer water-only payback than source estimate.
 
 - [AW-M03AC: Maejo Thai vapor-compression trial: economic payback upper-bound audit](docs/AW_M03AC_MAEJO_PAYBACK_UPPER_BOUND_2026-12-29.md) — primary Thai prototype and model assumptions conflict with headline payback even under zero operating costs.
+
+- [AW-G03O: Durian trial replication denominator and production scaling shortfall](docs/AW_G03O_DURIAN_REPLICATE_DENOMINATOR_2026-12-29.md) — three units serve five seedlings each; per-plant service depends on unconfirmed reporting denominator and reservoir.

@@ -398,3 +398,6 @@
 
 ## 2026-12-29 — AW-M03AC Maejo Thai vapor-compression trial: economic payback upper-bound audit
 - [Maejo Thai vapor-compression trial: economic payback upper-bound audit](docs/AW_M03AC_MAEJO_PAYBACK_UPPER_BOUND_2026-12-29.md): 100k CAPEX max modeled 9000L * 4 THB = 36k gross; no-cost 2.78y exceeds 2.22y. Min SEC .56×4.2=2.352 THB/L, power and paid labor sensitivity.
+
+## 2026-12-29 — AW-G03O Durian trial replication denominator and production scaling shortfall
+- [Durian trial replication denominator and production scaling shortfall](docs/AW_G03O_DURIAN_REPLICATE_DENOMINATOR_2026-12-29.md): three units/15 seedlings, alternative denominator .38 or .127 L/plant/day, 3.78 modeled <4.2; public repository inaccessible in web and browser 29 Dec.

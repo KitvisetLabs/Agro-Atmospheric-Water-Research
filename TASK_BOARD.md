@@ -321,3 +321,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-G03N IN_PROGRESS: [Thai durian AWG payback: purchased-water savings versus unspecified benefits](docs/AW_G03N_DURIAN_PAYBACK_BOUNDARY_2026-12-29.md); verify matched displaced water, paid labor, losses, lifetime and other benefits separately, not guaranteed payback.
 
 - AW-M03AC IN_PROGRESS: [Maejo Thai vapor-compression trial: economic payback upper-bound audit](docs/AW_M03AC_MAEJO_PAYBACK_UPPER_BOUND_2026-12-29.md); obtain model formula, auxiliary metering and qualified local cost/yield; keep current PEA rates separate.
+
+- AW-G03O IN_PROGRESS: [Durian trial replication denominator and production scaling shortfall](docs/AW_G03O_DURIAN_REPLICATE_DENOMINATOR_2026-12-29.md); recover daily per-unit production, reservoir makeup and per-seedling allocation; public telemetry link returned error.
