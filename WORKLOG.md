@@ -872,3 +872,6 @@
 
 ## 2026-12-29 — AW-M04AU Indoor zeolite water unidentified organic carbon scope
 - [Indoor zeolite water unidentified organic carbon scope](docs/AW_M04AU_INDOOR_DOC_COMPONENT_SCOPE.md): source parallel five-day samples had 43%/60% unidentified organic carbon.
+
+## 2026-12-29 — AW-M01BH Fakfak fog observed days versus excluded rain
+- [Fakfak fog observed days versus excluded rain](docs/AW_M01BH_FAKFAK_RAIN_EXCLUSION.md): visible 36 dated rows,25 nonrain and 11 excluded; printed duration39.

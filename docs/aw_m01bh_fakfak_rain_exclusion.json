@@ -1,0 +1,26 @@
+{
+  "source": "https://doi.org/10.61132/konstruksi.v3i2.959",
+  "visible_dated_rows": 36,
+  "nonrain_rows": 25,
+  "excluded_rain_rows": 11,
+  "reported_duration": 39,
+  "mesh_area_m2": 1.4,
+  "reported_total_ml": [
+    1490,
+    656
+  ],
+  "nonrain_mean_ml": [
+    59.6,
+    26.24
+  ],
+  "visible_calendar_lower_ml_day": [
+    41.388888888888886,
+    18.22222222222222
+  ],
+  "reported_duration_lower_ml_day": [
+    38.205128205128204,
+    16.82051282051282
+  ],
+  "rain_only_fog_yield": null,
+  "accepted_l": null
+}

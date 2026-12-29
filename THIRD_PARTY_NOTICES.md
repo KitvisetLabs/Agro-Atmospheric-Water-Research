@@ -831,3 +831,6 @@ Becerra Regalado, Peña Velasquez & Licapa-Redolfo (2024), [Innovative Use of Fo
 
 ## AW-M04AU sources
 Zeng, Mojiri, Ananpattarachai, Farsad & Westerhoff (2024), [Sorption-based atmospheric water harvesting for continuous water production in the built environment](https://doi.org/10.1016/j.watres.2024.122227), [author manuscript §3.4–3.5](https://pmc.ncbi.nlm.nih.gov/articles/PMC12118538/), access 2026-12-29; exact reuse license not established; numerical facts, original derivation only.
+
+## AW-M01BH sources
+Muhlisah, Jusmawandi & Tarman (2025), [Potensi Pengembangan Teknologi Cloudfisher ... Fakfak](https://doi.org/10.61132/konstruksi.v3i2.959), [PDF Table2 pp187–188](https://journal.aritekin.or.id/index.php/Konstruksi/article/download/959/1182#page=10). License not verified, only derived aggregates and facts. Accessed 2026-12-29.
