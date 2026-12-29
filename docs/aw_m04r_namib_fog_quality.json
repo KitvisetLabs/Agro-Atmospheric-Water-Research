@@ -1,0 +1,34 @@
+{
+  "source": "https://doi.org/10.1016/j.still.2025.106718",
+  "collection_m2": 1,
+  "monthly_mL": {
+    "coast_S": 6747,
+    "coast_W": 4855,
+    "inland_S": 5027,
+    "inland_W": 2843
+  },
+  "max_EC_mS_cm": {
+    "coast": 40.93,
+    "inland": 2.69
+  },
+  "source_referenced_Cr_Cd_Ni_mg_L": [
+    0.29,
+    0.056,
+    1.89
+  ],
+  "source_referenced_benchmark_mg_L": [
+    0.1,
+    0.01,
+    0.2
+  ],
+  "copper_unit_ambiguous": true,
+  "source_still_mL_day": [
+    33,
+    166
+  ],
+  "source_still_EC_less_uS_cm": 750,
+  "discussion_older_projection_8m2_month_gt_L": 700,
+  "actual_still_feed_L": null,
+  "actual_batch_accepted_L": null,
+  "actual_local_quality": null
+}

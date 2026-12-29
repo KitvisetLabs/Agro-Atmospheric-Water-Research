@@ -293,3 +293,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M01AA IN_PROGRESS: [Cold-region frost-dominant passive collector return versus dew transfer](docs/AW_M01AA_FROST_DEW_TRANSFER_2026-12-29.md); collect matched dew-only raw and accepted volumes, full calendar days and material service costs under relevant climates.
 
 - AW-M01AB IN_PROGRESS: [Bioinspired fog versus vapor collection rate and occurrence threshold](docs/AW_M01AB_BIOFABRIC_FOG_VAPOR_2026-12-29.md); measure local fog exposure, liquid water content/flow, matched time, drainage, durability and cost.
+
+- AW-M04R IN_PROGRESS: [Namib fog gross-yield and usable-quality reversal](docs/AW_M04R_NAMIB_FOG_QUALITY_2026-12-29.md); compare treated accepted volumes and waste using matched source-water and energy balances, local agricultural limits.

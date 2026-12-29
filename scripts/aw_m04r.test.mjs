@@ -1,0 +1,5 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+const read=()=>JSON.parse(readFileSync(new URL('../docs/aw_m04r_namib_fog_quality.json',import.meta.url),'utf8'));
+test("direction and coastal quantity do not prove usable yield",()=>{const d=read(),r=d.monthly_mL;assert(Math.abs(r.coast_S/r.coast_W-1.3897013388259527)<1e-9);assert(Math.abs(r.inland_S/r.inland_W-1.768202602884277)<1e-9);assert(Math.abs(r.inland_S/r.coast_S-.7450718838002075)<1e-9);assert(r.coast_S*.7<r.inland_S);assert(Math.abs(d.max_EC_mS_cm.coast/d.max_EC_mS_cm.inland-15.215613382899628)<1e-9);});test("quality and scale boundaries",()=>{const d=read(),c=d.source_referenced_Cr_Cd_Ni_mg_L,b=d.source_referenced_benchmark_mg_L;assert(c.every((x,i)=>x>b[i]));assert(d.copper_unit_ambiguous);assert(d.monthly_mL.coast_S*8/1000===53.976);assert(d.discussion_older_projection_8m2_month_gt_L/(d.monthly_mL.coast_S*8/1000)>12);assert(d.actual_still_feed_L===null&&d.actual_batch_accepted_L===null&&d.actual_local_quality===null);});

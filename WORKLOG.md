@@ -352,3 +352,6 @@
 
 ## 2026-12-29 — AW-M01AB Bioinspired fog versus vapor collection rate and occurrence threshold
 - [Bioinspired fog versus vapor collection rate and occurrence threshold](docs/AW_M01AB_BIOFABRIC_FOG_VAPOR_2026-12-29.md): 2026 primary source unit normalization and hypothetical event-share sensitivity.
+
+## 2026-12-29 — AW-M04R Namib fog gross-yield and usable-quality reversal
+- [Namib fog gross-yield and usable-quality reversal](docs/AW_M04R_NAMIB_FOG_QUALITY_2026-12-29.md): field direction comparisons, source EC units and historical projection discrepancy; original conditional recovery threshold.

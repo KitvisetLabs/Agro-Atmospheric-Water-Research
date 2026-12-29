@@ -342,3 +342,6 @@ Forouzandeh, Ghaneian, Abouee Mehrizi, Fallahzadeh & Ebrahimi, Cold Regions Scie
 
 ## AW-M01AB sources
 Han, Zhang, Cheng, Tuo, Wang & Ma, Colloids and Surfaces A (2026), https://doi.org/10.1016/j.colsurfa.2026.140866, indexed publisher abstracts and highlights, rights unverified; factual values only, no fabrication instructions.
+
+## AW-M04R sources
+Mupambwa, Handura, Howoses, Haulofu, Abaye, Miller, Kasarda, Maggs-Kölling, Marais, Gawanab & Mafwila, Soil & Tillage Research 254:106718 (Dec 2025), https://doi.org/10.1016/j.still.2025.106718, publisher indexed abstract/intro, rights unverified; factual values only.

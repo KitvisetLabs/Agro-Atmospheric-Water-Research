@@ -1,0 +1,9 @@
+# AW-M04R — Namib fog gross-yield and usable-quality reversal
+
+Mupambwa et al., [Soil & Tillage Research 254:106718](https://doi.org/10.1016/j.still.2025.106718), Dec 2025. Indexed publisher abstract, introduction and section snippets only; no methods copied; rights unverified. Actual 1 m² net field comparison: coastal Henties Bay south/west 6747/4855 mL per month, inland Gobabeb 5027/2843. Direction ratio 1.39 coastal, 1.77 inland; coastal south raw yield larger. Coast/inland maximum EC 40.93/2.69 mS/cm (~15.22×) and coastal >4000 µS/cm. Source coastal highest Cr/Cd/Ni 0.29/0.056/1.89 mg/L vs study-cited 0.1/0.01/0.2 benchmarks, not interpreted as current Thai limits. Abstract Cu unit displayed malformed; do not normalize it. Salinity alone does not verify metal or organic/microbial acceptance.
+
+Coastal south would lose usable-water ranking relative to inland south if its relative acceptance falls below 5027/6747≈0.745, e.g. hypothetical 70% against 100%. No actual acceptance ratio. Separate solar-still result 33–166 mL/day and EC <750 µS/cm: unknown matched feed, energy/area, contaminant removal and waste; cannot calculate recovery from unlike per-month net vs per-day still. Lower EC not universal release.
+
+Introduction's older-study extrapolation >700 L/month per 8 m² differs from simply scaling current one-net monthly average (6.747×8=53.976 L/month, >12.9× gap); not same field data or guaranteed homogeneous scale. Compare actual water available across matching periods, treatment and paid costs, not the more attractive extrapolation. No actual site or construction recommendation. Abhidhamma conditional analysis keeps inverse quality/yield evidence and distinguishes collected from usable water, actual vs projected and method-specific. No doctrine as scientific evidence.
+
+[Data](aw_m04r_namib_fog_quality.json); `node --test scripts/aw_m04r.test.mjs`.
