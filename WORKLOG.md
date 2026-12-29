@@ -121,3 +121,6 @@
 
 ## 2026-12-29 — AW-M04F source microbial quality evidence
 - [EPA 2018 report](https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=P1012VQG.txt), [audit and guard](docs/AW_M04F_MICROBIAL_CENSORING_SOURCE_2026-12-29.md): actual 4/10 treated inhibited, comparator only; 14 checks. No local result.
+
+## 2026-12-29 — AW-M02I solar-wind conditional area/energy
+- [Yang et al. source and correction](docs/AW_M02I_SOLAR_WIND_AREA_ENERGY_2026-12-29.md) (https://doi.org/10.1038/s41467-024-52137-4; https://doi.org/10.1038/s41467-024-52879-1): fan denominator and receiver versus aperture, 9 checks.

@@ -114,3 +114,6 @@ Do not interpret an empty table as confirmation that the repository contains no 
 
 ## AW-M04F source
 - E048 Michael Jahne, Stacy Pfaller, Dawn King, Jay Garland, Chris Impellitteri, [US EPA/600/R-18/379 (2018)](https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=P1012VQG.txt) and [EPA technical brief (2019)](https://www.epa.gov/sites/default/files/2019-11/documents/awg_technical_brief_final_05nov19.pdf); official source limited facts/independent calculations, cooperative research disclosure, no endorsement. Accessed 2026-12-29.
+
+## AW-M02I source
+- E049 Xinge Yang, Zhihui Chen, Chengjie Xiang, He Shan, Ruzhu Wang, [Nature Communications 15,7678 (2024)](https://doi.org/10.1038/s41467-024-52137-4) and [author correction](https://doi.org/10.1038/s41467-024-52879-1), CC BY-NC-ND 4.0; limited facts and independent arithmetic only. Accessed 2026-12-29.

@@ -149,3 +149,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M03G IN_PROGRESS: [Sharjah annual source cost audit](docs/AW_M03G_ANNUAL_ELECTRICITY_COST_2026-12-29.md); 16 tests, historical electricity-only cost, actual annual paired totals and local LCOW null.
 
 - AW-M04F IN_PROGRESS: [EPA microbial evidence scope](docs/AW_M04F_MICROBIAL_CENSORING_SOURCE_2026-12-29.md); 14 assertions, source specific adverse finding and qualified local quality/cost null.
+
+- AW-M02I IN_PROGRESS: [solar-wind primary source audit](docs/AW_M02I_SOLAR_WIND_AREA_ENERGY_2026-12-29.md), 9 checks; actual all-energy/area/local LCOW unknown.

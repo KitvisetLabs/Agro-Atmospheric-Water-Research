@@ -159,3 +159,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M03G: source annual electricity-only cost and zero-output intervals](docs/AW_M03G_ANNUAL_ELECTRICITY_COST_2026-12-29.md) — observed year variation and synthetic ratio-of-totals gate; actual Thai LCOW unknown.
 
 - [AW-M04F: microbial censoring/source quality scope audit](docs/AW_M04F_MICROBIAL_CENSORING_SOURCE_2026-12-29.md) — actual inhibited assays and below-quantification results differ; no local release.
+
+- [AW-M02I: continuous solar-wind receiver/energy boundaries](docs/AW_M02I_SOLAR_WIND_AREA_ENERGY_2026-12-29.md) — source motor and auxiliary distinction, hypothetical optical normalization.

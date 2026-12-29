@@ -1,0 +1,56 @@
+{
+  "task_id": "AW-M02I",
+  "input_main": "1b84eda5cd66c1bc7584e80166a14222964d2725",
+  "source": {
+    "id": "E049",
+    "authors": "Xinge Yang, Zhihui Chen, Chengjie Xiang, He Shan, Ruzhu Wang",
+    "doi": "https://doi.org/10.1038/s41467-024-52137-4",
+    "correction": "https://doi.org/10.1038/s41467-024-52879-1",
+    "source_pdf": "https://www.nature.com/articles/s41467-024-52137-4.pdf",
+    "version": "Nature Communications 15,7678 (3 Sep 2024), correction 30 Sep 2024 (grant attribution), Results Fig.4/5 and Methods",
+    "rights": "CC BY-NC-ND 4.0 publisher; limited numeric facts and original arithmetic only",
+    "accessed": "2026-12-29"
+  },
+  "reported": {
+    "lab_four_sun_L_m2_h": 1.86,
+    "lab_four_sun_g_8h": 60.8,
+    "lab_duration_h": 8,
+    "lab_four_sun_eff_fan_inclusive": 0.257,
+    "lab_four_sun_eff_fan_excluded": 0.317,
+    "lab_one_sun_rate_L_m2_h": 0.264,
+    "lab_one_sun_eff_fan_inclusive": 0.121,
+    "lab_one_sun_eff_fan_excluded": 0.18,
+    "lab_motor_for_belt": true,
+    "lab_HVAC_ambient_control": true,
+    "outdoor_three_h_L_m2_h": 1.2,
+    "outdoor_received_suns_range": [
+      3.5,
+      4
+    ],
+    "outdoor_wind_mechanical": true,
+    "outdoor_15day_yields_L_m2_day": [
+      3.5,
+      8.9
+    ],
+    "outdoor_operating_h_range": [
+      5.5,
+      7.5
+    ],
+    "outdoor_wind_continuity_threshold_m_s_reported": 1
+  },
+  "derived": {
+    "lab_implied_desorp_area_m2": 0.004086021505376344,
+    "four_sun_nominal_one_sun_equivalent_L_m2_h": 0.465,
+    "outdoor_nominal_one_sun_equivalent_L_m2_h": [
+      0.3,
+      0.34285714285714286
+    ],
+    "conditional_fan_denominator_fraction_four_sun": 0.18927444794952686,
+    "conditional_fan_denominator_fraction_one_sun": 0.3277777777777777,
+    "raw_lab_rate_ratio": 7.045454545454546
+  },
+  "actual_full_aperture_area": null,
+  "actual_full_energy_boundary": null,
+  "actual_local_usable_water": null,
+  "actual_local_LCOW": null
+}
