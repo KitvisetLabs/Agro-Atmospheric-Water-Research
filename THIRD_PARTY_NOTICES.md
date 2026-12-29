@@ -137,3 +137,6 @@ Do not interpret an empty table as confirmation that the repository contains no 
 
 ## AW-M04H sources
 - E057 Ritwick Ghosh, Adrien Baut, Giorgio Belleri, Michael Kappl, Hans-Jürgen Butt, Thomas M. Schutzius, [Nature Sustainability 6,1663–1672 (2023)](https://doi.org/10.1038/s41893-023-01159-9), [institutional PDF](https://escholarship.org/content/qt8qc0842p/qt8qc0842p_noSplash_cf574800b483960ab7b78c8af2aec21a.pdf), selected facts and independent arithmetic only, precise reuse grant not checked; no recipe, source graphics or supplementary data copied. Accessed 2026-12-29.
+
+## AW-M03J sources
+- E058 D. Carvajal, M. Mora-Carreño, C. Sandoval, S. Espinoza, [Journal of Arid Environments 198,104679 (2022), publisher abstract](https://doi.org/10.1016/j.jaridenv.2021.104679); [FAO AGRIS bibliographic record](https://agris.fao.org/search/en/providers/122535/records/65dff31a0f3e94b9e5ddf1db). Limited facts and independent calculations, full data unavailable, reuse not established. Accessed 2026-12-29.

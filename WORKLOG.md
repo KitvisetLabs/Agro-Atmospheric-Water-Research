@@ -142,3 +142,6 @@
 
 ## 2026-12-29 — AW-M04H Simultaneous fog treatment concentration boundary
 - [Simultaneous fog treatment concentration boundary](docs/AW_M04H_FOG_TREATMENT_CONCENTRATION_2026-12-29.md): Ghosh et al. 2023 pp. 1667–1669, original arithmetic and adverse tests.
+
+## 2026-12-29 — AW-M03J Concentrated field output and reliability nonidentifiability
+- [Concentrated field output and reliability nonidentifiability](docs/AW_M03J_FOG_EVENT_CONCENTRATION_2026-12-29.md): Carvajal et al. 2022 abstract field observations, mathematically conservative concentration and original timing checks.

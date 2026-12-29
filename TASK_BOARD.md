@@ -163,3 +163,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M01M IN_PROGRESS: [Fog brush field and laboratory boundary](docs/AW_M01M_FOG_BRUSH_FIELD_BOUNDARY_2026-12-29.md); matched field totals, source contradictions and economic threshold; actual local quality, maintenance and LCOW null.
 
 - AW-M04H IN_PROGRESS: [Simultaneous fog treatment concentration boundary](docs/AW_M04H_FOG_TREATMENT_CONCENTRATION_2026-12-29.md); three source reduction measurements plus remaining concentration checks; local criteria, electricity and LCOW null.
+
+- AW-M03J IN_PROGRESS: [Concentrated field output and reliability nonidentifiability](docs/AW_M03J_FOG_EVENT_CONCENTRATION_2026-12-29.md); four-collector Chile source and two equal-total synthetic permutations with distinct delivery; actual local reserve and quality null.
