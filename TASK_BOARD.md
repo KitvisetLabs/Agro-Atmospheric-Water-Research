@@ -455,3 +455,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M03AU IN_PROGRESS: [PCM collector cost and multi-metric confounding](docs/AW-M03AU-PCM-COLLECTOR-COST-2026-12-29.md); get same-sorbent PCM on/off full cost and night collection series.
 
 - AW-M03AV IN_PROGRESS: [Solar AWG and direct-air-carbon co-product boundary](docs/AW-M03AV-DAC-WATER-CO-PRODUCT-2026-12-29.md); verify capture-to-storage, separate cost, accepted water and matched joint performance.
+
+- AW-M02AR IN_PROGRESS: [CAU-10 mixed-linker humidity tradeoff and membrane scope](docs/AW-M02AR-CAU10-MEMBRANE-SCOPE-2026-12-29.md); obtain isotherm raw data, cyclic working capacity and direct liquid collection.

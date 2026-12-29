@@ -1,0 +1,30 @@
+{
+  "status": "SOURCE_MATERIAL_SCOPE_CONFLICT",
+  "source": {
+    "authors": "Alabbad et al.",
+    "doi": "https://doi.org/10.1002/asia.70881",
+    "accessed": "2026-12-29",
+    "scope": "Table 1 powder and Figure 11 prose"
+  },
+  "derived": {
+    "low_pressure_full_amine_vs_pristine": 1.9714285714285715,
+    "pristine_equilibrium_span": 417,
+    "half_equilibrium_span": 326,
+    "full_equilibrium_span": 234,
+    "membrane_body_vs_abstract": 1.0957446808510638,
+    "body_minus_abstract_high_pressure_cm3_g": 36
+  },
+  "pressure_range": [
+    0.1,
+    0.8
+  ],
+  "temperature_C": 25,
+  "unknown": [
+    "gas-volume reference convention",
+    "true cyclic working capacity at paired regeneration",
+    "raw membrane low-pressure endpoint",
+    "whole collected liquid and energy",
+    "durability and leachate"
+  ],
+  "actual_lcow": null
+}

@@ -591,3 +591,6 @@ Original source navigation tool; uses only existing indexed records and owner co
 
 ## AW-M03AV sources
 - Hyungseop Ahn, Seonggon Kim, Ronghuan Xu, Minjae Kim, Yong Tae Kang (2026), Solar-driven integrated device for simultaneous direct air capture and atmospheric water harvesting, https://doi.org/10.1016/j.cej.2026.174348 (publisher abstract and section snippets accessed 2026-12-29; rights not established, reference only).
+
+## AW-M02AR sources
+- Sarah A. Alabbad, Mohamed Essalhi, Rawan A. Bashanaini, Nadeem Baig, Mahmoud M. Abdelnaby (2026), Amine-Functionalized CAU-10–Based Electrospun Hygroscopic Membrane for Atmospheric Water Harvesting, https://doi.org/10.1002/asia.70881, https://pmc.ncbi.nlm.nih.gov/articles/PMC13378632/ (Table 1, Figure 11 prose and conclusion, accessed 2026-12-29; Wiley copyright, no verified redistribution licence, reference and original derived arithmetic only).

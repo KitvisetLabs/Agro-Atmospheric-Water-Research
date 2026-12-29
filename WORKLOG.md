@@ -626,3 +626,6 @@
 
 ## 2026-12-29 — AW-M03AV Solar AWG and direct-air-carbon co-product boundary
 - [Solar AWG and direct-air-carbon co-product boundary](docs/AW-M03AV-DAC-WATER-CO-PRODUCT-2026-12-29.md): 5.77 kWh/L solar input not zero energy; adsorption/release not permanent carbon removal or revenue.
+
+## 2026-12-29 — AW-M02AR CAU-10 mixed-linker humidity tradeoff and membrane scope
+- [CAU-10 mixed-linker humidity tradeoff and membrane scope](docs/AW-M02AR-CAU10-MEMBRANE-SCOPE-2026-12-29.md): higher low-pressure uptake coexists with lower illustrative span; abstract and body material scope conflict preserved.
