@@ -161,3 +161,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M04F: microbial censoring/source quality scope audit](docs/AW_M04F_MICROBIAL_CENSORING_SOURCE_2026-12-29.md) — actual inhibited assays and below-quantification results differ; no local release.
 
 - [AW-M02I: continuous solar-wind receiver/energy boundaries](docs/AW_M02I_SOLAR_WIND_AREA_ENERGY_2026-12-29.md) — source motor and auxiliary distinction, hypothetical optical normalization.
+
+- [AW-M01L: recent MOF extreme desert field evidence](docs/AW_M01L_MOF_EXTREME_DESERT_COMPARISON_2026-12-29.md) — lab/field denominator and use conditions, actual local cost unknown.

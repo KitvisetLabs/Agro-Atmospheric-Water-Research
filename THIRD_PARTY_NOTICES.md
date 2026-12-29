@@ -117,3 +117,7 @@ Do not interpret an empty table as confirmation that the repository contains no 
 
 ## AW-M02I source
 - E049 Xinge Yang, Zhihui Chen, Chengjie Xiang, He Shan, Ruzhu Wang, [Nature Communications 15,7678 (2024)](https://doi.org/10.1038/s41467-024-52137-4) and [author correction](https://doi.org/10.1038/s41467-024-52879-1), CC BY-NC-ND 4.0; limited facts and independent arithmetic only. Accessed 2026-12-29.
+
+## AW-M01L sources
+- E050 Ali H. Alawadhi, Nakul Rampal, Daniel Ahn, Omar M. Yaghi, [JACS 148(47),51464–51471 (2026)](https://doi.org/10.1021/jacs.6c14381); ACS copyright, reuse grant not established; limited facts and own calculations; relevant commercialization disclosure. Accessed 2026-12-29.
+- E051 Woochul Song, Zhiling Zheng, Ali H. Alawadhi, Omar M. Yaghi, [Nature Water 1,626–634 (2023)](https://doi.org/10.1038/s44221-023-00103-7), [author PDF](https://yaghi.berkeley.edu/pdfPublications/23MOFwaterdevice.pdf), reuse grant unverified, limited facts/own calculation. Accessed 2026-12-29.

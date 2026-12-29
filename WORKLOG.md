@@ -124,3 +124,6 @@
 
 ## 2026-12-29 — AW-M02I solar-wind conditional area/energy
 - [Yang et al. source and correction](docs/AW_M02I_SOLAR_WIND_AREA_ENERGY_2026-12-29.md) (https://doi.org/10.1038/s41467-024-52137-4; https://doi.org/10.1038/s41467-024-52879-1): fan denominator and receiver versus aperture, 9 checks.
+
+## 2026-12-29 — AW-M01L low-RH field source contrast
+- [Alawadhi et al. 2026 and Song et al. 2023 audit](docs/AW_M01L_MOF_EXTREME_DESERT_COMPARISON_2026-12-29.md) (https://doi.org/10.1021/jacs.6c14381; https://doi.org/10.1038/s44221-023-00103-7), report scope vs prior desert results, 11 checks.

@@ -151,3 +151,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M04F IN_PROGRESS: [EPA microbial evidence scope](docs/AW_M04F_MICROBIAL_CENSORING_SOURCE_2026-12-29.md); 14 assertions, source specific adverse finding and qualified local quality/cost null.
 
 - AW-M02I IN_PROGRESS: [solar-wind primary source audit](docs/AW_M02I_SOLAR_WIND_AREA_ENERGY_2026-12-29.md), 9 checks; actual all-energy/area/local LCOW unknown.
+
+- AW-M01L IN_PROGRESS: [two desert MOF original-source comparisons](docs/AW_M01L_MOF_EXTREME_DESERT_COMPARISON_2026-12-29.md), 11 checks; actual local machine/energy/quality/LCOW unknown.

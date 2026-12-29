@@ -1,0 +1,67 @@
+{
+  "task_id": "AW-M01L",
+  "input_main": "fd7f0701bafafc784f9a302c869797a8e012c076",
+  "sources": [
+    {
+      "id": "E050",
+      "authors": "Ali H. Alawadhi, Nakul Rampal, Daniel Ahn, Omar M. Yaghi",
+      "doi": "https://doi.org/10.1021/jacs.6c14381",
+      "version": "JACS 148(47),51464–51471 (Dec 2 2026), publisher abstract and conflict disclosure",
+      "rights": "ACS copyright, exact reuse not granted, limited facts/own calculation only",
+      "disclosure": "Omar M. Yaghi co-founded ATOCO Inc. relevant commercialization",
+      "accessed": "2026-12-29"
+    },
+    {
+      "id": "E051",
+      "authors": "Woochul Song, Zhiling Zheng, Ali H. Alawadhi, Omar M. Yaghi",
+      "doi": "https://doi.org/10.1038/s44221-023-00103-7",
+      "pdf": "https://yaghi.berkeley.edu/pdfPublications/23MOFwaterdevice.pdf",
+      "version": "Nature Water 1,626–634 (2023), author-hosted article, Fig.4–5, Discussion/Table1",
+      "rights": "reuse grant unverified, facts/citation only",
+      "accessed": "2026-12-29"
+    }
+  ],
+  "e050": {
+    "lab_normalized_mL_kg_day": 660,
+    "lab_total_mL": 175,
+    "lab_simulated_h": 11.5,
+    "lab_cycles": 2,
+    "field_total_mL_day": 46.7,
+    "field_plusminus_mL_day": 1.5,
+    "field_normalized_mL_kg_day": 185,
+    "field_RH_avg_pct": 12.4,
+    "field_T_avg_C": 20.5,
+    "field_irradiance_avg_W_m2": 496
+  },
+  "e051": {
+    "death_valley_g_kg_day_range": [
+      114,
+      210
+    ],
+    "berkeley_g_kg_day_pair": [
+      285,
+      210
+    ],
+    "death_valley_hottest_ambient_C": 60.7,
+    "furnace_creek_night_RH_avg_pct": 14,
+    "field_efficiency_reference_range": [
+      0.419,
+      0.664
+    ],
+    "source_area_yield_g_m2_day": 200,
+    "previous_device_area_yield_g_m2_day": 65
+  },
+  "derived": {
+    "field_to_lab_normalized_ratio": 0.2803030303030303,
+    "field_to_lab_reported_absolute_ratio": 0.26685714285714285,
+    "lab_implied_active_mass_kg": 0.26515151515151514,
+    "field_implied_active_mass_kg": 0.25243243243243246,
+    "field_absolute_plusminus_fraction": 0.032119914346895075,
+    "previous_area_relative_ratio": 3.076923076923077
+  },
+  "actual_matched_site_comparison": null,
+  "actual_full_energy_boundary": null,
+  "actual_material_cost": null,
+  "actual_local_quality": null,
+  "actual_LCOW": null
+}
