@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "5c17862db04428d1c3493fff8cb42ec2c9b4ac72",
-  "coverage": "299 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "df927ee6aad239bdab84e7a85258e70e8f297888",
+  "coverage": "304 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -3602,6 +3602,66 @@
       ],
       "scripts": [
         "scripts/aw_g03aq_zhu_material_lifetime_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01BO",
+      "document": "docs/AW_M01BO_DALMATIA_SCRAPING_SCOPE.md",
+      "program": "AW-M01",
+      "records": [
+        "docs/aw_m01bo_dalmatia_scraping_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01bo_dalmatia_scraping_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02BP",
+      "document": "docs/AW_M02BP_SAHU_OPERATING_TIME_SCOPE.md",
+      "program": "AW-M02",
+      "records": [
+        "docs/aw_m02bp_sahu_operating_time_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02bp_sahu_operating_time_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03BU",
+      "document": "docs/AW_M03BU_ALGINATE_UPTAKE_FIELD_SCOPE.md",
+      "program": "AW-M03",
+      "records": [
+        "docs/aw_m03bu_alginate_uptake_field_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03bu_alginate_uptake_field_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04BB",
+      "document": "docs/AW_M04BB_JEDDAH_ABSTRACT_RESULTS_QUALITY.md",
+      "program": "AW-M04",
+      "records": [
+        "docs/aw_m04bb_jeddah_abstract_results_quality.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04bb_jeddah_abstract_results_quality.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03AR",
+      "document": "docs/AW_G03AR_MEMBRANE_MODEL_COST_DUTY.md",
+      "program": "AW-G03",
+      "records": [
+        "docs/aw_g03ar_membrane_model_cost_duty.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03ar_membrane_model_cost_duty.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -8547,6 +8607,79 @@
         "actual_accepted"
       ],
       "declared_status": "in_progress_source_scope"
+    },
+    {
+      "path": "docs/aw_m01bo_dalmatia_scraping_scope.json",
+      "blob": "b2f75aec207ba99cf8b6bd2447129518000036bc",
+      "top_level_fields": [
+        "id",
+        "status",
+        "source",
+        "reported",
+        "toy",
+        "actual_same_year_drain",
+        "actual_impluvium_l"
+      ],
+      "declared_status": "in_progress_source_scope"
+    },
+    {
+      "path": "docs/aw_m02bp_sahu_operating_time_scope.json",
+      "blob": "b94144e96fe53d7e93e56273b9f1c5d18dd609a1",
+      "top_level_fields": [
+        "id",
+        "status",
+        "source",
+        "reported",
+        "derived",
+        "actual_monthly_delivery",
+        "actual_power"
+      ],
+      "declared_status": "in_progress_source_scope"
+    },
+    {
+      "path": "docs/aw_m03bu_alginate_uptake_field_scope.json",
+      "blob": "dbf2454871b7274d279f437ce4465f98d0177697",
+      "top_level_fields": [
+        "id",
+        "status",
+        "source",
+        "reported",
+        "derived",
+        "actual_paired_capture",
+        "actual_collection_efficiency",
+        "actual_accepted"
+      ],
+      "declared_status": "in_progress_source_scope"
+    },
+    {
+      "path": "docs/aw_m04bb_jeddah_abstract_results_quality.json",
+      "blob": "93a9271b889a2b33e9dae0154a04d67b60394445",
+      "top_level_fields": [
+        "id",
+        "status",
+        "source",
+        "reported",
+        "derived",
+        "actual_full_day_measurement",
+        "actual_accepted"
+      ],
+      "declared_status": "in_progress_source_scope"
+    },
+    {
+      "path": "docs/aw_g03ar_membrane_model_cost_duty.json",
+      "blob": "ddbace03a987d3147ab81d25f5e37de8666bd700",
+      "top_level_fields": [
+        "id",
+        "status",
+        "source",
+        "reported",
+        "derived",
+        "toy",
+        "actual_annual_output",
+        "actual_total_cost",
+        "actual_accepted"
+      ],
+      "declared_status": "in_progress_source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -9455,6 +9588,21 @@
     "scripts/aw_m04ba_nanjing_ph_ion_scope.test.mjs": "ef6d1a1a4ac1b6debed074844b63ae9cb735a635",
     "docs/AW_G03AQ_ZHU_MATERIAL_LIFETIME_SCOPE.md": "3d13fc27a33a397972875ecf330a1616f9d2cd05",
     "docs/aw_g03aq_zhu_material_lifetime_scope.json": "b5f40536e7f8bb60532d3b660ddb7a8e9f196ed0",
-    "scripts/aw_g03aq_zhu_material_lifetime_scope.test.mjs": "3b75366e4f6d28fef50e5fa18783a36b1b0c708b"
+    "scripts/aw_g03aq_zhu_material_lifetime_scope.test.mjs": "3b75366e4f6d28fef50e5fa18783a36b1b0c708b",
+    "docs/AW_M01BO_DALMATIA_SCRAPING_SCOPE.md": "ccf630c3bbe20344c8a2b2c3fd5b7532907294cc",
+    "docs/aw_m01bo_dalmatia_scraping_scope.json": "b2f75aec207ba99cf8b6bd2447129518000036bc",
+    "scripts/aw_m01bo_dalmatia_scraping_scope.test.mjs": "c31f921a7faa9d8be2798557579863c764298b0b",
+    "docs/AW_M02BP_SAHU_OPERATING_TIME_SCOPE.md": "de7dd933dcaca8917c48cf6017263a71bad37383",
+    "docs/aw_m02bp_sahu_operating_time_scope.json": "b94144e96fe53d7e93e56273b9f1c5d18dd609a1",
+    "scripts/aw_m02bp_sahu_operating_time_scope.test.mjs": "1c068896d33d0aea490dc5ef6b8a8f9be49594bd",
+    "docs/AW_M03BU_ALGINATE_UPTAKE_FIELD_SCOPE.md": "291aeede1169e02f4024ac38a911cdbf56a17fec",
+    "docs/aw_m03bu_alginate_uptake_field_scope.json": "dbf2454871b7274d279f437ce4465f98d0177697",
+    "scripts/aw_m03bu_alginate_uptake_field_scope.test.mjs": "e00f3a172db9e98478758215a0cd0322a16d9618",
+    "docs/AW_M04BB_JEDDAH_ABSTRACT_RESULTS_QUALITY.md": "4b342af04bb534696eeb2fb4fb3aa1becc269a82",
+    "docs/aw_m04bb_jeddah_abstract_results_quality.json": "93a9271b889a2b33e9dae0154a04d67b60394445",
+    "scripts/aw_m04bb_jeddah_abstract_results_quality.test.mjs": "eb1829fad764abc89747307f9063fcc803b1762a",
+    "docs/AW_G03AR_MEMBRANE_MODEL_COST_DUTY.md": "a0450037a650782d6bf35006191029786d2ba02c",
+    "docs/aw_g03ar_membrane_model_cost_duty.json": "ddbace03a987d3147ab81d25f5e37de8666bd700",
+    "scripts/aw_g03ar_membrane_model_cost_duty.test.mjs": "8bad828b832e3e52661c02d9f7def5b08b61c8eb"
   }
 }
