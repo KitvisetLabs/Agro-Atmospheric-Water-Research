@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "68064c0864b96eb3b727dbb2607ea212262ac30a",
-  "coverage": "232 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "576d417cffb7c0665698145904ac33275259d9b4",
+  "coverage": "236 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -2798,6 +2798,54 @@
       ],
       "scripts": [
         "scripts/aw_g03ae_farm_source_acceptance.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01BA",
+      "document": "docs/AW_M01BA_DIRECTIONAL_COOLING_YIELD.md",
+      "program": "AW-M01",
+      "records": [
+        "docs/aw_m01ba_directional_cooling_yield.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01ba_directional_cooling_yield.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02BB",
+      "document": "docs/AW_M02BB_FILM_SEALED_CHAMBER.md",
+      "program": "AW-M02",
+      "records": [
+        "docs/aw_m02bb_film_sealed_chamber.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02bb_film_sealed_chamber.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03BG",
+      "document": "docs/AW_M03BG_HUMIDIFIER_NET_POWER.md",
+      "program": "AW-M03",
+      "records": [
+        "docs/aw_m03bg_humidifier_net_power.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03bg_humidifier_net_power.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04AO",
+      "document": "docs/AW_M04AO_FILM_PLANT_ENDPOINTS.md",
+      "program": "AW-M04",
+      "records": [
+        "docs/aw_m04ao_film_plant_endpoints.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04ao_film_plant_endpoints.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -6668,6 +6716,72 @@
         "relativeCostBound"
       ],
       "declared_status": "synthetic"
+    },
+    {
+      "path": "docs/aw_m01ba_directional_cooling_yield.json",
+      "blob": "f5680dc850ada963874f0c6571f986d17921fc91",
+      "top_level_fields": [
+        "doi",
+        "outdoorDailyKgM2",
+        "averageDailyKgM2",
+        "materialUptakeKgM2",
+        "materialHours",
+        "areaBasisMatched",
+        "quality",
+        "lifetime"
+      ],
+      "declared_status": null
+    },
+    {
+      "path": "docs/aw_m02bb_film_sealed_chamber.json",
+      "blob": "9880134fcf531a8427a732a4c364a7f658d8d495",
+      "top_level_fields": [
+        "doi",
+        "volumeM3",
+        "temperatureC",
+        "initialRH",
+        "filmRH",
+        "molecularSieveRH",
+        "silicaRH",
+        "initialAirG",
+        "filmFinalAirG",
+        "nominalFilmG",
+        "collectedLiquid",
+        "actualOutdoorRate"
+      ],
+      "declared_status": null
+    },
+    {
+      "path": "docs/aw_m03bg_humidifier_net_power.json",
+      "blob": "c4b7020e377196a7671b5cb313acdb68094826ce",
+      "top_level_fields": [
+        "doi",
+        "humidifierKW",
+        "startupL",
+        "arid",
+        "warmDry",
+        "actualBaselineKW",
+        "actualNetSeries",
+        "quality"
+      ],
+      "declared_status": null
+    },
+    {
+      "path": "docs/aw_m04ao_film_plant_endpoints.json",
+      "blob": "18aa828b8c53019f2fce788a1ad687a36f67d69d",
+      "top_level_fields": [
+        "doi",
+        "rootMM",
+        "sproutMM",
+        "controlRootMM",
+        "controlSproutMM",
+        "actualVariance",
+        "plantCO2ppm",
+        "controlCO2ppm",
+        "fullQuality",
+        "syntheticControlRoots"
+      ],
+      "declared_status": null
     }
   ],
   "snapshot_blob_index": {
@@ -7375,6 +7489,18 @@
     "scripts/aw_m04an_morocco_first_flush.test.mjs": "e2283f97757be9dfab922e7ab14f8dcea2315956",
     "docs/AW_G03AE_FARM_SOURCE_ACCEPTANCE.md": "05fe23e2c2b793f094cffd2574e0038cc906ac81",
     "docs/aw_g03ae_farm_source_acceptance.json": "2607404cafa4981622313c3f7171cb6761c0018b",
-    "scripts/aw_g03ae_farm_source_acceptance.test.mjs": "eade33119620e932a81a1cad9b7f10e03ecd3e60"
+    "scripts/aw_g03ae_farm_source_acceptance.test.mjs": "eade33119620e932a81a1cad9b7f10e03ecd3e60",
+    "docs/AW_M01BA_DIRECTIONAL_COOLING_YIELD.md": "28e856128b4133c8fa7f30ce4998dbd79892cd3d",
+    "docs/aw_m01ba_directional_cooling_yield.json": "f5680dc850ada963874f0c6571f986d17921fc91",
+    "scripts/aw_m01ba_directional_cooling_yield.test.mjs": "ebad235a91391be9089e1e578b4bcee31d103435",
+    "docs/AW_M02BB_FILM_SEALED_CHAMBER.md": "481ed42d7a6126663ad83eec80333321b29a09fa",
+    "docs/aw_m02bb_film_sealed_chamber.json": "9880134fcf531a8427a732a4c364a7f658d8d495",
+    "scripts/aw_m02bb_film_sealed_chamber.test.mjs": "78ad62a7b8eb3c301d6de6b0680987b15df571d5",
+    "docs/AW_M03BG_HUMIDIFIER_NET_POWER.md": "3d9ab564bb293cc4665ec2598716a38240090045",
+    "docs/aw_m03bg_humidifier_net_power.json": "c4b7020e377196a7671b5cb313acdb68094826ce",
+    "scripts/aw_m03bg_humidifier_net_power.test.mjs": "c93188b2ef9aa1d59aa18e8f341c9d41834a74e9",
+    "docs/AW_M04AO_FILM_PLANT_ENDPOINTS.md": "eda1adc3a1505e67b4fb8fb25b97336ab7d464a8",
+    "docs/aw_m04ao_film_plant_endpoints.json": "18aa828b8c53019f2fce788a1ad687a36f67d69d",
+    "scripts/aw_m04ao_film_plant_endpoints.test.mjs": "faaa884aa73896fc2c54abe85b149e9e60e40dbd"
   }
 }
