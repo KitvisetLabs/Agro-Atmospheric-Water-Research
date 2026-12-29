@@ -1068,3 +1068,6 @@
 
 ## 2026-12-30 — AW-G03AW Eritrea whole-program budget versus usable seasonal output
 - [Eritrea whole-program budget versus usable seasonal output](docs/AW_G03AW_ERITREA_PROGRAM_BUDGET_SCOPE.md): Reported total program budget EUR77,000, January2005–December2008; reported 800,000L across eight-month rain/fog season. Quotient .09625 EUR/reported raw L is not capital.
+
+## 2026-12-30 — AW-M01BU Bolivia flow-meter month versus daily denominator
+- [Bolivia flow-meter month versus daily denominator](docs/AW_M01BU_BOLIVIA_FLOWMETER_CALENDAR_SCOPE.md): Veladero School flowmeter 35704L October2022 over102.6m² and128 users; report1190L/day corresponds 30 days, whereas calendar October31 gives1151.742 L/day, 11.2255L/m²/da.

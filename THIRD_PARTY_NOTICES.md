@@ -1023,3 +1023,6 @@ Hosseinkhani & Kargari (2022), [primary publisher abstract and highlights](https
 
 ## AW-G03AW sources
 Wasserstiftung [project record](https://www.wasserstiftung.de/en/projects/eritrea-nefasit-und-arborobue/); exact [M01BT](https://github.com/KitvisetLabs/Agro-Atmospheric-Water-Research/blob/e9cbeaedaafe57121f1455327ff445c2dc6eedda/docs/AW_M01BT_ERITREA_OPERATOR_DENOMINATOR.md). Original calculation, no observed full cost.
+
+## AW-M01BU sources
+Zabalketa, ICO, Wasserstiftung & Munich Re Foundation (2024), [primary project report](https://www.munichre-foundation.org/content/dam/munichre/foundation/publications/fog-nets/FOG-WATER-BOLIVIA_eng.pdf/_jcr_content/renditions/original./FOG-WATER-BOLIVIA_eng.pdf#page=48), printed pp46–49 Table5 and flowmeter result; [project page](https://www.munichre-foundation.org/en/climate-adaptation/archive/fognets/bolivia-review-2024.html); citation and facts only.

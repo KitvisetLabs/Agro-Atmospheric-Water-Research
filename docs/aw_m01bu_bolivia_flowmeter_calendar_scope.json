@@ -1,0 +1,28 @@
+{
+  "id": "AW-M01BU",
+  "owner": "Kanutsanan Pongpanna",
+  "source": "https://www.munichre-foundation.org/content/dam/munichre/foundation/publications/fog-nets/FOG-WATER-BOLIVIA_eng.pdf/_jcr_content/renditions/original./FOG-WATER-BOLIVIA_eng.pdf#page=48",
+  "access": "2026-12-30",
+  "month": "2022-10",
+  "measured_L": 35704,
+  "mesh_m2": 102.6,
+  "users": 128,
+  "reported_L_d": 1190,
+  "site_area_m2": [
+    102.6,
+    39.5,
+    94.7,
+    94.7
+  ],
+  "derived": {
+    "d30": 1190.1333333333334,
+    "d31": 1151.741935483871,
+    "person30": 9.297916666666667,
+    "person31": 8.997983870967742,
+    "area31": 11.225554926743383,
+    "total_area": 331.5
+  },
+  "actual_meter_days": null,
+  "fog_only": null,
+  "accepted": null
+}

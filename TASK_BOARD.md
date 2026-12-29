@@ -743,3 +743,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M04BG IN_PROGRESS: [UV GAC MF NF condensate recovery and criterion scope](docs/AW_M04BG_CONDENSATE_TREATMENT_STAGE_CUT.md); obtain paired stage-cut analytical samples including metals and microbial limits, actual waste handling and energy.
 
 - AW-G03AW IN_PROGRESS: [Eritrea whole-program budget versus usable seasonal output](docs/AW_G03AW_ERITREA_PROGRAM_BUDGET_SCOPE.md); obtain actual costs, allocation, maintenance, usable season yield and source-separated budget.
+
+- AW-M01BU IN_PROGRESS: [Bolivia flow-meter month versus daily denominator](docs/AW_M01BU_BOLIVIA_FLOWMETER_CALENDAR_SCOPE.md); obtain exact meter-day coverage, precipitation separation and actual metered sink volumes.

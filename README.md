@@ -759,3 +759,5 @@ Use [CITATION.cff](CITATION.cff) for the owner-led original research repository 
 - [AW-M04BG: UV GAC MF NF condensate recovery and criterion scope](docs/AW_M04BG_CONDENSATE_TREATMENT_STAGE_CUT.md) — UV GAC MF NF condensate recovery and criterion scope.
 
 - [AW-G03AW: Eritrea whole-program budget versus usable seasonal output](docs/AW_G03AW_ERITREA_PROGRAM_BUDGET_SCOPE.md) — Eritrea whole-program budget versus usable seasonal output.
+
+- [AW-M01BU: Bolivia flow-meter month versus daily denominator](docs/AW_M01BU_BOLIVIA_FLOWMETER_CALENDAR_SCOPE.md) — Bolivia flow-meter month versus daily denominator.
