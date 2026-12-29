@@ -561,3 +561,6 @@ Original source navigation tool; uses only existing indexed records and owner co
 
 ## AW-M02AO sources
 - Haoyu Ma, Shengnan Li, Shaowei Wang, Weisheng Yang, Jingquan Han, Research 9 (2026)1195, https://spj.science.org/doi/10.34133/research.1195, DOI 10.34133/research.1195, CC BY 4.0; https://pmc.ncbi.nlm.nih.gov/articles/PMC13009533/ ; accessed 2026-12-29. Selected facts and original calculations, no source figures or setup reproduced.
+
+## AW-M01AN sources
+- Pankaj Sangle, Kamalkishor Ambhore, Rushikesh Pawar, Unnati Nagargoje, Alemu Workie Kebede, Himadri Majumder (2026), Sustainable water extraction using Peltier-assisted atmospheric water recovery system, https://doi.org/10.1007/s42452-026-08467-7 (version of record 2026-03-26; accessed 2026-12-29; publisher text; precise reuse license not verified; citation/factual analysis only; no copied figures or code).

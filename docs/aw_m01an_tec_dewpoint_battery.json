@@ -1,0 +1,48 @@
+{
+  "status": "SOURCE_REPORTED_CONDITIONAL_DIAGNOSTIC",
+  "source": {
+    "authors": "Sangle et al.",
+    "doi": "https://doi.org/10.1007/s42452-026-08467-7",
+    "accessed": "2026-12-29",
+    "locations": "sections 2.1–2.6, 3.1–3.2, 3.3, 3.4; VOR 2026-03-26",
+    "license": "not established; reference only"
+  },
+  "reported": {
+    "trial_h": 1,
+    "temp_C": 30,
+    "humidity_cases": [
+      {
+        "rh": 40,
+        "yield_ml_h": 8
+      },
+      {
+        "rh": 80,
+        "yield_ml_h": 24
+      }
+    ],
+    "typical_depression_C": [
+      10,
+      12
+    ],
+    "battery_V": 12,
+    "battery_Ah": 8,
+    "avg_estimated_l_per_kwh": 0.38,
+    "tds_upper_ppm": 150
+  },
+  "assumptions": {
+    "a": 17.27,
+    "b": 237.7,
+    "constant_power_W": 63.1578947368421,
+    "unpaired_peak_and_average": true,
+    "battery_ideal": true
+  },
+  "unknown": [
+    "paired cold surface temperature at 40% RH",
+    "paired full-system energy",
+    "battery usable depth and losses",
+    "PV irradiance and night duration",
+    "chemical and microbial suitability"
+  ],
+  "accepted_water_L": null,
+  "site_lcow": null
+}

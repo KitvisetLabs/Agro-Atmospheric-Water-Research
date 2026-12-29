@@ -448,3 +448,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M03AS: Continuous LiCl solar system: conflicting outdoor yield sections](docs/AW_M03AS_CONTINUOUS_LICL_FIELD_SOURCE_CONFLICT_2026-12-29.md) — 2026 publisher preview abstract summer/autumn16.8/12 vs introduction6.51/6.14; no common scaling resolves ratios.
 
 - [AW-M02AO: Wood sponge cogeneration: actual loaded power density versus endpoint product](docs/AW_M02AO_WOOD_SPONGE_COGENERATION_POWER_SCOPE_2026-12-29.md) — 2026 co-generation source separates open/short electrical endpoints, measured peak loaded density and collected water.
+
+- [AW-M01AN: TEC humidity–dew point and battery boundary](docs/AW-M01AN-TEC-DEWPOINT-BATTERY-2026-12-29.md) — one-hour tests, dew-point diagnostic and nominal battery limit.

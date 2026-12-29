@@ -1,0 +1,5 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+const read=()=>JSON.parse(readFileSync(new URL('../docs/aw_m01an_tec_dewpoint_battery.json',import.meta.url),'utf8'));
+const d=read(),q=d.reported,a=d.assumptions;const dew=(T,r)=>{const g=a.a*T/(a.b+T)+Math.log(r/100);return a.b*g/(a.a-g)};test("humidity response endpoints",()=>{assert(q.humidity_cases[1].yield_ml_h/q.humidity_cases[0].yield_ml_h===3);assert(q.trial_h===1)});test("low humidity requires greater cooling than typical depression",()=>{assert(30-dew(30,40)>12);assert(30-dew(30,80)<10);assert(dew(30,40)>14&&dew(30,40)<16);assert(dew(30,80)>26&&dew(30,80)<27)});test("nominal battery and unpaired hypothetical power",()=>{assert(q.battery_V*q.battery_Ah===96);assert(Math.abs(a.constant_power_W-63.1578947)<1e-6);assert(Math.abs(96/a.constant_power_W-1.52)<1e-9);assert(Math.abs(24*1.52-36.48)<1e-9);assert(a.unpaired_peak_and_average&&a.battery_ideal)});test("qualification and real cost not implied",()=>{assert(d.accepted_water_L===null);assert(d.site_lcow===null);assert(d.unknown.length===5)})
