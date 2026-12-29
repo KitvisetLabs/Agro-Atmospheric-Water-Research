@@ -71,3 +71,6 @@ Initial state: all lanes are open for parallel desk research; no physical build 
 - [ ] G-03: document target farm use cases and seasonal water demand.
 - [ ] L1–L8: produce first-pass evidence maps in parallel.
 - [ ] G-04: implement a common LCOW / sensitivity spreadsheet or script.
+
+## 2026-12-29 — G-02A source / coverage audit
+- [Northeast Thailand station manifest and availability screen](docs/G02A_LOCAL_STATION_AVAILABILITY_2026-12-29.md): source-verified regional station metadata, NOAA data route, separate airport summary and conditional calendar availability arithmetic. No hourly dataset, farm-site or performance claim yet. G-02 remains IN_PROGRESS; next resolve station IDs and rights-cleared hourly subset, record actual completeness before estimating water yield or cost.

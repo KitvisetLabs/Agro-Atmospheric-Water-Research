@@ -13,3 +13,6 @@
 - Restored the record-integrity guard to the already-adopted Apache-2.0 baseline and clarified historical license records without changing the grants. No scientific result is claimed.
 - See [maintenance handoff](docs/OPEN_SOURCE_PROTECTION_SYSTEM.md#maintenance-handoff--2026-12-29) for input commit, validation and remaining provenance work.
 - Next action (OPEN): G-02: station/source manifest baseline, hourly-variable units/coverage and reuse terms.
+
+## 2026-12-29 — G-02A source / coverage audit
+- [Northeast Thailand station manifest and availability screen](docs/G02A_LOCAL_STATION_AVAILABILITY_2026-12-29.md): source-verified regional station metadata, NOAA data route, separate airport summary and conditional calendar availability arithmetic. No hourly dataset, farm-site or performance claim yet. G-02 remains IN_PROGRESS; next resolve station IDs and rights-cleared hourly subset, record actual completeness before estimating water yield or cost.

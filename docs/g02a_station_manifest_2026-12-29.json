@@ -1,0 +1,177 @@
+{
+  "schema_version": 1,
+  "task": "G-02A",
+  "status": "IN_PROGRESS",
+  "source_access_date": "2026-12-29",
+  "candidates": [
+    {
+      "id": "G02A-TMD-1",
+      "station": "Kosum Phisai",
+      "province": "Maha Sarakham",
+      "latitude_degrees_minutes": [
+        16,
+        15
+      ],
+      "longitude_degrees_minutes": [
+        103,
+        4
+      ],
+      "latitude_decimal": 16.25,
+      "longitude_decimal": 103.06666666666666,
+      "elevation_m": 153,
+      "listed_initial_data_year": 1966,
+      "provider": "Thai Meteorological Department",
+      "source_title": "July 2023 agricultural climate impact report station list",
+      "source_date": "2023-07",
+      "source_url": "https://tmd.go.th/media/climate/climate-events/july2023.pdf#page=13",
+      "source_version": "July 2023 PDF; table pp. 9–10",
+      "rights_status": "terms not verified; metadata facts cited only",
+      "accessed": "2026-12-29",
+      "station_id": null,
+      "actual_hourly_coverage": null
+    },
+    {
+      "id": "G02A-TMD-2",
+      "station": "Khon Kaen",
+      "province": "Khon Kaen",
+      "latitude_degrees_minutes": [
+        16,
+        26
+      ],
+      "longitude_degrees_minutes": [
+        102,
+        50
+      ],
+      "latitude_decimal": 16.433333333333334,
+      "longitude_decimal": 102.83333333333333,
+      "elevation_m": 165,
+      "listed_initial_data_year": 1951,
+      "provider": "Thai Meteorological Department",
+      "source_title": "July 2023 agricultural climate impact report station list",
+      "source_date": "2023-07",
+      "source_url": "https://tmd.go.th/media/climate/climate-events/july2023.pdf#page=13",
+      "source_version": "July 2023 PDF; table pp. 9–10",
+      "rights_status": "terms not verified; metadata facts cited only",
+      "accessed": "2026-12-29",
+      "station_id": null,
+      "actual_hourly_coverage": null
+    },
+    {
+      "id": "G02A-TMD-3",
+      "station": "Tha Phra",
+      "province": "Khon Kaen",
+      "latitude_degrees_minutes": [
+        16,
+        20
+      ],
+      "longitude_degrees_minutes": [
+        102,
+        49
+      ],
+      "latitude_decimal": 16.333333333333332,
+      "longitude_decimal": 102.81666666666666,
+      "elevation_m": 166,
+      "listed_initial_data_year": 1969,
+      "provider": "Thai Meteorological Department",
+      "source_title": "July 2023 agricultural climate impact report station list",
+      "source_date": "2023-07",
+      "source_url": "https://tmd.go.th/media/climate/climate-events/july2023.pdf#page=13",
+      "source_version": "July 2023 PDF; table pp. 9–10",
+      "rights_status": "terms not verified; metadata facts cited only",
+      "accessed": "2026-12-29",
+      "station_id": null,
+      "actual_hourly_coverage": null
+    },
+    {
+      "id": "G02A-TMD-4",
+      "station": "Roi Et",
+      "province": "Roi Et",
+      "latitude_degrees_minutes": [
+        16,
+        3
+      ],
+      "longitude_degrees_minutes": [
+        103,
+        41
+      ],
+      "latitude_decimal": 16.05,
+      "longitude_decimal": 103.68333333333334,
+      "elevation_m": 140,
+      "listed_initial_data_year": 1951,
+      "provider": "Thai Meteorological Department",
+      "source_title": "July 2023 agricultural climate impact report station list",
+      "source_date": "2023-07",
+      "source_url": "https://tmd.go.th/media/climate/climate-events/july2023.pdf#page=13",
+      "source_version": "July 2023 PDF; table pp. 9–10",
+      "rights_status": "terms not verified; metadata facts cited only",
+      "accessed": "2026-12-29",
+      "station_id": null,
+      "actual_hourly_coverage": null
+    },
+    {
+      "id": "G02A-TMD-5",
+      "station": "Roi Et, distinct starred entry",
+      "province": "Roi Et",
+      "latitude_degrees_minutes": [
+        16,
+        4
+      ],
+      "longitude_degrees_minutes": [
+        103,
+        37
+      ],
+      "latitude_decimal": 16.066666666666666,
+      "longitude_decimal": 103.61666666666666,
+      "elevation_m": 154,
+      "listed_initial_data_year": 1984,
+      "provider": "Thai Meteorological Department",
+      "source_title": "July 2023 agricultural climate impact report station list",
+      "source_date": "2023-07",
+      "source_url": "https://tmd.go.th/media/climate/climate-events/july2023.pdf#page=13",
+      "source_version": "July 2023 PDF; table pp. 9–10",
+      "rights_status": "terms not verified; metadata facts cited only",
+      "accessed": "2026-12-29",
+      "station_id": null,
+      "actual_hourly_coverage": null
+    }
+  ],
+  "airport_summary": {
+    "provider": "Thai Meteorological Department, Ubon Meteorological Center",
+    "station": "Roi Et Airport",
+    "icao": "VTUV",
+    "title": "Aerodrome climatological summary",
+    "source_url": "https://ubonmet.tmd.go.th/files/AeroMet/Climatological_Information/VTUV/meteorological_elements_summary.pdf#page=1",
+    "period_label": "2015–2021",
+    "reported_observations": 27547,
+    "rights_status": "not verified; metadata facts only",
+    "actual_hourly_coverage": null,
+    "derived_availability_check": {
+      "assumed_interval_start": "2015-01-01T00:00:00Z",
+      "assumed_interval_end_exclusive": "2022-01-01T00:00:00Z",
+      "expected_hours": 61368,
+      "reported_records_divided_by_nominal_hours": 0.4488821535653761,
+      "conditional_minimum_uncovered_hours": 33821,
+      "assumptions": [
+        "reported count is total records for full nominal interval",
+        "each record fills no more than one unique hourly bin"
+      ],
+      "status": "conditional ratio only, not measured coverage"
+    }
+  },
+  "hourly_source": {
+    "creator": "Menne, Matthew J.; Noone, Simon; Casey, Nancy W.; Dunn, Robert H.; McNeill, Shelley; Kantor, Diana; Thorne, Peter W.; Orcutt, Karen; Cunningham, Sam; Risavi, Nicholas",
+    "publisher": "NOAA NCEI",
+    "title": "Global Historical Climatology Network-Hourly (GHCNh)",
+    "version": "1",
+    "publication_year": 2023,
+    "doi": "10.25921/jp3d-3v19",
+    "metadata_url": "https://www.ncei.noaa.gov/access/metadata/landing-page/bin/iso?id=gov.noaa.ncdc:C01688",
+    "data_search_url": "https://www.ncei.noaa.gov/access/search/datasets/global-historical-climatology-network-hourly/",
+    "license": "CC0-1.0 for NOAA-produced data",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "availability": "dataset metadata only; station match and subset pending"
+  },
+  "retrieved_hourly_data": false,
+  "solar_radiation_source": null,
+  "target_farm_coordinates": null
+}
