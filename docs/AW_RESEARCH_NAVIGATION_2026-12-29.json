@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "bcce90092f0bcefe6bef152b0454e7ed307c39e9",
-  "coverage": "221 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "cae0dba8b3b513b5d07f2130bfb5060154a7489a",
+  "coverage": "227 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -2666,6 +2666,78 @@
       ],
       "scripts": [
         "scripts/aw_m01ax_saveh_outlier_denominator.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02AZ",
+      "document": "docs/AW-M02AZ-SAND-CACL2-STILL-MASS-SCOPE-2026-12-29.md",
+      "program": "AW-M02",
+      "records": [
+        "docs/aw_m02az_sand_cacl2_still_mass_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02az_sand_cacl2_still_mass_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01AY",
+      "document": "docs/AW-M01AY-ALTO-HOSPICIO-FOG-FIELD-MODEL-2026-12-29.md",
+      "program": "AW-M01",
+      "records": [
+        "docs/aw_m01ay_alto_hospicio_fog_field_model.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01ay_alto_hospicio_fog_field_model.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03BD",
+      "document": "docs/AW-M03BD-MOF-VCR-ENERGY-PENALTY-2026-12-29.md",
+      "program": "AW-M03",
+      "records": [
+        "docs/aw_m03bd_mof_vcr_energy_penalty.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03bd_mof_vcr_energy_penalty.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03AD",
+      "document": "docs/AW-G03AD-ALTO-HOSPICIO-FOG-STORAGE-SCOPE-2026-12-29.md",
+      "program": "AW-G03",
+      "records": [
+        "docs/aw_g03ad_alto_hospicio_fog_storage_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03ad_alto_hospicio_fog_storage_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04AM",
+      "document": "docs/AW-M04AM-MOF-VCR-HUMIDIFIER-ORIGIN-2026-12-29.md",
+      "program": "AW-M04",
+      "records": [
+        "docs/aw_m04am_mof_vcr_humidifier_origin.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04am_mof_vcr_humidifier_origin.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03BE",
+      "document": "docs/AW-M03BE-SAND-STILL-ACCEPTED-COST-SCOPE-2026-12-29.md",
+      "program": "AW-M03",
+      "records": [
+        "docs/aw_m03be_sand_still_accepted_cost_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03be_sand_still_accepted_cost_scope.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -6352,6 +6424,114 @@
         "actual_daily_accepted"
       ],
       "declared_status": "SOURCE_EVENT_UNIT_SCOPE"
+    },
+    {
+      "path": "docs/aw_m02az_sand_cacl2_still_mass_scope.json",
+      "blob": "2d65700a2c47de08c50fb590c92e1b1827662b9b",
+      "top_level_fields": [
+        "status",
+        "source",
+        "study_days",
+        "uptake_ml_m2",
+        "uptake_rh",
+        "uptake_temp_c",
+        "evap_ml_m2",
+        "evap_solar_mj_m2",
+        "liquid_ml_m2",
+        "source_peak_eff_pct",
+        "actual_paired_recovery",
+        "actual_accepted_lcow"
+      ],
+      "declared_status": "SOURCE_ABSTRACT_UNPAIRED_STAGES"
+    },
+    {
+      "path": "docs/aw_m01ay_alto_hospicio_fog_field_model.json",
+      "blob": "382f566523c66cfe89c34f34c8c7ddf1991690aa",
+      "top_level_fields": [
+        "status",
+        "source",
+        "field_years",
+        "model_year",
+        "low_sr_zero",
+        "high_sr_month_peak_l_m2",
+        "high_sr_peak_month_days",
+        "high_sr_peak_10min_l_m2",
+        "model_annual_range",
+        "model_peak_daily",
+        "actual_candidate_yield"
+      ],
+      "declared_status": "SOURCE_FIELD_AND_MODEL_DISTINCT"
+    },
+    {
+      "path": "docs/aw_m03bd_mof_vcr_energy_penalty.json",
+      "blob": "da09d41341c39edb49cda0470a4cd41414e71f54",
+      "top_level_fields": [
+        "status",
+        "source",
+        "baseline_kw",
+        "hybrid_kw",
+        "reported_gain",
+        "baseline_sec",
+        "hybrid_sec",
+        "cycle_increment_kwh",
+        "source_capex_usd",
+        "actual_accepted_ratio",
+        "actual_lcow"
+      ],
+      "declared_status": "PRIMARY_ADVERSE_ENERGY_SCOPE"
+    },
+    {
+      "path": "docs/aw_g03ad_alto_hospicio_fog_storage_scope.json",
+      "blob": "0f432bf6c8b5456bbcf28fecbfd75a73fe391533",
+      "top_level_fields": [
+        "status",
+        "source",
+        "annual_model_l_m2_day",
+        "weekly_demand_l",
+        "source_mesh_m2",
+        "annual_irrigation_l",
+        "source_irrigation_mesh_m2",
+        "zero_supply_weeks_toy",
+        "actual_accepted_fraction",
+        "actual_storage_l"
+      ],
+      "declared_status": "SOURCE_MODEL_DEMAND_CONDITIONAL"
+    },
+    {
+      "path": "docs/aw_m04am_mof_vcr_humidifier_origin.json",
+      "blob": "055c742583259df20a720ba1af5441d063ca6668",
+      "top_level_fields": [
+        "status",
+        "source",
+        "humidifier_some_trials",
+        "mixed_node_m",
+        "logging_s",
+        "excess_peak_g",
+        "source_closure_base",
+        "source_closure_hybrid",
+        "actual_external_increment_g",
+        "actual_net_atmospheric_increment_g",
+        "actual_accepted_fraction",
+        "synthetic_upper_external_g",
+        "synthetic_net_lower_g"
+      ],
+      "declared_status": "SOURCE_CONTROL_ORIGIN_UNKNOWN"
+    },
+    {
+      "path": "docs/aw_m03be_sand_still_accepted_cost_scope.json",
+      "blob": "2a55fb58d51a9e3b6680600b2cbe1772c09e1e69",
+      "top_level_fields": [
+        "status",
+        "source",
+        "collected_cost_usd_l",
+        "source_payback_months",
+        "collected_range_l_m2",
+        "toy_accepted_fractions",
+        "actual_accepted_fraction",
+        "actual_lifetime_cost",
+        "actual_cash_payback"
+      ],
+      "declared_status": "SOURCE_MODEL_COST"
     }
   ],
   "snapshot_blob_index": {
@@ -7026,6 +7206,24 @@
     "scripts/aw_m03bc_horus_hvac_energy_allocation.test.mjs": "a5a6f0c125acb8899dc55822a812ce9cf66032d2",
     "docs/AW-M01AX-SAVEH-OUTLIER-DENOMINATOR-2026-12-29.md": "ccacf8bc8f4ef84ea7411087633952d7ffc6de00",
     "docs/aw_m01ax_saveh_outlier_denominator.json": "dbcfa0ecdf29923c556b4f6f0d0fed4091b54cd6",
-    "scripts/aw_m01ax_saveh_outlier_denominator.test.mjs": "bb4dafa28a7beecad7219f48bca4abc2ac1d0c91"
+    "scripts/aw_m01ax_saveh_outlier_denominator.test.mjs": "bb4dafa28a7beecad7219f48bca4abc2ac1d0c91",
+    "docs/AW-M02AZ-SAND-CACL2-STILL-MASS-SCOPE-2026-12-29.md": "5356aa9d0f47a4b2f71a140494518414a693175b",
+    "docs/aw_m02az_sand_cacl2_still_mass_scope.json": "2d65700a2c47de08c50fb590c92e1b1827662b9b",
+    "scripts/aw_m02az_sand_cacl2_still_mass_scope.test.mjs": "1e2b844afe73002ad363a716232ee34a7fc3e522",
+    "docs/AW-M01AY-ALTO-HOSPICIO-FOG-FIELD-MODEL-2026-12-29.md": "86f78508e655d464f090ae351674f1eac1d12855",
+    "docs/aw_m01ay_alto_hospicio_fog_field_model.json": "382f566523c66cfe89c34f34c8c7ddf1991690aa",
+    "scripts/aw_m01ay_alto_hospicio_fog_field_model.test.mjs": "b9548bd9718491b162b86f9b57911a004b351d88",
+    "docs/AW-M03BD-MOF-VCR-ENERGY-PENALTY-2026-12-29.md": "06b3aad847d4ccd9c69e03ac2dc8e7d45f10667b",
+    "docs/aw_m03bd_mof_vcr_energy_penalty.json": "da09d41341c39edb49cda0470a4cd41414e71f54",
+    "scripts/aw_m03bd_mof_vcr_energy_penalty.test.mjs": "e2483cd80451a770940802b9e5ecee86702dffa5",
+    "docs/AW-G03AD-ALTO-HOSPICIO-FOG-STORAGE-SCOPE-2026-12-29.md": "db0889968af23c1e59f5692c7010e4dc519fbe0a",
+    "docs/aw_g03ad_alto_hospicio_fog_storage_scope.json": "0f432bf6c8b5456bbcf28fecbfd75a73fe391533",
+    "scripts/aw_g03ad_alto_hospicio_fog_storage_scope.test.mjs": "f2af67c5d390312cbe733613ae1a44b134dc5322",
+    "docs/AW-M04AM-MOF-VCR-HUMIDIFIER-ORIGIN-2026-12-29.md": "ce6116ea525584cdbe941b2834f41407c868b288",
+    "docs/aw_m04am_mof_vcr_humidifier_origin.json": "055c742583259df20a720ba1af5441d063ca6668",
+    "scripts/aw_m04am_mof_vcr_humidifier_origin.test.mjs": "84a5a303a3244985b57db88689f317fdc8758218",
+    "docs/AW-M03BE-SAND-STILL-ACCEPTED-COST-SCOPE-2026-12-29.md": "a2df1c9edf8a22c20eeda135d8509d6a19f7db67",
+    "docs/aw_m03be_sand_still_accepted_cost_scope.json": "2a55fb58d51a9e3b6680600b2cbe1772c09e1e69",
+    "scripts/aw_m03be_sand_still_accepted_cost_scope.test.mjs": "73c513c969954d59ec948d331c6e7952a0df88fa"
   }
 }
