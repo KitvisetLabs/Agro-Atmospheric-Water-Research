@@ -1,0 +1,5 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+const read=()=>JSON.parse(readFileSync(new URL('../docs/aw_m01z_nieblas_fog_cost.json',import.meta.url),'utf8'));
+test("reported area yield does not equal per-device volume",()=>{const d=read(),a=d.type;const vol=x=>x.impact_m2*x.L_m2_year;assert(vol(a.traditional)===2336);assert(vol(a.volumetric)===3760);assert(Math.abs(vol(a.individual)-404.46)<1e-9);assert(a.individual.L_m2_year>a.volumetric.L_m2_year);assert(vol(a.individual)<vol(a.traditional));});test("conditional hardware-only ranking reverses across price range",()=>{const d=read(),a=d.type,c=(x,i,f=1)=>x.price_EUR[i]/(x.impact_m2*x.L_m2_year*d.synthetic_life_years*f);assert(c(a.individual,0)<c(a.volumetric,0));assert(c(a.individual,1)>c(a.traditional,0));assert(c(a.volumetric,0)<c(a.traditional,0));assert(c(a.individual,0,.5)>c(a.traditional,0));assert(d.actual_life_years===null&&d.actual_accepted_L===null&&d.actual_local_cost===null);});

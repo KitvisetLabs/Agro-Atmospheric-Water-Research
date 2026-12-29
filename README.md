@@ -278,3 +278,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M02T: Six-day PV sorption desorption-energy table reconciliation](docs/AW_M02T_PV_SIX_DAY_ENERGY_AUDIT_2026-12-29.md) — newly inspectable table 4 shows zero-output paid energy event and aggregate energy boundary.
 
 - [AW-M03W: Thai electricity surcharge and agricultural eligibility cost boundary](docs/AW_M03W_THAI_FT_COST_BOUNDARY_2026-12-29.md) — actual PEA dated tariff evidence with conditional surcharge-only stress; agricultural AWG eligibility unknown.
+
+- [AW-M01Z: Three-year fog collector cost and impact-area ranking reversal](docs/AW_M01Z_NIEBLAS_FOG_COST_RANKING_2026-12-29.md) — actual project reported monitoring and hardware costs show highest per-area output not automatically cheapest per usable liter.

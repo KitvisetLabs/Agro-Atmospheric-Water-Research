@@ -1,0 +1,40 @@
+{
+  "source": "https://lifenieblas.com/sites/default/files/documentacion/2025/LIFE%20NIEBLAS-Technical%20Manual_2025_w.pdf",
+  "prior_source": "https://lifenieblas.com/sites/default/files/documentacion/2024/Techcnical%20Manual%20LIFE%20NIEBLAS%20-ENG_0.pdf",
+  "monitoring_years": 3,
+  "type": {
+    "traditional": {
+      "impact_m2": 8,
+      "L_m2_year": 292,
+      "price_EUR": [
+        4670,
+        4670
+      ]
+    },
+    "volumetric": {
+      "impact_m2": 8,
+      "L_m2_year": 470,
+      "price_EUR": [
+        4700,
+        4700
+      ]
+    },
+    "individual": {
+      "impact_m2": 0.63,
+      "L_m2_year": 642,
+      "price_EUR": [
+        500,
+        1000
+      ]
+    }
+  },
+  "synthetic_life_years": 10,
+  "synthetic_fraction": [
+    1,
+    0.5
+  ],
+  "actual_life_years": null,
+  "actual_storage_loss": null,
+  "actual_accepted_L": null,
+  "actual_local_cost": null
+}

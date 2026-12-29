@@ -267,3 +267,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M02T IN_PROGRESS: [Six-day PV sorption desorption-energy table reconciliation](docs/AW_M02T_PV_SIX_DAY_ENERGY_AUDIT_2026-12-29.md); obtain all electricity loads, PV charge balance, separately timed water and device mass.
 
 - AW-M03W IN_PROGRESS: [Thai electricity surcharge and agricultural eligibility cost boundary](docs/AW_M03W_THAI_FT_COST_BOUNDARY_2026-12-29.md); verify actual customer class and metered electricity, base charges and paid lifecycle costs before local comparison.
+
+- AW-M01Z IN_PROGRESS: [Three-year fog collector cost and impact-area ranking reversal](docs/AW_M01Z_NIEBLAS_FOG_COST_RANKING_2026-12-29.md); compare matched site collector output, life, storage, labor, fog/rain attribution and actual accepted volume.

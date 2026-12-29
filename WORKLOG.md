@@ -310,3 +310,6 @@
 
 ## 2026-12-29 — AW-M03W Thai electricity surcharge and agricultural eligibility cost boundary
 - [Thai electricity surcharge and agricultural eligibility cost boundary](docs/AW_M03W_THAI_FT_COST_BOUNDARY_2026-12-29.md): official Sept–Dec 2026 and Jan–Apr 2027 PEA notices, source OCR check and independent energy-only budget exclusion.
+
+## 2026-12-29 — AW-M01Z Three-year fog collector cost and impact-area ranking reversal
+- [Three-year fog collector cost and impact-area ranking reversal](docs/AW_M01Z_NIEBLAS_FOG_COST_RANKING_2026-12-29.md): Life Nieblas 2024/2025 manual facts and unit-cost rank under explicit lifetime assumptions.
