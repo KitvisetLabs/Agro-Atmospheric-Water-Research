@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "1986c5891b046dc3de8659599e321ae62e0a4fb5",
-  "coverage": "188 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "17f851e7f2024150d89e82ae57cef96bba42a949",
+  "coverage": "192 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -2270,6 +2270,54 @@
       ],
       "scripts": [
         "scripts/check-aw-m04ae-building-film-safety-cost.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01AQ",
+      "document": "docs/AW-M01AQ-KMUTNB-TEC-NEGATIVE-RESULT-2026-12-29.md",
+      "program": "AW-M01",
+      "records": [
+        "docs/aw_m01aq_kmutnb_tec_negative_result.json"
+      ],
+      "scripts": [
+        "scripts/check-aw-m01aq-kmutnb-tec-negative-result.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03AW",
+      "document": "docs/AW-M03AW-KMUTNB-TEC-BUDGET-BOUNDARY-2026-12-29.md",
+      "program": "AW-M03",
+      "records": [
+        "docs/aw_m03aw_kmutnb_tec_budget_boundary.json"
+      ],
+      "scripts": [
+        "scripts/check-aw-m03aw-kmutnb-tec-budget-boundary.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02AS",
+      "document": "docs/AW-M02AS-THERMORESPONSIVE-GEL-MASS-2026-12-29.md",
+      "program": "AW-M02",
+      "records": [
+        "docs/aw_m02as_thermoresponsive_gel_mass.json"
+      ],
+      "scripts": [
+        "scripts/check-aw-m02as-thermoresponsive-gel-mass.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04AF",
+      "document": "docs/AW-M04AF-SATUN-ISLAND-DEPLOYMENT-GATE-2026-12-29.md",
+      "program": "AW-M04",
+      "records": [
+        "docs/aw_m04af_satun_island_deployment_gate.json"
+      ],
+      "scripts": [
+        "scripts/check-aw-m04af-satun-island-deployment-gate.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -5389,6 +5437,61 @@
         "actual_payback"
       ],
       "declared_status": "SOURCE_BUILDING_FILM_DISTINCT_ENDPOINTS"
+    },
+    {
+      "path": "docs/aw_m01aq_kmutnb_tec_negative_result.json",
+      "blob": "bc62f7d449ca08695ca3e96a965125633cafc2a2",
+      "top_level_fields": [
+        "status",
+        "source",
+        "reported",
+        "unknown",
+        "actual_lcow"
+      ],
+      "declared_status": "THAI_STUDENT_PROTOTYPE_NEGATIVE_RESULT"
+    },
+    {
+      "path": "docs/aw_m03aw_kmutnb_tec_budget_boundary.json",
+      "blob": "15a7274f5efe09ad3e1d1699a00e55e8dfa416c0",
+      "top_level_fields": [
+        "status",
+        "source",
+        "reported",
+        "synthetic",
+        "unknown",
+        "actual_lcow"
+      ],
+      "declared_status": "CONDITIONAL_PROTOTYPE_COST_NOT_MARKET"
+    },
+    {
+      "path": "docs/aw_m02as_thermoresponsive_gel_mass.json",
+      "blob": "1c0cd0a6c60cc74b062d88af5ba292c9545fc5fe",
+      "top_level_fields": [
+        "status",
+        "source",
+        "reported",
+        "synthetic",
+        "unknown",
+        "actual_lcow"
+      ],
+      "declared_status": "SOURCE_PREVIEW_MASS_BOUNDARY"
+    },
+    {
+      "path": "docs/aw_m04af_satun_island_deployment_gate.json",
+      "blob": "19347f33ee64f88b5d113332d03767b282ff7584",
+      "top_level_fields": [
+        "status",
+        "source",
+        "sites",
+        "reported_units",
+        "trial_reported_free",
+        "electricity_shortage_reported",
+        "other_notice",
+        "actual",
+        "synthetic_gates",
+        "status_policy"
+      ],
+      "declared_status": "OFFICIAL_REPORTED_INSTALLATION_NOT_OPERATION"
     }
   ],
   "snapshot_blob_index": {
@@ -5964,6 +6067,18 @@
     "scripts/check-aw-m01ap-cactus-fog-irrigation.mjs": "64a028bdf4b8b4d357e63180181b16e685773ebb",
     "docs/AW-M04AE-BUILDING-FILM-SAFETY-COST-2026-12-29.md": "9c4cc9950216c77b8e21baf92d69e0bac1dc227e",
     "docs/aw_m04ae_building_film_safety_cost.json": "b672f8f4dd9ecc2e39cab980cb7e7abb3319b3a8",
-    "scripts/check-aw-m04ae-building-film-safety-cost.mjs": "f74c474c931b7b631f6ebac55a176f5de152f07d"
+    "scripts/check-aw-m04ae-building-film-safety-cost.mjs": "f74c474c931b7b631f6ebac55a176f5de152f07d",
+    "docs/AW-M01AQ-KMUTNB-TEC-NEGATIVE-RESULT-2026-12-29.md": "c5e30d7905bac760eb6a8db8f252481748f92e37",
+    "docs/aw_m01aq_kmutnb_tec_negative_result.json": "bc62f7d449ca08695ca3e96a965125633cafc2a2",
+    "scripts/check-aw-m01aq-kmutnb-tec-negative-result.mjs": "39f8ac093a3d485bda434faccb85a8f14be1ef0b",
+    "docs/AW-M03AW-KMUTNB-TEC-BUDGET-BOUNDARY-2026-12-29.md": "2e39446a59df8e1152110b7af151817b11129b88",
+    "docs/aw_m03aw_kmutnb_tec_budget_boundary.json": "15a7274f5efe09ad3e1d1699a00e55e8dfa416c0",
+    "scripts/check-aw-m03aw-kmutnb-tec-budget-boundary.mjs": "36e7100d80af15c1dd46bc640406c857773114e4",
+    "docs/AW-M02AS-THERMORESPONSIVE-GEL-MASS-2026-12-29.md": "67cb8ff001d31d80ce4f464a52279a3751a09eab",
+    "docs/aw_m02as_thermoresponsive_gel_mass.json": "1c0cd0a6c60cc74b062d88af5ba292c9545fc5fe",
+    "scripts/check-aw-m02as-thermoresponsive-gel-mass.mjs": "718b12e15a41ca239e01cf7000835df26fe8ca89",
+    "docs/AW-M04AF-SATUN-ISLAND-DEPLOYMENT-GATE-2026-12-29.md": "7cce20f613c7141c18de889fdd466587625706f2",
+    "docs/aw_m04af_satun_island_deployment_gate.json": "19347f33ee64f88b5d113332d03767b282ff7584",
+    "scripts/check-aw-m04af-satun-island-deployment-gate.mjs": "867832c2f63fa14bcbc80ef352f9efcf8b1feb2d"
   }
 }
