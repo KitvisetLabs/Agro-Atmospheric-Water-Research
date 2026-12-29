@@ -7,7 +7,7 @@ Initial state: all lanes are open for parallel desk research; no physical build 
 | ID | Work package | Priority | Status | Deliverable / acceptance |
 |---|---|---:|---|---|
 | G-01 | Build source and evidence register | P0 | IN_PROGRESS | Claim-level citations, evidence labels, date accessed, DOI/URL, limitations |
-| G-02 | Acquire local climate baseline | P0 | IN_PROGRESS | Hourly T/RH/dew point/wind/solar/rainfall; station/source and missing-data notes |
+| G-02 | Ambient test-condition input (not forecasting) | SUPPORT | PLANNED | Temperature/RH/dew point, wind/solar only when required for a defined machine comparison; document uncertainty |
 | G-03 | Define farmer use cases and water demand | P0 | PLANNED | Crop-stage demand, irrigation schedule, storage and quality requirements |
 | G-04 | Common techno-economic model | P0 | PLANNED | Comparable LCOW and sensitivity model with transparent assumptions |
 | G-05 | Safety and test approval gate | P0 | PLANNED | Risk assessment, water-quality plan, electrical/thermal safety, stop criteria |
@@ -50,7 +50,7 @@ Initial state: all lanes are open for parallel desk research; no physical build 
 - Acceptance: fit-for-purpose water-quality criteria, safe storage, crop/soil compatibility, maintenance plan, repairability, and farmer usability test.
 
 ## Cross-lane milestones
-1. M0 — evidence and climate baseline.
+1. M0 — machine/prior-art evidence and explicit ambient comparison conditions.
 2. M1 — comparable feasibility matrix across all eight lanes.
 3. M2 — shortlist with full energy/material/water/cost balances.
 4. M3 — approved benchtop prototype protocols.
@@ -67,10 +67,21 @@ Initial state: all lanes are open for parallel desk research; no physical build 
 
 ## Current immediate actions
 - [ ] G-01: create annotated bibliography and claim register.
-- [ ] G-02: identify nearest reliable meteorological stations and obtain hourly historical data.
+- [ ] G-02 (support only): define matched ambient conditions for each machine comparison; use historical weather only where technically necessary.
 - [ ] G-03: document target farm use cases and seasonal water demand.
 - [ ] L1–L8: produce first-pass evidence maps in parallel.
 - [ ] G-04: implement a common LCOW / sensitivity spreadsheet or script.
 
 ## 2026-12-29 — G-02A source / coverage audit
-- [Northeast Thailand station manifest and availability screen](docs/G02A_LOCAL_STATION_AVAILABILITY_2026-12-29.md): source-verified regional station metadata, NOAA data route, separate airport summary and conditional calendar availability arithmetic. No hourly dataset, farm-site or performance claim yet. G-02 remains IN_PROGRESS; next resolve station IDs and rights-cleared hourly subset, record actual completeness before estimating water yield or cost.
+- [Northeast Thailand station manifest and availability screen](docs/G02A_LOCAL_STATION_AVAILABILITY_2026-12-29.md): source-verified regional station metadata, NOAA data route, separate airport summary and conditional calendar availability arithmetic. No hourly dataset, farm-site or performance claim yet. G-02A retained as supporting historical work, not a standalone priority.
+
+## Owner clarification 2026-12-29 — machine-first priority
+
+See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, but put machine evidence/research ahead of standalone meteorological work.
+
+| ID | priority | status | deliverable |
+|---|---|---|---|
+| AW-M01 | P0 | PLANNED | all-family machine/technology source register; comparable metrics and evidence limits |
+| AW-M02 | P0 | PLANNED | unit-safe lifecycle cost, water/energy model and documented sensitivity checks |
+| AW-M03 | P0 | PLANNED | affordable configuration shortlist with complete cost, quality and maintenance boundaries |
+| AW-M04 | P1 | PLANNED | safe staged test protocols with matched boundary conditions, no unapproved build |

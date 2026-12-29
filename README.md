@@ -2,8 +2,8 @@
 
 > Low-cost, high-efficiency atmospheric water harvesting technologies for sustainable agriculture.
 
-## Mission
-Research, compare, prototype, and field-validate practical ways to obtain water from atmospheric moisture for farms and small agricultural communities. Optimize farmer-accessible usable water at a transparent lifetime cost, not isolated laboratory records.
+## Mission — machine-first (owner clarified 2026-12-29)
+Research, design, compare, prototype, and field-validate **all credible atmospheric water-generation machines and passive systems** for agriculture, aiming for the lowest achievable lifecycle cost, high usable-water efficiency and farmer accessibility. No technology family is excluded, including falsifiable new discoveries. **This is not meteorological station or weather-forecasting research.** Ambient conditions are supporting test inputs only. See [owner scope clarification](docs/OWNER_SCOPE_MACHINE_FIRST.md).
 
 ## Operating principles
 1. Run research lanes in parallel and integrate useful findings continuously.
@@ -34,7 +34,7 @@ See [TASK_BOARD.md](TASK_BOARD.md) for questions, deliverables and acceptance cr
 Report net usable L/day and L/m²/day; ambient temperature, RH, dew point, wind and solar conditions; kWh/L and thermal inputs; lifetime cost and LCOW (THB/L); water recovery and quality; materials, maintenance and lifetime; seasonal performance; suitability for the stated agricultural use. Do not compare outputs unless collection area, weather, operating hours and system boundaries are comparable.
 
 ## Initial field context
-Initial design context: Na Pho / Buri Ram and wider Northeast Thailand. Record actual test-site and meteorological station metadata before field trials. Include hot/dry, rainy and cool seasons. Local measurements take precedence over generic climate assumptions.
+Initial design context: Na Pho / Buri Ram and wider Northeast Thailand. Record actual test-site ambient conditions for controlled or field comparisons where needed; weather-source metadata is supporting evidence, not a standalone research goal. Include hot/dry, rainy and cool scenarios; do not claim field performance without measurements.
 
 ## Evidence labels
 `ESTABLISHED_PHYSICS`, `PEER_REVIEWED_RESULT`, `HYPOTHESIS`, `MODEL_ONLY`, `SIMULATION`, `BENCHTOP_EXPERIMENT`, `FIELD_EXPERIMENT`, `INDEPENDENT_REPLICATION`, `DATA_BLOCKED`, `FALSIFIED`, `UNRESOLVED`.
@@ -63,7 +63,7 @@ Integration is bidirectional: methods and validated results may flow into this p
 - Repository charter and eight parallel lanes established.
 - Common evaluation, safety, evidence and cross-repository rules defined.
 - No device performance is claimed as experimentally validated by this repository.
-- Immediate priorities: annotated evidence register, local hourly climate baseline, farmer water-demand use cases and comparable feasibility screening.
+- Immediate priorities: machine/technology evidence register, comparable lifecycle cost and usable-water models, farmer-accessible designs and safe validation. Climate information only supports matched test conditions.
 
 ## Start here
 1. Read TASK_BOARD.md.
@@ -93,5 +93,5 @@ Original project materials that the relevant rights holder is authorized to lice
 
 Third-party code, datasets, model weights, images, fonts, quotations, dependencies and other materials are not automatically relicensed; their original licenses and notices remain applicable. See [LICENSE](LICENSE) and [NOTICE](NOTICE). The repository's third-party inventory and provenance records must be checked before redistribution. Apache-2.0 does not grant rights to project trademarks.
 
-## 2026-12-29 — G-02A source / coverage audit
-- [Northeast Thailand station manifest and availability screen](docs/G02A_LOCAL_STATION_AVAILABILITY_2026-12-29.md): source-verified regional station metadata, NOAA data route, separate airport summary and conditional calendar availability arithmetic. No hourly dataset, farm-site or performance claim yet. G-02 remains IN_PROGRESS; next resolve station IDs and rights-cleared hourly subset, record actual completeness before estimating water yield or cost.
+## 2026-12-29 — G-02A supporting input (historical, not primary objective)
+- [Northeast Thailand station manifest and availability screen](docs/G02A_LOCAL_STATION_AVAILABILITY_2026-12-29.md): source-verified regional station metadata, NOAA data route, separate airport summary and conditional calendar availability arithmetic. No hourly dataset, farm-site or performance claim yet. G-02A is retained as supporting evidence. Pursue additional ambient data only where required by an identified machine comparison. Next priorities: AW-M01–M04 in [machine-first scope](docs/OWNER_SCOPE_MACHINE_FIRST.md).

@@ -16,3 +16,8 @@
 
 ## 2026-12-29 — G-02A source / coverage audit
 - [Northeast Thailand station manifest and availability screen](docs/G02A_LOCAL_STATION_AVAILABILITY_2026-12-29.md): source-verified regional station metadata, NOAA data route, separate airport summary and conditional calendar availability arithmetic. No hourly dataset, farm-site or performance claim yet. G-02 remains IN_PROGRESS; next resolve station IDs and rights-cleared hourly subset, record actual completeness before estimating water yield or cost.
+
+## 2026-12-29 — owner scope re-audit / correction
+- Reviewed founding README, task board, economics, safety, methods, test and research-network documents at input HEAD `77114e1e1b83f5375f0ad7b47a2668988af638ff`. Confirmed the owner targets lowest-cost atmospheric water production machines for agriculture across every credible method, not meteorological station research. Prior G-02A retained as supporting input only.
+- Clarified README and task board; machine-first [owner scope and AW-M01–M04](docs/OWNER_SCOPE_MACHINE_FIRST.md) defines next work, metrics and boundaries. Scope alignment only; no new machine performance or field measurements claimed.
+- Next: review prior art on each machine family, build normalized cost and mass/energy model and prioritize safe, affordable designs before physical testing. Cite every reused work at point of use.
