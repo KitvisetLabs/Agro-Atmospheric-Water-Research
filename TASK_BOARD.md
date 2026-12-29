@@ -281,3 +281,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M02V IN_PROGRESS: [Outdoor dew material metric sensitivity to oxidation control](docs/AW_M02V_DEW_THERMAL_METRIC_2026-12-29.md); compare repeated matched surfaces including oxidized variants and usable recovery under local environment.
 
 - AW-M03X IN_PROGRESS: [Owner corpus R011 MOF claim: modeled daily versus actual cycle](docs/AW_M03X_LM002_MOF_SOURCE_CROSSWALK_2026-12-29.md); obtain paired field continuous-cycle data, actual paid cost and locally suitable water quality, across methods.
+
+- AW-G03L IN_PROGRESS: [Shared corpus fresh-hay margin gap and supplemental-water ceiling](docs/AW_G03L_LM025_PANGOLA_MARGIN_WATER_2026-12-29.md); measure actual fresh hay costs, accepted water/displaced paid supply and 30-day field production before feasibility.

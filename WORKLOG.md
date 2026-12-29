@@ -331,3 +331,6 @@
 
 ## 2026-12-29 — AW-M03X Owner corpus R011 MOF claim: modeled daily versus actual cycle
 - [Owner corpus R011 MOF claim: modeled daily versus actual cycle](docs/AW_M03X_LM002_MOF_SOURCE_CROSSWALK_2026-12-29.md): direct owner corpus source verified with public pinned exact records and original Science paper; evidence scope corrected.
+
+## 2026-12-29 — AW-G03L Shared corpus fresh-hay margin gap and supplemental-water ceiling
+- [Shared corpus fresh-hay margin gap and supplemental-water ceiling](docs/AW_G03L_LM025_PANGOLA_MARGIN_WATER_2026-12-29.md): public corpus p2-3 arithmetic and DLD time-bound irrigation scenario; no current sales or borrowing claims.

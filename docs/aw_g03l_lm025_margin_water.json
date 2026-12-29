@@ -1,0 +1,25 @@
+{
+  "owner_source": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/6a58b3f03d14ec6a11d19d1a5a5c752a460698ad/datasets/drive-import/records/business/LM-025-trade-innovation.jsonl#L2-L3",
+  "owner_model": {
+    "hay_bales_max_per_rai": 60,
+    "hay_receipt_THB_bale": 100,
+    "hay_listed_cost_THB_bale": 35,
+    "fresh_receipt_THB_rai_30d": 4000
+  },
+  "DLD_guidance_m3_rai_45d": [
+    250,
+    300
+  ],
+  "synthetic_time_ratio": 0.6666666666666666,
+  "synthetic_supplement_fraction": 0.1,
+  "synthetic_other_fresh_cost_THB": [
+    0,
+    80,
+    100,
+    150
+  ],
+  "historical_fee_THB_m3": 2,
+  "actual_local_fresh_cost": null,
+  "actual_metered_water_m3": null,
+  "actual_machine_lcow": null
+}

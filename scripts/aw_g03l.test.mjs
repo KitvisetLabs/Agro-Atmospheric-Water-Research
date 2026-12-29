@@ -1,0 +1,5 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+const read=()=>JSON.parse(readFileSync(new URL('../docs/aw_g03l_lm025_margin_water.json',import.meta.url),'utf8'));
+test("margin not receipt, conditional 30-day supplemental volume",()=>{const d=read(),a=d.owner_model,hay=a.hay_bales_max_per_rai*(a.hay_receipt_THB_bale-a.hay_listed_cost_THB_bale),gap=a.fresh_receipt_THB_rai_30d-hay;assert(hay===3900&&gap===100);const v=d.DLD_guidance_m3_rai_45d.map(x=>x*d.synthetic_time_ratio*d.synthetic_supplement_fraction);assert(Math.abs(v[0]-50/3)<1e-9&&v[1]===20);assert(Math.abs(gap/v[0]-6)<1e-9&&gap/v[1]===5);assert(Math.abs((gap-80)/v[0]-1.2)<1e-9&&(gap-80)/v[1]===1);});test("historical fee sensitivity cannot create positive budget",()=>{const d=read(),v=d.DLD_guidance_m3_rai_45d.map(x=>x*d.synthetic_time_ratio*d.synthetic_supplement_fraction);assert(v.every(x=>x*d.historical_fee_THB_m3<100));assert(v.every(x=>x*d.historical_fee_THB_m3>20));assert(100-150<0);assert(d.actual_local_fresh_cost===null&&d.actual_metered_water_m3===null&&d.actual_machine_lcow===null);});
