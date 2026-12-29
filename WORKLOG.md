@@ -49,3 +49,6 @@
 
 ## 2026-12-29 — AW-G03A farmer demand and machine scope
 - [Demand screen and cross-repo evidence handoff](docs/AW_G03A_FARMER_DEMAND_2026-12-29.md): cite actual historical Kalasin study without attributing combined-management yield to water, six synthetic scale cases and 16 checks. Actual water deficit, usable device yield and costs null; next paired use-case evidence.
+
+## 2026-12-29 — AW-M01E passive dew source and denominator audit
+- [Four primary passive dew studies](docs/AW_M01E_PASSIVE_DEW_2026-12-29.md) and normalized gross calendar values; mixed-origin, event-day denominator, unmatched scale controls. 12 in-memory checks; 13 CI tests specified. No usable-water or cost claim.

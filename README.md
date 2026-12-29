@@ -111,3 +111,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M01D: Thai direct-cooling model vs indoor sorbent evidence](docs/AW_M01D_THAI_MODEL_VS_INDOOR_2026-12-29.md) — COP arithmetic discrepancy, energy-only not LCOW, no comparable real local data.
 
 - [AW-G03A: farmer water-demand and alternative module/collector scale screen](docs/AW_G03A_FARMER_DEMAND_2026-12-29.md) — synthetic demand scenarios and historical Pangola study boundary, no actual sizing or price claim.
+
+- [AW-M01E: passive dew field evidence and scale/denominator checks](docs/AW_M01E_PASSIVE_DEW_2026-12-29.md) — source-reported gross only; useful output, field cost and matched comparison unknown.

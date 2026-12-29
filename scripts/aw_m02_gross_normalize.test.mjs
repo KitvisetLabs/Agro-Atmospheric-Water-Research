@@ -1,0 +1,18 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {normalizeGross,evaluateScalePenalty} from './aw_m02_gross_normalize.mjs';
+const j=JSON.parse(readFileSync(new URL('../models/aw_m02_passive_gross_cases.json',import.meta.url),'utf8')), r=j.records;
+test('recompute published and synthetic records',()=>{for(const row of r){const a=normalizeGross(row.input);assert.deepEqual(a,row.result);}});
+test('roof arithmetic',()=>assert.ok(Math.abs(r[0].result.gross_L_m2_day-113.5/18/243)<1e-12));
+test('annual ridge arithmetic',()=>assert.ok(Math.abs(r[1].result.gross_L_m2_day-6545/850/365)<1e-12));
+test('Kenya nominal range',()=>assert.ok(r[2].result.gross_L_m2_day<r[3].result.gross_L_m2_day));
+test('event/calendar denominator',()=>{assert.equal(r[4].result.event_only_gross_L_m2_day,1);assert.equal(r[4].result.gross_L_m2_day,.2);});
+test('mixed is no atmospheric attribution',()=>assert.equal(r[5].result.status,'MIXED_PRECIPITATION_NOT_ATTRIBUTABLE'));
+test('missing area blocks',()=>assert.equal(normalizeGross({...r[0].input,collector_reference_area_m2:null}).status,'BLOCKED_DATA'));
+test('event count impossible',()=>assert.throws(()=>normalizeGross({...r[4].input,event_days:11})));
+test('zero denominator invalid',()=>assert.throws(()=>normalizeGross({...r[0].input,calendar_days_observed:0})));
+test('no actual usable yield/cost',()=>assert.ok(r.every(x=>x.result.net_usable_L_m2_day===null&&x.result.actual_LCOW===null)));
+test('unmatched scale blocked',()=>assert.equal(evaluateScalePenalty(r[0].result.gross_L_m2_day,r[1].result.gross_L_m2_day,false).status,'BLOCKED_UNMATCHED'));
+test('matched synthetic penalty 42%',()=>assert.ok(Math.abs(evaluateScalePenalty(1,.58,true).reduction_fraction-.42)<1e-12));
+test('nominal coverage not measured daily',()=>assert.equal(r[2].result.status,'NOMINAL_GROSS_MODEL_ONLY'));

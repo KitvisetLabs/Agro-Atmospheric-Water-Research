@@ -1,0 +1,205 @@
+{
+  "task_id": "AW-M01E",
+  "records": [
+    {
+      "id": "E015_GI_ROOF",
+      "input": {
+        "cumulative_water_L": 113.5,
+        "collector_reference_area_m2": 18,
+        "calendar_days_observed": 243,
+        "water_origin": "dew_only",
+        "coverage_basis": "source_reported_period"
+      },
+      "duration_basis": "Oct 1 2004-May 31 2005 inclusive, IIMA precursor WP2005-12-05; journal abstract month range",
+      "source_status": "PUBLISHED_SOURCE_REPORT",
+      "result": {
+        "status": "SOURCE_GROSS_ONLY",
+        "gross_L_m2_day": 0.025948788294467305,
+        "net_usable_L_m2_day": null,
+        "actual_LCOW": null
+      }
+    },
+    {
+      "id": "E016_RIDGE_LARGE",
+      "input": {
+        "cumulative_water_L": 6545,
+        "collector_reference_area_m2": 850,
+        "calendar_days_observed": 365,
+        "water_origin": "dew_only",
+        "coverage_basis": "source_reported_period"
+      },
+      "duration_basis": "Jan-Dec 2007",
+      "source_status": "PUBLISHED_SOURCE_REPORT",
+      "result": {
+        "status": "SOURCE_GROSS_ONLY",
+        "gross_L_m2_day": 0.021095890410958905,
+        "net_usable_L_m2_day": null,
+        "actual_LCOW": null
+      }
+    },
+    {
+      "id": "E017_KENYA_LOW_NOMINAL",
+      "input": {
+        "cumulative_water_L": 18.9,
+        "collector_reference_area_m2": 1,
+        "calendar_days_observed": 365,
+        "water_origin": "dew_only",
+        "coverage_basis": "nominal_period"
+      },
+      "duration_basis": "one-year nominal convention, area-normalized cumulative mm converted to L/m²; actual data coverage not audited",
+      "source_status": "DERIVED_NOMINAL_YEAR_NOT_REPORTED_DAILY_MEASUREMENT",
+      "result": {
+        "status": "NOMINAL_GROSS_MODEL_ONLY",
+        "gross_L_m2_day": 0.051780821917808216,
+        "net_usable_L_m2_day": null,
+        "actual_LCOW": null
+      }
+    },
+    {
+      "id": "E017_KENYA_HIGH_NOMINAL",
+      "input": {
+        "cumulative_water_L": 25.3,
+        "collector_reference_area_m2": 1,
+        "calendar_days_observed": 365,
+        "water_origin": "dew_only",
+        "coverage_basis": "nominal_period"
+      },
+      "duration_basis": "one-year nominal convention; coverage not audited",
+      "source_status": "DERIVED_NOMINAL_YEAR_NOT_REPORTED_DAILY_MEASUREMENT",
+      "result": {
+        "status": "NOMINAL_GROSS_MODEL_ONLY",
+        "gross_L_m2_day": 0.06931506849315068,
+        "net_usable_L_m2_day": null,
+        "actual_LCOW": null
+      }
+    },
+    {
+      "id": "SYNTHETIC_EVENT",
+      "input": {
+        "cumulative_water_L": 2,
+        "collector_reference_area_m2": 1,
+        "calendar_days_observed": 10,
+        "event_days": 2,
+        "water_origin": "dew_only",
+        "coverage_basis": "synthetic_period"
+      },
+      "source_status": "SYNTHETIC_ONLY",
+      "result": {
+        "status": "SYNTHETIC_GROSS_ONLY",
+        "gross_L_m2_day": 0.2,
+        "net_usable_L_m2_day": null,
+        "actual_LCOW": null,
+        "event_day_fraction": 0.2,
+        "event_only_gross_L_m2_day": 1
+      }
+    },
+    {
+      "id": "SYNTHETIC_MIXED",
+      "input": {
+        "cumulative_water_L": 2,
+        "collector_reference_area_m2": 1,
+        "calendar_days_observed": 10,
+        "water_origin": "mixed_unknown",
+        "coverage_basis": "synthetic_period"
+      },
+      "source_status": "SYNTHETIC_ONLY",
+      "result": {
+        "status": "MIXED_PRECIPITATION_NOT_ATTRIBUTABLE",
+        "gross_L_m2_day": 0.2,
+        "net_usable_L_m2_day": null,
+        "actual_LCOW": null
+      }
+    }
+  ],
+  "checks": [
+    {
+      "name": "roof cumulative normalization",
+      "passed": true
+    },
+    {
+      "name": "large annual normalization",
+      "passed": true
+    },
+    {
+      "name": "Kenya nominal range ordered",
+      "passed": true
+    },
+    {
+      "name": "event yield and calendar yield differ",
+      "passed": true
+    },
+    {
+      "name": "mixed source not attributed",
+      "passed": true
+    },
+    {
+      "name": "unknown area blocks",
+      "passed": true
+    },
+    {
+      "name": "event days impossible",
+      "passed": true
+    },
+    {
+      "name": "zero days reject",
+      "passed": true
+    },
+    {
+      "name": "no usable yield or actual cost",
+      "passed": true
+    },
+    {
+      "name": "unmatched penalty blocked",
+      "passed": true
+    },
+    {
+      "name": "synthetic 42% reduction check",
+      "passed": true
+    },
+    {
+      "name": "nominal coverage not measured daily",
+      "passed": true
+    }
+  ],
+  "real_usable_yield": null,
+  "real_lcow": null,
+  "input_main": "33f1fdc3702d7c693eb9b86865e19b4ed0f531b9",
+  "sources": {
+    "E015": {
+      "creators": "G. Sharan; D. Beysens; I. Milimouk-Melnytchouk",
+      "doi": "https://doi.org/10.1016/j.jaridenv.2006.09.004",
+      "version": "Journal of Arid Environments 69(2), 259–269 (2007), abstract; dates checked in IIMA WP2005-12-05",
+      "precursor_url": "https://www.iima.ac.in/publication/study-dew-water-yields-galvanized-iron-roof-kothara-north-west-india",
+      "rights": "publication rights unverified; citation/selected fact and own calculation only",
+      "actual_usable_l": null,
+      "accessed": "2026-12-29"
+    },
+    "E016": {
+      "creators": "G. Sharan; O. Clus; S. Singh; M. Muselli; D. Beysens",
+      "doi": "https://doi.org/10.1016/j.jhydrol.2011.05.019",
+      "version": "Journal of Hydrology 405 (2011), 171–181; abstract and results/Table 2",
+      "article_pdf_reference": "https://www.desertcultivation.org/files/Dokument/stkond.pdf",
+      "rights": "Elsevier copyright retained; citation and limited facts only",
+      "reported_matched_large_reduction_fraction": 0.42,
+      "actual_usable_l": null,
+      "accessed": "2026-12-29"
+    },
+    "E017": {
+      "creators": "J. Tuure; A. Korpela; M. Hautala; M. Hakojärvi; H. Mikkola; M. Räsänen; J. Duplissy; P. Pellikka; T. Petäjä; M. Kulmala; L. Alakukku",
+      "doi": "https://doi.org/10.1016/j.agrformet.2019.06.012",
+      "version": "Agricultural and Forest Meteorology 276–277, 107613 (2019); abstract",
+      "rights": "accepted manuscript listed CC BY-NC-ND at https://researchportal.helsinki.fi/en/publications/comparison-of-surface-foil-materials-and-dew-collectors-location-/; citation/limited facts only",
+      "actual_usable_l": null,
+      "accessed": "2026-12-29"
+    },
+    "E018": {
+      "creators": "J. Tuure; A. Korpela; M. Hautala; H. Rautkoski; M. Hakojärvi; H. Mikkola; J. Duplissy; P. Pellikka; T. Petäjä; M. Kulmala; L. Alakukku",
+      "doi": "https://doi.org/10.1016/j.biosystemseng.2020.05.016",
+      "version": "Biosystems Engineering 196 (2020), 145–158; abstract",
+      "rights": "publication rights unverified; citation/limited synopsis only",
+      "finding": "Lab fixture results not reflected in arid field results; placement/material validation required",
+      "actual_usable_l": null,
+      "accessed": "2026-12-29"
+    }
+  }
+}
