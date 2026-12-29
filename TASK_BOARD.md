@@ -573,3 +573,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M01BC IN_PROGRESS: [Scaled passive solar field system absolute and normalized yield](docs/AW_M01BC_SCALED_SOLAR_FIELD_YIELD.md); verify source area definitions, matched mass recovery and long-term output.
 
 - AW-M02BD IN_PROGRESS: [Biomass sorbent paired collection versus material-only crossover](docs/AW_M02BD_BIOMASS_COLLECTION_CROSSOVER.md); compare matched residue costs, collected water and accepted outputs.
+
+- AW-M04AQ IN_PROGRESS: [Dew gravity collection and manual residual recovery boundary](docs/AW_M04AQ_KENYA_GRAVITY_MANUAL_SCOPE.md); measure gravity-only collection and paid/manual maintenance with lot quality.

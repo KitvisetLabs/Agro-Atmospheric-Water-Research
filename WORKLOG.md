@@ -809,3 +809,6 @@
 
 ## 2026-12-29 — AW-M02BD Biomass sorbent paired collection versus material-only crossover
 - [Biomass sorbent paired collection versus material-only crossover](docs/AW_M02BD_BIOMASS_COLLECTION_CROSSOVER.md): derived conditional recovery thresholds and explicit non-comparability.
+
+## 2026-12-29 — AW-M04AQ Dew gravity collection and manual residual recovery boundary
+- [Dew gravity collection and manual residual recovery boundary](docs/AW_M04AQ_KENYA_GRAVITY_MANUAL_SCOPE.md): source procedure and original ranking inversion example.
