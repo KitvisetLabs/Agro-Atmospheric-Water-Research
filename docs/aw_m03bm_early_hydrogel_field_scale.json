@@ -1,0 +1,11 @@
+{
+  "source": "https://doi.org/10.1021/acs.est.8b02852",
+  "dry_sorbent_g": 35,
+  "collected_g": 20,
+  "release_hours": 2.5,
+  "conditional_target_g": 3000,
+  "conditional_required_sorbent_g": 5250,
+  "material_cost_estimate_usd": 3.2,
+  "actual_daily_output": null,
+  "actual_accepted_cost": null
+}

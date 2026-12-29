@@ -857,3 +857,6 @@
 
 ## 2026-12-29 — AW-G03AI Dual utility acceptance and avoided cooling cost gate
 - [Dual utility acceptance and avoided cooling cost gate](docs/AW_G03AI_DUAL_UTILITY_ACCEPTED_COST.md): tested accepted-volume energy sensitivity and no free credit.
+
+## 2026-12-29 — AW-M03BM Early hydrogel prototype field scaling boundary
+- [Early hydrogel prototype field scaling boundary](docs/AW_M03BM_EARLY_HYDROGEL_FIELD_SCALE.md): derived proportional 5.25 kg sorbent requirement for single 3kg release.
