@@ -579,3 +579,5 @@ Use [CITATION.cff](CITATION.cff) for the owner-led original research repository 
 - [AW-M02BC: Raw succulent biomass sorption compared with silica gel](docs/AW_M02BC_RAW_SUCCULENT_BIOMASS.md) — low processing plant-based sorbent, uptake versus usable recovery.
 
 - [AW-M01BB: Sorption prototype design versus autonomous field stage](docs/AW_M01BB_DESERT_PROTOTYPE_STAGE.md) — separate continuous model yield, design annual target and actual autumn result.
+
+- [AW-M04AP: Greenhouse sorbent quality acute and aging endpoints](docs/AW_M04AP_GREENHOUSE_ACUTE_AGING_SCOPE.md) — acute leachate endpoint, short crop trial and humid-air aging are independent tests.

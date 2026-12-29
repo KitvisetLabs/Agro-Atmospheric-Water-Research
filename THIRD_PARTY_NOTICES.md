@@ -753,3 +753,6 @@ Naima Oumous, Abdelghani Koukouch, Mohamed Asbik (2025), https://doi.org/10.1016
 
 ## AW-M01BB sources
 Vladimír Zmrhal, Tomáš Matuška, Bořivoj Šourek (2024), https://doi.org/10.1016/j.energy.2024.133692 publisher abstract; Matuška, Zmrhal, Šourek, Wolf, Pelán (2020) https://doi.org/10.18086/eurosun.2020.12.05 §4, primary field source; accessed 2026-12-29, rights unverified, facts only.
+
+## AW-M04AP sources
+Menglu Wang, Buchun Liu, Enke Liu, Saud-uz Zafar, Joost Wellens, Marie-Laure Fauconnier, Caroline De Clerck, Xurong Mei (2026), https://doi.org/10.1016/j.cej.2026.174452, institutional pre-proof https://orbi.uliege.be/bitstream/2268/342684/1/1-s2.0-S138589472601911X-main.pdf §§3.4–3.5, accessed 2026-12-29; rights unverified, facts only.

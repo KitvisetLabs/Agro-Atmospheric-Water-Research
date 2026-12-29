@@ -563,3 +563,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M02BC IN_PROGRESS: [Raw succulent biomass sorption compared with silica gel](docs/AW_M02BC_RAW_SUCCULENT_BIOMASS.md); measure matched collected water and paid local biomass cycle cost.
 
 - AW-M01BB IN_PROGRESS: [Sorption prototype design versus autonomous field stage](docs/AW_M01BB_DESERT_PROTOTYPE_STAGE.md); recover matched continuous versus autonomous operation and actual annual volume.
+
+- AW-M04AP IN_PROGRESS: [Greenhouse sorbent quality acute and aging endpoints](docs/AW_M04AP_GREENHOUSE_ACUTE_AGING_SCOPE.md); obtain raw full intended-use analytes, chronic tests and repeated lot output.
