@@ -697,3 +697,5 @@ Use [CITATION.cff](CITATION.cff) for the owner-led original research repository 
 - [AW-M03BT: LiCl cellulose field capture, release and liquid collection discrepancy](docs/AW_M03BT_ZHU_RELEASE_COLLECTION_SCOPE.md) — LiCl cellulose field capture, release and liquid collection discrepancy.
 
 - [AW-M04BA: Nanjing pH and ionic burden are independent quality observations](docs/AW_M04BA_NANJING_PH_ION_SCOPE.md) — Nanjing pH and ionic burden are independent quality observations.
+
+- [AW-G03AQ: Sorbent material-only lifetime sensitivity versus field day](docs/AW_G03AQ_ZHU_MATERIAL_LIFETIME_SCOPE.md) — Sorbent material-only lifetime sensitivity versus field day.

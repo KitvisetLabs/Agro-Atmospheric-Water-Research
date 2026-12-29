@@ -973,3 +973,6 @@
 
 ## 2026-12-30 — AW-M04BA Nanjing pH and ionic burden are independent quality observations
 - [Nanjing pH and ionic burden are independent quality observations](docs/AW_M04BA_NANJING_PH_ION_SCOPE.md): Nanjing pH and ionic burden are independent quality observations; source-scoped checks, no local evidence.
+
+## 2026-12-30 — AW-G03AQ Sorbent material-only lifetime sensitivity versus field day
+- [Sorbent material-only lifetime sensitivity versus field day](docs/AW_G03AQ_ZHU_MATERIAL_LIFETIME_SCOPE.md): Sorbent material-only lifetime sensitivity versus field day; source-scoped checks, no local evidence.

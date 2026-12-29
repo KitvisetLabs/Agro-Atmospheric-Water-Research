@@ -930,3 +930,6 @@ Wenkai Zhu, Yun Zhang, Chi Zhang, Xiwei Shan et al. (2023), Communications Engin
 
 ## AW-M04BA sources
 Lei Hong, Bin Zhu, Xingna Yu, Shuangshuang Shi, Kui Chen, Li Xia (2019), Atmospheric Environment 211:226–233 DOI https://doi.org/10.1016/j.atmosenv.2019.05.008; abstract and Fig4 snippet. No full table copied.
+
+## AW-G03AQ sources
+Zhu et al. 2023 Communications Engineering DOI https://doi.org/10.1038/s44172-023-00082-3 primary p2/p7. Material cost and field figures only, no claim actual total cost.

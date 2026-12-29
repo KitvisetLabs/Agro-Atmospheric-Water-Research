@@ -1,0 +1,33 @@
+{
+  "id": "AW-G03AQ",
+  "status": "in_progress_source_scope",
+  "source": "https://doi.org/10.1038/s44172-023-00082-3",
+  "reported": {
+    "usd_kg": [
+      3.15,
+      5.86
+    ],
+    "first_liquid_l_kg": 3.65,
+    "lab_cycles": 20
+  },
+  "toy": {
+    "accepted_fraction": 0.8,
+    "assumed_days": [
+      20,
+      100
+    ]
+  },
+  "derived": {
+    "at20": [
+      0.05393835616438356,
+      0.10034246575342466
+    ],
+    "at100": [
+      0.010787671232876711,
+      0.020068493150684933
+    ]
+  },
+  "actual_field_life": null,
+  "actual_full_lcow": null,
+  "actual_accepted": null
+}

@@ -681,3 +681,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M03BT IN_PROGRESS: [LiCl cellulose field capture, release and liquid collection discrepancy](docs/AW_M03BT_ZHU_RELEASE_COLLECTION_SCOPE.md); Obtain Fig5 source mass timeline exact numerator denominator and paired collected-water quality.
 
 - AW-M04BA IN_PROGRESS: [Nanjing pH and ionic burden are independent quality observations](docs/AW_M04BA_NANJING_PH_ION_SCOPE.md); Obtain paired sample ions/pH and end-use acceptance, stratified by collector and season.
+
+- AW-G03AQ IN_PROGRESS: [Sorbent material-only lifetime sensitivity versus field day](docs/AW_G03AQ_ZHU_MATERIAL_LIFETIME_SCOPE.md); Obtain observed field durability, annual collected yield, acceptance and all costs before comparing.
