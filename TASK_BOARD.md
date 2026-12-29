@@ -459,3 +459,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M02AR IN_PROGRESS: [CAU-10 mixed-linker humidity tradeoff and membrane scope](docs/AW-M02AR-CAU10-MEMBRANE-SCOPE-2026-12-29.md); obtain isotherm raw data, cyclic working capacity and direct liquid collection.
 
 - AW-M01AP IN_PROGRESS: [Cactus fog crop delivery and incoming-flux boundary](docs/AW-M01AP-CACTUS-FOG-IRRIGATION-2026-12-29.md); obtain matched projected area, fog flux, atmospheric origin and actual root-zone water balance.
+
+- AW-M04AE IN_PROGRESS: [Building sorbent film durability and economic quality gate](docs/AW-M04AE-BUILDING-FILM-SAFETY-COST-2026-12-29.md); verify source accounting, actual site moisture and accepted irrigation water.

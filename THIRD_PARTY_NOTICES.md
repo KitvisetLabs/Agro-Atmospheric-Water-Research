@@ -597,3 +597,6 @@ Original source navigation tool; uses only existing indexed records and owner co
 
 ## AW-M01AP sources
 - X. Guo, G. Qian, C. Li, S. Liu, L. Jiang, Z. Dong (2026), Cactus-Mimetic Atmospheric Water Harvester for Fog Collection, Condensation, and Direct Irrigation, https://doi.org/10.1002/adfm.78356 (Wiley abstract accessed 2026-12-29; source data on request, rights not established, factual citation only).
+
+## AW-M04AE sources
+- Yuechao Chao, Junwei Liu, Zhihua Zhou, Yahui Du, Hailu Wei, Haibin Yang, Xueqing Yang, Cheng Wang, Zhenzhong Zeng, Hongzhi Cui, Jinyue Yan (2026), Solar-Driven Bifunctional Adsorption-Storage Films for Ultra-Fast Dehumidification and Freshwater Supply in Low-Carbon Buildings, https://doi.org/10.1002/advs.76145 ; institution record https://ira.lib.polyu.edu.hk/handle/10397/122164 CC BY 4.0, original analysis only, accessed 2026-12-29.

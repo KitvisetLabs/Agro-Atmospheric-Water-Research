@@ -1,0 +1,11 @@
+# AW-M04AE — Building sorbent film durability and economic quality gate
+
+Research owner Kanutsanan Pongpanna. AW-M04/AW-M03 supplemental building humidity recovery, linked to KC only where appropriate. Chao et al., [2026 primary article](https://doi.org/10.1002/advs.76145), accessed 29 Dec, [PolyU institution record](https://ira.lib.polyu.edu.hk/handle/10397/122164) explicitly CC BY 4.0. Original selected analysis, no figures copied.
+
+The article reports no visible macroscopic leakage after 60 cycles, ionic observations up to 200 cycles, and 1.56% adsorption performance loss under five-day high-PM exposure, 2.6% after simulated ten-year UV exposure. These have distinct denominators and stress procedures; neither particulate uptake robustness nor accelerated UV aging establishes actual decade field lifetime, water contaminant transfer or complete microbial suitability. Low measured lithium/chloride is limited analyte evidence, not general irrigation/drinking-water approval.
+
+The source reports material cost USD18.79/m², ambient water rate about 1.1 kg/m²/day, modeled annual building energy saving 29.9 kWh/m², and 48-day payback. These are not one measured economic cash-flow series. Holding output for 365 days would produce 401.5 kg/m² (about the paper's projected 400); not measured year. If cost were material-only and benefits constant, 48-day payback requires 0.3915 USD/m²/day (142.88/year). If entirely water benefit at 1.1 kg/day and all accepted, implied 0.3559 USD/kg; if all energy saving at 29.9 kWh/year, implied 4.78 USD/kWh. These are conditional inverse calculations, not actual prices or an explanation of source payback. Real benefits may include avoided dehumidification plus qualified water; no double credit and no transfer to outdoor farmer without comparable demand.
+
+## Handoff
+
+`aw_m04ae_building_film_safety_cost.json`; run `node --test scripts/check-aw-m04ae-building-film-safety-cost.mjs`. Obtain exact cost and savings inputs, treated water assays, indoor replenishment and outdoor moisture split, full airflow and actual service life. For KC, distinguish building humidity benefit from drinking/irrigation supply and whole-building simulation from measured water. Actual site rights and LCOW, payback remain null.

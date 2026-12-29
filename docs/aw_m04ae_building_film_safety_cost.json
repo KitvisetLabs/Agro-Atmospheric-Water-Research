@@ -1,0 +1,34 @@
+{
+  "status": "SOURCE_BUILDING_FILM_DISTINCT_ENDPOINTS",
+  "source": {
+    "authors": "Chao et al.",
+    "doi": "https://doi.org/10.1002/advs.76145",
+    "institution": "https://ira.lib.polyu.edu.hk/handle/10397/122164",
+    "license": "CC BY 4.0",
+    "accessed": "2026-12-29"
+  },
+  "reported": {
+    "material_USD_m2": 18.79,
+    "yield_kg_m2_d": 1.1,
+    "modeled_energy_kwh_m2_year": 29.9,
+    "payback_days": 48,
+    "visible_salt_leak_observation_cycles": 60,
+    "ion_checks_up_to_cycles": 200,
+    "polluted_adsorption_decrease": 0.0156,
+    "accelerated_uv_decrease": 0.026
+  },
+  "synthetic": {
+    "calendar_days": 365,
+    "constant_annual_yield": true,
+    "all_qualified": true,
+    "benefits_water_only_or_energy_only": true
+  },
+  "unknown": [
+    "payback cash-flow components and full installed cost",
+    "indoor source moisture replenishment and outside-air split",
+    "chemical and microbial eligibility including storage",
+    "actual service lifetime under co-exposures"
+  ],
+  "actual_lcow": null,
+  "actual_payback": null
+}

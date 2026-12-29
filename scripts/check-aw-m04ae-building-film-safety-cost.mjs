@@ -1,0 +1,5 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+const read=()=>JSON.parse(readFileSync(new URL('../docs/aw_m04ae_building_film_safety_cost.json',import.meta.url),'utf8'));
+const d=read(),r=d.reported;test("annualized output and payback conditional",()=>{assert(Math.abs(r.yield_kg_m2_d*365-401.5)<1e-9);assert(Math.abs(r.material_USD_m2/r.payback_days-r.material_USD_m2/48)<1e-9);assert(r.material_USD_m2*365/48>142&&r.material_USD_m2*365/48<144);assert(Math.abs(r.material_USD_m2/(r.yield_kg_m2_d*48)-.3558712121)<1e-8);assert(r.material_USD_m2*365/48/r.modeled_energy_kwh_m2_year>4.7)});test("different durability endpoints",()=>{assert(r.visible_salt_leak_observation_cycles===60&&r.ion_checks_up_to_cycles===200);assert(r.polluted_adsorption_decrease<r.accelerated_uv_decrease);assert(d.unknown.includes("chemical and microbial eligibility including storage"))});test("not field economics",()=>{assert(d.actual_lcow===null&&d.actual_payback===null);assert(d.synthetic.constant_annual_yield&&d.synthetic.all_qualified)})

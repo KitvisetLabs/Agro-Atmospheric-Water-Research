@@ -472,3 +472,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M02AR: CAU-10 mixed-linker humidity tradeoff and membrane scope](docs/AW-M02AR-CAU10-MEMBRANE-SCOPE-2026-12-29.md) — powder table and actual membrane prose distinguish adsorption from liquid.
 
 - [AW-M01AP: Cactus fog crop delivery and incoming-flux boundary](docs/AW-M01AP-CACTUS-FOG-IRRIGATION-2026-12-29.md) — wind-tunnel fog flux not field irrigation or dew calendar rate.
+
+- [AW-M04AE: Building sorbent film durability and economic quality gate](docs/AW-M04AE-BUILDING-FILM-SAFETY-COST-2026-12-29.md) — durability endpoints distinct; dehumidification and water payback separate.

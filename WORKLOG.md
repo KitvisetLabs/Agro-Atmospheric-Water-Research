@@ -632,3 +632,6 @@
 
 ## 2026-12-29 — AW-M01AP Cactus fog crop delivery and incoming-flux boundary
 - [Cactus fog crop delivery and incoming-flux boundary](docs/AW-M01AP-CACTUS-FOG-IRRIGATION-2026-12-29.md): reported collection flux and capture fraction imply a conditional inlet flux; soil-temperature condensation is distinct and not additive without paired provenance.
+
+## 2026-12-29 — AW-M04AE Building sorbent film durability and economic quality gate
+- [Building sorbent film durability and economic quality gate](docs/AW-M04AE-BUILDING-FILM-SAFETY-COST-2026-12-29.md): 48-day payback cannot be inferred from material price alone; 60/200-cycle and polluted uptake checks do not establish total water quality.
