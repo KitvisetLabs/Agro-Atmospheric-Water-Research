@@ -1,0 +1,63 @@
+{
+  "status": "SOURCE_DERIVED_PARTIAL_WITH_SYNTHETIC_COST",
+  "source": {
+    "creator": "Moradi Zavie Kord et al.",
+    "doi": "10.1016/j.agrformet.2025.110891",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0168192325005106",
+    "license": "CC BY-NC 4.0",
+    "locator": "§2.1–2.2, §3.1 Table 2, §4.4",
+    "accessed": "2026-12-29"
+  },
+  "field": {
+    "foil_m2": 0.972,
+    "wiped_m2": 0.87,
+    "calendar_days_methods": 85,
+    "calendar_days_caption": 88,
+    "dew_nights": 70,
+    "analyzed_nights": 54,
+    "reported_total_mm": {
+      "standard": 5.09,
+      "standard_wiped": 5.54,
+      "sandblast": 3.92,
+      "sandblast_wiped": 6.67
+    },
+    "sandblast_prose_mm": 3.94,
+    "estimated_daily_Wh": [
+      0.6,
+      1.3,
+      2.5,
+      6
+    ]
+  },
+  "scenario": {
+    "electricity_THB_kWh": 4,
+    "value_THB_L": 1,
+    "days": 85,
+    "quality_retention": 1,
+    "not_observed": true
+  },
+  "results": {
+    "incremental_L_same_surface": 2.673,
+    "incremental_L_best_unwiped": 1.53576,
+    "gain_best_pct": 31.04125736738703,
+    "energy_kWh": [
+      0.051,
+      0.1105,
+      0.2125,
+      0.51
+    ],
+    "allowance_THB": [
+      1.33176,
+      1.09376,
+      0.68576,
+      -0.50424
+    ]
+  },
+  "gates": {
+    "local": false,
+    "actual_energy": false,
+    "usable_quality": false,
+    "maintenance_cost": false,
+    "eligible_LCOW": false
+  }
+}

@@ -462,3 +462,6 @@
 - [Sorbent lifetime cycles: methodological correction and duty mismatch](docs/AW_M02AE_SORBENT_DUTY_KPI_2026-12-29.md): guideline 5–100 cycles/day 10y=18250–365000; observed hydrogel192 cycles/96 days not equivalent; hypothetical count at different duty covers only1.92–38.4 days.
 
 - 2026-12-29 ICT: Refreshed machine-readable navigation at exact snapshot `3e6c5760d36d61e7db8abbda2611af1d055a4dc2`; 138 packets, 423 blob identities, 140 structured records. New evidence remains bounded by source, method, and test status.
+
+## 2026-12-29 — AW-M01AI Field dew wiping: added water versus added energy and maintenance
+- [Field dew wiping: added water versus added energy and maintenance](docs/AW_M01AI_DEW_WIPING_INCREMENTAL_COST_2026-12-29.md): 6.67 versus best unwiped 5.09 mm gives 1.536 L per panel extra, not 70% versus best alternative; modeled energy and cost may reverse adoption.

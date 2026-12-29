@@ -444,3 +444,6 @@ Original source navigation tool; uses only existing indexed records and owner co
 
 ## AW-M02AE sources
 - Simon Ponton, David Brassard, Andres Felipe Sanchez Rendon, Seyedemad Alavitabari, Richard Boudreault, Émilie Bédard, Pierre-Luc Girard-Lauriault, Jason Robert Tavares, [AESR e202500258](https://doi.org/10.1002/aesr.202500258), online 2025/vol7 2026, [correction](https://doi.org/10.1002/aesr.70254) 18 Aug 2026, Table1 footnotes and §3.2; [institutional record](https://publications.polymtl.ca/68890/). Díaz-Marín et al [Nature Communications 17:3783](https://doi.org/10.1038/s41467-026-71987-8), Fig5. Rights subtype unverified, original numeric/method comparison only, accessed 29 Dec.
+
+## AW-M01AI sources
+- S. Moradi Zavie Kord, J. Tuure, M. Räsänen, S. Galambosi, L. Alakukku, Agricultural and Forest Meteorology 375 (2025) 110891, https://doi.org/10.1016/j.agrformet.2025.110891 ; published version, CC BY-NC 4.0 https://creativecommons.org/licenses/by-nc/4.0/ ; accessed 2026-12-29. Derived arithmetic and factual observations only, no images, prose, code or data redistribution; no commercial license inferred.

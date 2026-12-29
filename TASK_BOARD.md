@@ -361,3 +361,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M03AI IN_PROGRESS: [Hydrogel long-cycle durability, desorbed mass and cost floor](docs/AW_M03AI_HYDROGEL_LIFE_COST_2026-12-29.md); independent lifetime and safe condensed-water/actual whole-device cost with replacement and acceptance.
 
 - AW-M02AE IN_PROGRESS: [Sorbent lifetime cycles: methodological correction and duty mismatch](docs/AW_M02AE_SORBENT_DUTY_KPI_2026-12-29.md); record complete comparable seven indicators and actual use-cycle severity, do not treat equilibrium or static lifetime as dynamic proof.
+
+- AW-M01AI IN_PROGRESS: [Field dew wiping: added water versus added energy and maintenance](docs/AW_M01AI_DEW_WIPING_INCREMENTAL_COST_2026-12-29.md); resolve 85/88-day conflict, excluded nights and local maintenance/quality before LCOW.
