@@ -745,3 +745,5 @@ Use [CITATION.cff](CITATION.cff) for the owner-led original research repository 
 - [AW-M02BT: Two-TEC measured peak and input denominator](docs/AW_M02BT_LIU_TEC_POWER_SCOPE.md) — Two-TEC measured peak and input denominator.
 
 - [AW-M03BY: NCHH material capacity, kinetics and day output](docs/AW_M03BY_NCHH_RATE_CAPACITY_SCOPE.md) — NCHH material capacity, kinetics and day output.
+
+- [AW-M04BF: Kashan condensate metals and source discrepancies](docs/AW_M04BF_KASHAN_METAL_DECIMAL_SCOPE.md) — Kashan condensate metals and source discrepancies.

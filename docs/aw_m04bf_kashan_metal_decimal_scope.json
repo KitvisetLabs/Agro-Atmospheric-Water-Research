@@ -1,0 +1,27 @@
+{
+  "id": "AW-M04BF",
+  "owner": "Kanutsanan Pongpanna",
+  "source": "https://doi.org/10.5004/dwt.2022.28539",
+  "access": "2026-12-30",
+  "samples": 72,
+  "date_abstract": 2021,
+  "date_methods": 2020,
+  "raw_L_h": 0.83,
+  "cd_group": [
+    0.005,
+    0.005,
+    0.0052,
+    0.0052
+  ],
+  "cd_body": 0.00051,
+  "cd_historical_limit": 0.003,
+  "derived_cd_equal_mean": 0.0051,
+  "pb_group_range": [
+    0.03,
+    0.036
+  ],
+  "as_group": 0.04,
+  "historical_pb_as": 0.01,
+  "actual_accepted": null,
+  "raw_samples": null
+}

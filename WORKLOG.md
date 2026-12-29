@@ -1047,3 +1047,6 @@
 
 ## 2026-12-30 — AW-M03BY NCHH material capacity, kinetics and day output
 - [NCHH material capacity, kinetics and day output](docs/AW_M03BY_NCHH_RATE_CAPACITY_SCOPE.md): NCHH reported 0.94g/g at30% RH and 4.11g/g at80%, rate approximately .47 and .41g/g/h. Capacity ratio4.372 while rate ratio .8723. Dividing capacity by respective mean ra.
+
+## 2026-12-30 — AW-M04BF Kashan condensate metals and source discrepancies
+- [Kashan condensate metals and source discrepancies](docs/AW_M04BF_KASHAN_METAL_DECIMAL_SCOPE.md): 72 samples, 0.6–1.2 L/h mean .83; abstract dates summer2021 while methods mid-July–early Sep2020; retain conflict. Table4 Cd group means .0050–.0052 mg/L, but body mean ..

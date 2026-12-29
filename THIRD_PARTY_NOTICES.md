@@ -1002,3 +1002,6 @@ Liu, He, Hu, Chen, Wu, Xu & Li (2017), [publisher abstract](https://doi.org/10.1
 
 ## AW-M03BY sources
 Zhu, Yu, Li, Li, Zhan, Li, Mo, Sun & Zhang (2024), [publisher abstract](https://doi.org/10.1016/j.nanoen.2024.109471); no article redistribution, numerical facts and original arithmetic.
+
+## AW-M04BF sources
+Miranzadeh, Rabbani, Mostafaii, Akbari, Hesami Arani & Mohebbi (2022), [primary PDF](https://www.deswater.com/DWT_articles/vol_261_papers/261_2022_249.pdf), pp249–253 and Table4; https://doi.org/10.5004/dwt.2022.28539. PDF all rights reserved despite publisher OA label; citation and numerical facts only.

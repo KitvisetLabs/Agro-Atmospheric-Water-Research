@@ -729,3 +729,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M02BT IN_PROGRESS: [Two-TEC measured peak and input denominator](docs/AW_M02BT_LIU_TEC_POWER_SCOPE.md); retrieve primary full table and determine meter boundary and repeated actual water output.
 
 - AW-M03BY IN_PROGRESS: [NCHH material capacity, kinetics and day output](docs/AW_M03BY_NCHH_RATE_CAPACITY_SCOPE.md); obtain paired field per-cycle uptake/condensate and actual material costs.
+
+- AW-M04BF IN_PROGRESS: [Kashan condensate metals and source discrepancies](docs/AW_M04BF_KASHAN_METAL_DECIMAL_SCOPE.md); independently verify table and dates, retrieve lab observations and current intended-use quality criteria.
