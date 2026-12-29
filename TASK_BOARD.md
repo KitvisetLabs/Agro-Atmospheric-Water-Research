@@ -147,3 +147,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M02H IN_PROGRESS: [high-flux source contrast](docs/AW_M02H_HIGH_FLUX_BOUNDARY_AUDIT_2026-12-29.md); 13 assertions, actual water source/area/energy/cost unresolved.
 
 - AW-M03G IN_PROGRESS: [Sharjah annual source cost audit](docs/AW_M03G_ANNUAL_ELECTRICITY_COST_2026-12-29.md); 16 tests, historical electricity-only cost, actual annual paired totals and local LCOW null.
+
+- AW-M04F IN_PROGRESS: [EPA microbial evidence scope](docs/AW_M04F_MICROBIAL_CENSORING_SOURCE_2026-12-29.md); 14 assertions, source specific adverse finding and qualified local quality/cost null.

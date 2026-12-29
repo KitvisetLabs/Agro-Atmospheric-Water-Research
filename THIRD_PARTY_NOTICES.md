@@ -111,3 +111,6 @@ Do not interpret an empty table as confirmation that the repository contains no 
 
 ## AW-M03G source reference
 - E047 Fahad Faraz Ahmad, Chaouki Ghenai, Mayyada Al Bardan, Michael Bourgon, Abdallah Shanableh, [Case Studies in Chemical and Environmental Engineering 6,100270 (2022)](https://doi.org/10.1016/j.cscee.2022.100270); explicit electricity cost in §4.3, Creative Commons indicated with exact grant unverified, cite limited source facts only. Accessed 2026-12-29.
+
+## AW-M04F source
+- E048 Michael Jahne, Stacy Pfaller, Dawn King, Jay Garland, Chris Impellitteri, [US EPA/600/R-18/379 (2018)](https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=P1012VQG.txt) and [EPA technical brief (2019)](https://www.epa.gov/sites/default/files/2019-11/documents/awg_technical_brief_final_05nov19.pdf); official source limited facts/independent calculations, cooperative research disclosure, no endorsement. Accessed 2026-12-29.

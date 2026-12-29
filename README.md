@@ -157,3 +157,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M02H: high-flux sorption and greenhouse recycling source boundaries](docs/AW_M02H_HIGH_FLUX_BOUNDARY_AUDIT_2026-12-29.md) — distinct field reports, latent-load screen, water source unresolved.
 
 - [AW-M03G: source annual electricity-only cost and zero-output intervals](docs/AW_M03G_ANNUAL_ELECTRICITY_COST_2026-12-29.md) — observed year variation and synthetic ratio-of-totals gate; actual Thai LCOW unknown.
+
+- [AW-M04F: microbial censoring/source quality scope audit](docs/AW_M04F_MICROBIAL_CENSORING_SOURCE_2026-12-29.md) — actual inhibited assays and below-quantification results differ; no local release.

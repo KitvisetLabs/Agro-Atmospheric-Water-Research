@@ -1,0 +1,47 @@
+{
+  "task_id": "AW-M04F",
+  "input_main": "b1dd478a4d1628d7a4e586bd93105e8e3b07fbd5",
+  "source": {
+    "id": "E048",
+    "authors": "Michael Jahne, Stacy Pfaller, Dawn King, Jay Garland, Chris Impellitteri",
+    "url": "https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=P1012VQG.txt",
+    "brief": "https://www.epa.gov/sites/default/files/2019-11/documents/awg_technical_brief_final_05nov19.pdf",
+    "version": "US EPA EPA/600/R-18/379, September 2018, report §§2–5, Table4, Fig.1 footnote, Table5",
+    "rights": "US EPA official government report; cite factual observations only, do not imply endorsement",
+    "accessed": "2026-12-29",
+    "disclosure": "cooperative research agreement with Watergen USA; manufacturer-supplied data separate from direct EPA QA-controlled observations"
+  },
+  "qPCR_sample_rows": {
+    "raw_blq": 8,
+    "treated_blq": 6,
+    "treated_inhibited": 4,
+    "targets_per_row": 3,
+    "reported_Loq_gene_copies_L": {
+      "M_avium": 50,
+      "M_intracellulare": 50,
+      "L_pneumophila_serogroup1": 100
+    }
+  },
+  "HPC": {
+    "treated_above_surface_water_reference_count": 9,
+    "treated_sample_count": 10,
+    "reference_CFU_mL": 500,
+    "reference_applies_to_AWG": false,
+    "raw_tntc_lower_CFU_mL": 50000,
+    "treated_tntc_lower_CFU_mL": 5000
+  },
+  "derived": {
+    "treated_inhibited_fraction": 0.4,
+    "total_qPCR_rows": 18,
+    "total_target_entries_BLQ": 42,
+    "total_target_entries_inhibited": 12,
+    "treated_HPC_above_comparator_fraction": 0.9
+  },
+  "measured_treated_ec_uS_cm_range": [
+    18,
+    114
+  ],
+  "actual_local_qualified_microbe_criteria": null,
+  "actual_local_quality": null,
+  "actual_LCOW": null
+}

@@ -118,3 +118,6 @@
 
 ## 2026-12-29 — AW-M03G historical active device annual cost
 - [Ahmad et al. 2022 source](https://doi.org/10.1016/j.cscee.2022.100270), [audit and original aggregation fixture](docs/AW_M03G_ANNUAL_ELECTRICITY_COST_2026-12-29.md); electricity-only cost reproduced, zero-output energy not imputed; 16 checks.
+
+## 2026-12-29 — AW-M04F source microbial quality evidence
+- [EPA 2018 report](https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=P1012VQG.txt), [audit and guard](docs/AW_M04F_MICROBIAL_CENSORING_SOURCE_2026-12-29.md): actual 4/10 treated inhibited, comparator only; 14 checks. No local result.
