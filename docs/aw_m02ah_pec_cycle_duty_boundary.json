@@ -1,0 +1,49 @@
+{
+  "status": "SOURCE_LAB_AND_FIELD_DUTY_ARITHMETIC",
+  "research_owner": "Kanutsanan Pongpanna",
+  "source": {
+    "creator": "Seung-Hwan Oh, Incheol Heo, Won Cheol Yoo, Soo-Hyung Choi",
+    "doi": "10.1002/adfm.202527341",
+    "url": "https://advanced.onlinelibrary.wiley.com/doi/full/10.1002/adfm.202527341",
+    "license": "open access, precise license not verified",
+    "locator": "§2.3, §2.4, Fig.4, Fig.5, §4.5",
+    "accessed": "2026-12-29"
+  },
+  "lab": {
+    "cycles": 24,
+    "total_L_kg": 4.48,
+    "uptake_approx_g_g_cycle": 0.18,
+    "release_min": 45,
+    "adsorption_min": 15
+  },
+  "field": {
+    "cycles": 9,
+    "reported_L_kg": [
+      1.37,
+      1.25,
+      1.31
+    ],
+    "bottle_mL": 183,
+    "sorbent_g_methods": 133,
+    "sorbent_g_caption": 133.20000000000002,
+    "body_date": "2024-06-20",
+    "caption_date": "2024-01-20",
+    "small_trial_cycles": 10,
+    "small_trial_L_kg": 1.69
+  },
+  "derived": {
+    "cycle_factor": 0.8154761904761905,
+    "duty_factor": 0.375,
+    "daily_factor": 0.3058035714285714,
+    "bottle_L_kg": 1.3759398496240602,
+    "replicate_mean_L_kg": 1.31,
+    "lab_uptake_nominal": 4.32
+  },
+  "gates": {
+    "matched_conditions": false,
+    "raw_cycle_mass": false,
+    "field_life": false,
+    "local_quality": false,
+    "LCOW": false
+  }
+}

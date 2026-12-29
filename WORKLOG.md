@@ -499,3 +499,6 @@
 - [Reciprocal KC condensate storage and Pangola acceptance gates](docs/AW_G03U_KC_PG_STORAGE_AND_ACCEPTANCE_2026-12-29.md): KC gross fill 6.35/103.85 days not residence; synthetic isolated two-week 5-day versus7-day schedules overflow1500/3580L; PG both .8 quality fractions retain 19-use threshold.
 
 - 2026-12-29 ICT: Refreshed navigation at `6e4066e936f99c7dd9118033e786d26deeec2d7b`; 149 packets, 456 blob identities, 151 records. Exact sources, quality and deployment boundaries retained.
+
+## 2026-12-29 — AW-M02AH Hourly sorbent cycles: field duty versus laboratory total
+- [Hourly sorbent cycles: field duty versus laboratory total](docs/AW_M02AH_PEC_CYCLE_DUTY_BOUNDARY_2026-12-29.md): 4.48 L/kg lab24 cycles versus1.37 field9; normalized cycle yield factor .8155 and duty .375 explain arithmetic daily factor .3058; field bottle 183mL from133g.

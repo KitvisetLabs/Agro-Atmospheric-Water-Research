@@ -477,3 +477,6 @@ Original source navigation tool; uses only existing indexed records and owner co
 
 ## AW-G03U sources
 - Woo-García et al., Sustainability (2026) 18(16)8427 https://doi.org/10.3390/su18168427 CC BY 4.0; reciprocal KitvisetLabs KC 87c49fc307187c408aefdc79731d3aba4f3d1927; PG decd0f99084633fdf560db46a428c8e28c41fa87; DLD2009 authors จีระศักดิ์ ชอบแต่ง, สมพล ไวปัญญา, วารุณี พานิชผล https://nutrition.dld.go.th/images/research/research2552.pdf#page=152 rights unverified. Source facts and original synthetic arithmetic, accessed 2026-12-29.
+
+## AW-M02AH sources
+- Seung-Hwan Oh, Incheol Heo, Won Cheol Yoo, Soo-Hyung Choi (2026), Advanced Functional Materials 36:e27341 https://doi.org/10.1002/adfm.202527341 ; publisher open access, precise license grant unverified, §2.3–2.4 and Fig.4–5; accessed 2026-12-29; selected facts and original calculations.
