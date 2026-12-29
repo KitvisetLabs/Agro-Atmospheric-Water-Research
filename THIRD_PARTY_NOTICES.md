@@ -783,3 +783,6 @@ Russell, Webster, Abadam, Fisher, Campbell, Atchley, Radius, Eisenman, Apodaca-S
 
 ## AW-M02BE sources
 Muhtadi Idrees, Emanuela Mastronardo, Elpida Piperopoulos, Candida Milone, Luigi Calabrese (2025), https://doi.org/10.3390/app15116097 primary §3.2–3.3 and conclusion, accessed 2026-12-29; MDPI open article, precise reuse grant not established here, factual values and original arithmetic.
+
+## AW-M01BD sources
+Sartipizadeh, Mohammadizadeh, Antonini & Akbari (2025), https://doi.org/10.1002/adem.202402378, full publisher PDF https://boa.unimib.it/handle/10281/532262 §§3.2–3.4, CC Attribution stated, facts only; accessed 2026-12-29.

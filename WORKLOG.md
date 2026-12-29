@@ -824,3 +824,6 @@
 
 ## 2026-12-29 — AW-M02BE HF-free MIL-100 Fe pressure-unit and washing scope
 - [HF-free MIL-100 Fe pressure-unit and washing scope](docs/AW_M02BE_MIL100_PRESSURE_UNIT.md): 1000x pressure discrepancy flag and paired washing texture ratios.
+
+## 2026-12-29 — AW-M01BD Steel fog mesh wetting versus drainage metric scope
+- [Steel fog mesh wetting versus drainage metric scope](docs/AW_M01BD_FOG_WETTING_DRAINAGE_SCOPE.md): recomputed hysteresis and tested nonidentity of drainage speed and water yield.

@@ -1,0 +1,5 @@
+# AW-M01BD — Wetting and drainage are different from total capture
+
+Owner/workstream AW-M01; IN_PROGRESS. Sartipizadeh, Mohammadizadeh, Antonini & Akbari (2025), [primary §§3.2–3.4](https://doi.org/10.1002/adem.202402378), Cu-coated advancing/receding angles133/83 deg (hysteresis50); modified147/130 deg (17, 66% lower). Reported modified droplet drainage about3× faster than steel and5× than Cu-coated, but measured lab collection rate580 vs418 and283mg/cm²/h, ratios1.3876 and2.0495, not factors3/5. Thus faster droplet detachment is not interchangeable with total collection per area, generated fog recovery, usable volume or lifetime. Source study prior AW-M01S recorded generated fog and comparative gross rates; this increment isolates metric mismatch. Field wetting persistence, leaching, material maintenance and collection cost unknown. No chemical preparation, design approval or real field claim. Accessed 2026-12-29; CC Attribution stated, numerical facts and original arithmetic.
+
+Run `node --test scripts/aw_m01bd_fog_wetting_drainage_scope.test.mjs`. Next matched natural fog, source water mass, droplet flux, wetting and output quality under aging, actual cost.

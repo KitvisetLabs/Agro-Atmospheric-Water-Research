@@ -583,3 +583,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M04AR IN_PROGRESS: [Particulate transfer statistical display consistency audit](docs/AW_M04AR_PM_STATISTICAL_DISPLAY.md); verify final supplemental model definitions and covariance/scale.
 
 - AW-M02BE IN_PROGRESS: [HF-free MIL-100 Fe pressure-unit and washing scope](docs/AW_M02BE_MIL100_PRESSURE_UNIT.md); verify original isobar units and actual complete cycle/usable collection.
+
+- AW-M01BD IN_PROGRESS: [Steel fog mesh wetting versus drainage metric scope](docs/AW_M01BD_FOG_WETTING_DRAINAGE_SCOPE.md); measure natural fog flow, matched droplet mass/drainage and long-run safety.

@@ -1,0 +1,18 @@
+{
+  "doi": "10.1002/adem.202402378",
+  "cu": {
+    "adv": 133,
+    "rec": 83,
+    "rate": 283
+  },
+  "modified": {
+    "adv": 147,
+    "rec": 130,
+    "rate": 580
+  },
+  "steelRate": 418,
+  "drainFactorModVsSteel": 3,
+  "drainFactorModVsCu": 5,
+  "actualFieldUptime": null,
+  "actualWaterQuality": null
+}
