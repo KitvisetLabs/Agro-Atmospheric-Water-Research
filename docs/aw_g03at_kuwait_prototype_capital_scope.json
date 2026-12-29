@@ -1,0 +1,25 @@
+{
+  "id": "AW-G03AT",
+  "status": "in_progress_source_scope",
+  "source": "https://doi.org/10.3390/atmos14020276",
+  "reported": {
+    "prototype_usd": 550,
+    "field_l_per8h": 0.231,
+    "chamber_l_per8h": 0.405,
+    "model_l_per8h": 0.437
+  },
+  "toy": {
+    "days": 365,
+    "q": 0.8,
+    "cycles_per_day": 1
+  },
+  "derived": {
+    "field_capex_l": 8.153946510110893,
+    "chamber_capex_l": 4.650769490952139,
+    "model_capex_l": 4.310209711294317,
+    "field_model_cost_ratio": 1.8917748917748918
+  },
+  "actual_lifetime": null,
+  "actual_full_cost": null,
+  "actual_accepted": null
+}

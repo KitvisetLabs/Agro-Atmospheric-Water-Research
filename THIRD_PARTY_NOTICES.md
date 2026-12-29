@@ -975,3 +975,6 @@ Schweng, Mayer, Galehdari, Weiland, Woodward (2023), Small19:e2304562 DOI https:
 
 ## AW-M04BD sources
 Sträter, Westbeld, Klemm (2010) Environmental Science and Pollution Research DOI https://doi.org/10.1007/s11356-010-0343-x; related 2009 authors poster https://www.uni-muenster.de/imperia/md/content/landschaftsoekologie/klima/pdf/09_straetereac2009.pdf#page=1 same campaign not independent; selected facts only.
+
+## AW-G03AT sources
+Alenezi, Jung, Alabaiadly (2023), DOI https://doi.org/10.3390/atmos14020276 Methods/Table5/6, CC BY4.0; original arithmetic, prototype includes measurement equipment.

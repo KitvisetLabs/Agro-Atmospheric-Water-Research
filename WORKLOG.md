@@ -1020,3 +1020,6 @@
 
 ## 2026-12-30 — AW-M04BD Atacama event chemistry, pH and dependent source scope
 - [Atacama event chemistry, pH and dependent source scope](docs/AW_M04BD_ATACAMA_FIRST_FLUSH_ACIDITY_SCOPE.md): Atacama event chemistry, pH and dependent source scope; source-scoped checks, no local evidence.
+
+## 2026-12-30 — AW-G03AT Kuwait prototype capital-only denominator sensitivity
+- [Kuwait prototype capital-only denominator sensitivity](docs/AW_G03AT_KUWAIT_PROTOTYPE_CAPITAL_SCOPE.md): Kuwait prototype capital-only denominator sensitivity; source-scoped checks, no local evidence.
