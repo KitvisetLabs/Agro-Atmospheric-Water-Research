@@ -1,0 +1,21 @@
+{
+  "source": "https://doi.org/10.1016/j.jhydrol.2011.05.019",
+  "installation_excl_labor_usd": 3100,
+  "foil_usd": 1000,
+  "foil_years": [
+    3,
+    4
+  ],
+  "other_life": [
+    10,
+    15
+  ],
+  "model_annual_dew_usd": 520,
+  "assumed_dew_l": 7000,
+  "measured_dew_l": 6545,
+  "model_combined_usd": 580,
+  "scenario_rain_l": 85000,
+  "market_usd_l": 0.22,
+  "electricity_excluded": true,
+  "actual_accepted_l": null
+}

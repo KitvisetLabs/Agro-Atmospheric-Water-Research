@@ -496,3 +496,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M02AU: Ionic foams reverse lab uptake and outdoor water ranking](docs/AW-M02AU-IONIC-FOAM-RANK-2026-12-29.md) — Kong 2026 paired formulation lab uptake versus independently reported field daily output.
 
 - [AW-M01AT: Large dew ridge denominator audit and scale penalty](docs/AW-M01AT-KUTCH-RIDGE-SCALE-2026-12-29.md) — 2007 field data show distinct area denominators and ambiguous 42% source wording.
+
+- [AW-M03AY: Kutch dew-only versus combined rain cost denominator](docs/AW-M03AY-KUTCH-DEW-RAIN-COST-2026-12-29.md) — same historical model separates measured dew, assumed output and rain-only additions.

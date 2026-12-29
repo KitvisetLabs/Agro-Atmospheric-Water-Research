@@ -483,3 +483,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M02AU IN_PROGRESS: [Ionic foams reverse lab uptake and outdoor water ranking](docs/AW-M02AU-IONIC-FOAM-RANK-2026-12-29.md); obtain paired mass histories, measured release, collection and salt concentration.
 
 - AW-M01AT IN_PROGRESS: [Large dew ridge denominator audit and scale penalty](docs/AW-M01AT-KUTCH-RIDGE-SCALE-2026-12-29.md); obtain event-level paired values and drainage-loss measurements.
+
+- AW-M03AY IN_PROGRESS: [Kutch dew-only versus combined rain cost denominator](docs/AW-M03AY-KUTCH-DEW-RAIN-COST-2026-12-29.md); separate lifecycle cost allocation and accepted volume for each source.

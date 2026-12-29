@@ -674,3 +674,6 @@
 
 ## 2026-12-29 — AW-M01AT Large dew ridge denominator audit and scale penalty
 - [Large dew ridge denominator audit and scale penalty](docs/AW-M01AT-KUTCH-RIDGE-SCALE-2026-12-29.md): annual-like total cannot be daily; trough exclusion changes denominator, not observed volume.
+
+## 2026-12-29 — AW-M03AY Kutch dew-only versus combined rain cost denominator
+- [Kutch dew-only versus combined rain cost denominator](docs/AW-M03AY-KUTCH-DEW-RAIN-COST-2026-12-29.md): combined price cannot be transferred to atmospheric dew-only.

@@ -633,3 +633,6 @@ Hao Kong et al., Chemical Engineering Journal 546 (2026) 180479, https://doi.org
 
 ## AW-M01AT sources
 G. Sharan, O. Clus, S. Singh, M. Muselli, D. Beysens (2011), Journal of Hydrology 405, 171–181, https://doi.org/10.1016/j.jhydrol.2011.05.019; author paper https://www.desertcultivation.org/files/Dokument/stkond.pdf pp179–180, accessed 2026-12-29, Elsevier all rights reserved; only selected facts and independent arithmetic.
+
+## AW-M03AY sources
+Sharan et al. 2011 https://doi.org/10.1016/j.jhydrol.2011.05.019, https://www.desertcultivation.org/files/Dokument/stkond.pdf#page=10 section 4.5, accessed 2026-12-29. All rights reserved; facts only.
