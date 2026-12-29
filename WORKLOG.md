@@ -389,3 +389,6 @@
 
 ## 2026-12-29 — AW-G03M PV atmospheric water saffron field trial: crop benefit versus negative economics
 - [PV atmospheric water saffron field trial: crop benefit versus negative economics](docs/AW_G03M_SAFFRON_PV_ECONOMIC_BOUNDARY_2026-12-29.md): source abstract qualitative crop outcomes and negative return; unit conversion counterexamples for water versus crop denominator, no local estimates.
+
+## 2026-12-29 — AW-M02AA Thai durian fog-AWG field trial: paired statistics consistency gate
+- [Thai durian fog-AWG field trial: paired statistics consistency gate](docs/AW_M02AA_DURIAN_PAIRED_STATS_2026-12-29.md): Table 2/text 1.5 vs .15 SD; variance triangle and paired t recomputation flag both readings; 1.9 L/day amount separate from 4.2 L/day optimal.

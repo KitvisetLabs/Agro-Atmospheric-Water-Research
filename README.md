@@ -328,3 +328,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M02Z: MOF percentile projection versus cycling and collected-water evidence](docs/AW_M02Z_MOF_PERCENTILE_PROJECTION_2026-12-29.md) — small powder-derived model ranks cobalt above nickel by mass but stability differs; not actual liquid delivery.
 
 - [AW-G03M: PV atmospheric water saffron field trial: crop benefit versus negative economics](docs/AW_G03M_SAFFRON_PV_ECONOMIC_BOUNDARY_2026-12-29.md) — actual two-bed agricultural demonstration reports comparable quality but negative economic return and ambiguous energy denominator.
+
+- [AW-M02AA: Thai durian fog-AWG field trial: paired statistics consistency gate](docs/AW_M02AA_DURIAN_PAIRED_STATS_2026-12-29.md) — 90-day actual Thai experiment reports promising hybrid water but printed SD and paired t statistic are incompatible under matched samples.

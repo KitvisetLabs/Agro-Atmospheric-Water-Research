@@ -375,3 +375,6 @@ Original source navigation tool; uses only existing indexed records and owner co
 
 ## AW-G03M sources
 - Ali Heydari, Hassan Feizi, Hossein Sahabi, Masoud Goharimanesh, [Energy Nexus 22:100710](https://doi.org/10.1016/j.nexus.2026.100710), June 2026, primary [publisher abstract](https://www.sciencedirect.com/science/article/pii/S2772427126000823), accessed 29 Dec; Creative Commons label, subtype unverified at publisher; facts only, underlying data on request.
+
+## AW-M02AA sources
+- Panisara Hadkhuntod, Samran Wanon, Rojjana Muangsan, [Engineering and Technology Horizons 43(2):430201](https://doi.org/10.55003/ETH.430201), 24 Apr 2026, [publisher PDF](https://ph01.tci-thaijo.org/index.php/lej/article/download/265651/175869/1064067) pp7,10–11, CC BY-NC-ND 4.0, accessed 29 Dec. Factual numbers and original analysis; no copied table, figure or text adaptation.

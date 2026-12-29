@@ -1,0 +1,20 @@
+{
+  "status": "published_thai_field_paired_statistics_conflict",
+  "source": "https://doi.org/10.55003/ETH.430201",
+  "days": 90,
+  "seedlings": 15,
+  "fog_L_day": 0.7,
+  "fog_SD": 0.22,
+  "awg_L_day": 1.2,
+  "awg_SD_table": 1.5,
+  "awg_SD_body": 0.15,
+  "total_L_day": 1.9,
+  "total_SD": 0.35,
+  "paired_t": 8.64,
+  "reported_optimal_L_day": 4.2,
+  "reported_kWh_day": 0.3,
+  "reservoir_present_in_comparison": true,
+  "actual_local_L": null,
+  "actual_quality": null,
+  "paired_daily_raw": null
+}

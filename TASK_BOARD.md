@@ -315,3 +315,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M02Z IN_PROGRESS: [MOF percentile projection versus cycling and collected-water evidence](docs/AW_M02Z_MOF_PERCENTILE_PROJECTION_2026-12-29.md); retrieve paired scaled water recovery, stability under field service and qualified leaching/quality evidence.
 
 - AW-G03M IN_PROGRESS: [PV atmospheric water saffron field trial: crop benefit versus negative economics](docs/AW_G03M_SAFFRON_PV_ECONOMIC_BOUNDARY_2026-12-29.md); obtain underlying water-volume and crop-output energy inventory; never promote ambiguous MJ per gram to AWG water SEC.
+
+- AW-M02AA IN_PROGRESS: [Thai durian fog-AWG field trial: paired statistics consistency gate](docs/AW_M02AA_DURIAN_PAIRED_STATS_2026-12-29.md); retrieve deidentified paired daily yield/energy and reservoir input series, qualified use and source statistics correction.
