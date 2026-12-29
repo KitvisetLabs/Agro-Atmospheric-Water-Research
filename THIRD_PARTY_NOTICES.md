@@ -582,3 +582,6 @@ Original source navigation tool; uses only existing indexed records and owner co
 
 ## AW-M02AQ sources
 - Guangchao Wei, Longkun Zhou, Wenjun Ying, Jiayun Wang, Efficient Atmospheric Water Harvesting via an Internal-Circulation System Integrating a Foamed-Hydrogel Sorbent, https://doi.org/10.1016/j.energy.2026.143135 (publisher preview available accessed 2026-12-29, issue date 2026-12-30; precise license not verified, cite facts only).
+
+## AW-M04AD sources
+- Xinjie Ma, Yue Lin, Zhenhui Chen, Jiaqi Li, Ming Yang, Daolun Feng (2026), Corona discharge condensation with hydrophobic surface for enhanced droplet nucleation enables efficient and bactericidal atmospheric water harvesting, https://doi.org/10.1016/j.jece.2025.120512 (publisher preview accessed 2026-12-29, rights not established, factual reference only). WHO, Guidelines for drinking-water quality, fourth edition incorporating first–third addenda, microbial aspects Table 7.10, https://cdn.who.int/media/docs/default-source/wash-documents/water-safety-and-quality/dwq-guidelines-4/gdwq_4ed_with_third-addenda_microbial-aspects.pdf#page=41 (accessed 2026-12-29; reference only, no reproduced table).

@@ -615,3 +615,6 @@
 
 ## 2026-12-29 — AW-M02AQ Foamed hydrogel fan-assisted yield and electricity break-even
 - [Foamed hydrogel fan-assisted yield and electricity break-even](docs/AW-M02AQ-FOAMED-HYDROGEL-FAN-BUDGET-2026-12-29.md): forced circulation gain 30.5% provides an explicit upper relative energy budget, not a passive or field efficiency claim.
+
+## 2026-12-29 — AW-M04AD Disinfection claim vs organism-specific verification
+- [Disinfection claim vs organism-specific verification](docs/AW-M04AD-COLONY-COUNT-QUALITY-BOUNDARY-2026-12-29.md): 75% reported count reduction is 0.602 log, not a verified fecal indicator or actual drinking-water qualification; peak energy boundary unresolved.

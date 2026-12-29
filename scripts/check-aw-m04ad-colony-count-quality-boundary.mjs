@@ -1,0 +1,5 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+const read=()=>JSON.parse(readFileSync(new URL('../docs/aw_m04ad_colony_count_quality_boundary.json',import.meta.url),'utf8'));
+const d=read(),r=d.reported;const sec=1000/r.g_per_kwh;test("count reduction not organism-specific clearance",()=>{assert((r.untreated_cfu_ml-r.treated_cfu_ml)/r.untreated_cfu_ml===.75);assert(Math.abs(Math.log10(r.untreated_cfu_ml/r.treated_cfu_ml)-.6020599913)<1e-9);assert(d.unknown.includes("E. coli or thermotolerant coliform per 100 mL"))});test("specific yield is reciprocal energy per mass",()=>{assert(Math.abs(sec-1.351351351)<1e-8);assert(Math.abs(sec/(1-r.energy_claim_reduction_fraction)-2.7027027)<1e-8);assert(Math.abs(r.peak_kg_m2_h*sec-42.74324324)<1e-6)});test("peak maintenance is not three-day integral",()=>{assert(Math.abs(r.post_3day_max_kg_m2_h/r.peak_kg_m2_h-.9355042681)<1e-8);assert(d.unknown.includes("time-integrated 3-day yield"))});test("no water acceptance",()=>{assert(d.actual_accepted_water===null&&d.actual_lcow===null);assert(d.unknown.length===5)})

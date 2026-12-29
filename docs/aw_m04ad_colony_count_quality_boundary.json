@@ -1,0 +1,27 @@
+{
+  "status": "SOURCE_CLAIM_REVIEW_NOT_WATER_QUALIFICATION",
+  "source": {
+    "authors": "Ma et al.",
+    "doi": "https://doi.org/10.1016/j.jece.2025.120512",
+    "accessed": "2026-12-29",
+    "scope": "abstract and introduction preview",
+    "who": "https://cdn.who.int/media/docs/default-source/wash-documents/water-safety-and-quality/dwq-guidelines-4/gdwq_4ed_with_third-addenda_microbial-aspects.pdf#page=41"
+  },
+  "reported": {
+    "untreated_cfu_ml": 320,
+    "treated_cfu_ml": 80,
+    "peak_kg_m2_h": 31.63,
+    "post_3day_max_kg_m2_h": 29.59,
+    "g_per_kwh": 740,
+    "energy_claim_reduction_fraction": 0.5
+  },
+  "unknown": [
+    "CFU organism and assay specificity",
+    "E. coli or thermotolerant coliform per 100 mL",
+    "chemical and process byproduct screening",
+    "paired full-system metering and peak condition",
+    "time-integrated 3-day yield"
+  ],
+  "actual_accepted_water": null,
+  "actual_lcow": null
+}
