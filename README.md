@@ -749,3 +749,5 @@ Use [CITATION.cff](CITATION.cff) for the owner-led original research repository 
 - [AW-M04BF: Kashan condensate metals and source discrepancies](docs/AW_M04BF_KASHAN_METAL_DECIMAL_SCOPE.md) — Kashan condensate metals and source discrepancies.
 
 - [AW-G03AV: Kashan reported mean vs rounded recovery economics](docs/AW_G03AV_KASHAN_RECOVERY_DENOMINATOR.md) — Kashan reported mean vs rounded recovery economics.
+
+- [AW-M01BT: Eritrea project operator yield denominator ambiguity](docs/AW_M01BT_ERITREA_OPERATOR_DENOMINATOR.md) — Eritrea project operator yield denominator ambiguity.

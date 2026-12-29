@@ -1,0 +1,25 @@
+{
+  "id": "AW-M01BT",
+  "owner": "Kanutsanan Pongpanna",
+  "source": "https://www.wasserstiftung.de/en/projects/eritrea-nefasit-und-arborobue/",
+  "access": "2026-12-30",
+  "collector_count": 20,
+  "area_each_m2": 36,
+  "total_L": 800000,
+  "reported_rate": 3400,
+  "season_months": 8,
+  "derived": {
+    "total_area": 720,
+    "collective_equivalent_days": 235.2941176470588,
+    "per_net_equivalent_days": 11.764705882352942,
+    "collective_rate": 4.722222222222222,
+    "per_net_rate": 94.44444444444444
+  },
+  "earlier_SFC": [
+    7.6,
+    3.3
+  ],
+  "actual_rate_scope": null,
+  "fog_only": null,
+  "accepted": null
+}

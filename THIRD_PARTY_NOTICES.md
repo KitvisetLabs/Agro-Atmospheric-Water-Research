@@ -1008,3 +1008,6 @@ Miranzadeh, Rabbani, Mostafaii, Akbari, Hesami Arani & Mohebbi (2022), [primary 
 
 ## AW-G03AV sources
 Miranzadeh et al. (2022), [primary PDF](https://www.deswater.com/DWT_articles/vol_261_papers/261_2022_249.pdf) pp252–253, https://doi.org/10.5004/dwt.2022.28539. Exact prior [quality packet](https://github.com/KitvisetLabs/Agro-Atmospheric-Water-Research/blob/6ab554c67e48da934958cb095152508794efb2ca/docs/AW_M04BF_KASHAN_METAL_DECIMAL_SCOPE.md); original hypothetical calculation.
+
+## AW-M01BT sources
+Wasserstiftung [Eritrea project record](https://www.wasserstiftung.de/en/projects/eritrea-nefasit-und-arborobue/), 2005–2008 report; Fessehaye et al. (2015) [primary paper](https://doi.org/10.1659/MRD-JOURNAL-D-15-00013.1), cites prior test yields. Numerical facts and original calculations; no protected material copied.

@@ -1053,3 +1053,6 @@
 
 ## 2026-12-30 — AW-G03AV Kashan reported mean vs rounded recovery economics
 - [Kashan reported mean vs rounded recovery economics](docs/AW_G03AV_KASHAN_RECOVERY_DENOMINATOR.md): Observed mean .83 L/h, paper rounds to about1 L/h and 8 L/d at 8 hours. At 8h hypothetical use, .83 implies6.64 L/d vs8, relative overstatement 20.48%; observed range .6–.
+
+## 2026-12-30 — AW-M01BT Eritrea project operator yield denominator ambiguity
+- [Eritrea project operator yield denominator ambiguity](docs/AW_M01BT_ERITREA_OPERATOR_DENOMINATOR.md): Operator records twenty 36m² screens, approximately 800,000 L across an eight-month rain/fog period, and 3,400 L/day with wording that could mean per screen. Collective r.
