@@ -666,3 +666,5 @@
 
 ## 2026-12-29 — AW-M01AS Fog harp onset versus integrated short-event efficiency
 - [Fog harp onset versus integrated short-event efficiency](docs/AW-M01AS-FOG-HARP-ONSET-EVENT-2026-12-29.md): 23% same harp and35% overall are not multiplicative, earlier onset benefits short events more under explicit toy assumptions.
+
+- 2026-12-29 ICT: Research owner Kanutsanan Pongpanna; refreshed navigation at `9b34c2b21a590d6abde2f5ea9a7957af71d4279f`; 197 packets, 600 blob identities, 199 records. Exact sources, quality and deployment boundaries retained.

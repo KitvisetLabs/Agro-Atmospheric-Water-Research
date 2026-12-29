@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "17f851e7f2024150d89e82ae57cef96bba42a949",
-  "coverage": "192 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "9b34c2b21a590d6abde2f5ea9a7957af71d4279f",
+  "coverage": "197 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -2318,6 +2318,66 @@
       ],
       "scripts": [
         "scripts/check-aw-m04af-satun-island-deployment-gate.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02AT",
+      "document": "docs/AW-M02AT-ADPP-LI-FIELD-DURABILITY-2026-12-29.md",
+      "program": "AW-M02",
+      "records": [
+        "docs/aw_m02at_adpp_li_field_durability.json"
+      ],
+      "scripts": [
+        "scripts/check-aw-m02at-adpp-li-field-durability.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01AR",
+      "document": "docs/AW-M01AR-KMUTT-14ML-PROTOTYPE-2026-12-29.md",
+      "program": "AW-M01",
+      "records": [
+        "docs/aw_m01ar_kmutt_14ml_prototype.json"
+      ],
+      "scripts": [
+        "scripts/check-aw-m01ar-kmutt-14ml-prototype.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03AX",
+      "document": "docs/AW-M03AX-TES-SILICA-COST-CONFLICT-2026-12-29.md",
+      "program": "AW-M03",
+      "records": [
+        "docs/aw_m03ax_tes_silica_cost_conflict.json"
+      ],
+      "scripts": [
+        "scripts/check-aw-m03ax-tes-silica-cost-conflict.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04AG",
+      "document": "docs/AW-M04AG-DYNAMIC-GEL-RECYCLE-BOUNDARY-2026-12-29.md",
+      "program": "AW-M04",
+      "records": [
+        "docs/aw_m04ag_dynamic_gel_recycle_boundary.json"
+      ],
+      "scripts": [
+        "scripts/check-aw-m04ag-dynamic-gel-recycle-boundary.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01AS",
+      "document": "docs/AW-M01AS-FOG-HARP-ONSET-EVENT-2026-12-29.md",
+      "program": "AW-M01",
+      "records": [
+        "docs/aw_m01as_fog_harp_onset_event.json"
+      ],
+      "scripts": [
+        "scripts/check-aw-m01as-fog-harp-onset-event.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -5492,6 +5552,73 @@
         "status_policy"
       ],
       "declared_status": "OFFICIAL_REPORTED_INSTALLATION_NOT_OPERATION"
+    },
+    {
+      "path": "docs/aw_m02at_adpp_li_field_durability.json",
+      "blob": "6dfea545d5b1e46eaeee355b73fd6cf30454fa03",
+      "top_level_fields": [
+        "status",
+        "source",
+        "reported",
+        "synthetic",
+        "unknown",
+        "actual_lcow",
+        "actual_power_W"
+      ],
+      "declared_status": "SOURCE_PREVIEW_FIELD_AND_LAB_SCOPE"
+    },
+    {
+      "path": "docs/aw_m01ar_kmutt_14ml_prototype.json",
+      "blob": "fb6169ec2d6fffd7c62c47e4431f1aa05ab5170d",
+      "top_level_fields": [
+        "status",
+        "source",
+        "reported",
+        "synthetic",
+        "unknown",
+        "actual_lcow"
+      ],
+      "declared_status": "THAI_STUDENT_ABSTRACT_LOW_OUTPUT"
+    },
+    {
+      "path": "docs/aw_m03ax_tes_silica_cost_conflict.json",
+      "blob": "1e79c2b1b50f7c53b3df98c41f019fe26771fcf1",
+      "top_level_fields": [
+        "status",
+        "source",
+        "reported",
+        "synthetic",
+        "unknown",
+        "actual_lcow"
+      ],
+      "declared_status": "SOURCE_COST_CONFLICT"
+    },
+    {
+      "path": "docs/aw_m04ag_dynamic_gel_recycle_boundary.json",
+      "blob": "4e51f46c165d645464c3595f192e77d47085d13a",
+      "top_level_fields": [
+        "status",
+        "source",
+        "reported",
+        "synthetic",
+        "unknown",
+        "actual_lcow",
+        "actual_recovery"
+      ],
+      "declared_status": "SOURCE_RECYCLABLE_CLAIM_CONDITIONAL"
+    },
+    {
+      "path": "docs/aw_m01as_fog_harp_onset_event.json",
+      "blob": "80966632ea29165eb35c13db3d078f923fedb463",
+      "top_level_fields": [
+        "status",
+        "source",
+        "reported",
+        "synthetic",
+        "unknown",
+        "actual_lcow"
+      ],
+      "declared_status": "SOURCE_PREVIEW_ARTIFICIAL_FOG_TIMING"
     }
   ],
   "snapshot_blob_index": {
@@ -6079,6 +6206,21 @@
     "scripts/check-aw-m02as-thermoresponsive-gel-mass.mjs": "718b12e15a41ca239e01cf7000835df26fe8ca89",
     "docs/AW-M04AF-SATUN-ISLAND-DEPLOYMENT-GATE-2026-12-29.md": "7cce20f613c7141c18de889fdd466587625706f2",
     "docs/aw_m04af_satun_island_deployment_gate.json": "19347f33ee64f88b5d113332d03767b282ff7584",
-    "scripts/check-aw-m04af-satun-island-deployment-gate.mjs": "867832c2f63fa14bcbc80ef352f9efcf8b1feb2d"
+    "scripts/check-aw-m04af-satun-island-deployment-gate.mjs": "867832c2f63fa14bcbc80ef352f9efcf8b1feb2d",
+    "docs/AW-M02AT-ADPP-LI-FIELD-DURABILITY-2026-12-29.md": "faa24b64fde16f3f81348d96021a0e55d53e2146",
+    "docs/aw_m02at_adpp_li_field_durability.json": "6dfea545d5b1e46eaeee355b73fd6cf30454fa03",
+    "scripts/check-aw-m02at-adpp-li-field-durability.mjs": "4cea834b15c2cb95d865ed4d88a14f57491c8670",
+    "docs/AW-M01AR-KMUTT-14ML-PROTOTYPE-2026-12-29.md": "9d27a9357cc32cf599adb3f51ceb5141fb8c8cc1",
+    "docs/aw_m01ar_kmutt_14ml_prototype.json": "fb6169ec2d6fffd7c62c47e4431f1aa05ab5170d",
+    "scripts/check-aw-m01ar-kmutt-14ml-prototype.mjs": "ba07f32e36329bf9af568f5a8cc00d12a4d365c8",
+    "docs/AW-M03AX-TES-SILICA-COST-CONFLICT-2026-12-29.md": "1e710639add94ade96b9b4ee1f6239361e2684fc",
+    "docs/aw_m03ax_tes_silica_cost_conflict.json": "1e79c2b1b50f7c53b3df98c41f019fe26771fcf1",
+    "scripts/check-aw-m03ax-tes-silica-cost-conflict.mjs": "b23eb6ec288bdf33b7b00274343c16d6d7fe5ffc",
+    "docs/AW-M04AG-DYNAMIC-GEL-RECYCLE-BOUNDARY-2026-12-29.md": "46c034a7fe4bff607da4e73f2523e72fca2dcf76",
+    "docs/aw_m04ag_dynamic_gel_recycle_boundary.json": "4e51f46c165d645464c3595f192e77d47085d13a",
+    "scripts/check-aw-m04ag-dynamic-gel-recycle-boundary.mjs": "45054da98925bd3e2b4e488d95f04e63f92efa6c",
+    "docs/AW-M01AS-FOG-HARP-ONSET-EVENT-2026-12-29.md": "40153fe8ec413f5b7b0750e9c4f83ac9e3733549",
+    "docs/aw_m01as_fog_harp_onset_event.json": "80966632ea29165eb35c13db3d078f923fedb463",
+    "scripts/check-aw-m01as-fog-harp-onset-event.mjs": "6f87cecf9873a58f4e2c8522714b068342b8c639"
   }
 }
