@@ -697,3 +697,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M01BP IN_PROGRESS: [Namibia SFC wet-day and all-day rates differ](docs/AW_M01BP_NAMIBIA_WET_DAY_SCOPE.md); Measure actual wet-day/event and valid exposure counts, accepted volume separately.
 
 - AW-M02BQ IN_PROGRESS: [Active refrigeration climate yield and implied power contrast](docs/AW_M02BQ_PATEL_CLIMATE_POWER_SCOPE.md); Obtain exact chamber and device energy allocation, repeated measured accepted yield.
+
+- AW-M03BV IN_PROGRESS: [Pollen shell sorbent paired outdoor capture and liquid](docs/AW_M03BV_POLLEN_PAIRED_CAPTURE_RELEASE.md); Get exact repeated cycle mass, total device and collected water quality at point of use.

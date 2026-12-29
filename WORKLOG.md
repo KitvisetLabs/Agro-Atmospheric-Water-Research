@@ -999,3 +999,6 @@
 
 ## 2026-12-30 — AW-M02BQ Active refrigeration climate yield and implied power contrast
 - [Active refrigeration climate yield and implied power contrast](docs/AW_M02BQ_PATEL_CLIMATE_POWER_SCOPE.md): Active refrigeration climate yield and implied power contrast; source-scoped checks, no local evidence.
+
+## 2026-12-30 — AW-M03BV Pollen shell sorbent paired outdoor capture and liquid
+- [Pollen shell sorbent paired outdoor capture and liquid](docs/AW_M03BV_POLLEN_PAIRED_CAPTURE_RELEASE.md): Pollen shell sorbent paired outdoor capture and liquid; source-scoped checks, no local evidence.

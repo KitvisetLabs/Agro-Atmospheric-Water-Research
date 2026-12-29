@@ -713,3 +713,5 @@ Use [CITATION.cff](CITATION.cff) for the owner-led original research repository 
 - [AW-M01BP: Namibia SFC wet-day and all-day rates differ](docs/AW_M01BP_NAMIBIA_WET_DAY_SCOPE.md) — Namibia SFC wet-day and all-day rates differ.
 
 - [AW-M02BQ: Active refrigeration climate yield and implied power contrast](docs/AW_M02BQ_PATEL_CLIMATE_POWER_SCOPE.md) — Active refrigeration climate yield and implied power contrast.
+
+- [AW-M03BV: Pollen shell sorbent paired outdoor capture and liquid](docs/AW_M03BV_POLLEN_PAIRED_CAPTURE_RELEASE.md) — Pollen shell sorbent paired outdoor capture and liquid.

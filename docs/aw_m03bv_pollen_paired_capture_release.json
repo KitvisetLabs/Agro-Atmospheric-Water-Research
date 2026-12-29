@@ -1,0 +1,21 @@
+{
+  "id": "AW-M03BV",
+  "status": "in_progress_source_scope",
+  "source": "https://doi.org/10.1021/acsami.2c04845",
+  "reported": {
+    "captured_g_g": 1.55,
+    "collected_g_g": 1.53,
+    "field_days": 1
+  },
+  "derived": {
+    "ratio": 0.9870967741935484,
+    "rounding_interval": [
+      0.9807073954983923,
+      0.9935275080906149
+    ]
+  },
+  "assumption": "independent nearest 0.01 g/g rounding, same mass basis",
+  "actual_qualified": null,
+  "actual_lifetime": null,
+  "actual_energy": null
+}

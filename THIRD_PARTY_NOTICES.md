@@ -954,3 +954,6 @@ Shanyengana, Henschel, Seely, Sanderson (2002), Atmospheric Research64:251–259
 
 ## AW-M02BQ sources
 Jatin Patel, Krunal Patel, Anurag Mudgal, Hitesh Panchal, Kishor Kumar Sadasivuni (2020), SETA38:100677 DOI https://doi.org/10.1016/j.seta.2020.100677, primary preview; derived facts only.
+
+## AW-M03BV sources
+Kunjuan Lu, Chenjue Liu, Jing Liu, Yi He, Xinlong Tian, Zhongxin Liu, Yang Cao, Yijun Shen, Wei Huang, Kexi Zhang (2022), ACS AMI14:33032–33040 DOI https://doi.org/10.1021/acsami.2c04845 primary author abstract https://pubmed.ncbi.nlm.nih.gov/35839436/; numerical facts only.
