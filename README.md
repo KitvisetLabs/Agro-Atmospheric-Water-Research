@@ -95,3 +95,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 
 ## 2026-12-29 — G-02A supporting input (historical, not primary objective)
 - [Northeast Thailand station manifest and availability screen](docs/G02A_LOCAL_STATION_AVAILABILITY_2026-12-29.md): source-verified regional station metadata, NOAA data route, separate airport summary and conditional calendar availability arithmetic. No hourly dataset, farm-site or performance claim yet. G-02A is retained as supporting evidence. Pursue additional ambient data only where required by an identified machine comparison. Next priorities: AW-M01–M04 in [machine-first scope](docs/OWNER_SCOPE_MACHINE_FIRST.md).
+
+- [AW-M01A: machine evidence register and comparison interface](docs/AW_M01A_MACHINE_EVIDENCE_2026-12-29.md) — four starter research sources; no performance or cost ranking claimed.

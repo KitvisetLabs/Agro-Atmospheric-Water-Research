@@ -81,7 +81,9 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 
 | ID | priority | status | deliverable |
 |---|---|---|---|
-| AW-M01 | P0 | PLANNED | all-family machine/technology source register; comparable metrics and evidence limits |
+| AW-M01 | P0 | IN_PROGRESS | all-family machine/technology source register; comparable metrics and evidence limits |
 | AW-M02 | P0 | PLANNED | unit-safe lifecycle cost, water/energy model and documented sensitivity checks |
 | AW-M03 | P0 | PLANNED | affordable configuration shortlist with complete cost, quality and maintenance boundaries |
 | AW-M04 | P1 | PLANNED | safe staged test protocols with matched boundary conditions, no unapproved build |
+
+- AW-M01A: [four source-attributed machine cases](docs/AW_M01A_MACHINE_EVIDENCE_2026-12-29.md), partial literature evidence; unknown net water and LCOW remain null. Continue other architecture families in parallel.

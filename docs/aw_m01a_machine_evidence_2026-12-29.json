@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-29",
+  "status": "PARTIAL_LITERATURE_EVIDENCE",
+  "records": [
+    {
+      "id": "AW-M01-E001",
+      "lanes": [
+        "L1",
+        "L8"
+      ],
+      "technology": "Passive fog mesh",
+      "author": "Otto Klemm et al.",
+      "year": 2012,
+      "source": "https://doi.org/10.1007/s13280-012-0247-8",
+      "source_type": "REVIEW",
+      "rights": "Link and original summary; source-specific reuse terms not audited",
+      "condition": "Operational fog projects at different sites; frequent fog required; no local study",
+      "reported_metric": {
+        "range": [
+          3,
+          10
+        ],
+        "unit": "L per m² mesh per day",
+        "basis": "review reports typical yearly averages, not a matched-machine test"
+      },
+      "gross_or_net": "not resolved",
+      "net_usable_L_per_day": null,
+      "electrical_kWh_per_day": null,
+      "thermal_kWh_per_day": null,
+      "lcow_THB_per_L": null,
+      "limitation": "No proof of local fog supply, water quality or costs; trace individual field-study source before ranking."
+    },
+    {
+      "id": "AW-M01-E002",
+      "lanes": [
+        "L2",
+        "L6"
+      ],
+      "technology": "MOF-801 solar-regenerated sorption",
+      "author": "Farhad Fathieh, Markus J. Kalmutzki, Eugene A. Kapustin, Peter J. Waller, Jingjing Yang and Omar M. Yaghi",
+      "year": 2018,
+      "source": "https://doi.org/10.1126/sciadv.aat3198",
+      "source_type": "PUBLISHED_EXPERIMENT",
+      "rights": "CC BY-NC 4.0 article; link and original fact summary only, no figures/data/code relicense",
+      "condition": "Arizona study, natural sunlight and cooling; 5–40% RH range, day/night cycle",
+      "reported_metric": {
+        "value": 100,
+        "unit": "g water per kg MOF-801 per day-and-night cycle",
+        "basis": "paper abstract; 55 g collected from 0.550 kg MOF-801 in desert"
+      },
+      "gross_or_net": "collected water, not qualified farm delivery",
+      "net_usable_L_per_day": null,
+      "electrical_kWh_per_day": null,
+      "thermal_kWh_per_day": null,
+      "lcow_THB_per_L": null,
+      "limitation": "Prototype yield per material mass, not commercial machine L/day or independently replicated; solar heat and cooling not zero-cost."
+    },
+    {
+      "id": "AW-M01-E003",
+      "lanes": [
+        "L3",
+        "L5"
+      ],
+      "technology": "Passive radiative dew collector",
+      "author": "Iwan Hächler et al.",
+      "year": 2021,
+      "source": "https://doi.org/10.1126/sciadv.abf3978",
+      "source_type": "PUBLISHED_EXPERIMENT",
+      "rights": "CC BY-NC 4.0 article; original summary and link only",
+      "condition": "Radiative shielding and passive condensate removal under reported study conditions",
+      "reported_metric": {
+        "value": 50,
+        "unit": "g water per m² per hour",
+        "basis": "reported maximum dew mass flux, not daily average"
+      },
+      "gross_or_net": "condensate flux; net usable not established here",
+      "net_usable_L_per_day": null,
+      "electrical_kWh_per_day": null,
+      "thermal_kWh_per_day": null,
+      "lcow_THB_per_L": null,
+      "limitation": "Never multiply peak flux by 24 h as measured daily yield; obtain full time series, area and quality before ranking."
+    },
+    {
+      "id": "AW-M01-E004",
+      "lanes": [
+        "L4",
+        "L6",
+        "L8"
+      ],
+      "technology": "Representative condensation unit with treatment",
+      "author": "Natalie Gayoso, Emily Moylan, Wenny Noha, Jingjing Wang, Anjali Mulchandani",
+      "year": 2024,
+      "source": "https://doi.org/10.1021/acsestengg.4c00098",
+      "source_type": "MODEL_ONLY",
+      "rights": "CC BY-NC-ND 4.0 article; reference and paraphrase only; no original code/data copied",
+      "condition": "Modeled US arid, temperate and tropical climates; grid vs existing PV vs new PV",
+      "reported_metric": null,
+      "gross_or_net": "modeled water harvesting with treatment",
+      "net_usable_L_per_day": null,
+      "electrical_kWh_per_day": null,
+      "thermal_kWh_per_day": null,
+      "lcow_THB_per_L": null,
+      "limitation": "Economic-model reference, not Thai costs or field validation. Separate existing and purchased PV cost scenarios."
+    }
+  ]
+}

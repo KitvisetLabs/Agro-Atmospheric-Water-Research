@@ -21,3 +21,7 @@
 - Reviewed founding README, task board, economics, safety, methods, test and research-network documents at input HEAD `77114e1e1b83f5375f0ad7b47a2668988af638ff`. Confirmed the owner targets lowest-cost atmospheric water production machines for agriculture across every credible method, not meteorological station research. Prior G-02A retained as supporting input only.
 - Clarified README and task board; machine-first [owner scope and AW-M01–M04](docs/OWNER_SCOPE_MACHINE_FIRST.md) defines next work, metrics and boundaries. Scope alignment only; no new machine performance or field measurements claimed.
 - Next: review prior art on each machine family, build normalized cost and mass/energy model and prioritize safe, affordable designs before physical testing. Cite every reused work at point of use.
+
+## 2026-12-29 — AW-M01A machine literature seed
+- Read primary published papers and fog review, recorded four source-attributed cases and explicit unit boundaries. Verified 55/0.550=100 g/kg; no peak-to-day extrapolation, net usable water or LCOW claimed.
+- [Evidence register and interface](docs/AW_M01A_MACHINE_EVIDENCE_2026-12-29.md): separate actual new water, agricultural delivery and Chulamani water-feature recirculation; no site equivalence. AW-M01 partial; next: expand each technology family and comparable cost scaffold.
