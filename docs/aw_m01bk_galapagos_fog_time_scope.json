@@ -1,0 +1,26 @@
+{
+  "source": "https://doi.org/10.18172/cig.4382",
+  "study_days": 48,
+  "estimated_fog_mm": [
+    352,
+    284,
+    165
+  ],
+  "reported_mean_mm_day": [
+    7.9,
+    5.9,
+    3.4
+  ],
+  "conditional_mean_all48": [
+    7.333333333333333,
+    5.916666666666667,
+    3.4375
+  ],
+  "conditional_implied_days": [
+    44.55696202531645,
+    48.13559322033898,
+    48.529411764705884
+  ],
+  "actual_collector_valid_days": null,
+  "actual_accepted_water": null
+}

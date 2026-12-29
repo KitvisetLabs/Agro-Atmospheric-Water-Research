@@ -663,3 +663,5 @@ Use [CITATION.cff](CITATION.cff) for the owner-led original research repository 
 - [AW-M04AX: VOC transfer versus gross water generation gate](docs/AW_M04AX_VOC_TRANSFER_SCOPE.md) — compound-specific transfer and humidity sensitivity, no universal air-water rule.
 
 - [AW-M02BL: Evaporatively cooled sorption water resource boundary](docs/AW_M02BL_EVAPORATIVE_COOLER_WATER_BOUND.md) — gross freshwater and evaporative cooler saline inputs are separate.
+
+- [AW-M01BK: Galapagos fog model partition and time denominator](docs/AW_M01BK_GALAPAGOS_FOG_TIME_SCOPE.md) — 48-day inferred fog totals versus reported daily means.

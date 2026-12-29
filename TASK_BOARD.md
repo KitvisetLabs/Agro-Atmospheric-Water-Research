@@ -647,3 +647,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M04AX IN_PROGRESS: [VOC transfer versus gross water generation gate](docs/AW_M04AX_VOC_TRANSFER_SCOPE.md); pair measured air chemistry, condensate mass and intended-use qualification.
 
 - AW-M02BL IN_PROGRESS: [Evaporatively cooled sorption water resource boundary](docs/AW_M02BL_EVAPORATIVE_COOLER_WATER_BOUND.md); obtain net source water accounting and measured cooler makeup.
+
+- AW-M01BK IN_PROGRESS: [Galapagos fog model partition and time denominator](docs/AW_M01BK_GALAPAGOS_FOG_TIME_SCOPE.md); retrieve missing collector coverage and rain subtraction details.

@@ -879,3 +879,6 @@ Kaplan, Gozlan, Kira & Avisar (2024), [Interactions between volatile air polluta
 
 ## AW-M02BL sources
 Agrawal & Kumar (2025), [Sorption based solar atmospheric water harvesting integrated with a direct evaporative cooler](https://doi.org/10.1016/j.jwpe.2025.108237), publisher preview, reuse license not established; facts and original sensitivity only. Accessed 2026-12-30 ICT.
+
+## AW-M01BK sources
+Echeverría, Domínguez, Villacís & Violette (2020), [Fog harvesting potential for domestic rural use and irrigation in San Cristobal Island](https://doi.org/10.18172/cig.4382), [PDF §4.2 p572](https://publicaciones.unirioja.es/ojs/index.php/cig/en/article/download/4382/3724/11533#page=10), CC BY4.0; factual values and original arithmetic. Accessed 2026-12-30 ICT.

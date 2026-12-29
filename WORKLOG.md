@@ -920,3 +920,6 @@
 
 ## 2026-12-30 — AW-M02BL Evaporatively cooled sorption water resource boundary
 - [Evaporatively cooled sorption water resource boundary](docs/AW_M02BL_EVAPORATIVE_COOLER_WATER_BOUND.md): 7.8 L/day peak and annual modeled5.21, saline cooling water amount absent preview.
+
+## 2026-12-30 — AW-M01BK Galapagos fog model partition and time denominator
+- [Galapagos fog model partition and time denominator](docs/AW_M01BK_GALAPAGOS_FOG_TIME_SCOPE.md): 50-SFC 352/48 ≠7.9, other two match display rounding; keep source unchanged.
