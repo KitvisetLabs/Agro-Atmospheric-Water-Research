@@ -369,3 +369,6 @@ Original source navigation tool; uses only existing indexed records and owner co
 
 ## AW-M03AB sources
 - Weicheng Chen, Mingyun Luo, Yuxuan Tan, Lintao Yan, TingTing Liao, Weiqi Liu, Fengwen Liu, Zhixuan Chen, Jinze Yao, Xianghui Liang, Yutang Fang, Shuangfeng Wang, Yujie Ke, Ady Suwardi, Anthony Chun Yin Yuen, Swee Ching Tan, Sai Kishore Ravi, [Nature Communications 17:10837](https://doi.org/10.1038/s41467-026-76774-z), 15 Sep 2026, pp.8–9 Fig5, accessible primary [article](https://pmc.ncbi.nlm.nih.gov/articles/PMC13672300/); CC BY-NC-ND 4.0 [license](https://creativecommons.org/licenses/by-nc-nd/4.0/), no copied text/images or adapted material; numerical facts and original arithmetic only.
+
+## AW-M02Z sources
+- Mei-Yan Gao, Andrey A. Bezrukov, Alan C. Eaby, Chenghua Deng, Lunjie Liu, Bai-Qiao Song, Sousa Javan Nikkhah, Matthias Vandichel, Michael J. Zaworotko, [Nature Communications 17:9494](https://doi.org/10.1038/s41467-026-76301-0), 7 Aug 2026, p5 Fig3 and supplementary heatmaps; [primary article](https://pmc.ncbi.nlm.nih.gov/articles/PMC13542148/), accessed 29 Dec; rights subtype unverified, facts only.

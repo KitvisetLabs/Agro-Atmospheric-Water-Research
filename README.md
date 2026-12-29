@@ -324,3 +324,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M04T: Storage service depends on production chronology, not annual total](docs/AW_M04T_STORAGE_CHRONOLOGY_2026-12-29.md) — exhaustive time-order counterexamples show equal raw accepted production can serve different crop demand.
 
 - [AW-M03AB: Recovered-heat water harvest: daily advantage versus matched window](docs/AW_M03AB_HEAT_RECOVERY_WINDOW_2026-12-29.md) — actual small sorbent trial separates longer operating time from same-window gain and electrical cooling cost.
+
+- [AW-M02Z: MOF percentile projection versus cycling and collected-water evidence](docs/AW_M02Z_MOF_PERCENTILE_PROJECTION_2026-12-29.md) — small powder-derived model ranks cobalt above nickel by mass but stability differs; not actual liquid delivery.

@@ -383,3 +383,6 @@
 
 ## 2026-12-29 — AW-M03AB Recovered-heat water harvest: daily advantage versus matched window
 - [Recovered-heat water harvest: daily advantage versus matched window](docs/AW_M03AB_HEAT_RECOVERY_WINDOW_2026-12-29.md): recomputed physical collected 6.95g/5g and separate solar 3.2g/5g; matched 12h 9.375% vs daily 117%; hybrid sum not tested whole.
+
+## 2026-12-29 — AW-M02Z MOF percentile projection versus cycling and collected-water evidence
+- [MOF percentile projection versus cycling and collected-water evidence](docs/AW_M02Z_MOF_PERCENTILE_PROJECTION_2026-12-29.md): published 95th percentile material projection conversion, equal volumetric rates and distinct stability, synthetic acceptance reversal.

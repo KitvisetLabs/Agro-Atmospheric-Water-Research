@@ -1,0 +1,26 @@
+{
+  "status": "material_level_simulated_temperature_swing_projection",
+  "source": "https://doi.org/10.1038/s41467-026-76301-0",
+  "sample_mg": 10,
+  "percentile": 95,
+  "materials": [
+    {
+      "name": "bnn-1-Co",
+      "wt_pct_min": 0.3119,
+      "reported_kg_kg_day": 4.49,
+      "projected_kg_L_day": 4.85
+    },
+    {
+      "name": "bnn-1-Ni",
+      "wt_pct_min": 0.3044,
+      "reported_kg_kg_day": 4.38,
+      "projected_kg_L_day": 4.85
+    }
+  ],
+  "benchmark_projected_MOF303": 6.149,
+  "reported_Ni_cycling_gt": 100,
+  "actual_liquid_output_L": null,
+  "actual_local_L": null,
+  "actual_full_cost": null,
+  "actual_quality": null
+}
