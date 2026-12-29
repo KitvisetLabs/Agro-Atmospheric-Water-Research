@@ -673,3 +673,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M04AZ IN_PROGRESS: [Dedicated versus permanently exposed fog samples](docs/AW_M04AZ_MONDUVER_DRY_DEPOSITION_SCOPE.md); Measure paired exposed/dedicated collector after dry interval and end-use indicators.
 
 - AW-G03AP IN_PROGRESS: [Hybrid reported CPL versus air-derived accepted fraction](docs/AW_G03AP_BABOL_AIR_ONLY_COST_BOUND.md); Measure source-specific accepted annual volume and full cost on matched area and times.
+
+- AW-M01BN IN_PROGRESS: [Mirleft year-round measured dew versus rain and fog event denominators](docs/AW_M01BN_MIRLEFT_DEW_EVENT_SCOPE.md); Measure paired panel/net uptime and common-area non-overlap before sizing.

@@ -689,3 +689,5 @@ Use [CITATION.cff](CITATION.cff) for the owner-led original research repository 
 - [AW-M04AZ: Dedicated versus permanently exposed fog samples](docs/AW_M04AZ_MONDUVER_DRY_DEPOSITION_SCOPE.md) — Dedicated versus permanently exposed fog samples.
 
 - [AW-G03AP: Hybrid reported CPL versus air-derived accepted fraction](docs/AW_G03AP_BABOL_AIR_ONLY_COST_BOUND.md) — Hybrid reported CPL versus air-derived accepted fraction.
+
+- [AW-M01BN: Mirleft year-round measured dew versus rain and fog event denominators](docs/AW_M01BN_MIRLEFT_DEW_EVENT_SCOPE.md) — Mirleft year-round measured dew versus rain and fog event denominators.

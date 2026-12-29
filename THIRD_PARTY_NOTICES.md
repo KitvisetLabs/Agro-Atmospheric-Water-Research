@@ -918,3 +918,6 @@ Corell, Estrela, Valiente (2021), Atmospheric Research 258:105636 DOI https://do
 
 ## AW-G03AP sources
 Shafeian, Ranjbar, Gorji (2022), DOI https://doi.org/10.1093/ce/zkac061 Table4 and §§2/4.5. Derived figures only, publisher access; original cost unit includes area basis.
+
+## AW-M01BN sources
+I. Lekouch, M. Muselli, B. Kabbachi, J. Ouazzani, I. Melnytchouk-Milimouk, D. Beysens (2011), Energy 36:2257–2265, DOI https://doi.org/10.1016/j.energy.2010.03.017. Publisher abstract/snippets; numerical facts and original calculations only.

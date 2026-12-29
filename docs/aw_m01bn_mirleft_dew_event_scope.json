@@ -1,0 +1,22 @@
+{
+  "id": "AW-M01BN",
+  "status": "in_progress_source_scope",
+  "source": "https://doi.org/10.1016/j.energy.2010.03.017",
+  "reported": {
+    "dew_mm": 18.85,
+    "fog_mm": 1.41,
+    "rain_mm": 48.65,
+    "dew_events": 178,
+    "significant_fog_events": 7,
+    "rain_events": 31,
+    "period_days": 366
+  },
+  "derived": {
+    "dew_per_event": 0.10589887640449439,
+    "dew_calendar": 0.051502732240437166,
+    "dew_rain_ratio": 0.3874614594039055,
+    "dew_fog_rain_ratio": 0.4164439876670093
+  },
+  "actual_common_area_yield": null,
+  "actual_accepted": null
+}
