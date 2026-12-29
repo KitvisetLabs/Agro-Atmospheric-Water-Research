@@ -150,3 +150,6 @@ Do not interpret an empty table as confirmation that the repository contains no 
 
 ## CI maintenance: Node 24 action runtime (2026-12-29)
 - GitHub, Inc. and contributors, [actions/checkout v7.0.1](https://github.com/actions/checkout/releases/tag/v7.0.1), [pinned action.yml](https://github.com/actions/checkout/blob/3d3c42e5aac5ba805825da76410c181273ba90b1/action.yml), [MIT LICENSE](https://github.com/actions/checkout/blob/3d3c42e5aac5ba805825da76410c181273ba90b1/LICENSE); GitHub, Inc. and contributors, [actions/setup-python v7.1.0](https://github.com/actions/setup-python/releases/tag/v7.1.0), [pinned action.yml](https://github.com/actions/setup-python/blob/6d4fd22b20465ccc0f7354476588e8df7c9ca0e0/action.yml), [MIT LICENSE](https://github.com/actions/setup-python/blob/6d4fd22b20465ccc0f7354476588e8df7c9ca0e0/LICENSE). Both action manifests specify Node24; accessed 2026-12-29. CI-only dependencies run upstream pinned Actions; no vendored action source or redistribution; transitive rights separate.
+
+## AW-M01N sources
+- E062 Mohamad Kharseh, Basit Khan, Basem Yousef, [Journal of Water Process Engineering 93,110907 (2026)](https://doi.org/10.1016/j.jwpe.2026.110907), publisher abstract and section excerpts, full underlying records not obtained, reuse grant not established; selected facts and original calculations only. Accessed 2026-12-29.
