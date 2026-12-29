@@ -967,3 +967,6 @@
 
 ## 2026-12-30 — AW-M02BO Field HVAC condensate per rated cooling capacity is not electric SEC
 - [Field HVAC condensate per rated cooling capacity is not electric SEC](docs/AW_M02BO_FAHU_RATED_CAPACITY_ENERGY.md): Field HVAC condensate per rated cooling capacity is not electric SEC; source-scoped checks, no local evidence.
+
+## 2026-12-30 — AW-M03BT LiCl cellulose field capture, release and liquid collection discrepancy
+- [LiCl cellulose field capture, release and liquid collection discrepancy](docs/AW_M03BT_ZHU_RELEASE_COLLECTION_SCOPE.md): LiCl cellulose field capture, release and liquid collection discrepancy; source-scoped checks, no local evidence.

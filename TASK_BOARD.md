@@ -677,3 +677,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M01BN IN_PROGRESS: [Mirleft year-round measured dew versus rain and fog event denominators](docs/AW_M01BN_MIRLEFT_DEW_EVENT_SCOPE.md); Measure paired panel/net uptime and common-area non-overlap before sizing.
 
 - AW-M02BO IN_PROGRESS: [Field HVAC condensate per rated cooling capacity is not electric SEC](docs/AW_M02BO_FAHU_RATED_CAPACITY_ENERGY.md); Collect refrigeration load, metered electricity, incremental capture/treatment and qualified actual output.
+
+- AW-M03BT IN_PROGRESS: [LiCl cellulose field capture, release and liquid collection discrepancy](docs/AW_M03BT_ZHU_RELEASE_COLLECTION_SCOPE.md); Obtain Fig5 source mass timeline exact numerator denominator and paired collected-water quality.

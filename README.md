@@ -693,3 +693,5 @@ Use [CITATION.cff](CITATION.cff) for the owner-led original research repository 
 - [AW-M01BN: Mirleft year-round measured dew versus rain and fog event denominators](docs/AW_M01BN_MIRLEFT_DEW_EVENT_SCOPE.md) — Mirleft year-round measured dew versus rain and fog event denominators.
 
 - [AW-M02BO: Field HVAC condensate per rated cooling capacity is not electric SEC](docs/AW_M02BO_FAHU_RATED_CAPACITY_ENERGY.md) — Field HVAC condensate per rated cooling capacity is not electric SEC.
+
+- [AW-M03BT: LiCl cellulose field capture, release and liquid collection discrepancy](docs/AW_M03BT_ZHU_RELEASE_COLLECTION_SCOPE.md) — LiCl cellulose field capture, release and liquid collection discrepancy.

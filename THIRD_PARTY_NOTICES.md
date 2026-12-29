@@ -924,3 +924,6 @@ I. Lekouch, M. Muselli, B. Kabbachi, J. Ouazzani, I. Melnytchouk-Milimouk, D. Be
 
 ## AW-M02BO sources
 Ansari, Lopez Ferber, Hulleck, Dumée, Calvet (2023), Journal of Water Process Engineering 53:103739 DOI https://doi.org/10.1016/j.jwpe.2023.103739; institutional https://khazna.ku.ac.ae/en/publications/performance-of-vapour-compression-based-atmospheric-water-generat/; primary abstract values, no copied tables.
+
+## AW-M03BT sources
+Wenkai Zhu, Yun Zhang, Chi Zhang, Xiwei Shan et al. (2023), Communications Engineering 2:35 DOI https://doi.org/10.1038/s44172-023-00082-3; [primary PDF p7](https://pmc.ncbi.nlm.nih.gov/articles/PMC10955850/pdf/#page=7), Fig5. Open publisher, facts/derived only.

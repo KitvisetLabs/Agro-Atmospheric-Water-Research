@@ -1,0 +1,22 @@
+{
+  "id": "AW-M03BT",
+  "status": "in_progress_source_scope",
+  "source": "https://doi.org/10.1038/s44172-023-00082-3",
+  "reported": {
+    "sample_g": 1.5136,
+    "first_actual_uptake_kg_kg": 4.06,
+    "collected_kg_kg": 3.65,
+    "reported_collected_fraction": 0.86,
+    "reported_ideal_gap": 0.13,
+    "peak_capture": 6.75,
+    "peak_production": 5.97,
+    "lab_cycles": 20
+  },
+  "derived": {
+    "liquid_g": 5.52464,
+    "first_ratio": 0.8990147783251232,
+    "implied_captured_kg_kg": 4.2441860465116275
+  },
+  "actual_exact_capture_denominator": null,
+  "actual_qualified_water": null
+}
