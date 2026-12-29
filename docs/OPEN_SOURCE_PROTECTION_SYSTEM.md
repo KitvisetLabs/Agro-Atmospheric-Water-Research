@@ -49,7 +49,7 @@ For original project contributions, retain pull requests, commit history, contri
 
 ## 5. Automated repository guard
 
-The workflow in .github/workflows/open-source-compliance.yml runs a deterministic, local Python check. It verifies the presence and consistency of core policy, license-history, and provenance records. It is a documentation-integrity gate, not a legal opinion, a complete license scanner, an AI-user detector, or proof of misconduct.
+The workflow in .github/workflows/open-source-records.yml runs a deterministic, local Python check. It verifies the presence and consistency of core policy, license-history, and provenance records. It is a documentation-integrity gate, not a legal opinion, a complete license scanner, an AI-user detector, or proof of misconduct.
 
 A failing check should identify a missing or inconsistent project record. Maintainers should fix the record or document an approved exception; the check must not automatically accuse or blacklist a person.
 
@@ -82,3 +82,14 @@ A custom use-restricted license such as MITNC-1.1 is not OSI Open Source. A publ
 - [ ] Test the compliance workflow with a deliberate missing-record test in a branch.
 - [ ] Publish reporting and appeal contacts.
 - [ ] Review the controls at least every six months and after a material incident.
+
+## Maintenance handoff — 2026-12-29
+
+**Work ID:** GOV-20261229-APACHE; governance maintenance, not scientific evidence.
+
+- Inputs: parent commit `35ffa1a0cb0e23337ecbd571bd150ba95a5c0f4c`, root license adoption [a599cab66a76](https://github.com/KitvisetLabs/Agro-Atmospheric-Water-Research/commit/a599cab66a7648171b98e6eee70e18b4f87a0dc6), original migration record, notice, principles and provenance template.
+- Change: align the deterministic record guard with the already-adopted Apache-2.0 text; preserve historical MITNC-1.1 wording; correct the copied NOTICE heading and workflow path. Root LICENSE and ownership/provenance assertions remain unchanged.
+- Reproduce: from a checkout, run `python scripts/open_source_guard.py`. Expect PASS and five rejected negative fixtures (including missing NOTICE, modified LICENSE, missing current/historical migration markers and copied NOTICE title). The workflow runs the same entry point. Inspect its commit-associated job result, not merely the existence of a commit.
+- Limitations: this checks records and the recorded root license Git blob, not ownership, licence applicability for every asset, legal compliance, or scientific validity. The provenance and third-party inventory remain templates; no complete audit is asserted. Review component-specific terms before release.
+- Next research action (**G-02**, OPEN): Start with [TASK_BOARD.md](../TASK_BOARD.md), G-02, and [WORKLOG.md](../WORKLOG.md). Establish the Northeast Thailand meteorological source manifest for T/RH/dew point/wind/solar/rainfall, with station location, distance to the target site, time-zone, observation period, units, missing values and data licence. Acceptance: a second researcher can reconstruct the hourly dataset and missing-data report; do not compare water-cost performance before checking coverage and units. Blocker: target farm station selection and rights-cleared hourly data remain to be confirmed. No new local data or experimental measurements are asserted here.
+- Handoff: resume from the source links above, use a new dated artifact with task ID, inputs, provenance, evidence and remaining questions, and update the existing task/status/worklog records. Do not label proposed research as complete.
