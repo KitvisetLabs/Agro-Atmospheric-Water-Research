@@ -707,3 +707,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M01BQ IN_PROGRESS: [Dhofar 76-day collector totals and rainfall attribution](docs/AW_M01BQ_DHOFAR_FILTER_SEASON_SCOPE.md); Retrieve timestamped collector/precipitation separation, valid exposure and accepted sink water.
 
 - AW-M02BR IN_PROGRESS: [Kuwait thermoelectric chamber, field and model collection contrast](docs/AW_M02BR_KUWAIT_TEC_FIELD_MODEL_SCOPE.md); Repeat paired meteorological and device input tests, actual water quality and seasonal accepted yield.
+
+- AW-M03BW IN_PROGRESS: [SHCP polymer short-cycle capture versus textural stability](docs/AW_M03BW_SHCP_CYCLE_TEXTURAL_SCOPE.md); Obtain repeated water capture, actual recovered volume and exact retention/life and all-cost scope.

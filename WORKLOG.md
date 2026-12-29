@@ -1014,3 +1014,6 @@
 
 ## 2026-12-30 — AW-M02BR Kuwait thermoelectric chamber, field and model collection contrast
 - [Kuwait thermoelectric chamber, field and model collection contrast](docs/AW_M02BR_KUWAIT_TEC_FIELD_MODEL_SCOPE.md): Kuwait thermoelectric chamber, field and model collection contrast; source-scoped checks, no local evidence.
+
+## 2026-12-30 — AW-M03BW SHCP polymer short-cycle capture versus textural stability
+- [SHCP polymer short-cycle capture versus textural stability](docs/AW_M03BW_SHCP_CYCLE_TEXTURAL_SCOPE.md): SHCP polymer short-cycle capture versus textural stability; source-scoped checks, no local evidence.

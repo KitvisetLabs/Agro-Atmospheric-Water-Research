@@ -1,0 +1,24 @@
+{
+  "id": "AW-M03BW",
+  "status": "in_progress_source_scope",
+  "source": "https://doi.org/10.1002/smll.202304562",
+  "reported": {
+    "cycles_10h": 5,
+    "capture_10h_g_g": 0.29,
+    "standard_cycles": 11,
+    "standard_capture_range": [
+      0.26,
+      0.32
+    ],
+    "BET_pristine": 697,
+    "BET_post20": 618,
+    "uptake_decline_120_cycles": 0.04,
+    "lab_scale_cost_only": true
+  },
+  "derived": {
+    "capture_per_cycle": 0.057999999999999996,
+    "BET_relative_decline": 0.1133428981348637
+  },
+  "actual_qualified_liquid": null,
+  "actual_field_life": null
+}

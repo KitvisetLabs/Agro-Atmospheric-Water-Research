@@ -969,3 +969,6 @@ Abdul-Wahab, Al-Hinai, Al-Najar, Al-Kalbani (2007), Environmental Engineering Sc
 
 ## AW-M02BR sources
 Alenezi, Jung, Alabaiadly (2023), Atmosphere14:276 DOI https://doi.org/10.3390/atmos14020276 Table5,6 and conclusion CC BY4.0, selected facts and calculations only.
+
+## AW-M03BW sources
+Schweng, Mayer, Galehdari, Weiland, Woodward (2023), Small19:e2304562 DOI https://doi.org/10.1002/smll.202304562 [author PDF p4–6](https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/smll.202304562#page=4), original facts, no reproduced chart.
