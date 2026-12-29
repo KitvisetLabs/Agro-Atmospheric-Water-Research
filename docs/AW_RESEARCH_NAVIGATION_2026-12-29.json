@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "e6504ec47d12bffdb436ede15bc4b4ec44ff0a67",
-  "coverage": "54 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; not all repository files or a bibliographic audit. G-02 station manifest remains separate supporting input. New packets after snapshot need an index revision.",
+  "snapshot_commit": "1e3ee15242b4a17b034b77188f1010c8e37844f7",
+  "coverage": "72 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -661,6 +661,222 @@
       ],
       "scripts": [
         "scripts/aw_m02_water_electricity_credit.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03C",
+      "document": "docs/AW_G03C_DLD_PANGOLA_WATER_REQUIREMENT_2026-12-29.md",
+      "program": "AW-G03",
+      "records": [
+        "docs/aw_g03c_pangola_water_requirement.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03_pangola_water_requirement.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03O",
+      "document": "docs/AW_M03O_PV_AWG_NPV_REPRODUCTION_2026-12-29.md",
+      "program": "AW-M03",
+      "records": [
+        "docs/aw_m03o_pv_npv.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03_pv_npv.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01R",
+      "document": "docs/AW_M01R_RADIATIVE_DRAINAGE_DURATION_2026-12-29.md",
+      "program": "AW-M01",
+      "records": [
+        "docs/aw_m01r_radiative_drainage.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04_radiative_drainage.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03P",
+      "document": "docs/AW_M03P_OPERATIONAL_FOG_INTERANNUAL_2026-12-29.md",
+      "program": "AW-M03",
+      "records": [
+        "docs/aw_m03p_operational_fog.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03_operational_fog.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02N",
+      "document": "docs/AW_M02N_CAPILLARY_ENTHALPY_BOUNDARY_2026-12-29.md",
+      "program": "AW-M02",
+      "records": [
+        "docs/aw_m02n_capillary_enthalpy.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02_capillary_enthalpy.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04K",
+      "document": "docs/AW_M04K_BARIUM_MEAN_GUARD_2026-12-29.md",
+      "program": "AW-M04",
+      "records": [
+        "docs/aw_m04k_barium_mean_guard.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04_barium_mean_guard.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03D",
+      "document": "docs/AW_G03D_THAI_PUMP_COMPARATOR_2026-12-29.md",
+      "program": "AW-G03",
+      "records": [
+        "docs/aw_g03d_thai_pump_comparator.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03d.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02O",
+      "document": "docs/AW_M02O_EVAPORATIVE_AUGMENTATION_BOUNDARY_2026-12-29.md",
+      "program": "AW-M02",
+      "records": [
+        "docs/aw_m02o_evaporative_augmentation.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02o.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01S",
+      "document": "docs/AW_M01S_STEEL_MESH_FOG_FRACTION_2026-12-29.md",
+      "program": "AW-M01",
+      "records": [
+        "docs/aw_m01s_steel_fog_fraction.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01s.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03Q",
+      "document": "docs/AW_M03Q_GLOBAL_SORPTION_SCREEN_2026-12-29.md",
+      "program": "AW-M03",
+      "records": [
+        "docs/aw_m03q_global_sorption_screen.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03q.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04L",
+      "document": "docs/AW_M04L_TREATED_INDUSTRIAL_IRRIGATION_2026-12-29.md",
+      "program": "AW-M04",
+      "records": [
+        "docs/aw_m04l_industrial_treated.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04l.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01T",
+      "document": "docs/AW_M01T_SOLAR_TEC_INPUT_BOUNDARY_2026-12-29.md",
+      "program": "AW-M01",
+      "records": [
+        "docs/aw_m01t_solar_tec_input.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01t.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03E",
+      "document": "docs/AW_G03E_ORCHARD_PAYBACK_AUDIT_2026-12-29.md",
+      "program": "AW-G03",
+      "records": [
+        "docs/aw_g03e_orchard_payback.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03e.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03R",
+      "document": "docs/AW_M03R_MOF_PACKED_COST_AUDIT_2026-12-29.md",
+      "program": "AW-M03",
+      "records": [
+        "docs/aw_m03r_mof_packed_cost.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03r.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02P",
+      "document": "docs/AW_M02P_SINGLE_BED_ANNUAL_CONFLICT_2026-12-29.md",
+      "program": "AW-M02",
+      "records": [
+        "docs/aw_m02p_single_bed_annual.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02p.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02Q",
+      "document": "docs/AW_M02Q_WHEEL_DIURNAL_BOUNDARY_2026-12-29.md",
+      "program": "AW-M02",
+      "records": [
+        "docs/aw_m02q_wheel_diurnal.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02q.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01U",
+      "document": "docs/AW_M01U_HYBRID_FIBER_COLLECTION_BOUNDARY_2026-12-29.md",
+      "program": "AW-M01",
+      "records": [
+        "docs/aw_m01u_hybrid_fiber_collection.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01u.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04M",
+      "document": "docs/AW_M04M_TROPICAL_FOG_RAIN_CHEMISTRY_2026-12-29.md",
+      "program": "AW-M04",
+      "records": [
+        "docs/aw_m04m_tropical_fog_rain.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04m.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -1452,6 +1668,360 @@
         "local"
       ],
       "declared_status": null
+    },
+    {
+      "path": "docs/aw_g03c_pangola_water_requirement.json",
+      "blob": "82899f4037ea3077f915194545ead8f13616807f",
+      "top_level_fields": [
+        "source",
+        "derived",
+        "synthetic",
+        "local"
+      ],
+      "declared_status": null
+    },
+    {
+      "path": "docs/aw_m03o_pv_npv.json",
+      "blob": "bd4bf89102b8c94c776e7131764bea06990055ff",
+      "top_level_fields": [
+        "source",
+        "derived",
+        "local"
+      ],
+      "declared_status": null
+    },
+    {
+      "path": "docs/aw_m01r_radiative_drainage.json",
+      "blob": "8396ad99602840b91a370033effe79b08ec572e4",
+      "top_level_fields": [
+        "source",
+        "derived",
+        "local"
+      ],
+      "declared_status": null
+    },
+    {
+      "path": "docs/aw_m03p_operational_fog.json",
+      "blob": "119b5e29d4df22971742b7700687cc719f597d92",
+      "top_level_fields": [
+        "source",
+        "derived",
+        "synthetic",
+        "local"
+      ],
+      "declared_status": null
+    },
+    {
+      "path": "docs/aw_m02n_capillary_enthalpy.json",
+      "blob": "f644178329b9a99facd8b6fe04a6ca5fc7987de0",
+      "top_level_fields": [
+        "source",
+        "derived",
+        "synthetic",
+        "local"
+      ],
+      "declared_status": null
+    },
+    {
+      "path": "docs/aw_m04k_barium_mean_guard.json",
+      "blob": "dedaecbe1b3beb033fa3a8ae5abcb52547cdef1c",
+      "top_level_fields": [
+        "source",
+        "derived",
+        "synthetic",
+        "local"
+      ],
+      "declared_status": null
+    },
+    {
+      "path": "docs/aw_g03d_thai_pump_comparator.json",
+      "blob": "0c848bdf4ab949a815607c62603c915d875b3153",
+      "top_level_fields": [
+        "source",
+        "source_section",
+        "survey_year",
+        "conditional_payback_lt_years",
+        "conditional_low_interest",
+        "bid_representatives_usd",
+        "north",
+        "northeast",
+        "reported_mean_yes_usd",
+        "basic_price_usd",
+        "one_ha",
+        "two_ha",
+        "four_ha",
+        "source_basic_scope",
+        "source_exchange_thb_usd",
+        "local_actual",
+        "pangola"
+      ],
+      "declared_status": null
+    },
+    {
+      "path": "docs/aw_m02o_evaporative_augmentation.json",
+      "blob": "d3d5883f79f38dfd6371011952ebe2d2c332d91b",
+      "top_level_fields": [
+        "source",
+        "pristine_L",
+        "modified_L",
+        "p_values",
+        "sec_pristine",
+        "sec_modified",
+        "price_pristine",
+        "price_modified",
+        "text_lowest_modified",
+        "table2_july_capacity_AWG2_printed",
+        "discussion_july_capacity_AWG2",
+        "groundwater_used",
+        "actual_imported_L",
+        "actual_aux_energy",
+        "actual_net_atmospheric_L",
+        "synthetic_imports_L",
+        "local"
+      ],
+      "declared_status": null
+    },
+    {
+      "path": "docs/aw_m01s_steel_fog_fraction.json",
+      "blob": "a18a95afca1e77eae5e50b7082324a934be8cb00",
+      "top_level_fields": [
+        "source",
+        "version",
+        "lab_rate_mg_cm2_h",
+        "test_hours",
+        "replications",
+        "artificial_fog_generated_g_approx",
+        "generated_capture_pct_reported",
+        "reported_day_normalized_L_m2",
+        "similar_wetting_silica_steel_rate",
+        "source_potential_chile_L_m2_day",
+        "source_potential_is_observed",
+        "actual_local",
+        "synthetic_cost_ratio"
+      ],
+      "declared_status": null
+    },
+    {
+      "path": "docs/aw_m03q_global_sorption_screen.json",
+      "blob": "7e2815f2ef1eb05fe885167f95b7205710605894",
+      "top_level_fields": [
+        "source",
+        "fulltext",
+        "source_year",
+        "grid_deg",
+        "sorbents_screened",
+        "selected_hydrogels",
+        "min_swy_g_g",
+        "max_rsd",
+        "passive_pct",
+        "active_pct",
+        "source_denominator_abstract",
+        "source_denominator_results",
+        "implementation_gate_verified",
+        "source_reported_min_energy_MJ_kg",
+        "model_replacement_assumption",
+        "synthetic",
+        "local_field",
+        "actual_whole_energy",
+        "actual_LCOW"
+      ],
+      "declared_status": null
+    },
+    {
+      "path": "docs/aw_m04l_industrial_treated.json",
+      "blob": "fb9d6128ab27a27e53bee00108eec316319ce9e7",
+      "top_level_fields": [
+        "treated_source",
+        "raw_source",
+        "period",
+        "treated_n",
+        "treated_pH",
+        "treated_ammonia",
+        "EC_uS_cm",
+        "TDS_max_mg_L",
+        "Ca_max_mg_L",
+        "coliform_result",
+        "ecoli_result",
+        "actual_paired_ids",
+        "actual_SAR",
+        "actual_site_release",
+        "actual_field_cost"
+      ],
+      "declared_status": null
+    },
+    {
+      "path": "docs/aw_m01t_solar_tec_input.json",
+      "blob": "c3ffd7128050a40f26201dd3e495e0aa5b642faf",
+      "top_level_fields": [
+        "source",
+        "issue_year",
+        "water_ml_approx",
+        "run_hours",
+        "average_RH_pct",
+        "temp_C",
+        "reported_ml_per_Wh",
+        "pv_nameplate_W",
+        "piezo_used_for_water",
+        "reported_bacterial_presence_most",
+        "source_actual_total_energy_Wh",
+        "source_actual_whole_LCW",
+        "source_actual_accepted_L",
+        "synthetic_accepted_share",
+        "local",
+        "pangola_reciprocal"
+      ],
+      "declared_status": null
+    },
+    {
+      "path": "docs/aw_g03e_orchard_payback.json",
+      "blob": "84640c4b5ea8d1a6e779964c5c0e20e475f7c152",
+      "top_level_fields": [
+        "source",
+        "primary_pdf",
+        "years",
+        "orchards",
+        "one_orchard_each",
+        "trees",
+        "installation",
+        "annual_opex",
+        "source_combined_payback_years",
+        "source_opex_payback_years",
+        "net_advantage",
+        "WF_durian_2024",
+        "WUE_durian_2024",
+        "WF_mangosteen_2024",
+        "WUE_mangosteen_2024",
+        "WF_2024_mangosteen_star",
+        "source_text_WF_all_p_lt_01",
+        "local"
+      ],
+      "declared_status": null
+    },
+    {
+      "path": "docs/aw_m03r_mof_packed_cost.json",
+      "blob": "70f15d9dfbbd7196935c520c909b7ab161ef50b9",
+      "top_level_fields": [
+        "source",
+        "lab_mass_g_abstract",
+        "lab_mass_g_conclusion_approx",
+        "uptake_g_g",
+        "tau_min",
+        "theoretical_table2",
+        "theoretical_table3",
+        "table2_des_C",
+        "source_text_best_90",
+        "thermal_SEC_kWh_L",
+        "source_condensation_included",
+        "source_SEC_aux_included",
+        "capex_components_eur",
+        "source_CAPEX_approx",
+        "source_structure_rule_pct",
+        "source_structure_price",
+        "quoted_power_cost_eur",
+        "source_power_kWh",
+        "source_OPEX_per_L_eur",
+        "scaled_mass_kg",
+        "source_scale_intermediate_test_kg",
+        "source_operating_period",
+        "actual_local"
+      ],
+      "declared_status": null
+    },
+    {
+      "path": "docs/aw_m02p_single_bed_annual.json",
+      "blob": "0f6edb5183c9ca5d34e9741c7ceda7083a080a31",
+      "top_level_fields": [
+        "source",
+        "project_source",
+        "reported_annual_abstract_L_kg",
+        "reported_annual_highlights_L_kg",
+        "project_same_as_highlights",
+        "annual_output_is_model",
+        "uptake_g_g",
+        "working_capacity_g_g",
+        "ads_time_min",
+        "source_up_to_cycles_per_hour",
+        "synthetic_other_stage_min",
+        "actual_annual",
+        "actual_desorption_time",
+        "actual_condensation_efficiency",
+        "actual_local_LCOW"
+      ],
+      "declared_status": null
+    },
+    {
+      "path": "docs/aw_m02q_wheel_diurnal.json",
+      "blob": "b3bd6310de811c5efca22f199dfe1ac8072f937c",
+      "top_level_fields": [
+        "source",
+        "version",
+        "peak_L_h",
+        "min_SEC_kWh_L",
+        "winter_hours",
+        "winter_L",
+        "winter_SEC_kWh_L",
+        "winter_thermal_efficiency_pct",
+        "winter_temp_C_approx",
+        "winter_inlet_g_kg",
+        "source_loading_kg",
+        "model_calibration_h",
+        "seasonal_cases",
+        "peak_min_joint_verified",
+        "actual_annual",
+        "actual_accepted_L",
+        "actual_local_all_cost"
+      ],
+      "declared_status": null
+    },
+    {
+      "path": "docs/aw_m01u_hybrid_fiber_collection.json",
+      "blob": "7f31d97489db2e8274d0f1afa6e6feee29f42875",
+      "top_level_fields": [
+        "source",
+        "duration_h",
+        "saturation_h_approx",
+        "gross_rate_mg_cm2_h",
+        "rate_reported_variation",
+        "hybrid_gross_includes_retained",
+        "mechanical_MPa",
+        "hybrid_toughness_relative_approx",
+        "synthetic_collected_share",
+        "actual_field"
+      ],
+      "declared_status": null
+    },
+    {
+      "path": "docs/aw_m04m_tropical_fog_rain.json",
+      "blob": "70c7b71ba708ce2a7f36eceec6f76fe75f1cd066",
+      "top_level_fields": [
+        "source",
+        "period",
+        "fog_samples",
+        "excluded_dry",
+        "fog_retained",
+        "rain_samples",
+        "blank_samples",
+        "continent_n",
+        "pacific_n",
+        "fog_sampling",
+        "rain_sampling",
+        "rain_intrusion_unresolved",
+        "fog_pH_median",
+        "rain_pH_median",
+        "EC_medians",
+        "fog_NH4_median_ueq_L",
+        "rain_NH4_median_ueq_L",
+        "rain_NH4_LOQ",
+        "fog_PO4_median",
+        "fog_PO4_LOQ",
+        "rain_PO4_median",
+        "source_continent_pacific_nonsignificant",
+        "synthetic_volume_ratio",
+        "actual_source_mass",
+        "actual_local_quality",
+        "actual_local_yield"
+      ],
+      "declared_status": null
     }
   ],
   "snapshot_blob_index": {
@@ -1624,6 +2194,60 @@
     "scripts/aw_m04_quality_interval.mjs": "b705e625b010b320536ef25710ae742c95e1c4b0",
     "scripts/aw_m04_quality_interval.test.mjs": "e609952ade9d2238c3521d38e43f0c99432a0e3a",
     "scripts/aw_m04_source_round50.test.mjs": "da0c9378cb59b899f231f1d3fef62567e64029c7",
-    "scripts/aw_m04_uae_field_control.test.mjs": "6f85fe666e5889f61d5941f7d3b15942923ec4a0"
+    "scripts/aw_m04_uae_field_control.test.mjs": "6f85fe666e5889f61d5941f7d3b15942923ec4a0",
+    "docs/AW_G03C_DLD_PANGOLA_WATER_REQUIREMENT_2026-12-29.md": "0f5a567f7963d40acb5c7e38583dd2f417c29b75",
+    "docs/aw_g03c_pangola_water_requirement.json": "82899f4037ea3077f915194545ead8f13616807f",
+    "scripts/aw_m03_pangola_water_requirement.test.mjs": "00667f1dfa3e39ec694437dc5036cb9bfc84a567",
+    "docs/AW_M03O_PV_AWG_NPV_REPRODUCTION_2026-12-29.md": "2281ecd34bfdfc8c1828ad8a872e1e5c5de746f1",
+    "docs/aw_m03o_pv_npv.json": "bd4bf89102b8c94c776e7131764bea06990055ff",
+    "scripts/aw_m03_pv_npv.test.mjs": "e6e1854be2fc6a78c4fedfba9ace601fbdf8f917",
+    "docs/AW_M01R_RADIATIVE_DRAINAGE_DURATION_2026-12-29.md": "72799d1c6fd69f40420cda633f6cb8aa7c4c656d",
+    "docs/aw_m01r_radiative_drainage.json": "8396ad99602840b91a370033effe79b08ec572e4",
+    "scripts/aw_m04_radiative_drainage.test.mjs": "11bee95b9f259b43f746f1eebe7d388e488a7537",
+    "docs/AW_M03P_OPERATIONAL_FOG_INTERANNUAL_2026-12-29.md": "9579678454bc10331bb92bf3e7ac00dd80ed57a1",
+    "docs/aw_m03p_operational_fog.json": "119b5e29d4df22971742b7700687cc719f597d92",
+    "scripts/aw_m03_operational_fog.test.mjs": "dcac3521b4b17f4cf720f0308e24fe057d74a279",
+    "docs/AW_M02N_CAPILLARY_ENTHALPY_BOUNDARY_2026-12-29.md": "197674846db4c2a61a6825685e7353ddc637d950",
+    "docs/aw_m02n_capillary_enthalpy.json": "f644178329b9a99facd8b6fe04a6ca5fc7987de0",
+    "scripts/aw_m02_capillary_enthalpy.test.mjs": "7155a3721bb5a5ac1f9eac4052ef2618f314f4d3",
+    "docs/AW_M04K_BARIUM_MEAN_GUARD_2026-12-29.md": "7108b2e5adcd186d5b83e8921b167e3a674e18d3",
+    "docs/aw_m04k_barium_mean_guard.json": "dedaecbe1b3beb033fa3a8ae5abcb52547cdef1c",
+    "scripts/aw_m04_barium_mean_guard.test.mjs": "b1e914a12e002bdf6ec48c74c1eee8e84916fd7d",
+    "docs/AW_G03D_THAI_PUMP_COMPARATOR_2026-12-29.md": "6e0323f6f2baad9932e18b2cadc35d001db6e9e2",
+    "docs/aw_g03d_thai_pump_comparator.json": "0c848bdf4ab949a815607c62603c915d875b3153",
+    "scripts/aw_g03d.test.mjs": "ea46241a41df3873f5136a13958c2ffcb96075d4",
+    "docs/AW_M02O_EVAPORATIVE_AUGMENTATION_BOUNDARY_2026-12-29.md": "8d85ee118f345abb795e86094aa398a6926913b5",
+    "docs/aw_m02o_evaporative_augmentation.json": "d3d5883f79f38dfd6371011952ebe2d2c332d91b",
+    "scripts/aw_m02o.test.mjs": "e92204e1d0ed1b34cf890929c76a9372c0f04e8f",
+    "docs/AW_M01S_STEEL_MESH_FOG_FRACTION_2026-12-29.md": "e1d6445190064bc55138fef3ce17a441269bdd8e",
+    "docs/aw_m01s_steel_fog_fraction.json": "a18a95afca1e77eae5e50b7082324a934be8cb00",
+    "scripts/aw_m01s.test.mjs": "3419ad331f846a3aba592627e12a537711e98c6a",
+    "docs/AW_M03Q_GLOBAL_SORPTION_SCREEN_2026-12-29.md": "1dcd14a3b45fef9869777ef4bf5af3a36560aa72",
+    "docs/aw_m03q_global_sorption_screen.json": "7e2815f2ef1eb05fe885167f95b7205710605894",
+    "scripts/aw_m03q.test.mjs": "683df2444455b6e92ca87e525b57cdd53f38983f",
+    "docs/AW_M04L_TREATED_INDUSTRIAL_IRRIGATION_2026-12-29.md": "1d9b4945167190a4ec90f01d7fb2a4c593d2cb9a",
+    "docs/aw_m04l_industrial_treated.json": "fb9d6128ab27a27e53bee00108eec316319ce9e7",
+    "scripts/aw_m04l.test.mjs": "f4b3707e0f4061681eb4deab4e7be33d60e89498",
+    "docs/AW_M01T_SOLAR_TEC_INPUT_BOUNDARY_2026-12-29.md": "38018dbcef338cb5815081e3ab91d0cdb6df6931",
+    "docs/aw_m01t_solar_tec_input.json": "c3ffd7128050a40f26201dd3e495e0aa5b642faf",
+    "scripts/aw_m01t.test.mjs": "66eab7a01bd71354d2b4fa224629ec4352ba79aa",
+    "docs/AW_G03E_ORCHARD_PAYBACK_AUDIT_2026-12-29.md": "2c454370f785fc2e75d9b659efb29ccc258b9c37",
+    "docs/aw_g03e_orchard_payback.json": "84640c4b5ea8d1a6e779964c5c0e20e475f7c152",
+    "scripts/aw_g03e.test.mjs": "ca2575b3d1eea42f6e860aca7d4259aa2d91561c",
+    "docs/AW_M03R_MOF_PACKED_COST_AUDIT_2026-12-29.md": "8e32973875bf28b55d0257e0022e087bf46de97c",
+    "docs/aw_m03r_mof_packed_cost.json": "70f15d9dfbbd7196935c520c909b7ab161ef50b9",
+    "scripts/aw_m03r.test.mjs": "150bfebcf91425c4ca4c2e9e85eaa231051d7803",
+    "docs/AW_M02P_SINGLE_BED_ANNUAL_CONFLICT_2026-12-29.md": "6a4d4490a7acdd5ea8d3ed0bce5cd3dfae32bffc",
+    "docs/aw_m02p_single_bed_annual.json": "0f6edb5183c9ca5d34e9741c7ceda7083a080a31",
+    "scripts/aw_m02p.test.mjs": "84c773ec8531b5073927a3a7cf3dcba39a372cb0",
+    "docs/AW_M02Q_WHEEL_DIURNAL_BOUNDARY_2026-12-29.md": "6436c60944f0697eacb4f8500f26f30f34d37a6d",
+    "docs/aw_m02q_wheel_diurnal.json": "b3bd6310de811c5efca22f199dfe1ac8072f937c",
+    "scripts/aw_m02q.test.mjs": "e3282a431fd3ccc358f7bb485d96196a98903172",
+    "docs/AW_M01U_HYBRID_FIBER_COLLECTION_BOUNDARY_2026-12-29.md": "44cffeb4671fd74d41d2608463a751ac7f398f0c",
+    "docs/aw_m01u_hybrid_fiber_collection.json": "7f31d97489db2e8274d0f1afa6e6feee29f42875",
+    "scripts/aw_m01u.test.mjs": "fe4245309cf467788741529acb2a1e3d7d075351",
+    "docs/AW_M04M_TROPICAL_FOG_RAIN_CHEMISTRY_2026-12-29.md": "56c03bb3f9be21e0005a3a8fc4afb85dd6a7c0e5",
+    "docs/aw_m04m_tropical_fog_rain.json": "70c7b71ba708ce2a7f36eceec6f76fe75f1cd066",
+    "scripts/aw_m04m.test.mjs": "46d5b9d23b076ffc812ce86584c7c3e0181ae238"
   }
 }

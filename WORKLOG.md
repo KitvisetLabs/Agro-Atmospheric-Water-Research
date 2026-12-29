@@ -247,3 +247,6 @@
 
 ## 2026-12-29 — AW-M04M Tropical fog versus rain chemistry censoring and exposure
 - [Tropical fog versus rain chemistry censoring and exposure](docs/AW_M04M_TROPICAL_FOG_RAIN_CHEMISTRY_2026-12-29.md): primary tropical field chemistry reproduced, censoring and unequal collection time block direct mass inference.
+
+## 2026-12-29 — 17:25 navigation refresh and snapshot integrity
+- Expanded 54→72 packets, 170→224 distinct tree-backed document/JSON/test paths and 56→74 JSON records. New 18 record and test blobs read exactly at 1e3ee15242b4a17b034b77188f1010c8e37844f7; each new test directly imports its cited record. All former indexed paths unchanged. Validator now computes Git blob SHA-1 over checkout bytes, finding drift even where key shapes are unchanged. Full Node CI result pending; snapshot excludes this navigation commit itself. Index/handoff only, no field evidence. Future revisions should update hashes if any indexed file intentionally changes.
