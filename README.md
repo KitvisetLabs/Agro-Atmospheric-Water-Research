@@ -581,3 +581,5 @@ Use [CITATION.cff](CITATION.cff) for the owner-led original research repository 
 - [AW-M01BB: Sorption prototype design versus autonomous field stage](docs/AW_M01BB_DESERT_PROTOTYPE_STAGE.md) — separate continuous model yield, design annual target and actual autumn result.
 
 - [AW-M04AP: Greenhouse sorbent quality acute and aging endpoints](docs/AW_M04AP_GREENHOUSE_ACUTE_AGING_SCOPE.md) — acute leachate endpoint, short crop trial and humid-air aging are independent tests.
+
+- [AW-G03AF: Greenhouse cycle schedule throughput and storage](docs/AW_G03AF_GREENHOUSE_CYCLE_TIMING.md) — conditional phase-rate hurdle under differently scheduled sunny and cloudy operation.

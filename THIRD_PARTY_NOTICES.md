@@ -756,3 +756,6 @@ Vladimír Zmrhal, Tomáš Matuška, Bořivoj Šourek (2024), https://doi.org/10.
 
 ## AW-M04AP sources
 Menglu Wang, Buchun Liu, Enke Liu, Saud-uz Zafar, Joost Wellens, Marie-Laure Fauconnier, Caroline De Clerck, Xurong Mei (2026), https://doi.org/10.1016/j.cej.2026.174452, institutional pre-proof https://orbi.uliege.be/bitstream/2268/342684/1/1-s2.0-S138589472601911X-main.pdf §§3.4–3.5, accessed 2026-12-29; rights unverified, facts only.
+
+## AW-G03AF sources
+Wang, Liu, Liu, Zafar, Wellens, Fauconnier, De Clerck, Mei (2026), https://doi.org/10.1016/j.cej.2026.174452 §3.4 primary institutional pre-proof https://orbi.uliege.be/bitstream/2268/342684/1/1-s2.0-S138589472601911X-main.pdf, accessed 2026-12-29; references/facts only, rights unverified.

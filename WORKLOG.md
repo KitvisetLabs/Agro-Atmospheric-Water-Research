@@ -797,3 +797,6 @@
 
 ## 2026-12-29 — AW-M04AP Greenhouse sorbent quality acute and aging endpoints
 - [Greenhouse sorbent quality acute and aging endpoints](docs/AW_M04AP_GREENHOUSE_ACUTE_AGING_SCOPE.md): quantified scope distinctions and artificial same acute endpoint counterexample.
+
+## 2026-12-29 — AW-G03AF Greenhouse cycle schedule throughput and storage
+- [Greenhouse cycle schedule throughput and storage](docs/AW_G03AF_GREENHOUSE_CYCLE_TIMING.md): original 24h phase ledger and hypothetical equal-output throughput condition.

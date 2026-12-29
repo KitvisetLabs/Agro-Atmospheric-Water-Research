@@ -1,0 +1,23 @@
+{
+  "doi": "10.1016/j.cej.2026.174452",
+  "sunnySchedule": [
+    4,
+    2,
+    1,
+    2,
+    1,
+    14
+  ],
+  "cloudySchedule": [
+    4,
+    4,
+    2,
+    4,
+    2,
+    8
+  ],
+  "sunnyReleaseGgDay": 3.03,
+  "cloudyActualRelease": null,
+  "newWaterFraction": null,
+  "actualStorage": null
+}

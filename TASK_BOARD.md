@@ -565,3 +565,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M01BB IN_PROGRESS: [Sorption prototype design versus autonomous field stage](docs/AW_M01BB_DESERT_PROTOTYPE_STAGE.md); recover matched continuous versus autonomous operation and actual annual volume.
 
 - AW-M04AP IN_PROGRESS: [Greenhouse sorbent quality acute and aging endpoints](docs/AW_M04AP_GREENHOUSE_ACUTE_AGING_SCOPE.md); obtain raw full intended-use analytes, chronic tests and repeated lot output.
+
+- AW-G03AF IN_PROGRESS: [Greenhouse cycle schedule throughput and storage](docs/AW_G03AF_GREENHOUSE_CYCLE_TIMING.md); measure per-phase mass and power plus joint new-water origin.
