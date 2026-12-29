@@ -197,3 +197,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-G03C IN_PROGRESS: [Thai DLD Pangola water-demand envelope and break-even provenance](docs/AW_G03C_DLD_PANGOLA_WATER_REQUIREMENT_2026-12-29.md); source upland 45-day demand, establishment water standing stock, no local metered or paid quote; cross-repo use case.
 
 - AW-M03O IN_PROGRESS: [PV water cogeneration actual-model NPV reproduction](docs/AW_M03O_PV_AWG_NPV_REPRODUCTION_2026-12-29.md); actual and extrapolated volumes separated; source $0.33/$0.28 model reproduced with independent discounting; Thai full cost null.
+
+- AW-M01R IN_PROGRESS: [Radiative dew drainage duration and coating lifetime boundary](docs/AW_M01R_RADIATIVE_DRAINAGE_DURATION_2026-12-29.md); actual test comparison and durability extrapolation scope; paid costs and local quality null.

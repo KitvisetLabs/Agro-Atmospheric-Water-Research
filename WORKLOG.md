@@ -199,3 +199,6 @@
 
 ## 2026-12-29 — AW-M03O PV water cogeneration actual-model NPV reproduction
 - [PV water cogeneration actual-model NPV reproduction](docs/AW_M03O_PV_AWG_NPV_REPRODUCTION_2026-12-29.md): John et al. 2024 Fig5/Table1 NPV inputs and two adverse scenarios; no new physical test.
+
+## 2026-12-29 — AW-M01R Radiative dew drainage duration and coating lifetime boundary
+- [Radiative dew drainage duration and coating lifetime boundary](docs/AW_M01R_RADIATIVE_DRAINAGE_DURATION_2026-12-29.md): Ahmad et al. 2024 indoor/outdoor source results and independent rate/lifetime ratios.

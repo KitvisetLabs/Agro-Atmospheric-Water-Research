@@ -1,0 +1,62 @@
+{
+  "source": {
+    "doi": "10.1002/adma.202404037",
+    "outdoor": {
+      "date": "2024-05-09",
+      "hours": 3,
+      "coating_rate_g_m2_h": 21,
+      "comparison_rate_g_m2_h": 10,
+      "artificial_humidification": false,
+      "sample_area_m2": 0.09
+    },
+    "indoor_short": {
+      "has_external_cold_source": true,
+      "has_humidified_air": true,
+      "condensation_rate_g_m2_h": 51,
+      "theoretical_rate_g_m2_h": 59,
+      "collected_fraction_approx": 0.9
+    },
+    "indoor_chiller": {
+      "RH92_one_hour": [
+        54,
+        22
+      ],
+      "RH92_five_hour": [
+        53,
+        47
+      ],
+      "RH72_one_hour": [
+        15,
+        0
+      ],
+      "five_hour_difference_not_significant_source": true
+    },
+    "durability": {
+      "observed_hours": 30,
+      "estimated_life_hours": 750,
+      "actual_outdoor_life": null
+    }
+  },
+  "derived": {
+    "outdoor_rate_ratio": 2.1,
+    "outdoor_3h_g_m2": [
+      63,
+      30
+    ],
+    "outdoor_sample_3h_g": [
+      5.67,
+      2.7
+    ],
+    "conditional_collected_short_g_m2_h": 45.9,
+    "condensation_theory_fraction": 0.864406779661017,
+    "short_highRH_collection_ratio": 2.4545454545454546,
+    "long_highRH_collection_ratio": 1.127659574468085,
+    "modeled_to_observed_lifetime_factor": 25
+  },
+  "local": {
+    "actual_material_life": null,
+    "actual_quality": null,
+    "actual_energy": null,
+    "local_LCOW": null
+  }
+}

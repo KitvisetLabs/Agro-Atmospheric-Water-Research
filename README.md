@@ -208,3 +208,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-G03C: Thai DLD Pangola water-demand envelope and break-even provenance](docs/AW_G03C_DLD_PANGOLA_WATER_REQUIREMENT_2026-12-29.md) — official 2024 guideline water budget and historical economics, not measured field demand.
 
 - [AW-M03O: PV water cogeneration actual-model NPV reproduction](docs/AW_M03O_PV_AWG_NPV_REPRODUCTION_2026-12-29.md) — historical source economic model independently reproduced, censored water and unequal tariffs tested.
+
+- [AW-M01R: Radiative dew drainage duration and coating lifetime boundary](docs/AW_M01R_RADIATIVE_DRAINAGE_DURATION_2026-12-29.md) — outdoor passive and indoor auxiliary-assisted tests show time-dependent recovery.

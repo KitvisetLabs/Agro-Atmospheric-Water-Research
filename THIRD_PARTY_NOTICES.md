@@ -197,3 +197,6 @@ Do not interpret an empty table as confirmation that the repository contains no 
 
 ## AW-M03O sources
 - E080 Jim Joseph John, Nithin Sha Najeeb, Harry Apostoleris, Kaushal Chapaneri, Gerhard Mathiak, Muhammad Alam, [EPJ Photovoltaics 15,1 (2024)](https://doi.org/10.1051/epjpv/2023032), [version-of-record PDF mirror](https://pdfs.semanticscholar.org/d53f/340fb6a4bc2321cad97a0801a389f899104d.pdf), CC BY 4.0 source, Fig5, §4/Table1; selected facts and independent numerical reconstruction; no design instructions or graphics. Accessed 2026-12-29.
+
+## AW-M01R sources
+- E081 Shakeel Ahmad, Abdul Rahim Siddiqui, Kaijie Yang (bibliographic record; PDF renders Kajie), Ming Zhou, Hafiz Muhammad Ali, Rifan Hardian, Gyorgy Szekely, Dan Daniel, Shu Yang, Qiaoqiang Gan, [Advanced Materials 36,2404037 (2024)](https://doi.org/10.1002/adma.202404037), [publisher PDF](https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/adma.202404037), p2 pp5–6/Figs3–4; Wiley copyright, no reused figures or fabrication instructions, only facts and original arithmetic. Accessed 2026-12-29.
