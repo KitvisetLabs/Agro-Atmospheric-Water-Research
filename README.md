@@ -426,3 +426,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M01AL: TPMS condenser treatment: retained mass, drainage and blank correction](docs/AW_M01AL_TPMS_COATING_DRAINAGE_BLANK_2026-12-29.md) — 2026 experiment combined retained + beaker mass; single trials, changed cooling, unquantified blank and fan limit.
 
 - [AW-M03AP: Malaysia TEC field volume: cost-model day count and lifetime denominator](docs/AW_M03AP_MALAYSIA_FIELD_DUTY_COST_AUDIT_2026-12-29.md) — 2021 actual tropical 48h yield; economic model used first-day volume and 365-day electricity against 350-day water.
+
+- [AW-M03AQ: Chile VCR model: monthly SEC definitions versus annual energy-volume ratio](docs/AW_M03AQ_CHILE_SEC_AGGREGATION_AUDIT_2026-12-29.md) — 2025 primary 12-month modeled Copiapó table; annual total ratio differs from unweighted published SEC, monthly rounding cannot resolve.

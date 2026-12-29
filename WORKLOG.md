@@ -551,3 +551,6 @@
 
 ## 2026-12-29 — AW-M03AP Malaysia TEC field volume: cost-model day count and lifetime denominator
 - [Malaysia TEC field volume: cost-model day count and lifetime denominator](docs/AW_M03AP_MALAYSIA_FIELD_DUTY_COST_AUDIT_2026-12-29.md): 6.997 L/48h vs model first3.432; historical cost 0.466 reconciled and conditional duty sensitivity.
+
+## 2026-12-29 — AW-M03AQ Chile VCR model: monthly SEC definitions versus annual energy-volume ratio
+- [Chile VCR model: monthly SEC definitions versus annual energy-volume ratio](docs/AW_M03AQ_CHILE_SEC_AGGREGATION_AUDIT_2026-12-29.md): Table2 37,946L and21,250kWh, ratio .560 vs .583 mean, monthly SEC role and cost discrepancy.

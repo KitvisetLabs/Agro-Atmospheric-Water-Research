@@ -1,0 +1,117 @@
+{
+  "status": "SIMULATION_SEC_AGGREGATION_AMBIGUITY",
+  "research_owner": "Kanutsanan Pongpanna",
+  "source": {
+    "creator": "Cristian Cuevas, Aitor Cendoya, Daniel Sacasas, Matias Pezo",
+    "doi": "10.3390/pr13093003",
+    "url": "https://www.mdpi.com/2227-9717/13/9/3003",
+    "license": "CC BY 4.0",
+    "locator": "Equations29–30, Table2, Sections3–4",
+    "accessed": "2026-12-29"
+  },
+  "facts": {
+    "Copiapo": [
+      {
+        "month": 1,
+        "volume_L": 4456,
+        "printed_SEC": 0.616,
+        "energy_kWh": 2756
+      },
+      {
+        "month": 2,
+        "volume_L": 4199,
+        "printed_SEC": 0.589,
+        "energy_kWh": 2480
+      },
+      {
+        "month": 3,
+        "volume_L": 4902,
+        "printed_SEC": 0.529,
+        "energy_kWh": 2655
+      },
+      {
+        "month": 4,
+        "volume_L": 4790,
+        "printed_SEC": 0.474,
+        "energy_kWh": 2155
+      },
+      {
+        "month": 5,
+        "volume_L": 3158,
+        "printed_SEC": 0.451,
+        "energy_kWh": 1336
+      },
+      {
+        "month": 6,
+        "volume_L": 1575,
+        "printed_SEC": 0.448,
+        "energy_kWh": 708
+      },
+      {
+        "month": 7,
+        "volume_L": 561,
+        "printed_SEC": 0.643,
+        "energy_kWh": 342
+      },
+      {
+        "month": 8,
+        "volume_L": 894,
+        "printed_SEC": 0.673,
+        "energy_kWh": 620
+      },
+      {
+        "month": 9,
+        "volume_L": 1295,
+        "printed_SEC": 0.678,
+        "energy_kWh": 875
+      },
+      {
+        "month": 10,
+        "volume_L": 3476,
+        "printed_SEC": 0.645,
+        "energy_kWh": 2197
+      },
+      {
+        "month": 11,
+        "volume_L": 4043,
+        "printed_SEC": 0.647,
+        "energy_kWh": 2423
+      },
+      {
+        "month": 12,
+        "volume_L": 4597,
+        "printed_SEC": 0.604,
+        "energy_kWh": 2703
+      }
+    ],
+    "printed_avg_volume_L": 3162,
+    "printed_total_energy_kWh": 21250,
+    "printed_avg_SEC": 0.583,
+    "source_historical_USD_kWh": 0.264,
+    "printed_cost_range_USD_L": [
+      0.118,
+      0.17
+    ],
+    "zero_production_cases": [
+      "Combarbala June",
+      "Vicuna August"
+    ]
+  },
+  "derived": {
+    "annual_volume_L": 37946,
+    "annual_energy_kWh": 21250,
+    "annual_volume_weighted_SEC": 0.5600063247773152,
+    "unweighted_printed_SEC": 0.5830833333333334,
+    "nearest_rounding_disjoint_rows": 12,
+    "november_ratio": 0.5993074449666089,
+    "reported_SEC_max_cost": 0.178992,
+    "annual_electricity_only_USD_per_L": 0.1478416697412112
+  },
+  "gates": {
+    "actual_field_data": false,
+    "algorithm_confirmed": false,
+    "zero_yield_SEC_defined": false,
+    "actual_current_price": false,
+    "LCOW": false
+  }
+}

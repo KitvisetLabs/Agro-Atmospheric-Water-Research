@@ -525,3 +525,6 @@ Original source navigation tool; uses only existing indexed records and owner co
 
 ## AW-M03AP sources
 - Ali Riahi et al. (Universiti Sains Malaysia and NAHRIM), Sustainability 2021 13(3)1399, https://www.mdpi.com/2071-1050/13/3/1399, DOI 10.3390/su13031399, CC BY 4.0 publisher footer, accessed 2026-12-29. Numeric facts and original arithmetic; not today's price.
+
+## AW-M03AQ sources
+- Cristian Cuevas, Aitor Cendoya, Daniel Sacasas, Matias Pezo, Processes 2025 13(9)3003, https://www.mdpi.com/2227-9717/13/9/3003, DOI 10.3390/pr13093003, CC BY 4.0, accessed 2026-12-29. Selected Table2 numeric facts and original transformations only.
