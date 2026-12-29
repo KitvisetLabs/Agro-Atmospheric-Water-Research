@@ -468,3 +468,6 @@ Original source navigation tool; uses only existing indexed records and owner co
 
 ## AW-M02AF sources
 - Kaijie Yang, Tingting Pan, Nadia Farhat, Alejandra Ibarra Felix, Rebekah E. Waller, Pei-Ying Hong, Johannes S. Vrouwenvelder, Qiaoqiang Gan, Yu Han (2024) Nature Communications 15:6260 https://doi.org/10.1038/s41467-024-50715-0 ; author name corrected 21 March 2025 https://doi.org/10.1038/s41467-025-58181-y ; CC BY 4.0, accessed 2026-12-29; limited facts and independent arithmetic.
+
+## AW-M04X sources
+- A.J. Barney (2024), University of New Mexico thesis, https://digitalrepository.unm.edu/ce_etds/338/ , publication 15 July 2024, abstract only; direct PDF inaccessible and rights grant unverified (https://digitalrepository.unm.edu/cgi/viewcontent.cgi?article=1364&context=ce_etds). Accessed 2026-12-29; limited factual values and independent scenario arithmetic.

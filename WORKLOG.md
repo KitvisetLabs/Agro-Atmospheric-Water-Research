@@ -488,3 +488,6 @@
 
 ## 2026-12-29 — AW-M02AF Solar extractor: atmosphere capture, chamber inventory and crop delivery
 - [Solar extractor: atmosphere capture, chamber inventory and crop delivery](docs/AW_M02AF_SAWE_CAPTURE_COLLECTION_IRRIGATION_2026-12-29.md): 1.8 mL produced versus 1.5 g contemporaneous atmospheric capture; field 95 generated/85 collected means 2.93 versus2.62 L/m²/day; trial 1.8L over20 days not measured independent field supply.
+
+## 2026-12-29 — AW-M04X Air filtration: pollutant-specific tradeoff and residual hold
+- [Air filtration: pollutant-specific tradeoff and residual hold](docs/AW_M04X_AIR_FILTER_ANALYTE_TRADEOFF_2026-12-29.md): Reported MERV12 greater turbidity and Mn removal but lower Al removal than MERV8; hypothetical equal baseline residual 90.5 versus79.4µg/L Al; hold quality.

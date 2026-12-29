@@ -1,0 +1,72 @@
+{
+  "status": "ABSTRACT_SOURCE_MULTIANALYTE_CONTROL",
+  "source": {
+    "creator": "A.J. Barney",
+    "title": "Effect of Air Filtration on Water Quality During Atmospheric Water Harvest in the Southwest United States",
+    "url": "https://digitalrepository.unm.edu/ce_etds/338/",
+    "version": "2024-07-15 thesis abstract",
+    "license": "reuse grant unverified",
+    "full_pdf_obtained": false,
+    "accessed": "2026-12-29"
+  },
+  "source_fact": {
+    "n_devices": 3,
+    "concurrent": true,
+    "date_range": [
+      "2024-03-31",
+      "2024-05-18"
+    ],
+    "turbidity_range_NTU": [
+      1.48,
+      10.92
+    ],
+    "removal_pct": {
+      "MERV8": {
+        "turbidity": 15.1,
+        "Al": 20.6,
+        "Mn": 25.9,
+        "Fe": null
+      },
+      "MERV12": {
+        "turbidity": 37.7,
+        "Al": 9.5,
+        "Mn": 41,
+        "Fe": 50.2
+      }
+    },
+    "reported_residual_concern": [
+      "turbidity",
+      "TOC",
+      "ammonia"
+    ],
+    "Al_Mn_abstract_identical_range_unverified": true
+  },
+  "scenario": {
+    "baseline": {
+      "turbidity_NTU": 5,
+      "Al_ug_L": 100,
+      "Mn_ug_L": 100
+    },
+    "not_actual_pair": true
+  },
+  "result": {
+    "MERV8": {
+      "turbidity_NTU": 4.245,
+      "Al_ug_L": 79.4,
+      "Mn_ug_L": 74.1
+    },
+    "MERV12": {
+      "turbidity_NTU": 3.115,
+      "Al_ug_L": 90.5,
+      "Mn_ug_L": 59
+    }
+  },
+  "gates": {
+    "paired_raw_samples": false,
+    "actual_mass_removal": false,
+    "energy": false,
+    "local": false,
+    "quality": false,
+    "LCOW": false
+  }
+}
