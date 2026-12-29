@@ -309,3 +309,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M03AA IN_PROGRESS: [Daytime radiative film versus winter dew output: matched service boundary](docs/AW_M03AA_DAYTIME_FILM_DEW_BOUNDARY_2026-12-29.md); retrieve complete time series, material prices and matched usable-yield denominator.
 
 - AW-M04T IN_PROGRESS: [Storage service depends on production chronology, not annual total](docs/AW_M04T_STORAGE_CHRONOLOGY_2026-12-29.md); use paired daily accepted-volume and demand with starting stock, safe usable storage, losses and terminal inventory.
+
+- AW-M03AB IN_PROGRESS: [Recovered-heat water harvest: daily advantage versus matched window](docs/AW_M03AB_HEAT_RECOVERY_WINDOW_2026-12-29.md); require complete matched net paid energy including cooling and incremental battery service, independent safety and accepted water.

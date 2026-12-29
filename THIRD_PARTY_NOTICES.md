@@ -366,3 +366,6 @@ Original source navigation tool; uses only existing indexed records and owner co
 
 ## AW-M04T sources
 - Original synthetic mass-balance model by KitvisetLabs; no borrowed data. Method inspiration Paṭṭhāna Pāli edition, [bilara-data pinned](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.1_root-pli-ms.json) §§27–31, ancient text, no translation copied, accessed 2026-12-29.
+
+## AW-M03AB sources
+- Weicheng Chen, Mingyun Luo, Yuxuan Tan, Lintao Yan, TingTing Liao, Weiqi Liu, Fengwen Liu, Zhixuan Chen, Jinze Yao, Xianghui Liang, Yutang Fang, Shuangfeng Wang, Yujie Ke, Ady Suwardi, Anthony Chun Yin Yuen, Swee Ching Tan, Sai Kishore Ravi, [Nature Communications 17:10837](https://doi.org/10.1038/s41467-026-76774-z), 15 Sep 2026, pp.8–9 Fig5, accessible primary [article](https://pmc.ncbi.nlm.nih.gov/articles/PMC13672300/); CC BY-NC-ND 4.0 [license](https://creativecommons.org/licenses/by-nc-nd/4.0/), no copied text/images or adapted material; numerical facts and original arithmetic only.

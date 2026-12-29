@@ -380,3 +380,6 @@
 - AW-M01AC tooling regression now directly reads the query descriptor, validates sample null paths against indexed bytes, and uses corrected common-source pin (not a field result).
 
 - Navigation refresh for 4f0c4de75f64cd09a7bf842bdd9e2cdecac4aa0c: 112 packets, 345 exact referenced blobs, 114 JSON records; prior indexed bytes unchanged; new query test verifies tooling descriptor. Re-run validator and query CI.
+
+## 2026-12-29 — AW-M03AB Recovered-heat water harvest: daily advantage versus matched window
+- [Recovered-heat water harvest: daily advantage versus matched window](docs/AW_M03AB_HEAT_RECOVERY_WINDOW_2026-12-29.md): recomputed physical collected 6.95g/5g and separate solar 3.2g/5g; matched 12h 9.375% vs daily 117%; hybrid sum not tested whole.
