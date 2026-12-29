@@ -28,3 +28,6 @@
 
 ## 2026-12-29 — AW-M02A lifecycle water-cost scaffold
 - [Original model with eight synthetic lane cases](docs/AW_M02A_LCOW_MODEL_2026-12-29.md), explicit net usable liters, energy costs, capital/O&M/discounting, null gates and matched comparison. Core JS functions exercised in memory with fixture and boundary checks before commit; dedicated CI executes stored tests. No performance or cost observations. Next: comparable, source-attributed inputs, actual device data and safe validation.
+
+## 2026-12-29 — AW-M01B mechanism evidence and unit check
+- Added four published source cases, correction metadata, solar/membrane energy-unit conversion and capture-vs-delivered-water distinction, without importing third-party data/figures. [Evidence packet](docs/AW_M01B_MACHINE_EVIDENCE_2026-12-29.md). All net usable water and LCOW values remain null; no field experiments or rank claimed. Next: full boundary and material/machine lifecycle evidence.

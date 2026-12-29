@@ -1,0 +1,170 @@
+{
+  "schema_version": 1,
+  "accessed": "2026-12-29",
+  "input_commit": "8bc1152b44d673d6f268c3001c4f3cfdb743f583",
+  "records": [
+    {
+      "id": "AW-M01-E005",
+      "lanes": [
+        "L2",
+        "L6",
+        "L8"
+      ],
+      "technology": "Passive solar-driven continuous extractor",
+      "authors": "Kaijie Yang, Tingting Pan, Nadia Farhat, Alejandra Ibarra Felix, Rebekah E. Waller, Pei-Ying Hong, Johannes S. Vrouwenvelder, Qiaoqiang Gan, Yu Han",
+      "source": "https://doi.org/10.1038/s41467-024-50715-0",
+      "year": 2024,
+      "correction": {
+        "url": "https://doi.org/10.1038/s41467-025-58181-y",
+        "date": "2025-03-21",
+        "effect": "Author name corrected to Nadia Farhat; no performance correction stated in notice."
+      },
+      "rights": "CC BY 4.0 article (https://creativecommons.org/licenses/by/4.0/), third-party exceptions apply; publication linked, original summary only; patent disclosure noted in paper.",
+      "evidence": "PUBLISHED_EXPERIMENT",
+      "observations": [
+        {
+          "value": 0.65,
+          "unit": "L/m²/h",
+          "condition": "1 sun, 90% RH, laboratory reported"
+        },
+        {
+          "range": [
+            2,
+            3
+          ],
+          "unit": "L/m²/day",
+          "condition": "Jeddah summer prototype reported"
+        },
+        {
+          "range": [
+            1,
+            2.8
+          ],
+          "unit": "L/m²/day",
+          "condition": "Jeddah fall prototype reported"
+        }
+      ],
+      "boundary": "published freshwater collection and small crop demonstration; not Thailand field irrigation capacity, net delivered water or current cost",
+      "net_usable_L_per_day": null,
+      "lcow_thb_per_L": null,
+      "next": "Check source time series, collection area definition, treatment and lifetime; compare matched ambient conditions and farmer manufacturing cost."
+    },
+    {
+      "id": "AW-M01-E006",
+      "lanes": [
+        "L2",
+        "L6"
+      ],
+      "technology": "Solar-wind coupled hygroscopic porous gel",
+      "authors": "Xinge Yang, Zhihui Chen, Chengjie Xiang, He Shan, Ruzhu Wang",
+      "source": "https://doi.org/10.1038/s41467-024-52137-4",
+      "year": 2024,
+      "correction": {
+        "url": "https://doi.org/10.1038/s41467-024-52879-1",
+        "date": "2024-09-30",
+        "effect": "Published correction references funding acknowledgement; recheck corrected full-text version before importing raw data."
+      },
+      "rights": "Publication and erratum linked; rights of original source data not audited; no reproduction",
+      "evidence": "PUBLISHED_EXPERIMENT",
+      "observations": [
+        {
+          "value": 14.9,
+          "unit": "L/m²/day",
+          "condition": "indoor experiment, reported"
+        },
+        {
+          "range": [
+            3.5,
+            8.9
+          ],
+          "unit": "L/m²/day",
+          "condition": "outdoor solar-concentration experiment, reported"
+        }
+      ],
+      "boundary": "different indoor and outdoor conditions; solar concentration collection footprint and wind, materials, cleaning, and costs need separate accounting; no matched ranking",
+      "net_usable_L_per_day": null,
+      "lcow_thb_per_L": null,
+      "next": "Verify area and duty-cycle definition, mass of sorbent, corrosion/lifetime, cost and quality."
+    },
+    {
+      "id": "AW-M01-E007",
+      "lanes": [
+        "L2",
+        "L4",
+        "L6"
+      ],
+      "technology": "Solar-driven liquid-sorbent membrane device",
+      "authors": "Yong Jin, Noreddine Ghaffour",
+      "source": "https://doi.org/10.1016/j.device.2024.100427",
+      "year": 2024,
+      "rights": "Article CC BY-NC 4.0 per KAUST archive; link and original summary only; no Apache relicensing",
+      "evidence": "PUBLISHED_LAB_AND_MODEL",
+      "observations": [
+        {
+          "value": 6.27,
+          "unit": "kg freshwater/m²/day",
+          "condition": "25 °C, 69% RH, reported solar-energy case"
+        },
+        {
+          "value": 2.41,
+          "unit": "kg freshwater/m²/day",
+          "condition": "25 °C, 35% RH, reported solar-energy case"
+        },
+        {
+          "value": 0.82,
+          "unit": "kg freshwater/m²/day",
+          "condition": "25 °C, 19% RH, reported solar-energy case"
+        }
+      ],
+      "energy_capacity": {
+        "source_values": [
+          1.76e-7,
+          6.4e-8,
+          2.6e-8
+        ],
+        "source_unit": "kg/J, corresponding study energy metric",
+        "converted_kg_per_kWh": [
+          0.6336,
+          0.2304,
+          0.0936
+        ],
+        "method": "multiply by 3,600,000 J/kWh; preserves study energy basis, not electrical input",
+        "note": "Do not convert solar study metric into grid L/kWh or conflate kg with exact water volume at unspecified conditions."
+      },
+      "boundary": "lab/theoretical study, not lifetime field yield, full system energy costs or irrigation quality",
+      "net_usable_L_per_day": null,
+      "lcow_thb_per_L": null,
+      "next": "Verify applied heat/solar footprint, pumping/auxiliary loads, membrane/sorbent replacement and treatment."
+    },
+    {
+      "id": "AW-M01-E008",
+      "lanes": [
+        "L2",
+        "L5",
+        "L7"
+      ],
+      "technology": "Bioinspired segregated hydrogel membrane capture/storage",
+      "authors": "Yiwei Gao, Areianna Eason, Santiago Ricoy, Addison Cobb, Ryan Phung, Amir Kashani, Mario R. Mata, Aaron Sahm, Nathan Ortiz, Sameer Rao, H. Jeremy Cho",
+      "source": "https://doi.org/10.1073/pnas.2321429121",
+      "year": 2024,
+      "rights": "Published article linked; rights not audited for figures or data; original summary only",
+      "evidence": "PUBLISHED_CAPTURE_EXPERIMENT",
+      "observations": [
+        {
+          "value": 5.5,
+          "unit": "kg atmospheric water capture/m²/day",
+          "condition": "35% RH, reported capture to liquid desiccant"
+        },
+        {
+          "value": 16.9,
+          "unit": "kg atmospheric water capture/m²/day",
+          "condition": "higher humidity, reported"
+        }
+      ],
+      "boundary": "capture in liquid salt solution is not distilled/treated usable water; release and storage/processing energy/losses separate; hypothetical device service output not a verified full-system result",
+      "net_usable_L_per_day": null,
+      "lcow_thb_per_L": null,
+      "next": "Research complete capture-release system boundary, separation and water quality; reject capture-only metric as a delivered-water ranking."
+    }
+  ]
+}
