@@ -579,3 +579,6 @@ Original source navigation tool; uses only existing indexed records and owner co
 
 ## AW-M01AO sources
 - Jiayao Wang, Hanchi Liu, Huaiyuan Wang, Xuefeng Tian, Yuanwei Lu, Tao Qi, Hanling Ya, Zhibin Qu, Wei Zhou, Fei Sun, Jihui Gao, Guangbo Zhao (2026), Enhanced droplet detachment and actual water collection in atmospheric water harvesting via frost-melt regulation and 2D/3D Laplace hybrid structure, https://doi.org/10.1016/j.icheatmasstransfer.2026.112094 (publisher preview accessed 2026-12-29; exact rights not established; reference only, no imported images, code or full dataset).
+
+## AW-M02AQ sources
+- Guangchao Wei, Longkun Zhou, Wenjun Ying, Jiayun Wang, Efficient Atmospheric Water Harvesting via an Internal-Circulation System Integrating a Foamed-Hydrogel Sorbent, https://doi.org/10.1016/j.energy.2026.143135 (publisher preview available accessed 2026-12-29, issue date 2026-12-30; precise license not verified, cite facts only).

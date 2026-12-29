@@ -447,3 +447,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-G03Y IN_PROGRESS: [Na Phu proposed public supply and residual AWG service](docs/AW-G03Y-NA-PHU-PROPOSED-SUPPLY-2026-12-29.md); promote only on verified project completion, eligible allocation and quality.
 
 - AW-M01AO IN_PROGRESS: [Frost-melt capture versus full-cycle energy and drainage](docs/AW-M01AO-FROST-MELT-DRAINAGE-2026-12-29.md); obtain repeated total energy, frost melt recovery and full water balance.
+
+- AW-M02AQ IN_PROGRESS: [Foamed hydrogel fan-assisted yield and electricity break-even](docs/AW-M02AQ-FOAMED-HYDROGEL-FAN-BUDGET-2026-12-29.md); meter actual fan and solar inputs, accepted liters and per-cycle durability.

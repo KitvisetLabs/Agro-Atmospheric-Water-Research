@@ -612,3 +612,6 @@
 
 ## 2026-12-29 — AW-M01AO Frost-melt capture versus full-cycle energy and drainage
 - [Frost-melt capture versus full-cycle energy and drainage](docs/AW-M01AO-FROST-MELT-DRAINAGE-2026-12-29.md): reported specific liquid collection is promising but drainage seconds do not measure full-cycle time or cost.
+
+## 2026-12-29 — AW-M02AQ Foamed hydrogel fan-assisted yield and electricity break-even
+- [Foamed hydrogel fan-assisted yield and electricity break-even](docs/AW-M02AQ-FOAMED-HYDROGEL-FAN-BUDGET-2026-12-29.md): forced circulation gain 30.5% provides an explicit upper relative energy budget, not a passive or field efficiency claim.

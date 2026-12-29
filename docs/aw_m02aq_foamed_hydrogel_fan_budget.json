@@ -1,0 +1,39 @@
+{
+  "status": "SOURCE_AVAILABLE_PREVIEW_FUTURE_ISSUE_DATE",
+  "source": {
+    "authors": "Wei, Zhou, Ying and Wang",
+    "doi": "https://doi.org/10.1016/j.energy.2026.143135",
+    "accessed": "2026-12-29",
+    "issue_date": "2026-12-30",
+    "scope": "publisher preview"
+  },
+  "reported": {
+    "uptake_g_g_rh30": 1.39,
+    "uptake_g_g_rh90": 5.04,
+    "near_equilibrium_h": 3,
+    "lab_forced_L_m2_d": 2.95,
+    "lab_gain": 0.305,
+    "field_L_m2_d": 1.32,
+    "field_irradiance_W_m2": 553,
+    "lab_irradiance_W_m2": 1000
+  },
+  "synthetic": {
+    "baseline_energy": 1,
+    "extra_energy": [
+      0.2,
+      0.305,
+      0.4
+    ],
+    "relative_acceptance": [
+      0.8,
+      1
+    ]
+  },
+  "unknown": [
+    "paired measured fan energy and solar heat boundary",
+    "day durations and irradiance integral",
+    "sorbent cyclic durability and salt carryover",
+    "accepted water and operating cost"
+  ],
+  "actual_lcow": null
+}

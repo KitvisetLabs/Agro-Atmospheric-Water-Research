@@ -460,3 +460,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-G03Y: Na Phu proposed public supply and residual AWG service](docs/AW-G03Y-NA-PHU-PROPOSED-SUPPLY-2026-12-29.md) — public survey not commissioned supply, residual-gaps comparator.
 
 - [AW-M01AO: Frost-melt capture versus full-cycle energy and drainage](docs/AW-M01AO-FROST-MELT-DRAINAGE-2026-12-29.md) — source actual collection metric separated from melt and chamber duty.
+
+- [AW-M02AQ: Foamed hydrogel fan-assisted yield and electricity break-even](docs/AW-M02AQ-FOAMED-HYDROGEL-FAN-BUDGET-2026-12-29.md) — new source preview paired lab gain and fan budget.

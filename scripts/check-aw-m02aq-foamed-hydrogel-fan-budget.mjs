@@ -1,0 +1,5 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+const read=()=>JSON.parse(readFileSync(new URL('../docs/aw_m02aq_foamed_hydrogel_fan_budget.json',import.meta.url),'utf8'));
+const d=read(),r=d.reported;const y=r.lab_forced_L_m2_d/(1+r.lab_gain);const pass=(extra,q)=>((1+extra)/(1+r.lab_gain)/q)<1;test("indoor pair resolved conditional arithmetic",()=>{assert(Math.abs(y-2.2605363985)<1e-8);assert(Math.abs(r.lab_forced_L_m2_d-y-.6894636015)<1e-8);assert(r.uptake_g_g_rh90/r.uptake_g_g_rh30>3.6)});test("equal acceptance fan budget",()=>{assert(pass(.2,1));assert(!pass(.305,1));assert(!pass(.4,1));assert(!pass(.2,.8));assert(pass(0,.8))});test("irradiance vs daily field output not efficiency",()=>{assert(Math.abs(r.field_L_m2_d/r.lab_forced_L_m2_d-.447457627)<1e-8);assert(r.field_irradiance_W_m2/r.lab_irradiance_W_m2===.553);assert(d.unknown.includes("day durations and irradiance integral"))});test("actual costs unavailable",()=>{assert(d.actual_lcow===null);assert(d.source.issue_date>d.source.accessed);assert(d.unknown.length===4)})
