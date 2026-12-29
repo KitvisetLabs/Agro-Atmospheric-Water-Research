@@ -474,3 +474,6 @@
 
 ## 2026-12-29 — AW-M04W Mexico institutional condensate: residue and delivered-water boundary
 - [Mexico institutional condensate: residue and delivered-water boundary](docs/AW_M04W_MEXICO_CONDENSATE_QUALITY_REUSE_2026-12-29.md): 26-unit measured network, 400 L/week assigned to ornamentals, 2 g recovered residue from 20 L not aqueous elemental concentration; source fertilizer unit conflict remains.
+
+## 2026-12-29 — AW-G03T Cross-project utilization and usable-output break-even
+- [Cross-project utilization and usable-output break-even](docs/AW_G03T_PG_UTILIZATION_USABLE_OUTPUT_2026-12-29.md): Ruzi container comparator break-even changes from 19 to 24 assumed uses when usable DM is 80%; dew roughened wiped raw gain disappears below 76.31% comparative usable recovery.

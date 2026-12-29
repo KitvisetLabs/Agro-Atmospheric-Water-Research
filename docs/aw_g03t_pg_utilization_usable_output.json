@@ -1,0 +1,54 @@
+{
+  "status": "EXACT_CROSS_PROJECT_DERIVATION_SYNTHETIC_QUALITY",
+  "source_pins": [
+    {
+      "owner": "KitvisetLabs",
+      "repo": "Pangola-Grass",
+      "commit": "7b93e46f16b795c4fb2056c502e8a754037429f2",
+      "path": "datasets/derived/pg-dld2009-ruzi-container-v1.json",
+      "blob": "3e101e77f34363f32b5c2db2a28f8a1f9e105c2e",
+      "source": "https://nutrition.dld.go.th/images/research/research2552.pdf#page=152",
+      "license": "public PDF rights unverified"
+    },
+    {
+      "owner": "KitvisetLabs",
+      "repo": "Agro-Atmospheric-Water-Research",
+      "commit": "ebed9a7331c41e1358a0c7cac915bb6e3fbea7c3",
+      "path": "docs/aw_m01ai_dew_wiping_cost.json",
+      "source": "https://doi.org/10.1016/j.agrformet.2025.110891",
+      "license": "CC BY-NC 4.0"
+    }
+  ],
+  "ruzi": {
+    "species": "ruzi not Pangola",
+    "reusable_cost_per_use_THB": 13.34,
+    "estimated_uses": 30,
+    "kg_dm": 15.43,
+    "single_cost_THB": 13.29,
+    "single_kg_dm": 9.65,
+    "quality": "source acid grade low",
+    "usable_fraction_synthetic": [
+      1,
+      0.8
+    ]
+  },
+  "dew": {
+    "wiped_mm": 6.67,
+    "unwiped_best_mm": 5.09,
+    "area_m2": 0.972,
+    "usable_fraction_baseline_assumed": 1
+  },
+  "r": {
+    "minimal_integer_uses": [
+      19,
+      24
+    ],
+    "break_even_wiped_fraction": 0.7631184407796102
+  },
+  "gates": {
+    "species_transfer": false,
+    "field_life": false,
+    "qualified_output": false,
+    "LCOW": false
+  }
+}

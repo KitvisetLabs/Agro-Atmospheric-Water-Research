@@ -456,3 +456,6 @@ Original source navigation tool; uses only existing indexed records and owner co
 
 ## AW-M04W sources
 - Rosa M. Woo-García, Edith Osorio-de-la-Rosa, Mirna Valdez-Hernández, Felipe Caballero-Briones, Adrián Sánchez-Vidal, Raúl Juárez-Aguirre, Carlos A. Cerón-Álvarez, Francisco López-Huerta (2026), Sustainability 18(16)8427 https://doi.org/10.3390/su18168427 ; CC BY 4.0, publisher version Aug 17, accessed 2026-12-29; factual values and original calculations only.
+
+## AW-G03T sources
+- KitvisetLabs Pangola-Grass source commit 7b93e46f16b795c4fb2056c502e8a754037429f2; primary จีระศักดิ์ ชอบแต่ง, สมพล ไวปัญญา, วารุณี พานิชผล DLD2009 https://nutrition.dld.go.th/images/research/research2552.pdf#page=152 ; public PDF rights unverified. Kord et al. 2025 https://doi.org/10.1016/j.agrformet.2025.110891 CC BY-NC; source facts and original arithmetic only, 2026-12-29.
