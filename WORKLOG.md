@@ -812,3 +812,6 @@
 
 ## 2026-12-29 — AW-M04AQ Dew gravity collection and manual residual recovery boundary
 - [Dew gravity collection and manual residual recovery boundary](docs/AW_M04AQ_KENYA_GRAVITY_MANUAL_SCOPE.md): source procedure and original ranking inversion example.
+
+## 2026-12-29 — AW-G03AG Two passive dew collectors nightly availability bound
+- [Two passive dew collectors nightly availability bound](docs/AW_G03AG_KENYA_EVENT_OVERLAP.md): original exact overlap/union bounds and missing joint storage.

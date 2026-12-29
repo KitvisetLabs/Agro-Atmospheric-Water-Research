@@ -591,3 +591,5 @@ Use [CITATION.cff](CITATION.cff) for the owner-led original research repository 
 - [AW-M02BD: Biomass sorbent paired collection versus material-only crossover](docs/AW_M02BD_BIOMASS_COLLECTION_CROSSOVER.md) — actual straw outdoor collected fraction and hypothetical raw biomass threshold.
 
 - [AW-M04AQ: Dew gravity collection and manual residual recovery boundary](docs/AW_M04AQ_KENYA_GRAVITY_MANUAL_SCOPE.md) — actual cumulative yield includes manual scraping, unattended usable yield unknown.
+
+- [AW-G03AG: Two passive dew collectors nightly availability bound](docs/AW_G03AG_KENYA_EVENT_OVERLAP.md) — calendar coverage not identified from individual event margins.

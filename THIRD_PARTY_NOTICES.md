@@ -771,3 +771,6 @@ Lizheng Jin et al. (2025), https://doi.org/10.1016/j.cej.2025.169134 primary abs
 
 ## AW-M04AQ sources
 Juuso Tuure, A. Korpela, M. Hautala, M. Hakojärvi, H. Mikkola, M. Räsänen, J. Duplissy, P. Pellikka, T. Petäjä, M. Kulmala, L. Alakukku (2019), https://doi.org/10.1016/j.agrformet.2019.06.012, institutional manuscript https://helda.helsinki.fi/server/api/core/bitstreams/c7f7d018-e119-453d-8879-a3040d3bc468/content Table3 & discussion; listed CC BY-NC-ND, facts only, accessed 2026-12-29.
+
+## AW-G03AG sources
+Tuure et al. (2019), J. Tuure, A. Korpela, M. Hautala, M. Hakojärvi, H. Mikkola, M. Räsänen, J. Duplissy, P. Pellikka, T. Petäjä, M. Kulmala, L. Alakukku, https://doi.org/10.1016/j.agrformet.2019.06.012 institutional manuscript Table3 https://helda.helsinki.fi/server/api/core/bitstreams/c7f7d018-e119-453d-8879-a3040d3bc468/content, accessed 2026-12-29, CC BY-NC-ND listed; selected facts and original arithmetic.
