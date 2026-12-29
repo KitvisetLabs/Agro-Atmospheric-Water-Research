@@ -571,3 +571,5 @@ Use [CITATION.cff](CITATION.cff) for the owner-led original research repository 
 - [AW-M02BB: Bifunctional film chamber moisture inventory comparison](docs/AW_M02BB_FILM_SEALED_CHAMBER.md) — sealed chamber sorption comparison rather than harvested liquid.
 
 - [AW-M03BG: Humidifier-assisted net water and added power boundary](docs/AW_M03BG_HUMIDIFIER_NET_POWER.md) — net overflow evidence distinguished from gross recirculation and electrical threshold.
+
+- [AW-M04AO: Indoor plant endpoint scope and evidence gate](docs/AW_M04AO_FILM_PLANT_ENDPOINTS.md) — plant growth endpoints separate from chemical and crop acceptance.

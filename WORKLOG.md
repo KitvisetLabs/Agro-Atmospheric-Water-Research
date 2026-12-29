@@ -782,3 +782,6 @@
 
 ## 2026-12-29 — AW-M03BG Humidifier-assisted net water and added power boundary
 - [Humidifier-assisted net water and added power boundary](docs/AW_M03BG_HUMIDIFIER_NET_POWER.md): source added power and conditional SEC break-even.
+
+## 2026-12-29 — AW-M04AO Indoor plant endpoint scope and evidence gate
+- [Indoor plant endpoint scope and evidence gate](docs/AW_M04AO_FILM_PLANT_ENDPOINTS.md): non-inferiority and plant evidence alternatives, no quality certification.

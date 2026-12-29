@@ -741,3 +741,6 @@ Chao, Liu, Zhou, Du, Wei, Yang, Yang, Wang, Zeng, Cui & Yan (2026), https://doi.
 
 ## AW-M03BG sources
 Abhash Shukla, Sunil, Ajay D. Thakur, Rishi Raj (2024), https://doi.org/10.1016/j.applthermaleng.2024.122486, Applied Thermal Engineering 242 122486 primary preview, accessed 2026-12-29; rights unverified, facts and original calculations only.
+
+## AW-M04AO sources
+Chao, Liu, Zhou, Du, Wei, Yang, Yang, Wang, Zeng, Cui & Yan (2026), https://doi.org/10.1002/advs.76145 §2.3–2.4, PMC v2 CC BY 4.0 https://pmc.ncbi.nlm.nih.gov/articles/PMC13336636/ accessed 2026-12-29. Facts and original calculations only.

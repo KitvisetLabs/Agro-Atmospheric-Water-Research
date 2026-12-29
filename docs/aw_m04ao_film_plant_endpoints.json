@@ -1,0 +1,16 @@
+{
+  "doi": "10.1002/advs.76145",
+  "rootMM": 91.8,
+  "sproutMM": 30.6,
+  "controlRootMM": null,
+  "controlSproutMM": null,
+  "actualVariance": null,
+  "plantCO2ppm": 920.2,
+  "controlCO2ppm": 1451.8,
+  "fullQuality": null,
+  "syntheticControlRoots": [
+    80,
+    100,
+    120
+  ]
+}
