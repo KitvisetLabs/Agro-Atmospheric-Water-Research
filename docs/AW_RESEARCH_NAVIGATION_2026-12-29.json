@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "2530f01bedbfaf300d81a4a867215ca01f23a344",
+  "snapshot_commit": "0fd78c823ffd38cde91cdcccff5870851537d179",
   "coverage": "284 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
@@ -3418,7 +3418,7 @@
       "document": "docs/AW_G03AN_COST_DISPLAY_INTERVAL_SCOPE.md",
       "program": "AW-G03",
       "records": [
-        "data/aw_g03an_cost_display_interval_scope.json"
+        "docs/aw_g03an_cost_display_interval_scope.json"
       ],
       "scripts": [
         "scripts/aw_g03an_cost_display_interval_scope.test.mjs"
@@ -8133,7 +8133,7 @@
       "declared_status": null
     },
     {
-      "path": "data/aw_g03an_cost_display_interval_scope.json",
+      "path": "docs/aw_g03an_cost_display_interval_scope.json",
       "blob": "11bcd03dda211507b4f46a5326c3b1cbdd6e3114",
       "top_level_fields": [
         "id",
@@ -9006,8 +9006,8 @@
     "docs/AW_M03BQ_MICROBEAD_WASH_UPTAKE.md": "94d923e56f5090e09ff501b575586aca242ffedd",
     "docs/aw_m03bq_microbead_wash_uptake.json": "bf87815cbe63e3f6783b3cda307f31c44fb7fe27",
     "scripts/aw_m03bq_microbead_wash_uptake.test.mjs": "34b5f042b09524de102a2f0de32abf631f37eb26",
-    "docs/AW_G03AN_COST_DISPLAY_INTERVAL_SCOPE.md": "6fc2ffa87dd016c116c34c48bc7bae9a5708a7c3",
-    "data/aw_g03an_cost_display_interval_scope.json": "11bcd03dda211507b4f46a5326c3b1cbdd6e3114",
-    "scripts/aw_g03an_cost_display_interval_scope.test.mjs": "cfeeb2941fecc50b42b7b61038a33160cd725062"
+    "docs/AW_G03AN_COST_DISPLAY_INTERVAL_SCOPE.md": "dc266fd6bc6d8e8f8dc81dc2ad4760aaa7ada164",
+    "scripts/aw_g03an_cost_display_interval_scope.test.mjs": "b9f558b97b18948d0f45d5e8e57ab5e60eb3e0b1",
+    "docs/aw_g03an_cost_display_interval_scope.json": "11bcd03dda211507b4f46a5326c3b1cbdd6e3114"
   }
 }
