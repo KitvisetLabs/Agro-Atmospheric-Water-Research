@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "0fd78c823ffd38cde91cdcccff5870851537d179",
-  "coverage": "284 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "e19ddbe3e0d1669af7b523cd6aab42b912481eb6",
+  "coverage": "289 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -3422,6 +3422,66 @@
       ],
       "scripts": [
         "scripts/aw_g03an_cost_display_interval_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01BL",
+      "document": "docs/AW_M01BL_TENERIFE_GAUGE_TIME_SCOPE.md",
+      "program": "AW-M01",
+      "records": [
+        "docs/aw_m01bl_tenerife_gauge_time_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01bl_tenerife_gauge_time_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02BM",
+      "document": "docs/AW_M02BM_ABUDHABI_PAIRED_ENERGY_SCOPE.md",
+      "program": "AW-M02",
+      "records": [
+        "docs/aw_m02bm_abudhabi_paired_energy_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02bm_abudhabi_paired_energy_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03BR",
+      "document": "docs/AW_M03BR_PORTABLE_BATCH_DENOMINATOR.md",
+      "program": "AW-M03",
+      "records": [
+        "docs/aw_m03br_portable_batch_denominator.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03br_portable_batch_denominator.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04AY",
+      "document": "docs/AW_M04AY_FALDA_VERDE_TRANSPORT_QUALITY.md",
+      "program": "AW-M04",
+      "records": [
+        "docs/aw_m04ay_falda_verde_transport_quality.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04ay_falda_verde_transport_quality.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03AO",
+      "document": "docs/AW_G03AO_DUAL_ACCEPTED_COST_CROSSOVER.md",
+      "program": "AW-G03",
+      "records": [
+        "docs/aw_g03ao_dual_accepted_cost_crossover.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03ao_dual_accepted_cost_crossover.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -8145,6 +8205,78 @@
         "limits"
       ],
       "declared_status": "conditional_counterexample_not_actual_cost"
+    },
+    {
+      "path": "docs/aw_m01bl_tenerife_gauge_time_scope.json",
+      "blob": "3801d71f72d5be761a80004fd8f92da7ad990a57",
+      "top_level_fields": [
+        "id",
+        "status",
+        "source",
+        "reported",
+        "derived",
+        "actual_local_collection"
+      ],
+      "declared_status": "in_progress_source_scope"
+    },
+    {
+      "path": "docs/aw_m02bm_abudhabi_paired_energy_scope.json",
+      "blob": "dc2da2016cf3558ccfec90f52eb412a0d7ae9d14",
+      "top_level_fields": [
+        "id",
+        "status",
+        "source",
+        "reported",
+        "conditional_kwh_day",
+        "tank_float_l",
+        "filtration_bypassed",
+        "paired_actual_total_kwh",
+        "accepted_water"
+      ],
+      "declared_status": "in_progress_source_scope"
+    },
+    {
+      "path": "docs/aw_m03br_portable_batch_denominator.json",
+      "blob": "2206392b2e502d05fb8888b6477a06a4e4ac7416",
+      "top_level_fields": [
+        "id",
+        "status",
+        "source",
+        "reported",
+        "derived",
+        "actual_unique_sorbent_mass",
+        "actual_qualified_water"
+      ],
+      "declared_status": "in_progress_source_scope"
+    },
+    {
+      "path": "docs/aw_m04ay_falda_verde_transport_quality.json",
+      "blob": "e77725d2efe1ebcad6a1e4ac74c6991b35b716e2",
+      "top_level_fields": [
+        "id",
+        "status",
+        "source",
+        "reported",
+        "actual_numeric_concentrations",
+        "actual_irrigation_acceptance",
+        "toy"
+      ],
+      "declared_status": "in_progress_source_scope"
+    },
+    {
+      "path": "docs/aw_g03ao_dual_accepted_cost_crossover.json",
+      "blob": "82946fa64619e11e2e3b676a35ec90a2924bef3c",
+      "top_level_fields": [
+        "id",
+        "status",
+        "source",
+        "reported",
+        "toy",
+        "actual_fixed_cost",
+        "actual_treatment",
+        "actual_acceptance"
+      ],
+      "declared_status": "in_progress_source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -9008,6 +9140,21 @@
     "scripts/aw_m03bq_microbead_wash_uptake.test.mjs": "34b5f042b09524de102a2f0de32abf631f37eb26",
     "docs/AW_G03AN_COST_DISPLAY_INTERVAL_SCOPE.md": "dc266fd6bc6d8e8f8dc81dc2ad4760aaa7ada164",
     "scripts/aw_g03an_cost_display_interval_scope.test.mjs": "b9f558b97b18948d0f45d5e8e57ab5e60eb3e0b1",
-    "docs/aw_g03an_cost_display_interval_scope.json": "11bcd03dda211507b4f46a5326c3b1cbdd6e3114"
+    "docs/aw_g03an_cost_display_interval_scope.json": "11bcd03dda211507b4f46a5326c3b1cbdd6e3114",
+    "docs/AW_M01BL_TENERIFE_GAUGE_TIME_SCOPE.md": "df6c74e1c48c79f8a146b0549ded1520bdcf538d",
+    "docs/aw_m01bl_tenerife_gauge_time_scope.json": "3801d71f72d5be761a80004fd8f92da7ad990a57",
+    "scripts/aw_m01bl_tenerife_gauge_time_scope.test.mjs": "0e09c051f55bbcaadd600af6f22b40efa61b4c98",
+    "docs/AW_M02BM_ABUDHABI_PAIRED_ENERGY_SCOPE.md": "921704c61a5f2bfaf51a4fce5a18233bb66115f2",
+    "docs/aw_m02bm_abudhabi_paired_energy_scope.json": "dc2da2016cf3558ccfec90f52eb412a0d7ae9d14",
+    "scripts/aw_m02bm_abudhabi_paired_energy_scope.test.mjs": "0f9eda2c65ab722c6d93e061999e349cd691d9fe",
+    "docs/AW_M03BR_PORTABLE_BATCH_DENOMINATOR.md": "52ef86e388900fcb223ec280db503367ff14ea6b",
+    "docs/aw_m03br_portable_batch_denominator.json": "2206392b2e502d05fb8888b6477a06a4e4ac7416",
+    "scripts/aw_m03br_portable_batch_denominator.test.mjs": "0a1c4a798dd698ef986042da41e1790769f482d4",
+    "docs/AW_M04AY_FALDA_VERDE_TRANSPORT_QUALITY.md": "a43bb0e13cbad9de34c08b52014c43fd2b731085",
+    "docs/aw_m04ay_falda_verde_transport_quality.json": "e77725d2efe1ebcad6a1e4ac74c6991b35b716e2",
+    "scripts/aw_m04ay_falda_verde_transport_quality.test.mjs": "ddfb47ff8b15a2b5a9ce67d88a72eeddf358bf0a",
+    "docs/AW_G03AO_DUAL_ACCEPTED_COST_CROSSOVER.md": "293424b3ac293720547416ebfb1d961cefc92e94",
+    "docs/aw_g03ao_dual_accepted_cost_crossover.json": "82946fa64619e11e2e3b676a35ec90a2924bef3c",
+    "scripts/aw_g03ao_dual_accepted_cost_crossover.test.mjs": "6f8eb607f37e9a4bf8b283e9f823dea1dd10ab36"
   }
 }
