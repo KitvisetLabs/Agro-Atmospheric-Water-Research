@@ -981,3 +981,6 @@ Alenezi, Jung, Alabaiadly (2023), DOI https://doi.org/10.3390/atmos14020276 Meth
 
 ## AW-M01BR sources
 Carvajal, Mora-Carreño, Sandoval & Espinoza (2022), https://doi.org/10.1016/j.jaridenv.2021.104679; publisher abstract/visible sections 2026-12-30; all rights reserved, numeric facts only, no source redistribution.
+
+## AW-M02BS sources
+Casallas, Pérez, Fajardo & Paez-Rueda (2021), https://doi.org/10.3390/electronics10020141; publisher open access CC BY, numeric original analysis, accessed 2026-12-30.

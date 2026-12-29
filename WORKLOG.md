@@ -1026,3 +1026,6 @@
 
 ## 2026-12-30 — AW-M01BR La Chimba fog event concentration and storage boundary
 - [La Chimba fog event concentration and storage boundary](docs/AW_M01BR_LA_CHIMBA_EVENT_CONCENTRATION.md): four collectors; more than half volume in under 8% days, event mean >6.25× period mean.
+
+## 2026-12-30 — AW-M02BS TEC separate throughput and efficiency optima with abstract discrepancy
+- [TEC separate throughput and efficiency optima with abstract discrepancy](docs/AW_M02BS_CASALLAS_TEC_OPTIMA.md): 3.3mL/h at 29.88W versus 2.7mL/h at 12.51W; SEC 9.055 vs 4.633 kWh/L.

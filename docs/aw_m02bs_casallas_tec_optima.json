@@ -1,0 +1,41 @@
+{
+  "id": "AW-M02BS",
+  "owner": "Kanutsanan Pongpanna",
+  "source": "https://doi.org/10.3390/electronics10020141",
+  "access": "2026-12-30; open publisher §3–6, Tables 2/3; numeric facts",
+  "conditions": {
+    "mean_C": 19.71,
+    "mean_RH_pct": 60.4,
+    "duration_h": 1
+  },
+  "runs": [
+    {
+      "id": 4,
+      "W": 53.88,
+      "mL_h": 3.3
+    },
+    {
+      "id": 8,
+      "W": 29.88,
+      "mL_h": 3.3
+    },
+    {
+      "id": 11,
+      "W": 12.51,
+      "mL_h": 2.7
+    }
+  ],
+  "abstract_max_mL_h": 0.33,
+  "body_max_mL_h": 3.3,
+  "derived": {
+    "sec_kWh_L": [
+      16.327272727272728,
+      9.054545454545455,
+      4.633333333333333
+    ],
+    "output_change_8_to_11": -0.18181818181818177,
+    "energy_rate_change_8_to_11": -0.5813253012048193
+  },
+  "accepted_L": null,
+  "field_lifetime": null
+}

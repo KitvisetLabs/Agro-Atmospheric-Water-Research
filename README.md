@@ -731,3 +731,5 @@ Use [CITATION.cff](CITATION.cff) for the owner-led original research repository 
 - [AW-G03AT: Kuwait prototype capital-only denominator sensitivity](docs/AW_G03AT_KUWAIT_PROTOTYPE_CAPITAL_SCOPE.md) — Kuwait prototype capital-only denominator sensitivity.
 
 - [AW-M01BR: La Chimba fog event concentration and storage boundary](docs/AW_M01BR_LA_CHIMBA_EVENT_CONCENTRATION.md) — seasonal measured yield cannot establish firm daily supply.
+
+- [AW-M02BS: TEC separate throughput and efficiency optima with abstract discrepancy](docs/AW_M02BS_CASALLAS_TEC_OPTIMA.md) — measured test 8 versus 11 distinguish output and energy.
