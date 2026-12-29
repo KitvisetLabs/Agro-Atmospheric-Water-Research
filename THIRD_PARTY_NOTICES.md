@@ -318,3 +318,6 @@ Jolanun, Wongpankamol, Ngoenkhamkhong, Panya, Sitthisuntikul & Yossuck, Agricult
 
 ## AW-G03K sources
 Jolanun et al. (2025), Agriculture & Technology RMUTI Journal 6(1):82–95 https://li01.tci-thaijo.org/index.php/atj/article/view/263127, PDF p89–90 https://li01.tci-thaijo.org/index.php/atj/article/download/263127/179925/1085174#page=8; CC BY-NC-ND 4.0; original factual arithmetic only.
+
+## AW-M02V sources
+Lin & Wu, Applied Thermal Engineering 280(1),127989 (1 Dec 2025), https://doi.org/10.1016/j.applthermaleng.2025.127989; earlier author preprint https://doi.org/10.2139/ssrn.4935104, indexed abstracts, rights and full raw data unverified; independent arithmetic only.

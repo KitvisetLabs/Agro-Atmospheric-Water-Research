@@ -277,3 +277,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-G03J IN_PROGRESS: [Thai pepper field irrigation event versus monthly requirement](docs/AW_G03J_THAI_PEPPER_WATER_DENOMINATOR_2026-12-29.md); obtain event-level metering, rainfall contribution, plant counts, total monthly applied accepted water and costs.
 
 - AW-G03K IN_PROGRESS: [Pepper harvest count and value-of-water economic boundary](docs/AW_G03K_PEPPER_HARVEST_ECONOMICS_2026-12-29.md); obtain harvest-date receipts, all cost components and total accepted irrigation volume before pricing AWG.
+
+- AW-M02V IN_PROGRESS: [Outdoor dew material metric sensitivity to oxidation control](docs/AW_M02V_DEW_THERMAL_METRIC_2026-12-29.md); compare repeated matched surfaces including oxidized variants and usable recovery under local environment.

@@ -1,0 +1,33 @@
+{
+  "source": "https://doi.org/10.1016/j.applthermaleng.2025.127989",
+  "preprint": "https://doi.org/10.2139/ssrn.4935104",
+  "materials": 5,
+  "sites": 2,
+  "TMCR_range": [
+    1.3,
+    1057.5
+  ],
+  "field_mm_day": {
+    "PMMA": 0.078,
+    "aluminum": 0.039
+  },
+  "full_R2_range": [
+    0.54,
+    0.69
+  ],
+  "exclude_oxidized_iron_R2_range": [
+    0.82,
+    0.88
+  ],
+  "preprint_R2": [
+    0.87,
+    0.85
+  ],
+  "scenario_accepted_fraction": [
+    1,
+    0.4
+  ],
+  "actual_raw_fit": null,
+  "actual_field_usable_L": null,
+  "local": null
+}

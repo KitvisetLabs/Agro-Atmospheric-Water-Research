@@ -325,3 +325,6 @@
 
 ## 2026-12-29 — AW-G03K Pepper harvest count and value-of-water economic boundary
 - [Pepper harvest count and value-of-water economic boundary](docs/AW_G03K_PEPPER_HARVEST_ECONOMICS_2026-12-29.md): primary Thai field study p89–90 actual observed rounds versus per-rai modeled payback, no annual income claim.
+
+## 2026-12-29 — AW-M02V Outdoor dew material metric sensitivity to oxidation control
+- [Outdoor dew material metric sensitivity to oxidation control](docs/AW_M02V_DEW_THERMAL_METRIC_2026-12-29.md): primary article and preprint-version distinction, field yield ratio and robust metric limitation.

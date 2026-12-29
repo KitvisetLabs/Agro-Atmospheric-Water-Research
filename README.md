@@ -288,3 +288,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-G03J: Thai pepper field irrigation event versus monthly requirement](docs/AW_G03J_THAI_PEPPER_WATER_DENOMINATOR_2026-12-29.md) — actual Thai trial shows irrigation-event averages cannot size monthly machine supply; reported reduction not reproduced from rounded event means.
 
 - [AW-G03K: Pepper harvest count and value-of-water economic boundary](docs/AW_G03K_PEPPER_HARVEST_ECONOMICS_2026-12-29.md) — actual two-harvest results distinct from economic model later-harvest yield repeated 4–5 times; potential revenue not machine budget.
+
+- [AW-M02V: Outdoor dew material metric sensitivity to oxidation control](docs/AW_M02V_DEW_THERMAL_METRIC_2026-12-29.md) — five-material field comparison shows rank differs from lab intuition and fit improves on excluding rust controls.
