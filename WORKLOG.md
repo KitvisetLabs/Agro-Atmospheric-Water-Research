@@ -958,3 +958,6 @@
 
 ## 2026-12-30 — AW-M04AZ Dedicated versus permanently exposed fog samples
 - [Dedicated versus permanently exposed fog samples](docs/AW_M04AZ_MONDUVER_DRY_DEPOSITION_SCOPE.md): Dedicated versus permanently exposed fog samples; source-scoped checks only.
+
+## 2026-12-30 — AW-G03AP Hybrid reported CPL versus air-derived accepted fraction
+- [Hybrid reported CPL versus air-derived accepted fraction](docs/AW_G03AP_BABOL_AIR_ONLY_COST_BOUND.md): Hybrid reported CPL versus air-derived accepted fraction; source-scoped checks only.

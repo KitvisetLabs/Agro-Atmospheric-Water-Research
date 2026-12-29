@@ -671,3 +671,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M03BS IN_PROGRESS: [Fluorophenyl MOF actual field condensate versus sorption cycle](docs/AW_M03BS_HKUST_FIELD_CYCLE_SCOPE.md); Obtain exact material vs device basis and full daily cycle data, qualified water and lifecycle cost.
 
 - AW-M04AZ IN_PROGRESS: [Dedicated versus permanently exposed fog samples](docs/AW_M04AZ_MONDUVER_DRY_DEPOSITION_SCOPE.md); Measure paired exposed/dedicated collector after dry interval and end-use indicators.
+
+- AW-G03AP IN_PROGRESS: [Hybrid reported CPL versus air-derived accepted fraction](docs/AW_G03AP_BABOL_AIR_ONLY_COST_BOUND.md); Measure source-specific accepted annual volume and full cost on matched area and times.

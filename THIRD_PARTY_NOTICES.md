@@ -915,3 +915,6 @@ Kang, Heo, Park, Bae, Kim et al. (2024), Nature Communications DOI https://doi.o
 
 ## AW-M04AZ sources
 Corell, Estrela, Valiente (2021), Atmospheric Research 258:105636 DOI https://doi.org/10.1016/j.atmosres.2021.105636; author abstract and snippets, full tables unavailable. No source reproduction.
+
+## AW-G03AP sources
+Shafeian, Ranjbar, Gorji (2022), DOI https://doi.org/10.1093/ce/zkac061 Table4 and §§2/4.5. Derived figures only, publisher access; original cost unit includes area basis.

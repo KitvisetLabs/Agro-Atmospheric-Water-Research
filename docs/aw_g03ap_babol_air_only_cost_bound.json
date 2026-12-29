@@ -1,0 +1,24 @@
+{
+  "id": "AW-G03AP",
+  "status": "in_progress_source_scope",
+  "source": "https://doi.org/10.1093/ce/zkac061",
+  "reported": {
+    "A_cpl": 0.0283,
+    "B_cpl": 0.0246,
+    "A_annual_l_m2": 226.89,
+    "B_annual_l_m2": 774.4,
+    "A_peak": 0.62,
+    "B_peak": 2.12
+  },
+  "toy": {
+    "A_air_accepted": 0.8,
+    "B_air_accepted": 0.5
+  },
+  "derived": {
+    "fraction_ratio_threshold": 0.8692579505300354,
+    "A_if_peak365": 226.3,
+    "B_if_peak365": 773.8000000000001
+  },
+  "actual_annual_air": null,
+  "actual_cpl": null
+}
