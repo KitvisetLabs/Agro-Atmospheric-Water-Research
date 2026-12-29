@@ -445,3 +445,6 @@
 
 ## 2026-12-29 — AW-G03R Chulamani regional water and rice source conflicts: AWG demand gate
 - [Chulamani regional water and rice source conflicts: AWG demand gate](docs/AW_G03R_KC_DISTRICT_SOURCE_GATE_2026-12-29.md): KC-R49/R50 provisional extracts, three well count interpretations and 11.7% area denominator difference; no actual capacity or cross-site transfer.
+
+## 2026-12-29 — AW-M03AH Ecuador fog towers: measured unit output versus system projection
+- [Ecuador fog towers: measured unit output versus system projection](docs/AW_M03AH_ECUADOR_TOWER_PROJECTION_2026-12-29.md): Tables2/7 agree 26179.92m3, text29179.92; 48×80×365=1401.6m3 synthetic peak ceiling vs proposed26577.84; no guaranteed cost-benefit.

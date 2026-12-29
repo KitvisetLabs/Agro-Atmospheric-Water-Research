@@ -1,0 +1,29 @@
+{
+  "status": "primary_community_trial_and_projection_conflict",
+  "source": "https://doi.org/10.3390/su15129237",
+  "reported_tower_L_day": [
+    20,
+    80
+  ],
+  "reported_mesh_m2": 30.34,
+  "table2_crop_m3": [
+    9466.52,
+    8418.33,
+    235.41,
+    845.32,
+    4041.4,
+    479.94,
+    2693
+  ],
+  "table7_demand_m3_year": 26179.92,
+  "text_demand_m3_year": 29179.92,
+  "table7_unit_yield_m3_year": 553.71,
+  "planned_units": 48,
+  "planned_cost_USD": 60672,
+  "conclusion_supply_m3_year": 26577.84,
+  "conclusion_surplus_m3": 397.92,
+  "actual_local_L": null,
+  "actual_field_year": null,
+  "actual_accepted_L": null,
+  "actual_lifetime_cost": null
+}

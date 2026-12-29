@@ -364,3 +364,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M03AG: Hybrid aero-sorption and desalination: field rate and life-cycle functional unit](docs/AW_M03AG_HYBRID_LCA_WATER_ORIGIN_2026-12-29.md) — reported field hybrid volume and modeled life-cycle unit are distinct; atmospheric share and unit basis remain unresolved.
 
 - [AW-G03R: Chulamani regional water and rice source conflicts: AWG demand gate](docs/AW_G03R_KC_DISTRICT_SOURCE_GATE_2026-12-29.md) — reciprocal exact KC district extracts disagree on area, wells and implied productivity; do not size water systems from unvalidated counts.
+
+- [AW-M03AH: Ecuador fog towers: measured unit output versus system projection](docs/AW_M03AH_ECUADOR_TOWER_PROJECTION_2026-12-29.md) — actual community tower reports 20–80L/day, while modeled 553.71m³ per tower-year implies 19× reported peak.

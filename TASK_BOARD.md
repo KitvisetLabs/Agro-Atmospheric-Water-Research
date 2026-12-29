@@ -351,3 +351,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M03AG IN_PROGRESS: [Hybrid aero-sorption and desalination: field rate and life-cycle functional unit](docs/AW_M03AG_HYBRID_LCA_WATER_ORIGIN_2026-12-29.md); obtain separate feed-water source mass balances, actual daily output, material life, qualified acceptance and complete paid inventory.
 
 - AW-G03R IN_PROGRESS: [Chulamani regional water and rice source conflicts: AWG demand gate](docs/AW_G03R_KC_DISTRICT_SOURCE_GATE_2026-12-29.md); verify visual tables and district registry, independently measured actual water needs and qualified existing supply; Na Pho and Na Phu distinct.
+
+- AW-M03AH IN_PROGRESS: [Ecuador fog towers: measured unit output versus system projection](docs/AW_M03AH_ECUADOR_TOWER_PROJECTION_2026-12-29.md); resolve projected tower unit and crop demand arithmetic, verify daily records and safe water costs.
