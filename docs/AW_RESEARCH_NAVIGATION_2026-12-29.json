@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "452fc3250e82b370f47943fb279d2b5e79fef0da",
-  "coverage": "319 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "73207c04e9c39a57284a88467712c0649d6dbd34",
+  "coverage": "324 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -3842,6 +3842,66 @@
       ],
       "scripts": [
         "scripts/aw_g03au_tec_equal_accepted_energy_budget.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01BS",
+      "document": "docs/AW_M01BS_SILAUTI_SEASON_MAINTENANCE.md",
+      "program": "AW-M01",
+      "records": [
+        "docs/aw_m01bs_silauti_season_maintenance.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01bs_silauti_season_maintenance.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02BT",
+      "document": "docs/AW_M02BT_LIU_TEC_POWER_SCOPE.md",
+      "program": "AW-M02",
+      "records": [
+        "docs/aw_m02bt_liu_tec_power_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02bt_liu_tec_power_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03BY",
+      "document": "docs/AW_M03BY_NCHH_RATE_CAPACITY_SCOPE.md",
+      "program": "AW-M03",
+      "records": [
+        "docs/aw_m03by_nchh_rate_capacity_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03by_nchh_rate_capacity_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04BF",
+      "document": "docs/AW_M04BF_KASHAN_METAL_DECIMAL_SCOPE.md",
+      "program": "AW-M04",
+      "records": [
+        "docs/aw_m04bf_kashan_metal_decimal_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04bf_kashan_metal_decimal_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03AV",
+      "document": "docs/AW_G03AV_KASHAN_RECOVERY_DENOMINATOR.md",
+      "program": "AW-G03",
+      "records": [
+        "docs/aw_g03av_kashan_recovery_denominator.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03av_kashan_recovery_denominator.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -9103,6 +9163,97 @@
         "observed_LCOW"
       ],
       "declared_status": "in_progress_source_scope"
+    },
+    {
+      "path": "docs/aw_m01bs_silauti_season_maintenance.json",
+      "blob": "a707d1efaace2e24357b9a2ff257e5a7c43e3a3f",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "source",
+        "access",
+        "reported",
+        "toy",
+        "fog_only",
+        "accepted",
+        "lcow"
+      ],
+      "declared_status": "in_progress_source_scope"
+    },
+    {
+      "path": "docs/aw_m02bt_liu_tec_power_scope.json",
+      "blob": "4eea85defcd257f231916a9fbaa4e710b80ad4de",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "source",
+        "access",
+        "primary",
+        "secondary",
+        "derived",
+        "accepted",
+        "annual"
+      ],
+      "declared_status": "in_progress_source_scope"
+    },
+    {
+      "path": "docs/aw_m03by_nchh_rate_capacity_scope.json",
+      "blob": "409f7a8e560742bbf56ca1401a30b6d15ca029bc",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "source",
+        "access",
+        "lab",
+        "field",
+        "derived",
+        "actual_cycles",
+        "accepted",
+        "lcow"
+      ],
+      "declared_status": "in_progress_source_scope"
+    },
+    {
+      "path": "docs/aw_m04bf_kashan_metal_decimal_scope.json",
+      "blob": "0db142adbc5d199f18bbaaec3007e88ca22625aa",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "source",
+        "access",
+        "samples",
+        "date_abstract",
+        "date_methods",
+        "raw_L_h",
+        "cd_group",
+        "cd_body",
+        "cd_historical_limit",
+        "derived_cd_equal_mean",
+        "pb_group_range",
+        "as_group",
+        "historical_pb_as",
+        "actual_accepted",
+        "raw_samples"
+      ],
+      "declared_status": "in_progress_source_scope"
+    },
+    {
+      "path": "docs/aw_g03av_kashan_recovery_denominator.json",
+      "blob": "ea45c7084880b0704afc9974b9bffd6187d1c086",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "source",
+        "access",
+        "rate_mean",
+        "rate_rounded",
+        "rate_range",
+        "toy",
+        "actual_paid_cost",
+        "actual_accepted",
+        "full_lcow"
+      ],
+      "declared_status": "in_progress_source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -10071,6 +10222,21 @@
     "scripts/aw_m04be_el_tofo_stage_quality.test.mjs": "f480629a572bdcd4dd89762c2da7e552ebfce98b",
     "docs/AW_G03AU_TEC_EQUAL_ACCEPTED_ENERGY_BUDGET.md": "7b9e349932876ea1e00330f4075ed8efa49580da",
     "docs/aw_g03au_tec_equal_accepted_energy_budget.json": "50d31edb0dd48ec5211677640b1f00db68602dd4",
-    "scripts/aw_g03au_tec_equal_accepted_energy_budget.test.mjs": "e7d3a39a9863f654405490f8e1503d207242e77c"
+    "scripts/aw_g03au_tec_equal_accepted_energy_budget.test.mjs": "e7d3a39a9863f654405490f8e1503d207242e77c",
+    "docs/AW_M01BS_SILAUTI_SEASON_MAINTENANCE.md": "84c55345e2992ea9aef5557499991713210b9160",
+    "docs/aw_m01bs_silauti_season_maintenance.json": "a707d1efaace2e24357b9a2ff257e5a7c43e3a3f",
+    "scripts/aw_m01bs_silauti_season_maintenance.test.mjs": "abd1fa5d479b1a5ff39aff7cda130445537e4301",
+    "docs/AW_M02BT_LIU_TEC_POWER_SCOPE.md": "962d35865ecd8f5a30d946af29d7dcdcb6f25b93",
+    "docs/aw_m02bt_liu_tec_power_scope.json": "4eea85defcd257f231916a9fbaa4e710b80ad4de",
+    "scripts/aw_m02bt_liu_tec_power_scope.test.mjs": "c2963a15fd1ea321721027aea7dd0de4ecf4b7bc",
+    "docs/AW_M03BY_NCHH_RATE_CAPACITY_SCOPE.md": "aaced25819d0d447f2a9efd6114bdf7ae9d7bfb0",
+    "docs/aw_m03by_nchh_rate_capacity_scope.json": "409f7a8e560742bbf56ca1401a30b6d15ca029bc",
+    "scripts/aw_m03by_nchh_rate_capacity_scope.test.mjs": "2411d2318373056bebcd0d6237d79400b4967bb9",
+    "docs/AW_M04BF_KASHAN_METAL_DECIMAL_SCOPE.md": "02911bcfe5070939b5c762970272090a68c1d677",
+    "docs/aw_m04bf_kashan_metal_decimal_scope.json": "0db142adbc5d199f18bbaaec3007e88ca22625aa",
+    "scripts/aw_m04bf_kashan_metal_decimal_scope.test.mjs": "7a57795899571517c532b6315d515e9482475546",
+    "docs/AW_G03AV_KASHAN_RECOVERY_DENOMINATOR.md": "7d9d165260af4b6e6d761a11527535f479fbc4fb",
+    "docs/aw_g03av_kashan_recovery_denominator.json": "ea45c7084880b0704afc9974b9bffd6187d1c086",
+    "scripts/aw_g03av_kashan_recovery_denominator.test.mjs": "6778a44754979ed596350b06309761bf74e319ec"
   }
 }
