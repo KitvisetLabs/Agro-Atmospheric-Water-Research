@@ -1,0 +1,24 @@
+{
+  "status": "greenhouse_observed_release_multi_source_no_net_attribution",
+  "source": "https://doi.org/10.1016/j.cej.2026.174452",
+  "trial_days": 7,
+  "seedlings_per_device": 24,
+  "reported_growth_cm": [
+    19,
+    25
+  ],
+  "sunny_release_g_g_day": 3.03,
+  "first_reported_drip_day": 4,
+  "material_cost_USD_per_unit_approx": 2.08,
+  "synthetic_external_share": [
+    0,
+    0.5,
+    1
+  ],
+  "actual_initial_stock": null,
+  "actual_end_stock": null,
+  "actual_external_share": null,
+  "actual_net_new_water": null,
+  "actual_local_L": null,
+  "actual_quality": null
+}

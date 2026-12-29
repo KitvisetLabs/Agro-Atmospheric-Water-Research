@@ -436,3 +436,6 @@
 
 ## 2026-12-29 — AW-M02AD Moss sorbent humidity claim and release fraction energy denominator
 - [Moss sorbent humidity claim and release fraction energy denominator](docs/AW_M02AD_MOSS_HUMIDITY_CONFLICT_2026-12-29.md): primary pre-proof explicit 1.40,2.43,6.42 at30/60/90%; 2h light levels and recovery fractions, conditional diminishing release per incident area energy.
+
+## 2026-12-29 — AW-G03Q Greenhouse evaporative recycle: released mass versus net new atmospheric water
+- [Greenhouse evaporative recycle: released mass versus net new atmospheric water](docs/AW_G03Q_GREENHOUSE_NEW_WATER_BOUNDARY_2026-12-29.md): source sunny daily release 3.03g/g material, conditional 0/50/100% outside fraction yields 0/1.515/3.03, no net new measurement; greenhouse outcome limited.
