@@ -1,0 +1,61 @@
+{
+  "source": {
+    "doi": "10.1038/s41598-024-70637-7",
+    "field": {
+      "duration_days": 225,
+      "fog_days": 81,
+      "fog_only_days": 34,
+      "total_L_m2": [
+        315.7,
+        301.2,
+        288.9
+      ],
+      "reported_fog_day_mean": [
+        3.9,
+        3.72,
+        3.57
+      ],
+      "p_value": 0.873,
+      "brush_type": 1,
+      "brush_type2_field": null
+    },
+    "lab": {
+      "speed_m_s": 3.5,
+      "brush2_efficiency_start_percent": 49.6,
+      "brush2_efficiency_later_percent": 46,
+      "raschel_peak_percent": 28,
+      "raschel_later_percent": 25.7,
+      "brush1_peak_percent": 43,
+      "brush1_later_percent": 30.6,
+      "remarks": "Abstract no reduction, detailed Results decline; abstract and Results ratio direction inconsistent."
+    },
+    "collector_only_cost_million_Rial_m2": {
+      "brush": 8,
+      "raschel": 0.8
+    },
+    "actual_usable_L": null,
+    "actual_local_cost": null
+  },
+  "derived": {
+    "field_brush_advantage": 0.09276566285912091,
+    "field_al_advantage": 0.04257528556593981,
+    "all_days_brush": 1.403111111111111,
+    "fog_days_brush": 3.8975308641975306,
+    "brush2_drop_pp": 3.6,
+    "brush2_relative_drop": 0.07258064516129033,
+    "brush1_drop_pp": 12.4,
+    "cost_multiple": 10,
+    "required_relative_lifetime": 9.151092809629395
+  },
+  "hypothetical": {
+    "same_life_relative_panel_cost_per_gross_L": 9.151092809629395,
+    "brush_lifetime_multiplier": 10,
+    "relative_panel_cost_at_tenfold_life": 0.9151092809629394
+  },
+  "local": {
+    "actual_forecast": null,
+    "actual_quality": null,
+    "actual_cost": null,
+    "approved_machine": null
+  }
+}

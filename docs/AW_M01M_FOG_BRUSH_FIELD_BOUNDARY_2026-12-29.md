@@ -1,0 +1,15 @@
+# AW-M01M — fog brush field/lab and cost boundary
+
+L1, L5, L7, L8; AW-M03 cost context. 2026-12-29. Primary source [Kanooni & Kohan, Scientific Reports 2024](https://doi.org/10.1038/s41598-024-70637-7), [full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC11344784/), Field Results/Table 3, Laboratory Results/Fig 6, Cost Analysis/Table 4. Source data available by request only, not acquired. No copied figures or procedure.
+
+## Independent audit
+
+- Source field type-1 brush and Raschel totals: 315.7 and 288.9 L/m² over 225 observed days (81 fog days, 34 fog-only). The +9.28% gross point estimate has reported p=.873; 315.7/225=1.403 and 315.7/81=3.898 L/m²/day, different denominators. Rain concurred on 47 fog days; no pure-fog-total inference. Aluminum total 301.2 L/m², +4.26% relative to Raschel. Do not infer equivalence from nonsignificance.
+- Type 2 is **lab only**. The abstract suggests no efficiency decrease, but long-form Results indicate 49.6 to 46% within the short experiment (−3.6 percentage points or −7.26% relative). Type 1 falls 43 to 30.6%, a 12.4-point reduction. The text states an inverted efficiency definition near Fig 6 versus the conventional collected/input description near Fig 9. Preserve both, not an independent recalculation of source efficiency. No evidence of zero maintenance: later conclusion explicitly notes debris-related clogging. The field article reports mesh ruptures and replacement; duration after repair and costs unknown.
+- Table 4 collector-plate only: brush 8 million Rial/m² vs Raschel 0.8 million, **10×**. Combining price ratio with type-1 point-estimate yield ratio only as a conditional screen: same life yields ~9.15× plate cost/gross L; the brush would require >9.15× lifetime for lower plate-only unit cost if yields recur proportionally, all else equal. The source shares price for types I/II and excludes structural and water delivery equipment. This is not source-measured lifetime, local price, real discounting, quality or total lifecycle cost. A hypothetical tenfold life reverses the ranking (0.915×).
+
+## Research philosophy implemented
+
+[Paṭṭhāna 1.1 §§27.1, 34.1 (pinned Pāli)](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.1_root-pli-ms.json): conceptual attention to dependencies and exclusions, not experimental support. Initial high-efficiency/cheap hypothesis → split type, exposure, denominator, maintenance, cost and water-quality conditions → actual adverse field and lab evidence → reject general no-loss and low-cost claims, retain narrow comparison. Independent future check: matched field type2 vs type1 and control, explicit rainfall/runoff and elapsed-time denominator, observed maintenance and acceptable usable litres. No local candidate ranked until those are available.
+
+Run `node --test scripts/aw_m04_fog_brush.test.mjs`. [Structured selected facts and independent derived/counterexample data](aw_m01m_fog_brush.json). No hardware experiment performed by this repository; no safety or potable claim.

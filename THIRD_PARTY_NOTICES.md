@@ -131,3 +131,6 @@ Do not interpret an empty table as confirmation that the repository contains no 
 
 ## AW-M03I source extension
 - AW-M01-E004 Natalie Gayoso, Emily Moylan, Wenny Noha, Jingjing Wang, Anjali Mulchandani, [ACS ES&T Engineering 4(7),1769–1780 (2024)](https://doi.org/10.1021/acsestengg.4c00098), CC BY-NC-ND 4.0 article, source scenario facts and own hypothetical arithmetic, no source code or data copied. Accessed 2026-12-29.
+
+## AW-M01M sources
+- E056 Amin Kanooni and Mohammad Reza Kohan, [Scientific Reports (2024)](https://doi.org/10.1038/s41598-024-70637-7), [PMC full article](https://pmc.ncbi.nlm.nih.gov/articles/PMC11344784/), field results, laboratory results and cost section; limited factual observations and independent calculations, source data by request not obtained, license grant not independently established. Accessed 2026-12-29.

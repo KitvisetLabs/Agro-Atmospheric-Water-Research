@@ -136,3 +136,6 @@
 
 ## 2026-12-29 — AW-M03I PV opportunity cost
 - [Gayoso et al. 2024](https://doi.org/10.1021/acsestengg.4c00098), [source boundary and new test](docs/AW_M03I_EXISTING_SOLAR_OPPORTUNITY_COST_2026-12-29.md); owned PV $0/kWh assumption and hypothetical conditional cost reversal, 17 checks.
+
+## 2026-12-29 — AW-M01M Fog brush field and laboratory boundary
+- [Fog brush field and laboratory boundary](docs/AW_M01M_FOG_BRUSH_FIELD_BOUNDARY_2026-12-29.md): Kanooni and Kohan 2024 primary source, field vs laboratory comparison and conditional collector-only cost break-even.

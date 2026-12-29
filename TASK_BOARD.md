@@ -159,3 +159,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M03H IN_PROGRESS: [source and exact toy optimization](docs/AW_M03H_ROBUST_MASS_VS_COST_2026-12-29.md); 19 assertions, material-cost reversal and unknown-day hold, local LCOW unknown.
 
 - AW-M03I IN_PROGRESS: [E004 full cost source boundary](docs/AW_M03I_EXISTING_SOLAR_OPPORTUNITY_COST_2026-12-29.md), 17 assertions; actual paid/opportunity energy and local LCOW null.
+
+- AW-M01M IN_PROGRESS: [Fog brush field and laboratory boundary](docs/AW_M01M_FOG_BRUSH_FIELD_BOUNDARY_2026-12-29.md); matched field totals, source contradictions and economic threshold; actual local quality, maintenance and LCOW null.
