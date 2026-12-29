@@ -15,4 +15,4 @@ jobs:
       # GitHub Actions checkout: https://github.com/actions/checkout/tree/11bd71901bbe5b1630ceea73d27597364c9af683
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
       - run: node --version
-      - run: node --test scripts/aw_m02_lcow.test.mjs scripts/aw_m02_mass.test.mjs scripts/aw_m02_capex.test.mjs scripts/aw_m04_evidence.test.mjs scripts/aw_m03_demand.test.mjs scripts/aw_m02_gross_normalize.test.mjs scripts/aw_m03_material_cost.test.mjs scripts/aw_m03_reserve.test.mjs scripts/aw_m04_quality_interval.test.mjs
+      - run: node --test scripts/aw_m02_lcow.test.mjs scripts/aw_m02_mass.test.mjs scripts/aw_m02_capex.test.mjs scripts/aw_m04_evidence.test.mjs scripts/aw_m03_demand.test.mjs scripts/aw_m02_gross_normalize.test.mjs scripts/aw_m03_material_cost.test.mjs scripts/aw_m03_reserve.test.mjs scripts/aw_m04_quality_interval.test.mjs scripts/aw_m03_lcow_bounds.test.mjs

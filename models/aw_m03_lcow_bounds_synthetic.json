@@ -1,0 +1,702 @@
+{
+  "task_id": "AW-M03E",
+  "source_fixture": "models/aw_m02_synthetic_results.json",
+  "evidence": "SYNTHETIC_NOT_MEASURED",
+  "rows": [
+    {
+      "input": {
+        "scenario_id": "LCOW-L1",
+        "lane": "L1",
+        "ambient_condition_id": "SYNTHETIC_MATCHED_CONDITIONS",
+        "boundary_id": "DEVICE_TO_VALIDATED_IRRIGATION_DELIVERY",
+        "intended_use": "irrigation",
+        "horizon_id": "SYNTHETIC_1_YEAR",
+        "discount_basis_id": "SYNTHETIC_ZERO",
+        "currency": "THB",
+        "evidence_mode": "SYNTHETIC_RANGES",
+        "range_basis_locator": "models/aw_m02_synthetic_results.json +-20% arbitrary",
+        "discounted_cost_thb_range": [
+          3600,
+          5400
+        ],
+        "discounted_usable_L_range": [
+          6400,
+          9600
+        ]
+      },
+      "result": {
+        "status": "BOUNDED_MODEL_ONLY",
+        "lower": 0.375,
+        "upper": 0.84375,
+        "actual_lcow": null
+      }
+    },
+    {
+      "input": {
+        "scenario_id": "LCOW-L2",
+        "lane": "L2",
+        "ambient_condition_id": "SYNTHETIC_MATCHED_CONDITIONS",
+        "boundary_id": "DEVICE_TO_VALIDATED_IRRIGATION_DELIVERY",
+        "intended_use": "irrigation",
+        "horizon_id": "SYNTHETIC_1_YEAR",
+        "discount_basis_id": "SYNTHETIC_ZERO",
+        "currency": "THB",
+        "evidence_mode": "SYNTHETIC_RANGES",
+        "range_basis_locator": "models/aw_m02_synthetic_results.json +-20% arbitrary",
+        "discounted_cost_thb_range": [
+          10720,
+          16080
+        ],
+        "discounted_usable_L_range": [
+          6400,
+          9600
+        ]
+      },
+      "result": {
+        "status": "BOUNDED_MODEL_ONLY",
+        "lower": 1.1166666666666667,
+        "upper": 2.5125,
+        "actual_lcow": null
+      }
+    },
+    {
+      "input": {
+        "scenario_id": "LCOW-L3",
+        "lane": "L3",
+        "ambient_condition_id": "SYNTHETIC_MATCHED_CONDITIONS",
+        "boundary_id": "DEVICE_TO_VALIDATED_IRRIGATION_DELIVERY",
+        "intended_use": "irrigation",
+        "horizon_id": "SYNTHETIC_1_YEAR",
+        "discount_basis_id": "SYNTHETIC_ZERO",
+        "currency": "THB",
+        "evidence_mode": "SYNTHETIC_RANGES",
+        "range_basis_locator": "models/aw_m02_synthetic_results.json +-20% arbitrary",
+        "discounted_cost_thb_range": [
+          2800,
+          4200
+        ],
+        "discounted_usable_L_range": [
+          800,
+          1200
+        ]
+      },
+      "result": {
+        "status": "BOUNDED_MODEL_ONLY",
+        "lower": 2.3333333333333335,
+        "upper": 5.25,
+        "actual_lcow": null
+      }
+    },
+    {
+      "input": {
+        "scenario_id": "LCOW-L4",
+        "lane": "L4",
+        "ambient_condition_id": "SYNTHETIC_MATCHED_CONDITIONS",
+        "boundary_id": "DEVICE_TO_VALIDATED_IRRIGATION_DELIVERY",
+        "intended_use": "irrigation",
+        "horizon_id": "SYNTHETIC_1_YEAR",
+        "discount_basis_id": "SYNTHETIC_ZERO",
+        "currency": "THB",
+        "evidence_mode": "SYNTHETIC_RANGES",
+        "range_basis_locator": "models/aw_m02_synthetic_results.json +-20% arbitrary",
+        "discounted_cost_thb_range": [
+          8000,
+          12000
+        ],
+        "discounted_usable_L_range": [
+          6400,
+          9600
+        ]
+      },
+      "result": {
+        "status": "BOUNDED_MODEL_ONLY",
+        "lower": 0.8333333333333334,
+        "upper": 1.875,
+        "actual_lcow": null
+      }
+    },
+    {
+      "input": {
+        "scenario_id": "LCOW-L5",
+        "lane": "L5",
+        "ambient_condition_id": "SYNTHETIC_MATCHED_CONDITIONS",
+        "boundary_id": "DEVICE_TO_VALIDATED_IRRIGATION_DELIVERY",
+        "intended_use": "irrigation",
+        "horizon_id": "SYNTHETIC_1_YEAR",
+        "discount_basis_id": "SYNTHETIC_ZERO",
+        "currency": "THB",
+        "evidence_mode": "SYNTHETIC_RANGES",
+        "range_basis_locator": "models/aw_m02_synthetic_results.json +-20% arbitrary",
+        "discounted_cost_thb_range": [
+          8800,
+          13200
+        ],
+        "discounted_usable_L_range": [
+          8000,
+          12000
+        ]
+      },
+      "result": {
+        "status": "BOUNDED_MODEL_ONLY",
+        "lower": 0.7333333333333333,
+        "upper": 1.65,
+        "actual_lcow": null
+      }
+    },
+    {
+      "input": {
+        "scenario_id": "LCOW-L6",
+        "lane": "L6",
+        "ambient_condition_id": "SYNTHETIC_MATCHED_CONDITIONS",
+        "boundary_id": "DEVICE_TO_VALIDATED_IRRIGATION_DELIVERY",
+        "intended_use": "irrigation",
+        "horizon_id": "SYNTHETIC_1_YEAR",
+        "discount_basis_id": "SYNTHETIC_ZERO",
+        "currency": "THB",
+        "evidence_mode": "SYNTHETIC_RANGES",
+        "range_basis_locator": "models/aw_m02_synthetic_results.json +-20% arbitrary",
+        "discounted_cost_thb_range": [
+          13760,
+          20640
+        ],
+        "discounted_usable_L_range": [
+          6400,
+          9600
+        ]
+      },
+      "result": {
+        "status": "BOUNDED_MODEL_ONLY",
+        "lower": 1.4333333333333333,
+        "upper": 3.225,
+        "actual_lcow": null
+      }
+    },
+    {
+      "input": {
+        "scenario_id": "LCOW-L7",
+        "lane": "L7",
+        "ambient_condition_id": "SYNTHETIC_MATCHED_CONDITIONS",
+        "boundary_id": "DEVICE_TO_VALIDATED_IRRIGATION_DELIVERY",
+        "intended_use": "irrigation",
+        "horizon_id": "SYNTHETIC_1_YEAR",
+        "discount_basis_id": "SYNTHETIC_ZERO",
+        "currency": "THB",
+        "evidence_mode": "SYNTHETIC_RANGES",
+        "range_basis_locator": "models/aw_m02_synthetic_results.json +-20% arbitrary",
+        "discounted_cost_thb_range": null,
+        "discounted_usable_L_range": null
+      },
+      "result": {
+        "status": "BLOCKED_DATA",
+        "missing": [
+          "discounted_cost_thb_range",
+          "discounted_usable_L_range"
+        ],
+        "lower": null,
+        "upper": null,
+        "actual_lcow": null
+      }
+    },
+    {
+      "input": {
+        "scenario_id": "LCOW-L8",
+        "lane": "L8",
+        "ambient_condition_id": "SYNTHETIC_MATCHED_CONDITIONS",
+        "boundary_id": "DEVICE_TO_VALIDATED_IRRIGATION_DELIVERY",
+        "intended_use": "irrigation",
+        "horizon_id": "SYNTHETIC_1_YEAR",
+        "discount_basis_id": "SYNTHETIC_ZERO",
+        "currency": "THB",
+        "evidence_mode": "SYNTHETIC_RANGES",
+        "range_basis_locator": "models/aw_m02_synthetic_results.json +-20% arbitrary",
+        "discounted_cost_thb_range": [
+          8400,
+          12600
+        ],
+        "discounted_usable_L_range": [
+          5200,
+          7800
+        ]
+      },
+      "result": {
+        "status": "BOUNDED_MODEL_ONLY",
+        "lower": 1.0769230769230769,
+        "upper": 2.423076923076923,
+        "actual_lcow": null
+      }
+    }
+  ],
+  "pairs": [
+    {
+      "a": "L1",
+      "b": "L2",
+      "result": {
+        "status": "MODEL_ONLY_INTERVAL_COMPARISON",
+        "relationship": "A_INTERVAL_STRICTLY_BELOW_B",
+        "a_bounds": [
+          0.375,
+          0.84375
+        ],
+        "b_bounds": [
+          1.1166666666666667,
+          2.5125
+        ],
+        "actual_ranking": null
+      }
+    },
+    {
+      "a": "L1",
+      "b": "L3",
+      "result": {
+        "status": "MODEL_ONLY_INTERVAL_COMPARISON",
+        "relationship": "A_INTERVAL_STRICTLY_BELOW_B",
+        "a_bounds": [
+          0.375,
+          0.84375
+        ],
+        "b_bounds": [
+          2.3333333333333335,
+          5.25
+        ],
+        "actual_ranking": null
+      }
+    },
+    {
+      "a": "L1",
+      "b": "L4",
+      "result": {
+        "status": "MODEL_ONLY_INTERVAL_COMPARISON",
+        "relationship": "OVERLAP_OR_TOUCH",
+        "a_bounds": [
+          0.375,
+          0.84375
+        ],
+        "b_bounds": [
+          0.8333333333333334,
+          1.875
+        ],
+        "actual_ranking": null
+      }
+    },
+    {
+      "a": "L1",
+      "b": "L5",
+      "result": {
+        "status": "MODEL_ONLY_INTERVAL_COMPARISON",
+        "relationship": "OVERLAP_OR_TOUCH",
+        "a_bounds": [
+          0.375,
+          0.84375
+        ],
+        "b_bounds": [
+          0.7333333333333333,
+          1.65
+        ],
+        "actual_ranking": null
+      }
+    },
+    {
+      "a": "L1",
+      "b": "L6",
+      "result": {
+        "status": "MODEL_ONLY_INTERVAL_COMPARISON",
+        "relationship": "A_INTERVAL_STRICTLY_BELOW_B",
+        "a_bounds": [
+          0.375,
+          0.84375
+        ],
+        "b_bounds": [
+          1.4333333333333333,
+          3.225
+        ],
+        "actual_ranking": null
+      }
+    },
+    {
+      "a": "L1",
+      "b": "L7",
+      "result": {
+        "status": "BLOCKED_COMPARISON",
+        "reason": "one or both ranges unknown/unbounded"
+      }
+    },
+    {
+      "a": "L1",
+      "b": "L8",
+      "result": {
+        "status": "MODEL_ONLY_INTERVAL_COMPARISON",
+        "relationship": "A_INTERVAL_STRICTLY_BELOW_B",
+        "a_bounds": [
+          0.375,
+          0.84375
+        ],
+        "b_bounds": [
+          1.0769230769230769,
+          2.423076923076923
+        ],
+        "actual_ranking": null
+      }
+    },
+    {
+      "a": "L2",
+      "b": "L3",
+      "result": {
+        "status": "MODEL_ONLY_INTERVAL_COMPARISON",
+        "relationship": "OVERLAP_OR_TOUCH",
+        "a_bounds": [
+          1.1166666666666667,
+          2.5125
+        ],
+        "b_bounds": [
+          2.3333333333333335,
+          5.25
+        ],
+        "actual_ranking": null
+      }
+    },
+    {
+      "a": "L2",
+      "b": "L4",
+      "result": {
+        "status": "MODEL_ONLY_INTERVAL_COMPARISON",
+        "relationship": "OVERLAP_OR_TOUCH",
+        "a_bounds": [
+          1.1166666666666667,
+          2.5125
+        ],
+        "b_bounds": [
+          0.8333333333333334,
+          1.875
+        ],
+        "actual_ranking": null
+      }
+    },
+    {
+      "a": "L2",
+      "b": "L5",
+      "result": {
+        "status": "MODEL_ONLY_INTERVAL_COMPARISON",
+        "relationship": "OVERLAP_OR_TOUCH",
+        "a_bounds": [
+          1.1166666666666667,
+          2.5125
+        ],
+        "b_bounds": [
+          0.7333333333333333,
+          1.65
+        ],
+        "actual_ranking": null
+      }
+    },
+    {
+      "a": "L2",
+      "b": "L6",
+      "result": {
+        "status": "MODEL_ONLY_INTERVAL_COMPARISON",
+        "relationship": "OVERLAP_OR_TOUCH",
+        "a_bounds": [
+          1.1166666666666667,
+          2.5125
+        ],
+        "b_bounds": [
+          1.4333333333333333,
+          3.225
+        ],
+        "actual_ranking": null
+      }
+    },
+    {
+      "a": "L2",
+      "b": "L7",
+      "result": {
+        "status": "BLOCKED_COMPARISON",
+        "reason": "one or both ranges unknown/unbounded"
+      }
+    },
+    {
+      "a": "L2",
+      "b": "L8",
+      "result": {
+        "status": "MODEL_ONLY_INTERVAL_COMPARISON",
+        "relationship": "OVERLAP_OR_TOUCH",
+        "a_bounds": [
+          1.1166666666666667,
+          2.5125
+        ],
+        "b_bounds": [
+          1.0769230769230769,
+          2.423076923076923
+        ],
+        "actual_ranking": null
+      }
+    },
+    {
+      "a": "L3",
+      "b": "L4",
+      "result": {
+        "status": "MODEL_ONLY_INTERVAL_COMPARISON",
+        "relationship": "B_INTERVAL_STRICTLY_BELOW_A",
+        "a_bounds": [
+          2.3333333333333335,
+          5.25
+        ],
+        "b_bounds": [
+          0.8333333333333334,
+          1.875
+        ],
+        "actual_ranking": null
+      }
+    },
+    {
+      "a": "L3",
+      "b": "L5",
+      "result": {
+        "status": "MODEL_ONLY_INTERVAL_COMPARISON",
+        "relationship": "B_INTERVAL_STRICTLY_BELOW_A",
+        "a_bounds": [
+          2.3333333333333335,
+          5.25
+        ],
+        "b_bounds": [
+          0.7333333333333333,
+          1.65
+        ],
+        "actual_ranking": null
+      }
+    },
+    {
+      "a": "L3",
+      "b": "L6",
+      "result": {
+        "status": "MODEL_ONLY_INTERVAL_COMPARISON",
+        "relationship": "OVERLAP_OR_TOUCH",
+        "a_bounds": [
+          2.3333333333333335,
+          5.25
+        ],
+        "b_bounds": [
+          1.4333333333333333,
+          3.225
+        ],
+        "actual_ranking": null
+      }
+    },
+    {
+      "a": "L3",
+      "b": "L7",
+      "result": {
+        "status": "BLOCKED_COMPARISON",
+        "reason": "one or both ranges unknown/unbounded"
+      }
+    },
+    {
+      "a": "L3",
+      "b": "L8",
+      "result": {
+        "status": "MODEL_ONLY_INTERVAL_COMPARISON",
+        "relationship": "OVERLAP_OR_TOUCH",
+        "a_bounds": [
+          2.3333333333333335,
+          5.25
+        ],
+        "b_bounds": [
+          1.0769230769230769,
+          2.423076923076923
+        ],
+        "actual_ranking": null
+      }
+    },
+    {
+      "a": "L4",
+      "b": "L5",
+      "result": {
+        "status": "MODEL_ONLY_INTERVAL_COMPARISON",
+        "relationship": "OVERLAP_OR_TOUCH",
+        "a_bounds": [
+          0.8333333333333334,
+          1.875
+        ],
+        "b_bounds": [
+          0.7333333333333333,
+          1.65
+        ],
+        "actual_ranking": null
+      }
+    },
+    {
+      "a": "L4",
+      "b": "L6",
+      "result": {
+        "status": "MODEL_ONLY_INTERVAL_COMPARISON",
+        "relationship": "OVERLAP_OR_TOUCH",
+        "a_bounds": [
+          0.8333333333333334,
+          1.875
+        ],
+        "b_bounds": [
+          1.4333333333333333,
+          3.225
+        ],
+        "actual_ranking": null
+      }
+    },
+    {
+      "a": "L4",
+      "b": "L7",
+      "result": {
+        "status": "BLOCKED_COMPARISON",
+        "reason": "one or both ranges unknown/unbounded"
+      }
+    },
+    {
+      "a": "L4",
+      "b": "L8",
+      "result": {
+        "status": "MODEL_ONLY_INTERVAL_COMPARISON",
+        "relationship": "OVERLAP_OR_TOUCH",
+        "a_bounds": [
+          0.8333333333333334,
+          1.875
+        ],
+        "b_bounds": [
+          1.0769230769230769,
+          2.423076923076923
+        ],
+        "actual_ranking": null
+      }
+    },
+    {
+      "a": "L5",
+      "b": "L6",
+      "result": {
+        "status": "MODEL_ONLY_INTERVAL_COMPARISON",
+        "relationship": "OVERLAP_OR_TOUCH",
+        "a_bounds": [
+          0.7333333333333333,
+          1.65
+        ],
+        "b_bounds": [
+          1.4333333333333333,
+          3.225
+        ],
+        "actual_ranking": null
+      }
+    },
+    {
+      "a": "L5",
+      "b": "L7",
+      "result": {
+        "status": "BLOCKED_COMPARISON",
+        "reason": "one or both ranges unknown/unbounded"
+      }
+    },
+    {
+      "a": "L5",
+      "b": "L8",
+      "result": {
+        "status": "MODEL_ONLY_INTERVAL_COMPARISON",
+        "relationship": "OVERLAP_OR_TOUCH",
+        "a_bounds": [
+          0.7333333333333333,
+          1.65
+        ],
+        "b_bounds": [
+          1.0769230769230769,
+          2.423076923076923
+        ],
+        "actual_ranking": null
+      }
+    },
+    {
+      "a": "L6",
+      "b": "L7",
+      "result": {
+        "status": "BLOCKED_COMPARISON",
+        "reason": "one or both ranges unknown/unbounded"
+      }
+    },
+    {
+      "a": "L6",
+      "b": "L8",
+      "result": {
+        "status": "MODEL_ONLY_INTERVAL_COMPARISON",
+        "relationship": "OVERLAP_OR_TOUCH",
+        "a_bounds": [
+          1.4333333333333333,
+          3.225
+        ],
+        "b_bounds": [
+          1.0769230769230769,
+          2.423076923076923
+        ],
+        "actual_ranking": null
+      }
+    },
+    {
+      "a": "L7",
+      "b": "L8",
+      "result": {
+        "status": "BLOCKED_COMPARISON",
+        "reason": "one or both ranges unknown/unbounded"
+      }
+    }
+  ],
+  "count": {
+    "A_INTERVAL_STRICTLY_BELOW_B": 4,
+    "OVERLAP_OR_TOUCH": 15,
+    "BLOCKED_COMPARISON": 7,
+    "B_INTERVAL_STRICTLY_BELOW_A": 2
+  },
+  "tests": [
+    {
+      "name": "all 28 pairs",
+      "passed": true
+    },
+    {
+      "name": "L7 blocked 7 pairs",
+      "passed": true
+    },
+    {
+      "name": "L1 bounds arithmetic",
+      "passed": true
+    },
+    {
+      "name": "possible zero output upper undefined",
+      "passed": true
+    },
+    {
+      "name": "zero output blocked",
+      "passed": true
+    },
+    {
+      "name": "null cost blocked",
+      "passed": true
+    },
+    {
+      "name": "wrong currency blocks",
+      "passed": true
+    },
+    {
+      "name": "different horizon blocked",
+      "passed": true
+    },
+    {
+      "name": "different evidence class blocked",
+      "passed": true
+    },
+    {
+      "name": "descending range rejected",
+      "passed": true
+    },
+    {
+      "name": "touching not strict",
+      "passed": true
+    },
+    {
+      "name": "no actual ranking",
+      "passed": true
+    }
+  ],
+  "actual_ranking": null,
+  "input_main": "373db6ad2d65a4d6c29e8ce1bc22ae26f2de439c"
+}

@@ -1,0 +1,17 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {boundLCOW,compareBounds} from './aw_m03_lcow_bounds.mjs';
+const j=JSON.parse(readFileSync(new URL('../models/aw_m03_lcow_bounds_synthetic.json',import.meta.url),'utf8')), r=j.rows,x=r[0].input;
+test('recompute eight and 28 pairs',()=>{for(const row of r)assert.deepEqual(boundLCOW(row.input),row.result);let n=0;for(let i=0;i<r.length;i++)for(let k=i+1;k<r.length;k++){assert.deepEqual(compareBounds(r[i].input,r[k].input),j.pairs[n].result);n++}assert.equal(n,28);});
+test('L7 blocked 7 pairs',()=>assert.equal(j.pairs.filter(p=>p.result.status==='BLOCKED_COMPARISON').length,7));
+test('L1 bounds arithmetic',()=>{assert.ok(Math.abs(r[0].result.lower-.375)<1e-12);assert.ok(Math.abs(r[0].result.upper-.84375)<1e-12)});
+test('possible zero water unbounded',()=>assert.equal(boundLCOW({...x,discounted_usable_L_range:[0,100]}).status,'POSSIBLE_ZERO_WATER_NO_FINITE_UPPER'));
+test('zero water',()=>assert.equal(boundLCOW({...x,discounted_usable_L_range:[0,0]}).status,'NO_USABLE_WATER'));
+test('null cost',()=>assert.equal(boundLCOW({...x,discounted_cost_thb_range:null}).status,'BLOCKED_DATA'));
+test('currency blocked',()=>assert.equal(boundLCOW({...x,currency:'USD'}).status,'BLOCKED_BASIS'));
+test('horizon match',()=>assert.equal(compareBounds(x,{...r[1].input,horizon_id:'5Y'}).status,'BLOCKED_COMPARISON'));
+test('evidence class match',()=>assert.equal(compareBounds(x,{...r[1].input,evidence_mode:'DECLARED_TRACEABLE_RANGES'}).status,'BLOCKED_COMPARISON'));
+test('descending range',()=>assert.throws(()=>boundLCOW({...x,discounted_cost_thb_range:[10,5]})));
+test('touch is not strict',()=>assert.equal(compareBounds({...x,discounted_cost_thb_range:[1,2],discounted_usable_L_range:[1,1]},{...x,discounted_cost_thb_range:[2,3],discounted_usable_L_range:[1,1]}).relationship,'OVERLAP_OR_TOUCH'));
+test('no actual ranking',()=>assert.ok(j.pairs.every(p=>p.result.status==='BLOCKED_COMPARISON'||p.result.actual_ranking===null)));

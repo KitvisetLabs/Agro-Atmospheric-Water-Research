@@ -119,3 +119,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M03D: intermittent supply and field-inlet irrigation reserve](docs/AW_M03D_IRRIGATION_RESERVE_2026-12-29.md) — synthetic timing sensitivity, no approved tank or capacity.
 
 - [AW-M04B: quality reporting-limit and uncertainty gate](docs/AW_M04B_QUALITY_INTERVAL_2026-12-29.md) — contemporary source reports; no local standards, actual water quality or authorization.
+
+- [AW-M03E: conservative LCOW range comparison across all 28 lane pairs](docs/AW_M03E_LCOW_BOUNDS_2026-12-29.md) — synthetic uncertainty, no actual ranking.

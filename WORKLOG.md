@@ -61,3 +61,6 @@
 
 ## 2026-12-29 — AW-M04B quality uncertainty gate
 - [Three newer source reports and 17 synthetic interval/schema tests](docs/AW_M04B_QUALITY_INTERVAL_2026-12-29.md): non-detect reporting bound not zero, straddle/unknown hold, point-of-use/lab/criterion classes distinct. No actual criteria, usable water or LCOW.
+
+## 2026-12-29 — AW-M03E interval LCOW
+- [All-lane interval comparisons](docs/AW_M03E_LCOW_BOUNDS_2026-12-29.md) from earlier synthetic fixture bounds; 28 pairs and 12 checks, fail-closed on zero/unknown and unmatched basis; no real technology ranking. Next measured uncertainty and comparable evidence.

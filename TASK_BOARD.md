@@ -109,3 +109,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M03D IN_PROGRESS: [reserve timing screen](docs/AW_M03D_IRRIGATION_RESERVE_2026-12-29.md), six synthetic balances, real daily demand/supply/size/quality/lifecycle cost remain null.
 
 - AW-M04B IN_PROGRESS: [quality interval evidence gate](docs/AW_M04B_QUALITY_INTERVAL_2026-12-29.md), 3 primary sources and 17 synthetic tests; actual intended-use laboratory criteria and quality results null.
+
+- AW-M03E IN_PROGRESS: [28 pair interval comparisons](docs/AW_M03E_LCOW_BOUNDS_2026-12-29.md); 15 overlap/touch, 6 separated synthetic, 7 blocked; actual data ranges remain unknown.
