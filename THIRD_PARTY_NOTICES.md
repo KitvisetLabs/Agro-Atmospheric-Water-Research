@@ -804,3 +804,6 @@ Seyedmahmood Kia, Ali Jahangiri, Mohammad Ameri (2026), https://doi.org/10.1016/
 
 ## AW-M04AT sources
 Fu, Chen, Du, Jiang, Zhu, Lyu, Liu, Gu & Shang (2026), [High quality atmospheric water harvesting enabled by nanocomposite sorbent](https://doi.org/10.1016/j.jece.2026.121652), JECE 14 121652. Publisher preview; no reuse license established; original arithmetic only. Accessed 2026-12-29.
+
+## AW-M03BL sources
+Dale, Schweng, Gerbaud & Woodward (2026), [Sulfonated, Disulfide-Bridged Polymer Networks for Atmospheric Water Harvesting](https://doi.org/10.1002/smll.73271), Small 22 e73271. Publisher open access, exact reuse license not verified; original arithmetic only. Accessed 2026-12-29.

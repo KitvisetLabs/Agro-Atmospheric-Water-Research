@@ -597,3 +597,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-G03AH IN_PROGRESS: [Area-dependent condenser cost threshold](docs/AW_G03AH_TEC_AREA_COST_THRESHOLD.md); seek matched installed costs, longer operating windows and usable water.
 
 - AW-M04AT IN_PROGRESS: [Nanocomposite uptake versus microbiological acceptance](docs/AW_M04AT_NANOCOMPOSITE_ACCEPTANCE.md); obtain collected volume, leachate and complete quality panel.
+
+- AW-M03BL IN_PROGRESS: [Dynamic polymer cyclic uptake versus recovered output](docs/AW_M03BL_DYNAMIC_POLYMER_UPTAKE.md); check cycle relaxation and liquid recovery.

@@ -1,0 +1,12 @@
+{
+  "source": "https://doi.org/10.1002/smll.73271",
+  "temperature_c": 25,
+  "at30rh_g_g": 0.26,
+  "at90rh_initial_g_g": 1.39,
+  "at90rh_after_cycles_g_g": 1.6,
+  "capacity_ratio": 1.1510791366906474,
+  "minimum_relative_cycle_frequency": 0.86875,
+  "collected_water": null,
+  "cycle_duration": null,
+  "field_durability": null
+}

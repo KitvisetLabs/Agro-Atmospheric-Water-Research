@@ -845,3 +845,6 @@
 
 ## 2026-12-29 — AW-M04AT Nanocomposite uptake versus microbiological acceptance
 - [Nanocomposite uptake versus microbiological acceptance](docs/AW_M04AT_NANOCOMPOSITE_ACCEPTANCE.md): tested conditional acceptance denominator, not drinking-water compliance.
+
+## 2026-12-29 — AW-M03BL Dynamic polymer cyclic uptake versus recovered output
+- [Dynamic polymer cyclic uptake versus recovered output](docs/AW_M03BL_DYNAMIC_POLYMER_UPTAKE.md): quantified conditional capacity and throughput hurdle.

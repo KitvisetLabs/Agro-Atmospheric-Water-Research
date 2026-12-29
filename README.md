@@ -613,3 +613,5 @@ Use [CITATION.cff](CITATION.cff) for the owner-led original research repository 
 - [AW-G03AH: Area-dependent condenser cost threshold](docs/AW_G03AH_TEC_AREA_COST_THRESHOLD.md) — conditional capital/area and fixed-cost crossover for farm-use economics.
 
 - [AW-M04AT: Nanocomposite uptake versus microbiological acceptance](docs/AW_M04AT_NANOCOMPOSITE_ACCEPTANCE.md) — equilibrium uptake and single-organism viability separate.
+
+- [AW-M03BL: Dynamic polymer cyclic uptake versus recovered output](docs/AW_M03BL_DYNAMIC_POLYMER_UPTAKE.md) — cycling capacity ratio under defined RH.
