@@ -836,3 +836,6 @@
 
 ## 2026-12-29 — AW-M04AS Fungal sorbent collected variability and quality boundary
 - [Fungal sorbent collected variability and quality boundary](docs/AW_M04AS_FUNGUS_FILM_COLLECTION_SCOPE.md): derived conditional cost range and matched-stage negative gate.
+
+## 2026-12-29 — AW-M03BK Bacterial cellulose aerogel field and chamber endpoint distinction
+- [Bacterial cellulose aerogel field and chamber endpoint distinction](docs/AW_M03BK_CELLULOSE_AEROGEL_FIELD_SCOPE.md): conditional material-to-field ratio and scaled chamber inventory negative.

@@ -795,3 +795,6 @@ Zepeng Wang, Zhongbao Liu, Shuyi Yao, Mengwei Li, Fanzhao Kong, Linna Hu, Dafeng
 
 ## AW-M04AS sources
 Md Abid Afridi, Md Nayeem Hasan Kashem, Fariha Afnan, Rutwik Joshi, Md Nur Islam Sarker Nayan, Sunghyun Nam, Wei Li (2026), https://doi.org/10.1021/acs.langmuir.6c03167 author abstract https://pubmed.ncbi.nlm.nih.gov/42916804/, accessed 2026-12-29. Rights unverified, facts only.
+
+## AW-M03BK sources
+Shaojun He, Changhui Fu, Hongde Zhu, Zhiguang Guo (2026), https://doi.org/10.1016/j.seppur.2025.136118, primary indexed publisher abstract, accessed 2026-12-29, reuse grant unverified; facts and original arithmetic.

@@ -607,3 +607,5 @@ Use [CITATION.cff](CITATION.cff) for the owner-led original research repository 
 - [AW-M02BF: Monolithic hydrogel sorption kinetics and cycle duration](docs/AW_M02BF_MONOLITHIC_KINETICS_SCOPE.md) — material time constants compared to separate device cycle duration.
 
 - [AW-M04AS: Fungal sorbent collected variability and quality boundary](docs/AW_M04AS_FUNGUS_FILM_COLLECTION_SCOPE.md) — ambient collected liquid and variability distinct from biocompatibility and sorption.
+
+- [AW-M03BK: Bacterial cellulose aerogel field and chamber endpoint distinction](docs/AW_M03BK_CELLULOSE_AEROGEL_FIELD_SCOPE.md) — separate equilibrium capture, field collected and humidity depletion.

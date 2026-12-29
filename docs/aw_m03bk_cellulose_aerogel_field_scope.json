@@ -1,0 +1,24 @@
+{
+  "doi": "10.1016/j.seppur.2025.136118",
+  "equilibriumRH": [
+    30,
+    60,
+    90
+  ],
+  "equilibriumUptake": [
+    1.7,
+    2.73,
+    6.68
+  ],
+  "releaseFraction": 0.82,
+  "releaseMinutes": 30,
+  "fieldDayRH": 35,
+  "fieldGgDay": 1.45,
+  "closedSpaceVolumeFactor": 2400,
+  "chamberRH": [
+    90,
+    50
+  ],
+  "actualMatchedRecovery": null,
+  "actualQuality": null
+}
