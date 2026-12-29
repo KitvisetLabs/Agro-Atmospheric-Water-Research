@@ -684,3 +684,6 @@ Parisa Heidarnejad, Egemen Sulukan, Abdullah Dedecan, Ali Kose, Furkan Yildirim,
 
 ## AW-M04AK sources
 ภิญญดา ปาลิเอกวุฒิ / Pinyada Paliekkawut and ณรงค์ศักดิ์ เย็นประเสริฐ / Narongsak Yenprasert, RMUT Suvarnabhumi 2012 research report https://research.rmutsb.ac.th/fullpaper/2555/25552391441127.pdf#page=3, direct PDF abstract accessed 2026-12-29; rights unverified, source numerical facts only.
+
+## AW-G03AC sources
+Andreas Prasetyadi and Atit Koonsrisuk, Suranaree Journal of Science and Technology 27(4) 010020, received 2019, https://www.thaiscience.info/Journals/Article/SJST/10994788.pdf#page=1, accessed 2026-12-29; source model numerical facts only, rights unverified.

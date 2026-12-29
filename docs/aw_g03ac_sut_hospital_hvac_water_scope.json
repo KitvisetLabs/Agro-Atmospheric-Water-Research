@@ -1,0 +1,25 @@
+{
+  "status": "SOURCE_NUMERICAL_SIMULATION",
+  "source": "https://www.thaiscience.info/Journals/Article/SJST/10994788.pdf#page=1",
+  "rows": [
+    {
+      "t": 22,
+      "c": 32.1,
+      "w": 38.52
+    },
+    {
+      "t": 24,
+      "c": 23.3,
+      "w": 27.96
+    },
+    {
+      "t": 26,
+      "c": 17.4,
+      "w": 20.88
+    }
+  ],
+  "model_recycle_kwh_m3": 0.1,
+  "model_cost_reduction_pct": 1.6,
+  "actual_condensate_generated": null,
+  "actual_accepted_irrigation": null
+}

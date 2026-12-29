@@ -725,3 +725,6 @@
 
 ## 2026-12-29 — AW-M04AK Thai condensate mixing-water concrete test boundary
 - [Thai condensate mixing-water concrete test boundary](docs/AW-M04AK-THAI-CONDENSATE-CONCRETE-SCOPE-2026-12-29.md): conditional numerical differences do not establish real building structural approval.
+
+## 2026-12-29 — AW-G03AC Suranaree hospital modeled water withdrawal versus consumption
+- [Suranaree hospital modeled water withdrawal versus consumption](docs/AW-G03AC-SUT-HOSPITAL-HVAC-WATER-SCOPE-2026-12-29.md): exact modeled ratio5/6 and recycling energy denominator distinct AWG.
