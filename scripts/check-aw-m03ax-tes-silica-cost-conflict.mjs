@@ -1,0 +1,5 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+const read=()=>JSON.parse(readFileSync(new URL('../docs/aw_m03ax_tes_silica_cost_conflict.json',import.meta.url),'utf8'));
+const d=read(),r=d.reported;test("collector maxima and source price discrepancy",()=>{assert(Math.abs(r.silica_L_day/r.collector_m2-.7716049383)<1e-8);assert(Math.abs(r.sieve_L_day/r.collector_m2-.7016460905)<1e-8);assert(Math.abs(r.silica_cost_highlight_usd_L-r.silica_cost_abstract_usd_L-.02)<1e-9);assert(r.silica_cost_highlight_usd_L===r.sieve_cost_usd_L)});test("nearest cent only cannot explain",()=>{const e=d.synthetic.rounded_half_width_usd_L;assert(r.silica_cost_abstract_usd_L+e<r.silica_cost_highlight_usd_L-e)});test("conditional accepted cost depends on source value",()=>{assert(Math.abs(r.silica_cost_abstract_usd_L/r.sieve_cost_usd_L-.8666666667)<1e-9);assert(r.silica_cost_abstract_usd_L/.9<r.sieve_cost_usd_L);assert(r.silica_cost_highlight_usd_L/.9>r.sieve_cost_usd_L);assert(d.actual_lcow===null);assert(d.unknown.length===5)})

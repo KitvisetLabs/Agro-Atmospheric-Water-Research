@@ -1,0 +1,35 @@
+{
+  "status": "SOURCE_COST_CONFLICT",
+  "source": {
+    "authors": "Agrawal and Kumar",
+    "doi": "https://doi.org/10.1016/j.est.2023.109008",
+    "accessed": "2026-12-29",
+    "scope": "publisher highlights and abstract"
+  },
+  "reported": {
+    "collector_m2": 4.86,
+    "silica_L_day": 3.75,
+    "sieve_L_day": 3.41,
+    "silica_cost_abstract_usd_L": 0.13,
+    "silica_cost_highlight_usd_L": 0.15,
+    "sieve_cost_usd_L": 0.15,
+    "silica_harvesting_coeff": 0.76,
+    "sieve_harvesting_coeff": 0.64
+  },
+  "synthetic": {
+    "relative_acceptance": [
+      0.8,
+      0.9,
+      1
+    ],
+    "rounded_half_width_usd_L": 0.005
+  },
+  "unknown": [
+    "actual economic table and same definition",
+    "full energy/capital/lifetime",
+    "annual delivered volume",
+    "quality chain",
+    "same experiment family vs 2025"
+  ],
+  "actual_lcow": null
+}

@@ -657,3 +657,6 @@
 
 ## 2026-12-29 — AW-M01AR KMUTT low-output Thai educational prototype benchmark
 - [KMUTT low-output Thai educational prototype benchmark](docs/AW-M01AR-KMUTT-14ML-PROTOTYPE-2026-12-29.md): a small measured result is retained, independent of KMUTNB eight-hour tests; hypothetical replication count exposes scale gap.
+
+## 2026-12-29 — AW-M03AX Thermal-storage silica gel cost conflict and comparator guard
+- [Thermal-storage silica gel cost conflict and comparator guard](docs/AW-M03AX-TES-SILICA-COST-CONFLICT-2026-12-29.md): silica gel cost $0.15/L in highlight versus $0.13/L abstract; cost rank may not be robust.

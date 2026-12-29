@@ -473,3 +473,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M02AT IN_PROGRESS: [Photothermal interpenetrating hydrogel field yield and durability scope](docs/AW-M02AT-ADPP-LI-FIELD-DURABILITY-2026-12-29.md); obtain paired dry mass, power-load trace and qualified liquid across cycles.
 
 - AW-M01AR IN_PROGRESS: [KMUTT low-output Thai educational prototype benchmark](docs/AW-M01AR-KMUTT-14ML-PROTOTYPE-2026-12-29.md); seek full trace and baseline; compare same day and acceptance before scaling.
+
+- AW-M03AX IN_PROGRESS: [Thermal-storage silica gel cost conflict and comparator guard](docs/AW-M03AX-TES-SILICA-COST-CONFLICT-2026-12-29.md); retrieve original economic table and matched water/quality cost basis.

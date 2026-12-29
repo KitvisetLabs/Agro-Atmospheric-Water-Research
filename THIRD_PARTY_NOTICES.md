@@ -618,3 +618,6 @@ Original source navigation tool; uses only existing indexed records and owner co
 
 ## AW-M01AR sources
 - Phanuwat Numto, Athitiya Jaengsawang, Songprod Kantitawong; advisor Paisarn Sonthikorn, KMUTT Faculty of Engineering Project Day 2025 ENE07, Prototype System Producing water from Air, https://projectday.kmutt.ac.th/AbstractBook.pdf#page=265 (printed p256, accessed 2026-12-29; institutional abstract, rights unverified, factual citation only).
+
+## AW-M03AX sources
+- Anshu Agrawal and Amit Kumar (2023), Harvesting freshwater from atmospheric air using thermal energy storage enabled solar air heater, https://doi.org/10.1016/j.est.2023.109008 (publisher abstract/highlights/preview accessed 29 Dec 2026; redistribution rights not verified, factual citation only).
