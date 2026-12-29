@@ -669,3 +669,5 @@ Use [CITATION.cff](CITATION.cff) for the owner-led original research repository 
 - [AW-M03BQ: Microbead wash-induced uptake and retention scope](docs/AW_M03BQ_MICROBEAD_WASH_UPTAKE.md) — wash altered first-hour capacity; retention not recovered-salt percentage.
 
 - [AW-G03AN: Peak and annual cost display intervals](docs/AW_G03AN_COST_DISPLAY_INTERVAL_SCOPE.md) — Peak versus annual reported cost rounding intervals.
+
+- [AW-M01BL: Tenerife fog gauge, calendar and wet-hour scope](docs/AW_M01BL_TENERIFE_GAUGE_TIME_SCOPE.md) — Tenerife fog gauge, calendar and wet-hour scope.

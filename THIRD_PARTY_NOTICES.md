@@ -888,3 +888,6 @@ Lee, Nah, Wang, Chi, Kim, Zhang & Yang (2025), [Highly Scalable, Raspberry-Like 
 
 ## AW-G03AN sources
 Agrawal and Kumar (2025), DOI https://doi.org/10.1016/j.jwpe.2025.108237 (bibliographic citation and derived arithmetic only).
+
+## AW-M01BL sources
+Ritter, Regalado, Guerra (2015), Water 7:3306–3319. DOI https://doi.org/10.3390/w7073306, §3.2 and Fig4, access 2026-12-30 ICT. Numerical facts/original calculations only.

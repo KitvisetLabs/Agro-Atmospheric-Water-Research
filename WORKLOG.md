@@ -931,3 +931,6 @@
 - [Peak and annual cost display intervals](docs/AW_G03AN_COST_DISPLAY_INTERVAL_SCOPE.md): Agrawal/Kumar (2025) peak cost highlight and abstract imply different conditional daily cost intervals..
 
 - AW-G03AN navigation CI caught out-of-scope `data/` path (run 52572576492); retain original commit, register equivalent JSON in `docs/` and update links/tests. No scientific result changed.
+
+## 2026-12-30 — AW-M01BL Tenerife fog gauge, calendar and wet-hour scope
+- [Tenerife fog gauge, calendar and wet-hour scope](docs/AW_M01BL_TENERIFE_GAUGE_TIME_SCOPE.md): Tenerife fog gauge, calendar and wet-hour scope; reported observations and conditional checks, not a local result.

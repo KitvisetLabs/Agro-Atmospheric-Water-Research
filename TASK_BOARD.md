@@ -653,3 +653,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M03BQ IN_PROGRESS: [Microbead wash-induced uptake and retention scope](docs/AW_M03BQ_MICROBEAD_WASH_UPTAKE.md); obtain direct mass inventory, recovery and chemical quality, not preparation advice.
 
 - AW-G03AN IN_PROGRESS: [Peak and annual cost display intervals](docs/AW_G03AN_COST_DISPLAY_INTERVAL_SCOPE.md); Reconcile quoted unit costs only with matched daily cost, output and accounting boundaries..
+
+- AW-M01BL IN_PROGRESS: [Tenerife fog gauge, calendar and wet-hour scope](docs/AW_M01BL_TENERIFE_GAUGE_TIME_SCOPE.md); Measure collector uptime and distinguish missing data from zero output, then actual accepted volume.
