@@ -1,0 +1,36 @@
+{
+  "status": "SOURCE_ABSTRACT_CASE_ROWS",
+  "source": "https://doi.org/10.1016/j.tsep.2025.104411",
+  "rows": [
+    {
+      "t": 32,
+      "rh": 84.8,
+      "l_day": 1.97
+    },
+    {
+      "t": 24.2,
+      "rh": 85.8,
+      "l_day": 1.63
+    },
+    {
+      "t": 25.4,
+      "rh": 79,
+      "l_day": 1.45
+    },
+    {
+      "t": 30,
+      "rh": 76,
+      "l_day": 1.29
+    },
+    {
+      "t": 22.5,
+      "rh": 69,
+      "l_day": 1.13
+    }
+  ],
+  "highlight_scenarios": 4,
+  "abstract_rows": 5,
+  "first_modeled_l_day": 1.97,
+  "actual_pair_energy": null,
+  "actual_accepted": null
+}

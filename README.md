@@ -526,3 +526,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M02AY: COF salt gel multicycle field average and laboratory peak scope](docs/AW-M02AY-COF-GEL-MULTICYCLE-2026-12-29.md) — Zheng 2026 COF gel lab maximum and six outdoor cycles not interchangeable.
 
 - [AW-G03AB: Pattani library condensate reuse and meter-row discrepancy](docs/AW-G03AB-PATTANI-LIBRARY-CONDENSATE-2026-12-29.md) — Thai 2014 meter observations and cooling allocation conflict preserved.
+
+- [AW-M01AW: Five Peltier temperature-humidity rows and rank reversal controls](docs/AW-M01AW-PELTIER-CONDITION-ROWS-2026-12-29.md) — Heidarnejad 2026 source gives five observed outputs; tests not isolating RH or temperature.

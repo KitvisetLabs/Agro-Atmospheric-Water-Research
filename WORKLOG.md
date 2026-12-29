@@ -719,3 +719,6 @@
 
 ## 2026-12-29 — AW-G03AB Pattani library condensate reuse and meter-row discrepancy
 - [Pattani library condensate reuse and meter-row discrepancy](docs/AW-G03AB-PATTANI-LIBRARY-CONDENSATE-2026-12-29.md): sequential comparison and shared water use cannot establish savings per delivered liter.
+
+## 2026-12-29 — AW-M01AW Five Peltier temperature-humidity rows and rank reversal controls
+- [Five Peltier temperature-humidity rows and rank reversal controls](docs/AW-M01AW-PELTIER-CONDITION-ROWS-2026-12-29.md): rank by RH or temperature alone does not explain observed five-case yield.

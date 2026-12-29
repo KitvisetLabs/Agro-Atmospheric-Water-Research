@@ -678,3 +678,6 @@ Leilei Zheng, Shen Li, Maochao Hou, Chengcheng Li, Yajie Zhong, Yue Xu, Mingxin 
 
 ## AW-G03AB sources
 สมบัติ นพพนสุขภาพ, สำนักวิทยบริการ มหาวิทยาลัยสงขลานครินทร์ วิทยาเขตปัตตานี, 2014 trial (printed dates 6–17 Oct 2557), primary paper https://cloud-3001.lib.cmu.ac.th/knowledge/client/file/6370938b509429c2eacd296f#page=4, accessed 2026-12-29; indexed text numeric facts only; screenshot unavailable, rights unverified.
+
+## AW-M01AW sources
+Parisa Heidarnejad, Egemen Sulukan, Abdullah Dedecan, Ali Kose, Furkan Yildirim, Thermal Science and Engineering Progress 69 (2026) 104411 https://doi.org/10.1016/j.tsep.2025.104411; university research record https://research.itu.edu.tr/en/publications/enhancing-efficiency-in-peltier-cooled-atmospheric-water-harvesti/, accessed 2026-12-29; publisher abstract and facts only.
