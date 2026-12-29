@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "99a63bf4d012c79e135f3c51d97f3bc070de16f6",
-  "coverage": "154 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "520495fff3491e4bd6dfbe2dd596bd4b58d35be6",
+  "coverage": "157 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -1862,6 +1862,42 @@
       ],
       "scripts": [
         "scripts/aw_g03v_kc_pg_timing_stock_cost_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02AI",
+      "document": "docs/AW_M02AI_DYNAMIC_MULTISTAGE_VAPOR_GATE_2026-12-29.md",
+      "program": "AW-M02",
+      "records": [
+        "docs/aw_m02ai_dynamic_multistage_vapor_gate.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02ai_dynamic_multistage_vapor_gate.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03AN",
+      "document": "docs/AW_M03AN_ORGANOGEL_THREE_DAY_YIELD_AUDIT_2026-12-29.md",
+      "program": "AW-M03",
+      "records": [
+        "docs/aw_m03an_organogel_three_day_yield_audit.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03an_organogel_three_day_yield_audit.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02AJ",
+      "document": "docs/AW_M02AJ_MEMBRANE_EQUIVALENT_RH_ENERGY_SCOPE_2026-12-29.md",
+      "program": "AW-M02",
+      "records": [
+        "docs/aw_m02aj_membrane_equivalent_rh_energy_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02aj_membrane_equivalent_rh_energy_scope.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -4526,6 +4562,46 @@
         "gates"
       ],
       "declared_status": "EXACT_RECIPROCAL_SYNTHETIC_INVENTORY_COST_CONTROL"
+    },
+    {
+      "path": "docs/aw_m02ai_dynamic_multistage_vapor_gate.json",
+      "blob": "3fb2d28dabed192b19d95d39adeb72344c4e9e6d",
+      "top_level_fields": [
+        "status",
+        "research_owner",
+        "source",
+        "source_facts",
+        "derived",
+        "synthetic",
+        "gates"
+      ],
+      "declared_status": "SOURCE_VAPOR_ABSTRACT_AND_SYNTHETIC_LIQUID_GATE"
+    },
+    {
+      "path": "docs/aw_m03an_organogel_three_day_yield_audit.json",
+      "blob": "7531ca61daa5f4c3ed1cd83a8a69608949fc00b8",
+      "top_level_fields": [
+        "status",
+        "research_owner",
+        "source",
+        "source_facts",
+        "derived",
+        "gates"
+      ],
+      "declared_status": "SOURCE_FIELD_DAILY_MASS_CONFLICT"
+    },
+    {
+      "path": "docs/aw_m02aj_membrane_equivalent_rh_energy_scope.json",
+      "blob": "23781720512e008385626bafab160cc06e3599eb",
+      "top_level_fields": [
+        "status",
+        "research_owner",
+        "source",
+        "source_facts",
+        "result",
+        "gates"
+      ],
+      "declared_status": "LAB_DISTILLATION_EQUIVALENT_HUMIDITY_BOUNDARY"
     }
   ],
   "snapshot_blob_index": {
@@ -4999,6 +5075,15 @@
     "scripts/aw_m04y_subsurface_experiment_boundary.test.mjs": "bfa8fcff613214d431ab2734fd8086be8dd63121",
     "docs/AW_G03V_KC_PG_TIMING_STOCK_COST_BOUNDARY_2026-12-29.md": "92d8e9d331902fe314060d08b158d916d47270a3",
     "docs/aw_g03v_kc_pg_timing_stock_cost_boundary.json": "4c7841ff231d5e5968f30d293ea4ab6e39e19215",
-    "scripts/aw_g03v_kc_pg_timing_stock_cost_boundary.test.mjs": "b514c709c231c6801968b3a7a98178ad01dc7f6c"
+    "scripts/aw_g03v_kc_pg_timing_stock_cost_boundary.test.mjs": "b514c709c231c6801968b3a7a98178ad01dc7f6c",
+    "docs/AW_M02AI_DYNAMIC_MULTISTAGE_VAPOR_GATE_2026-12-29.md": "a418bdcd450c1121fd7152d112c720ab712f3522",
+    "docs/aw_m02ai_dynamic_multistage_vapor_gate.json": "3fb2d28dabed192b19d95d39adeb72344c4e9e6d",
+    "scripts/aw_m02ai_dynamic_multistage_vapor_gate.test.mjs": "a84564b8c020717dd345f0082123ad4f086d1099",
+    "docs/AW_M03AN_ORGANOGEL_THREE_DAY_YIELD_AUDIT_2026-12-29.md": "5c2c3f158e3ce293ede21218647dd8e460d95c80",
+    "docs/aw_m03an_organogel_three_day_yield_audit.json": "7531ca61daa5f4c3ed1cd83a8a69608949fc00b8",
+    "scripts/aw_m03an_organogel_three_day_yield_audit.test.mjs": "04ef0668be3396467166281908d4cbc6bc99a4b2",
+    "docs/AW_M02AJ_MEMBRANE_EQUIVALENT_RH_ENERGY_SCOPE_2026-12-29.md": "97d180b67e69d4579917319c5ca89888461d12e7",
+    "docs/aw_m02aj_membrane_equivalent_rh_energy_scope.json": "23781720512e008385626bafab160cc06e3599eb",
+    "scripts/aw_m02aj_membrane_equivalent_rh_energy_scope.test.mjs": "cb4111c7a928185ab7e46ca9e1838b1151bf89d6"
   }
 }
