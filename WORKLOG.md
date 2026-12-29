@@ -190,3 +190,6 @@
 
 ## 2026-12-29 — AW-M02M Water-electricity cogeneration output credit boundary
 - [Water-electricity cogeneration output credit boundary](docs/AW_M02M_WATER_ELECTRICITY_CREDIT_2026-12-29.md): An et al. 2026 field scale and laboratory thermoelectric power, independent unit screens.
+
+## 2026-12-29 — Navigation handoff (not new empirical evidence)
+- Added [research navigation manifest](docs/AW_RESEARCH_NAVIGATION_2026-12-29.json) for 54 explicit README-linked packets at `e6504ec47d12bffdb436ede15bc4b4ec44ff0a67`: 170 distinct document/record/script paths, 56 JSON records read and parsed. Verified exact cited paths against the pinned Git tree, including the four shared round-50 test imports; checked key shapes and duplicate/coverage guards with in-memory validator, plus intentional missing path negative. Re-run checkout validator with `node scripts/validate_aw_research_navigation.mjs`; Node filesystem wrapper not executed in this in-memory check. Snapshot index records exact blob IDs but validator checks present paths and JSON key shapes, not current blob hashes or scientific correctness. No new local performance, cost, quality or approval. Next contributor: append a packet by reading its actual cited paths and refreshing snapshot/coverage; follow machine-first charter and preserve attribution and uncertainty.
