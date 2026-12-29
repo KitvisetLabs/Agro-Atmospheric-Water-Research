@@ -1,0 +1,24 @@
+{
+  "id": "AW-M03BS",
+  "status": "in_progress_source_scope",
+  "source": "https://doi.org/10.1038/s41467-024-53853-7",
+  "reported": {
+    "small_cycles": 22,
+    "small_mof_g": 2.78,
+    "large_cycles": 15,
+    "large_mof_approx_g": 102,
+    "collected_ml": 264.8,
+    "range_ml_cycle": [
+      13.1,
+      20.7
+    ],
+    "large_reported_l_kg": 2.62
+  },
+  "derived": {
+    "large_mean_ml_cycle": 17.653333333333332,
+    "implied_mof_g": 101.06870229007633,
+    "approx_mass_ratio": 2.596078431372549
+  },
+  "small_condensate": null,
+  "actual_qualified_water": null
+}

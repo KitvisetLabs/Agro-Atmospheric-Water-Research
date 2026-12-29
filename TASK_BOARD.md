@@ -667,3 +667,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M01BM IN_PROGRESS: [South African cloud-water actual site totals versus fog attribution](docs/AW_M01BM_SOUTH_AFRICA_FOG_PARTITION.md); Obtain matched area-days, event classification and accepted volume.
 
 - AW-M02BN IN_PROGRESS: [Hybrid solar still includes non-atmospheric basin water](docs/AW_M02BN_BABOL_MIXED_STILL_RESOURCE.md); Require source-traced basin makeup/stock and vapor capture before classifying air-only output.
+
+- AW-M03BS IN_PROGRESS: [Fluorophenyl MOF actual field condensate versus sorption cycle](docs/AW_M03BS_HKUST_FIELD_CYCLE_SCOPE.md); Obtain exact material vs device basis and full daily cycle data, qualified water and lifecycle cost.

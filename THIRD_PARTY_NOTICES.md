@@ -909,3 +909,6 @@ Olivier and de Rautenbach (2002), Atmospheric Research 64, DOI https://doi.org/1
 
 ## AW-M02BN sources
 Shafeian, Ranjbar, Gorji (2022), Clean Energy 6:879–892, DOI https://doi.org/10.1093/ce/zkac061 §§2.1–2.2,4.2–4.4. OA CC BY-NC per publisher; numerical facts, no reproduced table.
+
+## AW-M03BS sources
+Kang, Heo, Park, Bae, Kim et al. (2024), Nature Communications DOI https://doi.org/10.1038/s41467-024-53853-7, Fig5–6; author article https://pmc.ncbi.nlm.nih.gov/articles/PMC11557930/; public repository https://zenodo.org/records/13709742 referenced only, no dataset copied.

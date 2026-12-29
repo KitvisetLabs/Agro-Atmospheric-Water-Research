@@ -952,3 +952,6 @@
 
 ## 2026-12-30 — AW-M02BN Hybrid solar still includes non-atmospheric basin water
 - [Hybrid solar still includes non-atmospheric basin water](docs/AW_M02BN_BABOL_MIXED_STILL_RESOURCE.md): Hybrid solar still includes non-atmospheric basin water; source-scoped checks only.
+
+## 2026-12-30 — AW-M03BS Fluorophenyl MOF actual field condensate versus sorption cycle
+- [Fluorophenyl MOF actual field condensate versus sorption cycle](docs/AW_M03BS_HKUST_FIELD_CYCLE_SCOPE.md): Fluorophenyl MOF actual field condensate versus sorption cycle; source-scoped checks only.

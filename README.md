@@ -683,3 +683,5 @@ Use [CITATION.cff](CITATION.cff) for the owner-led original research repository 
 - [AW-M01BM: South African cloud-water actual site totals versus fog attribution](docs/AW_M01BM_SOUTH_AFRICA_FOG_PARTITION.md) — South African cloud-water actual site totals versus fog attribution.
 
 - [AW-M02BN: Hybrid solar still includes non-atmospheric basin water](docs/AW_M02BN_BABOL_MIXED_STILL_RESOURCE.md) — Hybrid solar still includes non-atmospheric basin water.
+
+- [AW-M03BS: Fluorophenyl MOF actual field condensate versus sorption cycle](docs/AW_M03BS_HKUST_FIELD_CYCLE_SCOPE.md) — Fluorophenyl MOF actual field condensate versus sorption cycle.
