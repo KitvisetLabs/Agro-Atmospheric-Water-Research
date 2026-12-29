@@ -803,3 +803,6 @@
 
 ## 2026-12-29 — AW-M03BI Wood ionogel all-day yield denominator and night energy
 - [Wood ionogel all-day yield denominator and night energy](docs/AW_M03BI_WOOD_IONOGEL_ENERGY_SCOPE.md): conditional implied area and auxiliary energy cost reversal.
+
+## 2026-12-29 — AW-M01BC Scaled passive solar field system absolute and normalized yield
+- [Scaled passive solar field system absolute and normalized yield](docs/AW_M01BC_SCALED_SOLAR_FIELD_YIELD.md): field total vs normalized area and humidity ratio negative inference.

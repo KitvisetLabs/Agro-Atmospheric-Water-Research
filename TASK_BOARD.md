@@ -569,3 +569,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-G03AF IN_PROGRESS: [Greenhouse cycle schedule throughput and storage](docs/AW_G03AF_GREENHOUSE_CYCLE_TIMING.md); measure per-phase mass and power plus joint new-water origin.
 
 - AW-M03BI IN_PROGRESS: [Wood ionogel all-day yield denominator and night energy](docs/AW_M03BI_WOOD_IONOGEL_ENERGY_SCOPE.md); obtain total physical footprint and measured night joule/heater energy.
+
+- AW-M01BC IN_PROGRESS: [Scaled passive solar field system absolute and normalized yield](docs/AW_M01BC_SCALED_SOLAR_FIELD_YIELD.md); verify source area definitions, matched mass recovery and long-term output.

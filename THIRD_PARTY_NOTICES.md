@@ -762,3 +762,6 @@ Wang, Liu, Liu, Zafar, Wellens, Fauconnier, De Clerck, Mei (2026), https://doi.o
 
 ## AW-M03BI sources
 Feifei Pei, Jiqing Lu, Lin Li, Jie Yan, Tian Bai, Haijiao Yu, Dong Wang, Guangping Han, Wanli Cheng (2025), https://doi.org/10.1016/j.jcis.2025.138505; primary publisher abstract and PubMed https://pubmed.ncbi.nlm.nih.gov/40706370/ accessed 2026-12-29. Rights unverified, factual values and original arithmetic only.
+
+## AW-M01BC sources
+Zhao Shao, Haotian Lv, Primož Poredoš, Shiqiang Su, Ruikun Sun, Hongbin Wang, Shuai Du, Ruzhu Wang (2024), https://doi.org/10.1016/j.energy.2024.131917 indexed primary publisher abstract, accessed 2026-12-29. Rights unresolved, facts only.

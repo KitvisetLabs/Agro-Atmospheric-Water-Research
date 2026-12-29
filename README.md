@@ -585,3 +585,5 @@ Use [CITATION.cff](CITATION.cff) for the owner-led original research repository 
 - [AW-G03AF: Greenhouse cycle schedule throughput and storage](docs/AW_G03AF_GREENHOUSE_CYCLE_TIMING.md) — conditional phase-rate hurdle under differently scheduled sunny and cloudy operation.
 
 - [AW-M03BI: Wood ionogel all-day yield denominator and night energy](docs/AW_M03BI_WOOD_IONOGEL_ENERGY_SCOPE.md) — actual one-day liquid mass and normalized solar area, night electricity unresolved.
+
+- [AW-M01BC: Scaled passive solar field system absolute and normalized yield](docs/AW_M01BC_SCALED_SOLAR_FIELD_YIELD.md) — actual field liquid batch and material uptake humidity sensitivity.
