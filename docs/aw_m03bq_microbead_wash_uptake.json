@@ -1,0 +1,29 @@
+{
+  "source": "https://doi.org/10.1002/adfm.202506725",
+  "formulations": [
+    "NHDM-50",
+    "NHDM-30",
+    "NHDM-10"
+  ],
+  "before_first_hour_g_g": [
+    1.11,
+    0.89,
+    0.67
+  ],
+  "after_first_hour_g_g": [
+    0.68,
+    0.5,
+    0.44
+  ],
+  "relative_retained_uptake": [
+    0.6126126126126126,
+    0.5617977528089888,
+    0.6567164179104478
+  ],
+  "separate_immersion_after_4h_g_g": [
+    0.59,
+    0.06
+  ],
+  "actual_salt_mass_loss": null,
+  "actual_accepted_l": null
+}

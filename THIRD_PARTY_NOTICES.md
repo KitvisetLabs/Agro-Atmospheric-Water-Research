@@ -882,3 +882,6 @@ Agrawal & Kumar (2025), [Sorption based solar atmospheric water harvesting integ
 
 ## AW-M01BK sources
 Echeverría, Domínguez, Villacís & Violette (2020), [Fog harvesting potential for domestic rural use and irrigation in San Cristobal Island](https://doi.org/10.18172/cig.4382), [PDF §4.2 p572](https://publicaciones.unirioja.es/ojs/index.php/cig/en/article/download/4382/3724/11533#page=10), CC BY4.0; factual values and original arithmetic. Accessed 2026-12-30 ICT.
+
+## AW-M03BQ sources
+Lee, Nah, Wang, Chi, Kim, Zhang & Yang (2025), [Highly Scalable, Raspberry-Like Microbeads](https://doi.org/10.1002/adfm.202506725), publisher Fig3 text, reuse terms not confirmed, original arithmetic only. Accessed 2026-12-30 ICT.

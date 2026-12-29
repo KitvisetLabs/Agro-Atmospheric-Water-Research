@@ -649,3 +649,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M02BL IN_PROGRESS: [Evaporatively cooled sorption water resource boundary](docs/AW_M02BL_EVAPORATIVE_COOLER_WATER_BOUND.md); obtain net source water accounting and measured cooler makeup.
 
 - AW-M01BK IN_PROGRESS: [Galapagos fog model partition and time denominator](docs/AW_M01BK_GALAPAGOS_FOG_TIME_SCOPE.md); retrieve missing collector coverage and rain subtraction details.
+
+- AW-M03BQ IN_PROGRESS: [Microbead wash-induced uptake and retention scope](docs/AW_M03BQ_MICROBEAD_WASH_UPTAKE.md); obtain direct mass inventory, recovery and chemical quality, not preparation advice.

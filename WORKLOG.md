@@ -923,3 +923,6 @@
 
 ## 2026-12-30 — AW-M01BK Galapagos fog model partition and time denominator
 - [Galapagos fog model partition and time denominator](docs/AW_M01BK_GALAPAGOS_FOG_TIME_SCOPE.md): 50-SFC 352/48 ≠7.9, other two match display rounding; keep source unchanged.
+
+## 2026-12-30 — AW-M03BQ Microbead wash-induced uptake and retention scope
+- [Microbead wash-induced uptake and retention scope](docs/AW_M03BQ_MICROBEAD_WASH_UPTAKE.md): paired first-hour uptake drop varies by formulation; water immersion uptake not salt mass.
