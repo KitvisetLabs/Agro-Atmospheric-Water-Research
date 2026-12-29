@@ -1,0 +1,21 @@
+{
+  "status": "published_15_day_field_rate_abstract_only",
+  "source": "https://doi.org/10.1002/aenm.70889",
+  "field_days": 15,
+  "reported_g_m2_device_h": 13.3,
+  "reported_RH_range_pct": [
+    15,
+    65.8
+  ],
+  "material_80pct_uptake_min": 14,
+  "material_release_min": 15,
+  "synthetic_duty_h": [
+    8,
+    24
+  ],
+  "actual_operating_hours": null,
+  "actual_energy_kWh": null,
+  "actual_material_cost": null,
+  "actual_local_L": null,
+  "actual_accepted_water": null
+}

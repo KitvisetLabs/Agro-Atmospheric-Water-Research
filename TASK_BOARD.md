@@ -333,3 +333,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M02AC IN_PROGRESS: [Indonesian thermoelectric test and cross-study SEC comparability](docs/AW_M02AC_INDONESIA_TEC_SEC_2026-12-29.md); verify actual electrical and condensate time series, comparable conditions, intended-use acceptance and cost.
 
 - AW-M01AE IN_PROGRESS: [Thai evidence families and machine-readable comparison readiness](docs/AW_M01AE_THAI_EVIDENCE_READINESS_2026-12-29.md); select candidate comparisons by measured scope, then fill independent local volume, quality, paid lifecycle cost and matched demand.
+
+- AW-M01AF IN_PROGRESS: [Continuous industrial paper sorption: field hourly rate versus calendar service](docs/AW_M01AF_PAPER_FIELD_DUTY_2026-12-29.md); obtain exact daily series, device area, accepted-water quality and whole-system metering, verify manufacturing cost.

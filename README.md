@@ -346,3 +346,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M02AC: Indonesian thermoelectric test and cross-study SEC comparability](docs/AW_M02AC_INDONESIA_TEC_SEC_2026-12-29.md) — three-hour experiments measure high average SEC; 42.74× Thai field reported ratio is a boundary check, not a technology-wide comparison.
 
 - [AW-M01AE: Thai evidence families and machine-readable comparison readiness](docs/AW_M01AE_THAI_EVIDENCE_READINESS_2026-12-29.md) — seven exact source-derived packets are five underlying evidence families, with no qualified local end-to-end rate.
+
+- [AW-M01AF: Continuous industrial paper sorption: field hourly rate versus calendar service](docs/AW_M01AF_PAPER_FIELD_DUTY_2026-12-29.md) — 15-day reported sorption-paper device rate cannot translate to calendar supply without observed hours and auxiliary energy.

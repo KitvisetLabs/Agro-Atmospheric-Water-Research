@@ -402,3 +402,6 @@ Original source navigation tool; uses only existing indexed records and owner co
 
 ## AW-M01AE sources
 - Direct original sources: Hadkhuntod et al [ETH430201](https://doi.org/10.55003/ETH.430201); Wongsatiam et al [J-REC 2568](https://www.reca.or.th/wp-content/uploads/2025/05/J-REC-Vol-1-2568.pdf#page=9); Thai Bureau of Budget [Register 07020036](https://innovation.bb.go.th/item/07/0702/07020036); SBPAC [Yala pilot](https://www.sbpac.go.th/home/?p=158978); Phungmuang [SUT thesis](https://sutir.sut.ac.th/jspui/handle/123456789/6960). Rights and versions as described in each referenced packet; original crosswalk, no source text copied.
+
+## AW-M01AF sources
+- Yanhua Guan, Dexi Tang, Xiaoting Yu, Haibo Liu, Peng Chen, Jingfeng Wang, Lin Dai, Wenshuai Chen, Chenyu Li, Chuanling Si, [Advanced Energy Materials 16:e70889](https://doi.org/10.1002/aenm.70889), 28 Mar 2026; affiliations corrected 21 Apr 2026, primary publisher abstract, rights unverified, numerical facts only, accessed 29 Dec.

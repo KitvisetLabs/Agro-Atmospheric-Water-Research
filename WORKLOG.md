@@ -416,3 +416,6 @@
 
 ## 2026-12-29 — AW-M01AE Thai evidence families and machine-readable comparison readiness
 - [Thai evidence families and machine-readable comparison readiness](docs/AW_M01AE_THAI_EVIDENCE_READINESS_2026-12-29.md): actual 7 exact linked blobs and 5 unique source families; all local outcome gates unknown, no doubled trial counts.
+
+## 2026-12-29 — AW-M01AF Continuous industrial paper sorption: field hourly rate versus calendar service
+- [Continuous industrial paper sorption: field hourly rate versus calendar service](docs/AW_M01AF_PAPER_FIELD_DUTY_2026-12-29.md): 13.3 g/m2 device/hour, synthetic 24h 0.3192 L/m2/day versus 8h 0.1064, 15d 4.788 vs 1.596; no automatic continuous energy proof.
