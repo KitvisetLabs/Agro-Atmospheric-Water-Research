@@ -577,3 +577,5 @@ Use [CITATION.cff](CITATION.cff) for the owner-led original research repository 
 - [AW-M03BH: Sweihan autonomous sorption farm field energy and water](docs/AW_M03BH_SWEIHAN_FIELD_AUTONOMOUS.md) — two-week field output separate from annual target and power range.
 
 - [AW-M02BC: Raw succulent biomass sorption compared with silica gel](docs/AW_M02BC_RAW_SUCCULENT_BIOMASS.md) — low processing plant-based sorbent, uptake versus usable recovery.
+
+- [AW-M01BB: Sorption prototype design versus autonomous field stage](docs/AW_M01BB_DESERT_PROTOTYPE_STAGE.md) — separate continuous model yield, design annual target and actual autumn result.

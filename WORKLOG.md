@@ -791,3 +791,6 @@
 
 ## 2026-12-29 — AW-M02BC Raw succulent biomass sorption compared with silica gel
 - [Raw succulent biomass sorption compared with silica gel](docs/AW_M02BC_RAW_SUCCULENT_BIOMASS.md): matched high RH uptake ratios and conditional release/cost counterexample.
+
+## 2026-12-29 — AW-M01BB Sorption prototype design versus autonomous field stage
+- [Sorption prototype design versus autonomous field stage](docs/AW_M01BB_DESERT_PROTOTYPE_STAGE.md): conditional duty and gross-to-accepted comparisons with numeric negative gate.

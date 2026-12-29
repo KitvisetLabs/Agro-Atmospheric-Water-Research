@@ -561,3 +561,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M03BH IN_PROGRESS: [Sweihan autonomous sorption farm field energy and water](docs/AW_M03BH_SWEIHAN_FIELD_AUTONOMOUS.md); recover daily registered volumes and synchronized energy/time records.
 
 - AW-M02BC IN_PROGRESS: [Raw succulent biomass sorption compared with silica gel](docs/AW_M02BC_RAW_SUCCULENT_BIOMASS.md); measure matched collected water and paid local biomass cycle cost.
+
+- AW-M01BB IN_PROGRESS: [Sorption prototype design versus autonomous field stage](docs/AW_M01BB_DESERT_PROTOTYPE_STAGE.md); recover matched continuous versus autonomous operation and actual annual volume.

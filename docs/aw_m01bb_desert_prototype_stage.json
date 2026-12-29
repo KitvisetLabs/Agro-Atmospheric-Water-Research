@@ -1,0 +1,11 @@
+{
+  "doi2024": "10.1016/j.energy.2024.133692",
+  "doi2020": "10.18086/eurosun.2020.12.05",
+  "nominalAirM3H": 2000,
+  "modelCondensationLDay": 20,
+  "modelContinuousSorptionLDay": 168,
+  "designAutonomousAnnualLDay": 100,
+  "fieldAutumnApproxLDay": 80,
+  "matchedActualDuty": null,
+  "actualCost": null
+}

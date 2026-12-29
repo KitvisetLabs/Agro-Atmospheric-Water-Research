@@ -750,3 +750,6 @@ Tomáš Matuška, Vladimír Zmrhal, Bořivoj Šourek, Petr Wolf, Pavel Pelán (2
 
 ## AW-M02BC sources
 Naima Oumous, Abdelghani Koukouch, Mohamed Asbik (2025), https://doi.org/10.1016/j.jece.2025.120000, Journal of Environmental Chemical Engineering 13(6), primary indexed publisher abstract, accessed 2026-12-29; rights unverified, facts and original arithmetic.
+
+## AW-M01BB sources
+Vladimír Zmrhal, Tomáš Matuška, Bořivoj Šourek (2024), https://doi.org/10.1016/j.energy.2024.133692 publisher abstract; Matuška, Zmrhal, Šourek, Wolf, Pelán (2020) https://doi.org/10.18086/eurosun.2020.12.05 §4, primary field source; accessed 2026-12-29, rights unverified, facts only.
