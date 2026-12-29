@@ -1,0 +1,24 @@
+{
+  "source": "https://doi.org/10.1051/e3sconf/201911700007",
+  "visible_days": 17,
+  "area_m2_each": 1,
+  "reported_mean_l_m2_day": [
+    0.30036,
+    0.20695
+  ],
+  "reported_terminal_l": [
+    5.1071,
+    3.5182
+  ],
+  "derived_sum_visible_increment_l": [
+    5.107100000000001,
+    3.5180000000000002
+  ],
+  "conditional_terminal_over_visible_days": [
+    0.3004176470588235,
+    0.2069529411764706
+  ],
+  "actual_full_period_fog_only": null,
+  "actual_accepted_l": null,
+  "actual_operating_days": null
+}

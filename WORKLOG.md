@@ -902,3 +902,6 @@
 
 ## 2026-12-30 — AW-M03BP Drum biomass gel material versus device mass productivity
 - [Drum biomass gel material versus device mass productivity](docs/AW_M03BP_DRUM_GEL_DEVICE_MASS_SCOPE.md): conditional implied gel mass fraction .211% under same yield window.
+
+## 2026-12-30 — AW-M01BJ Atok equal-area fog field increment and downtime scope
+- [Atok equal-area fog field increment and downtime scope](docs/AW_M01BJ_ATOK_MESH_DOWNTIME.md): headline one month differs from visible17 rows; Raschel damage and gross output not daily certainty.

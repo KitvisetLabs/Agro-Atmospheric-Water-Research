@@ -861,3 +861,6 @@ Muhlisah, Jusmawandi & Tarman (2025), [Fakfak Cloudfisher](https://doi.org/10.61
 
 ## AW-M03BP sources
 Zhou, Yan, Tang, Xu, Dai, Li, Chen & Si (2024), [Solar-Driven Drum-Type Atmospheric Water Harvester Based on Bio-Based Gels](https://doi.org/10.1002/adma.202403876), [author abstract](https://pubmed.ncbi.nlm.nih.gov/38739951/); reuse license unverified; original facts and arithmetic only. Accessed 2026-12-30 ICT.
+
+## AW-M01BJ sources
+Tan, Estanislao, Gregorio & Navea (2019), [The potential of fog harvesting in tropical highlands: Atok, Benguet, Philippines](https://doi.org/10.1051/e3sconf/201911700007), [PDF Table2 and conclusion pp5–6](https://www.e3s-conferences.org/articles/e3sconf/pdf/2019/43/e3sconf_icwree18_00007.pdf#page=5), CC BY4.0, original derived aggregates. Accessed 2026-12-30 ICT.
