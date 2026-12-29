@@ -301,3 +301,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M02X IN_PROGRESS: [Hybrid water supply reliability when shared failures are unknown](docs/AW_M02X_HYBRID_JOINT_FAILURE_2026-12-29.md); collect synchronized delivered-use measurements, joint failures, shared energy and storage, actual expense.
 
 - AW-M01AC IN_PROGRESS: [field query](docs/AW_M01AC_CORPUS_QUERY_2026-12-29.md); refresh index, expand exact-field cross-source terminology only when verified.
+
+- AW-M02Y IN_PROGRESS: [Low-subcooling dew collector: drainage speed versus collected water](docs/AW_M02Y_DEW_DRAINAGE_TRADEOFF_2026-12-29.md); compare paired low-flux outdoor collectors and accepted volume before selecting any coating.

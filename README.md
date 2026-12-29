@@ -314,3 +314,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M02X: Hybrid water supply reliability when shared failures are unknown](docs/AW_M02X_HYBRID_JOINT_FAILURE_2026-12-29.md) — two-machine portfolio cannot promise service from separate marginal success rates; exact joint dependence bounds and adverse scenarios.
 
 - [AW-M01AC: Corpus field query and explicit missingness](docs/AW_M01AC_CORPUS_QUERY_2026-12-29.md) — actual exact-source field classification and runnable research retrieval tool.
+
+- [AW-M02Y: Low-subcooling dew collector: drainage speed versus collected water](docs/AW_M02Y_DEW_DRAINAGE_TRADEOFF_2026-12-29.md) — actual seven-surface chamber trial separates initial drop shedding from collected volume; simple reference may win on cost.

@@ -364,3 +364,6 @@
 
 ## 2026-12-29 — AW-M01AC corpus query
 - [Original query and actual example](docs/AW_M01AC_CORPUS_QUERY_2026-12-29.md): 7 direct V8 checks, four exact indexed source values null. Actual full query tests CI pending; no new performance claim.
+
+## 2026-12-29 — AW-M02Y Low-subcooling dew collector: drainage speed versus collected water
+- [Low-subcooling dew collector: drainage speed versus collected water](docs/AW_M02Y_DEW_DRAINAGE_TRADEOFF_2026-12-29.md): Table 4 six measured means and one unquantified noncollection result; adverse earliest shedding and cost premium controls.

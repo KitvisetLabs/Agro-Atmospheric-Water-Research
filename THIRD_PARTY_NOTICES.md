@@ -354,3 +354,6 @@ Internal original method; relevant owner LM002 C28 p407 https://github.com/Kitvi
 
 ## AW-M01AC
 Original source navigation tool; uses only existing indexed records and owner corpus reference, no external code copied. Source-specific rights remain with their records.
+
+## AW-M02Y sources
+- Parra-Vicente, Cabreizo-Vílchez, Rodríguez-Valverde and Montes Ruiz-Cabello, JCIS 721 (2026), [original article](https://doi.org/10.1016/j.jcis.2026.140673), Tables 3–4 and §2.4, accessed 2026-12-29; Creative Commons label, subtype unverified; only factual numbers and original calculations.

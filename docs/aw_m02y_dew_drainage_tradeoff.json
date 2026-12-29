@@ -1,0 +1,63 @@
+{
+  "id": "AW-M02Y",
+  "status": "source_table_recomputed_chamber_only",
+  "source": {
+    "authors": "Sergio Parra-Vicente; Miguel Cabreizo-Vílchez; Miguel Ángel Rodríguez-Valverde; Francisco Javier Montes Ruiz-Cabello",
+    "doi": "https://doi.org/10.1016/j.jcis.2026.140673",
+    "locator": "Tables 3–4, §2.4, §3.2.3; November 2026; accessed 2026-12-29",
+    "license": "publisher Creative Commons open article, subtype not verified; facts only"
+  },
+  "duration_h": 4,
+  "rows": [
+    {
+      "surface": "REF",
+      "L_m2": 0.418,
+      "reported_plus_minus": 0.043,
+      "first_slide_min": 52.2
+    },
+    {
+      "surface": "Dupont",
+      "L_m2": 0.274,
+      "reported_plus_minus": 0.072,
+      "first_slide_min": 46
+    },
+    {
+      "surface": "Dyn",
+      "L_m2": 0.374,
+      "reported_plus_minus": 0.014,
+      "first_slide_min": 82.7
+    },
+    {
+      "surface": "Plasma",
+      "L_m2": 0.49,
+      "reported_plus_minus": 0.058,
+      "first_slide_min": null
+    },
+    {
+      "surface": "Shydrophobic",
+      "L_m2": 0.36,
+      "reported_plus_minus": 0.072,
+      "first_slide_min": 59.3
+    },
+    {
+      "surface": "Petal",
+      "L_m2": 0.245,
+      "reported_plus_minus": 0.072,
+      "first_slide_min": null
+    },
+    {
+      "surface": "Shydrophilic",
+      "L_m2": null,
+      "reported_plus_minus": null,
+      "first_slide_min": null
+    }
+  ],
+  "gauge_noncollection": "Shydrophilic: no registered water mass; not a quantified row in Table 4",
+  "actual_local_L": null,
+  "actual_energy_kWh": null,
+  "actual_lifetime_cost": null,
+  "assumptions": {
+    "equal_duration_cost_and_acceptance": true,
+    "acceptance_plasma_scenario": 0.8
+  }
+}
