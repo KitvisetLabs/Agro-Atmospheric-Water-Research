@@ -842,3 +842,6 @@
 
 ## 2026-12-29 — AW-G03AH Area-dependent condenser cost threshold
 - [Area-dependent condenser cost threshold](docs/AW_G03AH_TEC_AREA_COST_THRESHOLD.md): derived exact fixed-to-area cost threshold and negative examples.
+
+## 2026-12-29 — AW-M04AT Nanocomposite uptake versus microbiological acceptance
+- [Nanocomposite uptake versus microbiological acceptance](docs/AW_M04AT_NANOCOMPOSITE_ACCEPTANCE.md): tested conditional acceptance denominator, not drinking-water compliance.

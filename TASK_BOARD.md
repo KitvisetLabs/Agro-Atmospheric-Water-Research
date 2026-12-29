@@ -595,3 +595,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M03BK IN_PROGRESS: [Bacterial cellulose aerogel field and chamber endpoint distinction](docs/AW_M03BK_CELLULOSE_AEROGEL_FIELD_SCOPE.md); measure actual concurrent release and lifetime accepted liquid with full cost.
 
 - AW-G03AH IN_PROGRESS: [Area-dependent condenser cost threshold](docs/AW_G03AH_TEC_AREA_COST_THRESHOLD.md); seek matched installed costs, longer operating windows and usable water.
+
+- AW-M04AT IN_PROGRESS: [Nanocomposite uptake versus microbiological acceptance](docs/AW_M04AT_NANOCOMPOSITE_ACCEPTANCE.md); obtain collected volume, leachate and complete quality panel.

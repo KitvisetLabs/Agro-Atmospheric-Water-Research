@@ -801,3 +801,6 @@ Shaojun He, Changhui Fu, Hongde Zhu, Zhiguang Guo (2026), https://doi.org/10.101
 
 ## AW-G03AH sources
 Seyedmahmood Kia, Ali Jahangiri, Mohammad Ameri (2026), https://doi.org/10.1016/j.rineng.2026.110960, primary §4.7.4 & §4.8, accessed 2026-12-29; factual values and original mathematical model, rights subtype unverified.
+
+## AW-M04AT sources
+Fu, Chen, Du, Jiang, Zhu, Lyu, Liu, Gu & Shang (2026), [High quality atmospheric water harvesting enabled by nanocomposite sorbent](https://doi.org/10.1016/j.jece.2026.121652), JECE 14 121652. Publisher preview; no reuse license established; original arithmetic only. Accessed 2026-12-29.

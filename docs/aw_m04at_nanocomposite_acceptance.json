@@ -1,0 +1,21 @@
+{
+  "source": "https://doi.org/10.1016/j.jece.2026.121652",
+  "rh": [
+    25,
+    50,
+    75
+  ],
+  "equilibrium_g_g": [
+    1.62,
+    2.33,
+    3.49
+  ],
+  "salt_mass_fraction": 0.48,
+  "irradiance_w_m2": 1000,
+  "e_coli_viability": 0.04,
+  "log_reduction_conditional": 1.3979400086720375,
+  "actual_collected_g_g": null,
+  "accepted_liters": null,
+  "leachate": null,
+  "quality_panel": null
+}

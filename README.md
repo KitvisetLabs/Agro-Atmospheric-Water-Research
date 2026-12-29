@@ -611,3 +611,5 @@ Use [CITATION.cff](CITATION.cff) for the owner-led original research repository 
 - [AW-M03BK: Bacterial cellulose aerogel field and chamber endpoint distinction](docs/AW_M03BK_CELLULOSE_AEROGEL_FIELD_SCOPE.md) — separate equilibrium capture, field collected and humidity depletion.
 
 - [AW-G03AH: Area-dependent condenser cost threshold](docs/AW_G03AH_TEC_AREA_COST_THRESHOLD.md) — conditional capital/area and fixed-cost crossover for farm-use economics.
+
+- [AW-M04AT: Nanocomposite uptake versus microbiological acceptance](docs/AW_M04AT_NANOCOMPOSITE_ACCEPTANCE.md) — equilibrium uptake and single-organism viability separate.
