@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "4f0c4de75f64cd09a7bf842bdd9e2cdecac4aa0c",
-  "coverage": "112 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "af44de17f69ea360c513b0a95ea5a0b0e378dd38",
+  "coverage": "126 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -1358,6 +1358,174 @@
       ],
       "scripts": [
         "scripts/aw_m04t_storage_chronology.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03AB",
+      "document": "docs/AW_M03AB_HEAT_RECOVERY_WINDOW_2026-12-29.md",
+      "program": "AW-M03",
+      "records": [
+        "docs/aw_m03ab_heat_recovery_window.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03ab_heat_recovery_window.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02Z",
+      "document": "docs/AW_M02Z_MOF_PERCENTILE_PROJECTION_2026-12-29.md",
+      "program": "AW-M02",
+      "records": [
+        "docs/aw_m02z_mof_percentile_projection.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02z_mof_percentile_projection.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03M",
+      "document": "docs/AW_G03M_SAFFRON_PV_ECONOMIC_BOUNDARY_2026-12-29.md",
+      "program": "AW-G03",
+      "records": [
+        "docs/aw_g03m_saffron_pv_economics.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03m_saffron_pv_economics.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02AA",
+      "document": "docs/AW_M02AA_DURIAN_PAIRED_STATS_2026-12-29.md",
+      "program": "AW-M02",
+      "records": [
+        "docs/aw_m02aa_durian_paired_stats.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02aa_durian_paired_stats.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03N",
+      "document": "docs/AW_G03N_DURIAN_PAYBACK_BOUNDARY_2026-12-29.md",
+      "program": "AW-G03",
+      "records": [
+        "docs/aw_g03n_durian_payback_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03n_durian_payback_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03AC",
+      "document": "docs/AW_M03AC_MAEJO_PAYBACK_UPPER_BOUND_2026-12-29.md",
+      "program": "AW-M03",
+      "records": [
+        "docs/aw_m03ac_maejo_payback_upper_bound.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03ac_maejo_payback_upper_bound.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03O",
+      "document": "docs/AW_G03O_DURIAN_REPLICATE_DENOMINATOR_2026-12-29.md",
+      "program": "AW-G03",
+      "records": [
+        "docs/aw_g03o_durian_replicate_denominator.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03o_durian_replicate_denominator.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03AD",
+      "document": "docs/AW_M03AD_THAI_REGISTER_CAPACITY_2026-12-29.md",
+      "program": "AW-M03",
+      "records": [
+        "docs/aw_m03ad_thai_register_capacity.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03ad_thai_register_capacity.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04U",
+      "document": "docs/AW_M04U_YALA_PILOT_QUALITY_SCOPE_2026-12-29.md",
+      "program": "AW-M04",
+      "records": [
+        "docs/aw_m04u_yala_pilot_quality.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04u_yala_pilot_quality.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02AB",
+      "document": "docs/AW_M02AB_SUT_PELTIER_RECOVERY_2026-12-29.md",
+      "program": "AW-M02",
+      "records": [
+        "docs/aw_m02ab_sut_peltier_recovery.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02ab_sut_peltier_recovery.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02AC",
+      "document": "docs/AW_M02AC_INDONESIA_TEC_SEC_2026-12-29.md",
+      "program": "AW-M02",
+      "records": [
+        "docs/aw_m02ac_indonesia_tec_sec.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02ac_indonesia_tec_sec.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01AE",
+      "document": "docs/AW_M01AE_THAI_EVIDENCE_READINESS_2026-12-29.md",
+      "program": "AW-M01",
+      "records": [
+        "docs/aw_m01ae_thai_evidence_readiness.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01ae_thai_evidence_readiness.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01AF",
+      "document": "docs/AW_M01AF_PAPER_FIELD_DUTY_2026-12-29.md",
+      "program": "AW-M01",
+      "records": [
+        "docs/aw_m01af_paper_field_duty.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01af_paper_field_duty.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03AE",
+      "document": "docs/AW_M03AE_CORRECTED_SORBENT_SOURCE_2026-12-29.md",
+      "program": "AW-M03",
+      "records": [
+        "docs/aw_m03ae_corrected_sorbent_source.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03ae_corrected_sorbent_source.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -3279,6 +3447,289 @@
         "actual_storage_cost"
       ],
       "declared_status": "synthetic_exhaustive_chronology_not_field"
+    },
+    {
+      "path": "docs/aw_m03ab_heat_recovery_window.json",
+      "blob": "814c12aa16aa39b788d3d65d236632fd1e8f23bf",
+      "top_level_fields": [
+        "status",
+        "source",
+        "sorbent_g",
+        "recovered_heat_24h_g",
+        "recovered_heat_12h_normalized",
+        "solar_12h_g",
+        "source_hybrid_proposed_normalized",
+        "active_cooling_present",
+        "actual_full_paid_energy_kWh",
+        "actual_field_cost",
+        "actual_local_L",
+        "actual_quality"
+      ],
+      "declared_status": "published_small_chamber_observations_and_separate_outdoor_comparator"
+    },
+    {
+      "path": "docs/aw_m02z_mof_percentile_projection.json",
+      "blob": "8c58cbde2200f04340a05dcfdf6a166234aec126",
+      "top_level_fields": [
+        "status",
+        "source",
+        "sample_mg",
+        "percentile",
+        "materials",
+        "benchmark_projected_MOF303",
+        "reported_Ni_cycling_gt",
+        "actual_liquid_output_L",
+        "actual_local_L",
+        "actual_full_cost",
+        "actual_quality"
+      ],
+      "declared_status": "material_level_simulated_temperature_swing_projection"
+    },
+    {
+      "path": "docs/aw_g03m_saffron_pv_economics.json",
+      "blob": "05405572e3370b7615e0f85b2c6bdc994a687777",
+      "top_level_fields": [
+        "status",
+        "source",
+        "beds",
+        "reported_energy_efficiency",
+        "reported_specific_MJ_per_g",
+        "gram_denominator_identified",
+        "reported_crop_quality",
+        "reported_economic_return",
+        "actual_water_SEC_kWh_L",
+        "actual_crop_yield_quantities",
+        "actual_local_L",
+        "actual_local_cost"
+      ],
+      "declared_status": "primary_abstract_crop_trial_not_full_energy_inventory"
+    },
+    {
+      "path": "docs/aw_m02aa_durian_paired_stats.json",
+      "blob": "a0182498ddbaa37413f46d1c590aae08047baa5d",
+      "top_level_fields": [
+        "status",
+        "source",
+        "days",
+        "seedlings",
+        "fog_L_day",
+        "fog_SD",
+        "awg_L_day",
+        "awg_SD_table",
+        "awg_SD_body",
+        "total_L_day",
+        "total_SD",
+        "paired_t",
+        "reported_optimal_L_day",
+        "reported_kWh_day",
+        "reservoir_present_in_comparison",
+        "actual_local_L",
+        "actual_quality",
+        "paired_daily_raw"
+      ],
+      "declared_status": "published_thai_field_paired_statistics_conflict"
+    },
+    {
+      "path": "docs/aw_g03n_durian_payback_boundary.json",
+      "blob": "9ea058fd594191e5837acf3677406494ce3a5524",
+      "top_level_fields": [
+        "status",
+        "source",
+        "material_THB",
+        "reported_annual_L_approx",
+        "source_comparator_THB_per_1000_L",
+        "source_payback_years",
+        "field_days",
+        "field_mean_L_day",
+        "actual_water_displacement_fraction",
+        "actual_labor_savings",
+        "actual_lifetime",
+        "actual_local_L",
+        "actual_lcOW"
+      ],
+      "declared_status": "published_thai_field_cost_inputs_conditional_payback_audit"
+    },
+    {
+      "path": "docs/aw_m03ac_maejo_payback_upper_bound.json",
+      "blob": "be3cef8d60ce6dfde47f25b1b59b15ae3b9138ee",
+      "top_level_fields": [
+        "status",
+        "source",
+        "capex_THB",
+        "salvage_THB",
+        "life_years",
+        "days_year",
+        "hours_day",
+        "scenario_L_hour",
+        "scenario_THB_L",
+        "historical_kWh_THB",
+        "reported_SEC_kWh_L",
+        "reported_payback_years",
+        "power_high_kW",
+        "source_labor_THB_day",
+        "source_labor_excluded",
+        "actual_local_L",
+        "actual_local_cost",
+        "actual_quality"
+      ],
+      "declared_status": "primary_thai_prototype_and_published_model_scope_audit"
+    },
+    {
+      "path": "docs/aw_g03o_durian_replicate_denominator.json",
+      "blob": "fa9449f1e998274b10f5775d4863225d90c87b91",
+      "top_level_fields": [
+        "status",
+        "source",
+        "units",
+        "seedlings_per_unit",
+        "reported_L_day",
+        "reported_target_L_day",
+        "reported_hybrid_projection_L_day",
+        "reported_awg_L_day",
+        "reported_fog_L_day",
+        "reporting_denominator",
+        "raw_project_url",
+        "raw_project_access",
+        "actual_paired_telemetry",
+        "actual_reservoir_L",
+        "actual_local_L"
+      ],
+      "declared_status": "source_replication_and_ambiguous_volume_denominator"
+    },
+    {
+      "path": "docs/aw_m03ad_thai_register_capacity.json",
+      "blob": "ba956e3c1a9a818315046673f099dbd1bfefa392",
+      "top_level_fields": [
+        "status",
+        "source",
+        "detail",
+        "reg_code",
+        "announced",
+        "listed_THB",
+        "includes_VAT_delivery_install",
+        "rated_L_day",
+        "tank_L",
+        "rated_power_kW",
+        "warranty_years",
+        "synthetic_life_years",
+        "actual_local_L",
+        "actual_energy",
+        "actual_lifetime",
+        "actual_quote",
+        "actual_quality"
+      ],
+      "declared_status": "dated_official_registry_rated_not_measured"
+    },
+    {
+      "path": "docs/aw_m04u_yala_pilot_quality.json",
+      "blob": "ae92c46d40d8ce2a6687512e4fef422fb589d75f",
+      "top_level_fields": [
+        "status",
+        "source",
+        "date",
+        "reported_install_date",
+        "reported_output_gt_L_day",
+        "reported_unnamed_ppm",
+        "reported_trial_free",
+        "analyte_identity",
+        "lab_method",
+        "actual_paid_cost",
+        "actual_independent_daily_series",
+        "actual_local_L",
+        "actual_use_acceptance",
+        "controls"
+      ],
+      "declared_status": "public_agency_pilot_report_not_independent_lab_certification"
+    },
+    {
+      "path": "docs/aw_m02ab_sut_peltier_recovery.json",
+      "blob": "344ee9bc19033154b9947a4b02e551a209e736e0",
+      "top_level_fields": [
+        "status",
+        "source",
+        "duration_h",
+        "measured_mL",
+        "computed_mL",
+        "reported_best_cost_THB_per_run",
+        "reported_daily_best_extrapolated_mL",
+        "actual_local_L",
+        "actual_accepted_water",
+        "actual_metered_paid_energy_each",
+        "actual_current_cost"
+      ],
+      "declared_status": "historical_thai_lab_runs_actual_vs_calculated"
+    },
+    {
+      "path": "docs/aw_m02ac_indonesia_tec_sec.json",
+      "blob": "da8246e3fdb5ac1aacfe2a7d1277972655ad8071",
+      "top_level_fields": [
+        "status",
+        "source",
+        "runs_at_least",
+        "duration_h",
+        "reported_mL_hour",
+        "avg_SEC_kWh_m3",
+        "thai_other_reported_energy_kWh_day",
+        "thai_other_reported_awg_L_day",
+        "actual_local_L",
+        "actual_matched_comparison",
+        "actual_quality",
+        "actual_full_cost"
+      ],
+      "declared_status": "primary_natural_conditions_prototype_not_matched_cross_study"
+    },
+    {
+      "path": "docs/aw_m01ae_thai_evidence_readiness.json",
+      "blob": "17a41756159463f481c09bd41c3f9ea69a2c59da",
+      "top_level_fields": [
+        "status",
+        "snapshot_commit",
+        "records",
+        "disjoint_families",
+        "local_actual",
+        "admission"
+      ],
+      "declared_status": "thai_reference_readiness_matrix_not_local_validation"
+    },
+    {
+      "path": "docs/aw_m01af_paper_field_duty.json",
+      "blob": "ba6c88002e13dea2b285387d668f86f8e2d79b76",
+      "top_level_fields": [
+        "status",
+        "source",
+        "field_days",
+        "reported_g_m2_device_h",
+        "reported_RH_range_pct",
+        "material_80pct_uptake_min",
+        "material_release_min",
+        "synthetic_duty_h",
+        "actual_operating_hours",
+        "actual_energy_kWh",
+        "actual_material_cost",
+        "actual_local_L",
+        "actual_accepted_water"
+      ],
+      "declared_status": "published_15_day_field_rate_abstract_only"
+    },
+    {
+      "path": "docs/aw_m03ae_corrected_sorbent_source.json",
+      "blob": "30d014e890977d3d20eb3035799e6ebaa2a82b6b",
+      "top_level_fields": [
+        "status",
+        "source",
+        "crossmark",
+        "published",
+        "update_date",
+        "affected",
+        "update_reason",
+        "reported_productivity_L_kg_day",
+        "corrected_source_data_sha",
+        "actual_corrected_figure_result",
+        "actual_local_L",
+        "actual_cost",
+        "actual_quality"
+      ],
+      "declared_status": "current_publisher_abstract_and_crossmark_update"
     }
   ],
   "snapshot_blob_index": {
@@ -3626,6 +4077,48 @@
     "scripts/aw_m03aa_daytime_film_dew_boundary.test.mjs": "2e29005aebcb7a27c265ff4bbaa5f61fbf48bed0",
     "docs/AW_M04T_STORAGE_CHRONOLOGY_2026-12-29.md": "b00641e24a453c7aefe459b479ddf4a65c897b13",
     "docs/aw_m04t_storage_chronology.json": "e48339216f2258d651ace2690684c897a952226a",
-    "scripts/aw_m04t_storage_chronology.test.mjs": "7d7db244fcd7096e1ccca213c3bc30e618a2b0e6"
+    "scripts/aw_m04t_storage_chronology.test.mjs": "7d7db244fcd7096e1ccca213c3bc30e618a2b0e6",
+    "docs/AW_M03AB_HEAT_RECOVERY_WINDOW_2026-12-29.md": "7f0b7641e5d9885ff5654ba9eb1ea173d1007f5d",
+    "docs/aw_m03ab_heat_recovery_window.json": "814c12aa16aa39b788d3d65d236632fd1e8f23bf",
+    "scripts/aw_m03ab_heat_recovery_window.test.mjs": "ef5fbbbba7a6296a9bdf642ec156a6578941779b",
+    "docs/AW_M02Z_MOF_PERCENTILE_PROJECTION_2026-12-29.md": "1b3eb77de1850f86631af9e830dc572f23033bbd",
+    "docs/aw_m02z_mof_percentile_projection.json": "8c58cbde2200f04340a05dcfdf6a166234aec126",
+    "scripts/aw_m02z_mof_percentile_projection.test.mjs": "7496f883dd7663678053e5b75a12ef890331e88a",
+    "docs/AW_G03M_SAFFRON_PV_ECONOMIC_BOUNDARY_2026-12-29.md": "704e8af77e34b3e38d6ad22232bb259ffbc0a580",
+    "docs/aw_g03m_saffron_pv_economics.json": "05405572e3370b7615e0f85b2c6bdc994a687777",
+    "scripts/aw_g03m_saffron_pv_economics.test.mjs": "a528aeb14c0ce088c335bd1bef167ba1c1e0e856",
+    "docs/AW_M02AA_DURIAN_PAIRED_STATS_2026-12-29.md": "93593b6a1bfecc96940451f275eacd424a2ca89f",
+    "docs/aw_m02aa_durian_paired_stats.json": "a0182498ddbaa37413f46d1c590aae08047baa5d",
+    "scripts/aw_m02aa_durian_paired_stats.test.mjs": "3c1cb14eaece03e904b63162afd0940395e5b866",
+    "docs/AW_G03N_DURIAN_PAYBACK_BOUNDARY_2026-12-29.md": "bb95a1a6f9e9e6dafeeecbe7f33cf65da0a8e276",
+    "docs/aw_g03n_durian_payback_boundary.json": "9ea058fd594191e5837acf3677406494ce3a5524",
+    "scripts/aw_g03n_durian_payback_boundary.test.mjs": "a639c202f0b7aa235df4416c5e8fdf40ff97324a",
+    "docs/AW_M03AC_MAEJO_PAYBACK_UPPER_BOUND_2026-12-29.md": "b7060d64ae6aa63c5eb7b4da9c1363bdfbe02eef",
+    "docs/aw_m03ac_maejo_payback_upper_bound.json": "be3cef8d60ce6dfde47f25b1b59b15ae3b9138ee",
+    "scripts/aw_m03ac_maejo_payback_upper_bound.test.mjs": "23624581665ac907ce923dcb71f2f4fac7c4dc99",
+    "docs/AW_G03O_DURIAN_REPLICATE_DENOMINATOR_2026-12-29.md": "093272cd8a7ad404786a7d9a7436ad018c8e49f0",
+    "docs/aw_g03o_durian_replicate_denominator.json": "fa9449f1e998274b10f5775d4863225d90c87b91",
+    "scripts/aw_g03o_durian_replicate_denominator.test.mjs": "2655f6bc393b104b36463df46c66e2164b970601",
+    "docs/AW_M03AD_THAI_REGISTER_CAPACITY_2026-12-29.md": "dcfa1c0d753d545470e4ce48ce8f5f6a9bcf45fc",
+    "docs/aw_m03ad_thai_register_capacity.json": "ba956e3c1a9a818315046673f099dbd1bfefa392",
+    "scripts/aw_m03ad_thai_register_capacity.test.mjs": "0b633647d495b2260b2e2342008bd8fe39bd2855",
+    "docs/AW_M04U_YALA_PILOT_QUALITY_SCOPE_2026-12-29.md": "ef64a70644dfba265a1f3ac333d3be2f45486788",
+    "docs/aw_m04u_yala_pilot_quality.json": "ae92c46d40d8ce2a6687512e4fef422fb589d75f",
+    "scripts/aw_m04u_yala_pilot_quality.test.mjs": "05ba49ae799c1ab95bd3bc8960e968c45553cafb",
+    "docs/AW_M02AB_SUT_PELTIER_RECOVERY_2026-12-29.md": "5e12924a57a7511577225e36fbd2e86527d934c1",
+    "docs/aw_m02ab_sut_peltier_recovery.json": "344ee9bc19033154b9947a4b02e551a209e736e0",
+    "scripts/aw_m02ab_sut_peltier_recovery.test.mjs": "57033aea47f62159a8a8b23ccfa43844716c2597",
+    "docs/AW_M02AC_INDONESIA_TEC_SEC_2026-12-29.md": "915a2f693c84ea13758f9535c777a6a57c0d6b27",
+    "docs/aw_m02ac_indonesia_tec_sec.json": "da8246e3fdb5ac1aacfe2a7d1277972655ad8071",
+    "scripts/aw_m02ac_indonesia_tec_sec.test.mjs": "568f81f327b7d74edcc481d6fa16bb004aa9c00a",
+    "docs/AW_M01AE_THAI_EVIDENCE_READINESS_2026-12-29.md": "2603809ced85f7a2d50ad72aea6e0a10e68147d9",
+    "docs/aw_m01ae_thai_evidence_readiness.json": "17a41756159463f481c09bd41c3f9ea69a2c59da",
+    "scripts/aw_m01ae_thai_evidence_readiness.test.mjs": "c1d9a1b564e6e2a656d64fec60e4dc907b55faa7",
+    "docs/AW_M01AF_PAPER_FIELD_DUTY_2026-12-29.md": "9946a40da26bef972dd453a25bedf1de078bdc28",
+    "docs/aw_m01af_paper_field_duty.json": "ba6c88002e13dea2b285387d668f86f8e2d79b76",
+    "scripts/aw_m01af_paper_field_duty.test.mjs": "f7ce0e1ed397baf1c7709f06b49ad467ec9be6c9",
+    "docs/AW_M03AE_CORRECTED_SORBENT_SOURCE_2026-12-29.md": "bb5656da3b6b8a4d668072d614e33ac46aaa064f",
+    "docs/aw_m03ae_corrected_sorbent_source.json": "30d014e890977d3d20eb3035799e6ebaa2a82b6b",
+    "scripts/aw_m03ae_corrected_sorbent_source.test.mjs": "47d2b5346fabe443530c5a65a0c6e511313c041d"
   }
 }

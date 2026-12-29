@@ -422,3 +422,5 @@
 
 ## 2026-12-29 — AW-M03AE Revision-aware sorbent evidence: corrected public source-data notice
 - [Revision-aware sorbent evidence: corrected public source-data notice](docs/AW_M03AE_CORRECTED_SORBENT_SOURCE_2026-12-29.md): current Crossmark update 2026-06-24 explicitly affects Extended Data Fig3c source data; abstract 3.77–5.20 L/kg/day device range with source revision hold.
+
+- Navigation refresh for af44de17f69ea360c513b0a95ea5a0b0e378dd38: 126 packets, 387 exact referenced blobs, 128 JSON records; prior indexed bytes unchanged. Thai evidence-family matrix uses exact underlying records; seven packets are five families, not new field tests. Re-run validator and query CI.
