@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "bc96e5ce59e4c60967f87ee0c57632d9972bf0a2",
-  "coverage": "175 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "517241a1a9ed5cda63c57505837c60c25af3d347",
+  "coverage": "179 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -2114,6 +2114,54 @@
       ],
       "scripts": [
         "scripts/aw_m02ao_wood_spong_cogeneration_power_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01AN",
+      "document": "docs/AW-M01AN-TEC-DEWPOINT-BATTERY-2026-12-29.md",
+      "program": "AW-M01",
+      "records": [
+        "docs/aw_m01an_tec_dewpoint_battery.json"
+      ],
+      "scripts": [
+        "scripts/check-aw-m01an-tec-dewpoint-battery.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03AT",
+      "document": "docs/AW-M03AT-DESICCANT-HEAT-RECOVERY-2026-12-29.md",
+      "program": "AW-M03",
+      "records": [
+        "docs/aw_m03at_desiccant_heat_recovery.json"
+      ],
+      "scripts": [
+        "scripts/check-aw-m03at-desiccant-heat-recovery.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04AC",
+      "document": "docs/AW-M04AC-CONDENSATE-QUALITY-PROXY-2026-12-29.md",
+      "program": "AW-M04",
+      "records": [
+        "docs/aw_m04ac_condensate_quality_proxy.json"
+      ],
+      "scripts": [
+        "scripts/check-aw-m04ac-condensate-quality-proxy.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02AP",
+      "document": "docs/AW-M02AP-MULTISTAGE-LATENT-RECOVERY-2026-12-29.md",
+      "program": "AW-M02",
+      "records": [
+        "docs/aw_m02ap_multistage_latent_recovery.json"
+      ],
+      "scripts": [
+        "scripts/check-aw-m02ap-multistage-latent-recovery.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -5054,6 +5102,63 @@
         "gates"
       ],
       "declared_status": "COGENERATION_OUTPUT_AND_LOAD_SCOPE"
+    },
+    {
+      "path": "docs/aw_m01an_tec_dewpoint_battery.json",
+      "blob": "5c025433d195d6fb00a0a6b323b715b06ec8816b",
+      "top_level_fields": [
+        "status",
+        "source",
+        "reported",
+        "assumptions",
+        "unknown",
+        "accepted_water_L",
+        "site_lcow"
+      ],
+      "declared_status": "SOURCE_REPORTED_CONDITIONAL_DIAGNOSTIC"
+    },
+    {
+      "path": "docs/aw_m03at_desiccant_heat_recovery.json",
+      "blob": "7df75fcab348553f193231d7003539709ff214a9",
+      "top_level_fields": [
+        "status",
+        "source",
+        "cases",
+        "critical_pinch_kj_kg",
+        "synthetic_extra_kj_kg",
+        "assumed_baseline_acceptance",
+        "site_lcow",
+        "field_verified",
+        "unknown"
+      ],
+      "declared_status": "SOURCE_MODEL_CONDITIONAL"
+    },
+    {
+      "path": "docs/aw_m04ac_condensate_quality_proxy.json",
+      "blob": "a537f65e00d16b384e7e63afb144ef058a50bf54",
+      "top_level_fields": [
+        "status",
+        "source",
+        "derived",
+        "paired_sample_ids",
+        "actual_accepted_water",
+        "site_lcow",
+        "unknown"
+      ],
+      "declared_status": "SOURCE_STRESS_QUALITY_PROXY_COUNTEREXAMPLE"
+    },
+    {
+      "path": "docs/aw_m02ap_multistage_latent_recovery.json",
+      "blob": "abec9b99953d239e0f488c4c0f2e67956c2a4545",
+      "top_level_fields": [
+        "status",
+        "source",
+        "reported",
+        "assumptions",
+        "unknown",
+        "field_cost"
+      ],
+      "declared_status": "SOURCE_PREVIEW_CONDITIONAL"
     }
   ],
   "snapshot_blob_index": {
@@ -5590,6 +5695,18 @@
     "scripts/aw_m03as_continuous_licl_field_source_conflict.test.mjs": "7f6f89e2e95f2724dea747f9744e93a97e8e07c6",
     "docs/AW_M02AO_WOOD_SPONGE_COGENERATION_POWER_SCOPE_2026-12-29.md": "c72dc82f8a110779ba0cb3ac8efce02d56ed68ff",
     "docs/aw_m02ao_wood_sponge_cogeneration_power_scope.json": "39bd8e9f2a9eb3643ca07565129b119114a73df3",
-    "scripts/aw_m02ao_wood_spong_cogeneration_power_scope.test.mjs": "0f5588c879a4648b28b3c20d90d2ccf95448f33d"
+    "scripts/aw_m02ao_wood_spong_cogeneration_power_scope.test.mjs": "0f5588c879a4648b28b3c20d90d2ccf95448f33d",
+    "docs/AW-M01AN-TEC-DEWPOINT-BATTERY-2026-12-29.md": "160211dead043a482fd1d9e7d141d0effaf1f34b",
+    "docs/aw_m01an_tec_dewpoint_battery.json": "5c025433d195d6fb00a0a6b323b715b06ec8816b",
+    "scripts/check-aw-m01an-tec-dewpoint-battery.mjs": "677868b19fff085e692986a48d76b307a08e50a6",
+    "docs/AW-M03AT-DESICCANT-HEAT-RECOVERY-2026-12-29.md": "f8ba9d2703a7d994adadd556d92fbad8647cc014",
+    "docs/aw_m03at_desiccant_heat_recovery.json": "7df75fcab348553f193231d7003539709ff214a9",
+    "scripts/check-aw-m03at-desiccant-heat-recovery.mjs": "3c5e80f33740d9b0c332efabd4aa0bc16cd2fa5f",
+    "docs/AW-M04AC-CONDENSATE-QUALITY-PROXY-2026-12-29.md": "53aef6fc770757209ed46c5b2f34b736cae001cb",
+    "docs/aw_m04ac_condensate_quality_proxy.json": "a537f65e00d16b384e7e63afb144ef058a50bf54",
+    "scripts/check-aw-m04ac-condensate-quality-proxy.mjs": "d39a159e6cc34f64edecbfe012013976892f6e23",
+    "docs/AW-M02AP-MULTISTAGE-LATENT-RECOVERY-2026-12-29.md": "194a01f7544d1c62d1a13766b6aa5ce147ddd802",
+    "docs/aw_m02ap_multistage_latent_recovery.json": "abec9b99953d239e0f488c4c0f2e67956c2a4545",
+    "scripts/check-aw-m02ap-multistage-latent-recovery.mjs": "0040fc67395b9a1709407fb79d75869fcf4dbb4c"
   }
 }

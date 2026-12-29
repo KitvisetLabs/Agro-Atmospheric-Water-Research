@@ -602,3 +602,5 @@
 
 ## 2026-12-29 — AW-M02AP Multistage passive sorbent paired versus outdoor yield
 - [Multistage passive sorbent paired versus outdoor yield](docs/AW-M02AP-MULTISTAGE-LATENT-RECOVERY-2026-12-29.md): indoor relative gain is not a field comparison; incremental annual cost must be justified by qualified yield.
+
+- 2026-12-29 ICT: Research owner Kanutsanan Pongpanna; refreshed navigation at `517241a1a9ed5cda63c57505837c60c25af3d347`; 179 packets, 546 blob identities, 181 records. Exact sources, quality and deployment boundaries retained.
