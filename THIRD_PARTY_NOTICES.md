@@ -870,3 +870,6 @@ Danışmaz & Alhurmuzi (2024), [Theoretical and experimental study of atmospheri
 
 ## AW-M04AW sources
 Lee, Nah, Wang, Chi, Kim, Zhang & Yang (2025), [Highly Scalable, Raspberry-Like Microbeads](https://doi.org/10.1002/adfm.202506725), publisher Figures6–7 text; reuse terms not confirmed, original arithmetic only. Accessed 2026-12-30 ICT.
+
+## AW-G03AM sources
+Danışmaz & Alhurmuzi (2024), [Kirkuk solar-powered single-slope apparatus](https://doi.org/10.1016/j.jrras.2024.100998), Table2 §3.6 eq36–44, publisher CC label subtype unverified; original reproduction no figures copied. Accessed 2026-12-30 ICT.

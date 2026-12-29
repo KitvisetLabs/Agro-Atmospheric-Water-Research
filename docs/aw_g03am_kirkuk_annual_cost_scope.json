@@ -1,0 +1,31 @@
+{
+  "source": "https://doi.org/10.1016/j.jrras.2024.100998",
+  "capital_usd": [
+    205.18,
+    201.5
+  ],
+  "reported_cost_usd_kg": [
+    2.54,
+    2.49
+  ],
+  "interest": 0.1,
+  "years": 5,
+  "maintenance_fraction_fac": 0.15,
+  "salvage_fraction_capital": 0.2,
+  "annual_factor": 0.27060760675500795,
+  "implied_annual_kg": [
+    21.859554627556115,
+    21.898567373949437
+  ],
+  "november_g_m2": [
+    112,
+    73
+  ],
+  "internal_area_m2": 0.3808,
+  "conditional_november_annual_kg": [
+    15.567104,
+    10.146416
+  ],
+  "actual_annual_output": null,
+  "actual_accepted_lcow": null
+}

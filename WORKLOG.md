@@ -911,3 +911,6 @@
 
 ## 2026-12-30 — AW-M04AW Microbead device collected fraction and ion-panel limits
 - [Microbead device collected fraction and ion-panel limits](docs/AW_M04AW_MICROBEAD_ACTUAL_ION_SCOPE.md): 10-cycle mean collection .50/.69, outdoor6.82g over five cycles.
+
+## 2026-12-30 — AW-G03AM Kirkuk capital recovery and annual yield denominator audit
+- [Kirkuk capital recovery and annual yield denominator audit](docs/AW_G03AM_KIRKUK_ANNUAL_COST_SCOPE.md): reported costs imply ~22kg/year each from stated annual factor; November-area extrap distinct.

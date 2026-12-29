@@ -641,3 +641,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M02BK IN_PROGRESS: [Kirkuk solar still simulated versus collected water](docs/AW_M02BK_KIRKUK_COLLECTION_SCOPE.md); retrieve matched same-hour recovery and actual annual operating schedule.
 
 - AW-M04AW IN_PROGRESS: [Microbead device collected fraction and ion-panel limits](docs/AW_M04AW_MICROBEAD_ACTUAL_ION_SCOPE.md); obtain full independent chemistry, microbiology and cycle-specific accepted mass.
+
+- AW-G03AM IN_PROGRESS: [Kirkuk capital recovery and annual yield denominator audit](docs/AW_G03AM_KIRKUK_ANNUAL_COST_SCOPE.md); retrieve original daily quantity used in equation43 and accepted yearly yield.
