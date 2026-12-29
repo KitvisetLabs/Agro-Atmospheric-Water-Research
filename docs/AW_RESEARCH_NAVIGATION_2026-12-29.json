@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "30b0d7a0eedb33d1c4ce7ab2475769e3b52116c3",
-  "coverage": "250 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "5e7f3850b4b6978f029cb2e232ba22dac83818ef",
+  "coverage": "255 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -3014,6 +3014,66 @@
       ],
       "scripts": [
         "scripts/aw_m01bd_fog_wetting_drainage_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01BE",
+      "document": "docs/AW_M01BE_DUAL_MODE_DAILY_PEAK_SCOPE.md",
+      "program": "AW-M01",
+      "records": [
+        "docs/aw_m01be_dual_mode_daily_peak_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01be_dual_mode_daily_peak_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02BF",
+      "document": "docs/AW_M02BF_MONOLITHIC_KINETICS_SCOPE.md",
+      "program": "AW-M02",
+      "records": [
+        "docs/aw_m02bf_monolithic_kinetics_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02bf_monolithic_kinetics_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04AS",
+      "document": "docs/AW_M04AS_FUNGUS_FILM_COLLECTION_SCOPE.md",
+      "program": "AW-M04",
+      "records": [
+        "docs/aw_m04as_fungus_film_collection_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04as_fungus_film_collection_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03BK",
+      "document": "docs/AW_M03BK_CELLULOSE_AEROGEL_FIELD_SCOPE.md",
+      "program": "AW-M03",
+      "records": [
+        "docs/aw_m03bk_cellulose_aerogel_field_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03bk_cellulose_aerogel_field_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03AH",
+      "document": "docs/AW_G03AH_TEC_AREA_COST_THRESHOLD.md",
+      "program": "AW-G03",
+      "records": [
+        "docs/aw_g03ah_tec_area_cost_threshold.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03ah_tec_area_cost_threshold.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -7160,6 +7220,90 @@
         "actualWaterQuality"
       ],
       "declared_status": null
+    },
+    {
+      "path": "docs/aw_m01be_dual_mode_daily_peak_scope.json",
+      "blob": "cdcd7954a2fb249d87129e8df40044af7bc4ed82",
+      "top_level_fields": [
+        "doi",
+        "dewPeakGcm2Day",
+        "dewAreaCm2",
+        "sorbentMassG",
+        "sorptionPeakGgDay",
+        "combinedDailyG",
+        "actualMatchedPeak",
+        "actualUsable"
+      ],
+      "declared_status": null
+    },
+    {
+      "path": "docs/aw_m02bf_monolithic_kinetics_scope.json",
+      "blob": "83a7fd196125f0cd89c382931f8f802d18ea7270",
+      "top_level_fields": [
+        "doi",
+        "ldfK30",
+        "ldfK70",
+        "cycleMinutes",
+        "uptake90",
+        "comparatorAbstract",
+        "comparatorHighlight",
+        "fieldRate",
+        "actualAdsorptionTime",
+        "actualCycleLiquid"
+      ],
+      "declared_status": null
+    },
+    {
+      "path": "docs/aw_m04as_fungus_film_collection_scope.json",
+      "blob": "a27856920316bda151ed7bd6884129495afb8fa2",
+      "top_level_fields": [
+        "doi",
+        "uptake",
+        "uptakeRH",
+        "uptakeHours",
+        "release",
+        "releaseHours",
+        "ambientCollection",
+        "spread",
+        "spreadType",
+        "actualQuality",
+        "actualCost"
+      ],
+      "declared_status": null
+    },
+    {
+      "path": "docs/aw_m03bk_cellulose_aerogel_field_scope.json",
+      "blob": "200df30a93f99e37ef7c0c69c55d8754d5ee9984",
+      "top_level_fields": [
+        "doi",
+        "equilibriumRH",
+        "equilibriumUptake",
+        "releaseFraction",
+        "releaseMinutes",
+        "fieldDayRH",
+        "fieldGgDay",
+        "closedSpaceVolumeFactor",
+        "chamberRH",
+        "actualMatchedRecovery",
+        "actualQuality"
+      ],
+      "declared_status": null
+    },
+    {
+      "path": "docs/aw_g03ah_tec_area_cost_threshold.json",
+      "blob": "9c0fe37ebc11b2ed747f9ecba6e729bff80a8b75",
+      "top_level_fields": [
+        "doi",
+        "smallArea",
+        "largeArea",
+        "smallRate",
+        "largeRate",
+        "toyFixedToAreaThreshold",
+        "actualFixedCost",
+        "actualAreaCost",
+        "actualAccepted"
+      ],
+      "declared_status": null
     }
   ],
   "snapshot_blob_index": {
@@ -7921,6 +8065,21 @@
     "scripts/aw_m02be_mil100_pressure_unit.test.mjs": "57d5fb4eeb08efe737299bd8ed90d4630ae30814",
     "docs/AW_M01BD_FOG_WETTING_DRAINAGE_SCOPE.md": "2237bf60e0b3f69fcea367f74257f334b90adb5f",
     "docs/aw_m01bd_fog_wetting_drainage_scope.json": "f36ffad57a14f74bd0f387a3cfcaedcd71790ad2",
-    "scripts/aw_m01bd_fog_wetting_drainage_scope.test.mjs": "992f69e833f878c562ac5c8dda600d3d002807c5"
+    "scripts/aw_m01bd_fog_wetting_drainage_scope.test.mjs": "992f69e833f878c562ac5c8dda600d3d002807c5",
+    "docs/AW_M01BE_DUAL_MODE_DAILY_PEAK_SCOPE.md": "8ce0777f0a5b00f442e3c4070c545caaafa3d331",
+    "docs/aw_m01be_dual_mode_daily_peak_scope.json": "cdcd7954a2fb249d87129e8df40044af7bc4ed82",
+    "scripts/aw_m01be_dual_mode_daily_peak_scope.test.mjs": "e328843bf53e0c1e4288ec8aca9d49afc35d9780",
+    "docs/AW_M02BF_MONOLITHIC_KINETICS_SCOPE.md": "4cb637b7f9375826007a51413771e472470a63ef",
+    "docs/aw_m02bf_monolithic_kinetics_scope.json": "83a7fd196125f0cd89c382931f8f802d18ea7270",
+    "scripts/aw_m02bf_monolithic_kinetics_scope.test.mjs": "6a2467ba0319f7b3ab4b52545b7ec343975ecc00",
+    "docs/AW_M04AS_FUNGUS_FILM_COLLECTION_SCOPE.md": "c2850e9b64b358f316a362a82cd64e38107418dd",
+    "docs/aw_m04as_fungus_film_collection_scope.json": "a27856920316bda151ed7bd6884129495afb8fa2",
+    "scripts/aw_m04as_fungus_film_collection_scope.test.mjs": "83506b1c253cb8d8d888ed69fafe0c1ed156b92a",
+    "docs/AW_M03BK_CELLULOSE_AEROGEL_FIELD_SCOPE.md": "99a1e13b12fe0103be060449fab242561b965f7c",
+    "docs/aw_m03bk_cellulose_aerogel_field_scope.json": "200df30a93f99e37ef7c0c69c55d8754d5ee9984",
+    "scripts/aw_m03bk_cellulose_aerogel_field_scope.test.mjs": "de10f9e96ba18d65f89610321d2c9bb170b00ffe",
+    "docs/AW_G03AH_TEC_AREA_COST_THRESHOLD.md": "40398b2c257024dfeb37f0aa98c73e9a3b620d3d",
+    "docs/aw_g03ah_tec_area_cost_threshold.json": "9c0fe37ebc11b2ed747f9ecba6e729bff80a8b75",
+    "scripts/aw_g03ah_tec_area_cost_threshold.test.mjs": "7efc264dad3bc26c87cc3d0b4d5840da33423063"
   }
 }
