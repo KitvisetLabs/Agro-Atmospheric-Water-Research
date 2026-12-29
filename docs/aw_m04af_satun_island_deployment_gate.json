@@ -1,0 +1,36 @@
+{
+  "status": "OFFICIAL_REPORTED_INSTALLATION_NOT_OPERATION",
+  "source": {
+    "creator": "SBPAC",
+    "url": "https://www.sbpac.go.th/home/?p=160385",
+    "event": "2026-03-01",
+    "published": "2026-03-02",
+    "accessed": "2026-12-29",
+    "scope": "official report not field dataset"
+  },
+  "sites": [
+    "Ko Bulon Le school",
+    "Ko Bulon Don school"
+  ],
+  "reported_units": 2,
+  "trial_reported_free": true,
+  "electricity_shortage_reported": true,
+  "other_notice": "https://www.sbpac.go.th/home/?p=158978",
+  "actual": {
+    "metered_L_per_day": null,
+    "actual_energy_kwh": null,
+    "electrical_availability_hours": null,
+    "water_quality": null,
+    "school_eligible_use": null,
+    "lifetime_cost": null
+  },
+  "synthetic_gates": [
+    "installed",
+    "metered_output",
+    "electricity",
+    "quality_chain",
+    "eligible_use",
+    "lifetime_cost"
+  ],
+  "status_policy": "missing evidence hold, no actual approval"
+}

@@ -646,3 +646,6 @@
 
 ## 2026-12-29 — AW-M02AS Thermoresponsive gel release to collected-water mass balance
 - [Thermoresponsive gel release to collected-water mass balance](docs/AW-M02AS-THERMORESPONSIVE-GEL-MASS-2026-12-29.md): field total 0.82g not g/g; minimum sorbent mass conditional on no stored inventory, ten cycles not lifetime.
+
+## 2026-12-29 — AW-M04AF Satun island AWG adoption versus delivered quality evidence
+- [Satun island AWG adoption versus delivered quality evidence](docs/AW-M04AF-SATUN-ISLAND-DEPLOYMENT-GATE-2026-12-29.md): two reported pilot installations are distinct from proven operation, and Yala output or ppm cannot transfer across sites.

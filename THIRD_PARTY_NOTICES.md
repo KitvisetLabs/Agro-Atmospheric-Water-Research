@@ -609,3 +609,6 @@ Original source navigation tool; uses only existing indexed records and owner co
 
 ## AW-M02AS sources
 - Xueying Lu, Zhihu Ma, Ling Gong, Qiuyue Fan, Zhen Zhao, Xu Li, Zhiming Liu (2026), Thermo-responsive photothermal hydrogel with hygroscopic networks for solar-driven atmospheric water harvesting, https://doi.org/10.1016/j.seppur.2026.140336 (publisher abstract and snippets, issue 21 December 2026, accessed 29 Dec; rights not verified; reference only).
+
+## AW-M04AF sources
+- Southern Border Provinces Administrative Centre (ศอ.บต.) public relations, 2 March 2026, official island AWG installation notice, https://www.sbpac.go.th/home/?p=160385 ; earlier Yala press notice https://www.sbpac.go.th/home/?p=158978 ; WHO Water Safety Plan Manual second edition (2023) https://www.who.int/publications/i/item/9789240067691 (accessed 2026-12-29, official reference only; no images, full text or private details reused).

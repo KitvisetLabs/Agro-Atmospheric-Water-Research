@@ -480,3 +480,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M03AW: Thai TEC prototype budget versus accepted water cost sensitivity](docs/AW-M03AW-KMUTNB-TEC-BUDGET-BOUNDARY-2026-12-29.md) — source appendix budget and conditional lifetime yield; not local market price.
 
 - [AW-M02AS: Thermoresponsive gel release to collected-water mass balance](docs/AW-M02AS-THERMORESPONSIVE-GEL-MASS-2026-12-29.md) — new December source separates lab release fraction and field mass.
+
+- [AW-M04AF: Satun island AWG adoption versus delivered quality evidence](docs/AW-M04AF-SATUN-ISLAND-DEPLOYMENT-GATE-2026-12-29.md) — official report two school installations, no measured supply or free lifecycle cost.
