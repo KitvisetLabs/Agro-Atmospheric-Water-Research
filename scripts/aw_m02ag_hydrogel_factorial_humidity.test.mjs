@@ -1,0 +1,6 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+const read=()=>JSON.parse(readFileSync(new URL('../docs/aw_m02ag_hydrogel_factorial_humidity.json',import.meta.url),'utf8'));
+test('matched four-cell contrasts differ by humidity',()=>{const d=read(),r=d.result,delta=x=>x[3]-x[2]-x[1]+x[0];assert(Math.abs(delta(d.uptake.RH90)-r.interaction90)<1e-10);assert(Math.abs(delta(d.uptake.RH30)-r.interaction30)<1e-10);assert(Math.abs(delta(d.release.fraction90min)-r.interaction_release_fraction)<1e-10);assert(r.interaction30>r.interaction90);assert(Math.abs(r.relative_excess90-r.interaction90/(d.uptake.RH90[2]+d.uptake.RH90[1]-d.uptake.RH90[0]))<1e-9);assert(Math.abs(r.relative_excess30-r.interaction30/(d.uptake.RH30[2]+d.uptake.RH30[1]-d.uptake.RH30[0]))<1e-9);});
+test('overnight fraction and half-release are not full output',()=>{const d=read(),r=d.result;assert(Math.abs(d.period.RH30.t12/d.period.RH30.t24-r.ratio12_30)<1e-9);assert(Math.abs(d.period.RH90.t12/d.period.RH90.t24-r.ratio12_90)<1e-9);assert(r.ratio12_30>r.ratio12_90&&d.release.half_min[0]===d.release.half_min[2]&&d.release.half_min[1]===d.release.half_min[3]);assert(Object.values(d.gates).every(x=>!x));});

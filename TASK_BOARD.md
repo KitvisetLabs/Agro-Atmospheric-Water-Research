@@ -379,3 +379,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M02AF IN_PROGRESS: [Solar extractor: atmosphere capture, chamber inventory and crop delivery](docs/AW_M02AF_SAWE_CAPTURE_COLLECTION_IRRIGATION_2026-12-29.md); recover actual paired mass balance, crop trial raw data, unit correction and local delivered-cost evidence.
 
 - AW-M04X IN_PROGRESS: [Air filtration: pollutant-specific tradeoff and residual hold](docs/AW_M04X_AIR_FILTER_ANALYTE_TRADEOFF_2026-12-29.md); obtain full thesis, paired concentrations, volume and pressure/energy measurements before filter or cost ranking.
+
+- AW-M02AG IN_PROGRESS: [Matched hydrogel compositions: humidity and uptake-release interaction](docs/AW_M02AG_HYDROGEL_FACTORIAL_HUMIDITY_2026-12-29.md); obtain raw uncertainty, full-cycle collected output/cost across all 4 compositions and matched RH.

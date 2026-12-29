@@ -1,0 +1,84 @@
+{
+  "status": "MATCHED_PRIMARY_MEANS_DESCRIPTIVE_FACTORIAL",
+  "source": {
+    "creator": "Tae Hui Park et al.",
+    "doi": "10.1016/j.polymertesting.2026.109367",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0142941826002849",
+    "license": "CC BY 4.0",
+    "locator": "§3.2–3.3 Fig.3c, Fig S8, Fig.4c/Table S4",
+    "accessed": "2026-12-29"
+  },
+  "order": [
+    "CA",
+    "CMA",
+    "LCA",
+    "LCMA"
+  ],
+  "uptake": {
+    "RH90": [
+      1.764,
+      2.159,
+      2.809,
+      3.375
+    ],
+    "RH30": [
+      0.12,
+      0.18,
+      0.29,
+      0.65
+    ],
+    "sd90": [
+      0.085,
+      0.054,
+      0.041,
+      0.071
+    ],
+    "sd30": [
+      0.05,
+      0.02,
+      0.04,
+      0.08
+    ],
+    "n": 3
+  },
+  "period": {
+    "RH30": {
+      "t12": 0.63,
+      "t24": 0.65
+    },
+    "RH90": {
+      "t12": 2.5,
+      "t24": 3.38
+    }
+  },
+  "release": {
+    "half_min": [
+      74,
+      39.5,
+      74,
+      39.5
+    ],
+    "fraction90min": [
+      0.588,
+      0.844,
+      0.562,
+      0.884
+    ],
+    "conditioning": "90% RH 12 h, 1-sun test; not all RH field yield"
+  },
+  "result": {
+    "interaction90": 0.171,
+    "interaction30": 0.3,
+    "interaction_release_fraction": 0.066,
+    "ratio12_30": 0.9692307692307692,
+    "ratio12_90": 0.7396449704142012,
+    "relative_excess90": 0.05337078651685394,
+    "relative_excess30": 0.8571428571428572
+  },
+  "gates": {
+    "statistical_interaction_proven": false,
+    "all4_matched_collected_water": false,
+    "actual_field_cost": false,
+    "qualified_quality": false
+  }
+}

@@ -471,3 +471,6 @@ Original source navigation tool; uses only existing indexed records and owner co
 
 ## AW-M04X sources
 - A.J. Barney (2024), University of New Mexico thesis, https://digitalrepository.unm.edu/ce_etds/338/ , publication 15 July 2024, abstract only; direct PDF inaccessible and rights grant unverified (https://digitalrepository.unm.edu/cgi/viewcontent.cgi?article=1364&context=ce_etds). Accessed 2026-12-29; limited factual values and independent scenario arithmetic.
+
+## AW-M02AG sources
+- Tae Hui Park, In Beom Heo, Jin Man Kim, Sua Choi, Kang Moo Huh, Chaeyeong Son, Kyung Jin Lee, Jeongin Lim, Seulki Song, Jun-Hwan Bang, Yonghee Lee, Taek Seung Lee, Hyeong Min Jin, Polymer Testing 163:109367 (2026), https://doi.org/10.1016/j.polymertesting.2026.109367 ; §3.2–3.3 Fig.3–4, precise CC BY 4.0 verified https://creativecommons.org/licenses/by/4.0/ (publisher license link), accessed 2026-12-29. Selected facts and original factorial arithmetic.

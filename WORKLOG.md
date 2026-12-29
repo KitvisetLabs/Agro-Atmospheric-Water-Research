@@ -491,3 +491,6 @@
 
 ## 2026-12-29 — AW-M04X Air filtration: pollutant-specific tradeoff and residual hold
 - [Air filtration: pollutant-specific tradeoff and residual hold](docs/AW_M04X_AIR_FILTER_ANALYTE_TRADEOFF_2026-12-29.md): Reported MERV12 greater turbidity and Mn removal but lower Al removal than MERV8; hypothetical equal baseline residual 90.5 versus79.4µg/L Al; hold quality.
+
+## 2026-12-29 — AW-M02AG Matched hydrogel compositions: humidity and uptake-release interaction
+- [Matched hydrogel compositions: humidity and uptake-release interaction](docs/AW_M02AG_HYDROGEL_FACTORIAL_HUMIDITY_2026-12-29.md): Four-cell uptake interaction +0.171 g/g at90% RH and +0.30 at30%; 12h/24h ratios ~74% vs97%, same half-release grouping does not identify field output.

@@ -392,3 +392,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M02AF: Solar extractor: atmosphere capture, chamber inventory and crop delivery](docs/AW_M02AF_SAWE_CAPTURE_COLLECTION_IRRIGATION_2026-12-29.md) — Corrected 2024 study field 35 days; generated versus collected water and separate irrigation controls.
 
 - [AW-M04X: Air filtration: pollutant-specific tradeoff and residual hold](docs/AW_M04X_AIR_FILTER_ANALYTE_TRADEOFF_2026-12-29.md) — 2024 paired dehumidifier thesis abstract: higher filter grade does not dominate each analyte.
+
+- [AW-M02AG: Matched hydrogel compositions: humidity and uptake-release interaction](docs/AW_M02AG_HYDROGEL_FACTORIAL_HUMIDITY_2026-12-29.md) — Source-matched four-cell factorial contrasts at 30 and 90% RH, 12h working fraction and release scope.
