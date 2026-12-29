@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "9b34c2b21a590d6abde2f5ea9a7957af71d4279f",
-  "coverage": "197 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "8cbaa132d5586e07f01fd56e3260687084aa7249",
+  "coverage": "201 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -2378,6 +2378,54 @@
       ],
       "scripts": [
         "scripts/check-aw-m01as-fog-harp-onset-event.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02AU",
+      "document": "docs/AW-M02AU-IONIC-FOAM-RANK-2026-12-29.md",
+      "program": "AW-M02",
+      "records": [
+        "docs/aw_m02au_ionic_foam_rank.json"
+      ],
+      "scripts": [
+        "tests/aw_m02au_ionic_foam_rank.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01AT",
+      "document": "docs/AW-M01AT-KUTCH-RIDGE-SCALE-2026-12-29.md",
+      "program": "AW-M01",
+      "records": [
+        "docs/aw_m01at_kutch_ridge_scale.json"
+      ],
+      "scripts": [
+        "tests/aw_m01at_kutch_ridge_scale.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03AY",
+      "document": "docs/AW-M03AY-KUTCH-DEW-RAIN-COST-2026-12-29.md",
+      "program": "AW-M03",
+      "records": [
+        "docs/aw_m03ay_kutch_dew_rain_cost.json"
+      ],
+      "scripts": [
+        "tests/aw_m03ay_kutch_dew_rain_cost.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04AH",
+      "document": "docs/AW-M04AH-KUTCH-DEW-QUALITY-2026-12-29.md",
+      "program": "AW-M04",
+      "records": [
+        "docs/aw_m04ah_kutch_dew_quality.json"
+      ],
+      "scripts": [
+        "tests/aw_m04ah_kutch_dew_quality.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -5619,6 +5667,78 @@
         "actual_lcow"
       ],
       "declared_status": "SOURCE_PREVIEW_ARTIFICIAL_FOG_TIMING"
+    },
+    {
+      "path": "docs/aw_m02au_ionic_foam_rank.json",
+      "blob": "e4aaad610baa4469be690123e3ed44855fe97f39",
+      "top_level_fields": [
+        "source",
+        "pam",
+        "pdm",
+        "rh",
+        "salt_wt_pct",
+        "cycles",
+        "actual_recovery",
+        "actual_cost",
+        "conditional_ratio"
+      ],
+      "declared_status": null
+    },
+    {
+      "path": "docs/aw_m01at_kutch_ridge_scale.json",
+      "blob": "bbed7bf52ee7d6d35f35a4302b59b86d65908ed6",
+      "top_level_fields": [
+        "source",
+        "large_l",
+        "area_m2",
+        "trough_m2",
+        "small_totals_ml",
+        "december_missing",
+        "source_fraction",
+        "source_lower",
+        "source_daily_label",
+        "actual_trough_contribution"
+      ],
+      "declared_status": null
+    },
+    {
+      "path": "docs/aw_m03ay_kutch_dew_rain_cost.json",
+      "blob": "9d05c451f3234a2fe8475617f0cb1f74390f7db2",
+      "top_level_fields": [
+        "source",
+        "installation_excl_labor_usd",
+        "foil_usd",
+        "foil_years",
+        "other_life",
+        "model_annual_dew_usd",
+        "assumed_dew_l",
+        "measured_dew_l",
+        "model_combined_usd",
+        "scenario_rain_l",
+        "market_usd_l",
+        "electricity_excluded",
+        "actual_accepted_l"
+      ],
+      "declared_status": null
+    },
+    {
+      "path": "docs/aw_m04ah_kutch_dew_quality.json",
+      "blob": "23b856f63b8cb84338c614b8998c9cfbd03e54ef",
+      "top_level_fields": [
+        "source",
+        "sample_date",
+        "ph",
+        "source_india_ph_low",
+        "source_india_ph_high",
+        "tds_mg_l",
+        "other_site_tds_mg_l",
+        "hardness_mg_l",
+        "source_who_hardness",
+        "coliform_report",
+        "actual_treated_pass",
+        "actual_accepted_fraction"
+      ],
+      "declared_status": null
     }
   ],
   "snapshot_blob_index": {
@@ -6221,6 +6341,18 @@
     "scripts/check-aw-m04ag-dynamic-gel-recycle-boundary.mjs": "45054da98925bd3e2b4e488d95f04e63f92efa6c",
     "docs/AW-M01AS-FOG-HARP-ONSET-EVENT-2026-12-29.md": "40153fe8ec413f5b7b0750e9c4f83ac9e3733549",
     "docs/aw_m01as_fog_harp_onset_event.json": "80966632ea29165eb35c13db3d078f923fedb463",
-    "scripts/check-aw-m01as-fog-harp-onset-event.mjs": "6f87cecf9873a58f4e2c8522714b068342b8c639"
+    "scripts/check-aw-m01as-fog-harp-onset-event.mjs": "6f87cecf9873a58f4e2c8522714b068342b8c639",
+    "docs/AW-M02AU-IONIC-FOAM-RANK-2026-12-29.md": "f784c0632118246d6fb36f3b80520a647044a5b9",
+    "docs/aw_m02au_ionic_foam_rank.json": "e4aaad610baa4469be690123e3ed44855fe97f39",
+    "tests/aw_m02au_ionic_foam_rank.test.mjs": "e2c659072211dc373af6ae8e16b248e08f4faac7",
+    "docs/AW-M01AT-KUTCH-RIDGE-SCALE-2026-12-29.md": "6d7e0ea4e8fa9f96ed9899249f086f056870008d",
+    "docs/aw_m01at_kutch_ridge_scale.json": "bbed7bf52ee7d6d35f35a4302b59b86d65908ed6",
+    "tests/aw_m01at_kutch_ridge_scale.test.mjs": "e9dadd6b83c9c995ee177bfbf3cef0d7b1fed942",
+    "docs/AW-M03AY-KUTCH-DEW-RAIN-COST-2026-12-29.md": "9078fe864d59ab1aa46cdf8324fe5500e3dcb5cf",
+    "docs/aw_m03ay_kutch_dew_rain_cost.json": "9d05c451f3234a2fe8475617f0cb1f74390f7db2",
+    "tests/aw_m03ay_kutch_dew_rain_cost.test.mjs": "c31478f91d15da0f86f2d493f88e1a2857f7c440",
+    "docs/AW-M04AH-KUTCH-DEW-QUALITY-2026-12-29.md": "8a335c43148345534f946cac6b7057b8d970644d",
+    "docs/aw_m04ah_kutch_dew_quality.json": "23b856f63b8cb84338c614b8998c9cfbd03e54ef",
+    "tests/aw_m04ah_kutch_dew_quality.test.mjs": "c81529dea2e2cddb5d6710530123694713e48588"
   }
 }
