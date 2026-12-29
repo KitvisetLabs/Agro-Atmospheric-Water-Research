@@ -123,3 +123,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M01F IN_PROGRESS: [two membrane studies and unit audit](docs/AW_M01F_MEMBRANES_2026-12-29.md); reported conditional rate decrease, model/evidence separation, five arithmetic checks; actual usable output unknown.
 
 - AW-M01G IN_PROGRESS: [December 2026 primary-source actual device audit](docs/AW_M01G_HYDROGEL_SCALE_COST_2026-12-29.md); eight arithmetic/scope checks, conflicting RH retained, real local LCOW blocked.
+
+- AW-M04C IN_PROGRESS: [source time-fraction audit](docs/AW_M04C_TIME_FRACTION_QUALITY_2026-12-29.md), 16 checks and reporting-limit discrepancy, actual all-cycle/local rejection fraction and LCOW remain null.

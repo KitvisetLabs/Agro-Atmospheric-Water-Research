@@ -71,3 +71,6 @@ Do not interpret an empty table as confirmation that the repository contains no 
 
 ## AW-M01G source
 - E030 Wan-Chuan Xu, Rui Jin, Wei-Wei Fang et al., [Nature Communications, Article in Press, December 16 2026](https://doi.org/10.1038/s41467-026-79345-4), CC BY-NC-ND 4.0; patent CN119633779B disclosed. Citation and independently derived facts only; no copied figures/table/text, recipes or commercial reuse permission. Accessed 2026-12-29.
+
+## AW-M04C source extension
+- Aviv Kaplan, Ido Gozlan and Dror Avisar, [ACS ES&T Water 5(11),6907–6917 (2025)](https://doi.org/10.1021/acsestwater.5c00836), CC BY 4.0; Table 3 selected factual pairs and independent calculations, §2.6/3.5 reporting and limitations, no full table or publication text copied. Accessed 2026-12-29.

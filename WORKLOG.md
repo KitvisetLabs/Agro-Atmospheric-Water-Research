@@ -82,3 +82,6 @@
 
 ## 2026-12-29 — AW-M01G material-rate counterexample
 - [Xu, Jin, Fang et al. source audit](docs/AW_M01G_HYDROGEL_SCALE_COST_2026-12-29.md); reported field 1.162 L/day and 6.43 kWh/gross L; record theoretical/field denominator separately; 8 checks, no actual local costs.
+
+## 2026-12-29 — AW-M04C within-cycle quality counterexample
+- [E023 primary source fraction audit](docs/AW_M04C_TIME_FRACTION_QUALITY_2026-12-29.md); first two fractions have unequal contaminant mass; conditional retained-cost example, unknown local quality, 16 arithmetic/gate checks.

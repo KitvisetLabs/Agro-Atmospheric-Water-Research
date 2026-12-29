@@ -133,3 +133,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M01F: membrane alternatives and concentration counterexample](docs/AW_M01F_MEMBRANES_2026-12-29.md) — distinguish source model, measured rate and economic estimate; no universal cost ranking.
 
 - [AW-M01G: recent hydrogel material-to-device scale and cost audit](docs/AW_M01G_HYDROGEL_SCALE_COST_2026-12-29.md) — theoretical 33.3 vs published field 10.56 L/kg/day; energy and lifetime still separate.
+
+- [AW-M04C: within-cycle VOC fraction and usable-water boundary](docs/AW_M04C_TIME_FRACTION_QUALITY_2026-12-29.md) — real source-specific counterexample to bulk-mean inference; actual local quality unknown.

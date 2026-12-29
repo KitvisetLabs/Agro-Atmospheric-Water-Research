@@ -1,0 +1,81 @@
+{
+  "task_id": "AW-M04C",
+  "input_main": "fc391858f9b54960c617599d172447a1f52c02bc",
+  "source": {
+    "id": "E023",
+    "authors": "Aviv Kaplan, Ido Gozlan, Dror Avisar",
+    "doi": "https://doi.org/10.1021/acsestwater.5c00836",
+    "locator": "§2.4, §2.6, §3.3 Table 3, §3.5",
+    "version": "ACS ES&T Water 5(11),6907–6917 (2025)",
+    "rights": "CC BY 4.0; selected factual pairs, independently derived; no full table",
+    "accessed": "2026-12-29"
+  },
+  "reported_exposure_ug_m3": 12500,
+  "scope": "closed laboratory, highest exposure, two 5 mL fractions only",
+  "rows": [
+    {
+      "salt": "LiCl",
+      "compound": "isopropanol",
+      "first_ug_L": 3533,
+      "second_ug_L": 542,
+      "each_volume_L": 0.005,
+      "first_two_mean_ug_L": 2037.5,
+      "first_two_mass_share": 0.8669938650306749,
+      "first_to_second_ratio": 6.518450184501845,
+      "first_mass_ug": 17.665,
+      "second_mass_ug": 2.71
+    },
+    {
+      "salt": "CaCl2",
+      "compound": "isopropanol",
+      "first_ug_L": 3062,
+      "second_ug_L": 382,
+      "each_volume_L": 0.005,
+      "first_two_mean_ug_L": 1722,
+      "first_two_mass_share": 0.889082462253194,
+      "first_to_second_ratio": 8.015706806282722,
+      "first_mass_ug": 15.31,
+      "second_mass_ug": 1.9100000000000001
+    },
+    {
+      "salt": "LiCl",
+      "compound": "1-butanol",
+      "first_ug_L": 1092,
+      "second_ug_L": 176,
+      "each_volume_L": 0.005,
+      "first_two_mean_ug_L": 634,
+      "first_two_mass_share": 0.861198738170347,
+      "first_to_second_ratio": 6.204545454545454,
+      "first_mass_ug": 5.46,
+      "second_mass_ug": 0.88
+    },
+    {
+      "salt": "CaCl2",
+      "compound": "1-butanol",
+      "first_ug_L": 943,
+      "second_ug_L": 124,
+      "each_volume_L": 0.005,
+      "first_two_mean_ug_L": 533.5,
+      "first_two_mass_share": 0.8837863167760075,
+      "first_to_second_ratio": 7.604838709677419,
+      "first_mass_ug": 4.715,
+      "second_mass_ug": 0.62
+    }
+  ],
+  "unresolved": {
+    "dichloromethane_LiCl_first_reported_ug_L": 3,
+    "method_detection_limit_most_compounds_ug_L": 5,
+    "second_ND": true,
+    "compound_specific_LOD": null,
+    "whole_cycle_volume": null,
+    "whole_cycle_concentration": null,
+    "field_quality": null,
+    "actual_mandatory_rejection_fraction": null,
+    "actual_LCOW": null
+  },
+  "conditional_math_only": {
+    "two_fraction_volume_retention": 0.5,
+    "constant_cost_per_kept_L_multiplier": 2
+  },
+  "checks_passed": 16
+}
