@@ -739,3 +739,5 @@ Use [CITATION.cff](CITATION.cff) for the owner-led original research repository 
 - [AW-M04BE: El Tofo historical stage-specific quality and storage](docs/AW_M04BE_EL_TOFO_STAGE_QUALITY.md) — first flush and storage outcomes differ without a validated treatment effect.
 
 - [AW-G03AU: Equal accepted output TEC energy-only budget sensitivity](docs/AW_G03AU_TEC_EQUAL_ACCEPTED_ENERGY_BUDGET.md) — throughput and tariff thresholds are conditional not market costs.
+
+- [AW-M01BS: Silauti field yield and maintenance scope](docs/AW_M01BS_SILAUTI_SEASON_MAINTENANCE.md) — Silauti field yield and maintenance scope.

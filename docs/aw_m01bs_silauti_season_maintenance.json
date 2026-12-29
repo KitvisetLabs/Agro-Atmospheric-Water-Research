@@ -1,0 +1,24 @@
+{
+  "id": "AW-M01BS",
+  "owner": "Kanutsanan Pongpanna",
+  "source": "https://www.fogquest.org/wp-content/uploads/2022/08/Schemenauer-Bignell-Makepeace-2016-Nepal-for-Wroclaw-Fog-Conference.pdf#page=3",
+  "access": "2026-12-30",
+  "reported": {
+    "elevation_m": 2800,
+    "seasonal_low": 1.8,
+    "seasonal_high": 5,
+    "monsoon_mixed": true,
+    "annual_logger_years": 1
+  },
+  "toy": {
+    "area": 40,
+    "raw_L_d": [
+      72,
+      200
+    ],
+    "rate_ratio": 2.7777777777777777
+  },
+  "fog_only": null,
+  "accepted": null,
+  "lcow": null
+}

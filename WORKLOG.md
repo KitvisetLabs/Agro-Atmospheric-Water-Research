@@ -1038,3 +1038,6 @@
 
 ## 2026-12-30 — AW-G03AU Equal accepted output TEC energy-only budget sensitivity
 - [Equal accepted output TEC energy-only budget sensitivity](docs/AW_G03AU_TEC_EQUAL_ACCEPTED_ENERGY_BUDGET.md): test8 and11 implied 378.8/463.0h per accepted L, energy 11.318/5.792kWh at hypothetical80% acceptance.
+
+## 2026-12-30 — AW-M01BS Silauti field yield and maintenance scope
+- [Silauti field yield and maintenance scope](docs/AW_M01BS_SILAUTI_SEASON_MAINTENANCE.md): Silauti test location at ~2800m logged for one year with few interruptions. Initial seasonal means 1.8–5 L/m²/day; peak May–September mixes monsoon rain and fog, colder O.

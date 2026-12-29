@@ -723,3 +723,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M04BE IN_PROGRESS: [El Tofo historical stage-specific quality and storage](docs/AW_M04BE_EL_TOFO_STAGE_QUALITY.md); retrieve original stage-specific sample measurements and quantify rejection.
 
 - AW-G03AU IN_PROGRESS: [Equal accepted output TEC energy-only budget sensitivity](docs/AW_G03AU_TEC_EQUAL_ACCEPTED_ENERGY_BUDGET.md); measure accepted yield and real cost before comparison.
+
+- AW-M01BS IN_PROGRESS: [Silauti field yield and maintenance scope](docs/AW_M01BS_SILAUTI_SEASON_MAINTENANCE.md); obtain separated rain/fog daily volumes, actual maintenance costs and use-specific quality.

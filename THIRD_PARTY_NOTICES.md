@@ -993,3 +993,6 @@ Schemenauer & Cereceda (1992), https://doi.org/10.1175/1520-0450(1992)031%3C0275
 
 ## AW-G03AU sources
 Casallas et al. (2021), https://doi.org/10.3390/electronics10020141 Tables 2–3 via exact 4b5987f4985b1a0b1b8a31aca5f217c6294f6b3c; CC BY; original hypothetical arithmetic, not quoted cost; accessed 2026-12-30.
+
+## AW-M01BS sources
+Schemenauer, Bignell & Makepeace (2016), [conference primary report](https://www.fogquest.org/wp-content/uploads/2022/08/Schemenauer-Bignell-Makepeace-2016-Nepal-for-Wroclaw-Fog-Conference.pdf#page=3), pp2–3. Citation and original numerical facts only; redistribution rights unverified.
