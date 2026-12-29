@@ -244,3 +244,6 @@
 
 ## 2026-12-29 — AW-M01U Hybrid fog fiber gross collection and mechanical tradeoff
 - [Hybrid fog fiber gross collection and mechanical tradeoff](docs/AW_M01U_HYBRID_FIBER_COLLECTION_BOUNDARY_2026-12-29.md): source lab rates and mechanical comparison, retention cost reversal independent of doctrine.
+
+## 2026-12-29 — AW-M04M Tropical fog versus rain chemistry censoring and exposure
+- [Tropical fog versus rain chemistry censoring and exposure](docs/AW_M04M_TROPICAL_FOG_RAIN_CHEMISTRY_2026-12-29.md): primary tropical field chemistry reproduced, censoring and unequal collection time block direct mass inference.

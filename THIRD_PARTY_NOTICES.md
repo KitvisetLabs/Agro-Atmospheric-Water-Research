@@ -243,3 +243,6 @@ Liu, Du, Zhang, Jiang & Wang, Device corrected proof available 19 Nov 2026, http
 
 ## AW-M01U sources
 Knapczyk-Korczak, Marszalik, Gajek & Stachewicz, Polymers 18(3),425 (2026), https://doi.org/10.3390/polym18030425, open access CC BY; limited numerical facts only.
+
+## AW-M04M sources
+Beiderwieden, Wrzesinsky & Klemm, HESS 9,185–191 (2005), https://doi.org/10.5194/hess-9-185-2005; CC BY-NC-SA 2.5 source, only limited numerical facts and independent arithmetic.

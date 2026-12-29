@@ -1,0 +1,34 @@
+{
+  "source": "https://doi.org/10.5194/hess-9-185-2005",
+  "period": "2003-11 to 2004-02",
+  "fog_samples": 59,
+  "excluded_dry": 3,
+  "fog_retained": 56,
+  "rain_samples": 11,
+  "blank_samples": 6,
+  "continent_n": 48,
+  "pacific_n": 8,
+  "fog_sampling": "daily",
+  "rain_sampling": "weekly",
+  "rain_intrusion_unresolved": true,
+  "fog_pH_median": 4.58,
+  "rain_pH_median": 5.26,
+  "EC_medians": [
+    23,
+    6
+  ],
+  "fog_NH4_median_ueq_L": 30.6,
+  "rain_NH4_median_ueq_L": null,
+  "rain_NH4_LOQ": 0.4,
+  "fog_PO4_median": null,
+  "fog_PO4_LOQ": 2.2,
+  "rain_PO4_median": 2.4,
+  "source_continent_pacific_nonsignificant": true,
+  "synthetic_volume_ratio": [
+    0.1,
+    1
+  ],
+  "actual_source_mass": null,
+  "actual_local_quality": null,
+  "actual_local_yield": null
+}

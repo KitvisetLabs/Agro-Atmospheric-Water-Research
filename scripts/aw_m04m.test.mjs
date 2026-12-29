@@ -1,0 +1,5 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+const read=()=>JSON.parse(readFileSync(new URL('../docs/aw_m04m_tropical_fog_rain.json',import.meta.url),'utf8'));
+test('censoring, exclusions, and volume scope',()=>{const d=read(),near=(a,b,t=.0001)=>Math.abs(a-b)<t;assert(d.fog_samples-d.excluded_dry===d.fog_retained);assert(d.continent_n+d.pacific_n===d.fog_retained);assert(near(d.excluded_dry/d.fog_samples*100,5.08474576));assert(d.fog_sampling!==d.rain_sampling);assert(d.rain_intrusion_unresolved);assert(near(d.EC_medians[0]/d.EC_medians[1],3.833333));assert(near(10**(d.rain_pH_median-d.fog_pH_median),4.7863));assert(d.rain_NH4_median_ueq_L===null&&d.fog_NH4_median_ueq_L/d.rain_NH4_LOQ===76.5);assert(d.fog_PO4_median===null&&d.fog_PO4_LOQ<d.rain_PO4_median);assert(d.source_continent_pacific_nonsignificant);assert(4*d.synthetic_volume_ratio[0]<1&&4*d.synthetic_volume_ratio[1]>1);assert(d.actual_source_mass===null&&d.actual_local_quality===null&&d.actual_local_yield===null);});
