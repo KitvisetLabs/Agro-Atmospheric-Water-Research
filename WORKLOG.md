@@ -145,3 +145,6 @@
 
 ## 2026-12-29 — AW-M03J Concentrated field output and reliability nonidentifiability
 - [Concentrated field output and reliability nonidentifiability](docs/AW_M03J_FOG_EVENT_CONCENTRATION_2026-12-29.md): Carvajal et al. 2022 abstract field observations, mathematically conservative concentration and original timing checks.
+
+## 2026-12-29 — AW-M02J Sorption cycle scaling and supply boundary
+- [Sorption cycle scaling and supply boundary](docs/AW_M02J_CYCLE_SCALE_BOUNDARY_2026-12-29.md): Bhattacharjee et al. and Jiang et al. 2025, measured observations and scale extrapolations tested independently.

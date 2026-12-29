@@ -1,0 +1,56 @@
+{
+  "source": {
+    "E059": {
+      "doi": "10.1016/j.rineng.2025.108326",
+      "lab_sorbent_g": 5,
+      "lab_cycles": 8,
+      "mean_water_g_cycle": 0.12,
+      "lab_RH_percent": 60,
+      "estimated_scale_sorbent_g": 1000,
+      "estimated_cycles": 16,
+      "reported_estimate_g_day": 384,
+      "actual_scaled_output": null,
+      "measured_below_RH40": false
+    },
+    "E060": {
+      "doi": "10.1016/j.enconman.2025.120576",
+      "four_cycles_daily": true,
+      "controlled": {
+        "RH_percent": 70,
+        "temp_C": 15,
+        "water_kg_kg_day": 0.96,
+        "SEC_kWh_kg": 2.59
+      },
+      "Kunming_January": {
+        "water_kg_kg_day": 0.5,
+        "SEC_kWh_kg": 4.86
+      },
+      "outdoor_duration_days": 6,
+      "battery_supply_at_night": true,
+      "payback_claim_years": 6.72,
+      "actual_lifetime": null
+    }
+  },
+  "derived": {
+    "rounded_lab_total_g": 0.96,
+    "scaled_factor_mass": 200,
+    "scaled_factor_cycles": 2,
+    "combined_factor": 400,
+    "controlled_energy_per_kg_sorbent_day": 2.4863999999999997,
+    "Kunming_energy_per_kg_sorbent_day": 2.43,
+    "SEC_ratio": 1.8764478764478767,
+    "water_ratio": 0.5208333333333334
+  },
+  "synthetic": {
+    "scale_recovery_multiplier": 0.75,
+    "achieved_daily_cycles": 8,
+    "modeled_g_day": 144
+  },
+  "local": {
+    "actual_quality": null,
+    "actual_energy": null,
+    "actual_scaling": null,
+    "actual_lifetime": null,
+    "local_lcow": null
+  }
+}

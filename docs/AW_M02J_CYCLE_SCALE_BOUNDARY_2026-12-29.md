@@ -1,0 +1,12 @@
+# AW-M02J — multi-cycle sorption gross-water and energy evidence
+
+L2, L4, L6, L7, AW-M01/02/03. [Bhattacharjee et al. 2025](https://doi.org/10.1016/j.rineng.2025.108326) §4.4/5 and [Jiang et al. 2025](https://doi.org/10.1016/j.enconman.2025.120576) abstract, highlights and introductory scope.
+
+1. The first source actually tested 5 g sorbent at 60% RH for 8 cycles, averaging 0.12 g water/cycle. Rounded aggregate 0.96 g. The reported 384 g/day is calculated for 1 kg and 16 cycles, a 200-fold mass and 2-fold cycle extrapolation, not a measured scaled machine; their experiments did not cover RH under 40%. A hypothetical eight cycles at 75% scaled recovery gives 144 g/day, demonstrating sensitivity; not a prediction or a proposed operating procedure.
+2. The second source reports 0.96 kg-water/kg-sorbent/day with 2.59 kWh/kg-water for a controlled 15°C/70% RH context, versus 0.50 and 4.86 in a January Kunming mode. The arithmetic products are 2.4864 and 2.43 kWh/kg-sorbent/day for these source pairs, subject to the original SEC boundary; water is nearly halved while per-water energy is 1.876×. Context also differs; do not isolate weather as causal or combine one source yield and another SEC. Six days of outdoor PV operation reported with energy conversion >15%, and batteries provide non-sunlight electricity. A reported modeled energy payback of 6.72 years is not actual lifetime. No full lifetime measured here, full article not acquired; no free battery capacity, quality or total cost claims.
+
+## Actual research method
+
+[Paṭṭhāna 1.1 §§27.1,34.1](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.1_root-pli-ms.json): attention to dependence and limits motivates distinct condition sets, not experimental proof. Test headline “multi-cycle always more productive and off-grid means free” against actually measured low-scale duration, poor specific productivity, cycle and battery dependencies. Restrict the claim to each reported pair; retain unexplained scale loss as parameter rather than proof. Next acquire measured scaled cycles, separate thermal and electrical ledger (including storage losses), gross vs usable water and independent lifetime/cost. Actual local values remain null.
+
+[Selected facts and synthetic counterexample](aw_m02j_cycle_scale.json), run `node --test scripts/aw_m02_cycle_scale.test.mjs`. No physical test or construction instruction from this project.

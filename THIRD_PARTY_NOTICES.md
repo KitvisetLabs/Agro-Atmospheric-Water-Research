@@ -140,3 +140,7 @@ Do not interpret an empty table as confirmation that the repository contains no 
 
 ## AW-M03J sources
 - E058 D. Carvajal, M. Mora-Carreño, C. Sandoval, S. Espinoza, [Journal of Arid Environments 198,104679 (2022), publisher abstract](https://doi.org/10.1016/j.jaridenv.2021.104679); [FAO AGRIS bibliographic record](https://agris.fao.org/search/en/providers/122535/records/65dff31a0f3e94b9e5ddf1db). Limited facts and independent calculations, full data unavailable, reuse not established. Accessed 2026-12-29.
+
+## AW-M02J sources
+- E059 Atish Bhattacharjee, Md. Saidul Islam, Md. Sadequl Azam, Mahedi Hassan, [Results in Engineering 28,108326 (2025)](https://doi.org/10.1016/j.rineng.2025.108326), §4.4 and conclusion, open article with Creative Commons indicated, precise grant not checked; selected facts and independent calculations only, data by request not acquired.
+- E060 Fen Jiang, Qiongfen Yu, Ming Li, Zhijin Wang, Lei Shu, Shengnan Sun, Danya Zhan, Zhongfan Mo, Zhihao Song, Runfang Ma, Meidi Ding, Hui Yao, [Energy Conversion and Management (2025), article 120576](https://doi.org/10.1016/j.enconman.2025.120576), abstract and introduction, full article gated, citation and limited facts only. Accessed 2026-12-29.
