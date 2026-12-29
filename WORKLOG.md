@@ -160,3 +160,6 @@
 
 ## 2026-12-29 — AW-M01O Biomimetic condenser gross-mass and field interval audit
 - [Biomimetic condenser gross-mass and field interval audit](docs/AW_M01O_BIOMIMETIC_CONDENSER_SCOPE_2026-12-29.md): Xie et al. 2026 original in-press CC BY source, controlled and six-hour sampled outdoor scope, arithmetic and adverse comparison.
+
+## 2026-12-29 — AW-M02K Hybrid dew-sorption capture and inventory identifiability
+- [Hybrid dew-sorption capture and inventory identifiability](docs/AW_M02K_HYBRID_CAPTURE_INVENTORY_2026-12-29.md): Yurui Liu et al. 2026 hybrid and Chang Liu et al. 2025 panel source; distinguish gross and day/night mass attribution.

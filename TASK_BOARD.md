@@ -173,3 +173,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M01N IN_PROGRESS: [Recent vapor-compression field evidence and smart-control scope](docs/AW_M01N_UAE_FIELD_CONTROL_BOUNDARY_2026-12-29.md); nine-run UAE source and synthetic ratio/control counterexamples; Thai site, quality and cost null.
 
 - AW-M01O IN_PROGRESS: [Biomimetic condenser gross-mass and field interval audit](docs/AW_M01O_BIOMIMETIC_CONDENSER_SCOPE_2026-12-29.md); actual lab/field scope, unit conversions and hypothetical duration/weighting; local usable litres and energy null.
+
+- AW-M02K IN_PROGRESS: [Hybrid dew-sorption capture and inventory identifiability](docs/AW_M02K_HYBRID_CAPTURE_INVENTORY_2026-12-29.md); two primary reports; source-level distinctions, independent bounded sums and inventory tests; actual local cost null.

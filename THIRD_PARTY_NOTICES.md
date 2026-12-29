@@ -156,3 +156,7 @@ Do not interpret an empty table as confirmation that the repository contains no 
 
 ## AW-M01O sources
 - E063 Guangqin Xie, Wenlong Zeng, Dan Xu, Hong Zhong, [Scientific Reports (2026)](https://doi.org/10.1038/s41598-026-64402-1), [publisher article-in-press PDF](https://www.nature.com/articles/s41598-026-64402-1_reference.pdf), CC BY 4.0; limited facts and independent calculations only, no process recipes or figures. Accessed 2026-12-29. AW-M01N wording corrected to approximately 14% per source.
+
+## AW-M02K sources
+- E064 Yurui Liu, Jiepin Wang, Qing Li, Meijie Chen, [Journal of Colloid and Interface Science 724 Pt 2,141171 (2026)](https://doi.org/10.1016/j.jcis.2026.141171); publisher abstract/intro, full paper gated, rights not checked.
+- E065 Chang Liu, Xiao-Yun Yan, Shucong Li, Hongshi Zhang, Bolei Deng, Nicholas X Fang, Youssef Habibi, Shih-Chi Chen, Xuanhe Zhao, [Nature Water 3,714–722 (2025)](https://doi.org/10.1038/s44221-025-00447-2); [HKU scholarly record](https://hub.hku.hk/handle/10722/366438) lists CC BY-NC-ND 4.0; limited source facts and independent arithmetic, no article figures/recipes. [MIT institutional account](https://news.mit.edu/2025/window-sized-device-taps-air-safe-drinking-water-0611) states seven-day field test. [Author dataset DOI v2](https://doi.org/10.6084/m9.figshare.28730096.v2) advertised; endpoint unavailable, no actual dataset or reuse rights assumed. Accessed 2026-12-29.

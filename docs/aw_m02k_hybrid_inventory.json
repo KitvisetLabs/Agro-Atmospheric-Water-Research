@@ -1,0 +1,63 @@
+{
+  "source": {
+    "E064": {
+      "doi": "10.1016/j.jcis.2026.141171",
+      "uptake_kg_m2_in_8h": 3.84,
+      "reported_daily_kg_m2": 2.12,
+      "average_daily_kg_m2": 1.74,
+      "actual_same_area_and_period": false,
+      "actual_linkage": null,
+      "stage_separate_day_night_volumes": null
+    },
+    "E065": {
+      "doi": "10.1038/s44221-025-00447-2",
+      "field_min_ml_day": 57,
+      "field_max_ml_day": 161.5,
+      "field_days_institutional_report": 7,
+      "RH_percent_range": [
+        21,
+        88
+      ],
+      "material_lifetime_claim_at_least_year": 1,
+      "Li_report_below_ppm": 0.06,
+      "full_quality_panel": null,
+      "data_v2_accessed": false,
+      "day_series": null
+    }
+  },
+  "derived": {
+    "E064_ratio_daily_to_uptake_if_matched": 0.5520833333333334,
+    "E064_ratio_average_to_daily": 0.820754716981132,
+    "E065_conditional_7day_min_ml": 503.5,
+    "E065_conditional_7day_max_ml": 1026
+  },
+  "synthetic": {
+    "gross_kg": 2.12,
+    "inventory_cases": [
+      {
+        "sorption_atmosphere": 1.8,
+        "dew_atmosphere": 0.4,
+        "retained_change": 0.08,
+        "loss": 0
+      },
+      {
+        "sorption_atmosphere": 0.8,
+        "dew_atmosphere": 0.4,
+        "retained_change": -0.92,
+        "loss": 0
+      },
+      {
+        "sorption_atmosphere": 2.2,
+        "dew_atmosphere": 0.2,
+        "retained_change": 0.18,
+        "loss": 0.1
+      }
+    ]
+  },
+  "local": {
+    "actual_daily": null,
+    "actual_life": null,
+    "actual_area": null,
+    "actual_LCOW": null
+  }
+}
