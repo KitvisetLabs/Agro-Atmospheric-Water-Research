@@ -1,0 +1,29 @@
+{
+  "source": "https://doi.org/10.61132/konstruksi.v3i2.959",
+  "historical_purchase_idr": [
+    100000,
+    200000
+  ],
+  "purchase_l": 500,
+  "historical_idr_per_l": [
+    200,
+    400
+  ],
+  "recorded_collected_l": [
+    1.49,
+    0.656
+  ],
+  "hypothetical_displacement_idr": [
+    [
+      298,
+      596
+    ],
+    [
+      131.2,
+      262.4
+    ]
+  ],
+  "actual_accepted_l": null,
+  "actual_paid_cost": null,
+  "actual_current_price": null
+}

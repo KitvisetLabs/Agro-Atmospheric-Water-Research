@@ -621,3 +621,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M02BI IN_PROGRESS: [Internal cooling thermal versus electric work boundary](docs/AW_M02BI_INTERNAL_COOLING_THERMAL_SCOPE.md); obtain paired fluid-side and purchased energy at matched RH.
 
 - AW-M03BN IN_PROGRESS: [Cellulose composite mass-loss leakage boundary](docs/AW_M03BN_CELLULOSE_MASS_LOSS_SCOPE.md); measure independent salt, residual water and collected liquid mass.
+
+- AW-G03AK IN_PROGRESS: [Fakfak historical water purchase comparator](docs/AW_G03AK_FAKFAK_PAID_WATER_BOUND.md); obtain actual purchased input and matching accepted volume, current prices not inferred.

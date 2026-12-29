@@ -840,3 +840,6 @@ Feng, L. Ge, Li, Wang & T. Ge (2024), [Internally-cooled atmospheric water harve
 
 ## AW-M03BN sources
 Repin, Gablina, Repina, Cherednichenko, Li, Gushchina, Ivanov, Melnikov, Fakhrullin & Vinokurov (2025), [Cellulose-Based Composite Materials for Fresh Water Extraction from Atmospheric Air](https://doi.org/10.3390/polym17030328), [Table4 §3.4](https://www.mdpi.com/2073-4360/17/3/328), CC BY4.0; original calculation, no table copied. Accessed 2026-12-29.
+
+## AW-G03AK sources
+Muhlisah, Jusmawandi & Tarman (2025), [Fakfak Cloudfisher](https://doi.org/10.61132/konstruksi.v3i2.959), PDF p179 narrative purchase comparator and Table2 pp187–188. License unverified, original calculations only. Accessed 2026-12-29.

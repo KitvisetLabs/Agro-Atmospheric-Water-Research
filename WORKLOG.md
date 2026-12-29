@@ -881,3 +881,6 @@
 
 ## 2026-12-29 — AW-M03BN Cellulose composite mass-loss leakage boundary
 - [Cellulose composite mass-loss leakage boundary](docs/AW_M03BN_CELLULOSE_MASS_LOSS_SCOPE.md): CaCl2 apparent dry mass reduction 152.6% and184.8% of uptake; source observes leakage.
+
+## 2026-12-29 — AW-G03AK Fakfak historical water purchase comparator
+- [Fakfak historical water purchase comparator](docs/AW_G03AK_FAKFAK_PAID_WATER_BOUND.md): historical cited 100–200k IDR per500L, distinct observed fog litres.
