@@ -259,3 +259,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M02S IN_PROGRESS: [Continuous passive sorption field scale and denominator discrepancy](docs/AW_M02S_CONTINUOUS_FIELD_SCALE_2026-12-29.md); trace absolute collected volume, area convention, dates and auxiliary water.
 
 - AW-M01Y IN_PROGRESS: [Fog-day economics versus calendar-day feasibility](docs/AW_M01Y_FOG_DAY_COST_BOUNDARY_2026-12-29.md); obtain actual collector volume across all calendar days and paid cost.
+
+- AW-M04P IN_PROGRESS: [Water-electricity co-product and lettuce quality evidence boundary](docs/AW_M04P_WATER_ELECTRICITY_COPRODUCT_2026-12-29.md); measure same-day electrical Wh, water acceptance, area conventions and lettuce comparison.

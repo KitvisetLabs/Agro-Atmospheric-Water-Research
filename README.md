@@ -270,3 +270,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M02S: Continuous passive sorption field scale and denominator discrepancy](docs/AW_M02S_CONTINUOUS_FIELD_SCALE_2026-12-29.md) — December 2026 primary abstract and introduction report different seasonal yields; preserve both.
 
 - [AW-M01Y: Fog-day economics versus calendar-day feasibility](docs/AW_M01Y_FOG_DAY_COST_BOUNDARY_2026-12-29.md) — measured fog occurrence and estimated yield distinguish calendar-day productivity, cost multiplier.
+
+- [AW-M04P: Water-electricity co-product and lettuce quality evidence boundary](docs/AW_M04P_WATER_ELECTRICITY_COPRODUCT_2026-12-29.md) — outdoor water yield and laboratory power density cannot be combined into realized daily energy credit.

@@ -291,3 +291,6 @@ Guo, Feng, Xu, Cui, Zhang, Yang, Wang, Yang & Feng, Chemical Engineering Journal
 
 ## AW-M01Y sources
 Alzahrani & Abdelbaki, Journal of Umm Al-Qura University for Engineering and Architecture 17,596–616 (2026; online 18 Nov 2025), https://doi.org/10.1007/s43995-025-00250-w, publisher open access preview, license variant unverified; limited facts only.
+
+## AW-M04P sources
+An, Zhang, Liu, Cui, Wang, Qiu & Li, Water Research 303,126293 (2026), https://doi.org/10.1016/j.watres.2026.126293; publisher indexed abstract/introduction, https://pubmed.ncbi.nlm.nih.gov/42308875/; rights unverified, factual values only.

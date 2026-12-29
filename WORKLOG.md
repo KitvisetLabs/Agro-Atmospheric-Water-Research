@@ -295,3 +295,6 @@
 
 ## 2026-12-29 — AW-M01Y Fog-day economics versus calendar-day feasibility
 - [Fog-day economics versus calendar-day feasibility](docs/AW_M01Y_FOG_DAY_COST_BOUNDARY_2026-12-29.md): seven-week occurrence with 6 fog days changes denominator by 8.17; unit-price scenario not measured.
+
+## 2026-12-29 — AW-M04P Water-electricity co-product and lettuce quality evidence boundary
+- [Water-electricity co-product and lettuce quality evidence boundary](docs/AW_M04P_WATER_ELECTRICITY_COPRODUCT_2026-12-29.md): primary 2026 crop-context result with hypothetical bounded co-product accounting.

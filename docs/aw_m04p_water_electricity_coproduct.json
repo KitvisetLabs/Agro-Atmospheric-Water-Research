@@ -1,0 +1,24 @@
+{
+  "source": "https://doi.org/10.1016/j.watres.2026.126293",
+  "uptake_kg_kg": {
+    "RH30": 1.21,
+    "RH90": 4.53
+  },
+  "uptake_hours": 10,
+  "release_fraction": 0.86,
+  "release_minutes": 30,
+  "lab_power_W_m2": 0.59,
+  "field_water_L_m2_sorbent_day": 5.31,
+  "source_metal_ions_compliance": "reported; individual values not acquired",
+  "source_lettuce_use": "reported; matched agronomic outcomes not acquired",
+  "hypothetical_power_duration_hours": [
+    0.5,
+    3,
+    24
+  ],
+  "synthetic_tariff_USD_kWh": 0.2,
+  "actual_power_Wh_day": null,
+  "actual_area_ratio": null,
+  "actual_quality": null,
+  "local_water_L": null
+}
