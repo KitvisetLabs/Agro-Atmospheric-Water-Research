@@ -1,0 +1,100 @@
+{
+  "source": {
+    "E078": {
+      "edition": "April 2567",
+      "source_pages_printed": "77–79",
+      "upland_cycle_days": 45,
+      "upland_water_requirement_m3_rai_range": [
+        250,
+        300
+      ],
+      "establishment_lowland_standing_depth_cm": [
+        10,
+        15
+      ],
+      "lowland_repeat_days": [
+        10,
+        15
+      ],
+      "upland_frequency_days_approx": 7,
+      "year1_hay": {
+        "harvests": 4,
+        "annual_cost_THB_rai": 12260,
+        "annual_irrigation_fuel_labor_THB_rai": 400,
+        "historical_revenue_THB_rai": 12800,
+        "historical_margin_THB_rai": 540
+      },
+      "year2_hay": {
+        "harvests": 6,
+        "annual_cost_THB_rai": 11940,
+        "annual_irrigation_fuel_labor_THB_rai": 400,
+        "historical_revenue_THB_rai": 19200,
+        "historical_margin_THB_rai": 7260
+      },
+      "actual_metered_water": null
+    },
+    "E079": {
+      "edition": "third revised 2546",
+      "upland_frequency_days": [
+        3,
+        5
+      ],
+      "lowland_repeat_days_approx": 15,
+      "establishment_depth_cm": [
+        10,
+        15
+      ],
+      "water_amount_m3_per_repeat": null
+    }
+  },
+  "derived": {
+    "rai_m2": 1600,
+    "cycle_average_L_rai_day": [
+      5555.555555555556,
+      6666.666666666667
+    ],
+    "cycle_equivalent_mm": [
+      156.25,
+      187.5
+    ],
+    "standing_stock_m3": [
+      160,
+      240
+    ]
+  },
+  "synthetic": {
+    "all_cycles_same_upland_requirements": true,
+    "year1_demand_L": [
+      1000000,
+      1200000
+    ],
+    "year2_demand_L": [
+      1500000,
+      1800000
+    ],
+    "year1_additional_water_margin_only_THB_L": [
+      0.00045,
+      0.00054
+    ],
+    "year2_additional_water_margin_only_THB_L": [
+      0.004033333333333333,
+      0.00484
+    ],
+    "year1_existing_water_line_THB_L": [
+      0.0003333333333333333,
+      0.0004
+    ],
+    "year2_existing_water_line_THB_L": [
+      0.00022222222222222223,
+      0.0002666666666666667
+    ]
+  },
+  "local": {
+    "actual_site_area": null,
+    "actual_crop_water": null,
+    "actual_rain_soil_balance": null,
+    "actual_quality": null,
+    "actual_price": null,
+    "actual_margin": null
+  }
+}

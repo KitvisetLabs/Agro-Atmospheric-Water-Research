@@ -204,3 +204,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M01Q: Dew versus rain collection rank reversal](docs/AW_M01Q_DEW_RAIN_SEPARATION_2026-12-29.md) — field measured distinct dew and rain totals and combined-source reversal.
 
 - [AW-M02M: Water-electricity cogeneration output credit boundary](docs/AW_M02M_WATER_ELECTRICITY_CREDIT_2026-12-29.md) — power-density vs daily water, time and area distinguish actual recovered energy.
+
+- [AW-G03C: Thai DLD Pangola water-demand envelope and break-even provenance](docs/AW_G03C_DLD_PANGOLA_WATER_REQUIREMENT_2026-12-29.md) — official 2024 guideline water budget and historical economics, not measured field demand.

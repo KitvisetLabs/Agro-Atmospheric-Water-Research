@@ -190,3 +190,7 @@ Do not interpret an empty table as confirmation that the repository contains no 
 
 ## AW-M02M sources
 - E077 Ning An, Wenxuan Zhang, Hengtong Liu, Yuzhao Cui, Zhining Wang, Jieshan Qiu, Qian Li, [Water Research 303,126293 (2026)](https://doi.org/10.1016/j.watres.2026.126293), publisher abstract/introduction, [PubMed](https://pubmed.ncbi.nlm.nih.gov/42308875/), full article gated, limited observations and independent arithmetic; no hazardous recipe or source data copied. Accessed 2026-12-29.
+
+## AW-G03C sources
+- E078 คณะทำงานการสร้างเมนูอาชีพเพื่อพัฒนาศักยภาพฟื้นฟูรายได้ให้แก่เกษตรกร; กรมปศุสัตว์, [เมนูอาชีพเพื่อพัฒนาศักยภาพฟื้นฟูรายได้ให้แก่เกษตรกร, เมษายน 2567, topic 27 pp.77–79](https://phrae.web.cpd.go.th/images/2024/sheet/Career%20Menu.pdf#page=82). Official guidance/illustrative economics, not measured crop water demand or transaction. Limited facts and original arithmetic; rights unverified.
+- E079 กรมปศุสัตว์, จิระวัชร เข็มสวัสดิ์, วิรัช สุขสราญ, ฉายแสง ไผ่แก้ว, เกียรติศักดิ์ กล่ำเอม, เกียรติสุรักษ์ โกศลสวัสดิ์, [พืชอาหารสัตว์พันธุ์ดี, third revised print 2546, ISBN 974-682-012-5 pp20–21](https://nutrition.dld.go.th/images/knowledge/23.pdf#page=25); DLD copyright, historical guidance and selected facts only. Accessed 2026-12-29.

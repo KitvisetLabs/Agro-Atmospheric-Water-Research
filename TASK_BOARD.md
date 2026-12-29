@@ -193,3 +193,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M01Q IN_PROGRESS: [Dew versus rain collection rank reversal](docs/AW_M01Q_DEW_RAIN_SEPARATION_2026-12-29.md); 75-day primary source and independent ratios; pure dew output, source averaging and local usability distinct.
 
 - AW-M02M IN_PROGRESS: [Water-electricity cogeneration output credit boundary](docs/AW_M02M_WATER_ELECTRICITY_CREDIT_2026-12-29.md); source laboratory and outdoor observations plus conditional generation-credit tests, no actual grid offset or harvest price.
+
+- AW-G03C IN_PROGRESS: [Thai DLD Pangola water-demand envelope and break-even provenance](docs/AW_G03C_DLD_PANGOLA_WATER_REQUIREMENT_2026-12-29.md); source upland 45-day demand, establishment water standing stock, no local metered or paid quote; cross-repo use case.
