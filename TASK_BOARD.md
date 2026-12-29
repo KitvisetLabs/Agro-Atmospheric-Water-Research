@@ -285,3 +285,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-G03L IN_PROGRESS: [Shared corpus fresh-hay margin gap and supplemental-water ceiling](docs/AW_G03L_LM025_PANGOLA_MARGIN_WATER_2026-12-29.md); measure actual fresh hay costs, accepted water/displaced paid supply and 30-day field production before feasibility.
 
 - AW-M02W IN_PROGRESS: [MOF laboratory-to-desert field yield and scale boundary](docs/AW_M02W_MOF_DESERT_FIELD_BOUNDARY_2026-12-29.md); test modern matched field accepted output and mass/cost per complete machine before extrapolating.
+
+- AW-M03Y IN_PROGRESS: [Phase-change continuous water gain and accelerated-aging cost boundary](docs/AW_M03Y_PHASE_CHANGE_AGING_BOUNDARY_2026-12-29.md); obtain matched day-night quantity, actual source-water inventory and field replacement cost.

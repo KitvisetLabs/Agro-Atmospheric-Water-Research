@@ -330,3 +330,6 @@ Owner LM-025 pp2–3, https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/6a
 
 ## AW-M02W sources
 Fathieh, Kalmutzki, Kapustin, Waller, Yang & Yaghi, Science Advances 4:eaat3198 (8 June 2018), https://doi.org/10.1126/sciadv.aat3198, author PDF https://yaghi.berkeley.edu/pdfPublications/PracWat.pdf#page=1, CC BY-NC article; selected facts only. Kim et al. 2017 DOI https://doi.org/10.1126/science.aam8743, LM002 R011 via AW-M03X.
+
+## AW-M03Y sources
+Nie, Xia, Yuan, Bai & Zhang, Journal of Colloid and Interface Science 724(3):141241 (15 Dec 2026), https://doi.org/10.1016/j.jcis.2026.141241, indexed publisher abstract/introduction, https://pubmed.ncbi.nlm.nih.gov/42531998/; rights unverified, limited factual values only.

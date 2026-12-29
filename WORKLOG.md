@@ -337,3 +337,6 @@
 
 ## 2026-12-29 — AW-M02W MOF laboratory-to-desert field yield and scale boundary
 - [MOF laboratory-to-desert field yield and scale boundary](docs/AW_M02W_MOF_DESERT_FIELD_BOUNDARY_2026-12-29.md): primary desert field result and per-material normalization, linked owner corpus R011 predecessor.
+
+## 2026-12-29 — AW-M03Y Phase-change continuous water gain and accelerated-aging cost boundary
+- [Phase-change continuous water gain and accelerated-aging cost boundary](docs/AW_M03Y_PHASE_CHANGE_AGING_BOUNDARY_2026-12-29.md): actual outdoor reported rates, separate accelerated aging endpoints and conditional cost thresholds.

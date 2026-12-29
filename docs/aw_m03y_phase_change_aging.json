@@ -1,0 +1,19 @@
+{
+  "source": "https://doi.org/10.1016/j.jcis.2026.141241",
+  "rate_kg_m2_h": 0.116,
+  "improvement_pct": 214,
+  "night_ratio": 1.7,
+  "condensation_efficiency": 0.773,
+  "aging_hours": 500,
+  "initial_reflectivity": 0.95,
+  "aged_reflectivity_lower_bound": 0.83,
+  "initial_emissivity": 0.98,
+  "aged_emissivity_lower_bound": 0.95,
+  "initial_transmittance": 0.87,
+  "aged_transmittance": 0.76,
+  "latent_loss_upper_fraction": 0.12,
+  "actual_matched_day_hours": null,
+  "actual_source_water_external": null,
+  "actual_field_lifetime": null,
+  "actual_local_water": null
+}
