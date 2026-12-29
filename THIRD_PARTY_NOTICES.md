@@ -294,3 +294,6 @@ Alzahrani & Abdelbaki, Journal of Umm Al-Qura University for Engineering and Arc
 
 ## AW-M04P sources
 An, Zhang, Liu, Cui, Wang, Qiu & Li, Water Research 303,126293 (2026), https://doi.org/10.1016/j.watres.2026.126293; publisher indexed abstract/introduction, https://pubmed.ncbi.nlm.nih.gov/42308875/; rights unverified, factual values only.
+
+## AW-G03I sources
+Taweekul (2020), https://doi.org/10.14456/kaj.2020.41, [source PDF](https://li01.tci-thaijo.org/index.php/agkasetkaj/article/download/251226/171774/883806#page=4); historical observations as before; independent Pangola research packet https://github.com/KitvisetLabs/Pangola-Grass/blob/53163db31c87086a3917fc285c168fcb6ca0ca14/research/operations/PG_KHONKAEN_HISTORICAL_FEE_PAID_BUDGET_2026-12-29.md; no commercial claims or source copying.

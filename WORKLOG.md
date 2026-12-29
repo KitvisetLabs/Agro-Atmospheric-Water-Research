@@ -298,3 +298,6 @@
 
 ## 2026-12-29 — AW-M04P Water-electricity co-product and lettuce quality evidence boundary
 - [Water-electricity co-product and lettuce quality evidence boundary](docs/AW_M04P_WATER_ELECTRICITY_COPRODUCT_2026-12-29.md): primary 2026 crop-context result with hypothetical bounded co-product accounting.
+
+## 2026-12-29 — AW-G03I Pangola paid supplemental water versus cost-displacement boundary
+- [Pangola paid supplemental water versus cost-displacement boundary](docs/AW_G03I_PANGOLA_PAID_DISPLACEMENT_2026-12-29.md): conditional cross-repo comparison of simultaneous purchase plus machine versus machine substitution, no local market claim.

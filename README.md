@@ -272,3 +272,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M01Y: Fog-day economics versus calendar-day feasibility](docs/AW_M01Y_FOG_DAY_COST_BOUNDARY_2026-12-29.md) — measured fog occurrence and estimated yield distinguish calendar-day productivity, cost multiplier.
 
 - [AW-M04P: Water-electricity co-product and lettuce quality evidence boundary](docs/AW_M04P_WATER_ELECTRICITY_COPRODUCT_2026-12-29.md) — outdoor water yield and laboratory power density cannot be combined into realized daily energy credit.
+
+- [AW-G03I: Pangola paid supplemental water versus cost-displacement boundary](docs/AW_G03I_PANGOLA_PAID_DISPLACEMENT_2026-12-29.md) — reciprocal Pangola evidence distinguishes adding water from avoiding a paid fee, with partial substitution controls.

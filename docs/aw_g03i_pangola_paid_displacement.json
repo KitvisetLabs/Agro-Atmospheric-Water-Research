@@ -1,0 +1,20 @@
+{
+  "source_fee_TBH_m3": 2,
+  "source_fee_currency": "THB",
+  "source_fee_period": "2017-2018",
+  "pg_source": "https://github.com/KitvisetLabs/Pangola-Grass/blob/53163db31c87086a3917fc285c168fcb6ca0ca14/research/operations/PG_KHONKAEN_HISTORICAL_FEE_PAID_BUDGET_2026-12-29.md",
+  "synthetic_year1_budget_THB": 270,
+  "synthetic_year1_demand_m3": [
+    100,
+    120
+  ],
+  "synthetic_fraction": [
+    0,
+    0.5,
+    1
+  ],
+  "actual_fee": null,
+  "actual_usable_machine_water_m3": null,
+  "actual_fixed_cost": null,
+  "actual_local_crop_margin": null
+}

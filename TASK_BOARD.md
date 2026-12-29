@@ -261,3 +261,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M01Y IN_PROGRESS: [Fog-day economics versus calendar-day feasibility](docs/AW_M01Y_FOG_DAY_COST_BOUNDARY_2026-12-29.md); obtain actual collector volume across all calendar days and paid cost.
 
 - AW-M04P IN_PROGRESS: [Water-electricity co-product and lettuce quality evidence boundary](docs/AW_M04P_WATER_ELECTRICITY_COPRODUCT_2026-12-29.md); measure same-day electrical Wh, water acceptance, area conventions and lettuce comparison.
+
+- AW-G03I IN_PROGRESS: [Pangola paid supplemental water versus cost-displacement boundary](docs/AW_G03I_PANGOLA_PAID_DISPLACEMENT_2026-12-29.md); seek actual paid invoices, seasonal usable displacement, incremental yield and equipment life without free labor.
