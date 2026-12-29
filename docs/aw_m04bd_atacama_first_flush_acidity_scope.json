@@ -1,0 +1,31 @@
+{
+  "id": "AW-M04BD",
+  "status": "in_progress_source_scope",
+  "source": "https://doi.org/10.1007/s11356-010-0343-x",
+  "reported": {
+    "advective_ph": [
+      2.9,
+      3.5
+    ],
+    "orographic_ph": 2.5,
+    "first_flush_exceedances": [
+      "acidity",
+      "nitrate",
+      "arsenic",
+      "selenium"
+    ],
+    "poster_samples": 38,
+    "poster_events": 8,
+    "poster_trajectory_events": 9,
+    "poster_mean_as": 9.1,
+    "poster_as_sd": 4.5,
+    "poster_historical_limit": 10
+  },
+  "derived": {
+    "h_ratio_low": 2.51188643150958,
+    "h_ratio_high": 10
+  },
+  "actual_sample_exceedance_count": null,
+  "actual_qualified": null,
+  "independent_campaigns": false
+}

@@ -725,3 +725,5 @@ Use [CITATION.cff](CITATION.cff) for the owner-led original research repository 
 - [AW-M02BR: Kuwait thermoelectric chamber, field and model collection contrast](docs/AW_M02BR_KUWAIT_TEC_FIELD_MODEL_SCOPE.md) — Kuwait thermoelectric chamber, field and model collection contrast.
 
 - [AW-M03BW: SHCP polymer short-cycle capture versus textural stability](docs/AW_M03BW_SHCP_CYCLE_TEXTURAL_SCOPE.md) — SHCP polymer short-cycle capture versus textural stability.
+
+- [AW-M04BD: Atacama event chemistry, pH and dependent source scope](docs/AW_M04BD_ATACAMA_FIRST_FLUSH_ACIDITY_SCOPE.md) — Atacama event chemistry, pH and dependent source scope.

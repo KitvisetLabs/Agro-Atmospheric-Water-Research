@@ -972,3 +972,6 @@ Alenezi, Jung, Alabaiadly (2023), Atmosphere14:276 DOI https://doi.org/10.3390/a
 
 ## AW-M03BW sources
 Schweng, Mayer, Galehdari, Weiland, Woodward (2023), Small19:e2304562 DOI https://doi.org/10.1002/smll.202304562 [author PDF p4–6](https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/smll.202304562#page=4), original facts, no reproduced chart.
+
+## AW-M04BD sources
+Sträter, Westbeld, Klemm (2010) Environmental Science and Pollution Research DOI https://doi.org/10.1007/s11356-010-0343-x; related 2009 authors poster https://www.uni-muenster.de/imperia/md/content/landschaftsoekologie/klima/pdf/09_straetereac2009.pdf#page=1 same campaign not independent; selected facts only.

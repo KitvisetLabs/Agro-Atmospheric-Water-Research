@@ -1017,3 +1017,6 @@
 
 ## 2026-12-30 — AW-M03BW SHCP polymer short-cycle capture versus textural stability
 - [SHCP polymer short-cycle capture versus textural stability](docs/AW_M03BW_SHCP_CYCLE_TEXTURAL_SCOPE.md): SHCP polymer short-cycle capture versus textural stability; source-scoped checks, no local evidence.
+
+## 2026-12-30 — AW-M04BD Atacama event chemistry, pH and dependent source scope
+- [Atacama event chemistry, pH and dependent source scope](docs/AW_M04BD_ATACAMA_FIRST_FLUSH_ACIDITY_SCOPE.md): Atacama event chemistry, pH and dependent source scope; source-scoped checks, no local evidence.

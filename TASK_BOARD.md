@@ -709,3 +709,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M02BR IN_PROGRESS: [Kuwait thermoelectric chamber, field and model collection contrast](docs/AW_M02BR_KUWAIT_TEC_FIELD_MODEL_SCOPE.md); Repeat paired meteorological and device input tests, actual water quality and seasonal accepted yield.
 
 - AW-M03BW IN_PROGRESS: [SHCP polymer short-cycle capture versus textural stability](docs/AW_M03BW_SHCP_CYCLE_TEXTURAL_SCOPE.md); Obtain repeated water capture, actual recovered volume and exact retention/life and all-cost scope.
+
+- AW-M04BD IN_PROGRESS: [Atacama event chemistry, pH and dependent source scope](docs/AW_M04BD_ATACAMA_FIRST_FLUSH_ACIDITY_SCOPE.md); Get paired first-flush volume and per-sample analyte, verify unit and actual intended-use acceptance.
