@@ -1,0 +1,19 @@
+{
+  "status": "controlled_fog_lab_report_not_field",
+  "source": "https://doi.org/10.1016/j.rineng.2026.112707",
+  "test_count": 12,
+  "duration_h": 0.5,
+  "best_frame": {
+    "id": "B6-70",
+    "volume_mL": 36.4,
+    "flux_L_m2_h": 1.456,
+    "frame_efficiency_pct": 31.66
+  },
+  "gain_over_raschel_pct": 34.81,
+  "first_drop_time_reduction_pct": 16.91,
+  "best_cover_normalized": "B5-70",
+  "actual_local_L": null,
+  "actual_field_life": null,
+  "actual_paid_cost": null,
+  "actual_quality": null
+}

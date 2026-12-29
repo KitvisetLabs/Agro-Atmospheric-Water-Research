@@ -411,3 +411,6 @@ Original source navigation tool; uses only existing indexed records and owner co
 
 ## AW-G03P sources
 - อภิสิต บุญเรืองขาว, จักรพงษ์ ขานโบ, พินิจ สวัสดิ์รักษา, ขบวน อินทรักษ์, จรูญ ดำช่วย, DLD research 57(1)-(57:01)-0214-007 2013–15, [2017 p50/PDF p56 Table2](https://nutrition.dld.go.th/images/research/research2560.pdf#page=56), rights unverified factual values only. Exact KitvisetLabs Pangola [PG source reconciliation](https://github.com/KitvisetLabs/Pangola-Grass/blob/71d85eccee3f817429ec3aae63f11459d8e58804/research/operations/PG_DLD2017_SILAGE_COST_CONDITION_2026-12-29.md); historical KKU source cited in AW-G03F; accessed 29 Dec 2026.
+
+## AW-M01AG sources
+- Ali Shakersoureh, Seyed Abolfazl Mirdehghan, Majid Safarjohari, Hooshang Nosraty, [Results in Engineering 32:112707](https://doi.org/10.1016/j.rineng.2026.112707), Dec 2026, primary publisher summary, Creative Commons subtype unverified, accessed 29 Dec; facts only.

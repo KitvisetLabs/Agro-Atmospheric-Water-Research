@@ -339,3 +339,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M03AE IN_PROGRESS: [Revision-aware sorbent evidence: corrected public source-data notice](docs/AW_M03AE_CORRECTED_SORBENT_SOURCE_2026-12-29.md); retrieve corrected HTML source-data exact bytes and version before using Extended Data Fig3c; inspect full test and quality.
 
 - AW-G03P IN_PROGRESS: [Pangola historical silage economics and water displacement per saleable kg](docs/AW_G03P_PANGOLA_SILAGE_WATER_BOUNDARY_2026-12-29.md); obtain actual paired fresh-to-silage mass, paid water, operating cost and saleable output before machine budgeting.
+
+- AW-M01AG IN_PROGRESS: [Tubular textile fog capture: frame versus projected textile area](docs/AW_M01AG_TUBULAR_BRAID_AREA_2026-12-29.md); obtain comparable deployed frame area, capture duty, accepted volume and lifecycle cost.

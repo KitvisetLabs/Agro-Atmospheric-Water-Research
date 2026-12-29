@@ -427,3 +427,6 @@
 
 ## 2026-12-29 — AW-G03P Pangola historical silage economics and water displacement per saleable kg
 - [Pangola historical silage economics and water displacement per saleable kg](docs/AW_G03P_PANGOLA_SILAGE_WATER_BOUNDARY_2026-12-29.md): DLD 2013–15 11980/26700 historical fresh input, and listed 1.25 silage cost, conditional loss and water cost 2THB/m3 distinct; no current price.
+
+## 2026-12-29 — AW-M01AG Tubular textile fog capture: frame versus projected textile area
+- [Tubular textile fog capture: frame versus projected textile area](docs/AW_M01AG_TUBULAR_BRAID_AREA_2026-12-29.md): 36.4mL/0.5h at 1.456 L/m2/h implies 0.05m2 frame, control ~27mL; 40% premium reverses conditional yield-only ranking.
