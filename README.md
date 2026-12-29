@@ -145,3 +145,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M01I: primary active cooling matched comparison](docs/AW_M01I_ACTIVE_COOLING_COMPARISON_2026-12-29.md) — device-specific field dominance, different high-humidity prototype, no universal ranking.
 
 - [AW-M02F: agricultural residue source evidence](docs/AW_M02F_AGRICULTURAL_RESIDUE_EVIDENCE_2026-12-29.md) — linked outdoor straw collection, plant material variants, no assumed local cost or water quality.
+
+- [AW-M04E: contextual irrigation quality references](docs/AW_M04E_IRRIGATION_REFERENCE_SCOPE_2026-12-29.md) — FAO historical paired SAR/EC vs Thai distinct water scopes; no local quality approval.

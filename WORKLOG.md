@@ -100,3 +100,6 @@
 
 ## 2026-12-29 — AW-M02F agriculture residue actual source limits
 - [Primary source evidence and test](docs/AW_M02F_AGRICULTURAL_RESIDUE_EVIDENCE_2026-12-29.md) from Nguyen et al. (https://doi.org/10.1016/j.watres.2026.127184), Jin et al. (https://doi.org/10.1016/j.cej.2025.169134), Raveesh et al. (https://doi.org/10.1016/j.seppur.2024.129820); actual linked outdoor straw gross ratio .5589, unmatched output rejected, 15 checks.
+
+## 2026-12-29 — AW-M04E quality interpretation counterexample
+- [FAO and Thai RID reference scopes](docs/AW_M04E_IRRIGATION_REFERENCE_SCOPE_2026-12-29.md); low salinity does not imply no infiltration restriction, synthetic fixtures, 24 checks; actual criteria/quality unresolved.

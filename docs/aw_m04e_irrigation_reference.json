@@ -1,0 +1,91 @@
+{
+  "task_id": "AW-M04E",
+  "input_main": "b8e462bf644a0fb3554b797c31bafd60ea83a1c2",
+  "sources": [
+    {
+      "id": "E038",
+      "authors": "R.S. Ayers, D.W. Westcot, Food and Agriculture Organization",
+      "url": "https://www.fao.org/4/t0234e/T0234E01.htm",
+      "edition": "https://www.fao.org/4/t0234e/t0234e00.htm",
+      "version": "FAO Irrigation and Drainage Paper 29 Rev.1, 1985 reprints 1989/1994, §1.4 Table 1 & assumptions",
+      "rights": "FAO all rights reserved; limited selected factual thresholds, original independent illustrative test; no full table or prose reproduced",
+      "accessed": "2026-12-29"
+    },
+    {
+      "id": "E039",
+      "author": "กรมชลประทาน (Royal Irrigation Department)",
+      "url": "https://water.rid.go.th/hwm/swq/sediment/RPSED/water-soil1.htm",
+      "version": "Agency page §4.3 and §5.3, surface-water classes; historical document; no legal applicability determination",
+      "rights": "Official page source citation, reuse not established",
+      "accessed": "2026-12-29"
+    },
+    {
+      "id": "E040",
+      "author": "กรมชลประทาน (Royal Irrigation Department)",
+      "url": "https://water.rid.go.th/hwm/imp/RidAreaUsing/info/Rule/rabaynum4.pdf",
+      "version": "Agency-hosted standards for wastewater discharged into irrigation waterways; historical document; no local compliance determination",
+      "rights": "Official page source citation, reuse not established",
+      "accessed": "2026-12-29"
+    }
+  ],
+  "selected_reference_boundaries": {
+    "scope": "FAO legacy interpretation subset only, not actual agricultural limits",
+    "salinity_ec_none_below": 0.7,
+    "salinity_ec_severe_above": 3,
+    "sar_0_to_3_low_ec": 0.2,
+    "sar_0_to_3_high_ec": 0.7,
+    "sar_3_to_6_low_ec": 0.3,
+    "sar_3_to_6_high_ec": 1.2,
+    "temperature_basis_C": 25
+  },
+  "fixtures": [
+    {
+      "id": "A",
+      "ec_dS_m": 0.1,
+      "sar": 1.5,
+      "expect_infiltration": "SEVERE_REFERENCE",
+      "expect_salinity": "NONE_REFERENCE"
+    },
+    {
+      "id": "B",
+      "ec_dS_m": 0.25,
+      "sar": 1.5,
+      "expect_infiltration": "INTERMEDIATE_REFERENCE",
+      "expect_salinity": "NONE_REFERENCE"
+    },
+    {
+      "id": "C",
+      "ec_dS_m": 0.25,
+      "sar": 4.5,
+      "expect_infiltration": "SEVERE_REFERENCE",
+      "expect_salinity": "NONE_REFERENCE"
+    },
+    {
+      "id": "D",
+      "ec_dS_m": 0.8,
+      "sar": 1.5,
+      "expect_infiltration": "NONE_REFERENCE",
+      "expect_salinity": "INTERMEDIATE_REFERENCE"
+    },
+    {
+      "id": "E",
+      "ec_dS_m": 0.25,
+      "sar": null,
+      "expect_infiltration": "HOLD",
+      "expect_salinity": "NONE_REFERENCE"
+    },
+    {
+      "id": "F",
+      "ec_dS_m": 0.25,
+      "sar": 3,
+      "expect_infiltration": "HOLD",
+      "expect_salinity": "NONE_REFERENCE"
+    }
+  ],
+  "actual_qualified_site_criteria": null,
+  "actual_site_water_SAR": null,
+  "actual_site_water_EC": null,
+  "actual_soil_infiltration": null,
+  "actual_agricultural_release": null,
+  "actual_LCOW": null
+}

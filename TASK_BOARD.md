@@ -135,3 +135,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M01I IN_PROGRESS: [active-condensation source audit](docs/AW_M01I_ACTIVE_COOLING_COMPARISON_2026-12-29.md), 21 test assertions; source numeric disagreements and boundary restrictions; actual local LCOW null.
 
 - AW-M02F IN_PROGRESS: [rice husk, straw, bagasse primary studies](docs/AW_M02F_AGRICULTURAL_RESIDUE_EVIDENCE_2026-12-29.md); 15 source/missingness assertions, only matched gross collection derived; actual material, quality, local LCOW null.
+
+- AW-M04E IN_PROGRESS: [scope-specific irrigation evidence counterexamples](docs/AW_M04E_IRRIGATION_REFERENCE_SCOPE_2026-12-29.md); 24 assertions, qualified local criteria/site/chemistry remain null.
