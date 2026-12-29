@@ -1,0 +1,633 @@
+{
+  "task_id": "AW-M03F",
+  "evidence": "SYNTHETIC_COUNTEREXAMPLES",
+  "rows": [
+    {
+      "id": "ONLY_UPFRONT_DIFFERENCE",
+      "a": {
+        "gross_annual_L": 1000,
+        "nonmaterial_capex_thb": 3000,
+        "replacement_every_years": 3,
+        "annual_electric_kWh": 100,
+        "electric_thb_per_kWh": 4,
+        "annual_fixed_om_thb": 200,
+        "internal_loss_fraction": 0.05,
+        "quality_reject_fraction": 0.1,
+        "delivery_loss_fraction": 0.05,
+        "lifetime_years": 3,
+        "scenario_id": "CANDIDATE_A",
+        "material_initial_thb": 1000
+      },
+      "b": {
+        "gross_annual_L": 1000,
+        "nonmaterial_capex_thb": 3000,
+        "replacement_every_years": 3,
+        "annual_electric_kWh": 100,
+        "electric_thb_per_kWh": 4,
+        "annual_fixed_om_thb": 200,
+        "internal_loss_fraction": 0.05,
+        "quality_reject_fraction": 0.1,
+        "delivery_loss_fraction": 0.05,
+        "lifetime_years": 3,
+        "scenario_id": "CANDIDATE_B",
+        "material_initial_thb": 3000
+      },
+      "result": {
+        "status": "SYNTHETIC_COMPARISON_ONLY",
+        "lower_numerical_LCOW": "A",
+        "a_lcow": 3.0860428231562254,
+        "b_lcow": 4.004064234734338,
+        "actual_ranking": null
+      },
+      "profiles": {
+        "a": {
+          "status": "MODEL_ONLY",
+          "lcow_thb_per_L": 3.0860428231562254,
+          "net_usable_L_sum": 2400,
+          "discounted_cost_thb": 6723.248029370478,
+          "discounted_usable_L": 2178.5984234963826,
+          "annual": [
+            {
+              "year": 1,
+              "net_usable_L": 800,
+              "electric_kWh": 100,
+              "thermal_kWh": 0,
+              "energy_cost_thb": 400,
+              "net_annual_cost_thb": 1000
+            },
+            {
+              "year": 2,
+              "net_usable_L": 800,
+              "electric_kWh": 100,
+              "thermal_kWh": 0,
+              "energy_cost_thb": 400,
+              "net_annual_cost_thb": 1000
+            },
+            {
+              "year": 3,
+              "net_usable_L": 800,
+              "electric_kWh": 100,
+              "thermal_kWh": 0,
+              "energy_cost_thb": 400,
+              "net_annual_cost_thb": 1000
+            }
+          ],
+          "fixture_status": "SYNTHETIC_ONLY",
+          "actual_lcow": null
+        },
+        "b": {
+          "status": "MODEL_ONLY",
+          "lcow_thb_per_L": 4.004064234734338,
+          "net_usable_L_sum": 2400,
+          "discounted_cost_thb": 8723.24802937048,
+          "discounted_usable_L": 2178.5984234963826,
+          "annual": [
+            {
+              "year": 1,
+              "net_usable_L": 800,
+              "electric_kWh": 100,
+              "thermal_kWh": 0,
+              "energy_cost_thb": 400,
+              "net_annual_cost_thb": 1000
+            },
+            {
+              "year": 2,
+              "net_usable_L": 800,
+              "electric_kWh": 100,
+              "thermal_kWh": 0,
+              "energy_cost_thb": 400,
+              "net_annual_cost_thb": 1000
+            },
+            {
+              "year": 3,
+              "net_usable_L": 800,
+              "electric_kWh": 100,
+              "thermal_kWh": 0,
+              "energy_cost_thb": 400,
+              "net_annual_cost_thb": 1000
+            }
+          ],
+          "fixture_status": "SYNTHETIC_ONLY",
+          "actual_lcow": null
+        }
+      }
+    },
+    {
+      "id": "REPLACE_EACH_YEAR",
+      "a": {
+        "gross_annual_L": 1000,
+        "nonmaterial_capex_thb": 3000,
+        "replacement_every_years": 1,
+        "annual_electric_kWh": 100,
+        "electric_thb_per_kWh": 4,
+        "annual_fixed_om_thb": 200,
+        "internal_loss_fraction": 0.05,
+        "quality_reject_fraction": 0.1,
+        "delivery_loss_fraction": 0.05,
+        "lifetime_years": 3,
+        "scenario_id": "CANDIDATE_A",
+        "material_initial_thb": 1000
+      },
+      "b": {
+        "gross_annual_L": 1000,
+        "nonmaterial_capex_thb": 3000,
+        "replacement_every_years": 3,
+        "annual_electric_kWh": 100,
+        "electric_thb_per_kWh": 4,
+        "annual_fixed_om_thb": 200,
+        "internal_loss_fraction": 0.05,
+        "quality_reject_fraction": 0.1,
+        "delivery_loss_fraction": 0.05,
+        "lifetime_years": 3,
+        "scenario_id": "CANDIDATE_B",
+        "material_initial_thb": 3000
+      },
+      "result": {
+        "status": "SYNTHETIC_COMPARISON_ONLY",
+        "lower_numerical_LCOW": "A",
+        "a_lcow": 3.939532117367169,
+        "b_lcow": 4.004064234734338,
+        "actual_ranking": null
+      },
+      "profiles": {
+        "a": {
+          "status": "MODEL_ONLY",
+          "lcow_thb_per_L": 3.939532117367169,
+          "net_usable_L_sum": 2400,
+          "discounted_cost_thb": 8582.65846020948,
+          "discounted_usable_L": 2178.5984234963826,
+          "annual": [
+            {
+              "year": 1,
+              "net_usable_L": 800,
+              "electric_kWh": 100,
+              "thermal_kWh": 0,
+              "energy_cost_thb": 400,
+              "net_annual_cost_thb": 2000
+            },
+            {
+              "year": 2,
+              "net_usable_L": 800,
+              "electric_kWh": 100,
+              "thermal_kWh": 0,
+              "energy_cost_thb": 400,
+              "net_annual_cost_thb": 2000
+            },
+            {
+              "year": 3,
+              "net_usable_L": 800,
+              "electric_kWh": 100,
+              "thermal_kWh": 0,
+              "energy_cost_thb": 400,
+              "net_annual_cost_thb": 1000
+            }
+          ],
+          "fixture_status": "SYNTHETIC_ONLY",
+          "actual_lcow": null
+        },
+        "b": {
+          "status": "MODEL_ONLY",
+          "lcow_thb_per_L": 4.004064234734338,
+          "net_usable_L_sum": 2400,
+          "discounted_cost_thb": 8723.24802937048,
+          "discounted_usable_L": 2178.5984234963826,
+          "annual": [
+            {
+              "year": 1,
+              "net_usable_L": 800,
+              "electric_kWh": 100,
+              "thermal_kWh": 0,
+              "energy_cost_thb": 400,
+              "net_annual_cost_thb": 1000
+            },
+            {
+              "year": 2,
+              "net_usable_L": 800,
+              "electric_kWh": 100,
+              "thermal_kWh": 0,
+              "energy_cost_thb": 400,
+              "net_annual_cost_thb": 1000
+            },
+            {
+              "year": 3,
+              "net_usable_L": 800,
+              "electric_kWh": 100,
+              "thermal_kWh": 0,
+              "energy_cost_thb": 400,
+              "net_annual_cost_thb": 1000
+            }
+          ],
+          "fixture_status": "SYNTHETIC_ONLY",
+          "actual_lcow": null
+        }
+      }
+    },
+    {
+      "id": "LOW_RECOVERY_ONLY",
+      "a": {
+        "gross_annual_L": 1000,
+        "nonmaterial_capex_thb": 3000,
+        "replacement_every_years": 3,
+        "annual_electric_kWh": 100,
+        "electric_thb_per_kWh": 4,
+        "annual_fixed_om_thb": 200,
+        "internal_loss_fraction": 0.05,
+        "quality_reject_fraction": 0.4,
+        "delivery_loss_fraction": 0.05,
+        "lifetime_years": 3,
+        "scenario_id": "CANDIDATE_A",
+        "material_initial_thb": 1000
+      },
+      "b": {
+        "gross_annual_L": 1000,
+        "nonmaterial_capex_thb": 3000,
+        "replacement_every_years": 3,
+        "annual_electric_kWh": 100,
+        "electric_thb_per_kWh": 4,
+        "annual_fixed_om_thb": 200,
+        "internal_loss_fraction": 0.05,
+        "quality_reject_fraction": 0.1,
+        "delivery_loss_fraction": 0.05,
+        "lifetime_years": 3,
+        "scenario_id": "CANDIDATE_B",
+        "material_initial_thb": 3000
+      },
+      "result": {
+        "status": "SYNTHETIC_COMPARISON_ONLY",
+        "lower_numerical_LCOW": "B",
+        "a_lcow": 4.937668517049961,
+        "b_lcow": 4.004064234734338,
+        "actual_ranking": null
+      },
+      "profiles": {
+        "a": {
+          "status": "MODEL_ONLY",
+          "lcow_thb_per_L": 4.937668517049961,
+          "net_usable_L_sum": 1500,
+          "discounted_cost_thb": 6723.248029370478,
+          "discounted_usable_L": 1361.6240146852392,
+          "annual": [
+            {
+              "year": 1,
+              "net_usable_L": 500,
+              "electric_kWh": 100,
+              "thermal_kWh": 0,
+              "energy_cost_thb": 400,
+              "net_annual_cost_thb": 1000
+            },
+            {
+              "year": 2,
+              "net_usable_L": 500,
+              "electric_kWh": 100,
+              "thermal_kWh": 0,
+              "energy_cost_thb": 400,
+              "net_annual_cost_thb": 1000
+            },
+            {
+              "year": 3,
+              "net_usable_L": 500,
+              "electric_kWh": 100,
+              "thermal_kWh": 0,
+              "energy_cost_thb": 400,
+              "net_annual_cost_thb": 1000
+            }
+          ],
+          "fixture_status": "SYNTHETIC_ONLY",
+          "actual_lcow": null
+        },
+        "b": {
+          "status": "MODEL_ONLY",
+          "lcow_thb_per_L": 4.004064234734338,
+          "net_usable_L_sum": 2400,
+          "discounted_cost_thb": 8723.24802937048,
+          "discounted_usable_L": 2178.5984234963826,
+          "annual": [
+            {
+              "year": 1,
+              "net_usable_L": 800,
+              "electric_kWh": 100,
+              "thermal_kWh": 0,
+              "energy_cost_thb": 400,
+              "net_annual_cost_thb": 1000
+            },
+            {
+              "year": 2,
+              "net_usable_L": 800,
+              "electric_kWh": 100,
+              "thermal_kWh": 0,
+              "energy_cost_thb": 400,
+              "net_annual_cost_thb": 1000
+            },
+            {
+              "year": 3,
+              "net_usable_L": 800,
+              "electric_kWh": 100,
+              "thermal_kWh": 0,
+              "energy_cost_thb": 400,
+              "net_annual_cost_thb": 1000
+            }
+          ],
+          "fixture_status": "SYNTHETIC_ONLY",
+          "actual_lcow": null
+        }
+      }
+    },
+    {
+      "id": "BOTH_ADVERSE",
+      "a": {
+        "gross_annual_L": 1000,
+        "nonmaterial_capex_thb": 3000,
+        "replacement_every_years": 1,
+        "annual_electric_kWh": 100,
+        "electric_thb_per_kWh": 4,
+        "annual_fixed_om_thb": 200,
+        "internal_loss_fraction": 0.05,
+        "quality_reject_fraction": 0.4,
+        "delivery_loss_fraction": 0.05,
+        "lifetime_years": 3,
+        "scenario_id": "CANDIDATE_A",
+        "material_initial_thb": 1000
+      },
+      "b": {
+        "gross_annual_L": 1000,
+        "nonmaterial_capex_thb": 3000,
+        "replacement_every_years": 3,
+        "annual_electric_kWh": 100,
+        "electric_thb_per_kWh": 4,
+        "annual_fixed_om_thb": 200,
+        "internal_loss_fraction": 0.05,
+        "quality_reject_fraction": 0.1,
+        "delivery_loss_fraction": 0.05,
+        "lifetime_years": 3,
+        "scenario_id": "CANDIDATE_B",
+        "material_initial_thb": 3000
+      },
+      "result": {
+        "status": "SYNTHETIC_COMPARISON_ONLY",
+        "lower_numerical_LCOW": "B",
+        "a_lcow": 6.30325138778747,
+        "b_lcow": 4.004064234734338,
+        "actual_ranking": null
+      },
+      "profiles": {
+        "a": {
+          "status": "MODEL_ONLY",
+          "lcow_thb_per_L": 6.30325138778747,
+          "net_usable_L_sum": 1500,
+          "discounted_cost_thb": 8582.65846020948,
+          "discounted_usable_L": 1361.6240146852392,
+          "annual": [
+            {
+              "year": 1,
+              "net_usable_L": 500,
+              "electric_kWh": 100,
+              "thermal_kWh": 0,
+              "energy_cost_thb": 400,
+              "net_annual_cost_thb": 2000
+            },
+            {
+              "year": 2,
+              "net_usable_L": 500,
+              "electric_kWh": 100,
+              "thermal_kWh": 0,
+              "energy_cost_thb": 400,
+              "net_annual_cost_thb": 2000
+            },
+            {
+              "year": 3,
+              "net_usable_L": 500,
+              "electric_kWh": 100,
+              "thermal_kWh": 0,
+              "energy_cost_thb": 400,
+              "net_annual_cost_thb": 1000
+            }
+          ],
+          "fixture_status": "SYNTHETIC_ONLY",
+          "actual_lcow": null
+        },
+        "b": {
+          "status": "MODEL_ONLY",
+          "lcow_thb_per_L": 4.004064234734338,
+          "net_usable_L_sum": 2400,
+          "discounted_cost_thb": 8723.24802937048,
+          "discounted_usable_L": 2178.5984234963826,
+          "annual": [
+            {
+              "year": 1,
+              "net_usable_L": 800,
+              "electric_kWh": 100,
+              "thermal_kWh": 0,
+              "energy_cost_thb": 400,
+              "net_annual_cost_thb": 1000
+            },
+            {
+              "year": 2,
+              "net_usable_L": 800,
+              "electric_kWh": 100,
+              "thermal_kWh": 0,
+              "energy_cost_thb": 400,
+              "net_annual_cost_thb": 1000
+            },
+            {
+              "year": 3,
+              "net_usable_L": 800,
+              "electric_kWh": 100,
+              "thermal_kWh": 0,
+              "energy_cost_thb": 400,
+              "net_annual_cost_thb": 1000
+            }
+          ],
+          "fixture_status": "SYNTHETIC_ONLY",
+          "actual_lcow": null
+        }
+      }
+    },
+    {
+      "id": "UNKNOWN_REPLACEMENT_LIFETIME",
+      "a": {
+        "gross_annual_L": 1000,
+        "nonmaterial_capex_thb": 3000,
+        "replacement_every_years": null,
+        "annual_electric_kWh": 100,
+        "electric_thb_per_kWh": 4,
+        "annual_fixed_om_thb": 200,
+        "internal_loss_fraction": 0.05,
+        "quality_reject_fraction": 0.1,
+        "delivery_loss_fraction": 0.05,
+        "lifetime_years": 3,
+        "scenario_id": "CANDIDATE_A",
+        "material_initial_thb": 1000
+      },
+      "b": {
+        "gross_annual_L": 1000,
+        "nonmaterial_capex_thb": 3000,
+        "replacement_every_years": 3,
+        "annual_electric_kWh": 100,
+        "electric_thb_per_kWh": 4,
+        "annual_fixed_om_thb": 200,
+        "internal_loss_fraction": 0.05,
+        "quality_reject_fraction": 0.1,
+        "delivery_loss_fraction": 0.05,
+        "lifetime_years": 3,
+        "scenario_id": "CANDIDATE_B",
+        "material_initial_thb": 3000
+      },
+      "result": {
+        "status": "BLOCKED_COMPARISON",
+        "reason": "missing/no usable water"
+      },
+      "profiles": {
+        "a": {
+          "status": "BLOCKED_DATA",
+          "lcow_thb_per_L": null,
+          "actual_lcow": null
+        },
+        "b": {
+          "status": "MODEL_ONLY",
+          "lcow_thb_per_L": 4.004064234734338,
+          "net_usable_L_sum": 2400,
+          "discounted_cost_thb": 8723.24802937048,
+          "discounted_usable_L": 2178.5984234963826,
+          "annual": [
+            {
+              "year": 1,
+              "net_usable_L": 800,
+              "electric_kWh": 100,
+              "thermal_kWh": 0,
+              "energy_cost_thb": 400,
+              "net_annual_cost_thb": 1000
+            },
+            {
+              "year": 2,
+              "net_usable_L": 800,
+              "electric_kWh": 100,
+              "thermal_kWh": 0,
+              "energy_cost_thb": 400,
+              "net_annual_cost_thb": 1000
+            },
+            {
+              "year": 3,
+              "net_usable_L": 800,
+              "electric_kWh": 100,
+              "thermal_kWh": 0,
+              "energy_cost_thb": 400,
+              "net_annual_cost_thb": 1000
+            }
+          ],
+          "fixture_status": "SYNTHETIC_ONLY",
+          "actual_lcow": null
+        }
+      }
+    },
+    {
+      "id": "ZERO_USABLE",
+      "a": {
+        "gross_annual_L": 1000,
+        "nonmaterial_capex_thb": 3000,
+        "replacement_every_years": 3,
+        "annual_electric_kWh": 100,
+        "electric_thb_per_kWh": 4,
+        "annual_fixed_om_thb": 200,
+        "internal_loss_fraction": 0.05,
+        "quality_reject_fraction": 0.9,
+        "delivery_loss_fraction": 0.05,
+        "lifetime_years": 3,
+        "scenario_id": "CANDIDATE_A",
+        "material_initial_thb": 1000
+      },
+      "b": {
+        "gross_annual_L": 1000,
+        "nonmaterial_capex_thb": 3000,
+        "replacement_every_years": 3,
+        "annual_electric_kWh": 100,
+        "electric_thb_per_kWh": 4,
+        "annual_fixed_om_thb": 200,
+        "internal_loss_fraction": 0.05,
+        "quality_reject_fraction": 0.1,
+        "delivery_loss_fraction": 0.05,
+        "lifetime_years": 3,
+        "scenario_id": "CANDIDATE_B",
+        "material_initial_thb": 3000
+      },
+      "result": {
+        "status": "BLOCKED_COMPARISON",
+        "reason": "missing/no usable water"
+      },
+      "profiles": {
+        "a": {
+          "status": "NO_USABLE_WATER",
+          "lcow_thb_per_L": null,
+          "net_usable_L_sum": 0,
+          "discounted_cost_thb": 6723.248029370478,
+          "discounted_usable_L": 0,
+          "annual": [
+            {
+              "year": 1,
+              "net_usable_L": 0,
+              "electric_kWh": 100,
+              "thermal_kWh": 0,
+              "energy_cost_thb": 400,
+              "net_annual_cost_thb": 1000
+            },
+            {
+              "year": 2,
+              "net_usable_L": 0,
+              "electric_kWh": 100,
+              "thermal_kWh": 0,
+              "energy_cost_thb": 400,
+              "net_annual_cost_thb": 1000
+            },
+            {
+              "year": 3,
+              "net_usable_L": 0,
+              "electric_kWh": 100,
+              "thermal_kWh": 0,
+              "energy_cost_thb": 400,
+              "net_annual_cost_thb": 1000
+            }
+          ],
+          "fixture_status": "SYNTHETIC_ONLY",
+          "actual_lcow": null
+        },
+        "b": {
+          "status": "MODEL_ONLY",
+          "lcow_thb_per_L": 4.004064234734338,
+          "net_usable_L_sum": 2400,
+          "discounted_cost_thb": 8723.24802937048,
+          "discounted_usable_L": 2178.5984234963826,
+          "annual": [
+            {
+              "year": 1,
+              "net_usable_L": 800,
+              "electric_kWh": 100,
+              "thermal_kWh": 0,
+              "energy_cost_thb": 400,
+              "net_annual_cost_thb": 1000
+            },
+            {
+              "year": 2,
+              "net_usable_L": 800,
+              "electric_kWh": 100,
+              "thermal_kWh": 0,
+              "energy_cost_thb": 400,
+              "net_annual_cost_thb": 1000
+            },
+            {
+              "year": 3,
+              "net_usable_L": 800,
+              "electric_kWh": 100,
+              "thermal_kWh": 0,
+              "energy_cost_thb": 400,
+              "net_annual_cost_thb": 1000
+            }
+          ],
+          "fixture_status": "SYNTHETIC_ONLY",
+          "actual_lcow": null
+        }
+      }
+    }
+  ],
+  "actual_cost": null,
+  "actual_ranking": null,
+  "input_main": "88409d0f778342a6bb9da8e58788a5bfef1c92da"
+}

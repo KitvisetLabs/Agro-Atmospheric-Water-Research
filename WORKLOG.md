@@ -70,3 +70,6 @@
 
 ## 2026-12-29 — AW-M02D revise E024 evidence scope through the Abhidhamma research method
 - [Claim → alternative → source Methods → narrower conclusion → next check](docs/AW_M02D_ENERGY_BOUNDARY_REVISION_2026-12-29.md): grid draw during desorption when PV assistance is present; full device energy not established. Eight cases and 14 negative/positive checks; no measured actual energy, usable water, or cost.
+
+## 2026-12-29 — AW-M03F counterexample to low-price guarantee
+- [Claim → alternatives → negative tests → narrow conclusion](docs/AW_M03F_COUNTEREXAMPLE_COST_REVERSAL_2026-12-29.md) using prior LCOW model, hypothetical quality loss/replacement reversals and data-blocked cases; six in-memory scenario results and 12 stored tests. Actual ranking null; continue all 8 lanes and real evidence.

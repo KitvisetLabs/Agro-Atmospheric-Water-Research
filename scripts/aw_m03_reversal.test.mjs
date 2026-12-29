@@ -1,0 +1,12 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {buildMaterialFixture,evaluateFixture,compareFixtures} from './aw_m03_reversal.mjs';
+const rows=JSON.parse(readFileSync(new URL('../models/aw_m03_reversal_synthetic.json',import.meta.url),'utf8')).rows;
+for(const r of rows)test(r.id,()=>{let actual=compareFixtures(r.a,r.b);assert.deepEqual(actual,r.result);if(actual.status==='SYNTHETIC_COMPARISON_ONLY')assert.equal(actual.actual_ranking,null)});
+test('lower material price alone not sufficient',()=>{assert.equal(rows[0].result.lower_numerical_LCOW,'A');assert.equal(rows[3].result.lower_numerical_LCOW,'B')});
+test('quality causes reversal on its own',()=>assert.equal(rows[2].result.lower_numerical_LCOW,'B'));
+test('replacement booked only before end of life',()=>assert.deepEqual(buildMaterialFixture(rows[1].a).input.years.map(y=>y.replacement_thb),[1000,1000,0]));
+test('incompatible horizon blocked',()=>assert.equal(compareFixtures(rows[0].a,{...rows[0].b,lifetime_years:5}).status,'BLOCKED_COMPARISON'));
+test('losses above total rejected',()=>assert.throws(()=>evaluateFixture({...rows[0].a,quality_reject_fraction:1})));
+test('unknown input not zero',()=>assert.equal(evaluateFixture({...rows[0].a,annual_electric_kWh:null}).status,'BLOCKED_DATA'));

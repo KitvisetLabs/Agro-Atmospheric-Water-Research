@@ -115,3 +115,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M02C IN_PROGRESS: [minimum-work vapor reference](docs/AW_M02C_EXERGY_REFERENCE_2026-12-29.md), 25 states, 20 independent numerical cross-checks; fog and passive heat sink distinct, actual device energy/quality unknown.
 
 - AW-M02D IN_PROGRESS: [E024 boundary revision and separate energy ledger](docs/AW_M02D_ENERGY_BOUNDARY_REVISION_2026-12-29.md), original source Methods checked; study SEC grid/desorption-only when PV assists; 8 fixtures/14 checks, actual full-cycle energy/usable water unknown.
+
+- AW-M03F IN_PROGRESS [material-cost reversal](docs/AW_M03F_COUNTEREXAMPLE_COST_REVERSAL_2026-12-29.md) six synthetic comparisons, quality/lifetime counterexamples, actual life and usable water unknown.
