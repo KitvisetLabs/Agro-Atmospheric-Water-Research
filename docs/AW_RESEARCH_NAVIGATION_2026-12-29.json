@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "82c02b1e6e7bad9763b132d801b96e031a5fefd7",
-  "coverage": "279 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "2530f01bedbfaf300d81a4a867215ca01f23a344",
+  "coverage": "284 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -3362,6 +3362,66 @@
       ],
       "scripts": [
         "scripts/aw_g03am_kirkuk_annual_cost_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04AX",
+      "document": "docs/AW_M04AX_VOC_TRANSFER_SCOPE.md",
+      "program": "AW-M04",
+      "records": [
+        "docs/aw_m04ax_voc_transfer_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04ax_voc_transfer_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02BL",
+      "document": "docs/AW_M02BL_EVAPORATIVE_COOLER_WATER_BOUND.md",
+      "program": "AW-M02",
+      "records": [
+        "docs/aw_m02bl_evaporative_cooler_water_bound.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02bl_evaporative_cooler_water_bound.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01BK",
+      "document": "docs/AW_M01BK_GALAPAGOS_FOG_TIME_SCOPE.md",
+      "program": "AW-M01",
+      "records": [
+        "docs/aw_m01bk_galapagos_fog_time_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01bk_galapagos_fog_time_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03BQ",
+      "document": "docs/AW_M03BQ_MICROBEAD_WASH_UPTAKE.md",
+      "program": "AW-M03",
+      "records": [
+        "docs/aw_m03bq_microbead_wash_uptake.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03bq_microbead_wash_uptake.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03AN",
+      "document": "docs/AW_G03AN_COST_DISPLAY_INTERVAL_SCOPE.md",
+      "program": "AW-G03",
+      "records": [
+        "data/aw_g03an_cost_display_interval_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03an_cost_display_interval_scope.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -8008,6 +8068,83 @@
         "actual_accepted_lcow"
       ],
       "declared_status": null
+    },
+    {
+      "path": "docs/aw_m04ax_voc_transfer_scope.json",
+      "blob": "0556d8053c66d6cbe58f5839ee8ceef88d7e6161",
+      "top_level_fields": [
+        "source",
+        "controlled_temperature_c",
+        "controlled_rh_percent",
+        "reported_transfer_drivers",
+        "scenario",
+        "actual_concentrations",
+        "actual_acceptance"
+      ],
+      "declared_status": null
+    },
+    {
+      "path": "docs/aw_m02bl_evaporative_cooler_water_bound.json",
+      "blob": "f45cbb9453dedbc0f0d2f184f091d08e643a634a",
+      "top_level_fields": [
+        "source",
+        "reported_peak_l_day",
+        "annual_estimate_l_day",
+        "collector_area_m2",
+        "conditional_peak_l_m2_day",
+        "conditional_average_l_m2_day",
+        "source_cooling_water",
+        "toy_cooling_makeup_l",
+        "toy_total_water_balance_l",
+        "actual_makeup_l",
+        "actual_water_origin_fraction",
+        "actual_accepted_l"
+      ],
+      "declared_status": null
+    },
+    {
+      "path": "docs/aw_m01bk_galapagos_fog_time_scope.json",
+      "blob": "73f9c9ca5d86533a442077b2172c5e2367c02f9d",
+      "top_level_fields": [
+        "source",
+        "study_days",
+        "estimated_fog_mm",
+        "reported_mean_mm_day",
+        "conditional_mean_all48",
+        "conditional_implied_days",
+        "actual_collector_valid_days",
+        "actual_accepted_water"
+      ],
+      "declared_status": null
+    },
+    {
+      "path": "docs/aw_m03bq_microbead_wash_uptake.json",
+      "blob": "bf87815cbe63e3f6783b3cda307f31c44fb7fe27",
+      "top_level_fields": [
+        "source",
+        "formulations",
+        "before_first_hour_g_g",
+        "after_first_hour_g_g",
+        "relative_retained_uptake",
+        "separate_immersion_after_4h_g_g",
+        "actual_salt_mass_loss",
+        "actual_accepted_l"
+      ],
+      "declared_status": null
+    },
+    {
+      "path": "data/aw_g03an_cost_display_interval_scope.json",
+      "blob": "11bcd03dda211507b4f46a5326c3b1cbdd6e3114",
+      "top_level_fields": [
+        "id",
+        "status",
+        "source",
+        "reported",
+        "rounding_assumption",
+        "daily_intervals",
+        "limits"
+      ],
+      "declared_status": "conditional_counterexample_not_actual_cost"
     }
   ],
   "snapshot_blob_index": {
@@ -8856,6 +8993,21 @@
     "scripts/aw_m04aw_microbead_actual_ion_scope.test.mjs": "6878a8d2d726cc8695f8d0fe5f2b6fcf44555328",
     "docs/AW_G03AM_KIRKUK_ANNUAL_COST_SCOPE.md": "d9eba71e28b99cb5d9a964975a3d4cb83575ade0",
     "docs/aw_g03am_kirkuk_annual_cost_scope.json": "7528bf38131e0a58f12edf5542bb757434515b42",
-    "scripts/aw_g03am_kirkuk_annual_cost_scope.test.mjs": "81480045bb99e77584459c4651338217c207b4b0"
+    "scripts/aw_g03am_kirkuk_annual_cost_scope.test.mjs": "81480045bb99e77584459c4651338217c207b4b0",
+    "docs/AW_M04AX_VOC_TRANSFER_SCOPE.md": "6ac1883734face8b0fe61f893594aeb928d1dec9",
+    "docs/aw_m04ax_voc_transfer_scope.json": "0556d8053c66d6cbe58f5839ee8ceef88d7e6161",
+    "scripts/aw_m04ax_voc_transfer_scope.test.mjs": "6638b5dd8c201218617774c147ca94a87352d1c4",
+    "docs/AW_M02BL_EVAPORATIVE_COOLER_WATER_BOUND.md": "251c01de7c0f7bfdb7bf9b8b3dc14d22ae7fca42",
+    "docs/aw_m02bl_evaporative_cooler_water_bound.json": "f45cbb9453dedbc0f0d2f184f091d08e643a634a",
+    "scripts/aw_m02bl_evaporative_cooler_water_bound.test.mjs": "664c9c03b8361d4cbb29756950fa5c0b76763e90",
+    "docs/AW_M01BK_GALAPAGOS_FOG_TIME_SCOPE.md": "fc92bbcc171fcd62376c8b8c1848dba2dd90737c",
+    "docs/aw_m01bk_galapagos_fog_time_scope.json": "73f9c9ca5d86533a442077b2172c5e2367c02f9d",
+    "scripts/aw_m01bk_galapagos_fog_time_scope.test.mjs": "9a8c08acb03173ab77e49c7c52bc32202200a3f5",
+    "docs/AW_M03BQ_MICROBEAD_WASH_UPTAKE.md": "94d923e56f5090e09ff501b575586aca242ffedd",
+    "docs/aw_m03bq_microbead_wash_uptake.json": "bf87815cbe63e3f6783b3cda307f31c44fb7fe27",
+    "scripts/aw_m03bq_microbead_wash_uptake.test.mjs": "34b5f042b09524de102a2f0de32abf631f37eb26",
+    "docs/AW_G03AN_COST_DISPLAY_INTERVAL_SCOPE.md": "6fc2ffa87dd016c116c34c48bc7bae9a5708a7c3",
+    "data/aw_g03an_cost_display_interval_scope.json": "11bcd03dda211507b4f46a5326c3b1cbdd6e3114",
+    "scripts/aw_g03an_cost_display_interval_scope.test.mjs": "cfeeb2941fecc50b42b7b61038a33160cd725062"
   }
 }
