@@ -1,0 +1,17 @@
+{
+  "source": "https://doi.org/10.1016/j.colsurfa.2026.140866",
+  "reported_vapor_mg_cm2_h": 20.14,
+  "reported_fog_g_cm2_h": 2.26,
+  "reported_average_cooling_C": 6.58,
+  "reported_max_cooling_C": 15,
+  "simulated_other_sample_cooling_C": 17,
+  "synthetic_fog_duty": [
+    0,
+    0.005,
+    0.01
+  ],
+  "actual_inlet_fog_mass": null,
+  "actual_matched_duration": null,
+  "actual_usable_L": null,
+  "local": null
+}

@@ -349,3 +349,6 @@
 
 ## 2026-12-29 — AW-M01AA Cold-region frost-dominant passive collector return versus dew transfer
 - [Cold-region frost-dominant passive collector return versus dew transfer](docs/AW_M01AA_FROST_DEW_TRANSFER_2026-12-29.md): primary field panel conditions, active-night selection and frost/dew premium reversal.
+
+## 2026-12-29 — AW-M01AB Bioinspired fog versus vapor collection rate and occurrence threshold
+- [Bioinspired fog versus vapor collection rate and occurrence threshold](docs/AW_M01AB_BIOFABRIC_FOG_VAPOR_2026-12-29.md): 2026 primary source unit normalization and hypothetical event-share sensitivity.

@@ -304,3 +304,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M03Z: Nanoporous membrane outdoor yield versus projected annual material cost](docs/AW_M03Z_NANOPOROUS_STORAGE_COST_2026-12-29.md) — 2026 membrane storage result separated from global annual projection and price of material.
 
 - [AW-M01AA: Cold-region frost-dominant passive collector return versus dew transfer](docs/AW_M01AA_FROST_DEW_TRANSFER_2026-12-29.md) — 61 valid winter nights dominated by frost; material premium supported only under same accepted yield and duty.
+
+- [AW-M01AB: Bioinspired fog versus vapor collection rate and occurrence threshold](docs/AW_M01AB_BIOFABRIC_FOG_VAPOR_2026-12-29.md) — separate high-humidity and fog rates differ by two orders of magnitude; mixed-duty inference needs inlet and accepted yield measurements.

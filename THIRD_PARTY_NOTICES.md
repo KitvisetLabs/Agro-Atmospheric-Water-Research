@@ -339,3 +339,6 @@ Chao, Liu, Zhou, Wei, Li, Yang, Wang, Du & Yan, Chemical Engineering Journal 534
 
 ## AW-M01AA sources
 Forouzandeh, Ghaneian, Abouee Mehrizi, Fallahzadeh & Ebrahimi, Cold Regions Science and Technology 246:104864 (May 2026), https://doi.org/10.1016/j.coldregions.2026.104864; indexed abstract and section snippets, rights unverified and numerical facts only.
+
+## AW-M01AB sources
+Han, Zhang, Cheng, Tuo, Wang & Ma, Colloids and Surfaces A (2026), https://doi.org/10.1016/j.colsurfa.2026.140866, indexed publisher abstracts and highlights, rights unverified; factual values only, no fabrication instructions.
