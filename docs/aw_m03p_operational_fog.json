@@ -1,0 +1,59 @@
+{
+  "source": {
+    "doi": "10.1016/j.jaridenv.2024.105174",
+    "annual_mean_L_m2_day": [
+      {
+        "year": 2020,
+        "rate": 1.6
+      },
+      {
+        "year": 2021,
+        "rate": 6
+      },
+      {
+        "year": 2022,
+        "rate": 3.9
+      }
+    ],
+    "mentioned_collection_years": 4,
+    "unreported_fourth_mean": null,
+    "peak_month": {
+      "month": "2021-04",
+      "rate": 21
+    },
+    "historical_2007_single_year_rate": 7,
+    "interviews_and_WQI": true,
+    "source_groundwater_pollution": true,
+    "actual_cost": null,
+    "field_series": null
+  },
+  "derived": {
+    "max_min_annual_ratio": 3.75,
+    "april_vs_2021_mean": 3.5,
+    "conditional_annual_volumes_L_m2": [
+      585.6,
+      2190,
+      1423.5
+    ],
+    "year2020_days": 366,
+    "other_days": 365
+  },
+  "synthetic": {
+    "fixed_cost_currency_unit_m2_year": 100,
+    "accepted_fraction": 1,
+    "cost_per_gross_L": [
+      0.17076502732240437,
+      0.045662100456621,
+      0.07024938531787847
+    ],
+    "year2020_to_2021_ratio": 3.7397540983606556,
+    "second_case_2020_fraction": 0.5,
+    "second_case_cost": 0.34153005464480873
+  },
+  "local": {
+    "actual_field_rate": null,
+    "actual_service_acceptance": null,
+    "actual_paid_cost": null,
+    "LCOW": null
+  }
+}

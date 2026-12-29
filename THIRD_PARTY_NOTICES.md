@@ -200,3 +200,6 @@ Do not interpret an empty table as confirmation that the repository contains no 
 
 ## AW-M01R sources
 - E081 Shakeel Ahmad, Abdul Rahim Siddiqui, Kaijie Yang (bibliographic record; PDF renders Kajie), Ming Zhou, Hafiz Muhammad Ali, Rifan Hardian, Gyorgy Szekely, Dan Daniel, Shu Yang, Qiaoqiang Gan, [Advanced Materials 36,2404037 (2024)](https://doi.org/10.1002/adma.202404037), [publisher PDF](https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/adma.202404037), p2 pp5–6/Figs3–4; Wiley copyright, no reused figures or fabrication instructions, only facts and original arithmetic. Accessed 2026-12-29.
+
+## AW-M03P sources
+- E082 Moussa Ait el Kadi, Lhoussaine Bouchaou, Giulio Castelli, Viviana Re, Yusuf Çakmakçı, Elena Bresci, Mohammed Hssaissone, [Journal of Arid Environments 222,105174 (2024)](https://doi.org/10.1016/j.jaridenv.2024.105174), publisher Highlights/Abstract/Results/Challenges excerpts; [institutional metadata](https://flore.unifi.it/handle/2158/1358184) states all rights reserved, full version gated. Limited facts and independent arithmetic only. Accessed 2026-12-29.

@@ -199,3 +199,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M03O IN_PROGRESS: [PV water cogeneration actual-model NPV reproduction](docs/AW_M03O_PV_AWG_NPV_REPRODUCTION_2026-12-29.md); actual and extrapolated volumes separated; source $0.33/$0.28 model reproduced with independent discounting; Thai full cost null.
 
 - AW-M01R IN_PROGRESS: [Radiative dew drainage duration and coating lifetime boundary](docs/AW_M01R_RADIATIVE_DRAINAGE_DURATION_2026-12-29.md); actual test comparison and durability extrapolation scope; paid costs and local quality null.
+
+- AW-M03P IN_PROGRESS: [Operational fog interannual variance and paid cost risk](docs/AW_M03P_OPERATIONAL_FOG_INTERANNUAL_2026-12-29.md); primary follow-up on Morocco project; interannual not identical equipment or local predictor; four-year report three stated values.

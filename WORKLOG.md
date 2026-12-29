@@ -202,3 +202,6 @@
 
 ## 2026-12-29 — AW-M01R Radiative dew drainage duration and coating lifetime boundary
 - [Radiative dew drainage duration and coating lifetime boundary](docs/AW_M01R_RADIATIVE_DRAINAGE_DURATION_2026-12-29.md): Ahmad et al. 2024 indoor/outdoor source results and independent rate/lifetime ratios.
+
+## 2026-12-29 — AW-M03P Operational fog interannual variance and paid cost risk
+- [Operational fog interannual variance and paid cost risk](docs/AW_M03P_OPERATIONAL_FOG_INTERANNUAL_2026-12-29.md): Ait el Kadi et al. 2024 original operational study, annual/monthly differences and independent cost sensitivity.

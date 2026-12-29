@@ -1,0 +1,13 @@
+# AW-M03P — long-run operational fog variation and cost risk
+
+L1/L6/L7/L8, AW-M03M and AW-G03. [Ait el Kadi et al., J. Arid Environments 222,105174 (2024)](https://doi.org/10.1016/j.jaridenv.2024.105174), publisher Results and Challenges excerpts. Source reports actual operation of CloudFisher technology in Sidi Ifni, Morocco; relates to historic [project source-chain](AW_M03M_MOROCCO_COST_CHAIN_2026-12-29.md) but different time/technology, no equal-system trend or inherited prices. Article describes four-year data but visible annual means only 2020 1.6, 2021 6.0, 2022 3.9 L/m²/day; fourth not acquired. Source highest monthly April 2021 21 L/m²/day and historic 2007 single-year 7, not same comparison design. Across three reported years ratio 6/1.6=3.75, monthly peak vs same annual mean 3.5. Real variability cannot be represented by a constant best day. Source WQI and community interviews supplement yield evidence; source flags groundwater pollution and reliance on irregular fog, no general water release proof.
+
+## Original conditional cost-risk screen
+
+If the three annual means applied throughout full calendar years on the same area basis, rounded implied year volumes are 585.6, 2190 and 1423.5 L/m² respectively (2020 leap year 366 days). Not measured annual totals. An invented annual cost 100 accounting units/m² (not historical quote), equal 100% acceptable water, produces 0.17077, 0.04566, 0.07025 units/L; low/high years differ ~3.74×. In an invented half-accepted low-year case, cost increases to 0.34153 units/L before any extra handling. Actual cost, recovery, delivery and downtime unavailable; no fixed-cost assumption verified locally. Comparing historical 2015 costs with later output cannot establish actual Morocco LCOW because accounting boundaries and equipment differ.
+
+## Method and next work
+
+[Paṭṭhāna 1.1 §§27.1,34.1](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.1_root-pli-ms.json) motivates decomposing enabling conditions and accepting adverse findings. Source multi-year variation rebuts a one-year feasibility screen, and an actual yield range produces conditional fixed-cost sensitivity. Keep farmer demand, alternate service and independent qualified water quality explicit. Next time-ordered usable litres, paid costs, maintenance, water-source mix and conservation, not foreign cost assumptions; no design, site performance, local water safety or price claim.
+
+[Selected facts and independent cost screen](aw_m03p_operational_fog.json); run `node --test scripts/aw_m03_operational_fog.test.mjs`.
