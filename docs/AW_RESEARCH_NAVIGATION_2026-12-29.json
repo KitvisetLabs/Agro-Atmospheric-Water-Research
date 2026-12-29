@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "41b662715a31ebc7222aa07b6f8bfdb32a410deb",
-  "coverage": "309 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "c44cd455b11dc218452a88ee8a9d9fa98da0ed81",
+  "coverage": "314 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -3722,6 +3722,66 @@
       ],
       "scripts": [
         "scripts/aw_g03as_bagheri_fixed_energy_crossover.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01BQ",
+      "document": "docs/AW_M01BQ_DHOFAR_FILTER_SEASON_SCOPE.md",
+      "program": "AW-M01",
+      "records": [
+        "docs/aw_m01bq_dhofar_filter_season_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01bq_dhofar_filter_season_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02BR",
+      "document": "docs/AW_M02BR_KUWAIT_TEC_FIELD_MODEL_SCOPE.md",
+      "program": "AW-M02",
+      "records": [
+        "docs/aw_m02br_kuwait_tec_field_model_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02br_kuwait_tec_field_model_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03BW",
+      "document": "docs/AW_M03BW_SHCP_CYCLE_TEXTURAL_SCOPE.md",
+      "program": "AW-M03",
+      "records": [
+        "docs/aw_m03bw_shcp_cycle_textural_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03bw_shcp_cycle_textural_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04BD",
+      "document": "docs/AW_M04BD_ATACAMA_FIRST_FLUSH_ACIDITY_SCOPE.md",
+      "program": "AW-M04",
+      "records": [
+        "docs/aw_m04bd_atacama_first_flush_acidity_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04bd_atacama_first_flush_acidity_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03AT",
+      "document": "docs/AW_G03AT_KUWAIT_PROTOTYPE_CAPITAL_SCOPE.md",
+      "program": "AW-G03",
+      "records": [
+        "docs/aw_g03at_kuwait_prototype_capital_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03at_kuwait_prototype_capital_scope.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -8814,6 +8874,81 @@
         "actual_accepted"
       ],
       "declared_status": "in_progress_source_scope"
+    },
+    {
+      "path": "docs/aw_m01bq_dhofar_filter_season_scope.json",
+      "blob": "ed195abb30d06715e7f917dcfa17210ea8ea615c",
+      "top_level_fields": [
+        "id",
+        "status",
+        "source",
+        "reported",
+        "derived",
+        "rain_partition",
+        "annual_collection",
+        "actual_accepted"
+      ],
+      "declared_status": "in_progress_source_scope"
+    },
+    {
+      "path": "docs/aw_m02br_kuwait_tec_field_model_scope.json",
+      "blob": "ab1eb9fbc2d2c646fc9e80472cee6bbee8a0cfd5",
+      "top_level_fields": [
+        "id",
+        "status",
+        "source",
+        "reported",
+        "derived",
+        "actual_comparable_energy",
+        "actual_annual",
+        "actual_accepted"
+      ],
+      "declared_status": "in_progress_source_scope"
+    },
+    {
+      "path": "docs/aw_m03bw_shcp_cycle_textural_scope.json",
+      "blob": "9a1c05408a3a0334f0b4396efdcaa41f9023254c",
+      "top_level_fields": [
+        "id",
+        "status",
+        "source",
+        "reported",
+        "derived",
+        "actual_qualified_liquid",
+        "actual_field_life"
+      ],
+      "declared_status": "in_progress_source_scope"
+    },
+    {
+      "path": "docs/aw_m04bd_atacama_first_flush_acidity_scope.json",
+      "blob": "dff1dd563b56b415decf19229f1ac4050a3926c2",
+      "top_level_fields": [
+        "id",
+        "status",
+        "source",
+        "reported",
+        "derived",
+        "actual_sample_exceedance_count",
+        "actual_qualified",
+        "independent_campaigns"
+      ],
+      "declared_status": "in_progress_source_scope"
+    },
+    {
+      "path": "docs/aw_g03at_kuwait_prototype_capital_scope.json",
+      "blob": "938e3bc59ebc085ecb47ce94941823db0bc62afc",
+      "top_level_fields": [
+        "id",
+        "status",
+        "source",
+        "reported",
+        "toy",
+        "derived",
+        "actual_lifetime",
+        "actual_full_cost",
+        "actual_accepted"
+      ],
+      "declared_status": "in_progress_source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -9752,6 +9887,21 @@
     "scripts/aw_m04bc_namibia_tds_fluoride_scope.test.mjs": "542511b29197cc2840727ec289f85c96f92d195c",
     "docs/AW_G03AS_BAGHERI_FIXED_ENERGY_CROSSOVER.md": "2c4b9808246f53e0a082efa77f977b1249c10a67",
     "docs/aw_g03as_bagheri_fixed_energy_crossover.json": "d8bd878aad720d0b3eba5d2b94d341ac91062b05",
-    "scripts/aw_g03as_bagheri_fixed_energy_crossover.test.mjs": "7ba044e65efe0ca07140bf896edebcd12d2b1b48"
+    "scripts/aw_g03as_bagheri_fixed_energy_crossover.test.mjs": "7ba044e65efe0ca07140bf896edebcd12d2b1b48",
+    "docs/AW_M01BQ_DHOFAR_FILTER_SEASON_SCOPE.md": "4757734f956b0d2dd2bb2f128e449b486d401194",
+    "docs/aw_m01bq_dhofar_filter_season_scope.json": "ed195abb30d06715e7f917dcfa17210ea8ea615c",
+    "scripts/aw_m01bq_dhofar_filter_season_scope.test.mjs": "9b9ad64746f71a828e0cf7993b9d9362ac7cbdc4",
+    "docs/AW_M02BR_KUWAIT_TEC_FIELD_MODEL_SCOPE.md": "5010bd9e8d9411b430b337cdf67e64bc85f37b71",
+    "docs/aw_m02br_kuwait_tec_field_model_scope.json": "ab1eb9fbc2d2c646fc9e80472cee6bbee8a0cfd5",
+    "scripts/aw_m02br_kuwait_tec_field_model_scope.test.mjs": "efbcd260b9cc8188823cdbc37ebdeb57cc399102",
+    "docs/AW_M03BW_SHCP_CYCLE_TEXTURAL_SCOPE.md": "c763d2c6c4bba6640ad0429141bad51348165ba9",
+    "docs/aw_m03bw_shcp_cycle_textural_scope.json": "9a1c05408a3a0334f0b4396efdcaa41f9023254c",
+    "scripts/aw_m03bw_shcp_cycle_textural_scope.test.mjs": "0cfabe0eecaace4c9cbedd491916e42168b680e0",
+    "docs/AW_M04BD_ATACAMA_FIRST_FLUSH_ACIDITY_SCOPE.md": "4ca28dfff8f4bcf137e9949eb3d38e8485026cab",
+    "docs/aw_m04bd_atacama_first_flush_acidity_scope.json": "dff1dd563b56b415decf19229f1ac4050a3926c2",
+    "scripts/aw_m04bd_atacama_first_flush_acidity_scope.test.mjs": "ecda8df9ed51420e28939309336ab3ee868503af",
+    "docs/AW_G03AT_KUWAIT_PROTOTYPE_CAPITAL_SCOPE.md": "de09b9bc1e0973906407d362293bb912f824ba96",
+    "docs/aw_g03at_kuwait_prototype_capital_scope.json": "938e3bc59ebc085ecb47ce94941823db0bc62afc",
+    "scripts/aw_g03at_kuwait_prototype_capital_scope.test.mjs": "3e05c1ece3113d4550020c7cd71e32ce6be3b3d3"
   }
 }
