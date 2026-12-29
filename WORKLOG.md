@@ -637,3 +637,6 @@
 - [Building sorbent film durability and economic quality gate](docs/AW-M04AE-BUILDING-FILM-SAFETY-COST-2026-12-29.md): 48-day payback cannot be inferred from material price alone; 60/200-cycle and polluted uptake checks do not establish total water quality.
 
 - 2026-12-29 ICT: Research owner Kanutsanan Pongpanna; refreshed navigation at `1986c5891b046dc3de8659599e321ae62e0a4fb5`; 188 packets, 573 blob identities, 190 records. Exact sources, quality and deployment boundaries retained.
+
+## 2026-12-29 — AW-M01AQ Thai TEC prototype actual low yield and arithmetic audit
+- [Thai TEC prototype actual low yield and arithmetic audit](docs/AW-M01AQ-KMUTNB-TEC-NEGATIVE-RESULT-2026-12-29.md): three eight-hour mean119.2 mL, actual versus computed 85.94% not printed92.03%, no 20L/day success.

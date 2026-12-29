@@ -461,3 +461,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M01AP IN_PROGRESS: [Cactus fog crop delivery and incoming-flux boundary](docs/AW-M01AP-CACTUS-FOG-IRRIGATION-2026-12-29.md); obtain matched projected area, fog flux, atmospheric origin and actual root-zone water balance.
 
 - AW-M04AE IN_PROGRESS: [Building sorbent film durability and economic quality gate](docs/AW-M04AE-BUILDING-FILM-SAFETY-COST-2026-12-29.md); verify source accounting, actual site moisture and accepted irrigation water.
+
+- AW-M01AQ IN_PROGRESS: [Thai TEC prototype actual low yield and arithmetic audit](docs/AW-M01AQ-KMUTNB-TEC-NEGATIVE-RESULT-2026-12-29.md); obtain duty-integrated electricity and natural-air mass balance; preserve low-yield result.

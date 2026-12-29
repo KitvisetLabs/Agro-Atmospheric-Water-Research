@@ -1,0 +1,5 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+const read=()=>JSON.parse(readFileSync(new URL('../docs/aw_m01aq_kmutnb_tec_negative_result.json',import.meta.url),'utf8'));
+const d=read(),r=d.reported;const avg=r.collected_mL.reduce((a,b)=>a+b,0)/3;test("experimental mean and daily target gap",()=>{assert(Math.abs(avg-119.2)<1e-8);assert(Math.abs(avg/1000/r.target_L_day-.00596)<1e-9);assert(r.prior_lower_rh_trial_mL===1);assert(Math.abs(avg/r.trial_hours-14.9)<1e-9)});test("condensation arithmetic mismatch",()=>{assert(Math.abs(avg/r.printed_condensation_model_mL*100-85.940879596)<1e-7);assert(Math.abs(avg/r.printed_condensation_model_mL*100-r.printed_efficiency_pct)>6);assert(Math.abs(avg/r.lower_temperature_model_mL*100-22.21808015)<1e-6)});test("conditional power not metered energy",()=>{assert(Math.abs(r.reported_total_W*r.trial_hours/1000-2.1968712)<1e-9);assert(Math.abs(r.reported_total_W*8/avg-18.4301275)<1e-6);assert(d.actual_lcow===null);assert(d.unknown.length===5)})

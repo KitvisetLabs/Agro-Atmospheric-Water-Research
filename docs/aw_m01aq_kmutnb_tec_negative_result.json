@@ -1,0 +1,33 @@
+{
+  "status": "THAI_STUDENT_PROTOTYPE_NEGATIVE_RESULT",
+  "source": {
+    "authors": "Pikarut, Wongcharee, Dokpromla",
+    "project": "AM-2567-005, academic 2024",
+    "url": "https://mae.eng.kmutnb.ac.th/projects/cmoi2lo6s0010ncyrxlqtgt9l",
+    "pdf": "https://mae.eng.kmutnb.ac.th/api/files/projects/cmoi2lo6s0010ncyrxlqtgt9l/FINAL-AM-2568-005-2a59fd80.Final_file.043011.pdf",
+    "accessed": "2026-12-29",
+    "pages": "printed 66–72 / PDF84–90"
+  },
+  "reported": {
+    "target_L_day": 20,
+    "trial_hours": 8,
+    "collected_mL": [
+      112.6,
+      127.9,
+      117.1
+    ],
+    "prior_lower_rh_trial_mL": 1,
+    "printed_condensation_model_mL": 138.7,
+    "printed_efficiency_pct": 92.03,
+    "lower_temperature_model_mL": 536.5,
+    "reported_total_W": 274.6089
+  },
+  "unknown": [
+    "actual duty integrated electricity",
+    "air mass vs volume and density",
+    "ambient vs controlled humidity source",
+    "quality and approved water",
+    "field operation"
+  ],
+  "actual_lcow": null
+}

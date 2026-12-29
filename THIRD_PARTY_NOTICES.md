@@ -600,3 +600,6 @@ Original source navigation tool; uses only existing indexed records and owner co
 
 ## AW-M04AE sources
 - Yuechao Chao, Junwei Liu, Zhihua Zhou, Yahui Du, Hailu Wei, Haibin Yang, Xueqing Yang, Cheng Wang, Zhenzhong Zeng, Hongzhi Cui, Jinyue Yan (2026), Solar-Driven Bifunctional Adsorption-Storage Films for Ultra-Fast Dehumidification and Freshwater Supply in Low-Carbon Buildings, https://doi.org/10.1002/advs.76145 ; institution record https://ira.lib.polyu.edu.hk/handle/10397/122164 CC BY 4.0, original analysis only, accessed 2026-12-29.
+
+## AW-M01AQ sources
+- ชานนท์ พิการัตน์ (Chanon Pikarut), เวทิศ วงชารี (Vatid Wongcharee), สุนิธิ ดอกพรมลา (Suniti Dokpromla), advisor Sawangtit Srikitsuwan, KMUTNB undergraduate project AM-2567-005 (academic 2024), https://mae.eng.kmutnb.ac.th/projects/cmoi2lo6s0010ncyrxlqtgt9l ; primary thesis PDF https://mae.eng.kmutnb.ac.th/api/files/projects/cmoi2lo6s0010ncyrxlqtgt9l/FINAL-AM-2568-005-2a59fd80.Final_file.043011.pdf#page=87 (Table4.3/4.4 and §4.4.2; accessed 2026-12-29; university copyright, factual reference, no code, student identifiers or figures reproduced).

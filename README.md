@@ -474,3 +474,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M01AP: Cactus fog crop delivery and incoming-flux boundary](docs/AW-M01AP-CACTUS-FOG-IRRIGATION-2026-12-29.md) — wind-tunnel fog flux not field irrigation or dew calendar rate.
 
 - [AW-M04AE: Building sorbent film durability and economic quality gate](docs/AW-M04AE-BUILDING-FILM-SAFETY-COST-2026-12-29.md) — durability endpoints distinct; dehumidification and water payback separate.
+
+- [AW-M01AQ: Thai TEC prototype actual low yield and arithmetic audit](docs/AW-M01AQ-KMUTNB-TEC-NEGATIVE-RESULT-2026-12-29.md) — Thai primary thesis three eight-hour trials and source arithmetic.
