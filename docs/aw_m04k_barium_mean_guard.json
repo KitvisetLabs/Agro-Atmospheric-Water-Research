@@ -1,0 +1,75 @@
+{
+  "source": {
+    "E084": {
+      "abstract_url": "https://scholar.afit.edu/etd/8265/",
+      "chemical_sample_count": 15,
+      "barium_mean_mg_L": 0.16,
+      "reported_bacteria_CFU_mL_range": [
+        200,
+        2300
+      ],
+      "raw_samples": null,
+      "source_reference_exceedance_claim": "abstract asserts all listed metals exceed guidance; comparator/aggregation not specified in abstract",
+      "full_pdf_accessed": false
+    },
+    "E085": {
+      "reference_mg_L": 2,
+      "scope": "US public drinking-water MCL"
+    },
+    "E086": {
+      "reference_mg_L": 1.3,
+      "scope": "WHO drinking-water guideline"
+    }
+  },
+  "derived": {
+    "conditional_mean_fraction_EPA": 0.08,
+    "conditional_mean_fraction_WHO": 0.12307692307692307,
+    "conditional_sum_of_concentrations_ug_L": 2400,
+    "conditional_max_number_exceedances": [
+      1,
+      1
+    ]
+  },
+  "synthetic": {
+    "all_below_ug_L": [
+      160,
+      160,
+      160,
+      160,
+      160,
+      160,
+      160,
+      160,
+      160,
+      160,
+      160,
+      160,
+      160,
+      160,
+      160
+    ],
+    "one_above_ug_L": [
+      2200,
+      18,
+      14,
+      14,
+      14,
+      14,
+      14,
+      14,
+      14,
+      14,
+      14,
+      14,
+      14,
+      14,
+      14
+    ]
+  },
+  "local": {
+    "quality": null,
+    "actual_criterion": null,
+    "accepted_water": null,
+    "release": null
+  }
+}

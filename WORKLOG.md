@@ -208,3 +208,6 @@
 
 ## 2026-12-29 — AW-M02N Capillary interfacial enthalpy and rate boundary
 - [Capillary interfacial enthalpy and rate boundary](docs/AW_M02N_CAPILLARY_ENTHALPY_BOUNDARY_2026-12-29.md): Chen et al. 2026 primary article abstract and Results excerpt; units, theoretical day and energy-ledger tests.
+
+## 2026-12-29 — AW-M04K Raw condensate barium mean and exceedance nonidentifiability
+- [Raw condensate barium mean and exceedance nonidentifiability](docs/AW_M04K_BARIUM_MEAN_GUARD_2026-12-29.md): Stanley 2025 AFIT public civilian water-quality thesis abstract, EPA and WHO reference values, original nonidentification proof.
