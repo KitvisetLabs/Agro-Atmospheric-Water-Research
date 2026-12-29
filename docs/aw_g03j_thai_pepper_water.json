@@ -1,0 +1,39 @@
+{
+  "source": "https://li01.tci-thaijo.org/index.php/atj/article/view/263127",
+  "pdf": "https://li01.tci-thaijo.org/index.php/atj/article/download/263127/179925/1085174",
+  "plants_per_method": 360,
+  "events_per_month_fig3": [
+    12,
+    8,
+    10,
+    6
+  ],
+  "drip_mean_L_per_event": [
+    288,
+    316,
+    292,
+    311
+  ],
+  "ditch_mean_L_per_event": [
+    647,
+    945,
+    793,
+    1071
+  ],
+  "source_abstract_drip_L_p_month": [
+    0.59,
+    0.79
+  ],
+  "source_abstract_ditch_L_p_month": [
+    1.62,
+    2.72
+  ],
+  "source_reported_saving_pct": 68.2,
+  "reported_MayJune_drip_month_L_range": [
+    2538,
+    3456
+  ],
+  "actual_raw_total_L": null,
+  "actual_local_AWG_L": null,
+  "actual_accepted_L": null
+}

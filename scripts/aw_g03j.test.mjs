@@ -1,0 +1,5 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+const read=()=>JSON.parse(readFileSync(new URL('../docs/aw_g03j_thai_pepper_water.json',import.meta.url),'utf8'));
+test("event-weighted month calculations differ from printed per-plant month",()=>{const d=read(),n=d.events_per_month_fig3,a=d.drip_mean_L_per_event,b=d.ditch_mean_L_per_event;assert(n.reduce((s,x)=>s+x,0)===36);assert(a[0]*n[0]===3456);assert(a[0]*n[0]/d.plants_per_method===9.6);assert(a[0]*n[0]/d.plants_per_method>d.source_abstract_drip_L_p_month[1]*12);assert(a[1]*n[1]===2528);assert(d.reported_MayJune_drip_month_L_range[0]===2538);assert(b[0]*n[0]===7764&&b[1]*n[1]===7560);});test("weighted quantities are provisional not a corrected raw dataset",()=>{const d=read(),f=x=>x.reduce((s,v,i)=>s+v*d.events_per_month_fig3[i],0);assert(f(d.drip_mean_L_per_event)===10770);assert(f(d.ditch_mean_L_per_event)===29680);assert(Math.abs((1-f(d.drip_mean_L_per_event)/f(d.ditch_mean_L_per_event))*100-63.71293800539084)<1e-9);assert(d.actual_raw_total_L===null&&d.actual_local_AWG_L===null&&d.actual_accepted_L===null);});

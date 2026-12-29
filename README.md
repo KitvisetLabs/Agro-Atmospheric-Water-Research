@@ -284,3 +284,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M02U: Fog pilot arithmetic conflict changes reported efficiency rank](docs/AW_M02U_NIEBLAS_PILOT_RANK_CONFLICT_2026-12-29.md) — primary project interim report raw volume/area conflicts with printed rates, reversing traditional/innovative order.
 
 - [AW-M04Q: Actual lettuce fog-water trial: feedwater versus harvested crop endpoints](docs/AW_M04Q_FOG_LETTUCE_QUALITY_ENDPOINTS_2026-12-29.md) — crop trial observed yield but feedwater copper and EC exceptions, non-detection versus leaf accumulation, and scope discrepancies.
+
+- [AW-G03J: Thai pepper field irrigation event versus monthly requirement](docs/AW_G03J_THAI_PEPPER_WATER_DENOMINATOR_2026-12-29.md) — actual Thai trial shows irrigation-event averages cannot size monthly machine supply; reported reduction not reproduced from rounded event means.

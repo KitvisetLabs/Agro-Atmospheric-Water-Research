@@ -319,3 +319,6 @@
 
 ## 2026-12-29 — AW-M04Q Actual lettuce fog-water trial: feedwater versus harvested crop endpoints
 - [Actual lettuce fog-water trial: feedwater versus harvested crop endpoints](docs/AW_M04Q_FOG_LETTUCE_QUALITY_ENDPOINTS_2026-12-29.md): primary CC BY crop experiment adverse evidence and independent endpoint ratios; no local or safety release.
+
+## 2026-12-29 — AW-G03J Thai pepper field irrigation event versus monthly requirement
+- [Thai pepper field irrigation event versus monthly requirement](docs/AW_G03J_THAI_PEPPER_WATER_DENOMINATOR_2026-12-29.md): primary Thai field plot source with visual Figure 3 event counts and independent weighted totals.

@@ -312,3 +312,6 @@ LIFE NIEBLAS Action C2 project implementation record https://lifenieblas.com/act
 
 ## AW-M04Q sources
 Albornoz, Vilches, del Río & Carter, Horticulturae 10(9),957 (7 Sep 2024), https://doi.org/10.3390/horticulturae10090957, publisher open access CC BY; factual numbers and original analysis only.
+
+## AW-G03J sources
+Jolanun, Wongpankamol, Ngoenkhamkhong, Panya, Sitthisuntikul & Yossuck, Agriculture & Technology RMUTI Journal 6(1):82–95 (2025), https://li01.tci-thaijo.org/index.php/atj/article/view/263127 and https://li01.tci-thaijo.org/index.php/atj/article/download/263127/179925/1085174#page=7; CC BY-NC-ND 4.0 source, limited factual numbers and independent calculations, no reproduced figures.
