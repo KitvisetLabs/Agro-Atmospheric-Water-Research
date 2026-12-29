@@ -934,3 +934,6 @@
 
 ## 2026-12-30 — AW-M01BL Tenerife fog gauge, calendar and wet-hour scope
 - [Tenerife fog gauge, calendar and wet-hour scope](docs/AW_M01BL_TENERIFE_GAUGE_TIME_SCOPE.md): Tenerife fog gauge, calendar and wet-hour scope; reported observations and conditional checks, not a local result.
+
+## 2026-12-30 — AW-M02BM Abu Dhabi active cooling seasonal energy and bypass boundary
+- [Abu Dhabi active cooling seasonal energy and bypass boundary](docs/AW_M02BM_ABUDHABI_PAIRED_ENERGY_SCOPE.md): Abu Dhabi active cooling seasonal energy and bypass boundary; reported observations and conditional checks, not a local result.

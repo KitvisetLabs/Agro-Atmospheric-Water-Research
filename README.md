@@ -671,3 +671,5 @@ Use [CITATION.cff](CITATION.cff) for the owner-led original research repository 
 - [AW-G03AN: Peak and annual cost display intervals](docs/AW_G03AN_COST_DISPLAY_INTERVAL_SCOPE.md) — Peak versus annual reported cost rounding intervals.
 
 - [AW-M01BL: Tenerife fog gauge, calendar and wet-hour scope](docs/AW_M01BL_TENERIFE_GAUGE_TIME_SCOPE.md) — Tenerife fog gauge, calendar and wet-hour scope.
+
+- [AW-M02BM: Abu Dhabi active cooling seasonal energy and bypass boundary](docs/AW_M02BM_ABUDHABI_PAIRED_ENERGY_SCOPE.md) — Abu Dhabi active cooling seasonal energy and bypass boundary.

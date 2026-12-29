@@ -891,3 +891,6 @@ Agrawal and Kumar (2025), DOI https://doi.org/10.1016/j.jwpe.2025.108237 (biblio
 
 ## AW-M01BL sources
 Ritter, Regalado, Guerra (2015), Water 7:3306–3319. DOI https://doi.org/10.3390/w7073306, §3.2 and Fig4, access 2026-12-30 ICT. Numerical facts/original calculations only.
+
+## AW-M02BM sources
+Khalaf, Lopez Ferber, Martins, Chiesa, Calvet (2024), CSCEE 10:100855, DOI https://doi.org/10.1016/j.cscee.2024.100855, §2, conclusion. Publisher open access, license subtype not verified; derived numerical facts only.

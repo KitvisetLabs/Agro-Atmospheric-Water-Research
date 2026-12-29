@@ -1,0 +1,28 @@
+{
+  "id": "AW-M02BM",
+  "status": "in_progress_source_scope",
+  "source": "https://doi.org/10.1016/j.cscee.2024.100855",
+  "reported": {
+    "single": {
+      "l_day": 467,
+      "kwh_l": 0.58
+    },
+    "dual": {
+      "l_day": 1143,
+      "kwh_l": 0.31
+    },
+    "winter": {
+      "l_day": 500,
+      "kwh_l": 0.49
+    }
+  },
+  "conditional_kwh_day": [
+    270.86,
+    354.33,
+    245
+  ],
+  "tank_float_l": 12,
+  "filtration_bypassed": true,
+  "paired_actual_total_kwh": null,
+  "accepted_water": null
+}
