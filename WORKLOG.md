@@ -448,3 +448,6 @@
 
 ## 2026-12-29 — AW-M03AH Ecuador fog towers: measured unit output versus system projection
 - [Ecuador fog towers: measured unit output versus system projection](docs/AW_M03AH_ECUADOR_TOWER_PROJECTION_2026-12-29.md): Tables2/7 agree 26179.92m3, text29179.92; 48×80×365=1401.6m3 synthetic peak ceiling vs proposed26577.84; no guaranteed cost-benefit.
+
+## 2026-12-29 — AW-M04V Ecuador fog tower sampled water: source versus finished-water criteria
+- [Ecuador fog tower sampled water: source versus finished-water criteria](docs/AW_M04V_ECUADOR_RAW_QUALITY_GATE_2026-12-29.md): color26 vs source table 15/75, pH5.11 vs6–9 source range, fecal4.5 vs absence, COD<10 cannot prove<4 and EC units mismatch.

@@ -353,3 +353,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-G03R IN_PROGRESS: [Chulamani regional water and rice source conflicts: AWG demand gate](docs/AW_G03R_KC_DISTRICT_SOURCE_GATE_2026-12-29.md); verify visual tables and district registry, independently measured actual water needs and qualified existing supply; Na Pho and Na Phu distinct.
 
 - AW-M03AH IN_PROGRESS: [Ecuador fog towers: measured unit output versus system projection](docs/AW_M03AH_ECUADOR_TOWER_PROJECTION_2026-12-29.md); resolve projected tower unit and crop demand arithmetic, verify daily records and safe water costs.
+
+- AW-M04V IN_PROGRESS: [Ecuador fog tower sampled water: source versus finished-water criteria](docs/AW_M04V_ECUADOR_RAW_QUALITY_GATE_2026-12-29.md); independent use-specific sample certificate and accepted volume after treatment; do not assume raw collected litres.

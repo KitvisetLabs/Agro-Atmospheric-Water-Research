@@ -366,3 +366,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-G03R: Chulamani regional water and rice source conflicts: AWG demand gate](docs/AW_G03R_KC_DISTRICT_SOURCE_GATE_2026-12-29.md) — reciprocal exact KC district extracts disagree on area, wells and implied productivity; do not size water systems from unvalidated counts.
 
 - [AW-M03AH: Ecuador fog towers: measured unit output versus system projection](docs/AW_M03AH_ECUADOR_TOWER_PROJECTION_2026-12-29.md) — actual community tower reports 20–80L/day, while modeled 553.71m³ per tower-year implies 19× reported peak.
+
+- [AW-M04V: Ecuador fog tower sampled water: source versus finished-water criteria](docs/AW_M04V_ECUADOR_RAW_QUALITY_GATE_2026-12-29.md) — actual Table6 reports raw sample color, pH and fecal indicators with censored COD; source-water and finished-water standards not interchangeable.

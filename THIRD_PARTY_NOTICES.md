@@ -432,3 +432,6 @@ Original source navigation tool; uses only existing indexed records and owner co
 
 ## AW-M03AH sources
 - David Vinicio Carrera-Villacrés, Fabián Rodríguez-Espinosa, Theofilos Toulkeridis, [Sustainability 15(12):9237](https://doi.org/10.3390/su15129237), 7 Jun 2023, §§4.1–4.2, Tables2/5/7 and conclusion, accessed 29 Dec; publisher open article, license subtype not verified, numerical facts and original calculations only.
+
+## AW-M04V sources
+- David Vinicio Carrera-Villacrés, Fabián Rodríguez-Espinosa, Theofilos Toulkeridis, [Sustainability 15:9237](https://doi.org/10.3390/su15129237), 7 Jun 2023, §4.1 Table6, accessed 29 Dec; numeric facts only. Source comparison columns INEN1108/TULSMA as printed, not verified current regulations or applicable local standards.
