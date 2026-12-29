@@ -376,3 +376,5 @@
 
 ## 2026-12-29 — AW-M04T Storage service depends on production chronology, not annual total
 - [Storage service depends on production chronology, not annual total](docs/AW_M04T_STORAGE_CHRONOLOGY_2026-12-29.md): six exact four-day permutations enumerated, served 20–40 L under same aggregate 40 L and nominal 10 L capacity; adverse empty-first and no-storage scenarios.
+
+- AW-M01AC tooling regression now directly reads the query descriptor, validates sample null paths against indexed bytes, and uses corrected common-source pin (not a field result).
