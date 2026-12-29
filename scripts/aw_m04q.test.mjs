@@ -1,0 +1,5 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+const read=()=>JSON.parse(readFileSync(new URL('../docs/aw_m04q_fog_lettuce_endpoints.json',import.meta.url),'utf8'));
+test("water acceptance and crop observation differ",()=>{const d=read();assert(d.water_EC_dS_m[0]>d.source_referenced_EC_threshold&&d.water_EC_dS_m[1]<d.source_referenced_EC_threshold);assert(Math.abs(d.water_Cu_mg_L/d.source_referenced_irrigation_Cu_limit-7.5)<1e-9);assert(Math.abs(d.leaf_Cu_FW_mg_kg[0]/d.leaf_Cu_DW_mg_kg[0]-.05)<1e-9);assert(Math.abs(d.leaf_Cu_FW_mg_kg[1]/d.leaf_Cu_DW_mg_kg[1]-.05)<1e-9);assert(d.source_water_nondetect_leaf_detect.length===3);});test("unresolved metadata prevents normalized crop water claim",()=>{const d=read();assert(d.pool_counts.methods*2===d.pool_counts.abstract);assert(d.cycle2_minmax_C[0]>d.cycle2_minmax_C[1]);assert(Math.abs(d.fresh_weight_g_plant[0]-d.fresh_weight_g_plant[1]-12.93)<1e-9);assert(d.actual_crop_water_use_L===null&&d.actual_batch_acceptance===null&&d.local_result===null);});

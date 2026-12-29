@@ -316,3 +316,6 @@
 
 ## 2026-12-29 — AW-M02U Fog pilot arithmetic conflict changes reported efficiency rank
 - [Fog pilot arithmetic conflict changes reported efficiency rank](docs/AW_M02U_NIEBLAS_PILOT_RANK_CONFLICT_2026-12-29.md): actual source reported interim meter totals, alternative arithmetic and unresolved rank; no field replication.
+
+## 2026-12-29 — AW-M04Q Actual lettuce fog-water trial: feedwater versus harvested crop endpoints
+- [Actual lettuce fog-water trial: feedwater versus harvested crop endpoints](docs/AW_M04Q_FOG_LETTUCE_QUALITY_ENDPOINTS_2026-12-29.md): primary CC BY crop experiment adverse evidence and independent endpoint ratios; no local or safety release.

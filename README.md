@@ -282,3 +282,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M01Z: Three-year fog collector cost and impact-area ranking reversal](docs/AW_M01Z_NIEBLAS_FOG_COST_RANKING_2026-12-29.md) — actual project reported monitoring and hardware costs show highest per-area output not automatically cheapest per usable liter.
 
 - [AW-M02U: Fog pilot arithmetic conflict changes reported efficiency rank](docs/AW_M02U_NIEBLAS_PILOT_RANK_CONFLICT_2026-12-29.md) — primary project interim report raw volume/area conflicts with printed rates, reversing traditional/innovative order.
+
+- [AW-M04Q: Actual lettuce fog-water trial: feedwater versus harvested crop endpoints](docs/AW_M04Q_FOG_LETTUCE_QUALITY_ENDPOINTS_2026-12-29.md) — crop trial observed yield but feedwater copper and EC exceptions, non-detection versus leaf accumulation, and scope discrepancies.

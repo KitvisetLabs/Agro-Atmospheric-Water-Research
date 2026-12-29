@@ -1,0 +1,39 @@
+{
+  "source": "https://doi.org/10.3390/horticulturae10090957",
+  "water_EC_dS_m": [
+    0.83,
+    0.48
+  ],
+  "source_referenced_EC_threshold": 0.5,
+  "water_Cu_mg_L": 1.5,
+  "source_referenced_irrigation_Cu_limit": 0.2,
+  "leaf_Cu_DW_mg_kg": [
+    27,
+    43
+  ],
+  "leaf_Cu_FW_mg_kg": [
+    1.35,
+    2.15
+  ],
+  "source_water_nondetect_leaf_detect": [
+    "Cd",
+    "Hg",
+    "Pb"
+  ],
+  "fresh_weight_g_plant": [
+    68.18,
+    55.25
+  ],
+  "pool_counts": {
+    "abstract": 20,
+    "methods": 10,
+    "figure": 20
+  },
+  "cycle2_minmax_C": [
+    10.53,
+    2.56
+  ],
+  "actual_crop_water_use_L": null,
+  "actual_batch_acceptance": null,
+  "local_result": null
+}

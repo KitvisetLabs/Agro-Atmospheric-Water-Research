@@ -271,3 +271,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M01Z IN_PROGRESS: [Three-year fog collector cost and impact-area ranking reversal](docs/AW_M01Z_NIEBLAS_FOG_COST_RANKING_2026-12-29.md); compare matched site collector output, life, storage, labor, fog/rain attribution and actual accepted volume.
 
 - AW-M02U IN_PROGRESS: [Fog pilot arithmetic conflict changes reported efficiency rank](docs/AW_M02U_NIEBLAS_PILOT_RANK_CONFLICT_2026-12-29.md); reconcile collector population, meter totals and impact area with dated project report before comparison.
+
+- AW-M04Q IN_PROGRESS: [Actual lettuce fog-water trial: feedwater versus harvested crop endpoints](docs/AW_M04Q_FOG_LETTUCE_QUALITY_ENDPOINTS_2026-12-29.md); obtain batch-linked water and crop quality, independent controls and corrected experiment metadata before transfer.
