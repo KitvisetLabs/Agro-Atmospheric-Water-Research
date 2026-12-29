@@ -543,3 +543,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M03BF IN_PROGRESS: [Three measured self-regulating condensation windows](docs/AW_M03BF_SELF_REGULATING_WINDOWS.md); obtain matched whole-device tests and accepted-water yields.
 
 - AW-M02BA IN_PROGRESS: [MIL-100 Fe first-to-third cycle capacity versus release](docs/AW_M02BA_MIL100_CYCLE_CAPACITY.md); measure desorbed and collected mass across long cycles.
+
+- AW-M01AZ IN_PROGRESS: [Morocco fog mesh field ranking and mixed rain scope](docs/AW_M01AZ_MOROCCO_MESH_SCOPE.md); compare matched pure-fog volumes and actual replacement costs.

@@ -1,0 +1,22 @@
+{
+  "doi": "10.4209/aaqr.2016.12.0528",
+  "months": 19,
+  "events": [
+    159,
+    141
+  ],
+  "fogDays": 245,
+  "observedDays": 554,
+  "likelyRainEventFractions": [
+    0.19,
+    0.28
+  ],
+  "likelyRainDayFractions": [
+    0.19,
+    0.37
+  ],
+  "dualMeshFactor": 1.5,
+  "dualGridFactor": 2,
+  "actualFogOnly": null,
+  "actualCost": null
+}

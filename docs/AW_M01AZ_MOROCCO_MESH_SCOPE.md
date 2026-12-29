@@ -1,0 +1,7 @@
+# AW-M01AZ — Field mesh comparison under mixed precipitation
+
+Owner/workstream AW-M01, IN_PROGRESS. Schunk et al. (2018; full eight authors in notices), [primary pp.246,250–251](https://doi.org/10.4209/aaqr.2016.12.0528), measured two periods over 19 months: 159 and 141 events; 245/554 calendar days with fog (44.22%). Remote-station proxies marked 19% and 28% of events, versus 19% and 37% of fog days, as likely rain affected. The onsite gauge also captured fog, so measured liquid is fog plus rain, not separable by these percentages. The ranking varied by event; hail dual, spacer and regular hail were high performers; a 2D net can be competitive. No major structural failure reported during study, not a guaranteed lifetime.
+
+The authors identify dual material burdens +50% net and twice supporting grids. Original synthetic cost comparison: common costs 100 units, regular mesh20/grid30 gives total150; dual 100+30+60=190 before extra labor. Dual needs >19/15 times accepted volume to reduce equal-period cost in that toy. Not a measured material quote or output ratio. Missing rain separation, quality fractions, site costs and lifetime prevent a farm recommendation. Source retrieved 2026-12-29, copyright notice retained, license unresolved, numerical facts and original arithmetic only.
+
+Run `node --test scripts/aw_m01az_morocco_mesh_scope.test.mjs`. Next verify matched full-system costs and usable collection from fog-only windows; no weather station mission or construction approval.

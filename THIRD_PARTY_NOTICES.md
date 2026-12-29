@@ -723,3 +723,6 @@ Rachid Safoui et al. 2024 https://doi.org/10.1088/2631-8695/ad970a primary IOP a
 
 ## AW-M02BA sources
 Roberto Di Pietro, Roberta De Salvo, Antonio Fotia, Andrea Frazzica, Vincenza Brancato and Elpida Piperopoulos, https://doi.org/10.1016/j.jwpe.2026.111046, §3.3, accessed 2026-12-29. Publisher factual results only; license not established, no copied article, graphics or code.
+
+## AW-M01AZ sources
+Christian Schunk, Peter Trautwein, Herbert Hruschka, Ernst Frost, Leslie Dodson, Aissa Derhem, Jamila Bargach, Annette Menzel (2018), https://doi.org/10.4209/aaqr.2016.12.0528 pp.246,250–251, primary PDF https://aaqr.org/articles/aaqr-16-12-fog-0528.pdf accessed 2026-12-29. Copyright Taiwan Association for Aerosol Research; factual values only, license not resolved.

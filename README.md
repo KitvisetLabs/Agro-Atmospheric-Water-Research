@@ -559,3 +559,5 @@ Use [CITATION.cff](CITATION.cff) for the owner-led original research repository 
 - [AW-M03BF: Three measured self-regulating condensation windows](docs/AW_M03BF_SELF_REGULATING_WINDOWS.md) — three measured electrical-water windows with duration and acceptance boundaries.
 
 - [AW-M02BA: MIL-100 Fe first-to-third cycle capacity versus release](docs/AW_M02BA_MIL100_CYCLE_CAPACITY.md) — matched 303 K sorption cycle evidence and conditional replacement cost.
+
+- [AW-M01AZ: Morocco fog mesh field ranking and mixed rain scope](docs/AW_M01AZ_MOROCCO_MESH_SCOPE.md) — 19-month operational comparative mesh study with rain and event denominators.

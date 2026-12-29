@@ -764,3 +764,6 @@
 
 ## 2026-12-29 — AW-M02BA MIL-100 Fe first-to-third cycle capacity versus release
 - [MIL-100 Fe first-to-third cycle capacity versus release](docs/AW_M02BA_MIL100_CYCLE_CAPACITY.md): three paired plateaus and exact loss/relative premium controls.
+
+## 2026-12-29 — AW-M01AZ Morocco fog mesh field ranking and mixed rain scope
+- [Morocco fog mesh field ranking and mixed rain scope](docs/AW_M01AZ_MOROCCO_MESH_SCOPE.md): source event denominators and conditional material cost hurdle.
