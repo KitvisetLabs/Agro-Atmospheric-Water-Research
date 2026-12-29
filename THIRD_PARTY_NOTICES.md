@@ -450,3 +450,6 @@ Original source navigation tool; uses only existing indexed records and owner co
 
 ## AW-M03AJ sources
 - Marina Micari, Xuekui Duan, Kumar Varoon Agrawal (2023), Journal of Membrane Science 672, 121437, https://doi.org/10.1016/j.memsci.2023.121437 ; CC BY-NC-ND 4.0 https://creativecommons.org/licenses/by-nc-nd/4.0/ ; accessed 2026-12-29. Citation of factual values, original arithmetic only; no source figures, text, model code or datasets redistributed.
+
+## AW-G03S sources
+- Elliott Sadowski, Evans Mbonimpa, Christopher M. Chini (2023), PLOS Water 2(6) e0000133 https://doi.org/10.1371/journal.pwat.0000133 ; published version CC0 https://creativecommons.org/publicdomain/zero/1.0/ ; accessed 2026-12-29. Original scenario arithmetic, no source map or data copied.

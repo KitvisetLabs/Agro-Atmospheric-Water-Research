@@ -365,3 +365,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M01AI IN_PROGRESS: [Field dew wiping: added water versus added energy and maintenance](docs/AW_M01AI_DEW_WIPING_INCREMENTAL_COST_2026-12-29.md); resolve 85/88-day conflict, excluded nights and local maintenance/quality before LCOW.
 
 - AW-M03AJ IN_PROGRESS: [Membrane seasonal economics and volume-weighted cost](docs/AW_M03AJ_MEMBRANE_SEASONAL_WEIGHTING_2026-12-29.md); retrieve monthly output and total costs with usable-water losses and membrane replacement observations.
+
+- AW-G03S IN_PROGRESS: [Capacity-normalized reliability versus farm service](docs/AW_G03S_CAPACITY_RELIABILITY_SERVICE_2026-12-29.md); measure local daily usable water, demand and storage on same basis; do not optimize weather metrics.

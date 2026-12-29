@@ -1,0 +1,6 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+const read=()=>JSON.parse(readFileSync(new URL('../docs/aw_g03s_capacity_reliability_service.json',import.meta.url),'utf8'));
+test('relative capacity threshold is not relative demand',()=>{const d=read(),r=d.result,s=d.synthetic;const caps=Object.values(d.source_capacities_L_daily);caps.forEach((c,i)=>assert(Math.abs(c*d.normalized_threshold-d.threshold_L[i])<1e-9));s.cases.forEach((x,i)=>{assert((x.output/x.capacity>=d.normalized_threshold)===r.normalized_pass[i]);assert((x.output>=s.same_demand_L)===r.service_pass[i]);let served=Math.min(x.output,s.same_demand_L);assert(served===r.served_L[i]&&s.same_demand_L-served===r.deficit_L[i]);});assert(r.normalized_pass[0]&&!r.service_pass[0]&&!r.normalized_pass[1]&&r.service_pass[1]);});
+test('source ratio discrepancy and evidence role remain visible',()=>{const d=read();assert(Math.abs(3/773*100-d.correct_example_3L_large_pct)<1e-10);assert(Math.abs(d.correct_example_3L_large_pct-d.reported_source_example_3L_large_pct)>.05);assert(d.source_evidence.manufacturer_related_counts.join(',')==='30,65'&&d.source_evidence.residential_lab_conditions===7);assert(!d.source_evidence.individual_field_comparison&&Object.values(d.gates).every(x=>!x));});

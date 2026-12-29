@@ -468,3 +468,6 @@
 
 ## 2026-12-29 — AW-M03AJ Membrane seasonal economics and volume-weighted cost
 - [Membrane seasonal economics and volume-weighted cost](docs/AW_M03AJ_MEMBRANE_SEASONAL_WEIGHTING_2026-12-29.md): Source modeled 3.3–32.5 US cents/L; synthetic paired 2/20 m³ daily extremes give 5.95 cents/L pooled vs 17.9 unweighted; not annual field cost.
+
+## 2026-12-29 — AW-G03S Capacity-normalized reliability versus farm service
+- [Capacity-normalized reliability versus farm service](docs/AW_G03S_CAPACITY_RELIABILITY_SERVICE_2026-12-29.md): A high normalized 30% threshold can mean 1.8 vs 231.9 L/day; equal synthetic farm demand reverses ranking.

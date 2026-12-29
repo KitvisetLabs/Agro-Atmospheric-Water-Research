@@ -378,3 +378,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M01AI: Field dew wiping: added water versus added energy and maintenance](docs/AW_M01AI_DEW_WIPING_INCREMENTAL_COST_2026-12-29.md) — Finland paired panel source; failure coverage and incremental cost hurdle.
 
 - [AW-M03AJ: Membrane seasonal economics and volume-weighted cost](docs/AW_M03AJ_MEMBRANE_SEASONAL_WEIGHTING_2026-12-29.md) — Chad simulated seasonal endpoints demonstrate denominator and fixed-cost boundaries.
+
+- [AW-G03S: Capacity-normalized reliability versus farm service](docs/AW_G03S_CAPACITY_RELIABILITY_SERVICE_2026-12-29.md) — Evidence roles distinguish rated fraction, absolute output and delivered farm water.

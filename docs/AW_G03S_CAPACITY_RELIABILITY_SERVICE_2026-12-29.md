@@ -1,0 +1,13 @@
+# AW-G03S — Capacity reliability does not mean farmer water service
+
+**Workstream:** KitvisetLabs AW-G03/L8 and M03; IN_PROGRESS. E. Sadowski, E. Mbonimpa, C.M. Chini (2023), [Benchmarks of production for atmospheric water generators in the United States](https://doi.org/10.1371/journal.pwat.0000133), PLOS Water 2(6)e0000133, §3.1/3.3 and discussion; CC0, accessed 2026-12-29. We use only method and generic commercial-device capacity facts for civilian agricultural research, no military case studies.
+
+The authors compare predicted daily production as fraction of device maximum: 6, 773 and 30 L/day. Their success convention (30% capacity) corresponds to absolute thresholds 1.8, 231.9 and 9 L/day, rather than a common demand. Their example says 3 L is 0.3% of 773; independent arithmetic gives 0.3881% (0.4% rounded to one decimal). Keep source literal separately. The nominal panel range 2–5 L/day differs from the normalization maximum 6. Input provenance differs: 30 and 65 commercial data values vs seven residential experimental condition combinations; device-specific model variables and daily aggregation differ. Individual comparative field trials, cost and energy are not in this study. Relative performance is not delivered agricultural water.
+
+## Synthetic negative control
+
+Use the source capacities but invented same-day outputs 3, 20 and 8 L. At the paper's capacity-relative threshold, only the 6 L rated unit passes. At a common arbitrary farm demand of 10 L and no storage, only the large rated unit serves full demand. Served liters are 3, 10, 8 with deficits 7, 0, 2. All water treated as usable only in this mathematical fixture; in real evaluations unknown quality must stay unqualified. This does not assert these daily yields, a preferred machine, an actual farm demand or a current price.
+
+## Cross-project reuse and next step
+
+[R01 central integration](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/4993d27ce8cc7bf72de7588daff79083079498c1/research/integration/CROSS_PROJECT_INTEGRATION_R01.md) links agricultural paid-water and site evidence. Do not convert capacity-relative success into Pangola irrigated yield or KC site supply. Use demand, quality, output, stored service and separate cost as conditional variables; distinguish evidence roles and compare alternative thresholds (Paṭṭhāna-inspired method, not a causal claim). Next measure local usable liters and actual crop demand chronology, model the storage deficit, qualify water and compare total lifetime cost. [Machine record](aw_g03s_capacity_reliability_service.json); run `node --test scripts/aw_g03s_capacity_reliability_service.test.mjs`.
