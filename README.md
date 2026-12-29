@@ -707,3 +707,5 @@ Use [CITATION.cff](CITATION.cff) for the owner-led original research repository 
 - [AW-M03BU: Alginate hydrogel lab prolonged uptake versus field collection](docs/AW_M03BU_ALGINATE_UPTAKE_FIELD_SCOPE.md) — Alginate hydrogel lab prolonged uptake versus field collection.
 
 - [AW-M04BB: Jeddah condensate abstract and independent chemical/microbial results](docs/AW_M04BB_JEDDAH_ABSTRACT_RESULTS_QUALITY.md) — Jeddah condensate abstract and independent chemical/microbial results.
+
+- [AW-G03AR: PAN-PDMS membrane model annual denominator and duty sensitivity](docs/AW_G03AR_MEMBRANE_MODEL_COST_DUTY.md) — PAN-PDMS membrane model annual denominator and duty sensitivity.

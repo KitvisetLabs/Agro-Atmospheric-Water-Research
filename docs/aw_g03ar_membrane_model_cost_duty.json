@@ -1,0 +1,30 @@
+{
+  "id": "AW-G03AR",
+  "status": "in_progress_source_scope",
+  "source": "https://doi.org/10.1016/j.clet.2025.101003",
+  "reported": {
+    "rate_l_h": 3.56,
+    "annual_cost_usd": 9704,
+    "unit_cost_usd_l": 0.31,
+    "power_kw": 1.7,
+    "vcr_kw": 0.5,
+    "vacuum_kw": 1,
+    "sec_kj_l": 1714,
+    "energy_reduction": 0.29
+  },
+  "derived": {
+    "full_hours_cost": 0.31116925760607456,
+    "sec_kwh_l": 0.4761111111111111,
+    "power_ratio": 0.47752808988764045,
+    "implied_hours": 8793.040956868432
+  },
+  "toy": {
+    "duty": 0.5,
+    "q": 0.8,
+    "unchanged_annual_cost": true,
+    "conditional_cost": 0.7779231440151864
+  },
+  "actual_annual_output": null,
+  "actual_total_cost": null,
+  "actual_accepted": null
+}

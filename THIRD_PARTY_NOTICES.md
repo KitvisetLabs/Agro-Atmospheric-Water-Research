@@ -945,3 +945,6 @@ Dan Zheng, Xiaohui Xu, Jingling Zhu, Bo Bai, Qizhao Wang, Wei Shi, Jun Li (2023)
 
 ## AW-M04BB sources
 Shareefa A. AlGhamdi, Deemah Alromi, Ebtihaj Jambi, Torki Alzughaibi et al. (2024), Sustainable Water Resources Management10:139 DOI https://doi.org/10.1007/s40899-024-01122-2, abstract/method/results/discussion. Open access, facts and derived arithmetic only.
+
+## AW-G03AR sources
+Sepehr Sanaye, Pouya Rezvani Gil Kalaee, Javad Mahmoudimehr (2025), Cleaner Engineering and Technology 27:101003 DOI https://doi.org/10.1016/j.clet.2025.101003, zone2 optimum and Table11. Publisher open paper, values and original arithmetic only.
