@@ -731,3 +731,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M03BY IN_PROGRESS: [NCHH material capacity, kinetics and day output](docs/AW_M03BY_NCHH_RATE_CAPACITY_SCOPE.md); obtain paired field per-cycle uptake/condensate and actual material costs.
 
 - AW-M04BF IN_PROGRESS: [Kashan condensate metals and source discrepancies](docs/AW_M04BF_KASHAN_METAL_DECIMAL_SCOPE.md); independently verify table and dates, retrieve lab observations and current intended-use quality criteria.
+
+- AW-G03AV IN_PROGRESS: [Kashan reported mean vs rounded recovery economics](docs/AW_G03AV_KASHAN_RECOVERY_DENOMINATOR.md); meter incremental and shared cooling costs, usable sinks and treated delivery.

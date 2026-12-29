@@ -747,3 +747,5 @@ Use [CITATION.cff](CITATION.cff) for the owner-led original research repository 
 - [AW-M03BY: NCHH material capacity, kinetics and day output](docs/AW_M03BY_NCHH_RATE_CAPACITY_SCOPE.md) — NCHH material capacity, kinetics and day output.
 
 - [AW-M04BF: Kashan condensate metals and source discrepancies](docs/AW_M04BF_KASHAN_METAL_DECIMAL_SCOPE.md) — Kashan condensate metals and source discrepancies.
+
+- [AW-G03AV: Kashan reported mean vs rounded recovery economics](docs/AW_G03AV_KASHAN_RECOVERY_DENOMINATOR.md) — Kashan reported mean vs rounded recovery economics.

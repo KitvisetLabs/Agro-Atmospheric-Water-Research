@@ -1005,3 +1005,6 @@ Zhu, Yu, Li, Li, Zhan, Li, Mo, Sun & Zhang (2024), [publisher abstract](https://
 
 ## AW-M04BF sources
 Miranzadeh, Rabbani, Mostafaii, Akbari, Hesami Arani & Mohebbi (2022), [primary PDF](https://www.deswater.com/DWT_articles/vol_261_papers/261_2022_249.pdf), pp249–253 and Table4; https://doi.org/10.5004/dwt.2022.28539. PDF all rights reserved despite publisher OA label; citation and numerical facts only.
+
+## AW-G03AV sources
+Miranzadeh et al. (2022), [primary PDF](https://www.deswater.com/DWT_articles/vol_261_papers/261_2022_249.pdf) pp252–253, https://doi.org/10.5004/dwt.2022.28539. Exact prior [quality packet](https://github.com/KitvisetLabs/Agro-Atmospheric-Water-Research/blob/6ab554c67e48da934958cb095152508794efb2ca/docs/AW_M04BF_KASHAN_METAL_DECIMAL_SCOPE.md); original hypothetical calculation.

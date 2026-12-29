@@ -1050,3 +1050,6 @@
 
 ## 2026-12-30 — AW-M04BF Kashan condensate metals and source discrepancies
 - [Kashan condensate metals and source discrepancies](docs/AW_M04BF_KASHAN_METAL_DECIMAL_SCOPE.md): 72 samples, 0.6–1.2 L/h mean .83; abstract dates summer2021 while methods mid-July–early Sep2020; retain conflict. Table4 Cd group means .0050–.0052 mg/L, but body mean ..
+
+## 2026-12-30 — AW-G03AV Kashan reported mean vs rounded recovery economics
+- [Kashan reported mean vs rounded recovery economics](docs/AW_G03AV_KASHAN_RECOVERY_DENOMINATOR.md): Observed mean .83 L/h, paper rounds to about1 L/h and 8 L/d at 8 hours. At 8h hypothetical use, .83 implies6.64 L/d vs8, relative overstatement 20.48%; observed range .6–.

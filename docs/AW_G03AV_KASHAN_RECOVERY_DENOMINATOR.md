@@ -1,0 +1,7 @@
+# AW-G03AV — Kashan reported mean vs rounded recovery economics
+
+Research owner: Kanutsanan Pongpanna. IN_PROGRESS. Miranzadeh et al. (2022), [primary PDF](https://www.deswater.com/DWT_articles/vol_261_papers/261_2022_249.pdf) pp252–253, https://doi.org/10.5004/dwt.2022.28539. Exact prior [quality packet](https://github.com/KitvisetLabs/Agro-Atmospheric-Water-Research/blob/6ab554c67e48da934958cb095152508794efb2ca/docs/AW_M04BF_KASHAN_METAL_DECIMAL_SCOPE.md); original hypothetical calculation.
+
+Observed mean .83 L/h, paper rounds to about1 L/h and 8 L/d at 8 hours. At 8h hypothetical use, .83 implies6.64 L/d vs8, relative overstatement 20.48%; observed range .6–1.2 implies4.8–9.6. With illustrative 80% acceptance and incremental collection cost 1 USD/day (not observed), 5.312 vs6.4 accepted L, 0.18825 vs0.15625 USD/L, lower bound excluding shared cooling allocation, treatment, storage and lifecycle. At hypothetical target0.18, rounded passes and mean fails. Actual acceptance held because metal/date discrepancies; shared cooling energy not automatically free or dedicated AWG SEC.
+
+Paṭṭhāna-inspired conditional analysis separates conditions, outcomes and unknowns; does not substitute for physical evidence. Input docs/aw_g03av_kashan_recovery_denominator.json. Reproduce `node --test scripts/aw_g03av_kashan_recovery_denominator.test.mjs`. Next: meter incremental and shared cooling costs, usable sinks and treated delivery.

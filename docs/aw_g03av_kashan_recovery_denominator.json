@@ -1,0 +1,27 @@
+{
+  "id": "AW-G03AV",
+  "owner": "Kanutsanan Pongpanna",
+  "source": "https://doi.org/10.5004/dwt.2022.28539",
+  "access": "2026-12-30",
+  "rate_mean": 0.83,
+  "rate_rounded": 1,
+  "rate_range": [
+    0.6,
+    1.2
+  ],
+  "toy": {
+    "hours": 8,
+    "q": 0.8,
+    "cost_USD": 1,
+    "target": 0.18,
+    "mean_raw": 6.64,
+    "rounded_raw": 8,
+    "mean_accepted": 5.312,
+    "rounded_accepted": 6.4,
+    "mean_cost": 0.18825301204819275,
+    "rounded_cost": 0.15625
+  },
+  "actual_paid_cost": null,
+  "actual_accepted": null,
+  "full_lcow": null
+}
