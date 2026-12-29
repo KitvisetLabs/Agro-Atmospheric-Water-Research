@@ -964,3 +964,6 @@
 
 ## 2026-12-30 — AW-M01BN Mirleft year-round measured dew versus rain and fog event denominators
 - [Mirleft year-round measured dew versus rain and fog event denominators](docs/AW_M01BN_MIRLEFT_DEW_EVENT_SCOPE.md): Mirleft year-round measured dew versus rain and fog event denominators; source-scoped checks, no local evidence.
+
+## 2026-12-30 — AW-M02BO Field HVAC condensate per rated cooling capacity is not electric SEC
+- [Field HVAC condensate per rated cooling capacity is not electric SEC](docs/AW_M02BO_FAHU_RATED_CAPACITY_ENERGY.md): Field HVAC condensate per rated cooling capacity is not electric SEC; source-scoped checks, no local evidence.

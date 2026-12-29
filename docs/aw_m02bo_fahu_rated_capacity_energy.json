@@ -1,0 +1,27 @@
+{
+  "id": "AW-M02BO",
+  "status": "in_progress_source_scope",
+  "source": "https://doi.org/10.1016/j.jwpe.2023.103739",
+  "reported": {
+    "units": 3,
+    "months": 4,
+    "ac_peak_l_day_tr": 30.8,
+    "fahu_air_m3_s": 7.87
+  },
+  "conversion": {
+    "kw_thermal_per_tr": 3.517
+  },
+  "toy": {
+    "load_fraction": [
+      1,
+      0.5
+    ],
+    "thermal_l_kwh": [
+      0.3648943228130035,
+      0.729788645626007
+    ]
+  },
+  "actual_electric_kwh": null,
+  "actual_accepted": null,
+  "actual_tr": null
+}

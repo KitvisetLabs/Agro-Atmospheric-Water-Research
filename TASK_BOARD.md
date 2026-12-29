@@ -675,3 +675,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-G03AP IN_PROGRESS: [Hybrid reported CPL versus air-derived accepted fraction](docs/AW_G03AP_BABOL_AIR_ONLY_COST_BOUND.md); Measure source-specific accepted annual volume and full cost on matched area and times.
 
 - AW-M01BN IN_PROGRESS: [Mirleft year-round measured dew versus rain and fog event denominators](docs/AW_M01BN_MIRLEFT_DEW_EVENT_SCOPE.md); Measure paired panel/net uptime and common-area non-overlap before sizing.
+
+- AW-M02BO IN_PROGRESS: [Field HVAC condensate per rated cooling capacity is not electric SEC](docs/AW_M02BO_FAHU_RATED_CAPACITY_ENERGY.md); Collect refrigeration load, metered electricity, incremental capture/treatment and qualified actual output.

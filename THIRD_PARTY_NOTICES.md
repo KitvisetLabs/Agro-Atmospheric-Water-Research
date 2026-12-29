@@ -921,3 +921,6 @@ Shafeian, Ranjbar, Gorji (2022), DOI https://doi.org/10.1093/ce/zkac061 Table4 a
 
 ## AW-M01BN sources
 I. Lekouch, M. Muselli, B. Kabbachi, J. Ouazzani, I. Melnytchouk-Milimouk, D. Beysens (2011), Energy 36:2257–2265, DOI https://doi.org/10.1016/j.energy.2010.03.017. Publisher abstract/snippets; numerical facts and original calculations only.
+
+## AW-M02BO sources
+Ansari, Lopez Ferber, Hulleck, Dumée, Calvet (2023), Journal of Water Process Engineering 53:103739 DOI https://doi.org/10.1016/j.jwpe.2023.103739; institutional https://khazna.ku.ac.ae/en/publications/performance-of-vapour-compression-based-atmospheric-water-generat/; primary abstract values, no copied tables.

@@ -691,3 +691,5 @@ Use [CITATION.cff](CITATION.cff) for the owner-led original research repository 
 - [AW-G03AP: Hybrid reported CPL versus air-derived accepted fraction](docs/AW_G03AP_BABOL_AIR_ONLY_COST_BOUND.md) — Hybrid reported CPL versus air-derived accepted fraction.
 
 - [AW-M01BN: Mirleft year-round measured dew versus rain and fog event denominators](docs/AW_M01BN_MIRLEFT_DEW_EVENT_SCOPE.md) — Mirleft year-round measured dew versus rain and fog event denominators.
+
+- [AW-M02BO: Field HVAC condensate per rated cooling capacity is not electric SEC](docs/AW_M02BO_FAHU_RATED_CAPACITY_ENERGY.md) — Field HVAC condensate per rated cooling capacity is not electric SEC.
