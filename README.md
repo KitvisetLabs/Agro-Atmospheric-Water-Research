@@ -149,3 +149,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M04E: contextual irrigation quality references](docs/AW_M04E_IRRIGATION_REFERENCE_SCOPE_2026-12-29.md) — FAO historical paired SAR/EC vs Thai distinct water scopes; no local quality approval.
 
 - [AW-M02G: solar PCM all-weather claim counterexample](docs/AW_M02G_PCM_ALL_WEATHER_BOUNDARY_2026-12-29.md) — real temperature limitation, finite dark simulation, modeled cost only.
+
+- [AW-M01J: biomimetic direct soil moisture/capture evidence](docs/AW_M01J_BIOMULCH_CAPTURE_RETENTION_2026-12-29.md) — capture vs existing-water retention, separate source effects and machine boundaries.

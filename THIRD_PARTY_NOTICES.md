@@ -96,3 +96,6 @@ Do not interpret an empty table as confirmation that the repository contains no 
 
 ## AW-M02G source
 - E041 Xinyao Ji, He Shan, Jiazuo Zhou et al., [Nature Communications 17,6163 (2026)](https://doi.org/10.1038/s41467-026-72723-y) [PMC full article](https://pmc.ncbi.nlm.nih.gov/articles/PMC13365811/); CC BY-NC-ND 4.0, limited facts / independent derived arithmetic; no text/figures/table/adaptation or recipe copied. Accessed 2026-12-29.
+
+## AW-M01J source
+- E042 Xiaojie Liu, Yanpei Tian, Wenhui Xu, Dylan Boylan, Pengfei Deng, Fengyin Du, Natalia Ospina-Munoz, Libin Yang, Zhenyuan Niu, Petrus Langenhoven, Bumsoo Han, Steven O. Nielsen, Yinsheng Wan, Zhao Qin, Xianming Dai, Tian Li, [Nature Water 4,905–916 (2026)](https://doi.org/10.1038/s44221-026-00664-3), [author PDF](https://personal.utdallas.edu/~son051000/my_publications/mycelium_naturewater2026.pdf); reuse grant unverified, selected factual observations and arithmetic only. Commercial interest disclosed Watex LLC. Accessed 2026-12-29.

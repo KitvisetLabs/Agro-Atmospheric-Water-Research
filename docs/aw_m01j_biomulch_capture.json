@@ -1,0 +1,59 @@
+{
+  "task_id": "AW-M01J",
+  "input_main": "615749e1af8f69a2505ebbeb165e8bf3874662ff",
+  "source": {
+    "id": "E042",
+    "authors": "Xiaojie Liu, Yanpei Tian, Wenhui Xu, Dylan Boylan, Pengfei Deng, Fengyin Du, Natalia Ospina-Munoz, Libin Yang, Zhenyuan Niu, Petrus Langenhoven, Bumsoo Han, Steven O. Nielsen, Yinsheng Wan, Zhao Qin, Xianming Dai, Tian Li",
+    "doi": "https://doi.org/10.1038/s44221-026-00664-3",
+    "pdf": "https://personal.utdallas.edu/~son051000/my_publications/mycelium_naturewater2026.pdf",
+    "version": "Nature Water 4,905–916 (June 15 2026), Fig.3j, Fig.4d/j, methods outdoor capture/plant growth",
+    "rights": "author-hosted article, reuse grant not verified; limited factual observations and independent computations only, no figures/data/recipes/prose imported",
+    "commercial_disclosure": "Watex LLC, founded by Tian Li, technology commercialization per paper",
+    "accessed": "2026-12-29"
+  },
+  "reported": {
+    "outdoor_capture_mass_gain_g_m2_approx": 98,
+    "outdoor_capture_days_tested": 4,
+    "caption_n_per_day": 6,
+    "methods_simultaneous_n": 4,
+    "sample_area_cm2_approx": 40,
+    "soil_lab_loss_bare_kg_m2": 2.74,
+    "soil_lab_loss_covered_kg_m2": 0.55,
+    "soil_loss_test_h": 6,
+    "mean_wet_fruit_weight_relative_increase": 0.28,
+    "chambers": 5,
+    "seedlings_per_group": 3,
+    "external_irrigation_mL_per_plant_per_event": 200,
+    "external_irrigation_interval_days": 2
+  },
+  "derived": {
+    "mass_equivalent_L_m2_approx": 0.098,
+    "soil_loss_difference_kg_m2": 2.1900000000000004,
+    "soil_loss_reduction_fraction": 0.7992700729927007
+  },
+  "synthetic_balance": [
+    {
+      "id": "capture-only",
+      "atmospheric_gain": 2,
+      "evaporation_avoided": 0,
+      "delta": 2
+    },
+    {
+      "id": "retention-only",
+      "atmospheric_gain": 0,
+      "evaporation_avoided": 2,
+      "delta": 2
+    },
+    {
+      "id": "combined",
+      "atmospheric_gain": 0.5,
+      "evaporation_avoided": 1.5,
+      "delta": 2
+    }
+  ],
+  "actual_field_atmospheric_contribution": null,
+  "actual_dispensed_usable_water": null,
+  "actual_local_soil_response": null,
+  "actual_LCOW": null,
+  "actual_pangola_yield": null
+}
