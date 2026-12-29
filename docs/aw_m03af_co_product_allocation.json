@@ -1,0 +1,14 @@
+{
+  "status": "co_product_process_model_not_measured",
+  "source": "https://doi.org/10.1016/j.cherd.2026.08.005",
+  "reported_MJ_kg": 5.4,
+  "reported_model_USD_m3": [
+    199,
+    0.2
+  ],
+  "synthetic_USD_kWh": 0.05,
+  "model_allocation_method": null,
+  "actual_local_L": null,
+  "actual_energy_kWh": null,
+  "actual_cost": null
+}

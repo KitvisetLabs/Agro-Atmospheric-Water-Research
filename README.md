@@ -354,3 +354,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-G03P: Pangola historical silage economics and water displacement per saleable kg](docs/AW_G03P_PANGOLA_SILAGE_WATER_BOUNDARY_2026-12-29.md) — cross-repo actual DLD input estimates plus explicit synthetic loss and paid-water scenarios; water cost must use saleable output.
 
 - [AW-M01AG: Tubular textile fog capture: frame versus projected textile area](docs/AW_M01AG_TUBULAR_BRAID_AREA_2026-12-29.md) — short laboratory trial reports 34.81% greater frame yield but different normalized-area winner and unknown durability.
+
+- [AW-M03AF: Membrane carbon-water co-production: cost allocation versus electricity floor](docs/AW_M03AF_CO_PRODUCT_ALLOCATION_2026-12-29.md) — steady-state modeled 199 to 0.20 USD/m3 is not water-only cost without coproduct energy allocation.

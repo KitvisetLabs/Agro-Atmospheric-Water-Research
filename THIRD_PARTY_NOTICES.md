@@ -414,3 +414,6 @@ Original source navigation tool; uses only existing indexed records and owner co
 
 ## AW-M01AG sources
 - Ali Shakersoureh, Seyed Abolfazl Mirdehghan, Majid Safarjohari, Hooshang Nosraty, [Results in Engineering 32:112707](https://doi.org/10.1016/j.rineng.2026.112707), Dec 2026, primary publisher summary, Creative Commons subtype unverified, accessed 29 Dec; facts only.
+
+## AW-M03AF sources
+- Gheorghe Falca, Umer Zahid, [Chemical Engineering Research and Design 233:202–214](https://doi.org/10.1016/j.cherd.2026.08.005), Sep 2026, [official university record](https://pure.kfupm.edu.sa/en/publications/co-harvesting-water-and-cosub2sub-from-air-techno-economic-analys/), publisher preview, rights unverified, numerical facts only, accessed 29 Dec.

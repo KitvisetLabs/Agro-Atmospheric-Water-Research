@@ -430,3 +430,6 @@
 
 ## 2026-12-29 — AW-M01AG Tubular textile fog capture: frame versus projected textile area
 - [Tubular textile fog capture: frame versus projected textile area](docs/AW_M01AG_TUBULAR_BRAID_AREA_2026-12-29.md): 36.4mL/0.5h at 1.456 L/m2/h implies 0.05m2 frame, control ~27mL; 40% premium reverses conditional yield-only ranking.
+
+## 2026-12-29 — AW-M03AF Membrane carbon-water co-production: cost allocation versus electricity floor
+- [Membrane carbon-water co-production: cost allocation versus electricity floor](docs/AW_M03AF_CO_PRODUCT_ALLOCATION_2026-12-29.md): 5.4 MJ/kg→1.5 kWh/L; hypothetical $0.05/kWh implies $75/m3 electricity-only, 375× lower reported water allocation; scope conflict not claimed error.
