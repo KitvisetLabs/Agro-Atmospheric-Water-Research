@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "da651af01692561eb372fe0ea111c76708e494ba",
-  "coverage": "215 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "bcce90092f0bcefe6bef152b0454e7ed307c39e9",
+  "coverage": "221 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -2594,6 +2594,78 @@
       ],
       "scripts": [
         "scripts/aw_m01aw_peltier_condition_rows.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04AK",
+      "document": "docs/AW-M04AK-THAI-CONDENSATE-CONCRETE-SCOPE-2026-12-29.md",
+      "program": "AW-M04",
+      "records": [
+        "docs/aw_m04ak_thai_condensate_concrete_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04ak_thai_condensate_concrete_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03AC",
+      "document": "docs/AW-G03AC-SUT-HOSPITAL-HVAC-WATER-SCOPE-2026-12-29.md",
+      "program": "AW-G03",
+      "records": [
+        "docs/aw_g03ac_sut_hospital_hvac_water_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03ac_sut_hospital_hvac_water_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03BB",
+      "document": "docs/AW-M03BB-RMUTR-HVAC-COP-EER-ROUNDING-2026-12-29.md",
+      "program": "AW-M03",
+      "records": [
+        "docs/aw_m03bb_rmutr_hvac_cop_eer_rounding.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03bb_rmutr_hvac_cop_eer_rounding.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04AL",
+      "document": "docs/AW-M04AL-SAVEH-CONDENSATE-JOINT-QUALITY-2026-12-29.md",
+      "program": "AW-M04",
+      "records": [
+        "docs/aw_m04al_saveh_condensate_joint_quality.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04al_saveh_condensate_joint_quality.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03BC",
+      "document": "docs/AW-M03BC-HORUS-HVAC-ENERGY-ALLOCATION-2026-12-29.md",
+      "program": "AW-M03",
+      "records": [
+        "docs/aw_m03bc_horus_hvac_energy_allocation.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03bc_horus_hvac_energy_allocation.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01AX",
+      "document": "docs/AW-M01AX-SAVEH-OUTLIER-DENOMINATOR-2026-12-29.md",
+      "program": "AW-M01",
+      "records": [
+        "docs/aw_m01ax_saveh_outlier_denominator.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01ax_saveh_outlier_denominator.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -6172,6 +6244,114 @@
         "actual_accepted"
       ],
       "declared_status": "SOURCE_ABSTRACT_CASE_ROWS"
+    },
+    {
+      "path": "docs/aw_m04ak_thai_condensate_concrete_scope.json",
+      "blob": "7783c0068bc7a209c8f2fae865a65be5d7d04ff6",
+      "top_level_fields": [
+        "status",
+        "source",
+        "age_days",
+        "control_strength_kg_cm2",
+        "test_strength_kg_cm2",
+        "control_set_min",
+        "test_set_min",
+        "source_ph",
+        "source_cl_mg_l",
+        "source_sulfate_mg_l",
+        "source_alkali_mg_l",
+        "source_ss_mg_l",
+        "actual_kc_structural_acceptance",
+        "actual_potable_acceptance"
+      ],
+      "declared_status": "HISTORICAL_PRIMARY_LAB_SCOPE"
+    },
+    {
+      "path": "docs/aw_g03ac_sut_hospital_hvac_water_scope.json",
+      "blob": "16186fb4f92ff926178271ebaad8c1e25387d46d",
+      "top_level_fields": [
+        "status",
+        "source",
+        "rows",
+        "model_recycle_kwh_m3",
+        "model_cost_reduction_pct",
+        "actual_condensate_generated",
+        "actual_accepted_irrigation"
+      ],
+      "declared_status": "SOURCE_NUMERICAL_SIMULATION"
+    },
+    {
+      "path": "docs/aw_m03bb_rmutr_hvac_cop_eer_rounding.json",
+      "blob": "e15debdac81ae82c105a72a53c2b6cb4beb11908",
+      "top_level_fields": [
+        "status",
+        "source",
+        "cop",
+        "eer",
+        "round_half",
+        "actual_kg_water",
+        "actual_paid_saving"
+      ],
+      "declared_status": "SOURCE_ABSTRACT_ROUNDING_SCENARIO"
+    },
+    {
+      "path": "docs/aw_m04al_saveh_condensate_joint_quality.json",
+      "blob": "556b942603cf7007e8496f1ffbf32a0fd32d6554",
+      "top_level_fields": [
+        "status",
+        "source",
+        "water_sampling_events",
+        "hpc_fraction",
+        "coliform_fraction",
+        "both_fraction",
+        "body_ph_below",
+        "abstract_acidic",
+        "tds_mean",
+        "ph_mean",
+        "conditional_microbial_union",
+        "conditional_joint_pass_body",
+        "conditional_joint_pass_abstract",
+        "actual_all_pass",
+        "actual_accepted_fraction"
+      ],
+      "declared_status": "SOURCE_PRIMARY_CONDITIONAL_OVERLAP"
+    },
+    {
+      "path": "docs/aw_m03bc_horus_hvac_energy_allocation.json",
+      "blob": "862f937923bf560a11a5f08e077a1b4ce22fa99e",
+      "top_level_fields": [
+        "status",
+        "source",
+        "units",
+        "area_m2",
+        "daily_month_case_l",
+        "projected_l_day",
+        "total_power_kw",
+        "hours_per_day",
+        "days_per_week",
+        "actual_building_meter_l",
+        "actual_allocated_energy",
+        "actual_accepted_cost"
+      ],
+      "declared_status": "SOURCE_BUILDING_EXTRAPOLATION"
+    },
+    {
+      "path": "docs/aw_m01ax_saveh_outlier_denominator.json",
+      "blob": "dbcfa0ecdf29923c556b4f6f0d0fed4091b54cd6",
+      "top_level_fields": [
+        "status",
+        "source",
+        "events",
+        "mean_ml",
+        "min_ml",
+        "max_ml",
+        "warm_days",
+        "low_units",
+        "reported_excluded_mean_ml",
+        "actual_unit_event_mapping",
+        "actual_daily_accepted"
+      ],
+      "declared_status": "SOURCE_EVENT_UNIT_SCOPE"
     }
   ],
   "snapshot_blob_index": {
@@ -6828,6 +7008,24 @@
     "scripts/aw_g03ab_pattani_library_condensate.test.mjs": "2e2c3bdc888a06e233aa5c29e3e9b87071c790df",
     "docs/AW-M01AW-PELTIER-CONDITION-ROWS-2026-12-29.md": "d69957375f4294ad43bcaf4eb2c80cd462eeaff6",
     "docs/aw_m01aw_peltier_condition_rows.json": "51cea2af1e784e4462b2b1ebd285756f9fdd1943",
-    "scripts/aw_m01aw_peltier_condition_rows.test.mjs": "35cd3b26f71037bd00c647ae495a4ce04bbe6b8b"
+    "scripts/aw_m01aw_peltier_condition_rows.test.mjs": "35cd3b26f71037bd00c647ae495a4ce04bbe6b8b",
+    "docs/AW-M04AK-THAI-CONDENSATE-CONCRETE-SCOPE-2026-12-29.md": "43e1738968ea8833f65b0810bfa25430cdec786e",
+    "docs/aw_m04ak_thai_condensate_concrete_scope.json": "7783c0068bc7a209c8f2fae865a65be5d7d04ff6",
+    "scripts/aw_m04ak_thai_condensate_concrete_scope.test.mjs": "7886e69c960821e3656eb4fd803e0501c989b8e9",
+    "docs/AW-G03AC-SUT-HOSPITAL-HVAC-WATER-SCOPE-2026-12-29.md": "55619d69d4b7280ec7f15e70a902a4a9349918ee",
+    "docs/aw_g03ac_sut_hospital_hvac_water_scope.json": "16186fb4f92ff926178271ebaad8c1e25387d46d",
+    "scripts/aw_g03ac_sut_hospital_hvac_water_scope.test.mjs": "29c333bdc6b33cac8a0204efb64e2be5ae370523",
+    "docs/AW-M03BB-RMUTR-HVAC-COP-EER-ROUNDING-2026-12-29.md": "86e11cdbfc4dd2fad457fec765324c06269e3ef5",
+    "docs/aw_m03bb_rmutr_hvac_cop_eer_rounding.json": "e15debdac81ae82c105a72a53c2b6cb4beb11908",
+    "scripts/aw_m03bb_rmutr_hvac_cop_eer_rounding.test.mjs": "8832d3d03dba4ea9163b0b835c00b4c80396851b",
+    "docs/AW-M04AL-SAVEH-CONDENSATE-JOINT-QUALITY-2026-12-29.md": "9c3e9f336debbe565e84b0994f47011d653cd28d",
+    "docs/aw_m04al_saveh_condensate_joint_quality.json": "556b942603cf7007e8496f1ffbf32a0fd32d6554",
+    "scripts/aw_m04al_saveh_condensate_joint_quality.test.mjs": "d2af7e7527634037474ecdb26e88f7b0bcdaa6e4",
+    "docs/AW-M03BC-HORUS-HVAC-ENERGY-ALLOCATION-2026-12-29.md": "3112e49bcf6a961ec6b6875dbf3a95f172f1b2b7",
+    "docs/aw_m03bc_horus_hvac_energy_allocation.json": "862f937923bf560a11a5f08e077a1b4ce22fa99e",
+    "scripts/aw_m03bc_horus_hvac_energy_allocation.test.mjs": "a5a6f0c125acb8899dc55822a812ce9cf66032d2",
+    "docs/AW-M01AX-SAVEH-OUTLIER-DENOMINATOR-2026-12-29.md": "ccacf8bc8f4ef84ea7411087633952d7ffc6de00",
+    "docs/aw_m01ax_saveh_outlier_denominator.json": "dbcfa0ecdf29923c556b4f6f0d0fed4091b54cd6",
+    "scripts/aw_m01ax_saveh_outlier_denominator.test.mjs": "bb4dafa28a7beecad7219f48bca4abc2ac1d0c91"
   }
 }
