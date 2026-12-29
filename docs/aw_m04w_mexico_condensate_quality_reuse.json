@@ -1,0 +1,62 @@
+{
+  "status": "SOURCE_FIELD_RECOVERY_NOT_QUALIFIED_USE",
+  "source": {
+    "creator": "Woo-García et al.",
+    "doi": "10.3390/su18168427",
+    "url": "https://www.mdpi.com/2071-1050/18/16/8427",
+    "license": "CC BY 4.0",
+    "locator": "§2.3, §4.1–4.5, Table 1,2",
+    "accessed": "2026-12-29"
+  },
+  "field": {
+    "units": 26,
+    "nominal_cooling_ton_each": 2,
+    "operation_hours_day": 14,
+    "total_raw_L_day": 520,
+    "irrigation_allocation_L_week": 400,
+    "primary_storage_L": 3300,
+    "evaporation_input_L": 20,
+    "residue_recovered_g": 2,
+    "pH_range": [
+      5.38,
+      7.5
+    ],
+    "TDS_mg_L_range": [
+      23,
+      120
+    ],
+    "EC_uS_cm_range": [
+      48,
+      178
+    ],
+    "XRF_Fe_relative_pct": 9.654,
+    "XRF_denominator": "normalized detected elements in recovered dry residue, not original liquid"
+  },
+  "derived": {
+    "L_unit_day": 20,
+    "L_unit_hour": 1.4285714285714286,
+    "L_TR_hour": 0.7142857142857143,
+    "gross_residue_g_L": 0.1,
+    "nominal_storage_days": 6.346153846153846
+  },
+  "synthetic": {
+    "operating_days_week": [
+      5,
+      7
+    ],
+    "allocated_fraction": [
+      0.15384615384615385,
+      0.10989010989010989
+    ],
+    "not_measured_displacement": true
+  },
+  "gates": {
+    "aqueous_elemental_concentration": false,
+    "microbiological_safety": false,
+    "paired_treatment_removal": false,
+    "agronomic_control": false,
+    "effective_displacement": false,
+    "incremental_energy": false,
+    "LCOW": false
+  }
+}

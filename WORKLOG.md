@@ -471,3 +471,6 @@
 
 ## 2026-12-29 — AW-G03S Capacity-normalized reliability versus farm service
 - [Capacity-normalized reliability versus farm service](docs/AW_G03S_CAPACITY_RELIABILITY_SERVICE_2026-12-29.md): A high normalized 30% threshold can mean 1.8 vs 231.9 L/day; equal synthetic farm demand reverses ranking.
+
+## 2026-12-29 — AW-M04W Mexico institutional condensate: residue and delivered-water boundary
+- [Mexico institutional condensate: residue and delivered-water boundary](docs/AW_M04W_MEXICO_CONDENSATE_QUALITY_REUSE_2026-12-29.md): 26-unit measured network, 400 L/week assigned to ornamentals, 2 g recovered residue from 20 L not aqueous elemental concentration; source fertilizer unit conflict remains.

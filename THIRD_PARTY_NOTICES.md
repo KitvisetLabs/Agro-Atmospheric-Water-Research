@@ -453,3 +453,6 @@ Original source navigation tool; uses only existing indexed records and owner co
 
 ## AW-G03S sources
 - Elliott Sadowski, Evans Mbonimpa, Christopher M. Chini (2023), PLOS Water 2(6) e0000133 https://doi.org/10.1371/journal.pwat.0000133 ; published version CC0 https://creativecommons.org/publicdomain/zero/1.0/ ; accessed 2026-12-29. Original scenario arithmetic, no source map or data copied.
+
+## AW-M04W sources
+- Rosa M. Woo-García, Edith Osorio-de-la-Rosa, Mirna Valdez-Hernández, Felipe Caballero-Briones, Adrián Sánchez-Vidal, Raúl Juárez-Aguirre, Carlos A. Cerón-Álvarez, Francisco López-Huerta (2026), Sustainability 18(16)8427 https://doi.org/10.3390/su18168427 ; CC BY 4.0, publisher version Aug 17, accessed 2026-12-29; factual values and original calculations only.

@@ -380,3 +380,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M03AJ: Membrane seasonal economics and volume-weighted cost](docs/AW_M03AJ_MEMBRANE_SEASONAL_WEIGHTING_2026-12-29.md) — Chad simulated seasonal endpoints demonstrate denominator and fixed-cost boundaries.
 
 - [AW-G03S: Capacity-normalized reliability versus farm service](docs/AW_G03S_CAPACITY_RELIABILITY_SERVICE_2026-12-29.md) — Evidence roles distinguish rated fraction, absolute output and delivered farm water.
+
+- [AW-M04W: Mexico institutional condensate: residue and delivered-water boundary](docs/AW_M04W_MEXICO_CONDENSATE_QUALITY_REUSE_2026-12-29.md) — 520 L/day recovered as existing HVAC by-product; dry-residue XRF and use allocation do not qualify water.
