@@ -966,3 +966,6 @@ Farshid Bagheri (2018), Water Resources and Industry20:23–28 DOI https://doi.o
 
 ## AW-M01BQ sources
 Abdul-Wahab, Al-Hinai, Al-Najar, Al-Kalbani (2007), Environmental Engineering Science24:446–456 DOI https://doi.org/10.1089/ees.2006.06-0066; author institutional https://squ.elsevierpure.com/ar/publications/fog-water-harvesting-quality-of-fog-water-collected-for-domestic-/; abstract values only.
+
+## AW-M02BR sources
+Alenezi, Jung, Alabaiadly (2023), Atmosphere14:276 DOI https://doi.org/10.3390/atmos14020276 Table5,6 and conclusion CC BY4.0, selected facts and calculations only.

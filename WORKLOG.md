@@ -1011,3 +1011,6 @@
 
 ## 2026-12-30 — AW-M01BQ Dhofar 76-day collector totals and rainfall attribution
 - [Dhofar 76-day collector totals and rainfall attribution](docs/AW_M01BQ_DHOFAR_FILTER_SEASON_SCOPE.md): Dhofar 76-day collector totals and rainfall attribution; source-scoped checks, no local evidence.
+
+## 2026-12-30 — AW-M02BR Kuwait thermoelectric chamber, field and model collection contrast
+- [Kuwait thermoelectric chamber, field and model collection contrast](docs/AW_M02BR_KUWAIT_TEC_FIELD_MODEL_SCOPE.md): Kuwait thermoelectric chamber, field and model collection contrast; source-scoped checks, no local evidence.

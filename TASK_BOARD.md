@@ -705,3 +705,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-G03AS IN_PROGRESS: [Commercial AWG warm-dry modeled fixed-cost crossover](docs/AW_G03AS_BAGHERI_FIXED_ENERGY_CROSSOVER.md); Compare matched seasonal measured liters/full cost and carry zero-yield energy as unallocated until observed.
 
 - AW-M01BQ IN_PROGRESS: [Dhofar 76-day collector totals and rainfall attribution](docs/AW_M01BQ_DHOFAR_FILTER_SEASON_SCOPE.md); Retrieve timestamped collector/precipitation separation, valid exposure and accepted sink water.
+
+- AW-M02BR IN_PROGRESS: [Kuwait thermoelectric chamber, field and model collection contrast](docs/AW_M02BR_KUWAIT_TEC_FIELD_MODEL_SCOPE.md); Repeat paired meteorological and device input tests, actual water quality and seasonal accepted yield.

@@ -1,0 +1,21 @@
+{
+  "id": "AW-M02BR",
+  "status": "in_progress_source_scope",
+  "source": "https://doi.org/10.3390/atmos14020276",
+  "reported": {
+    "field_8h_ml": 231,
+    "chamber_8h_ml": 405,
+    "model_8h_ml": 437,
+    "field_first_ml": 42.5,
+    "field_last_ml": 22.5,
+    "chamber_error_pct": 8.4
+  },
+  "derived": {
+    "field_over_chamber": 0.5703703703703704,
+    "model_over_chamber": 1.0790123456790124,
+    "field_rate": 28.875
+  },
+  "actual_comparable_energy": null,
+  "actual_annual": null,
+  "actual_accepted": null
+}
