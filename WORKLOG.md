@@ -502,3 +502,6 @@
 
 ## 2026-12-29 — AW-M02AH Hourly sorbent cycles: field duty versus laboratory total
 - [Hourly sorbent cycles: field duty versus laboratory total](docs/AW_M02AH_PEC_CYCLE_DUTY_BOUNDARY_2026-12-29.md): 4.48 L/kg lab24 cycles versus1.37 field9; normalized cycle yield factor .8155 and duty .375 explain arithmetic daily factor .3058; field bottle 183mL from133g.
+
+## 2026-12-29 — AW-M03AL Atacama and Cambridge: device cost versus realized useful output
+- [Atacama and Cambridge: device cost versus realized useful output](docs/AW_M03AL_ATACAMA_FIELD_COST_BOUNDARY_2026-12-29.md): Field Cambridge1.7 vs Chile0.62 L/m²/day, reported cost56–166 USD/m²; hypothetical amortization .00451 to .09169 USD/L before other costs depending duty/quality.

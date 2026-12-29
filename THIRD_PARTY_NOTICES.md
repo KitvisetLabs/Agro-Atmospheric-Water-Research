@@ -480,3 +480,6 @@ Original source navigation tool; uses only existing indexed records and owner co
 
 ## AW-M02AH sources
 - Seung-Hwan Oh, Incheol Heo, Won Cheol Yoo, Soo-Hyung Choi (2026), Advanced Functional Materials 36:e27341 https://doi.org/10.1002/adfm.202527341 ; publisher open access, precise license grant unverified, §2.3–2.4 and Fig.4–5; accessed 2026-12-29; selected facts and original calculations.
+
+## AW-M03AL sources
+- Chad T. Wilson, Carlos D. Díaz-Marín, Juan Pablo Colque, Joseph P. Mooney, Bachir El Fil (2025), Device 3(8):100798 https://doi.org/10.1016/j.device.2025.100798 ; CC BY-NC-ND 4.0 https://creativecommons.org/licenses/by-nc-nd/4.0/ ; accessed 2026-12-29; limited factual values and original arithmetic, no source figures or chemical recipe.

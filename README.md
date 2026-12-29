@@ -398,3 +398,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-G03U: Reciprocal KC condensate storage and Pangola acceptance gates](docs/AW_G03U_KC_PG_STORAGE_AND_ACCEPTANCE_2026-12-29.md) — Exact KC and PG reciprocal source controls; isolated tank overflow and usable fraction nonidentification.
 
 - [AW-M02AH: Hourly sorbent cycles: field duty versus laboratory total](docs/AW_M02AH_PEC_CYCLE_DUTY_BOUNDARY_2026-12-29.md) — 2026 polymer study 24 lab cycles versus 9 field cycles and repeatability.
+
+- [AW-M03AL: Atacama and Cambridge: device cost versus realized useful output](docs/AW_M03AL_ATACAMA_FIELD_COST_BOUNDARY_2026-12-29.md) — 2025 primary field comparison separates urban maximum and desert rate, cost-only life uncertainty and contaminant hold.

@@ -385,3 +385,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-G03U IN_PROGRESS: [Reciprocal KC condensate storage and Pangola acceptance gates](docs/AW_G03U_KC_PG_STORAGE_AND_ACCEPTANCE_2026-12-29.md); retrieve actual transfer/withdrawal series, use approval and accepted quantities rather than nominal volume.
 
 - AW-M02AH IN_PROGRESS: [Hourly sorbent cycles: field duty versus laboratory total](docs/AW_M02AH_PEC_CYCLE_DUTY_BOUNDARY_2026-12-29.md); resolve date conflict, liquid-versus-release mass accounting, actual energy and usable water.
+
+- AW-M03AL IN_PROGRESS: [Atacama and Cambridge: device cost versus realized useful output](docs/AW_M03AL_ATACAMA_FIELD_COST_BOUNDARY_2026-12-29.md); obtain matched device and sorbent cost, actual service cycles, labor and quality-qualified field water.

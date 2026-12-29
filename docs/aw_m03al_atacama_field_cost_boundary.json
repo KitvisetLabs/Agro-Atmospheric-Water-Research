@@ -1,0 +1,86 @@
+{
+  "status": "FIELD_SOURCE_CAPEX_ONLY_HYPOTHETICAL",
+  "research_owner": "Kanutsanan Pongpanna",
+  "source": {
+    "creator": "Wilson, Díaz-Marín, Colque, Mooney, El Fil",
+    "doi": "10.1016/j.device.2025.100798",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2666998625001115",
+    "license": "CC BY-NC-ND 4.0",
+    "locator": "Fig.3–5 Discussion",
+    "accessed": "2026-12-29"
+  },
+  "field": {
+    "cambridge": {
+      "L_m2_day": 1.7,
+      "solar_W_m2": 639,
+      "sun_hours": 9,
+      "thermal_eff": 0.16
+    },
+    "atacama": {
+      "L_m2_day": 0.62,
+      "solar_W_m2": 517,
+      "sun_hours": 8,
+      "thermal_eff": 0.093
+    },
+    "moves_approx_each": 3,
+    "cost_intro_USD_m2": [
+      50,
+      150
+    ],
+    "cost_discussion_USD_m2": [
+      56,
+      166
+    ],
+    "device_life_scen_year": 20,
+    "material_life_scen_year": 1,
+    "source_exception": [
+      "Li",
+      "Al"
+    ]
+  },
+  "scenarios": [
+    {
+      "capex": 56,
+      "rate": 1.7,
+      "days": 365,
+      "years": 20,
+      "duty": 1,
+      "q": 1
+    },
+    {
+      "capex": 166,
+      "rate": 0.62,
+      "days": 365,
+      "years": 20,
+      "duty": 1,
+      "q": 1
+    },
+    {
+      "capex": 166,
+      "rate": 0.62,
+      "days": 365,
+      "years": 20,
+      "duty": 0.5,
+      "q": 0.8
+    }
+  ],
+  "result": {
+    "capex_only_USD_L": [
+      0.004512489927477841,
+      0.03667697746354397,
+      0.09169244365885991
+    ],
+    "incident_solar_kWh_L": [
+      3.3829411764705886,
+      6.670967741935484
+    ],
+    "field_ratio": 0.36470588235294116
+  },
+  "gates": {
+    "annual_life": false,
+    "actual_energy_cost": false,
+    "measured_labor_cost": false,
+    "qualified_quality": false,
+    "LCOW": false
+  }
+}
