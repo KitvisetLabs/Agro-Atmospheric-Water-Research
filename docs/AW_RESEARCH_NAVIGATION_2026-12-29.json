@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "517241a1a9ed5cda63c57505837c60c25af3d347",
-  "coverage": "179 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "1bf7a11fd726504ed197780383c43c6ee6808e19",
+  "coverage": "180 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -2162,6 +2162,18 @@
       ],
       "scripts": [
         "scripts/check-aw-m02ap-multistage-latent-recovery.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03Y",
+      "document": "docs/AW-G03Y-NA-PHU-PROPOSED-SUPPLY-2026-12-29.md",
+      "program": "AW-G03",
+      "records": [
+        "docs/aw_g03y_na_phu_proposed_supply.json"
+      ],
+      "scripts": [
+        "scripts/check-aw-g03y-na-phu-proposed-supply.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -5159,6 +5171,20 @@
         "field_cost"
       ],
       "declared_status": "SOURCE_PREVIEW_CONDITIONAL"
+    },
+    {
+      "path": "docs/aw_g03y_na_phu_proposed_supply.json",
+      "blob": "773b7c15ce2b1ee3eb1fe426726e41a95624b10a",
+      "top_level_fields": [
+        "status",
+        "source",
+        "location",
+        "stage",
+        "actual",
+        "synthetic",
+        "not_same_as"
+      ],
+      "declared_status": "PUBLIC_PROPOSAL_NOT_COMMISSIONED"
     }
   ],
   "snapshot_blob_index": {
@@ -5707,6 +5733,9 @@
     "scripts/check-aw-m04ac-condensate-quality-proxy.mjs": "d39a159e6cc34f64edecbfe012013976892f6e23",
     "docs/AW-M02AP-MULTISTAGE-LATENT-RECOVERY-2026-12-29.md": "194a01f7544d1c62d1a13766b6aa5ce147ddd802",
     "docs/aw_m02ap_multistage_latent_recovery.json": "abec9b99953d239e0f488c4c0f2e67956c2a4545",
-    "scripts/check-aw-m02ap-multistage-latent-recovery.mjs": "0040fc67395b9a1709407fb79d75869fcf4dbb4c"
+    "scripts/check-aw-m02ap-multistage-latent-recovery.mjs": "0040fc67395b9a1709407fb79d75869fcf4dbb4c",
+    "docs/AW-G03Y-NA-PHU-PROPOSED-SUPPLY-2026-12-29.md": "2cdc34aa8bd1d18b01bd81c70f9ae88991df8ac0",
+    "docs/aw_g03y_na_phu_proposed_supply.json": "773b7c15ce2b1ee3eb1fe426726e41a95624b10a",
+    "scripts/check-aw-g03y-na-phu-proposed-supply.mjs": "6e2853b5f0b85df83c7105efcd5c7b8cfe8cc656"
   }
 }
