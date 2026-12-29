@@ -139,3 +139,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M01H: fog-mesh condition-dependent field rank reversal](docs/AW_M01H_FOG_MESH_CONTEXT_2026-12-29.md) — actual published comparisons, synthetic two-bin mixture, no local device rank.
 
 - [AW-G03B: field fog supply versus modeled agricultural demand](docs/AW_G03B_FOG_AGRICULTURE_SOURCE_AUDIT_2026-12-29.md) — seasonal mismatch and incomplete modeled energy coverage, no local size/cost.
+
+- Reproduce the four latest source arithmetic/negative checks with `node --test scripts/aw_m04_source_round50.test.mjs`; GitHub Actions reruns on their source JSON changes.

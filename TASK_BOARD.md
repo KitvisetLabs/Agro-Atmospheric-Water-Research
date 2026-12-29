@@ -129,3 +129,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M01H IN_PROGRESS: [fog mesh event-condition counterexample](docs/AW_M01H_FOG_MESH_CONTEXT_2026-12-29.md); 10 checks, actual Thai event mix, quality and LCOW unresolved.
 
 - AW-G03B IN_PROGRESS: [Chile source agricultural delivery context](docs/AW_G03B_FOG_AGRICULTURE_SOURCE_AUDIT_2026-12-29.md); 11 checks, preserve power discrepancy, local actual field inlet/quality/LCOW unknown.
+
+- AW-M04D IN_PROGRESS: four persisted source regression groups (53 in-memory assertions), source JSON change paths added to existing model CI. Original primary-source evidence/rights stay in each packet; actual local values remain null.

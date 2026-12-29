@@ -3,9 +3,9 @@ on:
   workflow_dispatch:
   push:
     branches: [main, master]
-    paths: ['scripts/aw_m02*','models/aw_m02*','scripts/aw_m03*','models/aw_m03*','scripts/aw_m04*','models/aw_m04*','.github/workflows/aw-machine-model.yml']
+    paths: ['scripts/aw_m02*','models/aw_m02*','scripts/aw_m03*','models/aw_m03*','scripts/aw_m04*','models/aw_m04*','docs/aw_m01g_hydrogel_scale.json','docs/aw_m04c_fraction_quality.json','docs/aw_m01h_fog_mesh_context.json','docs/aw_g03b_fog_agriculture.json','.github/workflows/aw-machine-model.yml']
   pull_request:
-    paths: ['scripts/aw_m02*','models/aw_m02*','scripts/aw_m03*','models/aw_m03*','scripts/aw_m04*','models/aw_m04*','.github/workflows/aw-machine-model.yml']
+    paths: ['scripts/aw_m02*','models/aw_m02*','scripts/aw_m03*','models/aw_m03*','scripts/aw_m04*','models/aw_m04*','docs/aw_m01g_hydrogel_scale.json','docs/aw_m04c_fraction_quality.json','docs/aw_m01h_fog_mesh_context.json','docs/aw_g03b_fog_agriculture.json','.github/workflows/aw-machine-model.yml']
 permissions:
   contents: read
 jobs:
@@ -15,4 +15,4 @@ jobs:
       # GitHub Actions checkout: https://github.com/actions/checkout/tree/11bd71901bbe5b1630ceea73d27597364c9af683
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
       - run: node --version
-      - run: node --test scripts/aw_m02_lcow.test.mjs scripts/aw_m02_mass.test.mjs scripts/aw_m02_capex.test.mjs scripts/aw_m04_evidence.test.mjs scripts/aw_m03_demand.test.mjs scripts/aw_m02_gross_normalize.test.mjs scripts/aw_m03_material_cost.test.mjs scripts/aw_m03_reserve.test.mjs scripts/aw_m04_quality_interval.test.mjs scripts/aw_m03_lcow_bounds.test.mjs scripts/aw_m02_exergy.test.mjs scripts/aw_m02_energy_boundary.test.mjs scripts/aw_m03_reversal.test.mjs scripts/aw_m02_source_link.test.mjs
+      - run: node --test scripts/aw_m02_lcow.test.mjs scripts/aw_m02_mass.test.mjs scripts/aw_m02_capex.test.mjs scripts/aw_m04_evidence.test.mjs scripts/aw_m03_demand.test.mjs scripts/aw_m02_gross_normalize.test.mjs scripts/aw_m03_material_cost.test.mjs scripts/aw_m03_reserve.test.mjs scripts/aw_m04_quality_interval.test.mjs scripts/aw_m03_lcow_bounds.test.mjs scripts/aw_m02_exergy.test.mjs scripts/aw_m02_energy_boundary.test.mjs scripts/aw_m03_reversal.test.mjs scripts/aw_m02_source_link.test.mjs scripts/aw_m04_source_round50.test.mjs

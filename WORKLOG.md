@@ -91,3 +91,6 @@
 
 ## 2026-12-29 — AW-G03B source agricultural comparison
 - [Albornoz et al. 2023](https://doi.org/10.3390/su152215720) [audit](docs/AW_G03B_FOG_AGRICULTURE_SOURCE_AUDIT_2026-12-29.md): source field gross yield vs modeled ET, annual/seasonal mismatch, reported doubling inconsistency; 11 checks.
+
+## 2026-12-29 — AW-M04D cold-start source arithmetic regression
+- [Four source packet regression groups](scripts/aw_m04_source_round50.test.mjs) compile and pass 53 assertions in V8 against exact remote JSON before push; workflow now monitors input JSON. Run `node --test scripts/aw_m04_source_round50.test.mjs` locally; hosted CI independent. E030/E023/E031/E032 source citation and rights in their respective linked documents; no new external data or testing of physical water machine.
