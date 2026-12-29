@@ -520,3 +520,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M02AX: Carbonized pollen hydrogel release-rate interpretation](docs/AW-M02AX-POLLEN-HYDROGEL-RELEASE-2026-12-29.md) — Peng 2026 laboratory uptake and percentage-point desorption vs kinetic model.
 
 - [AW-M04AJ: Industrial AWG contaminant overlap and conditional acceptance bounds](docs/AW-M04AJ-INDUSTRIAL-CONTAMINANT-OVERLAP-2026-12-29.md) — Kaplan 2023 83 samples, distinct exceedance counts do not identify joint pass.
+
+- [AW-M03BA: TEC paid time-cost crossover between measured output rows](docs/AW-M03BA-TEC-PAID-TIME-COST-CROSSOVER-2026-12-29.md) — same-gate low-energy and high-volume alternatives cross conditional fixed time cost.

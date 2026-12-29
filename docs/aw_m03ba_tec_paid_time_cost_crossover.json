@@ -1,0 +1,17 @@
+{
+  "status": "CONDITIONAL_PAID_TIME_COST",
+  "source": "https://doi.org/10.1016/j.rineng.2026.111846",
+  "a": {
+    "volume_ml": 13,
+    "energy_wh": 77.18
+  },
+  "b": {
+    "volume_ml": 15,
+    "energy_wh": 96
+  },
+  "toy_tariff_usd_kwh": 0.1,
+  "threshold_usd_hour": 0.004515,
+  "actual_tariff": null,
+  "actual_fixed_cost": null,
+  "actual_accepted_fraction": null
+}

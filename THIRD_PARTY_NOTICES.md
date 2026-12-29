@@ -669,3 +669,6 @@ Ying Peng et al., Separation and Purification Technology 388 (2026) 136749 https
 
 ## AW-M04AJ sources
 Aviv Kaplan, Gefen Ronen-Eliraz, Stanislav Ratner, Yaron Aviv, Yitzhak Wolanov, Dror Avisar (2023), Environmental Pollution 325 121447, https://doi.org/10.1016/j.envpol.2023.121447, https://pubmed.ncbi.nlm.nih.gov/36931490/, accessed 2026-12-29; publisher indexed abstract, facts and own arithmetic only.
+
+## AW-M03BA sources
+Hosienzade, Shirzadifar, Nassiri, Eslami, Nematollahi 2026 https://doi.org/10.1016/j.rineng.2026.111846 Table6; CC BY-NC-ND4, numerical facts and original cost model only, access 2026-12-29.

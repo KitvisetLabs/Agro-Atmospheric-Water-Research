@@ -710,3 +710,6 @@
 
 ## 2026-12-29 — AW-M04AJ Industrial AWG contaminant overlap and conditional acceptance bounds
 - [Industrial AWG contaminant overlap and conditional acceptance bounds](docs/AW-M04AJ-INDUSTRIAL-CONTAMINANT-OVERLAP-2026-12-29.md): conditional union and complements, no universal compliance.
+
+## 2026-12-29 — AW-M03BA TEC paid time-cost crossover between measured output rows
+- [TEC paid time-cost crossover between measured output rows](docs/AW-M03BA-TEC-PAID-TIME-COST-CROSSOVER-2026-12-29.md): energy-only and per-hour cost ranking can differ without conflicting data.
