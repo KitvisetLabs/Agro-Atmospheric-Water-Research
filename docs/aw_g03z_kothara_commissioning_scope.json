@@ -1,0 +1,14 @@
+{
+  "status": "INSTITUTIONAL_STAGE_REPORT",
+  "source": "https://www.daiict.ac.in/sites/default/files/NAAC-Self-Study-Report.pdf#page=309",
+  "project_year": 2014,
+  "report_year": 2015,
+  "commissioned_reported": true,
+  "installed_filter_capacity_lower_l_h": 100,
+  "solar_power_planned": true,
+  "pouching_planned": true,
+  "mixed_dew_rain": true,
+  "actual_filter_throughput": null,
+  "actual_accepted_dew": null,
+  "actual_sales": null
+}

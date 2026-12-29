@@ -491,3 +491,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M01AU IN_PROGRESS: [Scallop origami fog array rate versus small-sample peak](docs/AW-M01AU-ORIGAMI-FOG-ARRAY-SCALE-2026-12-29.md); verify fog source, collector area conventions, paired array and single measurements.
 
 - AW-M02AV IN_PROGRESS: [HPC hydrogel saturation and desorption time asymmetry](docs/AW-M02AV-HPC-HYDROGEL-TIME-2026-12-29.md); acquire matched 40%RH equilibrium uptake, timed release and gross/accepted water.
+
+- AW-G03Z IN_PROGRESS: [Kothara commissioned dew-and-rain plant stage and filtration capacity](docs/AW-G03Z-KOTHARA-COMMISSIONING-SCOPE-2026-12-29.md); obtain actual separately metered dew/rain production, treatment logs and commercial sales.

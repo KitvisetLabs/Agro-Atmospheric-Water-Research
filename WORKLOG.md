@@ -686,3 +686,6 @@
 
 ## 2026-12-29 — AW-M02AV HPC hydrogel saturation and desorption time asymmetry
 - [HPC hydrogel saturation and desorption time asymmetry](docs/AW-M02AV-HPC-HYDROGEL-TIME-2026-12-29.md): conditional first-order time models with non-transfer guard.
+
+## 2026-12-29 — AW-G03Z Kothara commissioned dew-and-rain plant stage and filtration capacity
+- [Kothara commissioned dew-and-rain plant stage and filtration capacity](docs/AW-G03Z-KOTHARA-COMMISSIONING-SCOPE-2026-12-29.md): commissioned collection not evidence of commissioned bottling or measured accepted capacity.

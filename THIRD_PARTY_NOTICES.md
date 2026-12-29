@@ -645,3 +645,6 @@ Xinran Dong, Wei Liu, Yuxin Song, Xiongfeng Zhou, Cong Wang, Ji-An Duan, ACS App
 
 ## AW-M02AV sources
 Zheyi Zhu, Li Wang, Haojie Yu, Yuan Meng, Yalong Wang, Ying Zhang, ACS Applied Polymer Materials 8 (2026) 11857–11866 https://doi.org/10.1021/acsapm.6c01872, accessed 2026-12-29 publisher abstract; copyright ACS, metadata and independent calculations only.
+
+## AW-G03Z sources
+DA-IICT NAAC Self Study Report 2015 printed p308–309 https://www.daiict.ac.in/sites/default/files/NAAC-Self-Study-Report.pdf#page=309, investigators Girja Sharan and Anil K. Roy; Sharan, Roy, Royon, Mongruel, Beysens (2017) https://doi.org/10.1016/j.jclepro.2016.07.079. Accessed 2026-12-29, public institutional report and publisher preview; facts only; no images.

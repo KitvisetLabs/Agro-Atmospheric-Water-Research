@@ -504,3 +504,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M01AU: Scallop origami fog array rate versus small-sample peak](docs/AW-M01AU-ORIGAMI-FOG-ARRAY-SCALE-2026-12-29.md) — Dong 2026 primary experiment: array output is not small-sample linear scaling.
 
 - [AW-M02AV: HPC hydrogel saturation and desorption time asymmetry](docs/AW-M02AV-HPC-HYDROGEL-TIME-2026-12-29.md) — Zhu 2026 independent absorption saturation and release time conditions.
+
+- [AW-G03Z: Kothara commissioned dew-and-rain plant stage and filtration capacity](docs/AW-G03Z-KOTHARA-COMMISSIONING-SCOPE-2026-12-29.md) — 2015 institutional report distinguishes installed filtration from planned solar and pouching.
