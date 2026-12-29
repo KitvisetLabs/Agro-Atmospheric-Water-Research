@@ -94,3 +94,6 @@
 
 ## 2026-12-29 — AW-M04D cold-start source arithmetic regression
 - [Four source packet regression groups](scripts/aw_m04_source_round50.test.mjs) compile and pass 53 assertions in V8 against exact remote JSON before push; workflow now monitors input JSON. Run `node --test scripts/aw_m04_source_round50.test.mjs` locally; hosted CI independent. E030/E023/E031/E032 source citation and rights in their respective linked documents; no new external data or testing of physical water machine.
+
+## 2026-12-29 — AW-M01I active condensation field and controlled tests
+- [Source audit](docs/AW_M01I_ACTIVE_COOLING_COMPARISON_2026-12-29.md) from Espino et al. (https://doi.org/10.48084/etasr.20234) and Kia et al. (https://doi.org/10.1016/j.rineng.2026.110960); six paired strict range separations, source inconsistencies preserved, 21 checks.

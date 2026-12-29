@@ -141,3 +141,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-G03B: field fog supply versus modeled agricultural demand](docs/AW_G03B_FOG_AGRICULTURE_SOURCE_AUDIT_2026-12-29.md) — seasonal mismatch and incomplete modeled energy coverage, no local size/cost.
 
 - Reproduce the four latest source arithmetic/negative checks with `node --test scripts/aw_m04_source_round50.test.mjs`; GitHub Actions reruns on their source JSON changes.
+
+- [AW-M01I: primary active cooling matched comparison](docs/AW_M01I_ACTIVE_COOLING_COMPARISON_2026-12-29.md) — device-specific field dominance, different high-humidity prototype, no universal ranking.

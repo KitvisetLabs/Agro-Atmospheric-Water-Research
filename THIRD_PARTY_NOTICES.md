@@ -80,3 +80,7 @@ Do not interpret an empty table as confirmation that the repository contains no 
 
 ## AW-G03B source
 - E032 Francisco Albornoz, Camilo del Río, Virginia Carter, Rodrigo Escobar, Lucas Vásquez, [Sustainability 15(22),15720 (2023)](https://doi.org/10.3390/su152215720), CC BY 4.0 article; underlying data available by request but not acquired. Selected facts and independent calculations only. Accessed 2026-12-29.
+
+## AW-M01I references
+- E033 Rafael Espino, Aaron Llanos, Mario Aylas, Harold Castro, Franz Carrasco, Mauricio Matos, [ETASR 16(5),39797–39803 (2026)](https://doi.org/10.48084/etasr.20234), CC BY 4.0 publication; limited facts/independent calculations. Accessed 2026-12-29.
+- E034 Seyedmahmood Kia, Ali Jahangiri, Mohammad Ameri, [Results in Engineering 110960 (2026)](https://doi.org/10.1016/j.rineng.2026.110960); Creative Commons indicated, exact license unverified; cite facts only. Accessed 2026-12-29.

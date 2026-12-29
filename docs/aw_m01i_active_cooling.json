@@ -1,0 +1,103 @@
+{
+  "task_id": "AW-M01I",
+  "input_main": "c837e101c724996297e64bb0379eb882df4c3a9c",
+  "sources": [
+    {
+      "id": "E033",
+      "authors": "Rafael Espino, Aaron Llanos, Mario Aylas, Harold Castro, Franz Carrasco, Mauricio Matos",
+      "doi": "https://doi.org/10.48084/etasr.20234",
+      "locators": "ETASR 16(5),39797–39803 (2026), Tables II–V and limitations",
+      "rights": "CC BY 4.0 publication; limited numeric facts and calculations",
+      "accessed": "2026-12-29"
+    },
+    {
+      "id": "E034",
+      "authors": "Seyedmahmood Kia, Ali Jahangiri, Mohammad Ameri",
+      "doi": "https://doi.org/10.1016/j.rineng.2026.110960",
+      "locators": "Results in Engineering, 110960 (June 2026), highlights/abstract",
+      "rights": "Creative Commons indicated, exact license not verified; cite only limited facts and arithmetic",
+      "accessed": "2026-12-29"
+    }
+  ],
+  "rows": [
+    {
+      "series": 1,
+      "hours": 12,
+      "n": 16,
+      "temp_C": 29,
+      "rh_percent": 56,
+      "compression_mean_mL_h": 11.6,
+      "compression_min_mL_h": 7.5,
+      "tec_mean_mL_h": 2.1,
+      "tec_max_mL_h": 3.5,
+      "compression_mean_SEC_kWh_L": 6.38,
+      "compression_max_SEC_kWh_L": 8.56,
+      "tec_mean_SEC_kWh_L": 23.74,
+      "tec_min_SEC_kWh_L": 13.81,
+      "mean_output_ratio": 5.523809523809524,
+      "mean_SEC_ratio": 3.7210031347962382,
+      "observed_output_ranges_separated": true,
+      "observed_SEC_ranges_separated": true
+    },
+    {
+      "series": 2,
+      "hours": 4,
+      "n": 16,
+      "temp_C": 34,
+      "rh_percent": 43,
+      "compression_mean_mL_h": 11.9,
+      "compression_min_mL_h": 5,
+      "tec_mean_mL_h": 2,
+      "tec_max_mL_h": 2.8,
+      "compression_mean_SEC_kWh_L": 4.85,
+      "compression_max_SEC_kWh_L": 6,
+      "tec_mean_SEC_kWh_L": 24.54,
+      "tec_min_SEC_kWh_L": 15.64,
+      "mean_output_ratio": 5.95,
+      "mean_SEC_ratio": 5.0597938144329895,
+      "observed_output_ranges_separated": true,
+      "observed_SEC_ranges_separated": true
+    },
+    {
+      "series": 3,
+      "hours": 3,
+      "n": 15,
+      "temp_C": 26,
+      "rh_percent": 60,
+      "compression_mean_mL_h": 15.6,
+      "compression_min_mL_h": 6.7,
+      "tec_mean_mL_h": 2.7,
+      "tec_max_mL_h": 4.7,
+      "compression_mean_SEC_kWh_L": 3.3,
+      "compression_max_SEC_kWh_L": 4.5,
+      "tec_mean_SEC_kWh_L": 19.83,
+      "tec_min_SEC_kWh_L": 9,
+      "mean_output_ratio": 5.777777777777778,
+      "mean_SEC_ratio": 6.009090909090909,
+      "observed_output_ranges_separated": true,
+      "observed_SEC_ranges_separated": true
+    }
+  ],
+  "reported_abstract_tec_min_mean_mL_h": 2.1,
+  "table_tec_min_mean_mL_h": 2,
+  "tec_high_rh": {
+    "power_W": 50.6,
+    "reported_yield_L_kWh": 0.375,
+    "maximum_mL_h": 19,
+    "other_paired_mL_h": 16,
+    "rh_percent": 93,
+    "temperature_C": 32,
+    "reported_kWh_day": 1.215,
+    "highlight_power_below_W": 50
+  },
+  "derived_high_rh": {
+    "yield_L_kWh": 0.37549407114624506,
+    "SEC_kWh_L": 2.6631578947368424,
+    "conditional_daily_kWh": 1.2144000000000001,
+    "matched_pair_rate_gain": 0.1875
+  },
+  "actual_local_usable_water": null,
+  "actual_LCOW": null,
+  "actual_paired_raw_trials": null,
+  "actual_local_rank": null
+}

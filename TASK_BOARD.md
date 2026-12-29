@@ -131,3 +131,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-G03B IN_PROGRESS: [Chile source agricultural delivery context](docs/AW_G03B_FOG_AGRICULTURE_SOURCE_AUDIT_2026-12-29.md); 11 checks, preserve power discrepancy, local actual field inlet/quality/LCOW unknown.
 
 - AW-M04D IN_PROGRESS: four persisted source regression groups (53 in-memory assertions), source JSON change paths added to existing model CI. Original primary-source evidence/rights stay in each packet; actual local values remain null.
+
+- AW-M01I IN_PROGRESS: [active-condensation source audit](docs/AW_M01I_ACTIVE_COOLING_COMPARISON_2026-12-29.md), 21 test assertions; source numeric disagreements and boundary restrictions; actual local LCOW null.
