@@ -1,0 +1,11 @@
+{
+  "source": "https://doi.org/10.1016/j.watres.2024.122227",
+  "office_validation_count": 10,
+  "inside_interval_count": 8,
+  "nominal_prediction_coverage": 0.95,
+  "observed_inside_fraction": 0.8,
+  "toy_prob_at_least_two_outside": 0.08613835589931679,
+  "actual_iid": null,
+  "actual_accepted_fraction": null,
+  "actual_general_coverage": null
+}

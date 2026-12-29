@@ -852,3 +852,6 @@ Ma, Zhang, Wei, Wen, Duan, Gu, Lu, Xu, Hu & Qu (2026), [Surface charge modulated
 
 ## AW-M02BJ sources
 Ahmed, Kumar, N. Shahzad, Waqas, Hussain, R. Shahzad, Iqbal & M.I. Shahzad (2025), [Experimental study of solar-powered atmospheric water generator for extracting potable water from air](https://doi.org/10.1016/j.cherd.2025.06.015), publisher preview, reuse license unverified. Original arithmetic only. Accessed 2026-12-29.
+
+## AW-M04AV sources
+Zeng, Mojiri, Ananpattarachai, Farsad & Westerhoff (2024), [Water Research 265 122227](https://doi.org/10.1016/j.watres.2024.122227), [author manuscript §3.2](https://pmc.ncbi.nlm.nih.gov/articles/PMC12118538/), rights unverified, original numerical illustration. Accessed 2026-12-29.

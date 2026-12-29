@@ -629,3 +629,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M03BO IN_PROGRESS: [Surface-charge hydrogel uptake and cycle timing](docs/AW_M03BO_SURFACE_CHARGE_CYCLE_SCOPE.md); obtain paired sorption-release-condensation actual schedule.
 
 - AW-M02BJ IN_PROGRESS: [Solar thermoelectric generator RH throughput boundary](docs/AW_M02BJ_ISLAMABAD_TEC_RH_SCOPE.md); verify matched temperature, auxiliary PV and accepted batch.
+
+- AW-M04AV IN_PROGRESS: [Indoor yield validation interval versus quality acceptance](docs/AW_M04AV_INDOOR_PREDICTION_INTERVAL_SCOPE.md); retrieve paired site validation and sample-level quality.

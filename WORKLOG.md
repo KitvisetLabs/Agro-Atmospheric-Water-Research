@@ -893,3 +893,6 @@
 
 ## 2026-12-29 — AW-M02BJ Solar thermoelectric generator RH throughput boundary
 - [Solar thermoelectric generator RH throughput boundary](docs/AW_M02BJ_ISLAMABAD_TEC_RH_SCOPE.md): gross rate ratio51/23 with conditional fixed input sensitivity.
+
+## 2026-12-29 — AW-M04AV Indoor yield validation interval versus quality acceptance
+- [Indoor yield validation interval versus quality acceptance](docs/AW_M04AV_INDOOR_PREDICTION_INTERVAL_SCOPE.md): conditional iid coverage diagnostic, no empirical calibration claim.
