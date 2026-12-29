@@ -1035,3 +1035,6 @@ Kaimin Deng, Mengyao Zhu et al. (2024), [publisher abstract](https://doi.org/10.
 
 ## AW-M04BH sources
 Zabalketa, ICO, WaterFoundation & Munich Re Foundation, [2024 primary report](https://www.munichre-foundation.org/content/dam/munichre/foundation/publications/fog-nets/FOG-WATER-BOLIVIA_eng.pdf/_jcr_content/renditions/original./FOG-WATER-BOLIVIA_eng.pdf#page=51), printed p50 Table6, tests 13–14 February2023. Selected numeric facts; no table republication.
+
+## AW-G03AX sources
+Weng, Wang, Pan & Ge (2024), [publisher abstract](https://doi.org/10.1016/j.enconman.2024.119085); numerical facts, independent calculation, no article redistribution.

@@ -1,0 +1,32 @@
+{
+  "id": "AW-G03AX",
+  "owner": "Kanutsanan Pongpanna",
+  "source": "https://doi.org/10.1016/j.enconman.2024.119085",
+  "access": "2026-12-30",
+  "reported": {
+    "daily_kg": 8.07,
+    "daily_kg_kg": 0.21,
+    "cycle_hours": 4,
+    "baseline_kWh": 12.17,
+    "recovered_kWh": 10.65
+  },
+  "derived": {
+    "saving": 1.52,
+    "saving_fraction": 0.12489728841413306,
+    "threshold": 0.8751027115858669
+  },
+  "toy": {
+    "baseline_L": 1,
+    "recovery_L": [
+      0.85,
+      0.9
+    ],
+    "SEC": [
+      12.529411764705882,
+      11.833333333333334
+    ]
+  },
+  "actual_paired_cycle_yield": null,
+  "actual_accepted": null,
+  "actual_cost": null
+}

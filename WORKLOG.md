@@ -1080,3 +1080,6 @@
 
 ## 2026-12-30 — AW-M04BH Bolivia report water-quality narrative versus table
 - [Bolivia report water-quality narrative versus table](docs/AW_M04BH_BOLIVIA_TABLE_QUALITY_CONTRADICTION.md): Narrative says all within maximums, but Table6 listed historical NB512:2016 pH6.5–9.0; four sites pH6.21–6.49 all below lower bound, total coliforms6–9 CFU/100mL and faec.
+
+## 2026-12-30 — AW-G03AX Heat recovery cycle energy versus accepted delivery
+- [Heat recovery cycle energy versus accepted delivery](docs/AW_G03AX_HEAT_RECOVERY_ACCEPTED_BREAK_EVEN.md): Three-bed harvester reported 8.07kg/day at15°C/25% RH; .21kg/kg-sorbent/day. Separate 4h desorption cycle energy12.17→10.65kWh, savings1.52 and12.49%. Do not divide cycle.

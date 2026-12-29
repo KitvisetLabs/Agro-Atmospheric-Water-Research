@@ -767,3 +767,5 @@ Use [CITATION.cff](CITATION.cff) for the owner-led original research repository 
 - [AW-M03CA: Macroporous aerogel capture-release versus estimated yield](docs/AW_M03CA_AEROGEL_CYCLE_DAY_ESTIMATE.md) — Macroporous aerogel capture-release versus estimated yield.
 
 - [AW-M04BH: Bolivia report water-quality narrative versus table](docs/AW_M04BH_BOLIVIA_TABLE_QUALITY_CONTRADICTION.md) — Bolivia report water-quality narrative versus table.
+
+- [AW-G03AX: Heat recovery cycle energy versus accepted delivery](docs/AW_G03AX_HEAT_RECOVERY_ACCEPTED_BREAK_EVEN.md) — Heat recovery cycle energy versus accepted delivery.
