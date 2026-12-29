@@ -1,0 +1,43 @@
+{
+  "source": "https://doi.org/10.3390/w14192983",
+  "pristine_L": [
+    815.5,
+    1309.6
+  ],
+  "modified_L": [
+    882.6,
+    1117.6
+  ],
+  "p_values": [
+    0.693,
+    0.291
+  ],
+  "sec_pristine": [
+    0.926,
+    0.576
+  ],
+  "sec_modified": [
+    0.855,
+    0.676
+  ],
+  "price_pristine": [
+    0.086,
+    0.054
+  ],
+  "price_modified": [
+    0.079,
+    0.063
+  ],
+  "text_lowest_modified": true,
+  "table2_july_capacity_AWG2_printed": 20,
+  "discussion_july_capacity_AWG2": 2,
+  "groundwater_used": true,
+  "actual_imported_L": null,
+  "actual_aux_energy": null,
+  "actual_net_atmospheric_L": null,
+  "synthetic_imports_L": [
+    0,
+    100
+  ],
+  "local": null
+}

@@ -1,0 +1,5 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+const read=()=>JSON.parse(readFileSync(new URL('../docs/aw_m02o_evaporative_augmentation.json',import.meta.url),'utf8'));
+test('paired device and water boundary',()=>{const d=read(),near=(a,b)=>Math.abs(a-b)<1e-6,delta=d.modified_L.map((x,i)=>x-d.pristine_L[i]);assert(near(delta[0],67.1));assert(near(delta[1],-192));assert(near(delta[0]+delta[1],-124.9));assert(d.p_values.every(x=>x>.05));assert(d.sec_modified[0]<d.sec_pristine[0]);assert(d.sec_modified[1]>d.sec_pristine[1]);assert(Math.min(...d.price_pristine,...d.price_modified)===.054);assert(Math.min(...d.price_modified)===.063);assert(d.text_lowest_modified);assert(d.table2_july_capacity_AWG2_printed!==d.discussion_july_capacity_AWG2);assert(delta[0]-d.synthetic_imports_L[0]>0);assert(delta[0]-d.synthetic_imports_L[1]<0);assert(d.groundwater_used);assert(d.actual_imported_L===null&&d.actual_aux_energy===null&&d.actual_net_atmospheric_L===null&&d.local===null);});

@@ -213,3 +213,6 @@ Do not interpret an empty table as confirmation that the repository contains no 
 
 ## AW-G03D sources
 Luangchosiri et al., Water 17(6), 858 (2025), https://doi.org/10.3390/w17060858, CC BY 4.0, numerical facts and independent arithmetic only; Pangola research crosslink at pinned commit, no import.
+
+## AW-M02O sources
+Kgatla, Gidudu, Chirwa, Water 14(19), 2983 (2022), https://doi.org/10.3390/w14192983, CC BY 4.0; independent derivations only.

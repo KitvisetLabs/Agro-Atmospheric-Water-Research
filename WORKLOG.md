@@ -214,3 +214,6 @@
 
 ## 2026-12-29 — AW-G03D Thai irrigation adoption cost and conditional willingness audit
 - [Thai irrigation adoption cost and conditional willingness audit](docs/AW_G03D_THAI_PUMP_COMPARATOR_2026-12-29.md): reproduced conditional WTP, acceptance/share denominator and distinct equipment scope from a primary study; added reciprocal Pangola budget link.
+
+## 2026-12-29 — AW-M02O Evaporative augmentation and imported-water boundary
+- [Evaporative augmentation and imported-water boundary](docs/AW_M02O_EVAPORATIVE_AUGMENTATION_BOUNDARY_2026-12-29.md): source Table 5 minimum price differs from narrative; groundwater balance counterexample and opposite device outcomes.
