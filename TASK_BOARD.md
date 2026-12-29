@@ -587,3 +587,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M01BD IN_PROGRESS: [Steel fog mesh wetting versus drainage metric scope](docs/AW_M01BD_FOG_WETTING_DRAINAGE_SCOPE.md); measure natural fog flow, matched droplet mass/drainage and long-run safety.
 
 - AW-M01BE IN_PROGRESS: [Dual-mode dew and sorption peak reconciliation](docs/AW_M01BE_DUAL_MODE_DAILY_PEAK_SCOPE.md); recover matched day/night collection and actual net energy and area.
+
+- AW-M02BF IN_PROGRESS: [Monolithic hydrogel sorption kinetics and cycle duration](docs/AW_M02BF_MONOLITHIC_KINETICS_SCOPE.md); measure phase-resolved actual uptake, collected liquid and useful lifetime.

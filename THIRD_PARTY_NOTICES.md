@@ -789,3 +789,6 @@ Sartipizadeh, Mohammadizadeh, Antonini & Akbari (2025), https://doi.org/10.1002/
 
 ## AW-M01BE sources
 Jiangbo Wu, Tao Ma, Xiaoze Du, Shujun Liu, Qincheng Bi (2026), https://doi.org/10.1021/acs.langmuir.5c05980 primary abstract and PubMed https://pubmed.ncbi.nlm.nih.gov/41725189/, accessed 2026-12-29. Rights unverified, factual values and original arithmetic.
+
+## AW-M02BF sources
+Zepeng Wang, Zhongbao Liu, Shuyi Yao, Mengwei Li, Fanzhao Kong, Linna Hu, Dafeng Yang, Zhipeng Qie (2025), https://doi.org/10.1016/j.applthermaleng.2025.129010 primary publisher abstract, accessed 2026-12-29. Rights unverified, facts and original calculation only.

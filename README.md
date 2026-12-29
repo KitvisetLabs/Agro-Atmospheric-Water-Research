@@ -603,3 +603,5 @@ Use [CITATION.cff](CITATION.cff) for the owner-led original research repository 
 - [AW-M01BD: Steel fog mesh wetting versus drainage metric scope](docs/AW_M01BD_FOG_WETTING_DRAINAGE_SCOPE.md) — paired wetting and drainage indices distinct from gross collection.
 
 - [AW-M01BE: Dual-mode dew and sorption peak reconciliation](docs/AW_M01BE_DUAL_MODE_DAILY_PEAK_SCOPE.md) — separate dew area, sorbent mass and reported combined daily total.
+
+- [AW-M02BF: Monolithic hydrogel sorption kinetics and cycle duration](docs/AW_M02BF_MONOLITHIC_KINETICS_SCOPE.md) — material time constants compared to separate device cycle duration.

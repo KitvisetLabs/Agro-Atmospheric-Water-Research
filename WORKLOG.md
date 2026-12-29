@@ -830,3 +830,6 @@
 
 ## 2026-12-29 — AW-M01BE Dual-mode dew and sorption peak reconciliation
 - [Dual-mode dew and sorption peak reconciliation](docs/AW_M01BE_DUAL_MODE_DAILY_PEAK_SCOPE.md): derived source peak sum and rounding interval nonidentification.
+
+## 2026-12-29 — AW-M02BF Monolithic hydrogel sorption kinetics and cycle duration
+- [Monolithic hydrogel sorption kinetics and cycle duration](docs/AW_M02BF_MONOLITHIC_KINETICS_SCOPE.md): derived conditional half times and finite window fractions.
