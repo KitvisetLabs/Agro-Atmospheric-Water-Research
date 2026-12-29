@@ -1,0 +1,43 @@
+{
+  "status": "SOURCE_TABLE_SCOPE_CONFLICT",
+  "source": "https://doi.org/10.1016/j.rineng.2026.111846",
+  "controlled_t_c": 30,
+  "rh": 80,
+  "abstract": {
+    "yield_ml_h": 15,
+    "wrr_pct": 21.96,
+    "sec": 5.95
+  },
+  "rows": [
+    {
+      "id": "lower-energy-75",
+      "yield_ml_h": 13,
+      "inlet_ml_h": 59.237,
+      "wrr_pct": 21.96,
+      "energy_wh": 77.18,
+      "swy": 0.168,
+      "sec": 5.95
+    },
+    {
+      "id": "max-yield-75",
+      "yield_ml_h": 15,
+      "inlet_ml_h": 59.237,
+      "wrr_pct": 25.32,
+      "energy_wh": 96,
+      "swy": 0.156,
+      "sec": 6.41
+    },
+    {
+      "id": "max-wrr-25",
+      "yield_ml_h": 7.3,
+      "inlet_ml_h": 25.262,
+      "wrr_pct": 28.9,
+      "energy_wh": 96,
+      "swy": 0.076,
+      "sec": 13.16
+    }
+  ],
+  "control_yield": 16.67,
+  "control_comparison_p": 0.22,
+  "actual_accepted_fraction": null
+}

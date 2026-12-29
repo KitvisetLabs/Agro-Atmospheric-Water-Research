@@ -701,3 +701,6 @@
 
 ## 2026-12-29 — AW-G03AA Thai BAAC recovered building condensate versus annual reused volume
 - [Thai BAAC recovered building condensate versus annual reused volume](docs/AW-G03AA-BAAC-CONDENSATE-REUSE-2026-12-29.md): equivalent generation days cannot establish annual utilization.
+
+## 2026-12-29 — AW-M01AV TEC airflow maximum yield and best SEC are different rows
+- [TEC airflow maximum yield and best SEC are different rows](docs/AW-M01AV-TEC-AIRFLOW-ROW-SCOPE-2026-12-29.md): 15 mL/h row differs from 21.96% WRR and 5.95 SEC benchmark.

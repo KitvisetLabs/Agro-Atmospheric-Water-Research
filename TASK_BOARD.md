@@ -501,3 +501,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M04AI IN_PROGRESS: [Vietnam aquaponics condensate trial equivalence and makeup demand](docs/AW-M04AI-VIETNAM-AQUAPONICS-CONDENSATE-2026-12-29.md); retrieve actual replicate outcome intervals, microbial scope and metered makeup.
 
 - AW-G03AA IN_PROGRESS: [Thai BAAC recovered building condensate versus annual reused volume](docs/AW-G03AA-BAAC-CONDENSATE-REUSE-2026-12-29.md); acquire matched period generated/reused volumes, quality and allocated HVAC expenditures.
+
+- AW-M01AV IN_PROGRESS: [TEC airflow maximum yield and best SEC are different rows](docs/AW-M01AV-TEC-AIRFLOW-ROW-SCOPE-2026-12-29.md); obtain measured replicate power/output and quality, use same-row operating point.

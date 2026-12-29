@@ -514,3 +514,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M04AI: Vietnam aquaponics condensate trial equivalence and makeup demand](docs/AW-M04AI-VIETNAM-AQUAPONICS-CONDENSATE-2026-12-29.md) — Dec25 2026 primary trial reported no significant outcome difference, not equivalence.
 
 - [AW-G03AA: Thai BAAC recovered building condensate versus annual reused volume](docs/AW-G03AA-BAAC-CONDENSATE-REUSE-2026-12-29.md) — Thai institutional 2024 actual reported reuse 249 m³; daily generation distinct.
+
+- [AW-M01AV: TEC airflow maximum yield and best SEC are different rows](docs/AW-M01AV-TEC-AIRFLOW-ROW-SCOPE-2026-12-29.md) — Hosienzade 2026 Table 6 resolves abstract row mismatch without editing source.
