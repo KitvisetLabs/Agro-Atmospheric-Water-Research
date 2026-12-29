@@ -1,0 +1,78 @@
+{
+  "source": {
+    "E070": {
+      "doi_landing": "10.47363/JEESR/2026(8)318",
+      "doi_pdf_early": "10.47463/JEESR/2026(8)318",
+      "pdf_issue": "8(9)",
+      "landing_issue": "8(10)",
+      "samples_per_site": 1,
+      "source_reported_compare": {
+        "TDS_max": 500,
+        "pH_min": 6,
+        "pH_max": 8.5,
+        "CFU22_max": 100,
+        "CFU37_max": 20,
+        "yeast": "absent"
+      },
+      "sites": [
+        {
+          "name": "Pune",
+          "TDS": 10,
+          "pH": 7.3,
+          "CFU22": 56,
+          "CFU37": 12,
+          "yeast": "present",
+          "fluoride_mg_L": null
+        },
+        {
+          "name": "Sringeri",
+          "TDS": 24,
+          "pH": 6.9,
+          "CFU22": 15,
+          "CFU37": 5,
+          "yeast": "absent",
+          "fluoride_mg_L": null
+        },
+        {
+          "name": "Chennai",
+          "TDS": 32,
+          "pH": 9.59,
+          "CFU22": 17,
+          "CFU37": 5,
+          "yeast": "absent",
+          "fluoride_mg_L": null
+        }
+      ],
+      "source_certificates_acquired": false,
+      "manufacturer_affiliation": true
+    },
+    "E071": {
+      "doi": "10.1016/j.hazadv.2026.101521",
+      "extreme_untreated_stress": true,
+      "parameter_count": 73,
+      "pH_reported": 3.5,
+      "exceedances_reported": true,
+      "ordinary_site_generalization": null
+    }
+  },
+  "derived": {
+    "selected_parameter_results": [
+      [
+        "yeast"
+      ],
+      [],
+      [
+        "pH"
+      ]
+    ],
+    "all_fluoride_unreported": true,
+    "pune_CFU22_margin": 44,
+    "Chennai_pH_excess": 1.09
+  },
+  "local": {
+    "actual_criteria": null,
+    "actual_quality": null,
+    "actual_potable_release": null,
+    "actual_lcow": null
+  }
+}

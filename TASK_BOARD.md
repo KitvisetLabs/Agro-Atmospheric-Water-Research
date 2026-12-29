@@ -181,3 +181,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M03L IN_PROGRESS: [Fog mesh cost provenance and paid-labor break-even](docs/AW_M03L_FOG_MESH_COST_BOUNDARY_2026-12-29.md); source Table 7 reproducible cost interval, paid input sensitivity and atmospheric availability restriction; Thai cost null.
 
 - AW-M03M IN_PROGRESS: [Original Morocco project cost source-chain audit](docs/AW_M03M_MOROCCO_COST_CHAIN_2026-12-29.md); trace original project and source-chain, correct previous unsupported Boolean to unknown; all local paid inputs null.
+
+- AW-M04J IN_PROGRESS: [Cross-site treated-water claims and source verification](docs/AW_M04J_INDIAN_SNAPSHOT_QUALITY_2026-12-29.md); selected physical/microbial comparator checks and DOI/list discrepancies; no local approval or independent standard claim.

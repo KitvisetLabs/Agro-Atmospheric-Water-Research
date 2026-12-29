@@ -172,3 +172,6 @@
 
 ## 2026-12-29 — AW-M03M Original Morocco project cost source-chain audit
 - [Original Morocco project cost source-chain audit](docs/AW_M03M_MOROCCO_COST_CHAIN_2026-12-29.md): Dodson & Bargach 2015 original project, Qadir et al. 2018 source chain, actual denominator contrast and cost revision.
+
+## 2026-12-29 — AW-M04J Cross-site treated-water claims and source verification
+- [Cross-site treated-water claims and source verification](docs/AW_M04J_INDIAN_SNAPSHOT_QUALITY_2026-12-29.md): Das et al. 2026 Tables 1–3 audited, metadata inconsistency, lab scope; Merlet et al. actual extreme raw-condensate context.
