@@ -322,3 +322,6 @@
 
 ## 2026-12-29 — AW-G03J Thai pepper field irrigation event versus monthly requirement
 - [Thai pepper field irrigation event versus monthly requirement](docs/AW_G03J_THAI_PEPPER_WATER_DENOMINATOR_2026-12-29.md): primary Thai field plot source with visual Figure 3 event counts and independent weighted totals.
+
+## 2026-12-29 — AW-G03K Pepper harvest count and value-of-water economic boundary
+- [Pepper harvest count and value-of-water economic boundary](docs/AW_G03K_PEPPER_HARVEST_ECONOMICS_2026-12-29.md): primary Thai field study p89–90 actual observed rounds versus per-rai modeled payback, no annual income claim.

@@ -1,0 +1,5 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+const read=()=>JSON.parse(readFileSync(new URL('../docs/aw_g03k_pepper_harvest_cost.json',import.meta.url),'utf8'));
+test("harvest endpoint and sum are different yields",()=>{const d=read(),a=d.actual_two_harvest_g_plant,s=x=>x.reduce((a,b)=>a+b,0);assert(s(a.drip)===110&&s(a.ditch)===53);assert(Math.abs(a.drip[1]/a.ditch[1]-2.2790697674418605)<1e-9);assert(Math.abs(s(a.drip)/s(a.ditch)-2.0754716981132075)<1e-9);assert(s(a.drip)*d.source_modeled_plants_per_rai/1000===352);assert(Math.abs(s(a.ditch)*d.source_modeled_plants_per_rai/1000-169.6)<1e-9);});test("sensitivity not an actual income or budget",()=>{const d=read(),n=d.source_modeled_plants_per_rai,late=d.actual_two_harvest_g_plant.drip[1];assert(late*n*4/1000===1254.4);assert(late*n*5/1000===1568);assert(Math.abs(d.source_payback_drip_years.reduce((a,b)=>a+b,0)/4-.1875)<1e-9);assert(Math.abs(d.source_payback_ditch_years.reduce((a,b)=>a+b,0)/2-.345)<1e-9);assert(d.actual_full_season_kg===null&&d.actual_crop_revenue===null&&d.actual_awg_budget===null);});

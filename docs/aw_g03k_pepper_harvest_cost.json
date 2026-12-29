@@ -1,0 +1,40 @@
+{
+  "source": "https://li01.tci-thaijo.org/index.php/atj/article/view/263127",
+  "actual_two_harvest_g_plant": {
+    "drip": [
+      12,
+      98
+    ],
+    "ditch": [
+      10,
+      43
+    ]
+  },
+  "source_modeled_plants_per_rai": 3200,
+  "source_model_harvest_count": [
+    4,
+    5
+  ],
+  "source_model_price_THB_kg": [
+    50,
+    100
+  ],
+  "source_payback_drip_years": [
+    0.15,
+    0.3,
+    0.1,
+    0.2
+  ],
+  "source_payback_ditch_years": [
+    0.23,
+    0.46
+  ],
+  "source_unit_cost_THB_kg": {
+    "drip_year1": 14.9,
+    "drip_year2": 10.14,
+    "ditch": 23.1
+  },
+  "actual_full_season_kg": null,
+  "actual_crop_revenue": null,
+  "actual_awg_budget": null
+}

@@ -275,3 +275,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M04Q IN_PROGRESS: [Actual lettuce fog-water trial: feedwater versus harvested crop endpoints](docs/AW_M04Q_FOG_LETTUCE_QUALITY_ENDPOINTS_2026-12-29.md); obtain batch-linked water and crop quality, independent controls and corrected experiment metadata before transfer.
 
 - AW-G03J IN_PROGRESS: [Thai pepper field irrigation event versus monthly requirement](docs/AW_G03J_THAI_PEPPER_WATER_DENOMINATOR_2026-12-29.md); obtain event-level metering, rainfall contribution, plant counts, total monthly applied accepted water and costs.
+
+- AW-G03K IN_PROGRESS: [Pepper harvest count and value-of-water economic boundary](docs/AW_G03K_PEPPER_HARVEST_ECONOMICS_2026-12-29.md); obtain harvest-date receipts, all cost components and total accepted irrigation volume before pricing AWG.

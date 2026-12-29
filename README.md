@@ -286,3 +286,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M04Q: Actual lettuce fog-water trial: feedwater versus harvested crop endpoints](docs/AW_M04Q_FOG_LETTUCE_QUALITY_ENDPOINTS_2026-12-29.md) — crop trial observed yield but feedwater copper and EC exceptions, non-detection versus leaf accumulation, and scope discrepancies.
 
 - [AW-G03J: Thai pepper field irrigation event versus monthly requirement](docs/AW_G03J_THAI_PEPPER_WATER_DENOMINATOR_2026-12-29.md) — actual Thai trial shows irrigation-event averages cannot size monthly machine supply; reported reduction not reproduced from rounded event means.
+
+- [AW-G03K: Pepper harvest count and value-of-water economic boundary](docs/AW_G03K_PEPPER_HARVEST_ECONOMICS_2026-12-29.md) — actual two-harvest results distinct from economic model later-harvest yield repeated 4–5 times; potential revenue not machine budget.
