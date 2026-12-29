@@ -1,0 +1,23 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import { evaluateAWG, compareAWG } from './aw_m02_lcow.mjs';
+const f=JSON.parse(readFileSync(new URL('../models/aw_m02_synthetic_fixtures.json', import.meta.url), 'utf8'));
+for(const c of f.cases) test(c.lane+" "+c.note,()=>{
+ const r=evaluateAWG(c.input);
+ assert.equal(r.status,c.expected.status);
+ assert.equal(r.net_usable_L_sum,c.expected.net_usable_L_sum);
+ if(c.expected.lcow_thb_per_L===null)assert.equal(r.lcow_thb_per_L,null);
+ else assert.ok(Math.abs(r.lcow_thb_per_L-c.expected.lcow_thb_per_L)<1e-12);
+});
+const clone=()=>structuredClone(f.cases.find(c=>c.lane==='L4').input);
+test('reject losses exceeding gross',()=>{const v=clone();v.years[0].quality_rejected_L=20000;assert.throws(()=>evaluateAWG(v));});
+test('reject negative capital',()=>{const v=clone();v.installed_capex_thb=-1;assert.throws(()=>evaluateAWG(v));});
+test('reject negative energy',()=>{const v=clone();v.years[0].electric_kWh=-1;assert.throws(()=>evaluateAWG(v));});
+test('no usable denominator',()=>{const v=clone();v.years[0].gross_collected_L=2000;assert.equal(evaluateAWG(v).status,'NO_USABLE_WATER');});
+test('matched comparisons are illustrative, not ranked',()=>{assert.equal(compareAWG([f.cases[0].input,clone()]).status,'ILLUSTRATIVE_COMPARISON_ONLY');});
+test('mismatched ambient conditions do not compare',()=>{const v=clone();v.ambient_scenario_id='OTHER';assert.equal(compareAWG([f.cases[0].input,v]).status,'BLOCKED_COMPARISON');});
+test('missing thermal input is unknown not free',()=>{const v=clone();v.years[0].thermal_kWh=null;assert.equal(evaluateAWG(v).status,'BLOCKED_DATA');});
+test('no year records are blocked',()=>{const v=clone();delete v.years;assert.equal(evaluateAWG(v).status,'BLOCKED_DATA');});
+test('discount both cost and usable water',()=>{const v=clone();v.discount_rate=0.1;v.years.push(structuredClone(v.years[0]));const q=evaluateAWG(v);const w=8000/1.1+8000/1.21;const c=5000+5000/1.1+5000/1.21;assert.ok(Math.abs(q.discounted_usable_L-w)<1e-8);assert.ok(Math.abs(q.lcow_thb_per_L-c/w)<1e-12);});
+test('reject mixed evidence classes in comparison',()=>{const v=clone();v.evidence_label='OTHER';assert.equal(compareAWG([clone(),v]).status,'BLOCKED_COMPARISON');});

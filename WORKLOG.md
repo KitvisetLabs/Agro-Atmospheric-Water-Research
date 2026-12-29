@@ -25,3 +25,6 @@
 ## 2026-12-29 — AW-M01A machine literature seed
 - Read primary published papers and fog review, recorded four source-attributed cases and explicit unit boundaries. Verified 55/0.550=100 g/kg; no peak-to-day extrapolation, net usable water or LCOW claimed.
 - [Evidence register and interface](docs/AW_M01A_MACHINE_EVIDENCE_2026-12-29.md): separate actual new water, agricultural delivery and Chulamani water-feature recirculation; no site equivalence. AW-M01 partial; next: expand each technology family and comparable cost scaffold.
+
+## 2026-12-29 — AW-M02A lifecycle water-cost scaffold
+- [Original model with eight synthetic lane cases](docs/AW_M02A_LCOW_MODEL_2026-12-29.md), explicit net usable liters, energy costs, capital/O&M/discounting, null gates and matched comparison. Core JS functions exercised in memory with fixture and boundary checks before commit; dedicated CI executes stored tests. No performance or cost observations. Next: comparable, source-attributed inputs, actual device data and safe validation.

@@ -1,0 +1,149 @@
+{
+  "schema_version": 1,
+  "evidence": "SYNTHETIC_NOT_MEASURED",
+  "results": [
+    {
+      "id": "LCOW-L1",
+      "lane": "L1",
+      "status": "MODEL_ONLY",
+      "lcow_thb_per_L": 0.5625,
+      "net_usable_L_sum": 8000,
+      "discounted_cost_thb": 4500,
+      "discounted_usable_L": 8000,
+      "annual": [
+        {
+          "year": 1,
+          "net_usable_L": 8000,
+          "electric_kWh": 0,
+          "thermal_kWh": 0,
+          "energy_cost_thb": 0,
+          "net_annual_cost_thb": 1000
+        }
+      ]
+    },
+    {
+      "id": "LCOW-L2",
+      "lane": "L2",
+      "status": "MODEL_ONLY",
+      "lcow_thb_per_L": 1.675,
+      "net_usable_L_sum": 8000,
+      "discounted_cost_thb": 13400,
+      "discounted_usable_L": 8000,
+      "annual": [
+        {
+          "year": 1,
+          "net_usable_L": 8000,
+          "electric_kWh": 1000,
+          "thermal_kWh": 1200,
+          "energy_cost_thb": 5200,
+          "net_annual_cost_thb": 7400
+        }
+      ]
+    },
+    {
+      "id": "LCOW-L3",
+      "lane": "L3",
+      "status": "MODEL_ONLY",
+      "lcow_thb_per_L": 3.5,
+      "net_usable_L_sum": 1000,
+      "discounted_cost_thb": 3500,
+      "discounted_usable_L": 1000,
+      "annual": [
+        {
+          "year": 1,
+          "net_usable_L": 1000,
+          "electric_kWh": 0,
+          "thermal_kWh": 0,
+          "energy_cost_thb": 0,
+          "net_annual_cost_thb": 1000
+        }
+      ]
+    },
+    {
+      "id": "LCOW-L4",
+      "lane": "L4",
+      "status": "MODEL_ONLY",
+      "lcow_thb_per_L": 1.25,
+      "net_usable_L_sum": 8000,
+      "discounted_cost_thb": 10000,
+      "discounted_usable_L": 8000,
+      "annual": [
+        {
+          "year": 1,
+          "net_usable_L": 8000,
+          "electric_kWh": 1000,
+          "thermal_kWh": 0,
+          "energy_cost_thb": 4000,
+          "net_annual_cost_thb": 5000
+        }
+      ]
+    },
+    {
+      "id": "LCOW-L5",
+      "lane": "L5",
+      "status": "MODEL_ONLY",
+      "lcow_thb_per_L": 1.1,
+      "net_usable_L_sum": 10000,
+      "discounted_cost_thb": 11000,
+      "discounted_usable_L": 10000,
+      "annual": [
+        {
+          "year": 1,
+          "net_usable_L": 10000,
+          "electric_kWh": 1000,
+          "thermal_kWh": 0,
+          "energy_cost_thb": 4000,
+          "net_annual_cost_thb": 5000
+        }
+      ]
+    },
+    {
+      "id": "LCOW-L6",
+      "lane": "L6",
+      "status": "MODEL_ONLY",
+      "lcow_thb_per_L": 2.15,
+      "net_usable_L_sum": 8000,
+      "discounted_cost_thb": 17200,
+      "discounted_usable_L": 8000,
+      "annual": [
+        {
+          "year": 1,
+          "net_usable_L": 8000,
+          "electric_kWh": 1000,
+          "thermal_kWh": 0,
+          "energy_cost_thb": 1000,
+          "net_annual_cost_thb": 2200
+        }
+      ]
+    },
+    {
+      "id": "LCOW-L7",
+      "lane": "L7",
+      "status": "BLOCKED_DATA",
+      "missing": [
+        "years[0].gross_collected_L"
+      ],
+      "lcow_thb_per_L": null,
+      "net_usable_L_sum": null
+    },
+    {
+      "id": "LCOW-L8",
+      "lane": "L8",
+      "status": "MODEL_ONLY",
+      "lcow_thb_per_L": 1.6153846153846154,
+      "net_usable_L_sum": 6500,
+      "discounted_cost_thb": 10500,
+      "discounted_usable_L": 6500,
+      "annual": [
+        {
+          "year": 1,
+          "net_usable_L": 6500,
+          "electric_kWh": 1000,
+          "thermal_kWh": 0,
+          "energy_cost_thb": 4000,
+          "net_annual_cost_thb": 5500
+        }
+      ]
+    }
+  ]
+}

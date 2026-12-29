@@ -1,0 +1,320 @@
+{
+  "schema_version": 1,
+  "evidence": "SYNTHETIC_NOT_MEASURED",
+  "source_baseline": "9eceda846b230f40c993f6b6bf6c28f6bc0f90d3",
+  "description": "Illustrative input fixtures, not estimated Thai machine costs or performance.",
+  "cases": [
+    {
+      "lane": "L1",
+      "note": "Passive candidate synthetic; no external electric or thermal purchase; capital and maintenance nonzero",
+      "input": {
+        "scenario_id": "LCOW-L1",
+        "lane": "L1",
+        "ambient_scenario_id": "SYNTHETIC_MATCHED_CONDITIONS",
+        "boundary_id": "DEVICE_TO_VALIDATED_IRRIGATION_DELIVERY",
+        "intended_use": "irrigation",
+        "evidence_label": "SYNTHETIC",
+        "discount_rate": 0,
+        "installed_capex_thb": 3500,
+        "years": [
+          {
+            "gross_collected_L": 10000,
+            "internal_process_L": 500,
+            "quality_rejected_L": 500,
+            "delivery_loss_L": 1000,
+            "electric_kWh": 0,
+            "electric_thb_per_kWh": 0,
+            "thermal_kWh": 0,
+            "thermal_thb_per_kWh": 0,
+            "fixed_om_thb": 500,
+            "labor_thb": 200,
+            "consumables_thb": 100,
+            "replacement_thb": 0,
+            "treatment_storage_thb": 100,
+            "other_cost_thb": 100,
+            "end_of_life_thb": 0,
+            "salvage_thb": 0
+          }
+        ]
+      },
+      "expected": {
+        "status": "MODEL_ONLY",
+        "net_usable_L_sum": 8000,
+        "lcow_thb_per_L": 0.5625
+      }
+    },
+    {
+      "lane": "L2",
+      "note": "Sorption synthetic paid heat input and replacement",
+      "input": {
+        "scenario_id": "LCOW-L2",
+        "lane": "L2",
+        "ambient_scenario_id": "SYNTHETIC_MATCHED_CONDITIONS",
+        "boundary_id": "DEVICE_TO_VALIDATED_IRRIGATION_DELIVERY",
+        "intended_use": "irrigation",
+        "evidence_label": "SYNTHETIC",
+        "discount_rate": 0,
+        "installed_capex_thb": 6000,
+        "years": [
+          {
+            "gross_collected_L": 10000,
+            "internal_process_L": 500,
+            "quality_rejected_L": 500,
+            "delivery_loss_L": 1000,
+            "electric_kWh": 1000,
+            "electric_thb_per_kWh": 4,
+            "thermal_kWh": 1200,
+            "thermal_thb_per_kWh": 1,
+            "fixed_om_thb": 500,
+            "labor_thb": 200,
+            "consumables_thb": 100,
+            "replacement_thb": 1200,
+            "treatment_storage_thb": 100,
+            "other_cost_thb": 100,
+            "end_of_life_thb": 0,
+            "salvage_thb": 0
+          }
+        ]
+      },
+      "expected": {
+        "status": "MODEL_ONLY",
+        "net_usable_L_sum": 8000,
+        "lcow_thb_per_L": 1.675
+      }
+    },
+    {
+      "lane": "L3",
+      "note": "Dew synthetic low annual gross / same fixed cost; zero purchased energy still has cost",
+      "input": {
+        "scenario_id": "LCOW-L3",
+        "lane": "L3",
+        "ambient_scenario_id": "SYNTHETIC_MATCHED_CONDITIONS",
+        "boundary_id": "DEVICE_TO_VALIDATED_IRRIGATION_DELIVERY",
+        "intended_use": "irrigation",
+        "evidence_label": "SYNTHETIC",
+        "discount_rate": 0,
+        "installed_capex_thb": 2500,
+        "years": [
+          {
+            "gross_collected_L": 3000,
+            "internal_process_L": 500,
+            "quality_rejected_L": 500,
+            "delivery_loss_L": 1000,
+            "electric_kWh": 0,
+            "electric_thb_per_kWh": 0,
+            "thermal_kWh": 0,
+            "thermal_thb_per_kWh": 0,
+            "fixed_om_thb": 500,
+            "labor_thb": 200,
+            "consumables_thb": 100,
+            "replacement_thb": 0,
+            "treatment_storage_thb": 100,
+            "other_cost_thb": 100,
+            "end_of_life_thb": 0,
+            "salvage_thb": 0
+          }
+        ]
+      },
+      "expected": {
+        "status": "MODEL_ONLY",
+        "net_usable_L_sum": 1000,
+        "lcow_thb_per_L": 3.5
+      }
+    },
+    {
+      "lane": "L4",
+      "note": "Condensation baseline synthetic",
+      "input": {
+        "scenario_id": "LCOW-L4",
+        "lane": "L4",
+        "ambient_scenario_id": "SYNTHETIC_MATCHED_CONDITIONS",
+        "boundary_id": "DEVICE_TO_VALIDATED_IRRIGATION_DELIVERY",
+        "intended_use": "irrigation",
+        "evidence_label": "SYNTHETIC",
+        "discount_rate": 0,
+        "installed_capex_thb": 5000,
+        "years": [
+          {
+            "gross_collected_L": 10000,
+            "internal_process_L": 500,
+            "quality_rejected_L": 500,
+            "delivery_loss_L": 1000,
+            "electric_kWh": 1000,
+            "electric_thb_per_kWh": 4,
+            "thermal_kWh": 0,
+            "thermal_thb_per_kWh": 0,
+            "fixed_om_thb": 500,
+            "labor_thb": 200,
+            "consumables_thb": 100,
+            "replacement_thb": 0,
+            "treatment_storage_thb": 100,
+            "other_cost_thb": 100,
+            "end_of_life_thb": 0,
+            "salvage_thb": 0
+          }
+        ]
+      },
+      "expected": {
+        "status": "MODEL_ONLY",
+        "net_usable_L_sum": 8000,
+        "lcow_thb_per_L": 1.25
+      }
+    },
+    {
+      "lane": "L5",
+      "note": "Surface enhancement paired model; hypothetical gross +20%, capex +1000, NOT measured",
+      "input": {
+        "scenario_id": "LCOW-L5",
+        "lane": "L5",
+        "ambient_scenario_id": "SYNTHETIC_MATCHED_CONDITIONS",
+        "boundary_id": "DEVICE_TO_VALIDATED_IRRIGATION_DELIVERY",
+        "intended_use": "irrigation",
+        "evidence_label": "SYNTHETIC",
+        "discount_rate": 0,
+        "installed_capex_thb": 6000,
+        "years": [
+          {
+            "gross_collected_L": 12000,
+            "internal_process_L": 500,
+            "quality_rejected_L": 500,
+            "delivery_loss_L": 1000,
+            "electric_kWh": 1000,
+            "electric_thb_per_kWh": 4,
+            "thermal_kWh": 0,
+            "thermal_thb_per_kWh": 0,
+            "fixed_om_thb": 500,
+            "labor_thb": 200,
+            "consumables_thb": 100,
+            "replacement_thb": 0,
+            "treatment_storage_thb": 100,
+            "other_cost_thb": 100,
+            "end_of_life_thb": 0,
+            "salvage_thb": 0
+          }
+        ]
+      },
+      "expected": {
+        "status": "MODEL_ONLY",
+        "net_usable_L_sum": 10000,
+        "lcow_thb_per_L": 1.1
+      }
+    },
+    {
+      "lane": "L6",
+      "note": "Hybrid synthetic purchased renewable scenario, capex includes generator; nonzero maintenance",
+      "input": {
+        "scenario_id": "LCOW-L6",
+        "lane": "L6",
+        "ambient_scenario_id": "SYNTHETIC_MATCHED_CONDITIONS",
+        "boundary_id": "DEVICE_TO_VALIDATED_IRRIGATION_DELIVERY",
+        "intended_use": "irrigation",
+        "evidence_label": "SYNTHETIC",
+        "discount_rate": 0,
+        "installed_capex_thb": 15000,
+        "years": [
+          {
+            "gross_collected_L": 10000,
+            "internal_process_L": 500,
+            "quality_rejected_L": 500,
+            "delivery_loss_L": 1000,
+            "electric_kWh": 1000,
+            "electric_thb_per_kWh": 1,
+            "thermal_kWh": 0,
+            "thermal_thb_per_kWh": 0,
+            "fixed_om_thb": 700,
+            "labor_thb": 200,
+            "consumables_thb": 100,
+            "replacement_thb": 0,
+            "treatment_storage_thb": 100,
+            "other_cost_thb": 100,
+            "end_of_life_thb": 0,
+            "salvage_thb": 0
+          }
+        ]
+      },
+      "expected": {
+        "status": "MODEL_ONLY",
+        "net_usable_L_sum": 8000,
+        "lcow_thb_per_L": 2.15
+      }
+    },
+    {
+      "lane": "L7",
+      "note": "Unverified novel method; absent verified yield blocks result, null never zero",
+      "input": {
+        "scenario_id": "LCOW-L7",
+        "lane": "L7",
+        "ambient_scenario_id": "SYNTHETIC_MATCHED_CONDITIONS",
+        "boundary_id": "DEVICE_TO_VALIDATED_IRRIGATION_DELIVERY",
+        "intended_use": "irrigation",
+        "evidence_label": "SYNTHETIC",
+        "discount_rate": 0,
+        "installed_capex_thb": 5000,
+        "years": [
+          {
+            "gross_collected_L": null,
+            "internal_process_L": 500,
+            "quality_rejected_L": 500,
+            "delivery_loss_L": 1000,
+            "electric_kWh": 1000,
+            "electric_thb_per_kWh": 4,
+            "thermal_kWh": 0,
+            "thermal_thb_per_kWh": 0,
+            "fixed_om_thb": 500,
+            "labor_thb": 200,
+            "consumables_thb": 100,
+            "replacement_thb": 0,
+            "treatment_storage_thb": 100,
+            "other_cost_thb": 100,
+            "end_of_life_thb": 0,
+            "salvage_thb": 0
+          }
+        ]
+      },
+      "expected": {
+        "status": "BLOCKED_DATA",
+        "net_usable_L_sum": null,
+        "lcow_thb_per_L": null
+      }
+    },
+    {
+      "lane": "L8",
+      "note": "Additional quality rejection and treatment reduces usable denominator",
+      "input": {
+        "scenario_id": "LCOW-L8",
+        "lane": "L8",
+        "ambient_scenario_id": "SYNTHETIC_MATCHED_CONDITIONS",
+        "boundary_id": "DEVICE_TO_VALIDATED_IRRIGATION_DELIVERY",
+        "intended_use": "irrigation",
+        "evidence_label": "SYNTHETIC",
+        "discount_rate": 0,
+        "installed_capex_thb": 5000,
+        "years": [
+          {
+            "gross_collected_L": 10000,
+            "internal_process_L": 500,
+            "quality_rejected_L": 2000,
+            "delivery_loss_L": 1000,
+            "electric_kWh": 1000,
+            "electric_thb_per_kWh": 4,
+            "thermal_kWh": 0,
+            "thermal_thb_per_kWh": 0,
+            "fixed_om_thb": 500,
+            "labor_thb": 200,
+            "consumables_thb": 100,
+            "replacement_thb": 0,
+            "treatment_storage_thb": 600,
+            "other_cost_thb": 100,
+            "end_of_life_thb": 0,
+            "salvage_thb": 0
+          }
+        ]
+      },
+      "expected": {
+        "status": "MODEL_ONLY",
+        "net_usable_L_sum": 6500,
+        "lcow_thb_per_L": 1.6153846153846154
+      }
+    }
+  ]
+}
