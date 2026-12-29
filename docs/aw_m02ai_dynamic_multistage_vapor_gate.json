@@ -1,0 +1,46 @@
+{
+  "status": "SOURCE_VAPOR_ABSTRACT_AND_SYNTHETIC_LIQUID_GATE",
+  "research_owner": "Kanutsanan Pongpanna",
+  "source": {
+    "creator": "Mengyue Zeng, Jie Yu, He Shan, Fengyue Wang et al.",
+    "doi": "10.1002/adfm.75255",
+    "url": "https://advanced.onlinelibrary.wiley.com/doi/abs/10.1002/adfm.75255",
+    "license": "exact reuse rights not established",
+    "locator": "publisher abstract",
+    "accessed": "2026-12-29"
+  },
+  "source_facts": {
+    "dynamic_vapor_kg_m2": 3.95,
+    "desorption_h": 5,
+    "solar_kW_m2": 0.74,
+    "increase_vs_single_pct": 172,
+    "increase_vs_static_pct": 36,
+    "actual_liquid_quantity": null
+  },
+  "derived": {
+    "inferred_single_vapor": 1.4522058823529411,
+    "inferred_static_vapor": 2.9044117647058822,
+    "solar_kWh_m2": 3.7,
+    "incident_kWh_per_vapor_kg": 0.9367088607594937,
+    "min_dynamic_fraction_vs_static": 0.7352941176470588,
+    "min_dynamic_fraction_vs_single": 0.3676470588235294
+  },
+  "synthetic": {
+    "comparator_fraction": 1,
+    "dynamic_fractions": [
+      0.65,
+      0.8
+    ],
+    "dynamic_liquid_kg_m2": [
+      2.5675000000000003,
+      3.16
+    ]
+  },
+  "gates": {
+    "actual_matched_liquid": false,
+    "actual_new_atmospheric_balance": false,
+    "whole_energy": false,
+    "qualified_quality": false,
+    "LCOW": false
+  }
+}

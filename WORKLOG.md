@@ -516,3 +516,6 @@
 - [Reciprocal inventory timing: retained stock is not delivered benefit](docs/AW_G03V_KC_PG_TIMING_STOCK_COST_BOUNDARY_2026-12-29.md): KC overflow falls320L, ending stock rises320L, served unchanged; PG same160 cost40 deliveries, recoverable stock hypothetical denominator80 vs60 yields2 vs2.667; no observed delivered benefit.
 
 - 2026-12-29 ICT: Research owner Kanutsanan Pongpanna; refreshed navigation at `99a63bf4d012c79e135f3c51d97f3bc070de16f6`; 154 packets, 471 blob identities, 156 records. Exact sources, quality and deployment boundaries retained. New commit messages carry owner attribution rather than asserting a digital signature.
+
+## 2026-12-29 — AW-M02AI Dynamic multistage sorption: vapor gains and condensate break-even
+- [Dynamic multistage sorption: vapor gains and condensate break-even](docs/AW_M02AI_DYNAMIC_MULTISTAGE_VAPOR_GATE_2026-12-29.md): 3.95 kg/m² vapor over5h; static inferred2.904, single1.452; dynamic needs >73.53% relative collection if static fully recovered; 65% scenario loses.

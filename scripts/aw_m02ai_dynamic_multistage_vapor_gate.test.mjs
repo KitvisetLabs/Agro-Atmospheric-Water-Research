@@ -1,0 +1,6 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+const read=()=>JSON.parse(readFileSync(new URL('../docs/aw_m02ai_dynamic_multistage_vapor_gate.json',import.meta.url),'utf8'));
+test('relative vapor gains imply comparator denominators, not liquid',()=>{const d=read(),f=d.source_facts,r=d.derived;assert(Math.abs(f.dynamic_vapor_kg_m2/(1+f.increase_vs_single_pct/100)-r.inferred_single_vapor)<1e-10);assert(Math.abs(f.dynamic_vapor_kg_m2/(1+f.increase_vs_static_pct/100)-r.inferred_static_vapor)<1e-10);assert(Math.abs(f.desorption_h*f.solar_kW_m2-r.solar_kWh_m2)<1e-10);assert(Math.abs(r.solar_kWh_m2/f.dynamic_vapor_kg_m2-r.incident_kWh_per_vapor_kg)<1e-10);assert(f.actual_liquid_quantity===null);});
+test('conditional recovery reversal',()=>{const d=read(),r=d.derived,f=d.source_facts,s=d.synthetic;assert(Math.abs(r.inferred_static_vapor/f.dynamic_vapor_kg_m2-r.min_dynamic_fraction_vs_static)<1e-10);assert(Math.abs(r.inferred_single_vapor/f.dynamic_vapor_kg_m2-r.min_dynamic_fraction_vs_single)<1e-10);s.dynamic_fractions.forEach((q,i)=>assert(Math.abs(q*f.dynamic_vapor_kg_m2-s.dynamic_liquid_kg_m2[i])<1e-10));assert(s.dynamic_liquid_kg_m2[0]<r.inferred_static_vapor&&s.dynamic_liquid_kg_m2[1]>r.inferred_static_vapor);assert(Object.values(d.gates).every(x=>!x));});

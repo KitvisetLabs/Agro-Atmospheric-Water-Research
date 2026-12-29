@@ -1,0 +1,11 @@
+# AW-M02AI — Dynamic multistage sorption: vapor is not useful harvested liquid
+
+**Research owner:** Kanutsanan Pongpanna. **Workstream:** AW-M02 L2/L6 and G-04, IN_PROGRESS. Mengyue Zeng, Jie Yu, He Shan, Fengyue Wang et al. (2026), [Dynamic Multistage Sorption-Based Atmospheric Water Harvesting Device With Redistributed Water Content](https://doi.org/10.1002/adfm.75255), Advanced Functional Materials 36:e75255, publisher abstract, accessed 2026-12-29. Full paired raw data not available here; reuse grant not established. Facts and original arithmetic only.
+
+Source reports outdoor vapor yield 3.95 kg/m² over 5 desorption hours with mean incident 0.74 kW/m², 172% and 36% above single and static multistage comparators. Implied approximate vapor yields 3.95/2.72=1.452 and 3.95/1.36=2.904 kg/m². Incident solar energy 3.70 kWh/m², 0.937 kWh per kg reported vapor, not electrical SEC or usable liquid. Further hybrid waste-heat and batch gains are simulations. Need evidence whether each reused heat stage's vapor corresponds to separately collected net new liquid rather than duplicated internal cycling.
+
+## Synthetic counterexample
+
+If static comparator recovers 100% of its reported vapor hypothetically, dynamic must recover more than 1/1.36=73.53% to surpass on liquid quantity; if single stage recovers 100%, threshold 36.76%. Hypothetical 65% dynamic collection gives 2.5675 kg/m² and loses to static 2.904; 80% gives3.16 and wins on mass only. No recovery fractions observed in accessible abstract. Costs, energy, durability, source apportionment and fit-for-use quality unknown.
+
+[Machine record](aw_m02ai_dynamic_multistage_vapor_gate.json); `node --test scripts/aw_m02ai_dynamic_multistage_vapor_gate.test.mjs`. [Central R04](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/0c3442f9d519aa532b3b10667f28ffc9db4a4466/research/integration/CROSS_PROJECT_INTEGRATION_R04.md). Conditional method and non-harm: vapor, condensate, storage, net fresh atmospheric input, qualified output and cost separate roles. Next independent stage mass/energy balance and measured liquid plus qualified uses and labor before local LCOW; no installation, water treatment or procurement authorization.

@@ -406,3 +406,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M04Y: Subsurface prototype: energy wording and coliform exception](docs/AW_M04Y_SUBSURFACE_EXPERIMENT_EVIDENCE_BOUNDARY_2026-12-29.md) — 2025 experimental companion versus 2026 modeled comparison, source-specific power and quality conflicts.
 
 - [AW-G03V: Reciprocal inventory timing: retained stock is not delivered benefit](docs/AW_G03V_KC_PG_TIMING_STOCK_COST_BOUNDARY_2026-12-29.md) — Exact KC and PG extensions of prior AWG timing, new inventory-value vs delivery calculation.
+
+- [AW-M02AI: Dynamic multistage sorption: vapor gains and condensate break-even](docs/AW_M02AI_DYNAMIC_MULTISTAGE_VAPOR_GATE_2026-12-29.md) — 2026 dynamic-stage outdoor vapor evidence with liquid-recovery counterexamples.

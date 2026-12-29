@@ -393,3 +393,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M04Y IN_PROGRESS: [Subsurface prototype: energy wording and coliform exception](docs/AW_M04Y_SUBSURFACE_EXPERIMENT_EVIDENCE_BOUNDARY_2026-12-29.md); obtain paired measured energy, daily output, treatment stage and microbial tests.
 
 - AW-G03V IN_PROGRESS: [Reciprocal inventory timing: retained stock is not delivered benefit](docs/AW_G03V_KC_PG_TIMING_STOCK_COST_BOUNDARY_2026-12-29.md); measure paid inputs, inventory loss, usable withdrawals, and value of remaining stock separately.
+
+- AW-M02AI IN_PROGRESS: [Dynamic multistage sorption: vapor gains and condensate break-even](docs/AW_M02AI_DYNAMIC_MULTISTAGE_VAPOR_GATE_2026-12-29.md); verify per-stage inventory, new atmospheric source, recovered liquid volume and energy before LCOW.

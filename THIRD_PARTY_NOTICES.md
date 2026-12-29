@@ -492,3 +492,6 @@ Original source navigation tool; uses only existing indexed records and owner co
 
 ## AW-G03V sources
 - KitvisetLabs KC 68810d02b9d954549824311396ae854b3baceb9b and PG 3bbcfe0f510ebd1e6d07b495cf9fe9e01427d58a original fixtures; Woo-García et al. https://doi.org/10.3390/su18168427 CC BY 4.0. Factual source links, independent scenario arithmetic, 2026-12-29.
+
+## AW-M02AI sources
+- Mengyue Zeng, Jie Yu, He Shan, Fengyue Wang et al. (2026), Advanced Functional Materials 36:e75255 https://doi.org/10.1002/adfm.75255 ; publisher version 11 April 2026, abstract only, exact reuse rights not established; accessed 2026-12-29. Limited facts and original scenario arithmetic; no source content redistribution.
