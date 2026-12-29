@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "36bb4a0fcacfcf2926ede6fced7f89527379e627",
-  "coverage": "264 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "644c811e924f58bf14ee3bd90ce95b0655b26771",
+  "coverage": "269 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -3182,6 +3182,66 @@
       ],
       "scripts": [
         "scripts/aw_m01bg_peru_seasonal_fog_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04AU",
+      "document": "docs/AW_M04AU_INDOOR_DOC_COMPONENT_SCOPE.md",
+      "program": "AW-M04",
+      "records": [
+        "docs/aw_m04au_indoor_doc_component_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04au_indoor_doc_component_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01BH",
+      "document": "docs/AW_M01BH_FAKFAK_RAIN_EXCLUSION.md",
+      "program": "AW-M01",
+      "records": [
+        "docs/aw_m01bh_fakfak_rain_exclusion.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01bh_fakfak_rain_exclusion.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02BI",
+      "document": "docs/AW_M02BI_INTERNAL_COOLING_THERMAL_SCOPE.md",
+      "program": "AW-M02",
+      "records": [
+        "docs/aw_m02bi_internal_cooling_thermal_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02bi_internal_cooling_thermal_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03BN",
+      "document": "docs/AW_M03BN_CELLULOSE_MASS_LOSS_SCOPE.md",
+      "program": "AW-M03",
+      "records": [
+        "docs/aw_m03bn_cellulose_mass_loss_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03bn_cellulose_mass_loss_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03AK",
+      "document": "docs/AW_G03AK_FAKFAK_PAID_WATER_BOUND.md",
+      "program": "AW-G03",
+      "records": [
+        "docs/aw_g03ak_fakfak_paid_water_bound.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03ak_fakfak_paid_water_bound.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -7570,6 +7630,89 @@
         "annual_yield"
       ],
       "declared_status": null
+    },
+    {
+      "path": "docs/aw_m04au_indoor_doc_component_scope.json",
+      "blob": "8b4acef6bfbcbfb078d23b3ffe86d6f38d8825dd",
+      "top_level_fields": [
+        "source",
+        "sample_window",
+        "office",
+        "home",
+        "separate_year_home_median_doc",
+        "actual_parallel_doc_total",
+        "actual_accepted_l"
+      ],
+      "declared_status": null
+    },
+    {
+      "path": "docs/aw_m01bh_fakfak_rain_exclusion.json",
+      "blob": "b51b3e5a8c9f84dc259f14d42e9a2f16536e4a6b",
+      "top_level_fields": [
+        "source",
+        "visible_dated_rows",
+        "nonrain_rows",
+        "excluded_rain_rows",
+        "reported_duration",
+        "mesh_area_m2",
+        "reported_total_ml",
+        "nonrain_mean_ml",
+        "visible_calendar_lower_ml_day",
+        "reported_duration_lower_ml_day",
+        "rain_only_fog_yield",
+        "accepted_l"
+      ],
+      "declared_status": null
+    },
+    {
+      "path": "docs/aw_m02bi_internal_cooling_thermal_scope.json",
+      "blob": "3f711cd153b2d565f884e66a5a425a244af3d644",
+      "top_level_fields": [
+        "source",
+        "productivity_l_kg_sorbent_day",
+        "improvement_ratio",
+        "thermal_mj_kg_water",
+        "thermal_kwh_kg_water",
+        "hypothetical_heat_price_per_kwh",
+        "hypothetical_heat_cost_kg",
+        "electric_kwh_kg",
+        "cooling_makeup_water",
+        "actual_total_cost"
+      ],
+      "declared_status": null
+    },
+    {
+      "path": "docs/aw_m03bn_cellulose_mass_loss_scope.json",
+      "blob": "fefcd1e30b2e28ef7fe67379bd251b91aa0a0357",
+      "top_level_fields": [
+        "source",
+        "temperature_c",
+        "rh_percent",
+        "cc_mass_loss_per_uptake",
+        "cc_reported_spread",
+        "ionic_liquid_mass_loss_per_uptake",
+        "conditional_extra_loss_min_per_uptake",
+        "actual_salt_loss",
+        "actual_collected_water",
+        "actual_accepted_l"
+      ],
+      "declared_status": null
+    },
+    {
+      "path": "docs/aw_g03ak_fakfak_paid_water_bound.json",
+      "blob": "75cf861876bac9196a7b9dcaa8f462de173712db",
+      "top_level_fields": [
+        "source",
+        "historical_purchase_idr",
+        "purchase_l",
+        "historical_idr_per_l",
+        "recorded_collected_l",
+        "hypothetical_displacement_idr",
+        "actual_accepted_l",
+        "actual_paid_cost",
+        "actual_current_price"
+      ],
+      "declared_status": null
     }
   ],
   "snapshot_blob_index": {
@@ -8373,6 +8516,21 @@
     "scripts/aw_g03aj_sorbent_amortization_scope.test.mjs": "c29d04a298bef31be98a0afece0b00ac8e75be1a",
     "docs/AW_M01BG_PERU_SEASONAL_FOG_SCOPE.md": "295480fa29ab0073b0017e3513b688c8af8cc136",
     "docs/aw_m01bg_peru_seasonal_fog_scope.json": "4f0e1ae1518c566ad36a2f002f84b0b4a2703ec9",
-    "scripts/aw_m01bg_peru_seasonal_fog_scope.test.mjs": "99c84967cc9e7b59feb9d21dbeb27ab236f41c15"
+    "scripts/aw_m01bg_peru_seasonal_fog_scope.test.mjs": "99c84967cc9e7b59feb9d21dbeb27ab236f41c15",
+    "docs/AW_M04AU_INDOOR_DOC_COMPONENT_SCOPE.md": "2e7bb18d8f24e22290c7f337033e6fb971a969aa",
+    "docs/aw_m04au_indoor_doc_component_scope.json": "8b4acef6bfbcbfb078d23b3ffe86d6f38d8825dd",
+    "scripts/aw_m04au_indoor_doc_component_scope.test.mjs": "f21df523e8215df6ae2eea7f6b164d2e63bee2e7",
+    "docs/AW_M01BH_FAKFAK_RAIN_EXCLUSION.md": "9bff371dc8283745d38ebe795ed0c13cf032883a",
+    "docs/aw_m01bh_fakfak_rain_exclusion.json": "b51b3e5a8c9f84dc259f14d42e9a2f16536e4a6b",
+    "scripts/aw_m01bh_fakfak_rain_exclusion.test.mjs": "5b271ad945ce7a4f1ff9105d8367268d5e677f26",
+    "docs/AW_M02BI_INTERNAL_COOLING_THERMAL_SCOPE.md": "62e3694700dc0c984bbc775e8ce8ce1e8ad6c192",
+    "docs/aw_m02bi_internal_cooling_thermal_scope.json": "3f711cd153b2d565f884e66a5a425a244af3d644",
+    "scripts/aw_m02bi_internal_cooling_thermal_scope.test.mjs": "73e21d75da91abbd25ac3670fd6edec08d5db21a",
+    "docs/AW_M03BN_CELLULOSE_MASS_LOSS_SCOPE.md": "8c23eb4d13467b833b61d68c1e81bbfa4d099185",
+    "docs/aw_m03bn_cellulose_mass_loss_scope.json": "fefcd1e30b2e28ef7fe67379bd251b91aa0a0357",
+    "scripts/aw_m03bn_cellulose_mass_loss_scope.test.mjs": "36fa0f2f422d45672d65a8ce058f8049c5f108a4",
+    "docs/AW_G03AK_FAKFAK_PAID_WATER_BOUND.md": "51eab12f60e83f192b669a97e2e3314d0ee3c1c7",
+    "docs/aw_g03ak_fakfak_paid_water_bound.json": "75cf861876bac9196a7b9dcaa8f462de173712db",
+    "scripts/aw_g03ak_fakfak_paid_water_bound.test.mjs": "d67bab41094573f753134a8993ea2c66252ba21c"
   }
 }
