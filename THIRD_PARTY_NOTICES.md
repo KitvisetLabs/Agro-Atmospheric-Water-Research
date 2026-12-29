@@ -513,3 +513,6 @@ Original source navigation tool; uses only existing indexed records and owner co
 
 ## AW-M02AK sources
 - Ikra Iftekhar Shuvo, Carlos D. Díaz-Marín, Marvin Christen, Michael Lherbette, Christopher Liem, Svetlana V. Boriskina, Nat Commun 16:9947 (2025), https://www.nature.com/articles/s41467-025-65586-2, DOI 10.1038/s41467-025-65586-2, CC BY-NC-ND 4.0, exact publisher PDF p17 https://www.nature.com/articles/s41467-025-65586-2.pdf#page=17; no protected expressions, figures, code or device implementation copied. Patent rights separate.
+
+## AW-M03AO sources
+- Jae Soon Kim, Sung Min Jung, Woo Young Kim, Hyeong-Seok Lee, Dong Joo Kim, You Kyung Chung, Eun Hye Kim, Seung Won Han, Han Na Chu, Sustainability 2026 18(21)11185, https://www.mdpi.com/2071-1050/18/21/11185, DOI 10.3390/su182111185, CC BY 4.0, publisher footer, accessed 2026-12-29. Selected numerical source facts and original calculations only.

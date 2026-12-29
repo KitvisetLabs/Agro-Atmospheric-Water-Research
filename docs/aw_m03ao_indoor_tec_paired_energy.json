@@ -1,0 +1,61 @@
+{
+  "status": "PAIRED_SUPPLEMENTAL_ENERGY_ONLY",
+  "research_owner": "Kanutsanan Pongpanna",
+  "source": {
+    "creator": "Jae Soon Kim, Sung Min Jung, Woo Young Kim, Hyeong-Seok Lee, Dong Joo Kim, You Kyung Chung, Eun Hye Kim, Seung Won Han, Han Na Chu",
+    "doi": "10.3390/su182111185",
+    "url": "https://www.mdpi.com/2071-1050/18/21/11185",
+    "license": "CC BY 4.0",
+    "locator": "Sections 2.6, 3.1, Table5, 4.3–4.4",
+    "accessed": "2026-12-29"
+  },
+  "facts": {
+    "growth_year": 2019,
+    "growth_pair_n": 66,
+    "growth_volume_mean_ml": 35.38,
+    "growth_volume_total_L": 2.335,
+    "growth_power_kWh": null,
+    "energy_year": 2026,
+    "energy_unit_count": 4,
+    "day_rows": [
+      {
+        "day": 1,
+        "v_ml": 33.09,
+        "e_kWh": null
+      },
+      {
+        "day": 2,
+        "v_ml": 28.8,
+        "e_kWh": 0.637
+      },
+      {
+        "day": 3,
+        "v_ml": 24.83,
+        "e_kWh": 0.631
+      },
+      {
+        "day": 4,
+        "v_ml": 27.57,
+        "e_kWh": 0.622
+      }
+    ],
+    "reported_SEC": 23.27,
+    "actual_irrigation_per_pot": null,
+    "airflow_moisture_balance": null
+  },
+  "derived": {
+    "growth_volume_check_L": 2.3350800000000005,
+    "complete_days_volume_L": 0.0812,
+    "complete_days_energy_kWh": 1.8900000000000001,
+    "complete_ratio_SEC": 23.27586206896552,
+    "invalid_unpaired_ratio_SEC": 16.53687986700499,
+    "simple_unweighted_daily_SEC": 23.363872362330238
+  },
+  "gates": {
+    "irrigation_demand_coverage": false,
+    "growth_energy": false,
+    "all_day1_SEC": false,
+    "net_atmospheric_mass": false,
+    "LCOW": false
+  }
+}

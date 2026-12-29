@@ -418,3 +418,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M01AK: Solar-tracked hybrid seawater and dew: source attribution denominator](docs/AW_M01AK_SOLAR_TRACKING_HYBRID_ORIGIN_2026-12-29.md) — 2025 paired outdoor device total includes daytime seawater; night role and energy metric not independently verified.
 
 - [AW-M02AK: Ultrasonic extraction: liquid recovery and overhead break-even against dew benchmark](docs/AW_M02AK_ULTRASONIC_RECOVERY_ENERGY_GATE_2026-12-29.md) — 2025 primary mechanical extraction lab data; small energy margin over source ideal dew benchmark disappears with recovery loss.
+
+- [AW-M03AO: Indoor plant TEC: complete-pair supplemental energy versus cultivation record](docs/AW_M03AO_INDOOR_TEC_PAIRED_ENERGY_2026-12-29.md) — 2026 primary Table5 paired energy records, missing day1 creates false improvement if denominator unpaired.

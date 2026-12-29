@@ -537,3 +537,6 @@
 
 ## 2026-12-29 — AW-M02AK Ultrasonic extraction: liquid recovery and overhead break-even against dew benchmark
 - [Ultrasonic extraction: liquid recovery and overhead break-even against dew benchmark](docs/AW_M02AK_ULTRASONIC_RECOVERY_ENERGY_GATE_2026-12-29.md): 0.535 MJ/kg extraction vs 0.58 ideal dew; hypothetical 90% recovery reverses extraction-only advantage.
+
+## 2026-12-29 — AW-M03AO Indoor plant TEC: complete-pair supplemental energy versus cultivation record
+- [Indoor plant TEC: complete-pair supplemental energy versus cultivation record](docs/AW_M03AO_INDOOR_TEC_PAIRED_ENERGY_2026-12-29.md): 2019 yield 2.335L across 66 observations; separate 2026 paired SEC 23.27; unpaired denominator negative control.
