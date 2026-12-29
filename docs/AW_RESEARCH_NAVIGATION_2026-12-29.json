@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "cad5e02bee192af7aaa6b4bc92336005c6fd9c46",
-  "coverage": "162 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "5676a2b427b095234600c4b66f926cda45ccdf77",
+  "coverage": "167 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -1958,6 +1958,66 @@
       ],
       "scripts": [
         "scripts/aw_m04z_tec_irrigation_endpoint_quality.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01AL",
+      "document": "docs/AW_M01AL_TPMS_COATING_DRAINAGE_BLANK_2026-12-29.md",
+      "program": "AW-M01",
+      "records": [
+        "docs/aw_m01al_tpms_coating_drainage_blank.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01al_tpms_coating_drainage_blank.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03AP",
+      "document": "docs/AW_M03AP_MALAYSIA_FIELD_DUTY_COST_AUDIT_2026-12-29.md",
+      "program": "AW-M03",
+      "records": [
+        "docs/aw_m03ap_malaysia_field_duty_cost_audit.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03ap_malaysia_field_duty_cost_audit.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03AQ",
+      "document": "docs/AW_M03AQ_CHILE_SEC_AGGREGATION_AUDIT_2026-12-29.md",
+      "program": "AW-M03",
+      "records": [
+        "docs/aw_m03aq_chile_sec_aggregation_audit.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03aq_chile_sec_aggregation_audit.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02AL",
+      "document": "docs/AW_M02AL_HYBRID_FOG_MEAN_PEAK_ENERGY_2026-12-29.md",
+      "program": "AW-M02",
+      "records": [
+        "docs/aw_m02al_hybrid_fog_mean_peak_energy.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02al_hybrid_fog_mean_peak_energy.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04AA",
+      "document": "docs/AW_M04AA_NATURAL_FOG_MICROBIOME_SCOPE_2026-12-29.md",
+      "program": "AW-M04",
+      "records": [
+        "docs/aw_m04aa_natural_fog_microbiome_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04aa_natural_fog_microbiome_scope.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -4728,6 +4788,71 @@
         "gates"
       ],
       "declared_status": "CULTIVATION_ENDPOINT_AND_QUALITY_SCOPE"
+    },
+    {
+      "path": "docs/aw_m01al_tpms_coating_drainage_blank.json",
+      "blob": "1846c749f0fe1db377e264b9eb9bda2884ece1e3",
+      "top_level_fields": [
+        "status",
+        "research_owner",
+        "source",
+        "facts",
+        "synthetic",
+        "gates"
+      ],
+      "declared_status": "EXPLORATORY_TPMS_TOTAL_MASS_NOT_QUALIFIED_SHED"
+    },
+    {
+      "path": "docs/aw_m03ap_malaysia_field_duty_cost_audit.json",
+      "blob": "0d051f808856122d18e57719cfb30786c783fc9c",
+      "top_level_fields": [
+        "status",
+        "research_owner",
+        "source",
+        "facts",
+        "derived",
+        "gates"
+      ],
+      "declared_status": "FIELD_VOLUME_MODEL_COST_SCOPE"
+    },
+    {
+      "path": "docs/aw_m03aq_chile_sec_aggregation_audit.json",
+      "blob": "bc38fe197ab6a918877a3a711c3129a1b3c1fa3f",
+      "top_level_fields": [
+        "status",
+        "research_owner",
+        "source",
+        "facts",
+        "derived",
+        "gates"
+      ],
+      "declared_status": "SIMULATION_SEC_AGGREGATION_AMBIGUITY"
+    },
+    {
+      "path": "docs/aw_m02al_hybrid_fog_mean_peak_energy.json",
+      "blob": "03a8b58cf3c6f02d642650ed2caf9ad704675e00",
+      "top_level_fields": [
+        "status",
+        "research_owner",
+        "source",
+        "facts",
+        "derived",
+        "gates"
+      ],
+      "declared_status": "ARTIFICIAL_FOG_CAPTURE_ENERGY_CONDITIONAL"
+    },
+    {
+      "path": "docs/aw_m04aa_natural_fog_microbiome_scope.json",
+      "blob": "bc80664859f2ba2808e3516a1a4fc392f151d387",
+      "top_level_fields": [
+        "status",
+        "research_owner",
+        "source",
+        "facts",
+        "derived",
+        "gates"
+      ],
+      "declared_status": "NATURAL_FOG_MICROBIOME_NOT_FINISHED_WATER"
     }
   ],
   "snapshot_blob_index": {
@@ -5225,6 +5350,21 @@
     "scripts/aw_m03ao_indoor_tec_paired_energy.test.mjs": "dcda278fdf4c6f2f66e378874b89ad54c51d7808",
     "docs/AW_M04Z_TEC_IRRIGATION_ENDPOINT_QUALITY_2026-12-29.md": "245298feea60c540a5aed26071e338f7fc8d2c19",
     "docs/aw_m04z_tec_irrigation_endpoint_quality.json": "1abf4ce004ab6ee7c5ffdaa03cbe4bd07b0faf7c",
-    "scripts/aw_m04z_tec_irrigation_endpoint_quality.test.mjs": "297bf37372c580ac0be2fff1cee0e22e07d98965"
+    "scripts/aw_m04z_tec_irrigation_endpoint_quality.test.mjs": "297bf37372c580ac0be2fff1cee0e22e07d98965",
+    "docs/AW_M01AL_TPMS_COATING_DRAINAGE_BLANK_2026-12-29.md": "ee851d8613c2b5140622d978af68069a992e82dd",
+    "docs/aw_m01al_tpms_coating_drainage_blank.json": "1846c749f0fe1db377e264b9eb9bda2884ece1e3",
+    "scripts/aw_m01al_tpms_coating_drainage_blank.test.mjs": "edfb4246538ce4a4feab513e9419f3be45674cf6",
+    "docs/AW_M03AP_MALAYSIA_FIELD_DUTY_COST_AUDIT_2026-12-29.md": "5b12adbe7126fe4e6b78cf0c12911464c42829ce",
+    "docs/aw_m03ap_malaysia_field_duty_cost_audit.json": "0d051f808856122d18e57719cfb30786c783fc9c",
+    "scripts/aw_m03ap_malaysia_field_duty_cost_audit.test.mjs": "592f840e372f904aa258a2d599a2449cc70dfbdc",
+    "docs/AW_M03AQ_CHILE_SEC_AGGREGATION_AUDIT_2026-12-29.md": "fd70ef81645b21e17c4511388943f5d60c4f14a6",
+    "docs/aw_m03aq_chile_sec_aggregation_audit.json": "bc38fe197ab6a918877a3a711c3129a1b3c1fa3f",
+    "scripts/aw_m03aq_chile_sec_aggregation_audit.test.mjs": "1bd5cf2004648e83fe69a9b6570c17bb2662e52d",
+    "docs/AW_M02AL_HYBRID_FOG_MEAN_PEAK_ENERGY_2026-12-29.md": "d02aea9afda62777e0759a3dc984811843cb60a5",
+    "docs/aw_m02al_hybrid_fog_mean_peak_energy.json": "03a8b58cf3c6f02d642650ed2caf9ad704675e00",
+    "scripts/aw_m02al_hybrid_fog_mean_peak_energy.test.mjs": "57f3c292795a516ea54060b58c135ae51e022ec4",
+    "docs/AW_M04AA_NATURAL_FOG_MICROBIOME_SCOPE_2026-12-29.md": "cbc8d8774e226fd8c3f776c676e1034bba22f9fb",
+    "docs/aw_m04aa_natural_fog_microbiome_scope.json": "bc80664859f2ba2808e3516a1a4fc392f151d387",
+    "scripts/aw_m04aa_natural_fog_microbiome_scope.test.mjs": "8e239d7d01e926e4ceeb0ba8d4a7b1456985a75b"
   }
 }
