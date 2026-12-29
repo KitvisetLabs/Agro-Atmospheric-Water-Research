@@ -582,3 +582,6 @@
 
 ## 2026-12-29 — AW-M01AM Open-air hierarchical film: observed harvest window and artificial laboratory rate
 - [Open-air hierarchical film: observed harvest window and artificial laboratory rate](docs/AW_M01AM_HIERARCHICAL_FILM_EVENT_DUTY_2026-12-29.md): 358g/m² net/24h vs event51.14g/m²/h, 24h extrapolation false; lab combined fog/dew separated.
+
+## 2026-12-29 — AW-M03AS Continuous LiCl solar system: conflicting outdoor yield sections
+- [Continuous LiCl solar system: conflicting outdoor yield sections](docs/AW_M03AS_CONTINUOUS_LICL_FIELD_SOURCE_CONFLICT_2026-12-29.md): Two source section pairs preserved; seasonal change 28.6% vs5.7%, no selected winner.

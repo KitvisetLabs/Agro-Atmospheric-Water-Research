@@ -555,3 +555,6 @@ Original source navigation tool; uses only existing indexed records and owner co
 
 ## AW-M01AM sources
 - Zhizhong Cheng, Yaerim Lee, A. Alperen Günay, Jiang Guo, Sivasankaran Harish, Junichiro Shiomi, Cell Reports Physical Science 7(4)103203 (2026), https://www.sciencedirect.com/science/article/pii/S2666386426001098, DOI 10.1016/j.xcrp.2026.103203, CC BY 4.0 verified publisher license, accessed 2026-12-29. Numerical facts and original transformations only.
+
+## AW-M03AS sources
+- Leyang Guo, Jingsong Feng, Shengda Xu, Yanpeng Cui, Junjie Zhang, Yang Yang, Zichuang Wang, Ming Yang, Daolun Feng, Chemical Engineering Journal 549 (2026)182597, https://www.sciencedirect.com/science/article/pii/S1385894726100606, DOI 10.1016/j.cej.2026.182597, publisher abstract/intro preview only, rights unverified; accessed 2026-12-29. No protected expression, figures or source datasets copied.

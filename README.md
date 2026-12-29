@@ -444,3 +444,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-G03X: Reciprocal robust ranking: independent versus shared acceptance dependency](docs/AW_G03X_KC_PG_ACCEPTANCE_DEPENDENCY_INTERVAL_2026-12-29.md) — Exact reciprocal R07/KC/PG extensions; shared acceptance assumption can narrow interval versus independent bounds.
 
 - [AW-M01AM: Open-air hierarchical film: observed harvest window and artificial laboratory rate](docs/AW_M01AM_HIERARCHICAL_FILM_EVENT_DUTY_2026-12-29.md) — 2026 primary film cools over 24h but pictured water collection stopped after seven hours; indoor high rate not field output.
+
+- [AW-M03AS: Continuous LiCl solar system: conflicting outdoor yield sections](docs/AW_M03AS_CONTINUOUS_LICL_FIELD_SOURCE_CONFLICT_2026-12-29.md) — 2026 publisher preview abstract summer/autumn16.8/12 vs introduction6.51/6.14; no common scaling resolves ratios.

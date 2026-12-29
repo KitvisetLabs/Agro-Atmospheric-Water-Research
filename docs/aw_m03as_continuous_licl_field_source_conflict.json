@@ -1,0 +1,50 @@
+{
+  "status": "FIELD_YIELD_SOURCE_SECTION_CONFLICT_HELD",
+  "research_owner": "Kanutsanan Pongpanna",
+  "source": {
+    "creator": "Leyang Guo, Jingsong Feng, Shengda Xu, Yanpeng Cui, Junjie Zhang, Yang Yang, Zichuang Wang, Ming Yang, Daolun Feng",
+    "doi": "10.1016/j.cej.2026.182597",
+    "url": "https://www.sciencedirect.com/science/article/pii/S1385894726100606",
+    "license": "Publisher preview only; rights unverified, citation and selected factual calculations only",
+    "locator": "Abstract/highlights versus introduction final paragraph in publisher preview",
+    "accessed": "2026-12-29"
+  },
+  "facts": {
+    "abstract_summer_L_m2_day": 16.8,
+    "abstract_autumn_L_m2_day": 12,
+    "body_summer_L_m2_day": 6.51,
+    "body_autumn_L_m2_day": 6.14,
+    "lab_RH90_rate_range": [
+      0.94,
+      0.99
+    ],
+    "lab_RH30_rate": 0.33,
+    "field_test_months": 2,
+    "initial_thermal_efficiency_pct": 50.3,
+    "optimized_thermal_efficiency_pct": 80.4,
+    "full_text_available": false,
+    "specific_area_basis": null
+  },
+  "derived": {
+    "summer_ratio": 2.580645161290323,
+    "autumn_ratio": 1.954397394136808,
+    "abstract_seasonal_drop": 0.2857142857142857,
+    "body_seasonal_drop": 0.056835637480798784,
+    "effective_hours_abstract": [
+      16.96969696969697,
+      12.121212121212121
+    ],
+    "effective_hours_body": [
+      6.575757575757575,
+      6.2020202020202015
+    ],
+    "thermal_efficiency_pp_change": 30.10000000000001
+  },
+  "gates": {
+    "same_area_verified": false,
+    "field_yield_resolved": false,
+    "actual_energy_balance": false,
+    "usable_quality": false,
+    "LCOW": false
+  }
+}
