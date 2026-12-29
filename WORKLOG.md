@@ -734,3 +734,6 @@
 
 ## 2026-12-29 — AW-M04AL Saveh condensate joint microbial indicators and acidity scope
 - [Saveh condensate joint microbial indicators and acidity scope](docs/AW-M04AL-SAVEH-CONDENSATE-JOINT-QUALITY-2026-12-29.md): 40% each and 30% joint imply 50% either only under matched denominator; acidity source mismatch.
+
+## 2026-12-29 — AW-M03BC Horus campus condensate extrapolation and HVAC energy allocation
+- [Horus campus condensate extrapolation and HVAC energy allocation](docs/AW-M03BC-HORUS-HVAC-ENERGY-ALLOCATION-2026-12-29.md): full HVAC input versus allocated recovery share kept separate.

@@ -1,0 +1,19 @@
+{
+  "status": "SOURCE_BUILDING_EXTRAPOLATION",
+  "source": "https://doi.org/10.1007/s11269-025-04203-9",
+  "units": 113,
+  "area_m2": 3000,
+  "daily_month_case_l": [
+    51.24,
+    51.56,
+    55.65,
+    53.32
+  ],
+  "projected_l_day": 5977.7,
+  "total_power_kw": 236,
+  "hours_per_day": 7,
+  "days_per_week": 6,
+  "actual_building_meter_l": null,
+  "actual_allocated_energy": null,
+  "actual_accepted_cost": null
+}

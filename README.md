@@ -539,3 +539,5 @@ Use [CITATION.cff](CITATION.cff) for the owner-led original research repository 
 - [AW-M03BB: Thai split HVAC condensate energy efficiency rounding audit](docs/AW-M03BB-RMUTR-HVAC-COP-EER-ROUNDING-2026-12-29.md) — Thai 2026 reported efficiency gain and rounded averages differ in EER.
 
 - [AW-M04AL: Saveh condensate joint microbial indicators and acidity scope](docs/AW-M04AL-SAVEH-CONDENSATE-JOINT-QUALITY-2026-12-29.md) — 2026 primary measured overlap of two microbial indicators differs from individual prevalence.
+
+- [AW-M03BC: Horus campus condensate extrapolation and HVAC energy allocation](docs/AW-M03BC-HORUS-HVAC-ENERGY-ALLOCATION-2026-12-29.md) — Egypt 2025 institution estimate single-room-derived building extrapolation.

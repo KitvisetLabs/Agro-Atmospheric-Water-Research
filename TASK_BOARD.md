@@ -523,3 +523,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M03BB IN_PROGRESS: [Thai split HVAC condensate energy efficiency rounding audit](docs/AW-M03BB-RMUTR-HVAC-COP-EER-ROUNDING-2026-12-29.md); obtain raw averaging and water/energy accounting before cost credit.
 
 - AW-M04AL IN_PROGRESS: [Saveh condensate joint microbial indicators and acidity scope](docs/AW-M04AL-SAVEH-CONDENSATE-JOINT-QUALITY-2026-12-29.md); verify analyte sample denominators, exact cross-tabs and treatment endpoints.
+
+- AW-M03BC IN_PROGRESS: [Horus campus condensate extrapolation and HVAC energy allocation](docs/AW-M03BC-HORUS-HVAC-ENERGY-ALLOCATION-2026-12-29.md); obtain actual aggregate meter, operational days and marginal recovery energy.
