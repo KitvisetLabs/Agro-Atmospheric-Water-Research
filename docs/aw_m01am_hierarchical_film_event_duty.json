@@ -1,0 +1,40 @@
+{
+  "status": "FIELD_EVENT_DUTY_AND_LAB_SOURCE_ROLE",
+  "research_owner": "Kanutsanan Pongpanna",
+  "source": {
+    "creator": "Zhizhong Cheng, Yaerim Lee, A. Alperen Günay, Jiang Guo, Sivasankaran Harish, Junichiro Shiomi",
+    "doi": "10.1016/j.xcrp.2026.103203",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2666386426001098",
+    "license": "CC BY 4.0",
+    "locator": "Outdoor test Fig4, indoor Fig5 and methods",
+    "accessed": "2026-12-29"
+  },
+  "facts": {
+    "outdoor_net_g_m2_24h": 358,
+    "illustrated_active_h": 7,
+    "total_h": 24,
+    "water_stopped_at": "09:00",
+    "field_date": "2021-12-15",
+    "indoor_dew_mg_cm2_h": 15.5,
+    "indoor_fog_mg_cm2_h": 77.1,
+    "indoor_combined_mg_cm2_h": 368.8,
+    "indoor_mist_generator": true,
+    "indoor_cooling_assisted": true,
+    "field_flat_area_basis": true,
+    "field_evaporated_unknown": true
+  },
+  "derived": {
+    "calendar_average_g_m2_h": 14.916666666666666,
+    "illustrated_event_average_g_m2_h": 51.142857142857146,
+    "wrong_all_day_extrapolation_g_m2": 1227.4285714285716,
+    "indoor_combined_g_m2_h": 3688,
+    "indoor_combined_to_sum": 3.982721382289417
+  },
+  "gates": {
+    "continuous_water_field": false,
+    "lab_net_atmospheric_mass": false,
+    "field_lifetime": false,
+    "water_quality": false,
+    "LCOW": false
+  }
+}

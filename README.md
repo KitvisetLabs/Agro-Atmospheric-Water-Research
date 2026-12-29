@@ -442,3 +442,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M03AR: Vibrating-fin VCR: efficiency versus instantaneous power and energy budget](docs/AW_M03AR_VCR_AIRFLOW_POWER_BUDGET_SCOPE_2026-12-29.md) — 2026 publisher preview paired airflow outputs imply lower SEC but higher mean power; peak humid and vibration results separate.
 
 - [AW-G03X: Reciprocal robust ranking: independent versus shared acceptance dependency](docs/AW_G03X_KC_PG_ACCEPTANCE_DEPENDENCY_INTERVAL_2026-12-29.md) — Exact reciprocal R07/KC/PG extensions; shared acceptance assumption can narrow interval versus independent bounds.
+
+- [AW-M01AM: Open-air hierarchical film: observed harvest window and artificial laboratory rate](docs/AW_M01AM_HIERARCHICAL_FILM_EVENT_DUTY_2026-12-29.md) — 2026 primary film cools over 24h but pictured water collection stopped after seven hours; indoor high rate not field output.

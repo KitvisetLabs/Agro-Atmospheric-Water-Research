@@ -552,3 +552,6 @@ Original source navigation tool; uses only existing indexed records and owner co
 - KitvisetLabs research contributors: https://github.com/KitvisetLabs/Pangola-Grass/blob/8827df30b0a4a7a57b4c284ca4727bde9dd35248/research/operations/PG_R5013_ACCEPTED_DM_INTERVAL_SCOPE_2026-12-29.md, blob cc5b5c398b2b8548937a6e71c4bedca3f195b2fa; Project original synthetic controls; prior source-specific rights retained, access 2026-12-29.
 - KitvisetLabs research contributors: https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/b95cda32e36ffc5b3038aee4522cc22776122518/research/integration/cross_project_integration_r07.json, blob 1708bb69b8b99a62c87be835317395a2d6814477; Project original synthetic controls; prior source-specific rights retained, access 2026-12-29.
 - Wiwat Chaichaum et al. DLD R5013 Table2 https://nutrition.dld.go.th/images/research/research2550/R5013.pdf#page=12, historical source reference-only rights; numerical premise as-is price IF.
+
+## AW-M01AM sources
+- Zhizhong Cheng, Yaerim Lee, A. Alperen Günay, Jiang Guo, Sivasankaran Harish, Junichiro Shiomi, Cell Reports Physical Science 7(4)103203 (2026), https://www.sciencedirect.com/science/article/pii/S2666386426001098, DOI 10.1016/j.xcrp.2026.103203, CC BY 4.0 verified publisher license, accessed 2026-12-29. Numerical facts and original transformations only.

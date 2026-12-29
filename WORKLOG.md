@@ -579,3 +579,6 @@
 - [Reciprocal robust ranking: independent versus shared acceptance dependency](docs/AW_G03X_KC_PG_ACCEPTANCE_DEPENDENCY_INTERVAL_2026-12-29.md): Synthetic KC independent −130…482 vs shared +160…192; PG independent cost crosses zero, common fraction preserves cost ordering.
 
 - 2026-12-29 ICT: Research owner Kanutsanan Pongpanna; refreshed navigation at `fce23f61b4b94b09daa5507c932171255d05f96d`; 172 packets, 525 blob identities, 174 records. Exact sources, quality and deployment boundaries retained.
+
+## 2026-12-29 — AW-M01AM Open-air hierarchical film: observed harvest window and artificial laboratory rate
+- [Open-air hierarchical film: observed harvest window and artificial laboratory rate](docs/AW_M01AM_HIERARCHICAL_FILM_EVENT_DUTY_2026-12-29.md): 358g/m² net/24h vs event51.14g/m²/h, 24h extrapolation false; lab combined fog/dew separated.

@@ -429,3 +429,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M03AR IN_PROGRESS: [Vibrating-fin VCR: efficiency versus instantaneous power and energy budget](docs/AW_M03AR_VCR_AIRFLOW_POWER_BUDGET_SCOPE_2026-12-29.md); Obtain authorized paired underlying data, finite duty and quality before technology ranking.
 
 - AW-G03X IN_PROGRESS: [Reciprocal robust ranking: independent versus shared acceptance dependency](docs/AW_G03X_KC_PG_ACCEPTANCE_DEPENDENCY_INTERVAL_2026-12-29.md); Measure paired quality and actual joint dependence; no shared fraction assumed without evidence; rights and safety gates independent.
+
+- AW-M01AM IN_PROGRESS: [Open-air hierarchical film: observed harvest window and artificial laboratory rate](docs/AW_M01AM_HIERARCHICAL_FILM_EVENT_DUTY_2026-12-29.md); Independently record natural event hours, evaporative loss and usable volume; no artificial fog transfer.
