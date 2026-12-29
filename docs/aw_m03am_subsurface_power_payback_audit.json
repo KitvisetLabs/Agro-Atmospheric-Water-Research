@@ -1,0 +1,65 @@
+{
+  "status": "SOURCE_SIMULATION_COST_CONFLICT_AUDIT",
+  "research_owner": "Kanutsanan Pongpanna",
+  "source": {
+    "creator": "Mohammadreza Hasandust Rostami",
+    "doi": "10.1016/j.csite.2026.107646",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2214157X26000080",
+    "license": "CC BY 4.0",
+    "locator": "Eq18, Tables8,10,12; §5.4–5.5; data availability",
+    "accessed": "2026-12-29"
+  },
+  "facts": {
+    "comparison_W": [
+      50.2,
+      345
+    ],
+    "eq18": "100*proposed/baseline",
+    "stated_savings_pct": [
+      85.4,
+      85.8
+    ],
+    "VCC_table_total_W": [
+      500,
+      600
+    ],
+    "VCC_prose_total_W": 300,
+    "VCC_table_Wh_L": 300,
+    "VCC_target_kg_h": 1,
+    "capital_underground_max_line_items": [
+      2500,
+      500,
+      400,
+      1000,
+      500,
+      6000,
+      1000
+    ],
+    "capital_printed_high": 12400,
+    "modeled_payback_years_8": [
+      6.3,
+      14.7
+    ],
+    "modeled_payback_years_64": [
+      1.2,
+      1.8
+    ],
+    "stated_64_improvement": 86,
+    "source_input_data": "confidential"
+  },
+  "derived": {
+    "consumption_pct": 14.550724637681158,
+    "savings_pct": 85.44927536231884,
+    "capital_line_sum_high": 11900,
+    "payback_reduction8": 57.14285714285714,
+    "payback_reduction64": 33.333333333333336
+  },
+  "gates": {
+    "field_measured": false,
+    "matched_actual_SEC": false,
+    "local_soil": false,
+    "verified_cost": false,
+    "qualified_water": false,
+    "LCOW": false
+  }
+}

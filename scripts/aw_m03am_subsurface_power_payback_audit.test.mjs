@@ -1,0 +1,6 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+const read=()=>JSON.parse(readFileSync(new URL('../docs/aw_m03am_subsurface_power_payback_audit.json',import.meta.url),'utf8'));
+test('equation measures consumption fraction; complementary savings distinct',()=>{const d=read(),f=d.facts,r=d.derived;assert(Math.abs(f.comparison_W[0]/f.comparison_W[1]*100-r.consumption_pct)<1e-9);assert(Math.abs(r.consumption_pct+r.savings_pct-100)<1e-9);assert(r.savings_pct>=f.stated_savings_pct[0]&&r.savings_pct<=f.stated_savings_pct[1]);assert(f.VCC_prose_total_W<f.VCC_table_total_W[0]);});
+test('component cost and payback comparison conflict',()=>{const d=read(),f=d.facts,r=d.derived;assert(f.capital_underground_max_line_items.reduce((a,b)=>a+b,0)===r.capital_line_sum_high&&r.capital_line_sum_high!==f.capital_printed_high);assert(Math.abs((1-f.modeled_payback_years_8[0]/f.modeled_payback_years_8[1])*100-r.payback_reduction8)<1e-9);assert(Math.abs((1-f.modeled_payback_years_64[0]/f.modeled_payback_years_64[1])*100-r.payback_reduction64)<1e-9);assert(Math.abs(r.payback_reduction64-f.stated_64_improvement)>50&&Object.values(d.gates).every(x=>!x));});

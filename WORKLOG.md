@@ -505,3 +505,6 @@
 
 ## 2026-12-29 — AW-M03AL Atacama and Cambridge: device cost versus realized useful output
 - [Atacama and Cambridge: device cost versus realized useful output](docs/AW_M03AL_ATACAMA_FIELD_COST_BOUNDARY_2026-12-29.md): Field Cambridge1.7 vs Chile0.62 L/m²/day, reported cost56–166 USD/m²; hypothetical amortization .00451 to .09169 USD/L before other costs depending duty/quality.
+
+## 2026-12-29 — AW-M03AM Subsurface condensation model: power saving and investment reconciliation
+- [Subsurface condensation model: power saving and investment reconciliation](docs/AW_M03AM_SUBSURFACE_POWER_PAYBACK_AUDIT_2026-12-29.md): 50.2/345=14.55% consumed not saved; 85.45% complement; 64-case payback improvement33.3%, not stated86%; high capital sum11900 vs12400.

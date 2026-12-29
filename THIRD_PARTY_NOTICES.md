@@ -483,3 +483,6 @@ Original source navigation tool; uses only existing indexed records and owner co
 
 ## AW-M03AL sources
 - Chad T. Wilson, Carlos D. Díaz-Marín, Juan Pablo Colque, Joseph P. Mooney, Bachir El Fil (2025), Device 3(8):100798 https://doi.org/10.1016/j.device.2025.100798 ; CC BY-NC-ND 4.0 https://creativecommons.org/licenses/by-nc-nd/4.0/ ; accessed 2026-12-29; limited factual values and original arithmetic, no source figures or chemical recipe.
+
+## AW-M03AM sources
+- Mohammadreza Hasandust Rostami (2026), Case Studies in Thermal Engineering 78:107646 https://doi.org/10.1016/j.csite.2026.107646 ; CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ ; accessed 2026-12-29; limited mathematical facts and independent arithmetic. No construction, excavation or installation procedure.

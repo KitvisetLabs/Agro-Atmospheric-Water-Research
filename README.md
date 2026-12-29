@@ -400,3 +400,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M02AH: Hourly sorbent cycles: field duty versus laboratory total](docs/AW_M02AH_PEC_CYCLE_DUTY_BOUNDARY_2026-12-29.md) — 2026 polymer study 24 lab cycles versus 9 field cycles and repeatability.
 
 - [AW-M03AL: Atacama and Cambridge: device cost versus realized useful output](docs/AW_M03AL_ATACAMA_FIELD_COST_BOUNDARY_2026-12-29.md) — 2025 primary field comparison separates urban maximum and desert rate, cost-only life uncertainty and contaminant hold.
+
+- [AW-M03AM: Subsurface condensation model: power saving and investment reconciliation](docs/AW_M03AM_SUBSURFACE_POWER_PAYBACK_AUDIT_2026-12-29.md) — Primary 2026 modeled geothermal comparator; equation and cost denominator discrepancies hold field claims.
