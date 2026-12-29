@@ -776,3 +776,6 @@
 
 ## 2026-12-29 — AW-M01BA Directional radiative cooling and day/night yield scope
 - [Directional radiative cooling and day/night yield scope](docs/AW_M01BA_DIRECTIONAL_COOLING_YIELD.md): derived conditional area and output differences without claiming collection efficiency.
+
+## 2026-12-29 — AW-M02BB Bifunctional film chamber moisture inventory comparison
+- [Bifunctional film chamber moisture inventory comparison](docs/AW_M02BB_FILM_SEALED_CHAMBER.md): source chamber moisture stock and conditional matched comparator mass.

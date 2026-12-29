@@ -551,3 +551,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-G03AE IN_PROGRESS: [Mixed-source event and farm accepted-volume uncertainty](docs/AW_G03AE_FARM_SOURCE_ACCEPTANCE.md); record origin and accepted quality jointly by water volume.
 
 - AW-M01BA IN_PROGRESS: [Directional radiative cooling and day/night yield scope](docs/AW_M01BA_DIRECTIONAL_COOLING_YIELD.md); measure matched area, cycle mass and long-term collected water.
+
+- AW-M02BB IN_PROGRESS: [Bifunctional film chamber moisture inventory comparison](docs/AW_M02BB_FILM_SEALED_CHAMBER.md); measure replenished air and independent mass/collection balance.

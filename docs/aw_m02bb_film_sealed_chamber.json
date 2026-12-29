@@ -1,0 +1,14 @@
+{
+  "doi": "10.1002/advs.76145",
+  "volumeM3": 0.096,
+  "temperatureC": 30,
+  "initialRH": 90.7,
+  "filmRH": 21.6,
+  "molecularSieveRH": 86.2,
+  "silicaRH": 83.3,
+  "initialAirG": 2.65,
+  "filmFinalAirG": 0.63,
+  "nominalFilmG": 1,
+  "collectedLiquid": null,
+  "actualOutdoorRate": null
+}

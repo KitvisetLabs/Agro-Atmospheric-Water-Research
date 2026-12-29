@@ -735,3 +735,6 @@ Schunk et al. (2018), https://doi.org/10.4209/aaqr.2016.12.0528 pp.243,246,251 s
 
 ## AW-M01BA sources
 Yurui Liu, Jiepin Wang, Qing Li, Meijie Chen (2026), https://doi.org/10.1016/j.jcis.2026.141171 publisher preview and PubMed https://pubmed.ncbi.nlm.nih.gov/42480321/ accessed 2026-12-29. Elsevier copyright, no redistribution/license inferred.
+
+## AW-M02BB sources
+Chao, Liu, Zhou, Du, Wei, Yang, Yang, Wang, Zeng, Cui & Yan (2026), https://doi.org/10.1002/advs.76145, PMC version2 https://pmc.ncbi.nlm.nih.gov/articles/PMC13336636/ §2.2, CC BY 4.0, accessed 2026-12-29; source facts and original arithmetic.
