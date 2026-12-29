@@ -567,3 +567,6 @@ Original source navigation tool; uses only existing indexed records and owner co
 
 ## AW-M03AT sources
 - M. A. M. Ahmed, Muhammad H. Elbassoussi, Syed M. Zubair (2026), Innovative energy-efficient desiccant-based atmospheric-water-harvesting system for sustainable freshwater production: Numerical investigation and experimental validation, https://doi.org/10.1016/j.tsep.2025.104465; author institution https://pure.kfupm.edu.sa/en/publications/innovative-energy-efficient-desiccant-based-atmospheric-water-har/ ; accessed 2026-12-29; publisher OA abstract/highlights, exact license scope not independently verified; factual reference only, no code/text/figure imports.
+
+## AW-M04AC sources
+- Thomas Merlet, Amira Doggaz, Yan Ulanowski, Stéphane Laporte, Mohamed Ali Abid, Bérengère Lebental (2026), Stress-testing condensation-based atmospheric water generation under diesel exhaust, https://doi.org/10.1016/j.hazadv.2026.101521, Tables 1–2 / section 3.2–3.3, accessed 2026-12-29. Publisher licence https://creativecommons.org/licenses/by-nc-nd/4.0/ ; factual observations and independent calculations only, no copied table, figure, dataset or modified publication.

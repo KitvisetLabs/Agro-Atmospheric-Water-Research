@@ -439,3 +439,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M01AN IN_PROGRESS: [TEC humidity–dew point and battery boundary](docs/AW-M01AN-TEC-DEWPOINT-BATTERY-2026-12-29.md); obtain paired cold-surface trace and full solar/battery electricity plus accepted water.
 
 - AW-M03AT IN_PROGRESS: [Desiccant heat-recovery savings and boundary reversal](docs/AW-M03AT-DESICCANT-HEAT-RECOVERY-2026-12-29.md); obtain source boundary and paired auxiliary and recovered water measurements.
+
+- AW-M04AC IN_PROGRESS: [Condensate quality proxy false-pass stress](docs/AW-M04AC-CONDENSATE-QUALITY-PROXY-2026-12-29.md); pair chemistry, volume and treatment recovery for intended-use gate.

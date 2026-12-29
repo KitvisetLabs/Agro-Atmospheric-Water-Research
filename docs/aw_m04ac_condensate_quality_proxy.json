@@ -1,0 +1,31 @@
+{
+  "status": "SOURCE_STRESS_QUALITY_PROXY_COUNTEREXAMPLE",
+  "source": {
+    "authors": "Merlet et al.",
+    "doi": "https://doi.org/10.1016/j.hazadv.2026.101521",
+    "license": "CC BY-NC-ND 4.0; citation only",
+    "accessed": "2026-12-29",
+    "location": "Tables 1–2 and section 3.2–3.3"
+  },
+  "derived": {
+    "stress_conductivity_max_fraction_of_source_comparator": 0.1236,
+    "stress_pH_max_gap_below_source_lower": 1.4000000000000004,
+    "stress_pH_n": 12,
+    "conductivity_n": 9,
+    "cu_median_fold_background": 35.82887700534759,
+    "al_median_fold_background": 9.149484536082474,
+    "cu_max_multiple": 10,
+    "al_max_multiple": 55,
+    "background_al_reported_exceedance_fraction": 0.5,
+    "hydrogen_activity_ratio_of_group_medians": 794.3282347242805
+  },
+  "paired_sample_ids": null,
+  "actual_accepted_water": null,
+  "site_lcow": null,
+  "unknown": [
+    "individual paired measurements",
+    "mass balance and speciation",
+    "treatment performance and usable volumes",
+    "local use-grade standards and site water quality"
+  ]
+}

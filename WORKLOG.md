@@ -596,3 +596,6 @@
 
 ## 2026-12-29 — AW-M03AT Desiccant heat-recovery savings and boundary reversal
 - [Desiccant heat-recovery savings and boundary reversal](docs/AW-M03AT-DESICCANT-HEAT-RECOVERY-2026-12-29.md): two modeled savings margins differ; unaccounted auxiliary and quality losses can overturn apparent savings.
+
+## 2026-12-29 — AW-M04AC Condensate quality proxy false-pass stress
+- [Condensate quality proxy false-pass stress](docs/AW-M04AC-CONDENSATE-QUALITY-PROXY-2026-12-29.md): source pooled stress pH and conductivity give different quality outcomes, prevent proxy-only acceptance.

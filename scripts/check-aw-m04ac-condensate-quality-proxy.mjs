@@ -1,0 +1,5 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+const read=()=>JSON.parse(readFileSync(new URL('../docs/aw_m04ac_condensate_quality_proxy.json',import.meta.url),'utf8'));
+const d=read(),x=d.derived;test("aggregate contrast does not certify sample",()=>{assert(x.stress_conductivity_max_fraction_of_source_comparator<1);assert(x.stress_pH_max_gap_below_source_lower>1);assert(x.stress_pH_n===12&&x.conductivity_n===9);assert(d.paired_sample_ids===null)});test("metal variation and comparator margins",()=>{assert(x.cu_median_fold_background>35&&x.cu_median_fold_background<36);assert(x.al_median_fold_background>9&&x.al_median_fold_background<10);assert(x.cu_max_multiple===10);assert(x.al_max_multiple===55);assert(x.background_al_reported_exceedance_fraction===.5)});test("logarithmic pH is not linear acid mass",()=>{assert(x.hydrogen_activity_ratio_of_group_medians>790&&x.hydrogen_activity_ratio_of_group_medians<800)});test("no treatment or field acceptance claimed",()=>{assert(d.actual_accepted_water===null&&d.site_lcow===null);assert(d.unknown.length===4)})
