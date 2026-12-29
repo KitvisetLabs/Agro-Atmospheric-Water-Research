@@ -581,3 +581,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M03BJ IN_PROGRESS: [Conical TEC water yield uncertainty by operating point](docs/AW_M03BJ_TEC_ENDPOINT_UNCERTAINTY.md); obtain raw repeated yield and actual instrumentation uncertainty.
 
 - AW-M04AR IN_PROGRESS: [Particulate transfer statistical display consistency audit](docs/AW_M04AR_PM_STATISTICAL_DISPLAY.md); verify final supplemental model definitions and covariance/scale.
+
+- AW-M02BE IN_PROGRESS: [HF-free MIL-100 Fe pressure-unit and washing scope](docs/AW_M02BE_MIL100_PRESSURE_UNIT.md); verify original isobar units and actual complete cycle/usable collection.

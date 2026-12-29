@@ -1,0 +1,5 @@
+# AW-M02BE — HF-free MIL-100(Fe), water pressure and texture scope
+
+Owner/workstream AW-M02; IN_PROGRESS. Idrees, Mastronardo, Piperopoulos, Milone & Calabrese (2025), [primary §3.2–3.3](https://doi.org/10.3390/app15116097), reports water uptake47.5wt% at30°C. Fig10 caption and conclusion specify20 mbar; prose §3.3 says20 bar, a 1000× pressure difference. Retain both; caption/conclusion support mbar interpretation, but verify original measurement before assigning normalized RH or model comparison. Separate BET source values 871 vs1162 m²/g for 15-day W1 and W2, pore volume .257 vs .377 cm³/g; ratios .7496 and .6817. Changes in structural purity, nitrogen BET area, and actual water release are distinct metrics, not evidence of proportional water uptake, cost or lifecycle. No claim on fabrication safety, liquid collection, quality or actual price. Primary accessed 2026-12-29; no source procedures, figures or text copied, facts and original arithmetic only.
+
+Run `node --test scripts/aw_m02be_mil100_pressure_unit.test.mjs`. Next exact isobar verification, paired vapor/delivered water and cost including wash inputs, service life and full quality.

@@ -821,3 +821,6 @@
 
 ## 2026-12-29 — AW-M04AR Particulate transfer statistical display consistency audit
 - [Particulate transfer statistical display consistency audit](docs/AW_M04AR_PM_STATISTICAL_DISPLAY.md): flags incompatible displayed intervals and p-values without claiming study invalid.
+
+## 2026-12-29 — AW-M02BE HF-free MIL-100 Fe pressure-unit and washing scope
+- [HF-free MIL-100 Fe pressure-unit and washing scope](docs/AW_M02BE_MIL100_PRESSURE_UNIT.md): 1000x pressure discrepancy flag and paired washing texture ratios.

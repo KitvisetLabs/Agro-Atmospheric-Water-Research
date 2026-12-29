@@ -780,3 +780,6 @@ Seyedmahmood Kia, Ali Jahangiri, Mohammad Ameri (2026), https://doi.org/10.1016/
 
 ## AW-M04AR sources
 Russell, Webster, Abadam, Fisher, Campbell, Atchley, Radius, Eisenman, Apodaca-Sparks, Gonzaga, Liu, Hudson, Mulchandani (2025), https://doi.org/10.1016/j.watres.2025.124213 primary publisher Table3, accessed 2026-12-29, rights unresolved, selected source facts only.
+
+## AW-M02BE sources
+Muhtadi Idrees, Emanuela Mastronardo, Elpida Piperopoulos, Candida Milone, Luigi Calabrese (2025), https://doi.org/10.3390/app15116097 primary §3.2–3.3 and conclusion, accessed 2026-12-29; MDPI open article, precise reuse grant not established here, factual values and original arithmetic.

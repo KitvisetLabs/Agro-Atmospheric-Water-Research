@@ -1,0 +1,18 @@
+{
+  "doi": "10.3390/app15116097",
+  "waterUptakeMassPercent": 47.5,
+  "tempC": 30,
+  "bodyPressureBar": 20,
+  "captionPressureMbar": 20,
+  "conclusionPressureMbar": 20,
+  "wash15": {
+    "area": 871,
+    "pore": 0.257
+  },
+  "washW2": {
+    "area": 1162,
+    "pore": 0.377
+  },
+  "confirmedPressure": null,
+  "actualCollected": null
+}

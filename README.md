@@ -597,3 +597,5 @@ Use [CITATION.cff](CITATION.cff) for the owner-led original research repository 
 - [AW-M03BJ: Conical TEC water yield uncertainty by operating point](docs/AW_M03BJ_TEC_ENDPOINT_UNCERTAINTY.md) — full Table4 inlet moisture and reporting-resolution sensitivity.
 
 - [AW-M04AR: Particulate transfer statistical display consistency audit](docs/AW_M04AR_PM_STATISTICAL_DISPLAY.md) — primary modeled slopes and uncertainty fields not silently corrected.
+
+- [AW-M02BE: HF-free MIL-100 Fe pressure-unit and washing scope](docs/AW_M02BE_MIL100_PRESSURE_UNIT.md) — source pressure unit contradiction and distinct purity/porosity metrics.
