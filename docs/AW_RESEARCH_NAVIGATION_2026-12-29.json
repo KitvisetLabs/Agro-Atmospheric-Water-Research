@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "14bd07955d65e914aab4afe196943a57ad14b6c1",
-  "coverage": "329 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "18db04ff958b2567327ab64319b11ff6fe8d50e4",
+  "coverage": "334 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -3962,6 +3962,66 @@
       ],
       "scripts": [
         "scripts/aw_g03aw_eritrea_program_budget_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01BU",
+      "document": "docs/AW_M01BU_BOLIVIA_FLOWMETER_CALENDAR_SCOPE.md",
+      "program": "AW-M01",
+      "records": [
+        "docs/aw_m01bu_bolivia_flowmeter_calendar_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01bu_bolivia_flowmeter_calendar_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02BV",
+      "document": "docs/AW_M02BV_INTERNAL_COOLING_HEAT_SCOPE.md",
+      "program": "AW-M02",
+      "records": [
+        "docs/aw_m02bv_internal_cooling_heat_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02bv_internal_cooling_heat_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03CA",
+      "document": "docs/AW_M03CA_AEROGEL_CYCLE_DAY_ESTIMATE.md",
+      "program": "AW-M03",
+      "records": [
+        "docs/aw_m03ca_aerogel_cycle_day_estimate.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03ca_aerogel_cycle_day_estimate.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04BH",
+      "document": "docs/AW_M04BH_BOLIVIA_TABLE_QUALITY_CONTRADICTION.md",
+      "program": "AW-M04",
+      "records": [
+        "docs/aw_m04bh_bolivia_table_quality_contradiction.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04bh_bolivia_table_quality_contradiction.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03AX",
+      "document": "docs/AW_G03AX_HEAT_RECOVERY_ACCEPTED_BREAK_EVEN.md",
+      "program": "AW-G03",
+      "records": [
+        "docs/aw_g03ax_heat_recovery_accepted_break_even.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03ax_heat_recovery_accepted_break_even.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -9411,6 +9471,104 @@
         "actual_accepted"
       ],
       "declared_status": "in_progress_source_scope"
+    },
+    {
+      "path": "docs/aw_m01bu_bolivia_flowmeter_calendar_scope.json",
+      "blob": "147b808f8510981b67904efdfdba5f5f2f766998",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "source",
+        "access",
+        "month",
+        "measured_L",
+        "mesh_m2",
+        "users",
+        "reported_L_d",
+        "site_area_m2",
+        "derived",
+        "actual_meter_days",
+        "fog_only",
+        "accepted"
+      ],
+      "declared_status": "in_progress_source_scope"
+    },
+    {
+      "path": "docs/aw_m02bv_internal_cooling_heat_scope.json",
+      "blob": "3ade654969efb5ef8d55e5e371c09c1d1d035e13",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "source",
+        "access",
+        "reported",
+        "converted_thermal_kWh_kg",
+        "toy",
+        "actual_electric_SEC",
+        "actual_cooling_loss",
+        "actual_accepted"
+      ],
+      "declared_status": "in_progress_source_scope"
+    },
+    {
+      "path": "docs/aw_m03ca_aerogel_cycle_day_estimate.json",
+      "blob": "b3d464432f3cb944d525257a165b8ef5e36c9274",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "source",
+        "access",
+        "uptake_g_g",
+        "release_fraction",
+        "adsorb_h",
+        "release_h",
+        "estimated_daily_kg_kg",
+        "derived",
+        "observed_daily_collected",
+        "actual_cycles",
+        "accepted"
+      ],
+      "declared_status": "in_progress_source_scope"
+    },
+    {
+      "path": "docs/aw_m04bh_bolivia_table_quality_contradiction.json",
+      "blob": "0bcb2ee592cc04ef42cd7374d80ae2226bc6e5f7",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "source",
+        "access",
+        "sites",
+        "date",
+        "reported_pH_range",
+        "listed_pH",
+        "total_coliform_range",
+        "faecal_coliform_range",
+        "listed_coliform_upper_exclusive",
+        "narrative_claim_all_within",
+        "later_school_coliform_nondetect",
+        "actual_sample_prevalence",
+        "actual_accepted",
+        "paired_followup"
+      ],
+      "declared_status": "in_progress_source_scope"
+    },
+    {
+      "path": "docs/aw_g03ax_heat_recovery_accepted_break_even.json",
+      "blob": "71f19d8c981c978f63223c8e993330c073b4a3d4",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "source",
+        "access",
+        "reported",
+        "derived",
+        "toy",
+        "actual_paired_cycle_yield",
+        "actual_accepted",
+        "actual_cost"
+      ],
+      "declared_status": "in_progress_source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -10409,6 +10567,21 @@
     "scripts/aw_m04bg_condensate_treatment_stage_cut.test.mjs": "94e0371eeb617c156c5040738f68e448e87a6607",
     "docs/AW_G03AW_ERITREA_PROGRAM_BUDGET_SCOPE.md": "011e97c8b08591d04647eccb67419afccf97858c",
     "docs/aw_g03aw_eritrea_program_budget_scope.json": "ce072b71741a29daf988077cf139e4b229277fdc",
-    "scripts/aw_g03aw_eritrea_program_budget_scope.test.mjs": "8b1a45da53b0a17a8589408f11513a31dbed4031"
+    "scripts/aw_g03aw_eritrea_program_budget_scope.test.mjs": "8b1a45da53b0a17a8589408f11513a31dbed4031",
+    "docs/AW_M01BU_BOLIVIA_FLOWMETER_CALENDAR_SCOPE.md": "9f57535a330f87ac24f379cca53d643f2f3acb0e",
+    "docs/aw_m01bu_bolivia_flowmeter_calendar_scope.json": "147b808f8510981b67904efdfdba5f5f2f766998",
+    "scripts/aw_m01bu_bolivia_flowmeter_calendar_scope.test.mjs": "9f2f85316ebbf70f3ad2cd28f1b95c863dfb7bdb",
+    "docs/AW_M02BV_INTERNAL_COOLING_HEAT_SCOPE.md": "b1675d281d8acee678971cf9c4eff7bdaf9aa007",
+    "docs/aw_m02bv_internal_cooling_heat_scope.json": "3ade654969efb5ef8d55e5e371c09c1d1d035e13",
+    "scripts/aw_m02bv_internal_cooling_heat_scope.test.mjs": "cdcb2d392d01fb5853111af0cbbd264dca2d88f9",
+    "docs/AW_M03CA_AEROGEL_CYCLE_DAY_ESTIMATE.md": "b4242885ff913267eb25895da69f956c43418d32",
+    "docs/aw_m03ca_aerogel_cycle_day_estimate.json": "b3d464432f3cb944d525257a165b8ef5e36c9274",
+    "scripts/aw_m03ca_aerogel_cycle_day_estimate.test.mjs": "6c1b92f2a68456bcdaf99e614dfec6ebe4ec2c39",
+    "docs/AW_M04BH_BOLIVIA_TABLE_QUALITY_CONTRADICTION.md": "51a4f07bc469b4e2f3a2f5b84640eceb260028bf",
+    "docs/aw_m04bh_bolivia_table_quality_contradiction.json": "0bcb2ee592cc04ef42cd7374d80ae2226bc6e5f7",
+    "scripts/aw_m04bh_bolivia_table_quality_contradiction.test.mjs": "55daea052c4b7afc3610fb9673c3c4b198e450c0",
+    "docs/AW_G03AX_HEAT_RECOVERY_ACCEPTED_BREAK_EVEN.md": "9400e8a327b8e065da111eb7ba738ae63b403a34",
+    "docs/aw_g03ax_heat_recovery_accepted_break_even.json": "71f19d8c981c978f63223c8e993330c073b4a3d4",
+    "scripts/aw_g03ax_heat_recovery_accepted_break_even.test.mjs": "a6d644d7ed826f5683c52ea34d9220bf3e004255"
   }
 }
