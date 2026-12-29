@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "520495fff3491e4bd6dfbe2dd596bd4b58d35be6",
-  "coverage": "157 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "cad5e02bee192af7aaa6b4bc92336005c6fd9c46",
+  "coverage": "162 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -1898,6 +1898,66 @@
       ],
       "scripts": [
         "scripts/aw_m02aj_membrane_equivalent_rh_energy_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03W",
+      "document": "docs/AW_G03W_KC_PG_DIFFERENTIAL_FUTURE_QUALIFICATION_2026-12-29.md",
+      "program": "AW-G03",
+      "records": [
+        "docs/aw_g03w_kc_pg_differential_future_qualification.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03w_kc_pg_differential_future_qualification.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01AK",
+      "document": "docs/AW_M01AK_SOLAR_TRACKING_HYBRID_ORIGIN_2026-12-29.md",
+      "program": "AW-M01",
+      "records": [
+        "docs/aw_m01ak_solar_tracking_hybrid_origin.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01ak_solar_tracking_hybrid_origin.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02AK",
+      "document": "docs/AW_M02AK_ULTRASONIC_RECOVERY_ENERGY_GATE_2026-12-29.md",
+      "program": "AW-M02",
+      "records": [
+        "docs/aw_m02ak_ultrasonic_recovery_energy_gate.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02ak_ultrasonic_recovery_energy_gate.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03AO",
+      "document": "docs/AW_M03AO_INDOOR_TEC_PAIRED_ENERGY_2026-12-29.md",
+      "program": "AW-M03",
+      "records": [
+        "docs/aw_m03ao_indoor_tec_paired_energy.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03ao_indoor_tec_paired_energy.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04Z",
+      "document": "docs/AW_M04Z_TEC_IRRIGATION_ENDPOINT_QUALITY_2026-12-29.md",
+      "program": "AW-M04",
+      "records": [
+        "docs/aw_m04z_tec_irrigation_endpoint_quality.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04z_tec_irrigation_endpoint_quality.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -4602,6 +4662,72 @@
         "gates"
       ],
       "declared_status": "LAB_DISTILLATION_EQUIVALENT_HUMIDITY_BOUNDARY"
+    },
+    {
+      "path": "docs/aw_g03w_kc_pg_differential_future_qualification.json",
+      "blob": "b9daa8cde54772a58fbdba430395e7bfee66a436",
+      "top_level_fields": [
+        "status",
+        "research_owner",
+        "sources",
+        "kc",
+        "pg",
+        "actual",
+        "gates"
+      ],
+      "declared_status": "SYNTHETIC_RECIPROCAL_FUTURE_ACCEPTANCE_ONLY"
+    },
+    {
+      "path": "docs/aw_m01ak_solar_tracking_hybrid_origin.json",
+      "blob": "c6e6b35dddcc9a9d919d6524dfafb983ed64735e",
+      "top_level_fields": [
+        "status",
+        "research_owner",
+        "source",
+        "facts",
+        "derived",
+        "gates"
+      ],
+      "declared_status": "HYBRID_SEAWATER_DEW_SOURCE_ROLE_HELD"
+    },
+    {
+      "path": "docs/aw_m02ak_ultrasonic_recovery_energy_gate.json",
+      "blob": "a4956fe89f3327e0d1653a03395e5851f71e92a7",
+      "top_level_fields": [
+        "status",
+        "research_owner",
+        "source",
+        "facts",
+        "derived",
+        "gates"
+      ],
+      "declared_status": "EXTRACTION_ENERGY_NOT_FULL_USABLE_WATER"
+    },
+    {
+      "path": "docs/aw_m03ao_indoor_tec_paired_energy.json",
+      "blob": "8d16c628c4a49613c954a03d955c36fcda73e484",
+      "top_level_fields": [
+        "status",
+        "research_owner",
+        "source",
+        "facts",
+        "derived",
+        "gates"
+      ],
+      "declared_status": "PAIRED_SUPPLEMENTAL_ENERGY_ONLY"
+    },
+    {
+      "path": "docs/aw_m04z_tec_irrigation_endpoint_quality.json",
+      "blob": "1abf4ce004ab6ee7c5ffdaa03cbe4bd07b0faf7c",
+      "top_level_fields": [
+        "status",
+        "research_owner",
+        "source",
+        "facts",
+        "derived",
+        "gates"
+      ],
+      "declared_status": "CULTIVATION_ENDPOINT_AND_QUALITY_SCOPE"
     }
   ],
   "snapshot_blob_index": {
@@ -5084,6 +5210,21 @@
     "scripts/aw_m03an_organogel_three_day_yield_audit.test.mjs": "04ef0668be3396467166281908d4cbc6bc99a4b2",
     "docs/AW_M02AJ_MEMBRANE_EQUIVALENT_RH_ENERGY_SCOPE_2026-12-29.md": "97d180b67e69d4579917319c5ca89888461d12e7",
     "docs/aw_m02aj_membrane_equivalent_rh_energy_scope.json": "23781720512e008385626bafab160cc06e3599eb",
-    "scripts/aw_m02aj_membrane_equivalent_rh_energy_scope.test.mjs": "cb4111c7a928185ab7e46ca9e1838b1151bf89d6"
+    "scripts/aw_m02aj_membrane_equivalent_rh_energy_scope.test.mjs": "cb4111c7a928185ab7e46ca9e1838b1151bf89d6",
+    "docs/AW_G03W_KC_PG_DIFFERENTIAL_FUTURE_QUALIFICATION_2026-12-29.md": "bbd66117e1d57f3dbd16bfa122ccff3ed449981c",
+    "docs/aw_g03w_kc_pg_differential_future_qualification.json": "b9daa8cde54772a58fbdba430395e7bfee66a436",
+    "scripts/aw_g03w_kc_pg_differential_future_qualification.test.mjs": "45dbb81792b6f938c0c49fdab04d1e65c5a02937",
+    "docs/AW_M01AK_SOLAR_TRACKING_HYBRID_ORIGIN_2026-12-29.md": "ad9cd55091c3a21649f0c15c7c37405935255a0f",
+    "docs/aw_m01ak_solar_tracking_hybrid_origin.json": "c6e6b35dddcc9a9d919d6524dfafb983ed64735e",
+    "scripts/aw_m01ak_solar_tracking_hybrid_origin.test.mjs": "50886cbbee7f894cc18579ffccb6289281965dc2",
+    "docs/AW_M02AK_ULTRASONIC_RECOVERY_ENERGY_GATE_2026-12-29.md": "0bbf9dd04bc42b5df7ff3c97733c30adb482a367",
+    "docs/aw_m02ak_ultrasonic_recovery_energy_gate.json": "a4956fe89f3327e0d1653a03395e5851f71e92a7",
+    "scripts/aw_m02ak_ultrasonic_recovery_energy_gate.test.mjs": "a1340b8361cb2b2b6760452d517ee071b5689f42",
+    "docs/AW_M03AO_INDOOR_TEC_PAIRED_ENERGY_2026-12-29.md": "09a7c5b4b75d88e9a532f2af2385f3b9542df0f9",
+    "docs/aw_m03ao_indoor_tec_paired_energy.json": "8d16c628c4a49613c954a03d955c36fcda73e484",
+    "scripts/aw_m03ao_indoor_tec_paired_energy.test.mjs": "dcda278fdf4c6f2f66e378874b89ad54c51d7808",
+    "docs/AW_M04Z_TEC_IRRIGATION_ENDPOINT_QUALITY_2026-12-29.md": "245298feea60c540a5aed26071e338f7fc8d2c19",
+    "docs/aw_m04z_tec_irrigation_endpoint_quality.json": "1abf4ce004ab6ee7c5ffdaa03cbe4bd07b0faf7c",
+    "scripts/aw_m04z_tec_irrigation_endpoint_quality.test.mjs": "297bf37372c580ac0be2fff1cee0e22e07d98965"
   }
 }
