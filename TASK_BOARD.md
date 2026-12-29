@@ -243,3 +243,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M01W IN_PROGRESS: [Dew machine measurement-reference normalization audit](docs/AW_M01W_DEW_REFERENCE_NORMALIZATION_2026-12-29.md); verify instrument calibration and distinguish active area, vessel yield and accepted volume on actual machine tests.
 
 - AW-G03G IN_PROGRESS: [Greenhouse tomato water recycling versus new atmospheric supply](docs/AW_G03G_TOMATO_RECYCLING_MASS_BALANCE_2026-12-29.md); obtain matched irrigation and outside-air/inventory/evapotranspiration balances, life and paid total costs.
+
+- AW-M03T IN_PROGRESS: [Membrane-microchannel seasonal yield and LCOW sensitivity](docs/AW_M03T_MEMBRANE_SEASONAL_COST_2026-12-29.md); verify full validation and model boundary and actual field lifespan/accepted output before local costs.

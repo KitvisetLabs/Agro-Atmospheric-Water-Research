@@ -271,3 +271,6 @@
 
 ## 2026-12-29 — AW-G03G Greenhouse tomato water recycling versus new atmospheric supply
 - [Greenhouse tomato water recycling versus new atmospheric supply](docs/AW_G03G_TOMATO_RECYCLING_MASS_BALANCE_2026-12-29.md): actual reported pot volumes and preliminary cost separated from synthetic net-source and capital boundaries.
+
+## 2026-12-29 — AW-M03T Membrane-microchannel seasonal yield and LCOW sensitivity
+- [Membrane-microchannel seasonal yield and LCOW sensitivity](docs/AW_M03T_MEMBRANE_SEASONAL_COST_2026-12-29.md): measured rate contrast independent of scenario simulation, cost units, fixed-cost seasonal and denominator stress.

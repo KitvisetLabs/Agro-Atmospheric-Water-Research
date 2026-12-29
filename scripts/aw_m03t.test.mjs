@@ -1,0 +1,5 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+const read=()=>JSON.parse(readFileSync(new URL('../docs/aw_m03t_membrane_seasonal_cost.json',import.meta.url),'utf8'));
+test('membrane rate/cost boundary',()=>{const d=read(),near=(a,b,t=.0001)=>Math.abs(a-b)<t;assert(near(100*(1-d.measured_rate_kg_m2_h[1]/d.measured_rate_kg_m2_h[0]),70.754717));assert(near(d.measured_rate_kg_m2_h[0]/d.measured_rate_kg_m2_h[1],3.419355));assert(near(d.modeled_seasonal_kg_day[0]/d.modeled_seasonal_kg_day[1],2.916667));assert(near(1000/d.modeled_cost_ml_yuan,1.351351));assert(near(1000/d.modeled_cost_ml_yuan/d.synthetic_acceptance,2.702703));assert(near(1000/d.modeled_cost_ml_yuan*d.modeled_seasonal_kg_day[0]/d.modeled_seasonal_kg_day[1],3.941441));assert(d.modeled_life_years===10&&d.source_validation_hours===5);assert(d.source_validation_combinations===6&&d.source_model_error_pct_lt===5);assert(d.source_winter_aux_needed);assert(Object.values(d.actual_local).every(x=>x===null));});

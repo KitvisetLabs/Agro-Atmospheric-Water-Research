@@ -1,0 +1,28 @@
+{
+  "source": "https://doi.org/10.1016/j.applthermaleng.2025.129659",
+  "measured_concentration_pct": [
+    40,
+    55
+  ],
+  "measured_rate_kg_m2_h": [
+    1.06,
+    0.31
+  ],
+  "source_model_error_pct_lt": 5,
+  "source_validation_combinations": 6,
+  "source_validation_hours": 5,
+  "modeled_seasonal_kg_day": [
+    3.5,
+    1.2
+  ],
+  "modeled_cost_ml_yuan": 740,
+  "modeled_life_years": 10,
+  "source_winter_aux_needed": true,
+  "synthetic_acceptance": 0.5,
+  "actual_local": {
+    "cost": null,
+    "accepted_volume": null,
+    "life": null,
+    "auxiliary_energy": null
+  }
+}

@@ -1,0 +1,9 @@
+# AW-M03T — membrane-microchannel water rate, seasons and cost
+
+Xu, Jin, Gong, Sun, Wu & Zhai (2026), [Applied Thermal Engineering 288,129659](https://doi.org/10.1016/j.applthermaleng.2025.129659), author abstract and preview sections model validation/economic analysis. Experimental rate 1.06→0.31 kg/m²/h between compared solution concentration conditions, −70.75% (3.419× ratio); no recommended concentration or construction detail. Source validation reports <5% model error, six combinations and five-hour steady-state recorded intervals; neither out-of-sample seasonal proof nor long-term lifetime.
+
+Separate seasonal evaluation in Nanjing gives up to 3.5 kg/day summer vs 1.2 winter (2.917×), source says winter auxiliary heat needed. Do not call these observed annual machine results without full methods. Economic model assumes 10-year lifespan; not measured. 740 mL/yuan inverts to 1.35135 yuan/L at source scope, not 0.74 yuan/L. If all daily cost were fixed and summer model yield became winter yield, unit price multiplier 2.917 gives 3.94144 yuan/L (synthetic scenario; actual fixed/variable shares unknown). At half accepted output and same cost, 2.70270 yuan/L. These separate counterexamples show need full-boundary energy, usable liters, downtime and paid life; no local current tariff or selection.
+
+Method: [Paṭṭhāna §§27–31](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.1_root-pli-ms.json) motivates separating observed response, seasonal model, auxiliary heat and price denominators. Data and arithmetic narrow cost claim; no chemical or equipment instructions. Next obtain primary model cost breakdown, actual field yield and quality. See [AW-M03S](AW_M03S_SILICA_CONTINUOUS_COST_THRESHOLD_2026-12-29.md), distinct study.
+
+[JSON](aw_m03t_membrane_seasonal_cost.json); `node --test scripts/aw_m03t.test.mjs`.

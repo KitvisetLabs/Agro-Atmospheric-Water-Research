@@ -267,3 +267,6 @@ Beysens, Lefavrais, Muselli, Rébillout & Royon, Journal of Hydrology 661,133527
 
 ## AW-G03G sources
 Peng et al., Adv Compos Hybrid Mater 9,250 (2026), https://doi.org/10.1007/s42114-026-01797-5, publisher open access preview (license variant not independently confirmed); factual values only, no methods or source figures.
+
+## AW-M03T sources
+Xu, Jin, Gong, Sun, Wu & Zhai, Applied Thermal Engineering 288,129659 (2026), https://doi.org/10.1016/j.applthermaleng.2025.129659; publisher preview and model/economics snippets only, rights unverified, numerical facts and independent analysis.

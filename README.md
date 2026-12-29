@@ -254,3 +254,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M01W: Dew machine measurement-reference normalization audit](docs/AW_M01W_DEW_REFERENCE_NORMALIZATION_2026-12-29.md) — measurement reference area/accuracy discrepancy and condensing vs collected volume guard; no weather-station project.
 
 - [AW-G03G: Greenhouse tomato water recycling versus new atmospheric supply](docs/AW_G03G_TOMATO_RECYCLING_MASS_BALANCE_2026-12-29.md) — actual pot trial irrigation reduction and identified recycle pathway; no unmeasured net atmospheric credit.
+
+- [AW-M03T: Membrane-microchannel seasonal yield and LCOW sensitivity](docs/AW_M03T_MEMBRANE_SEASONAL_COST_2026-12-29.md) — paired experimental concentration response, modeled seasonal low and cost inversion.
