@@ -153,3 +153,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M02I IN_PROGRESS: [solar-wind primary source audit](docs/AW_M02I_SOLAR_WIND_AREA_ENERGY_2026-12-29.md), 9 checks; actual all-energy/area/local LCOW unknown.
 
 - AW-M01L IN_PROGRESS: [two desert MOF original-source comparisons](docs/AW_M01L_MOF_EXTREME_DESERT_COMPARISON_2026-12-29.md), 11 checks; actual local machine/energy/quality/LCOW unknown.
+
+- AW-M04G IN_PROGRESS: [particulate quality study and EPA reference scope](docs/AW_M04G_PARTICULATE_QUALITY_MASS_2026-12-29.md), 10 checks, local quality/cost unknown.

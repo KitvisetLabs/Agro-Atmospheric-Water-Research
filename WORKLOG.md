@@ -127,3 +127,6 @@
 
 ## 2026-12-29 — AW-M01L low-RH field source contrast
 - [Alawadhi et al. 2026 and Song et al. 2023 audit](docs/AW_M01L_MOF_EXTREME_DESERT_COMPARISON_2026-12-29.md) (https://doi.org/10.1021/jacs.6c14381; https://doi.org/10.1038/s44221-023-00103-7), report scope vs prior desert results, 11 checks.
+
+## 2026-12-29 — AW-M04G particulate source quality counterexample
+- [Russell et al. 2025](https://doi.org/10.1016/j.watres.2025.124213), [audit](docs/AW_M04G_PARTICULATE_QUALITY_MASS_2026-12-29.md): site-specific associations, regulatory scope clarification and mass vs concentration; 10 checks.

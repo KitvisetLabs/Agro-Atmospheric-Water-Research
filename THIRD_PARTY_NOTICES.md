@@ -121,3 +121,7 @@ Do not interpret an empty table as confirmation that the repository contains no 
 ## AW-M01L sources
 - E050 Ali H. Alawadhi, Nakul Rampal, Daniel Ahn, Omar M. Yaghi, [JACS 148(47),51464–51471 (2026)](https://doi.org/10.1021/jacs.6c14381); ACS copyright, reuse grant not established; limited facts and own calculations; relevant commercialization disclosure. Accessed 2026-12-29.
 - E051 Woochul Song, Zhiling Zheng, Ali H. Alawadhi, Omar M. Yaghi, [Nature Water 1,626–634 (2023)](https://doi.org/10.1038/s44221-023-00103-7), [author PDF](https://yaghi.berkeley.edu/pdfPublications/23MOFwaterdevice.pdf), reuse grant unverified, limited facts/own calculation. Accessed 2026-12-29.
+
+## AW-M04G sources
+- E052 Matthew Russell, Alex Webster, Carl Abadam, Katelin Fisher, Stephanie Campbell, Carmen Atchley, Kana Radius, Paris Eisenman, Ashley Apodaca-Sparks, Astrid Gonzaga, Rui Liu, Patrick Hudson, Anjali Mulchandani, [Water Research 286,124213 (2025)](https://doi.org/10.1016/j.watres.2025.124213); Creative Commons indicated, precise grant unverified; factual observations only, data by request not acquired. Accessed 2026-12-29.
+- E053 US EPA [secondary drinking-water standards](https://www.epa.gov/sdwa/secondary-drinking-water-standards-guidance-nuisance-chemicals); E054 US EPA [SWTR turbidity guidance](https://www.epa.gov/sites/default/files/2020-06/documents/swtr_turbidity_gm_final_508.pdf); official context only, no local application claimed. Accessed 2026-12-29.

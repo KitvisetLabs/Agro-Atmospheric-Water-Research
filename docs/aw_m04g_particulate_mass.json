@@ -1,0 +1,92 @@
+{
+  "task_id": "AW-M04G",
+  "input_main": "55781b5cb75b05b0e196dd5d6e000bec2b71fa10",
+  "sources": [
+    {
+      "id": "E052",
+      "authors": "Matthew Russell, Alex Webster, Carl Abadam, Katelin Fisher, Stephanie Campbell, Carmen Atchley, Kana Radius, Paris Eisenman, Ashley Apodaca-Sparks, Astrid Gonzaga, Rui Liu, Patrick Hudson, Anjali Mulchandani",
+      "doi": "https://doi.org/10.1016/j.watres.2025.124213",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0043135425011200",
+      "version": "Water Research 286,124213 (2025), abstract and §§2.6–2.7,3.4,5/Results, publisher-indexed text",
+      "rights": "Creative Commons indicated but exact license not independently verified; facts and own calculations only; raw data by request not acquired",
+      "accessed": "2026-12-29"
+    },
+    {
+      "id": "E053",
+      "author": "US EPA",
+      "url": "https://www.epa.gov/sdwa/secondary-drinking-water-standards-guidance-nuisance-chemicals",
+      "version": "Secondary Drinking Water Standards Guidance, accessed 2026-12-29",
+      "rights": "official US EPA reference facts",
+      "accessed": "2026-12-29"
+    },
+    {
+      "id": "E054",
+      "author": "US EPA",
+      "url": "https://www.epa.gov/sites/default/files/2020-06/documents/swtr_turbidity_gm_final_508.pdf",
+      "version": "2020 SWTR Turbidity Guidance manual, scope CFE",
+      "rights": "official US EPA reference facts",
+      "accessed": "2026-12-29"
+    }
+  ],
+  "reported": {
+    "water_unfiltered": true,
+    "collection_hours": 5,
+    "collection_volume_L_range": [
+      0,
+      8.6
+    ],
+    "Al_reference_exceed_urban_pct": 39,
+    "Al_reference_exceed_industrial_pct": 90,
+    "turb_reference_exceed_urban_pct": 96,
+    "turb_reference_exceed_industrial_pct": 100,
+    "Al_reference_ug_L": 200,
+    "turb_reference_NTU": 0.3,
+    "iron_concentration_low_volume_ratio_range": [
+      3,
+      4
+    ],
+    "iron_low_volume_L": 1,
+    "iron_other_volume_L_range": [
+      2.5,
+      8.6
+    ],
+    "industrial_PM_association_metals": [
+      "Al",
+      "Ca",
+      "Fe"
+    ],
+    "urban_abstract_PM_association_metals": [
+      "Ca"
+    ],
+    "urban_outlook_mentions_no_PM_relationship": true,
+    "BDL_model_substitution_fraction": 0.5
+  },
+  "derived": {
+    "Al_reference_exceed_diff_pp": 51,
+    "turb_reference_exceed_diff_pp": 4
+  },
+  "synthetic_cases": [
+    {
+      "id": "A",
+      "volume_L": 1,
+      "concentration_mg_L": 4,
+      "mass_mg": 4
+    },
+    {
+      "id": "B",
+      "volume_L": 5,
+      "concentration_mg_L": 1,
+      "mass_mg": 5
+    },
+    {
+      "id": "zero",
+      "volume_L": 0,
+      "concentration_mg_L": null,
+      "mass_mg": null
+    }
+  ],
+  "actual_site_sample_counts": null,
+  "actual_local_validated_criteria": null,
+  "actual_local_quality": null,
+  "actual_LCOW": null
+}
