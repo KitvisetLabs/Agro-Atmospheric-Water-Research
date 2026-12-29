@@ -137,3 +137,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M04C: within-cycle VOC fraction and usable-water boundary](docs/AW_M04C_TIME_FRACTION_QUALITY_2026-12-29.md) — real source-specific counterexample to bulk-mean inference; actual local quality unknown.
 
 - [AW-M01H: fog-mesh condition-dependent field rank reversal](docs/AW_M01H_FOG_MESH_CONTEXT_2026-12-29.md) — actual published comparisons, synthetic two-bin mixture, no local device rank.
+
+- [AW-G03B: field fog supply versus modeled agricultural demand](docs/AW_G03B_FOG_AGRICULTURE_SOURCE_AUDIT_2026-12-29.md) — seasonal mismatch and incomplete modeled energy coverage, no local size/cost.

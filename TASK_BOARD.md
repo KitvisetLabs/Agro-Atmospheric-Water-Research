@@ -127,3 +127,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M04C IN_PROGRESS: [source time-fraction audit](docs/AW_M04C_TIME_FRACTION_QUALITY_2026-12-29.md), 16 checks and reporting-limit discrepancy, actual all-cycle/local rejection fraction and LCOW remain null.
 
 - AW-M01H IN_PROGRESS: [fog mesh event-condition counterexample](docs/AW_M01H_FOG_MESH_CONTEXT_2026-12-29.md); 10 checks, actual Thai event mix, quality and LCOW unresolved.
+
+- AW-G03B IN_PROGRESS: [Chile source agricultural delivery context](docs/AW_G03B_FOG_AGRICULTURE_SOURCE_AUDIT_2026-12-29.md); 11 checks, preserve power discrepancy, local actual field inlet/quality/LCOW unknown.

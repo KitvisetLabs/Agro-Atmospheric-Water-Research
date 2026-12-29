@@ -77,3 +77,6 @@ Do not interpret an empty table as confirmation that the repository contains no 
 
 ## AW-M01H source
 - E031 Daniel M. Fernandez et al. (2018), [Aerosol and Air Quality Research 18(1),270–283](https://doi.org/10.4209/aaqr.2017.01.0040); source PDF identifies publisher copyright, reuse grant not established. Limited facts / independent calculations, no text, table or figure imported. Accessed 2026-12-29. Full author list in AW-M01H.
+
+## AW-G03B source
+- E032 Francisco Albornoz, Camilo del Río, Virginia Carter, Rodrigo Escobar, Lucas Vásquez, [Sustainability 15(22),15720 (2023)](https://doi.org/10.3390/su152215720), CC BY 4.0 article; underlying data available by request but not acquired. Selected facts and independent calculations only. Accessed 2026-12-29.

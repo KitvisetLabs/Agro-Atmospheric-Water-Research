@@ -88,3 +88,6 @@
 
 ## 2026-12-29 — AW-M01H fog mesh conditional reversal
 - [Fernandez et al. 2018](docs/AW_M01H_FOG_MESH_CONTEXT_2026-12-29.md); real ranked reversal, synthetic two-bin ratio, 10 checks; not a site estimate. Also corrected E023 coauthor to Igal Gozlan from the publisher PDF, preserving its preceding fact audit.
+
+## 2026-12-29 — AW-G03B source agricultural comparison
+- [Albornoz et al. 2023](https://doi.org/10.3390/su152215720) [audit](docs/AW_G03B_FOG_AGRICULTURE_SOURCE_AUDIT_2026-12-29.md): source field gross yield vs modeled ET, annual/seasonal mismatch, reported doubling inconsistency; 11 checks.
