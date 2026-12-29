@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "d893717dab139e58f39fdafd37ec0bf0bc7ca4b3",
-  "coverage": "246 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "30b0d7a0eedb33d1c4ce7ab2475769e3b52116c3",
+  "coverage": "250 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -2966,6 +2966,54 @@
       ],
       "scripts": [
         "scripts/aw_g03ag_kenya_event_overlap.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03BJ",
+      "document": "docs/AW_M03BJ_TEC_ENDPOINT_UNCERTAINTY.md",
+      "program": "AW-M03",
+      "records": [
+        "docs/aw_m03bj_tec_endpoint_uncertainty.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03bj_tec_endpoint_uncertainty.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04AR",
+      "document": "docs/AW_M04AR_PM_STATISTICAL_DISPLAY.md",
+      "program": "AW-M04",
+      "records": [
+        "docs/aw_m04ar_pm_statistical_display.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04ar_pm_statistical_display.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02BE",
+      "document": "docs/AW_M02BE_MIL100_PRESSURE_UNIT.md",
+      "program": "AW-M02",
+      "records": [
+        "docs/aw_m02be_mil100_pressure_unit.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02be_mil100_pressure_unit.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01BD",
+      "document": "docs/AW_M01BD_FOG_WETTING_DRAINAGE_SCOPE.md",
+      "program": "AW-M01",
+      "records": [
+        "docs/aw_m01bd_fog_wetting_drainage_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01bd_fog_wetting_drainage_scope.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -7056,6 +7104,62 @@
         "actualStorage"
       ],
       "declared_status": null
+    },
+    {
+      "path": "docs/aw_m03bj_tec_endpoint_uncertainty.json",
+      "blob": "6ea9c1d5c10b0d82e28959a6efcbf132cedc08cf",
+      "top_level_fields": [
+        "doi",
+        "rows",
+        "nominalResolutionML",
+        "vaporRelativeUncertainty",
+        "actualRepeatUncertainty",
+        "actualAccepted"
+      ],
+      "declared_status": null
+    },
+    {
+      "path": "docs/aw_m04ar_pm_statistical_display.json",
+      "blob": "3cc8b20adc30a43ae8acf4a4f1bf7b1b195a572a",
+      "top_level_fields": [
+        "doi",
+        "rows",
+        "actualModelScale",
+        "actualWaterPrediction"
+      ],
+      "declared_status": null
+    },
+    {
+      "path": "docs/aw_m02be_mil100_pressure_unit.json",
+      "blob": "301de7eb96a0a37079e98ffa539ef588b71eaf7e",
+      "top_level_fields": [
+        "doi",
+        "waterUptakeMassPercent",
+        "tempC",
+        "bodyPressureBar",
+        "captionPressureMbar",
+        "conclusionPressureMbar",
+        "wash15",
+        "washW2",
+        "confirmedPressure",
+        "actualCollected"
+      ],
+      "declared_status": null
+    },
+    {
+      "path": "docs/aw_m01bd_fog_wetting_drainage_scope.json",
+      "blob": "f36ffad57a14f74bd0f387a3cfcaedcd71790ad2",
+      "top_level_fields": [
+        "doi",
+        "cu",
+        "modified",
+        "steelRate",
+        "drainFactorModVsSteel",
+        "drainFactorModVsCu",
+        "actualFieldUptime",
+        "actualWaterQuality"
+      ],
+      "declared_status": null
     }
   ],
   "snapshot_blob_index": {
@@ -7805,6 +7909,18 @@
     "scripts/aw_m04aq_kenya_gravity_manual_scope.test.mjs": "042ce290758eeb1d0fc4506468b784c8bced892b",
     "docs/AW_G03AG_KENYA_EVENT_OVERLAP.md": "e33c4bda7f50b9443811b045cb8301a6b7215cc3",
     "docs/aw_g03ag_kenya_event_overlap.json": "22685fb1ecefcf54b74b852f3f7d6de73595e9eb",
-    "scripts/aw_g03ag_kenya_event_overlap.test.mjs": "50753107a787aad46ddea3b2b756d7ffee36dae1"
+    "scripts/aw_g03ag_kenya_event_overlap.test.mjs": "50753107a787aad46ddea3b2b756d7ffee36dae1",
+    "docs/AW_M03BJ_TEC_ENDPOINT_UNCERTAINTY.md": "c816b6d0500d81f41cb2562a559ce3c632465f09",
+    "docs/aw_m03bj_tec_endpoint_uncertainty.json": "6ea9c1d5c10b0d82e28959a6efcbf132cedc08cf",
+    "scripts/aw_m03bj_tec_endpoint_uncertainty.test.mjs": "0775707a84f9aa037bd09c48dd01e0de746ae3c9",
+    "docs/AW_M04AR_PM_STATISTICAL_DISPLAY.md": "a6560b73b7db7b8f230d8b45461aed2db39d6752",
+    "docs/aw_m04ar_pm_statistical_display.json": "3cc8b20adc30a43ae8acf4a4f1bf7b1b195a572a",
+    "scripts/aw_m04ar_pm_statistical_display.test.mjs": "d8e4756679aab8ee8b299071ee5c037a93987373",
+    "docs/AW_M02BE_MIL100_PRESSURE_UNIT.md": "5cead4ae3b6345d66950d6c923010f5184ef8f95",
+    "docs/aw_m02be_mil100_pressure_unit.json": "301de7eb96a0a37079e98ffa539ef588b71eaf7e",
+    "scripts/aw_m02be_mil100_pressure_unit.test.mjs": "57d5fb4eeb08efe737299bd8ed90d4630ae30814",
+    "docs/AW_M01BD_FOG_WETTING_DRAINAGE_SCOPE.md": "2237bf60e0b3f69fcea367f74257f334b90adb5f",
+    "docs/aw_m01bd_fog_wetting_drainage_scope.json": "f36ffad57a14f74bd0f387a3cfcaedcd71790ad2",
+    "scripts/aw_m01bd_fog_wetting_drainage_scope.test.mjs": "992f69e833f878c562ac5c8dda600d3d002807c5"
   }
 }
