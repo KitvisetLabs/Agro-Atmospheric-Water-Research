@@ -64,3 +64,7 @@ Do not interpret an empty table as confirmation that the repository contains no 
 
 ## AW-M02E source
 - Naima Oumous; Abdelghani Koukouch; Mohamed Asbik (2025), [JECE 13(6),120000](https://doi.org/10.1016/j.jece.2025.120000), reuse grant unverified; citation and independent bounded calculation only, no text/tables/data imported. Accessed 2026-12-29.
+
+## AW-M01F references
+- D. Bergmair; S.J. Metz; H.C. de Lange; A.A. van Steenhoven, [Desalination 339 (2014),26–33, abstract/system analysis](https://doi.org/10.1016/j.desal.2014.02.007); publication reuse grant unverified; citation/limited facts and arithmetic only. Accessed 2026-12-29.
+- Mengjie Xu; Qianqian Jin; Yeben Gong; Yahui Sun; Wei Wu; Chong Zhai, [Applied Thermal Engineering 288 (2026),129659, abstract/summary](https://doi.org/10.1016/j.applthermaleng.2025.129659); publication reuse grant unverified; citation/limited facts and arithmetic only. Accessed 2026-12-29.

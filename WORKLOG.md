@@ -76,3 +76,6 @@
 
 ## 2026-12-29 — AW-M02E inexpensive biomass evidence condition linkage
 - [Primary plant sorbent study and blocked scope transfer](docs/AW_M02E_BIOMASS_CONDITIONAL_LINK_2026-12-29.md): matched high-condition uptake arithmetic, distinct moderate/regen cases, avoid unsupported product; 14 synthetic/source checks. Conditional method yields narrowed evidence, real recovery/quality/lifetime unknown.
+
+## 2026-12-29 — AW-M01F membrane energy and concentration boundary
+- [Two source-attributed studies](docs/AW_M01F_MEMBRANES_2026-12-29.md): modeled energy-unit cross-check, conditional experimental productivity decline and reciprocal cost estimate; neither proves low delivered cost. 5 arithmetic assertions, no actual usable yield/price.

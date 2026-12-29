@@ -129,3 +129,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M03F: cost reversal counterexample](docs/AW_M03F_COUNTEREXAMPLE_COST_REVERSAL_2026-12-29.md) — lower material price alone doesn't guarantee lower usable-water cost; synthetic scenarios only.
 
 - [AW-M02E: novel biomass sorbent conditions and capture-to-release gate](docs/AW_M02E_BIOMASS_CONDITIONAL_LINK_2026-12-29.md) — source result and negative tests; no net yield/LCOW claim.
+
+- [AW-M01F: membrane alternatives and concentration counterexample](docs/AW_M01F_MEMBRANES_2026-12-29.md) — distinguish source model, measured rate and economic estimate; no universal cost ranking.

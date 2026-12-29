@@ -1,0 +1,56 @@
+{
+  "task_id": "AW-M01F",
+  "input_main": "75206ea0e555fd8cd9db951e8b1872a1eaa700c3",
+  "records": [
+    {
+      "source_id": "E028",
+      "authors": "D. Bergmair; S.J. Metz; H.C. de Lange; A.A. van Steenhoven",
+      "doi": "https://doi.org/10.1016/j.desal.2014.02.007",
+      "version": "Desalination 339 (2014),26–33, abstract/system analysis",
+      "rights": "publication reuse grant unverified; citation/limited facts and arithmetic only",
+      "evidence": "PUBLISHED_PROPOSED_SYSTEM_MODEL",
+      "reported": {
+        "power_kW": 62,
+        "membrane_m3_day": 9.19,
+        "without_membrane_m3_day": 4.45,
+        "energy_MJ_m3_membrane": 583,
+        "energy_MJ_m3_without": 1202
+      },
+      "derived": {
+        "membrane_kWh_L": 0.16194444444444445,
+        "without_kWh_L": 0.3338888888888889,
+        "relative_energy_reduction": 0.5149750415973378,
+        "constant_power_crosscheck_membrane_kWh_L": 0.1619151251360174,
+        "constant_power_crosscheck_without_kWh_L": 0.3343820224719101
+      },
+      "actual_net_usable_L": null,
+      "actual_LCOW": null,
+      "accessed": "2026-12-29"
+    },
+    {
+      "source_id": "E029",
+      "authors": "Mengjie Xu; Qianqian Jin; Yeben Gong; Yahui Sun; Wei Wu; Chong Zhai",
+      "doi": "https://doi.org/10.1016/j.applthermaleng.2025.129659",
+      "version": "Applied Thermal Engineering 288 (2026),129659, abstract/summary",
+      "rights": "publication reuse grant unverified; citation/limited facts and arithmetic only",
+      "evidence": "PUBLISHED_EXPERIMENTAL_PRODUCTIVITY_AND_MODEL_ECONOMICS_DISTINCT",
+      "reported": {
+        "concentration_low_percent": 40,
+        "concentration_high_percent": 55,
+        "rate_low_concentration_kg_m2_h": 1.06,
+        "rate_high_concentration_kg_m2_h": 0.31,
+        "reported_economic_output_mL_per_yuan": 740
+      },
+      "derived": {
+        "relative_rate_reduction": 0.7075471698113207,
+        "model_yuan_per_collected_L": 1.3513513513513513
+      },
+      "actual_net_usable_L": null,
+      "actual_LCOW": null,
+      "accessed": "2026-12-29"
+    }
+  ],
+  "verified_arithmetic_checks": 5,
+  "actual_net_usable_L": null,
+  "actual_LCOW": null
+}
