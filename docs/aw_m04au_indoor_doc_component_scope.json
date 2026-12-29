@@ -1,0 +1,21 @@
+{
+  "source": "https://doi.org/10.1016/j.watres.2024.122227",
+  "sample_window": "June 17–21",
+  "office": {
+    "carbonyl_fraction": 0.31,
+    "vfa_fraction": 0.26,
+    "unidentified_fraction": 0.43,
+    "formaldehyde_mg_l": 4.3,
+    "ammonium_mg_l": 2.1
+  },
+  "home": {
+    "carbonyl_fraction": 0.22,
+    "vfa_fraction": 0.17,
+    "unidentified_fraction": 0.6,
+    "formaldehyde_mg_l": 14,
+    "ammonium_mg_l": 17.6
+  },
+  "separate_year_home_median_doc": 32.6,
+  "actual_parallel_doc_total": null,
+  "actual_accepted_l": null
+}

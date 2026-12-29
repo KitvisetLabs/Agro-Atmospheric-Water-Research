@@ -828,3 +828,6 @@ C. Li, Pan, Ying, Shan, R. Wang, Zhang & J. Wang (2022/2023), [Atmospheric water
 
 ## AW-M01BG sources
 Becerra Regalado, Peña Velasquez & Licapa-Redolfo (2024), [Innovative Use of Fog Catchers to Mitigate Water Stress and Promote Sustainable Agriculture](https://doi.org/10.18687/LEIRD2024.1.1.367), [proceedings](https://proceedings.laccei.org/index.php/laccei/article/view/5251), CC BY-NC-SA4.0; factual values and original arithmetic only, no article redistribution or relicensing. Accessed 2026-12-29.
+
+## AW-M04AU sources
+Zeng, Mojiri, Ananpattarachai, Farsad & Westerhoff (2024), [Sorption-based atmospheric water harvesting for continuous water production in the built environment](https://doi.org/10.1016/j.watres.2024.122227), [author manuscript §3.4–3.5](https://pmc.ncbi.nlm.nih.gov/articles/PMC12118538/), access 2026-12-29; exact reuse license not established; numerical facts, original derivation only.

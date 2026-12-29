@@ -613,3 +613,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-G03AJ IN_PROGRESS: [Sorbent capital amortization source-scope ambiguity](docs/AW_G03AJ_SORBENT_AMORTIZATION_SCOPE.md); obtain cost calculation cycle denominator and matched useful life.
 
 - AW-M01BG IN_PROGRESS: [Peru seasonal fog collector observed interval](docs/AW_M01BG_PERU_SEASONAL_FOG_SCOPE.md); verify mesh area, precipitation attribution and accepted irrigation lots.
+
+- AW-M04AU IN_PROGRESS: [Indoor zeolite water unidentified organic carbon scope](docs/AW_M04AU_INDOOR_DOC_COMPONENT_SCOPE.md); pair sample-specific DOC, carbon composition and actual filter mass balance.

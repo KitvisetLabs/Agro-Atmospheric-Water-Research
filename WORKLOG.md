@@ -869,3 +869,6 @@
 
 ## 2026-12-29 — AW-M01BG Peru seasonal fog collector observed interval
 - [Peru seasonal fog collector observed interval](docs/AW_M01BG_PERU_SEASONAL_FOG_SCOPE.md): observed dry/rainy collection ratio .526; no annual extrapolation.
+
+## 2026-12-29 — AW-M04AU Indoor zeolite water unidentified organic carbon scope
+- [Indoor zeolite water unidentified organic carbon scope](docs/AW_M04AU_INDOOR_DOC_COMPONENT_SCOPE.md): source parallel five-day samples had 43%/60% unidentified organic carbon.
