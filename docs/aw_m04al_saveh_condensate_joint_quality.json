@@ -1,0 +1,23 @@
+{
+  "status": "SOURCE_PRIMARY_CONDITIONAL_OVERLAP",
+  "source": "https://doi.org/10.1016/j.dwt.2026.101712",
+  "water_sampling_events": 20,
+  "hpc_fraction": 0.4,
+  "coliform_fraction": 0.4,
+  "both_fraction": 0.3,
+  "body_ph_below": 0.45,
+  "abstract_acidic": 0.5,
+  "tds_mean": 76.2,
+  "ph_mean": 6.6,
+  "conditional_microbial_union": 0.5,
+  "conditional_joint_pass_body": [
+    1,
+    10
+  ],
+  "conditional_joint_pass_abstract": [
+    0,
+    10
+  ],
+  "actual_all_pass": null,
+  "actual_accepted_fraction": null
+}

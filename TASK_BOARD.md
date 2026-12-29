@@ -521,3 +521,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-G03AC IN_PROGRESS: [Suranaree hospital modeled water withdrawal versus consumption](docs/AW-G03AC-SUT-HOSPITAL-HVAC-WATER-SCOPE-2026-12-29.md); obtain actual separate measured streams before site transfer.
 
 - AW-M03BB IN_PROGRESS: [Thai split HVAC condensate energy efficiency rounding audit](docs/AW-M03BB-RMUTR-HVAC-COP-EER-ROUNDING-2026-12-29.md); obtain raw averaging and water/energy accounting before cost credit.
+
+- AW-M04AL IN_PROGRESS: [Saveh condensate joint microbial indicators and acidity scope](docs/AW-M04AL-SAVEH-CONDENSATE-JOINT-QUALITY-2026-12-29.md); verify analyte sample denominators, exact cross-tabs and treatment endpoints.

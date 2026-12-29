@@ -690,3 +690,6 @@ Andreas Prasetyadi and Atit Koonsrisuk, Suranaree Journal of Science and Technol
 
 ## AW-M03BB sources
 Chanwit Wittayavirote and Chanon Bunmephiphit, Rajamangala University of Technology Rattanakosin, Journal of Renewable Energy and Smart Grid Technology 2026, https://doi.org/10.69650/rast.2026.266343, https://ph01.tci-thaijo.org/index.php/RAST/article/view/266343, accessed 2026-12-29; factual numerical observations only.
+
+## AW-M04AL sources
+Edris Hoseinzadeh, Aida Zendeh-Nam, Ahmad Parchekani (2026), Desalination and Water Treatment 326 101712 https://doi.org/10.1016/j.dwt.2026.101712, primary section3.2 and abstract accessed 2026-12-29; open access under Creative Commons (specific variant not checked), numeric facts and own arithmetic only.

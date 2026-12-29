@@ -537,3 +537,5 @@ Use [CITATION.cff](CITATION.cff) for the owner-led original research repository 
 - [AW-G03AC: Suranaree hospital modeled water withdrawal versus consumption](docs/AW-G03AC-SUT-HOSPITAL-HVAC-WATER-SCOPE-2026-12-29.md) — Thai 2019–2020 simulation separates tower withdrawal and consumption, condensate mixture not generation.
 
 - [AW-M03BB: Thai split HVAC condensate energy efficiency rounding audit](docs/AW-M03BB-RMUTR-HVAC-COP-EER-ROUNDING-2026-12-29.md) — Thai 2026 reported efficiency gain and rounded averages differ in EER.
+
+- [AW-M04AL: Saveh condensate joint microbial indicators and acidity scope](docs/AW-M04AL-SAVEH-CONDENSATE-JOINT-QUALITY-2026-12-29.md) — 2026 primary measured overlap of two microbial indicators differs from individual prevalence.

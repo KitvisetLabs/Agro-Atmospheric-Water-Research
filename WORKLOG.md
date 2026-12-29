@@ -731,3 +731,6 @@
 
 ## 2026-12-29 — AW-M03BB Thai split HVAC condensate energy efficiency rounding audit
 - [Thai split HVAC condensate energy efficiency rounding audit](docs/AW-M03BB-RMUTR-HVAC-COP-EER-ROUNDING-2026-12-29.md): COP rounding compatible, EER percentage outside simple rounding interval.
+
+## 2026-12-29 — AW-M04AL Saveh condensate joint microbial indicators and acidity scope
+- [Saveh condensate joint microbial indicators and acidity scope](docs/AW-M04AL-SAVEH-CONDENSATE-JOINT-QUALITY-2026-12-29.md): 40% each and 30% joint imply 50% either only under matched denominator; acidity source mismatch.
