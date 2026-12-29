@@ -659,3 +659,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M02BM IN_PROGRESS: [Abu Dhabi active cooling seasonal energy and bypass boundary](docs/AW_M02BM_ABUDHABI_PAIRED_ENERGY_SCOPE.md); Request matched numerator and denominator with treatment, seasonal covariates and downtime.
 
 - AW-M03BR IN_PROGRESS: [Portable silica-LiCl batch versus installed sorbent denominator](docs/AW_M03BR_PORTABLE_BATCH_DENOMINATOR.md); Acquire total unique batch inventory and exact device volume before comparing lifecycle expense.
+
+- AW-M04AY IN_PROGRESS: [Falda Verde transport changes independent water quality endpoints](docs/AW_M04AY_FALDA_VERDE_TRANSPORT_QUALITY.md); Record paired source/tank/end-use concentration and independent acceptance; no potable claim.

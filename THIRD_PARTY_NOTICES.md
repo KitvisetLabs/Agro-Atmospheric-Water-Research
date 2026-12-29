@@ -897,3 +897,6 @@ Khalaf, Lopez Ferber, Martins, Chiesa, Calvet (2024), CSCEE 10:100855, DOI https
 
 ## AW-M03BR sources
 Chen, Deng, Yang, Shao, Du, Wang (2024), Energy 293:130749, https://doi.org/10.1016/j.energy.2024.130749, abstract/introduction, access Dec30. Publisher excerpt only; no source table or text reproduction.
+
+## AW-M04AY sources
+Bonnail, Cunha Lima, Martínez Turrieta (2018), Environmental Science and Pollution Research 25:18204–18212, https://doi.org/10.1007/s11356-018-2278-6; author abstract https://pubmed.ncbi.nlm.nih.gov/29797192/. Metadata and directional facts only, full text rights unverified.

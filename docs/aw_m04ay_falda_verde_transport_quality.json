@@ -1,0 +1,36 @@
+{
+  "id": "AW-M04AY",
+  "status": "in_progress_source_scope",
+  "source": "https://doi.org/10.1007/s11356-018-2278-6",
+  "reported": {
+    "top": {
+      "acidity": "high",
+      "copper": "high",
+      "arsenic": "high"
+    },
+    "bottom": {
+      "acidity": "decreased",
+      "copper": "decreased",
+      "arsenic": "above_drinking_standard"
+    }
+  },
+  "actual_numeric_concentrations": null,
+  "actual_irrigation_acceptance": null,
+  "toy": {
+    "top": [
+      2,
+      2,
+      2
+    ],
+    "bottom": [
+      1,
+      1,
+      3
+    ],
+    "threshold": [
+      1,
+      1,
+      1
+    ]
+  }
+}
