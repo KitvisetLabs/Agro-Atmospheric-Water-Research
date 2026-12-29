@@ -424,3 +424,6 @@
 - [Revision-aware sorbent evidence: corrected public source-data notice](docs/AW_M03AE_CORRECTED_SORBENT_SOURCE_2026-12-29.md): current Crossmark update 2026-06-24 explicitly affects Extended Data Fig3c source data; abstract 3.77–5.20 L/kg/day device range with source revision hold.
 
 - Navigation refresh for af44de17f69ea360c513b0a95ea5a0b0e378dd38: 126 packets, 387 exact referenced blobs, 128 JSON records; prior indexed bytes unchanged. Thai evidence-family matrix uses exact underlying records; seven packets are five families, not new field tests. Re-run validator and query CI.
+
+## 2026-12-29 — AW-G03P Pangola historical silage economics and water displacement per saleable kg
+- [Pangola historical silage economics and water displacement per saleable kg](docs/AW_G03P_PANGOLA_SILAGE_WATER_BOUNDARY_2026-12-29.md): DLD 2013–15 11980/26700 historical fresh input, and listed 1.25 silage cost, conditional loss and water cost 2THB/m3 distinct; no current price.

@@ -350,3 +350,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M01AF: Continuous industrial paper sorption: field hourly rate versus calendar service](docs/AW_M01AF_PAPER_FIELD_DUTY_2026-12-29.md) — 15-day reported sorption-paper device rate cannot translate to calendar supply without observed hours and auxiliary energy.
 
 - [AW-M03AE: Revision-aware sorbent evidence: corrected public source-data notice](docs/AW_M03AE_CORRECTED_SORBENT_SOURCE_2026-12-29.md) — publisher Crossmark verifies June source-data duplication correction; do not use stale affected figure data or claim unverified system cost.
+
+- [AW-G03P: Pangola historical silage economics and water displacement per saleable kg](docs/AW_G03P_PANGOLA_SILAGE_WATER_BOUNDARY_2026-12-29.md) — cross-repo actual DLD input estimates plus explicit synthetic loss and paid-water scenarios; water cost must use saleable output.

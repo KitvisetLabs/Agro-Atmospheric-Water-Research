@@ -1,0 +1,21 @@
+{
+  "status": "cross_repo_historical_cost_inputs_and_synthetic_sensitivity",
+  "source": "https://nutrition.dld.go.th/images/research/research2560.pdf#page=56",
+  "pg_commit": "71d85eccee3f817429ec3aae63f11459d8e58804",
+  "reported_fresh_kg_year": 26700,
+  "reported_fresh_THB_year": 11980,
+  "reported_listed_silage_THB_kg": 1.25,
+  "synthetic": {
+    "incoming_mass_kg": 100,
+    "saleable_fractions": [
+      1,
+      0.8
+    ],
+    "extra_paid_water_m3": 1,
+    "water_THB_m3": 2
+  },
+  "actual_water_cost_in_reported_silage": null,
+  "actual_saleable_mass": null,
+  "actual_local_L": null,
+  "actual_margin": null
+}

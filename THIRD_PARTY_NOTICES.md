@@ -408,3 +408,6 @@ Original source navigation tool; uses only existing indexed records and owner co
 
 ## AW-M03AE sources
 - Zhaoyuan Bai, Jiaxing Xu, Pengfei Wang, Xiaoya He, Peng Xu, Dingyu Wang, Zifei Wang, Ziteng An, Shuhang Ye, Tian Qin, Xi Liu, Liwei Chen, Yujun Xie, Xiulan Huai, Min Xu, Ruzhu Wang, Tingxian Li, [Nature Sustainability 9,1075–1086](https://doi.org/10.1038/s41893-026-01834-7), 12 May 2026, [publisher Crossmark](https://crossmark.crossref.org/dialog/?doi=10.1038/s41893-026-01834-7) 24 June 2026 data update, accessed 29 Dec. Full source-data rights not verified; no copying or fabrication.
+
+## AW-G03P sources
+- อภิสิต บุญเรืองขาว, จักรพงษ์ ขานโบ, พินิจ สวัสดิ์รักษา, ขบวน อินทรักษ์, จรูญ ดำช่วย, DLD research 57(1)-(57:01)-0214-007 2013–15, [2017 p50/PDF p56 Table2](https://nutrition.dld.go.th/images/research/research2560.pdf#page=56), rights unverified factual values only. Exact KitvisetLabs Pangola [PG source reconciliation](https://github.com/KitvisetLabs/Pangola-Grass/blob/71d85eccee3f817429ec3aae63f11459d8e58804/research/operations/PG_DLD2017_SILAGE_COST_CONDITION_2026-12-29.md); historical KKU source cited in AW-G03F; accessed 29 Dec 2026.

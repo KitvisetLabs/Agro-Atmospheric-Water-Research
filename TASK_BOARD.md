@@ -337,3 +337,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M01AF IN_PROGRESS: [Continuous industrial paper sorption: field hourly rate versus calendar service](docs/AW_M01AF_PAPER_FIELD_DUTY_2026-12-29.md); obtain exact daily series, device area, accepted-water quality and whole-system metering, verify manufacturing cost.
 
 - AW-M03AE IN_PROGRESS: [Revision-aware sorbent evidence: corrected public source-data notice](docs/AW_M03AE_CORRECTED_SORBENT_SOURCE_2026-12-29.md); retrieve corrected HTML source-data exact bytes and version before using Extended Data Fig3c; inspect full test and quality.
+
+- AW-G03P IN_PROGRESS: [Pangola historical silage economics and water displacement per saleable kg](docs/AW_G03P_PANGOLA_SILAGE_WATER_BOUNDARY_2026-12-29.md); obtain actual paired fresh-to-silage mass, paid water, operating cost and saleable output before machine budgeting.
