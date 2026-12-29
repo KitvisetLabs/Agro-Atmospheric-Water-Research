@@ -135,3 +135,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M01G: recent hydrogel material-to-device scale and cost audit](docs/AW_M01G_HYDROGEL_SCALE_COST_2026-12-29.md) — theoretical 33.3 vs published field 10.56 L/kg/day; energy and lifetime still separate.
 
 - [AW-M04C: within-cycle VOC fraction and usable-water boundary](docs/AW_M04C_TIME_FRACTION_QUALITY_2026-12-29.md) — real source-specific counterexample to bulk-mean inference; actual local quality unknown.
+
+- [AW-M01H: fog-mesh condition-dependent field rank reversal](docs/AW_M01H_FOG_MESH_CONTEXT_2026-12-29.md) — actual published comparisons, synthetic two-bin mixture, no local device rank.

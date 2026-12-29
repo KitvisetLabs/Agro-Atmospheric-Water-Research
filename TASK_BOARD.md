@@ -125,3 +125,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M01G IN_PROGRESS: [December 2026 primary-source actual device audit](docs/AW_M01G_HYDROGEL_SCALE_COST_2026-12-29.md); eight arithmetic/scope checks, conflicting RH retained, real local LCOW blocked.
 
 - AW-M04C IN_PROGRESS: [source time-fraction audit](docs/AW_M04C_TIME_FRACTION_QUALITY_2026-12-29.md), 16 checks and reporting-limit discrepancy, actual all-cycle/local rejection fraction and LCOW remain null.
+
+- AW-M01H IN_PROGRESS: [fog mesh event-condition counterexample](docs/AW_M01H_FOG_MESH_CONTEXT_2026-12-29.md); 10 checks, actual Thai event mix, quality and LCOW unresolved.

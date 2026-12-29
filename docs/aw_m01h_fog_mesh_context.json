@@ -1,0 +1,79 @@
+{
+  "task_id": "AW-M01H",
+  "input_main": "a3e03c4b9a8d853637163f6116e02d101269c11d",
+  "source_id": "E031",
+  "source": {
+    "authors": "Daniel M. Fernandez, Alicia Torregrosa, Peter S. Weiss-Penzias, Bong June Zhang, Deckard Sorensen, Robert E. Cohen, Gareth H. McKinley, Justin Kleingartner, Andrew Oliphant, Matthew Bowman",
+    "doi": "https://doi.org/10.4209/aaqr.2017.01.0040",
+    "pdf": "https://cms.fogquest.org/wp-content/uploads/2023/07/i-Fernandez-2018-Fog-Water-aaqr-17-01-fog-0040.pdf",
+    "version": "Aerosol and Air Quality Research 18(1),270–283, 2018; abstract, Figs.3–5,8–9",
+    "rights": "publisher copyright identified; reuse license unverified, limited facts and original calculations only",
+    "accessed": "2026-12-29"
+  },
+  "reported": {
+    "sample_count": 3419,
+    "interval_min": 15,
+    "sites": 4,
+    "years": [
+      2014,
+      2015,
+      2016
+    ],
+    "raschel_vs_foghatin_low_more_percent": 160,
+    "raschel_vs_foghatin_high_less_percent": 45,
+    "raschel_total_L_approx": 77,
+    "foghatin_total_L_approx": 82,
+    "mit14_low_vs_raschel_gain_percent": 3,
+    "mit14_4_5_m_s_vs_raschel_gain_percent": 41,
+    "orientation_gain_abstract_percent": 5,
+    "orientation_gain_body_percent": 4.5
+  },
+  "derived": {
+    "low_ratio": 2.6,
+    "high_ratio": 0.55,
+    "synthetic_two_bin_crossover_reference_volume_share": 0.21951219512195122,
+    "reported_aggregate_foghatin_relative_gain": 0.06493506493506485
+  },
+  "cases": [
+    {
+      "low_bin_fraction_of_reference_volume": 0,
+      "synthetic_raschel_to_foghatin_ratio": 0.55,
+      "rank": "FOGHATIN"
+    },
+    {
+      "low_bin_fraction_of_reference_volume": 0.1,
+      "synthetic_raschel_to_foghatin_ratio": 0.7550000000000001,
+      "rank": "FOGHATIN"
+    },
+    {
+      "low_bin_fraction_of_reference_volume": 0.2,
+      "synthetic_raschel_to_foghatin_ratio": 0.9600000000000001,
+      "rank": "FOGHATIN"
+    },
+    {
+      "low_bin_fraction_of_reference_volume": 0.21951219512195122,
+      "synthetic_raschel_to_foghatin_ratio": 1,
+      "rank": "TIE"
+    },
+    {
+      "low_bin_fraction_of_reference_volume": 0.25,
+      "synthetic_raschel_to_foghatin_ratio": 1.0625,
+      "rank": "RASCHEL"
+    },
+    {
+      "low_bin_fraction_of_reference_volume": 0.5,
+      "synthetic_raschel_to_foghatin_ratio": 1.5750000000000002,
+      "rank": "RASCHEL"
+    },
+    {
+      "low_bin_fraction_of_reference_volume": 1,
+      "synthetic_raschel_to_foghatin_ratio": 2.6,
+      "rank": "RASCHEL"
+    }
+  ],
+  "checks_passed": 10,
+  "actual_local_wind_fog_mix": null,
+  "actual_local_yield": null,
+  "actual_usable_water": null,
+  "actual_lifetime_LCOW": null
+}

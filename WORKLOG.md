@@ -85,3 +85,6 @@
 
 ## 2026-12-29 — AW-M04C within-cycle quality counterexample
 - [E023 primary source fraction audit](docs/AW_M04C_TIME_FRACTION_QUALITY_2026-12-29.md); first two fractions have unequal contaminant mass; conditional retained-cost example, unknown local quality, 16 arithmetic/gate checks.
+
+## 2026-12-29 — AW-M01H fog mesh conditional reversal
+- [Fernandez et al. 2018](docs/AW_M01H_FOG_MESH_CONTEXT_2026-12-29.md); real ranked reversal, synthetic two-bin ratio, 10 checks; not a site estimate. Also corrected E023 coauthor to Igal Gozlan from the publisher PDF, preserving its preceding fact audit.
