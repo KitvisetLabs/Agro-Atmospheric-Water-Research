@@ -1,0 +1,5 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+const read=()=>JSON.parse(readFileSync(new URL('../docs/aw_m03z_nanoporous_storage_cost.json',import.meta.url),'utf8'));
+test("outdoor and projection denominators and baseline ratios differ",()=>{const d=read(),annual=d.reported_outdoor_kg_m2_day*d.synthetic_days;assert(Math.abs(annual-397.85)<1e-9);assert(Math.abs(d.projected_annual_kg_m2/annual-4.720371999497298)<1e-9);assert(Math.abs(1+d.reported_monthly_cumulative_improvement_pct/100-2.5411)<1e-9);assert(Math.abs(1+d.projected_improvement_pct/100-2.202)<1e-9);});test("conditional material-only expense is not whole machine LCOW",()=>{const d=read(),a=d.reported_outdoor_kg_m2_day*d.synthetic_days,b=d.projected_annual_kg_m2,c=d.reported_material_USD_m2;assert(c/a>c/b);assert(Math.abs(c/a-.04257886188261908)<1e-9);assert(Math.abs(c/b-.009020234291799787)<1e-9);assert(c/(a*.5)>c/a);assert(d.actual_local_usable_L===null&&d.actual_cycle_lifetime===null&&d.actual_system_cost===null);});

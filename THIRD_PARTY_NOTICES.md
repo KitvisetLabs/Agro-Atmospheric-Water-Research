@@ -333,3 +333,6 @@ Fathieh, Kalmutzki, Kapustin, Waller, Yang & Yaghi, Science Advances 4:eaat3198 
 
 ## AW-M03Y sources
 Nie, Xia, Yuan, Bai & Zhang, Journal of Colloid and Interface Science 724(3):141241 (15 Dec 2026), https://doi.org/10.1016/j.jcis.2026.141241, indexed publisher abstract/introduction, https://pubmed.ncbi.nlm.nih.gov/42531998/; rights unverified, limited factual values only.
+
+## AW-M03Z sources
+Chao, Liu, Zhou, Wei, Li, Yang, Wang, Du & Yan, Chemical Engineering Journal 534,175276 (15 Apr 2026), https://doi.org/10.1016/j.cej.2026.175276, indexed publisher abstract and highlights; rights unverified, facts only.

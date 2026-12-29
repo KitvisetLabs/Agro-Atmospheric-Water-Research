@@ -343,3 +343,6 @@
 
 ## 2026-12-29 — navigation snapshot 101 and source routing
 - [Exact-blob index](docs/AW_RESEARCH_NAVIGATION_2026-12-29.json) 101 packets, 311 unique paths, 103 JSON records at c7cce65a30f004112c4edf0625fd89822d819b1a; checked prior 278 paths unchanged, 11 new packet references, exact record schemas and script links. Expanded ID grammar to support AW-M01AA and later IDs without removing existing program/duplicate/blob validation; six direct V8 grammar cases, runtime Node validator pending CI. [Owner corpus shared routing](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/c1e3f4e121d39ab66fe93091290ad785daf9537e/research/LM-COMMON-CORPUS-29-R01.md), AW-M03X and AW-G03L use actual sources; no duplicate corpus or new local field claim.
+
+## 2026-12-29 — AW-M03Z Nanoporous membrane outdoor yield versus projected annual material cost
+- [Nanoporous membrane outdoor yield versus projected annual material cost](docs/AW_M03Z_NANOPOROUS_STORAGE_COST_2026-12-29.md): actual outdoor average and projected global annual yield imply 4.72x denominator difference; independent lower-bound cost.

@@ -287,3 +287,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M02W IN_PROGRESS: [MOF laboratory-to-desert field yield and scale boundary](docs/AW_M02W_MOF_DESERT_FIELD_BOUNDARY_2026-12-29.md); test modern matched field accepted output and mass/cost per complete machine before extrapolating.
 
 - AW-M03Y IN_PROGRESS: [Phase-change continuous water gain and accelerated-aging cost boundary](docs/AW_M03Y_PHASE_CHANGE_AGING_BOUNDARY_2026-12-29.md); obtain matched day-night quantity, actual source-water inventory and field replacement cost.
+
+- AW-M03Z IN_PROGRESS: [Nanoporous membrane outdoor yield versus projected annual material cost](docs/AW_M03Z_NANOPOROUS_STORAGE_COST_2026-12-29.md); obtain matched daily water inventory and external moisture input, lifetime, recovery and fabrication scope.

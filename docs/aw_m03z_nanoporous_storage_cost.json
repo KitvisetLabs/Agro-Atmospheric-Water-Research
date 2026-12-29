@@ -1,0 +1,18 @@
+{
+  "source": "https://doi.org/10.1016/j.cej.2026.175276",
+  "reported_outdoor_kg_m2_day": 1.09,
+  "reported_lab_uptake_kg_kg": 8.07,
+  "reported_RH_pct": 90,
+  "reported_monthly_cumulative_improvement_pct": 154.11,
+  "projected_annual_kg_m2": 1878,
+  "projected_improvement_pct": 120.2,
+  "reported_material_USD_m2": 16.94,
+  "synthetic_days": 365,
+  "synthetic_acceptance": [
+    1,
+    0.5
+  ],
+  "actual_local_usable_L": null,
+  "actual_cycle_lifetime": null,
+  "actual_system_cost": null
+}
