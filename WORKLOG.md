@@ -749,3 +749,6 @@
 
 ## 2026-12-29 — AW-M03BD MOF-assisted compressor water gain does not offset active energy
 - [MOF-assisted compressor water gain does not offset active energy](docs/AW-M03BD-MOF-VCR-ENERGY-PENALTY-2026-12-29.md): 16.7% power increment exceeds 1.8–7.2% water gain.
+
+## 2026-12-29 — AW-G03AD Alto Hospicio fog seasonal supply and demand distinction
+- [Alto Hospicio fog seasonal supply and demand distinction](docs/AW-G03AD-ALTO-HOSPICIO-FOG-STORAGE-SCOPE-2026-12-29.md): annual mean cannot guarantee weekly delivery, illustrative winter buffer only.

@@ -708,3 +708,6 @@ Virginia Carter, Nathalie Verbrugghe, Felipe Lobos-Roco, Camilo del Río, Franci
 
 ## AW-M03BD sources
 Mubarak Al Hamadi, Sharul Sham Dol, Abdeen Osman, Anang Amin, Results in Engineering 32 (2026) 111854, https://doi.org/10.1016/j.rineng.2026.111854 §3.6, publisher primary accessed 2026-12-29; CC BY-NC-ND4, factual values and original calculations only.
+
+## AW-G03AD sources
+Carter, Verbrugghe, Lobos-Roco, del Río, Albornoz, Khan (2025), CC BY primary paper https://doi.org/10.3389/fenvs.2025.1537058 §5.1–5.2, accessed 2026-12-29, fact and independent calculations.

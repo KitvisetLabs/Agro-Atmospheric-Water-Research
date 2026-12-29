@@ -1,0 +1,12 @@
+{
+  "status": "SOURCE_MODEL_DEMAND_CONDITIONAL",
+  "source": "https://doi.org/10.3389/fenvs.2025.1537058",
+  "annual_model_l_m2_day": 2.5,
+  "weekly_demand_l": 300000,
+  "source_mesh_m2": 17000,
+  "annual_irrigation_l": 100000,
+  "source_irrigation_mesh_m2": 110,
+  "zero_supply_weeks_toy": 4,
+  "actual_accepted_fraction": null,
+  "actual_storage_l": null
+}

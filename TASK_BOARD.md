@@ -533,3 +533,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M01AY IN_PROGRESS: [Alto Hospicio fog field and modeled potential are distinct](docs/AW-M01AY-ALTO-HOSPICIO-FOG-FIELD-MODEL-2026-12-29.md); obtain paired collector time series and candidate-site pilot before scale.
 
 - AW-M03BD IN_PROGRESS: [MOF-assisted compressor water gain does not offset active energy](docs/AW-M03BD-MOF-VCR-ENERGY-PENALTY-2026-12-29.md); obtain matched humidity, water origin, recovery and cost by operating mode.
+
+- AW-G03AD IN_PROGRESS: [Alto Hospicio fog seasonal supply and demand distinction](docs/AW-G03AD-ALTO-HOSPICIO-FOG-STORAGE-SCOPE-2026-12-29.md); collect local candidate trial, demand series, rights and storage quality.
