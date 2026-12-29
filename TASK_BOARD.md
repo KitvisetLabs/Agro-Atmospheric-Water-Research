@@ -247,3 +247,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M03T IN_PROGRESS: [Membrane-microchannel seasonal yield and LCOW sensitivity](docs/AW_M03T_MEMBRANE_SEASONAL_COST_2026-12-29.md); verify full validation and model boundary and actual field lifespan/accepted output before local costs.
 
 - AW-M04O IN_PROGRESS: [Aerogel microbial reduction and evidence endpoint separation](docs/AW_M04O_AEROGEL_BIOLOGICAL_SCOPE_2026-12-29.md); obtain independent validated intended-use analyte measurements and storage recurrence evidence.
+
+- AW-M03U IN_PROGRESS: [Recyclable polymer sorbent laboratory material-cost boundary](docs/AW_M03U_POLYMER_LAB_COST_BOUNDARY_2026-12-29.md); validate real paid waste processing, recovery fraction, field device lifetime and qualified testing.

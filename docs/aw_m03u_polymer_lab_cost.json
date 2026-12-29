@@ -1,0 +1,24 @@
+{
+  "source": "https://doi.org/10.1002/marc.70356",
+  "source_static_RH": [
+    10,
+    30,
+    90
+  ],
+  "source_static_uptake_g_g": [
+    0.06,
+    0.18,
+    0.58
+  ],
+  "reported_DVS_cycles": 60,
+  "source_DVS_RH": 75,
+  "dynamic_same_as_static": false,
+  "source_cost_USD_g": 0.19,
+  "source_cost_scale": "simplified lab material estimate",
+  "synthetic_acceptance": 0.5,
+  "synthetic_cycles": 60,
+  "actual_device_life": null,
+  "actual_field_accepted_L": null,
+  "actual_full_cost": null,
+  "actual_local": null
+}

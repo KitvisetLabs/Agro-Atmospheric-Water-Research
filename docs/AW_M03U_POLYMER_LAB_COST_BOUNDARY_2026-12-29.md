@@ -1,0 +1,9 @@
+# AW-M03U — upcycling sorbent: distinguish lab cost and delivered water
+
+Zheng, Wang, Qian, Guo & Qiang (2026), [Macromolecular Rapid Communications 47,e70356](https://doi.org/10.1002/marc.70356), [author abstract](https://pubmed.ncbi.nlm.nih.gov/42438043/) and indexed PDF pp.9,11. Sorption study reports static uptake .06/.18/.58 g/g at 10/30/90% RH. Dynamic retention observed over 60 sorption cycles at a distinct humidity condition (75% during sorption). The study reports simplified lab material estimate $0.19/g = $190/kg, not $0.19/kg. No chemical preparation or procedures reproduced.
+
+Counterfactual optimistic calculation combining unlike conditions explicitly: 60 cycles × .58 kg/kg with full capture gives 34.8 L/kg, implied material-only $5.46/L. With half accepted, $10.92; with .18 and full acceptance $17.59. These are arithmetic stress cases, not lifetime predictions and not observed production; 60 DVS cycles do not show sixty full collected-water cycles at .58. More cycles may change cost; actual disposal, precursor and paid handling, processing, yield, waste treatment and energy all matter. The source itself notes omitted scale-up and environmental costs. Cheap or recycled precursor is not free, no claims for local waste sourcing, health or environmental clearance.
+
+Method: [Paṭṭhāna §§27–31](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.1_root-pli-ms.json) motivates inspecting conditions and material-to-device transition. Units and adverse cost boundary narrow universal cheap-water inference. Compare [AW-M02R](AW_M02R_STARCH_SORBENT_COST_BOUNDARY_2026-12-29.md), distinct cost denominator. Next obtain safe commercially permitted process cost, actual collected and accepted water plus longevity; no deployment recommendation.
+
+[JSON](aw_m03u_polymer_lab_cost.json); `node --test scripts/aw_m03u.test.mjs`.

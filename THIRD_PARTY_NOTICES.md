@@ -273,3 +273,6 @@ Xu, Jin, Gong, Sun, Wu & Zhai, Applied Thermal Engineering 288,129659 (2026), ht
 
 ## AW-M04O sources
 Cheng et al., Nature Water 4,348–359 (2026), https://doi.org/10.1038/s44221-026-00592-2, publisher abstract only; Crossmark https://crossmark.crossref.org/dialog/?doi=10.1038%2Fs44221-026-00592-2; rights unverified, limited factual claims only.
+
+## AW-M03U sources
+Zheng, Wang, Qian, Guo & Qiang, Macromolecular Rapid Communications 47,e70356 (2026), https://doi.org/10.1002/marc.70356; primary indexed PDF p9/11 https://pmc.ncbi.nlm.nih.gov/articles/PMC13489187/pdf/MARC-47-e70356.pdf#page=9; rights unverified, no chemical procedures or text copied.

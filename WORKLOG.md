@@ -277,3 +277,6 @@
 
 ## 2026-12-29 — AW-M04O Aerogel microbial reduction and evidence endpoint separation
 - [Aerogel microbial reduction and evidence endpoint separation](docs/AW_M04O_AEROGEL_BIOLOGICAL_SCOPE_2026-12-29.md): primary author abstract and metadata boundary, independent reduction-versus-residual nonidentifiability without experimental instructions.
+
+## 2026-12-29 — AW-M03U Recyclable polymer sorbent laboratory material-cost boundary
+- [Recyclable polymer sorbent laboratory material-cost boundary](docs/AW_M03U_POLYMER_LAB_COST_BOUNDARY_2026-12-29.md): source material cost and static humidity uptake normalized; distinct dynamic-cycle conditions and realistic cost prerequisites.

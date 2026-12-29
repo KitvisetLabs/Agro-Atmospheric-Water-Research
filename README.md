@@ -258,3 +258,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M03T: Membrane-microchannel seasonal yield and LCOW sensitivity](docs/AW_M03T_MEMBRANE_SEASONAL_COST_2026-12-29.md) — paired experimental concentration response, modeled seasonal low and cost inversion.
 
 - [AW-M04O: Aerogel microbial reduction and evidence endpoint separation](docs/AW_M04O_AEROGEL_BIOLOGICAL_SCOPE_2026-12-29.md) — source bacterial inactivation and limited cell/animal endpoints are not universal pathogen clearance.
+
+- [AW-M03U: Recyclable polymer sorbent laboratory material-cost boundary](docs/AW_M03U_POLYMER_LAB_COST_BOUNDARY_2026-12-29.md) — lab estimated USD/g not USD/kg, static uptake and separate cycle retention not lifecycle cost.
