@@ -283,3 +283,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M03X IN_PROGRESS: [Owner corpus R011 MOF claim: modeled daily versus actual cycle](docs/AW_M03X_LM002_MOF_SOURCE_CROSSWALK_2026-12-29.md); obtain paired field continuous-cycle data, actual paid cost and locally suitable water quality, across methods.
 
 - AW-G03L IN_PROGRESS: [Shared corpus fresh-hay margin gap and supplemental-water ceiling](docs/AW_G03L_LM025_PANGOLA_MARGIN_WATER_2026-12-29.md); measure actual fresh hay costs, accepted water/displaced paid supply and 30-day field production before feasibility.
+
+- AW-M02W IN_PROGRESS: [MOF laboratory-to-desert field yield and scale boundary](docs/AW_M02W_MOF_DESERT_FIELD_BOUNDARY_2026-12-29.md); test modern matched field accepted output and mass/cost per complete machine before extrapolating.

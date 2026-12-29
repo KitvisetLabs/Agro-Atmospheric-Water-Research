@@ -334,3 +334,6 @@
 
 ## 2026-12-29 — AW-G03L Shared corpus fresh-hay margin gap and supplemental-water ceiling
 - [Shared corpus fresh-hay margin gap and supplemental-water ceiling](docs/AW_G03L_LM025_PANGOLA_MARGIN_WATER_2026-12-29.md): public corpus p2-3 arithmetic and DLD time-bound irrigation scenario; no current sales or borrowing claims.
+
+## 2026-12-29 — AW-M02W MOF laboratory-to-desert field yield and scale boundary
+- [MOF laboratory-to-desert field yield and scale boundary](docs/AW_M02W_MOF_DESERT_FIELD_BOUNDARY_2026-12-29.md): primary desert field result and per-material normalization, linked owner corpus R011 predecessor.

@@ -294,3 +294,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M03X: Owner corpus R011 MOF claim: modeled daily versus actual cycle](docs/AW_M03X_LM002_MOF_SOURCE_CROSSWALK_2026-12-29.md) — direct common corpus LM-002 C28 and R011 primary paper reconcile modeled 2.8 vs measured 0.24 per cycle.
 
 - [AW-G03L: Shared corpus fresh-hay margin gap and supplemental-water ceiling](docs/AW_G03L_LM025_PANGOLA_MARGIN_WATER_2026-12-29.md) — owner LM-025 business proposal margin gap bounds supplemental water only under explicit competing cost assumptions.
+
+- [AW-M02W: MOF laboratory-to-desert field yield and scale boundary](docs/AW_M02W_MOF_DESERT_FIELD_BOUNDARY_2026-12-29.md) — 2018 independently collected water shows actual desert output separated from 2017 continuous model and alternate sorbent lab result.

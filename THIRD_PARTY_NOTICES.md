@@ -327,3 +327,6 @@ Owner corpus LM-002 v2.0 C28 p407/R011 p690, https://github.com/KitvisetLabs/Lov
 
 ## AW-G03L sources
 Owner LM-025 pp2–3, https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/6a58b3f03d14ec6a11d19d1a5a5c752a460698ad/datasets/drive-import/records/business/LM-025-trade-innovation.jsonl#L2-L3; source-specific rights per pinned manifest, no contact details/other private data copied. DLD Career Menu Apr2567 topic27 pp77–79 https://phrae.web.cpd.go.th/images/2024/sheet/Career%20Menu.pdf#page=82; Taweekul DOI https://doi.org/10.14456/kaj.2020.41; facts and original scenarios only.
+
+## AW-M02W sources
+Fathieh, Kalmutzki, Kapustin, Waller, Yang & Yaghi, Science Advances 4:eaat3198 (8 June 2018), https://doi.org/10.1126/sciadv.aat3198, author PDF https://yaghi.berkeley.edu/pdfPublications/PracWat.pdf#page=1, CC BY-NC article; selected facts only. Kim et al. 2017 DOI https://doi.org/10.1126/science.aam8743, LM002 R011 via AW-M03X.

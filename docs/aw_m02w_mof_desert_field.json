@@ -1,0 +1,25 @@
+{
+  "source": "https://doi.org/10.1126/sciadv.aat3198",
+  "author_pdf": "https://yaghi.berkeley.edu/pdfPublications/PracWat.pdf",
+  "MOF801_lab": {
+    "mass_kg": 0.55,
+    "water_g": 78
+  },
+  "MOF801_desert": {
+    "mass_kg": 0.55,
+    "water_g": 55,
+    "RH_pct_range": [
+      5,
+      40
+    ]
+  },
+  "MOF303_lab": {
+    "mass_kg": 0.45,
+    "water_g": 105
+  },
+  "prior_2017_modeled_L_kg_day": 2.8,
+  "synthetic_target_L": 1,
+  "actual_field_acceptance": null,
+  "actual_cost": null,
+  "actual_local": null
+}
