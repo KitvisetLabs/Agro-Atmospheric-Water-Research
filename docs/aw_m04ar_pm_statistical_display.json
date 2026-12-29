@@ -1,0 +1,35 @@
+{
+  "doi": "10.1016/j.watres.2025.124213",
+  "rows": [
+    {
+      "name": "industrial PM2.5 Al",
+      "s": 16.3,
+      "lo": -3.2,
+      "hi": 35.7,
+      "p": 0.02
+    },
+    {
+      "name": "urban PM2.5 Fe",
+      "s": 2,
+      "lo": 0.92,
+      "hi": 1.04,
+      "p": 0.42
+    },
+    {
+      "name": "industrial PM10 Ca",
+      "s": 2,
+      "lo": 1.98,
+      "hi": 1.01,
+      "p": 0.04
+    },
+    {
+      "name": "industrial PM2.5 Fe",
+      "s": 2.1,
+      "lo": 1.92,
+      "hi": 2.2,
+      "p": 0.049
+    }
+  ],
+  "actualModelScale": null,
+  "actualWaterPrediction": null
+}

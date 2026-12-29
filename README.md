@@ -595,3 +595,5 @@ Use [CITATION.cff](CITATION.cff) for the owner-led original research repository 
 - [AW-G03AG: Two passive dew collectors nightly availability bound](docs/AW_G03AG_KENYA_EVENT_OVERLAP.md) — calendar coverage not identified from individual event margins.
 
 - [AW-M03BJ: Conical TEC water yield uncertainty by operating point](docs/AW_M03BJ_TEC_ENDPOINT_UNCERTAINTY.md) — full Table4 inlet moisture and reporting-resolution sensitivity.
+
+- [AW-M04AR: Particulate transfer statistical display consistency audit](docs/AW_M04AR_PM_STATISTICAL_DISPLAY.md) — primary modeled slopes and uncertainty fields not silently corrected.

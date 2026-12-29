@@ -777,3 +777,6 @@ Tuure et al. (2019), J. Tuure, A. Korpela, M. Hautala, M. Hakojärvi, H. Mikkola
 
 ## AW-M03BJ sources
 Seyedmahmood Kia, Ali Jahangiri, Mohammad Ameri (2026), https://doi.org/10.1016/j.rineng.2026.110960, primary full Table4 §3.5, accessed 2026-12-29. Creative Commons shown, exact grant not verified; facts and original arithmetic.
+
+## AW-M04AR sources
+Russell, Webster, Abadam, Fisher, Campbell, Atchley, Radius, Eisenman, Apodaca-Sparks, Gonzaga, Liu, Hudson, Mulchandani (2025), https://doi.org/10.1016/j.watres.2025.124213 primary publisher Table3, accessed 2026-12-29, rights unresolved, selected source facts only.

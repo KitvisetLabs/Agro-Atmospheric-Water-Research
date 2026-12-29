@@ -818,3 +818,6 @@
 
 ## 2026-12-29 — AW-M03BJ Conical TEC water yield uncertainty by operating point
 - [Conical TEC water yield uncertainty by operating point](docs/AW_M03BJ_TEC_ENDPOINT_UNCERTAINTY.md): recompute four condensation fractions and per-point conditional resolution intervals.
+
+## 2026-12-29 — AW-M04AR Particulate transfer statistical display consistency audit
+- [Particulate transfer statistical display consistency audit](docs/AW_M04AR_PM_STATISTICAL_DISPLAY.md): flags incompatible displayed intervals and p-values without claiming study invalid.

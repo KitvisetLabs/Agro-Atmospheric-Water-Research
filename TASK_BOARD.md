@@ -579,3 +579,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-G03AG IN_PROGRESS: [Two passive dew collectors nightly availability bound](docs/AW_G03AG_KENYA_EVENT_OVERLAP.md); obtain matched night identifiers, volume and accepted output.
 
 - AW-M03BJ IN_PROGRESS: [Conical TEC water yield uncertainty by operating point](docs/AW_M03BJ_TEC_ENDPOINT_UNCERTAINTY.md); obtain raw repeated yield and actual instrumentation uncertainty.
+
+- AW-M04AR IN_PROGRESS: [Particulate transfer statistical display consistency audit](docs/AW_M04AR_PM_STATISTICAL_DISPLAY.md); verify final supplemental model definitions and covariance/scale.
