@@ -151,3 +151,6 @@
 
 ## 2026-12-29 — AW-M03K Solar cogeneration energy accounting and source yield conflict
 - [Solar cogeneration energy accounting and source yield conflict](docs/AW_M03K_COGENERATION_ENERGY_BOUNDARY_2026-12-29.md): Firuzjaei, Jahanian and Rahimi-Esboo 2025 abstract; independent energy arithmetic and omitted-cost counterexample.
+
+## 2026-12-29 — CI action runtime maintenance
+- The AW-M02 model CI emitted a Node20 action runtime deprecation warning at `529343a0d54255e56b4f0ef6453c7c5df36eb8ae`. Upgrade both existing checkout pins to v7.0.1 (`3d3c42e5aac5ba805825da76410c181273ba90b1`) and existing setup-python pin to v7.1.0 (`6d4fd22b20465ccc0f7354476588e8df7c9ca0e0`), verified official action manifests Node24, MIT licenses in THIRD_PARTY_NOTICES. Read-only jobs set checkout persist-credentials false. Triggers, permission scope, Python version selector, model tests, research artifacts unchanged. Re-run both existing GitHub Actions entry points and verify exact commit run outcome before treating runtime upgrade as validated. Future updates should verify official immutable pins, runner compatibility and job logs; no research or physical deployment conclusions.

@@ -147,3 +147,6 @@ Do not interpret an empty table as confirmation that the repository contains no 
 
 ## AW-M03K sources
 - E061 Mohammad Rezaei Firuzjaei, O. Jahanian, M. Rahimi-Esboo, [Applied Thermal Engineering 279 C,127744 (2025)](https://doi.org/10.1016/j.applthermaleng.2025.127744), publisher abstract and introduction, full article gated, limited facts and independent calculations only, reuse not established. Accessed 2026-12-29.
+
+## CI maintenance: Node 24 action runtime (2026-12-29)
+- GitHub, Inc. and contributors, [actions/checkout v7.0.1](https://github.com/actions/checkout/releases/tag/v7.0.1), [pinned action.yml](https://github.com/actions/checkout/blob/3d3c42e5aac5ba805825da76410c181273ba90b1/action.yml), [MIT LICENSE](https://github.com/actions/checkout/blob/3d3c42e5aac5ba805825da76410c181273ba90b1/LICENSE); GitHub, Inc. and contributors, [actions/setup-python v7.1.0](https://github.com/actions/setup-python/releases/tag/v7.1.0), [pinned action.yml](https://github.com/actions/setup-python/blob/6d4fd22b20465ccc0f7354476588e8df7c9ca0e0/action.yml), [MIT LICENSE](https://github.com/actions/setup-python/blob/6d4fd22b20465ccc0f7354476588e8df7c9ca0e0/LICENSE). Both action manifests specify Node24; accessed 2026-12-29. CI-only dependencies run upstream pinned Actions; no vendored action source or redistribution; transitive rights separate.

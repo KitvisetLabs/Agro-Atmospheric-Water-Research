@@ -12,7 +12,9 @@ jobs:
   model:
     runs-on: ubuntu-latest
     steps:
-      # GitHub Actions checkout: https://github.com/actions/checkout/tree/11bd71901bbe5b1630ceea73d27597364c9af683
-      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      # GitHub Actions checkout: https://github.com/actions/checkout/tree/3d3c42e5aac5ba805825da76410c181273ba90b1
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
       - run: node --version
       - run: node --test scripts/aw_m02_lcow.test.mjs scripts/aw_m02_mass.test.mjs scripts/aw_m02_capex.test.mjs scripts/aw_m04_evidence.test.mjs scripts/aw_m03_demand.test.mjs scripts/aw_m02_gross_normalize.test.mjs scripts/aw_m03_material_cost.test.mjs scripts/aw_m03_reserve.test.mjs scripts/aw_m04_quality_interval.test.mjs scripts/aw_m03_lcow_bounds.test.mjs scripts/aw_m02_exergy.test.mjs scripts/aw_m02_energy_boundary.test.mjs scripts/aw_m03_reversal.test.mjs scripts/aw_m02_source_link.test.mjs scripts/aw_m04_source_round50.test.mjs scripts/aw_m04_active_cooling.test.mjs scripts/aw_m02_residue_evidence.test.mjs scripts/aw_m04_irrigation_reference.test.mjs scripts/aw_m02_pcm_boundary.test.mjs scripts/aw_m04_biomulch_capture.test.mjs scripts/aw_m04_dew_collection.test.mjs scripts/aw_m02_high_flux_boundary.test.mjs scripts/aw_m03_annual_cost.test.mjs scripts/aw_m04_microbial_censoring.test.mjs scripts/aw_m02_solar_wind.test.mjs scripts/aw_m04_mof_desert.test.mjs scripts/aw_m04_particulate_mass.test.mjs scripts/aw_m03_robust_mass_cost.test.mjs scripts/aw_m03_solar_opportunity.test.mjs scripts/aw_m04_fog_brush.test.mjs scripts/aw_m04_fog_treatment.test.mjs scripts/aw_m03_fog_concentration.test.mjs scripts/aw_m02_cycle_scale.test.mjs scripts/aw_m03_cogeneration.test.mjs
