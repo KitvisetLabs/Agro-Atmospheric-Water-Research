@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "c44cd455b11dc218452a88ee8a9d9fa98da0ed81",
-  "coverage": "314 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "452fc3250e82b370f47943fb279d2b5e79fef0da",
+  "coverage": "319 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -3782,6 +3782,66 @@
       ],
       "scripts": [
         "scripts/aw_g03at_kuwait_prototype_capital_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01BR",
+      "document": "docs/AW_M01BR_LA_CHIMBA_EVENT_CONCENTRATION.md",
+      "program": "AW-M01",
+      "records": [
+        "docs/aw_m01br_la_chimba_event_concentration.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01br_la_chimba_event_concentration.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02BS",
+      "document": "docs/AW_M02BS_CASALLAS_TEC_OPTIMA.md",
+      "program": "AW-M02",
+      "records": [
+        "docs/aw_m02bs_casallas_tec_optima.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02bs_casallas_tec_optima.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03BX",
+      "document": "docs/AW_M03BX_BILAYER_VARIANT_SEPARATION.md",
+      "program": "AW-M03",
+      "records": [
+        "docs/aw_m03bx_bilayer_variant_separation.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03bx_bilayer_variant_separation.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04BE",
+      "document": "docs/AW_M04BE_EL_TOFO_STAGE_QUALITY.md",
+      "program": "AW-M04",
+      "records": [
+        "docs/aw_m04be_el_tofo_stage_quality.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04be_el_tofo_stage_quality.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03AU",
+      "document": "docs/AW_G03AU_TEC_EQUAL_ACCEPTED_ENERGY_BUDGET.md",
+      "program": "AW-G03",
+      "records": [
+        "docs/aw_g03au_tec_equal_accepted_energy_budget.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03au_tec_equal_accepted_energy_budget.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -8949,6 +9009,100 @@
         "actual_accepted"
       ],
       "declared_status": "in_progress_source_scope"
+    },
+    {
+      "path": "docs/aw_m01br_la_chimba_event_concentration.json",
+      "blob": "9cf947046edbe55037ece2a914c454b3ed4e166d",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "source",
+        "access",
+        "site",
+        "period",
+        "collectors",
+        "mesh_m2_each",
+        "raw_mean_L_m2_d",
+        "summer_typical_upper",
+        "water_fraction_concentrated_lower",
+        "day_fraction_concentrated_upper",
+        "derived",
+        "annual_accepted_yield",
+        "storage_required",
+        "lcow"
+      ],
+      "declared_status": "in_progress_source_scope"
+    },
+    {
+      "path": "docs/aw_m02bs_casallas_tec_optima.json",
+      "blob": "1ed9cb02f379b29ae1db116feb68843fe0b753d8",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "source",
+        "access",
+        "conditions",
+        "runs",
+        "abstract_max_mL_h",
+        "body_max_mL_h",
+        "derived",
+        "accepted_L",
+        "field_lifetime"
+      ],
+      "declared_status": "in_progress_source_scope"
+    },
+    {
+      "path": "docs/aw_m03bx_bilayer_variant_separation.json",
+      "blob": "654897b4a13c4295256c215b4ec1f57c87dc41e0",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "source",
+        "access",
+        "fully_carbonized",
+        "half_carbonized",
+        "derived",
+        "matched_collected_L_kg",
+        "acceptance",
+        "cycle_life"
+      ],
+      "declared_status": "in_progress_source_scope"
+    },
+    {
+      "path": "docs/aw_m04be_el_tofo_stage_quality.json",
+      "blob": "7865bd14d0606713c67643ed13def69d7205d7a7",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "source",
+        "access",
+        "historic_site",
+        "small_collector",
+        "large_collector_m2",
+        "first_flush",
+        "storage",
+        "capacity_ratio",
+        "current_acceptance",
+        "paired_sample_comparability",
+        "first_flush_rejection_L"
+      ],
+      "declared_status": "in_progress_source_scope"
+    },
+    {
+      "path": "docs/aw_g03au_tec_equal_accepted_energy_budget.json",
+      "blob": "50d31edb0dd48ec5211677640b1f00db68602dd4",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "source",
+        "dependency",
+        "assumption",
+        "cases",
+        "actual_tariff",
+        "actual_acceptance",
+        "observed_LCOW"
+      ],
+      "declared_status": "in_progress_source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -9902,6 +10056,21 @@
     "scripts/aw_m04bd_atacama_first_flush_acidity_scope.test.mjs": "ecda8df9ed51420e28939309336ab3ee868503af",
     "docs/AW_G03AT_KUWAIT_PROTOTYPE_CAPITAL_SCOPE.md": "de09b9bc1e0973906407d362293bb912f824ba96",
     "docs/aw_g03at_kuwait_prototype_capital_scope.json": "938e3bc59ebc085ecb47ce94941823db0bc62afc",
-    "scripts/aw_g03at_kuwait_prototype_capital_scope.test.mjs": "3e05c1ece3113d4550020c7cd71e32ce6be3b3d3"
+    "scripts/aw_g03at_kuwait_prototype_capital_scope.test.mjs": "3e05c1ece3113d4550020c7cd71e32ce6be3b3d3",
+    "docs/AW_M01BR_LA_CHIMBA_EVENT_CONCENTRATION.md": "f349abc8321339613f1951944ad49ce5ed163bb4",
+    "docs/aw_m01br_la_chimba_event_concentration.json": "9cf947046edbe55037ece2a914c454b3ed4e166d",
+    "scripts/aw_m01br_la_chimba_event_concentration.test.mjs": "3493c269a29dc787a85db92323796a1eb09fbd0b",
+    "docs/AW_M02BS_CASALLAS_TEC_OPTIMA.md": "19b7d72c0d5808fd79bd49f52c36c1e93d0a0554",
+    "docs/aw_m02bs_casallas_tec_optima.json": "1ed9cb02f379b29ae1db116feb68843fe0b753d8",
+    "scripts/aw_m02bs_casallas_tec_optima.test.mjs": "b2d5d2a3f56b3b8dc3a0c116ae1922df725aff26",
+    "docs/AW_M03BX_BILAYER_VARIANT_SEPARATION.md": "05380b9b8b6f7ff8707b8eda97f9eabc212ae923",
+    "docs/aw_m03bx_bilayer_variant_separation.json": "654897b4a13c4295256c215b4ec1f57c87dc41e0",
+    "scripts/aw_m03bx_bilayer_variant_separation.test.mjs": "3f69bee7139b2b648a2ac8544afe8cad7009e80c",
+    "docs/AW_M04BE_EL_TOFO_STAGE_QUALITY.md": "652b6635e1ae9845ce53a113d6df1300bba75c43",
+    "docs/aw_m04be_el_tofo_stage_quality.json": "7865bd14d0606713c67643ed13def69d7205d7a7",
+    "scripts/aw_m04be_el_tofo_stage_quality.test.mjs": "f480629a572bdcd4dd89762c2da7e552ebfce98b",
+    "docs/AW_G03AU_TEC_EQUAL_ACCEPTED_ENERGY_BUDGET.md": "7b9e349932876ea1e00330f4075ed8efa49580da",
+    "docs/aw_g03au_tec_equal_accepted_energy_budget.json": "50d31edb0dd48ec5211677640b1f00db68602dd4",
+    "scripts/aw_g03au_tec_equal_accepted_energy_budget.test.mjs": "e7d3a39a9863f654405490f8e1503d207242e77c"
   }
 }
