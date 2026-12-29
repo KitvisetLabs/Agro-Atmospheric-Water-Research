@@ -1,0 +1,59 @@
+{
+  "source": {
+    "doi": "10.1038/s41598-025-03919-3",
+    "atmospheric_model": {
+      "stations": 120,
+      "water_available_max_L_m2_day": 65,
+      "assumed_collection_efficiency": 0.3,
+      "actual_collected_at_65_location": null
+    },
+    "table7": {
+      "raschel_price_USD_m2": [
+        5,
+        50
+      ],
+      "raschel_lifetime_m3_m2": 20,
+      "raschel_reported_cost_USD_m3": [
+        0.25,
+        2.5
+      ],
+      "net3D_price_USD_m2": 830,
+      "net3D_lifetime_m3_m2": [
+        80,
+        120
+      ],
+      "net3D_reported_cost_USD_m3": [
+        7,
+        10
+      ]
+    },
+    "comparison": {
+      "municipal_USD_m3": 0.15,
+      "desal_USD_m3": 0.6,
+      "volunteer_assumption_product_distribution_cost_USD_m3": 1.4
+    },
+    "actual_local_cash_cost": null
+  },
+  "derived": {
+    "raschel_material_USD_m3": [
+      0.25,
+      2.5
+    ],
+    "net3D_material_USD_m3": [
+      6.916666666666667,
+      10.375
+    ],
+    "hypothetical_available_times_efficiency": 19.5,
+    "lower_mesh_extra_to_desal_break_even": 0.35
+  },
+  "synthetic": {
+    "paid_service_extra_USD_m3": 0.4,
+    "lowest_mesh_plus_service": 0.65
+  },
+  "local": {
+    "actual_cost": null,
+    "actual_life": null,
+    "actual_water": null,
+    "actual_quality": null
+  }
+}

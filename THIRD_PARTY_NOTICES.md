@@ -163,3 +163,6 @@ Do not interpret an empty table as confirmation that the repository contains no 
 
 ## AW-M04I sources
 - E066 Tae Hui Park, In Beom Heo, Jin Man Kim, Sua Choi, Kang Moo Huh, Chaeyeong Son, Kyung Jin Lee, Jeongin Lim, Seulki Song, Jun-Hwan Bang, Yonghee Lee, Taek Seung Lee, Hyeong Min Jin, [Polymer Testing 163,109367 (2026)](https://doi.org/10.1016/j.polymertesting.2026.109367), §3.4 and abstract, open article Creative Commons indicated, exact grant unverified; limited facts and independent arithmetic only. No hazardous preparation procedure or source table reproduced. Accessed 2026-12-29.
+
+## AW-M03L sources
+- E067 Behzad Ghiasi, Zohreh Hashemi Aslani, Tarkan Alisoltani, [Scientific Reports 15,19254 (2025)](https://doi.org/10.1038/s41598-025-03919-3), [publisher PDF](https://www.nature.com/articles/s41598-025-03919-3.pdf), p.4 atmospheric availability, pp.6–7/Table 7, citing historical Qadir et al. source estimates. Limited selected facts and original calculations, underlying station dataset by request not acquired. Accessed 2026-12-29.

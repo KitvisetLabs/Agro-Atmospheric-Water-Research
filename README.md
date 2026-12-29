@@ -187,3 +187,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M02K: Hybrid dew-sorption capture and inventory identifiability](docs/AW_M02K_HYBRID_CAPTURE_INVENTORY_2026-12-29.md) — separate uptake/day harvest and prove incomplete inventory partition.
 
 - [AW-M04I: Hydrogel collected-water recovery and chemical retention boundary](docs/AW_M04I_HYDROGEL_RECOVERY_QUALITY_2026-12-29.md) — actual matched three-day recovered mass and chemical-specific adverse changes.
+
+- [AW-M03L: Fog mesh cost provenance and paid-labor break-even](docs/AW_M03L_FOG_MESH_COST_BOUNDARY_2026-12-29.md) — source cost floor and gross availability distinct from full delivered lifecycle cost.

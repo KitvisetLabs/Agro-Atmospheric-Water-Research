@@ -177,3 +177,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M02K IN_PROGRESS: [Hybrid dew-sorption capture and inventory identifiability](docs/AW_M02K_HYBRID_CAPTURE_INVENTORY_2026-12-29.md); two primary reports; source-level distinctions, independent bounded sums and inventory tests; actual local cost null.
 
 - AW-M04I IN_PROGRESS: [Hydrogel collected-water recovery and chemical retention boundary](docs/AW_M04I_HYDROGEL_RECOVERY_QUALITY_2026-12-29.md); separate uptake, release and collected water; short stability and analyte-dependent evidence, microbial and local cost null.
+
+- AW-M03L IN_PROGRESS: [Fog mesh cost provenance and paid-labor break-even](docs/AW_M03L_FOG_MESH_COST_BOUNDARY_2026-12-29.md); source Table 7 reproducible cost interval, paid input sensitivity and atmospheric availability restriction; Thai cost null.

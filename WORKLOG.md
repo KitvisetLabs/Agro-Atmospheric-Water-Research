@@ -166,3 +166,6 @@
 
 ## 2026-12-29 — AW-M04I Hydrogel collected-water recovery and chemical retention boundary
 - [Hydrogel collected-water recovery and chemical retention boundary](docs/AW_M04I_HYDROGEL_RECOVERY_QUALITY_2026-12-29.md): Park et al. 2026 original matched composition and three-day field data; independent mass balance and chemical retention crosschecks.
+
+## 2026-12-29 — AW-M03L Fog mesh cost provenance and paid-labor break-even
+- [Fog mesh cost provenance and paid-labor break-even](docs/AW_M03L_FOG_MESH_COST_BOUNDARY_2026-12-29.md): Ghiasi et al. 2025 pp4/6/7, model vs observed context and contingent cost boundary.
