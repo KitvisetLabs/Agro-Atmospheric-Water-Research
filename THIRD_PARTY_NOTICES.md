@@ -942,3 +942,6 @@ Xiang Deng, Yiyun Shen, Senwang Yang, Jingyang Feng et al. (2024), Energy and Bu
 
 ## AW-M03BU sources
 Dan Zheng, Xiaohui Xu, Jingling Zhu, Bo Bai, Qizhao Wang, Wei Shi, Jun Li (2023), JECE 11:109247 DOI https://doi.org/10.1016/j.jece.2022.109247, abstract/highlights/introduction. Numeric source facts only.
+
+## AW-M04BB sources
+Shareefa A. AlGhamdi, Deemah Alromi, Ebtihaj Jambi, Torki Alzughaibi et al. (2024), Sustainable Water Resources Management10:139 DOI https://doi.org/10.1007/s40899-024-01122-2, abstract/method/results/discussion. Open access, facts and derived arithmetic only.

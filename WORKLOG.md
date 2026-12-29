@@ -985,3 +985,6 @@
 
 ## 2026-12-30 — AW-M03BU Alginate hydrogel lab prolonged uptake versus field collection
 - [Alginate hydrogel lab prolonged uptake versus field collection](docs/AW_M03BU_ALGINATE_UPTAKE_FIELD_SCOPE.md): Alginate hydrogel lab prolonged uptake versus field collection; source-scoped checks, no local evidence.
+
+## 2026-12-30 — AW-M04BB Jeddah condensate abstract and independent chemical/microbial results
+- [Jeddah condensate abstract and independent chemical/microbial results](docs/AW_M04BB_JEDDAH_ABSTRACT_RESULTS_QUALITY.md): Jeddah condensate abstract and independent chemical/microbial results; source-scoped checks, no local evidence.

@@ -1,0 +1,26 @@
+{
+  "id": "AW-M04BB",
+  "status": "in_progress_source_scope",
+  "source": "https://doi.org/10.1007/s40899-024-01122-2",
+  "reported": {
+    "window_cod_mg_l": 69.6,
+    "authors_drinking_comparison": 50,
+    "authors_agricultural_comparison": 100,
+    "abstract_three_window_samples": true,
+    "result_ac_isolates": 9,
+    "result_other_isolates": 2,
+    "lead": "slightly_elevated_reported_vs_cited_guideline",
+    "abstract_all_within": true,
+    "measurement_hours": 8,
+    "extrap_hours": 24,
+    "annual_window_l": 8725,
+    "annual_split_l": 20614
+  },
+  "derived": {
+    "cod_ratio": 1.392,
+    "window_8h_conditional": 2908.3333333333335,
+    "split_8h_conditional": 6871.333333333333
+  },
+  "actual_full_day_measurement": null,
+  "actual_accepted": null
+}

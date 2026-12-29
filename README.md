@@ -705,3 +705,5 @@ Use [CITATION.cff](CITATION.cff) for the owner-led original research repository 
 - [AW-M02BP: SAHU measured hour versus modeled campus throughput](docs/AW_M02BP_SAHU_OPERATING_TIME_SCOPE.md) — SAHU measured hour versus modeled campus throughput.
 
 - [AW-M03BU: Alginate hydrogel lab prolonged uptake versus field collection](docs/AW_M03BU_ALGINATE_UPTAKE_FIELD_SCOPE.md) — Alginate hydrogel lab prolonged uptake versus field collection.
+
+- [AW-M04BB: Jeddah condensate abstract and independent chemical/microbial results](docs/AW_M04BB_JEDDAH_ABSTRACT_RESULTS_QUALITY.md) — Jeddah condensate abstract and independent chemical/microbial results.
