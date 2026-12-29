@@ -321,3 +321,6 @@ Jolanun et al. (2025), Agriculture & Technology RMUTI Journal 6(1):82–95 https
 
 ## AW-M02V sources
 Lin & Wu, Applied Thermal Engineering 280(1),127989 (1 Dec 2025), https://doi.org/10.1016/j.applthermaleng.2025.127989; earlier author preprint https://doi.org/10.2139/ssrn.4935104, indexed abstracts, rights and full raw data unverified; independent arithmetic only.
+
+## AW-M03X sources
+Owner corpus LM-002 v2.0 C28 p407/R011 p690, https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/6a58b3f03d14ec6a11d19d1a5a5c752a460698ad/datasets/drive-import/records/finance/LM-002-chulamani-financial-plan.jsonl#L407, source-specific rights per manifest. Kim et al., Science 356:430–434 (2017), https://doi.org/10.1126/science.aam8743, first release https://globalscience.berkeley.edu/sites/default/files/waterharvesting.pdf#page=3; rights unverified, limited facts only.

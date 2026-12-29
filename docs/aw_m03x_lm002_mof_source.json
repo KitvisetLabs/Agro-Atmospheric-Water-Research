@@ -1,0 +1,20 @@
+{
+  "owner_source": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/6a58b3f03d14ec6a11d19d1a5a5c752a460698ad/datasets/drive-import/records/finance/LM-002-chulamani-financial-plan.jsonl#L407",
+  "owner_source_ref_page": 690,
+  "primary": "https://doi.org/10.1126/science.aam8743",
+  "primary_first_release": "2017-04-13",
+  "lab_L_kg_cycle": 0.24,
+  "lab_predicted_uptake_L_kg": 0.25,
+  "lab_MOF_g": 1.79,
+  "lab_active_cooling": true,
+  "modeled_L_kg_day": 2.8,
+  "modeled_L_m2_day": 0.9,
+  "model_RH_pct": 20,
+  "model_hours": 24,
+  "outdoor_prototype_MOF_g": 1.34,
+  "outdoor_potential_L_kg": 0.3,
+  "outdoor_active_cooling_for_visualization": true,
+  "actual_24h_field_L_kg": null,
+  "actual_paid_cost": null,
+  "actual_local_L": null
+}

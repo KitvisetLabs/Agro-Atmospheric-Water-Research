@@ -328,3 +328,6 @@
 
 ## 2026-12-29 — AW-M02V Outdoor dew material metric sensitivity to oxidation control
 - [Outdoor dew material metric sensitivity to oxidation control](docs/AW_M02V_DEW_THERMAL_METRIC_2026-12-29.md): primary article and preprint-version distinction, field yield ratio and robust metric limitation.
+
+## 2026-12-29 — AW-M03X Owner corpus R011 MOF claim: modeled daily versus actual cycle
+- [Owner corpus R011 MOF claim: modeled daily versus actual cycle](docs/AW_M03X_LM002_MOF_SOURCE_CROSSWALK_2026-12-29.md): direct owner corpus source verified with public pinned exact records and original Science paper; evidence scope corrected.
