@@ -660,3 +660,6 @@
 
 ## 2026-12-29 — AW-M03AX Thermal-storage silica gel cost conflict and comparator guard
 - [Thermal-storage silica gel cost conflict and comparator guard](docs/AW-M03AX-TES-SILICA-COST-CONFLICT-2026-12-29.md): silica gel cost $0.15/L in highlight versus $0.13/L abstract; cost rank may not be robust.
+
+## 2026-12-29 — AW-M04AG Recyclable gel recoverable-material and net-water boundary
+- [Recyclable gel recoverable-material and net-water boundary](docs/AW-M04AG-DYNAMIC-GEL-RECYCLE-BOUNDARY-2026-12-29.md): recycling ability not complete material recovery, clean water or zero lifetime cost; new conditional makeup and water withdrawal controls.

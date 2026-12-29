@@ -1,0 +1,31 @@
+{
+  "status": "SOURCE_RECYCLABLE_CLAIM_CONDITIONAL",
+  "source": {
+    "authors": "Zhong et al.",
+    "doi": "https://doi.org/10.1016/j.jece.2026.122980",
+    "accessed": "2026-12-29",
+    "scope": "publisher abstract and introduction"
+  },
+  "reported": {
+    "yield_L_m2_d": 1.832,
+    "yield_kg_kg": 3.52,
+    "collection_window_h": 8,
+    "rh_pct": 70
+  },
+  "synthetic": {
+    "water_density": 1,
+    "mass_recovery_fraction": 0.8,
+    "recycle_events": 5,
+    "process_water_L_m2_each_event": 1,
+    "service_windows_between_events": 5
+  },
+  "unknown": [
+    "paired area/mass/time definitions",
+    "actual recovered salt/polymer fractions",
+    "external recovery water and effluent",
+    "qualified product and residue disposal",
+    "life-cycle cost with replacement"
+  ],
+  "actual_lcow": null,
+  "actual_recovery": null
+}

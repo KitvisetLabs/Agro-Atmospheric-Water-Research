@@ -621,3 +621,6 @@ Original source navigation tool; uses only existing indexed records and owner co
 
 ## AW-M03AX sources
 - Anshu Agrawal and Amit Kumar (2023), Harvesting freshwater from atmospheric air using thermal energy storage enabled solar air heater, https://doi.org/10.1016/j.est.2023.109008 (publisher abstract/highlights/preview accessed 29 Dec 2026; redistribution rights not verified, factual citation only).
+
+## AW-M04AG sources
+- Fu-Yao Zhong, Lu-Bin Zhong, Chen-Xi Li, George Zheng Chen, Chao-Yang Guo, Jun He, Yu-Ming Zheng (2026) author group, Recyclable hygroscopic hydrogels with dynamic networks enable efficient solar-driven atmospheric water harvesting, https://doi.org/10.1016/j.jece.2026.122980 ; institution https://nottingham-repository.worktribe.com/output/64115003/recyclable-hygroscopic-hydrogels-with-dynamic-networks-enable-efficient-solar-driven-atmospheric-water-harvesting (publisher preview accessed 2026-12-29; exact rights unverified, reference only).

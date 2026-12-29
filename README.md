@@ -488,3 +488,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M01AR: KMUTT low-output Thai educational prototype benchmark](docs/AW-M01AR-KMUTT-14ML-PROTOTYPE-2026-12-29.md) — Thai prototype reported 14.4 mL/day, no metered energy or actual scale.
 
 - [AW-M03AX: Thermal-storage silica gel cost conflict and comparator guard](docs/AW-M03AX-TES-SILICA-COST-CONFLICT-2026-12-29.md) — source highlights versus abstract conflict and equal-cost case.
+
+- [AW-M04AG: Recyclable gel recoverable-material and net-water boundary](docs/AW-M04AG-DYNAMIC-GEL-RECYCLE-BOUNDARY-2026-12-29.md) — material dissolution distinct from safe recovery and net qualified water.

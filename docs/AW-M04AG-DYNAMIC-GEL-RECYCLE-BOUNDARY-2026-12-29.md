@@ -1,0 +1,11 @@
+# AW-M04AG — Recyclable gel recoverable-material and net-water boundary
+
+Research owner Kanutsanan Pongpanna. AW-M04 material leakage, waste and qualified water; AW-M02/AW-M03 connection. Zhong et al., [2026 primary article](https://doi.org/10.1016/j.jece.2026.122980), [institution record](https://nottingham-repository.worktribe.com/output/64115003/recyclable-hygroscopic-hydrogels-with-dynamic-networks-enable-efficient-solar-driven-atmospheric-water-harvesting), publisher abstract/introduction accessed 29 Dec, rights unverified, factual reference only.
+
+Reversible hydrolytic network designed to reduce salt leakage and facilitate dissolution and reuse of raw materials. Complete gel dissolution does not by itself establish actual clean recovery fraction of salt and polymer, repeated performance or absence of hazardous process effluent. Source controlled (~70% RH) reported 1.832 L/m²·d and 3.52 kg water/kg sorbent within8h; if common liquid density1 kg/L and paired denominators, implied sorbent loading .52045 kg/m², not independently measured loading. 8h average .229 L/m²/h only under that window, not 24h field output.
+
+Original conditional material balance: if recovery per end-of-service process is .8 (hypothetical), after five consecutive recoveries without makeup original material retained is .32768; constant unit inventory would need .2 makeup each event. No actual recovery fraction available. If a hypothetical recycle event consumes 1 L/m² of external water per five identical service windows and no reuse of process water, net resource benefit subtracts .2 L/m² per window, from1.832 to1.632 (before quality and other losses). This explicitly distinguishes gross liquid from net new water, does not certify process liquor or suggest disposal. Paid processing, collection, effluent handling and material losses must enter cost. Relevant to farmer soil and material autonomy, no local chemical treatment instructions.
+
+## Handoff
+
+`aw_m04ag_dynamic_gel_recycle_boundary.json`, `node --test scripts/check-aw-m04ag-dynamic-gel-recycle-boundary.mjs`. Obtain actual recovery/makeup and process input/output balances, disposal, post-recycle liquid and quality, lifecycle economics. No claimed local LCOW, actual recovery or usable-water approval.

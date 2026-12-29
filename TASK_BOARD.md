@@ -475,3 +475,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M01AR IN_PROGRESS: [KMUTT low-output Thai educational prototype benchmark](docs/AW-M01AR-KMUTT-14ML-PROTOTYPE-2026-12-29.md); seek full trace and baseline; compare same day and acceptance before scaling.
 
 - AW-M03AX IN_PROGRESS: [Thermal-storage silica gel cost conflict and comparator guard](docs/AW-M03AX-TES-SILICA-COST-CONFLICT-2026-12-29.md); retrieve original economic table and matched water/quality cost basis.
+
+- AW-M04AG IN_PROGRESS: [Recyclable gel recoverable-material and net-water boundary](docs/AW-M04AG-DYNAMIC-GEL-RECYCLE-BOUNDARY-2026-12-29.md); obtain recovery fractions, spent liquor quality, input water and repeated reuse.
