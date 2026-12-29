@@ -689,3 +689,6 @@
 
 ## 2026-12-29 — AW-G03Z Kothara commissioned dew-and-rain plant stage and filtration capacity
 - [Kothara commissioned dew-and-rain plant stage and filtration capacity](docs/AW-G03Z-KOTHARA-COMMISSIONING-SCOPE-2026-12-29.md): commissioned collection not evidence of commissioned bottling or measured accepted capacity.
+
+## 2026-12-29 — AW-M02AW Salt-confined biomass carbon humidity response and irradiance boundary
+- [Salt-confined biomass carbon humidity response and irradiance boundary](docs/AW-M02AW-SALT-CARBON-HUMIDITY-2026-12-29.md): humidity response not universal linear and 2-sun heater not ambient solar.

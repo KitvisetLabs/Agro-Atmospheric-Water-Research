@@ -648,3 +648,6 @@ Zheyi Zhu, Li Wang, Haojie Yu, Yuan Meng, Yalong Wang, Ying Zhang, ACS Applied P
 
 ## AW-G03Z sources
 DA-IICT NAAC Self Study Report 2015 printed p308–309 https://www.daiict.ac.in/sites/default/files/NAAC-Self-Study-Report.pdf#page=309, investigators Girja Sharan and Anil K. Roy; Sharan, Roy, Royon, Mongruel, Beysens (2017) https://doi.org/10.1016/j.jclepro.2016.07.079. Accessed 2026-12-29, public institutional report and publisher preview; facts only; no images.
+
+## AW-M02AW sources
+Lu Yin, Xiaojiang Mu, Hongxia Luo, Yitong Wang, Fan Zhang, Zhimiao Lu, Xiaoyang Wang, Lei Miao, Materials Today Physics 64 (2026) 102109, https://doi.org/10.1016/j.mtphys.2026.102109; author SSRN preprint https://doi.org/10.2139/ssrn.6269364, accessed 2026-12-29. Journal preview and preprint abstract only, no redistribution.

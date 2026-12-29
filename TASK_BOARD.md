@@ -493,3 +493,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M02AV IN_PROGRESS: [HPC hydrogel saturation and desorption time asymmetry](docs/AW-M02AV-HPC-HYDROGEL-TIME-2026-12-29.md); acquire matched 40%RH equilibrium uptake, timed release and gross/accepted water.
 
 - AW-G03Z IN_PROGRESS: [Kothara commissioned dew-and-rain plant stage and filtration capacity](docs/AW-G03Z-KOTHARA-COMMISSIONING-SCOPE-2026-12-29.md); obtain actual separately metered dew/rain production, treatment logs and commercial sales.
+
+- AW-M02AW IN_PROGRESS: [Salt-confined biomass carbon humidity response and irradiance boundary](docs/AW-M02AW-SALT-CARBON-HUMIDITY-2026-12-29.md); retrieve matched release duration, heat and outdoor liquid, fabrication costs.

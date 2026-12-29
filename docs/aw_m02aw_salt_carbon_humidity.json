@@ -1,0 +1,20 @@
+{
+  "status": "SOURCE_ABSTRACT",
+  "source": "https://doi.org/10.1016/j.mtphys.2026.102109",
+  "preprint": "https://doi.org/10.2139/ssrn.6269364",
+  "rh": [
+    30,
+    60,
+    90
+  ],
+  "uptake_g_g": [
+    0.35,
+    0.75,
+    1.2
+  ],
+  "light_kw_m2": 2,
+  "surface_c": 85,
+  "actual_release_duration": null,
+  "actual_field_liquid": null,
+  "actual_cost": null
+}

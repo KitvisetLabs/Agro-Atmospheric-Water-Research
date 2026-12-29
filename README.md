@@ -506,3 +506,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M02AV: HPC hydrogel saturation and desorption time asymmetry](docs/AW-M02AV-HPC-HYDROGEL-TIME-2026-12-29.md) — Zhu 2026 independent absorption saturation and release time conditions.
 
 - [AW-G03Z: Kothara commissioned dew-and-rain plant stage and filtration capacity](docs/AW-G03Z-KOTHARA-COMMISSIONING-SCOPE-2026-12-29.md) — 2015 institutional report distinguishes installed filtration from planned solar and pouching.
+
+- [AW-M02AW: Salt-confined biomass carbon humidity response and irradiance boundary](docs/AW-M02AW-SALT-CARBON-HUMIDITY-2026-12-29.md) — Yin 2026 primary preprint and journal match, interpolation and two-sun boundary.
