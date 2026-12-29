@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "df927ee6aad239bdab84e7a85258e70e8f297888",
-  "coverage": "304 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "41b662715a31ebc7222aa07b6f8bfdb32a410deb",
+  "coverage": "309 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -3662,6 +3662,66 @@
       ],
       "scripts": [
         "scripts/aw_g03ar_membrane_model_cost_duty.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01BP",
+      "document": "docs/AW_M01BP_NAMIBIA_WET_DAY_SCOPE.md",
+      "program": "AW-M01",
+      "records": [
+        "docs/aw_m01bp_namibia_wet_day_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01bp_namibia_wet_day_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02BQ",
+      "document": "docs/AW_M02BQ_PATEL_CLIMATE_POWER_SCOPE.md",
+      "program": "AW-M02",
+      "records": [
+        "docs/aw_m02bq_patel_climate_power_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02bq_patel_climate_power_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03BV",
+      "document": "docs/AW_M03BV_POLLEN_PAIRED_CAPTURE_RELEASE.md",
+      "program": "AW-M03",
+      "records": [
+        "docs/aw_m03bv_pollen_paired_capture_release.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03bv_pollen_paired_capture_release.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04BC",
+      "document": "docs/AW_M04BC_NAMIBIA_TDS_FLUORIDE_SCOPE.md",
+      "program": "AW-M04",
+      "records": [
+        "docs/aw_m04bc_namibia_tds_fluoride_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04bc_namibia_tds_fluoride_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03AS",
+      "document": "docs/AW_G03AS_BAGHERI_FIXED_ENERGY_CROSSOVER.md",
+      "program": "AW-G03",
+      "records": [
+        "docs/aw_g03as_bagheri_fixed_energy_crossover.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03as_bagheri_fixed_energy_crossover.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -8680,6 +8740,80 @@
         "actual_accepted"
       ],
       "declared_status": "in_progress_source_scope"
+    },
+    {
+      "path": "docs/aw_m01bp_namibia_wet_day_scope.json",
+      "blob": "c12e4c9025e4c7378532c2b539442233ef0ee82d",
+      "top_level_fields": [
+        "id",
+        "status",
+        "source",
+        "reported",
+        "derived",
+        "actual_event_count",
+        "actual_local_accepted"
+      ],
+      "declared_status": "in_progress_source_scope"
+    },
+    {
+      "path": "docs/aw_m02bq_patel_climate_power_scope.json",
+      "blob": "a02cbfeb2333bd8b411c5c1f5f7f9ccc0334a768",
+      "top_level_fields": [
+        "id",
+        "status",
+        "source",
+        "reported",
+        "derived",
+        "actual_auxiliary_energy",
+        "actual_accepted"
+      ],
+      "declared_status": "in_progress_source_scope"
+    },
+    {
+      "path": "docs/aw_m03bv_pollen_paired_capture_release.json",
+      "blob": "c43fc6e30ea77f04771574769e99e4d03d5aa72b",
+      "top_level_fields": [
+        "id",
+        "status",
+        "source",
+        "reported",
+        "derived",
+        "assumption",
+        "actual_qualified",
+        "actual_lifetime",
+        "actual_energy"
+      ],
+      "declared_status": "in_progress_source_scope"
+    },
+    {
+      "path": "docs/aw_m04bc_namibia_tds_fluoride_scope.json",
+      "blob": "86e0dd326e5c537525e9794f01f9bd7413f77687",
+      "top_level_fields": [
+        "id",
+        "status",
+        "source",
+        "reported",
+        "toy",
+        "actual_accepted",
+        "actual_flush_fraction"
+      ],
+      "declared_status": "in_progress_source_scope"
+    },
+    {
+      "path": "docs/aw_g03as_bagheri_fixed_energy_crossover.json",
+      "blob": "d8bd878aad720d0b3eba5d2b94d341ac91062b05",
+      "top_level_fields": [
+        "id",
+        "status",
+        "source",
+        "reported",
+        "toy",
+        "derived",
+        "actual_tariff",
+        "actual_annual_lcow",
+        "actual_accepted"
+      ],
+      "declared_status": "in_progress_source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -9603,6 +9737,21 @@
     "scripts/aw_m04bb_jeddah_abstract_results_quality.test.mjs": "eb1829fad764abc89747307f9063fcc803b1762a",
     "docs/AW_G03AR_MEMBRANE_MODEL_COST_DUTY.md": "a0450037a650782d6bf35006191029786d2ba02c",
     "docs/aw_g03ar_membrane_model_cost_duty.json": "ddbace03a987d3147ab81d25f5e37de8666bd700",
-    "scripts/aw_g03ar_membrane_model_cost_duty.test.mjs": "8bad828b832e3e52661c02d9f7def5b08b61c8eb"
+    "scripts/aw_g03ar_membrane_model_cost_duty.test.mjs": "8bad828b832e3e52661c02d9f7def5b08b61c8eb",
+    "docs/AW_M01BP_NAMIBIA_WET_DAY_SCOPE.md": "db4ac201395978153512b90fa1170e20d2f2b9f4",
+    "docs/aw_m01bp_namibia_wet_day_scope.json": "c12e4c9025e4c7378532c2b539442233ef0ee82d",
+    "scripts/aw_m01bp_namibia_wet_day_scope.test.mjs": "141acec5fdf309177c74d96f92996f322f08c5dc",
+    "docs/AW_M02BQ_PATEL_CLIMATE_POWER_SCOPE.md": "6e6e92ec997f3e09e0da6026ebe1dea434a92573",
+    "docs/aw_m02bq_patel_climate_power_scope.json": "a02cbfeb2333bd8b411c5c1f5f7f9ccc0334a768",
+    "scripts/aw_m02bq_patel_climate_power_scope.test.mjs": "8f625d9f1a7c2150cc9d78f808798d8b21a18774",
+    "docs/AW_M03BV_POLLEN_PAIRED_CAPTURE_RELEASE.md": "67525515dc418361d7c5bfd126774877e8edb442",
+    "docs/aw_m03bv_pollen_paired_capture_release.json": "c43fc6e30ea77f04771574769e99e4d03d5aa72b",
+    "scripts/aw_m03bv_pollen_paired_capture_release.test.mjs": "f03cca96fdd7ed2b6a8432cd0fa40b0ee47d727e",
+    "docs/AW_M04BC_NAMIBIA_TDS_FLUORIDE_SCOPE.md": "3fb32ae6155e8d9e4dedbd63eb69d62e4a07e9d6",
+    "docs/aw_m04bc_namibia_tds_fluoride_scope.json": "86e0dd326e5c537525e9794f01f9bd7413f77687",
+    "scripts/aw_m04bc_namibia_tds_fluoride_scope.test.mjs": "542511b29197cc2840727ec289f85c96f92d195c",
+    "docs/AW_G03AS_BAGHERI_FIXED_ENERGY_CROSSOVER.md": "2c4b9808246f53e0a082efa77f977b1249c10a67",
+    "docs/aw_g03as_bagheri_fixed_energy_crossover.json": "d8bd878aad720d0b3eba5d2b94d341ac91062b05",
+    "scripts/aw_g03as_bagheri_fixed_energy_crossover.test.mjs": "7ba044e65efe0ca07140bf896edebcd12d2b1b48"
   }
 }
