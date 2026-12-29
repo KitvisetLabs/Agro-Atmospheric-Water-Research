@@ -679,3 +679,5 @@ Use [CITATION.cff](CITATION.cff) for the owner-led original research repository 
 - [AW-M04AY: Falda Verde transport changes independent water quality endpoints](docs/AW_M04AY_FALDA_VERDE_TRANSPORT_QUALITY.md) — Falda Verde transport changes independent water quality endpoints.
 
 - [AW-G03AO: Seasonal dual-unit conditional accepted-cost crossover](docs/AW_G03AO_DUAL_ACCEPTED_COST_CROSSOVER.md) — Seasonal dual-unit conditional accepted-cost crossover.
+
+- [AW-M01BM: South African cloud-water actual site totals versus fog attribution](docs/AW_M01BM_SOUTH_AFRICA_FOG_PARTITION.md) — South African cloud-water actual site totals versus fog attribution.

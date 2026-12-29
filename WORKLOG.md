@@ -946,3 +946,6 @@
 
 ## 2026-12-30 — AW-G03AO Seasonal dual-unit conditional accepted-cost crossover
 - [Seasonal dual-unit conditional accepted-cost crossover](docs/AW_G03AO_DUAL_ACCEPTED_COST_CROSSOVER.md): Seasonal dual-unit conditional accepted-cost crossover; reported observations and conditional checks, not a local result.
+
+## 2026-12-30 — AW-M01BM South African cloud-water actual site totals versus fog attribution
+- [South African cloud-water actual site totals versus fog attribution](docs/AW_M01BM_SOUTH_AFRICA_FOG_PARTITION.md): South African cloud-water actual site totals versus fog attribution; source-scoped checks only.

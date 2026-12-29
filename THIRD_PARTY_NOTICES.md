@@ -903,3 +903,6 @@ Bonnail, Cunha Lima, Martínez Turrieta (2018), Environmental Science and Pollut
 
 ## AW-G03AO sources
 Khalaf et al. (2024), original primary source DOI https://doi.org/10.1016/j.cscee.2024.100855 §2/conclusion. Derived counterfactuals only; no real tariff or actual costs.
+
+## AW-M01BM sources
+Olivier and de Rautenbach (2002), Atmospheric Research 64, DOI https://doi.org/10.1016/S0169-8095(02)00094-7. Abstract and section snippets; derived numeric facts, no copied report.

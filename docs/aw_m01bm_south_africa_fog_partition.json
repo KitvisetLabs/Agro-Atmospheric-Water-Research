@@ -1,0 +1,21 @@
+{
+  "id": "AW-M01BM",
+  "status": "in_progress_source_scope",
+  "source": "https://doi.org/10.1016/S0169-8095(02)00094-7",
+  "reported": {
+    "school": {
+      "total_l": 72422,
+      "fog_share": 0.25
+    },
+    "coastal": {
+      "total_l": 148691,
+      "fog_share": 0.88
+    }
+  },
+  "conditional_fog_l": [
+    18105.5,
+    130848.08
+  ],
+  "actual_daily_fog": null,
+  "actual_accepted": null
+}

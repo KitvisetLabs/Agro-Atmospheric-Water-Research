@@ -663,3 +663,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M04AY IN_PROGRESS: [Falda Verde transport changes independent water quality endpoints](docs/AW_M04AY_FALDA_VERDE_TRANSPORT_QUALITY.md); Record paired source/tank/end-use concentration and independent acceptance; no potable claim.
 
 - AW-G03AO IN_PROGRESS: [Seasonal dual-unit conditional accepted-cost crossover](docs/AW_G03AO_DUAL_ACCEPTED_COST_CROSSOVER.md); Collect matched daily expenditure and accepted output across both groups; compare annual cost and availability.
+
+- AW-M01BM IN_PROGRESS: [South African cloud-water actual site totals versus fog attribution](docs/AW_M01BM_SOUTH_AFRICA_FOG_PARTITION.md); Obtain matched area-days, event classification and accepted volume.
