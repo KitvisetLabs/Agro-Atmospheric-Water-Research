@@ -1,0 +1,28 @@
+{
+  "id": "AW-M01BR",
+  "owner": "Kanutsanan Pongpanna",
+  "source": "https://doi.org/10.1016/j.jaridenv.2021.104679",
+  "access": "2026-12-30; publisher abstract and visible sections; all rights reserved, numeric facts only",
+  "site": "La Chimba, Antofagasta, Chile",
+  "period": "2019-08 to 2020-02",
+  "collectors": 4,
+  "mesh_m2_each": 1,
+  "raw_mean_L_m2_d": [
+    0.16,
+    0.37
+  ],
+  "summer_typical_upper": 0.09,
+  "water_fraction_concentrated_lower": 0.5,
+  "day_fraction_concentrated_upper": 0.08,
+  "derived": {
+    "event_mean_over_period_mean_lower": 6.25,
+    "rest_mean_over_period_mean_upper": 0.5434782608695652,
+    "illustrative_area_100_L_raw_m2": [
+      270.27027027027026,
+      625
+    ]
+  },
+  "annual_accepted_yield": null,
+  "storage_required": null,
+  "lcow": null
+}

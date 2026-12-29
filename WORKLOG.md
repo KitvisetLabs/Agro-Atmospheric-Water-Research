@@ -1023,3 +1023,6 @@
 
 ## 2026-12-30 — AW-G03AT Kuwait prototype capital-only denominator sensitivity
 - [Kuwait prototype capital-only denominator sensitivity](docs/AW_G03AT_KUWAIT_PROTOTYPE_CAPITAL_SCOPE.md): Kuwait prototype capital-only denominator sensitivity; source-scoped checks, no local evidence.
+
+## 2026-12-30 — AW-M01BR La Chimba fog event concentration and storage boundary
+- [La Chimba fog event concentration and storage boundary](docs/AW_M01BR_LA_CHIMBA_EVENT_CONCENTRATION.md): four collectors; more than half volume in under 8% days, event mean >6.25× period mean.

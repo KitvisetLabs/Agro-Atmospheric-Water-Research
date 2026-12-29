@@ -978,3 +978,6 @@ Sträter, Westbeld, Klemm (2010) Environmental Science and Pollution Research DO
 
 ## AW-G03AT sources
 Alenezi, Jung, Alabaiadly (2023), DOI https://doi.org/10.3390/atmos14020276 Methods/Table5/6, CC BY4.0; original arithmetic, prototype includes measurement equipment.
+
+## AW-M01BR sources
+Carvajal, Mora-Carreño, Sandoval & Espinoza (2022), https://doi.org/10.1016/j.jaridenv.2021.104679; publisher abstract/visible sections 2026-12-30; all rights reserved, numeric facts only, no source redistribution.

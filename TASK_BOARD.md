@@ -713,3 +713,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M04BD IN_PROGRESS: [Atacama event chemistry, pH and dependent source scope](docs/AW_M04BD_ATACAMA_FIRST_FLUSH_ACIDITY_SCOPE.md); Get paired first-flush volume and per-sample analyte, verify unit and actual intended-use acceptance.
 
 - AW-G03AT IN_PROGRESS: [Kuwait prototype capital-only denominator sensitivity](docs/AW_G03AT_KUWAIT_PROTOTYPE_CAPITAL_SCOPE.md); Collect seasonal water, metered electricity and replacement cost before full lifecycle assessment.
+
+- AW-M01BR IN_PROGRESS: [La Chimba fog event concentration and storage boundary](docs/AW_M01BR_LA_CHIMBA_EVENT_CONCENTRATION.md); obtain daily series and storage/quality acceptance.
