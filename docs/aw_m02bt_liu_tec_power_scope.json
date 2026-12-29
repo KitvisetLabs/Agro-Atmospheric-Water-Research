@@ -1,0 +1,25 @@
+{
+  "id": "AW-M02BT",
+  "owner": "Kanutsanan Pongpanna",
+  "source": "https://doi.org/10.1016/j.egypro.2017.12.538",
+  "access": "2026-12-30",
+  "primary": {
+    "W": 58.2,
+    "g_h": 25.1,
+    "surface_m2": 0.216,
+    "machine_kg": 7,
+    "modules": 2
+  },
+  "secondary": {
+    "W": 52.3,
+    "sec_reported": 2.09
+  },
+  "derived": {
+    "primary_sec": 2.318725099601594,
+    "secondary_sec": 2.0836653386454183,
+    "delta_W": 5.900000000000006,
+    "per_area": 116.20370370370371
+  },
+  "accepted": null,
+  "annual": null
+}

@@ -725,3 +725,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-G03AU IN_PROGRESS: [Equal accepted output TEC energy-only budget sensitivity](docs/AW_G03AU_TEC_EQUAL_ACCEPTED_ENERGY_BUDGET.md); measure accepted yield and real cost before comparison.
 
 - AW-M01BS IN_PROGRESS: [Silauti field yield and maintenance scope](docs/AW_M01BS_SILAUTI_SEASON_MAINTENANCE.md); obtain separated rain/fog daily volumes, actual maintenance costs and use-specific quality.
+
+- AW-M02BT IN_PROGRESS: [Two-TEC measured peak and input denominator](docs/AW_M02BT_LIU_TEC_POWER_SCOPE.md); retrieve primary full table and determine meter boundary and repeated actual water output.

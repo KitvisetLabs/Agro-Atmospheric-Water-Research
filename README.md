@@ -741,3 +741,5 @@ Use [CITATION.cff](CITATION.cff) for the owner-led original research repository 
 - [AW-G03AU: Equal accepted output TEC energy-only budget sensitivity](docs/AW_G03AU_TEC_EQUAL_ACCEPTED_ENERGY_BUDGET.md) — throughput and tariff thresholds are conditional not market costs.
 
 - [AW-M01BS: Silauti field yield and maintenance scope](docs/AW_M01BS_SILAUTI_SEASON_MAINTENANCE.md) — Silauti field yield and maintenance scope.
+
+- [AW-M02BT: Two-TEC measured peak and input denominator](docs/AW_M02BT_LIU_TEC_POWER_SCOPE.md) — Two-TEC measured peak and input denominator.

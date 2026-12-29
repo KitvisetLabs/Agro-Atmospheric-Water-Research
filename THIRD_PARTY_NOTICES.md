@@ -996,3 +996,6 @@ Casallas et al. (2021), https://doi.org/10.3390/electronics10020141 Tables 2–3
 
 ## AW-M01BS sources
 Schemenauer, Bignell & Makepeace (2016), [conference primary report](https://www.fogquest.org/wp-content/uploads/2022/08/Schemenauer-Bignell-Makepeace-2016-Nepal-for-Wroclaw-Fog-Conference.pdf#page=3), pp2–3. Citation and original numerical facts only; redistribution rights unverified.
+
+## AW-M02BT sources
+Liu, He, Hu, Chen, Wu, Xu & Li (2017), [publisher abstract](https://doi.org/10.1016/j.egypro.2017.12.538); facts only, full text rights not asserted.

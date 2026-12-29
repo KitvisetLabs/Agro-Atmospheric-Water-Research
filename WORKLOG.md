@@ -1041,3 +1041,6 @@
 
 ## 2026-12-30 — AW-M01BS Silauti field yield and maintenance scope
 - [Silauti field yield and maintenance scope](docs/AW_M01BS_SILAUTI_SEASON_MAINTENANCE.md): Silauti test location at ~2800m logged for one year with few interruptions. Initial seasonal means 1.8–5 L/m²/day; peak May–September mixes monsoon rain and fog, colder O.
+
+## 2026-12-30 — AW-M02BT Two-TEC measured peak and input denominator
+- [Two-TEC measured peak and input denominator](docs/AW_M02BT_LIU_TEC_POWER_SCOPE.md): Reported maximum 25.1g/h at 58.2W, 0.216m² condensation surface, 7kg prototype and two TECs. At density 1 kg/L approximation, derived 2.3187 kWh/L, 0.4313 L/kWh, 116.20g/.
