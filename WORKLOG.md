@@ -55,3 +55,6 @@
 
 ## 2026-12-29 — AW-M03C low-cost sorbent boundaries
 - [Four published studies and material sensitivity](docs/AW_M03C_SORBENT_BOUNDARY_2026-12-29.md) separate material cost, uptake, collected mass, solar area, thermal input and usable water. Nine hypothetical scenarios, 10 in-memory checks; real lifetime, quality and LCOW unknown.
+
+## 2026-12-29 — AW-M03D irrigation reserve timing
+- [Six synthetic daily timing/capacity cases](docs/AW_M03D_IRRIGATION_RESERVE_2026-12-29.md), cross-repo KC R07 reference and distinct net field-inlet water. All conservation checks pass in memory; 11 stored tests; no actual capacity or safe-water claim.

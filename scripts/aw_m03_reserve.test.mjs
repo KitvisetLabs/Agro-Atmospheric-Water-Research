@@ -1,0 +1,11 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {reserveScreen} from './aw_m03_reserve.mjs';
+const rows=JSON.parse(readFileSync(new URL('../models/aw_m03_reserve_synthetic.json',import.meta.url),'utf8')).rows;
+for(const x of rows)test(x.input.capacity_L+' '+x.input.timing,()=>{let r=reserveScreen(x.input);assert.deepEqual(r,x.result);assert.ok(Math.abs(r.total.residual_L)<1e-8);assert.ok(Math.abs(r.total.requested_L-r.total.delivered_L-r.total.unmet_L)<1e-8);});
+test('timing matters despite same total supply',()=>assert.ok(rows[4].result.total.unmet_L<rows[5].result.total.unmet_L));
+test('zero capacity cannot store after demand',()=>assert.equal(rows[1].result.total.delivered_L,0));
+test('unknown capacity is null, not zero',()=>assert.equal(reserveScreen({...rows[2].input,capacity_L:null}).status,'BLOCKED_DATA'));
+test('bad starting inventory rejected',()=>assert.throws(()=>reserveScreen({...rows[2].input,initial_L:41})));
+test('unknown fresh water is not zero',()=>{const x=structuredClone(rows[2].input);x.days[0].awg_usable_fresh_L=null;assert.equal(reserveScreen(x).status,'BLOCKED_DATA');});

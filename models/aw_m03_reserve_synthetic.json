@@ -1,0 +1,593 @@
+{
+  "task_id": "AW-M03D",
+  "evidence": "SYNTHETIC_ONLY",
+  "rows": [
+    {
+      "input": {
+        "capacity_L": 0,
+        "initial_L": 0,
+        "loss_fraction": 0.05,
+        "timing": "supply_before_demand",
+        "days": [
+          {
+            "awg_usable_fresh_L": 20,
+            "other_usable_L": 0,
+            "requested_field_inlet_L": 50
+          },
+          {
+            "awg_usable_fresh_L": 120,
+            "other_usable_L": 0,
+            "requested_field_inlet_L": 50
+          },
+          {
+            "awg_usable_fresh_L": 0,
+            "other_usable_L": 0,
+            "requested_field_inlet_L": 50
+          },
+          {
+            "awg_usable_fresh_L": 20,
+            "other_usable_L": 30,
+            "requested_field_inlet_L": 50
+          }
+        ]
+      },
+      "result": {
+        "status": "SYNTHETIC_DAILY_SCREEN_ONLY",
+        "days": [
+          {
+            "start_L": 0,
+            "fresh_L": 20,
+            "other_L": 0,
+            "requested_L": 50,
+            "delivered_L": 20,
+            "unmet_L": 30,
+            "loss_L": 0,
+            "overflow_L": 0,
+            "end_L": 0,
+            "residual_L": 0
+          },
+          {
+            "start_L": 0,
+            "fresh_L": 120,
+            "other_L": 0,
+            "requested_L": 50,
+            "delivered_L": 50,
+            "unmet_L": 0,
+            "loss_L": 0,
+            "overflow_L": 70,
+            "end_L": 0,
+            "residual_L": 0
+          },
+          {
+            "start_L": 0,
+            "fresh_L": 0,
+            "other_L": 0,
+            "requested_L": 50,
+            "delivered_L": 0,
+            "unmet_L": 50,
+            "loss_L": 0,
+            "overflow_L": 0,
+            "end_L": 0,
+            "residual_L": 0
+          },
+          {
+            "start_L": 0,
+            "fresh_L": 20,
+            "other_L": 30,
+            "requested_L": 50,
+            "delivered_L": 50,
+            "unmet_L": 0,
+            "loss_L": 0,
+            "overflow_L": 0,
+            "end_L": 0,
+            "residual_L": 0
+          }
+        ],
+        "total": {
+          "fresh_L": 160,
+          "other_L": 30,
+          "requested_L": 200,
+          "delivered_L": 120,
+          "unmet_L": 80,
+          "loss_L": 0,
+          "overflow_L": 70,
+          "end_L": 0,
+          "residual_L": 0
+        },
+        "actual_storage_L": null,
+        "actual_lcow": null
+      }
+    },
+    {
+      "input": {
+        "capacity_L": 0,
+        "initial_L": 0,
+        "loss_fraction": 0.05,
+        "timing": "demand_before_supply",
+        "days": [
+          {
+            "awg_usable_fresh_L": 20,
+            "other_usable_L": 0,
+            "requested_field_inlet_L": 50
+          },
+          {
+            "awg_usable_fresh_L": 120,
+            "other_usable_L": 0,
+            "requested_field_inlet_L": 50
+          },
+          {
+            "awg_usable_fresh_L": 0,
+            "other_usable_L": 0,
+            "requested_field_inlet_L": 50
+          },
+          {
+            "awg_usable_fresh_L": 20,
+            "other_usable_L": 30,
+            "requested_field_inlet_L": 50
+          }
+        ]
+      },
+      "result": {
+        "status": "SYNTHETIC_DAILY_SCREEN_ONLY",
+        "days": [
+          {
+            "start_L": 0,
+            "fresh_L": 20,
+            "other_L": 0,
+            "requested_L": 50,
+            "delivered_L": 0,
+            "unmet_L": 50,
+            "loss_L": 0,
+            "overflow_L": 20,
+            "end_L": 0,
+            "residual_L": 0
+          },
+          {
+            "start_L": 0,
+            "fresh_L": 120,
+            "other_L": 0,
+            "requested_L": 50,
+            "delivered_L": 0,
+            "unmet_L": 50,
+            "loss_L": 0,
+            "overflow_L": 120,
+            "end_L": 0,
+            "residual_L": 0
+          },
+          {
+            "start_L": 0,
+            "fresh_L": 0,
+            "other_L": 0,
+            "requested_L": 50,
+            "delivered_L": 0,
+            "unmet_L": 50,
+            "loss_L": 0,
+            "overflow_L": 0,
+            "end_L": 0,
+            "residual_L": 0
+          },
+          {
+            "start_L": 0,
+            "fresh_L": 20,
+            "other_L": 30,
+            "requested_L": 50,
+            "delivered_L": 0,
+            "unmet_L": 50,
+            "loss_L": 0,
+            "overflow_L": 50,
+            "end_L": 0,
+            "residual_L": 0
+          }
+        ],
+        "total": {
+          "fresh_L": 160,
+          "other_L": 30,
+          "requested_L": 200,
+          "delivered_L": 0,
+          "unmet_L": 200,
+          "loss_L": 0,
+          "overflow_L": 190,
+          "end_L": 0,
+          "residual_L": 0
+        },
+        "actual_storage_L": null,
+        "actual_lcow": null
+      }
+    },
+    {
+      "input": {
+        "capacity_L": 40,
+        "initial_L": 0,
+        "loss_fraction": 0.05,
+        "timing": "supply_before_demand",
+        "days": [
+          {
+            "awg_usable_fresh_L": 20,
+            "other_usable_L": 0,
+            "requested_field_inlet_L": 50
+          },
+          {
+            "awg_usable_fresh_L": 120,
+            "other_usable_L": 0,
+            "requested_field_inlet_L": 50
+          },
+          {
+            "awg_usable_fresh_L": 0,
+            "other_usable_L": 0,
+            "requested_field_inlet_L": 50
+          },
+          {
+            "awg_usable_fresh_L": 20,
+            "other_usable_L": 30,
+            "requested_field_inlet_L": 50
+          }
+        ]
+      },
+      "result": {
+        "status": "SYNTHETIC_DAILY_SCREEN_ONLY",
+        "days": [
+          {
+            "start_L": 0,
+            "fresh_L": 20,
+            "other_L": 0,
+            "requested_L": 50,
+            "delivered_L": 20,
+            "unmet_L": 30,
+            "loss_L": 0,
+            "overflow_L": 0,
+            "end_L": 0,
+            "residual_L": 0
+          },
+          {
+            "start_L": 0,
+            "fresh_L": 120,
+            "other_L": 0,
+            "requested_L": 50,
+            "delivered_L": 50,
+            "unmet_L": 0,
+            "loss_L": 0,
+            "overflow_L": 30,
+            "end_L": 40,
+            "residual_L": 0
+          },
+          {
+            "start_L": 40,
+            "fresh_L": 0,
+            "other_L": 0,
+            "requested_L": 50,
+            "delivered_L": 38,
+            "unmet_L": 12,
+            "loss_L": 2,
+            "overflow_L": 0,
+            "end_L": 0,
+            "residual_L": 0
+          },
+          {
+            "start_L": 0,
+            "fresh_L": 20,
+            "other_L": 30,
+            "requested_L": 50,
+            "delivered_L": 50,
+            "unmet_L": 0,
+            "loss_L": 0,
+            "overflow_L": 0,
+            "end_L": 0,
+            "residual_L": 0
+          }
+        ],
+        "total": {
+          "fresh_L": 160,
+          "other_L": 30,
+          "requested_L": 200,
+          "delivered_L": 158,
+          "unmet_L": 42,
+          "loss_L": 2,
+          "overflow_L": 30,
+          "end_L": 0,
+          "residual_L": 0
+        },
+        "actual_storage_L": null,
+        "actual_lcow": null
+      }
+    },
+    {
+      "input": {
+        "capacity_L": 40,
+        "initial_L": 0,
+        "loss_fraction": 0.05,
+        "timing": "demand_before_supply",
+        "days": [
+          {
+            "awg_usable_fresh_L": 20,
+            "other_usable_L": 0,
+            "requested_field_inlet_L": 50
+          },
+          {
+            "awg_usable_fresh_L": 120,
+            "other_usable_L": 0,
+            "requested_field_inlet_L": 50
+          },
+          {
+            "awg_usable_fresh_L": 0,
+            "other_usable_L": 0,
+            "requested_field_inlet_L": 50
+          },
+          {
+            "awg_usable_fresh_L": 20,
+            "other_usable_L": 30,
+            "requested_field_inlet_L": 50
+          }
+        ]
+      },
+      "result": {
+        "status": "SYNTHETIC_DAILY_SCREEN_ONLY",
+        "days": [
+          {
+            "start_L": 0,
+            "fresh_L": 20,
+            "other_L": 0,
+            "requested_L": 50,
+            "delivered_L": 0,
+            "unmet_L": 50,
+            "loss_L": 0,
+            "overflow_L": 0,
+            "end_L": 20,
+            "residual_L": 0
+          },
+          {
+            "start_L": 20,
+            "fresh_L": 120,
+            "other_L": 0,
+            "requested_L": 50,
+            "delivered_L": 19,
+            "unmet_L": 31,
+            "loss_L": 1,
+            "overflow_L": 80,
+            "end_L": 40,
+            "residual_L": 0
+          },
+          {
+            "start_L": 40,
+            "fresh_L": 0,
+            "other_L": 0,
+            "requested_L": 50,
+            "delivered_L": 38,
+            "unmet_L": 12,
+            "loss_L": 2,
+            "overflow_L": 0,
+            "end_L": 0,
+            "residual_L": 0
+          },
+          {
+            "start_L": 0,
+            "fresh_L": 20,
+            "other_L": 30,
+            "requested_L": 50,
+            "delivered_L": 0,
+            "unmet_L": 50,
+            "loss_L": 0,
+            "overflow_L": 10,
+            "end_L": 40,
+            "residual_L": 0
+          }
+        ],
+        "total": {
+          "fresh_L": 160,
+          "other_L": 30,
+          "requested_L": 200,
+          "delivered_L": 57,
+          "unmet_L": 143,
+          "loss_L": 3,
+          "overflow_L": 90,
+          "end_L": 40,
+          "residual_L": 0
+        },
+        "actual_storage_L": null,
+        "actual_lcow": null
+      }
+    },
+    {
+      "input": {
+        "capacity_L": 100,
+        "initial_L": 0,
+        "loss_fraction": 0.05,
+        "timing": "supply_before_demand",
+        "days": [
+          {
+            "awg_usable_fresh_L": 20,
+            "other_usable_L": 0,
+            "requested_field_inlet_L": 50
+          },
+          {
+            "awg_usable_fresh_L": 120,
+            "other_usable_L": 0,
+            "requested_field_inlet_L": 50
+          },
+          {
+            "awg_usable_fresh_L": 0,
+            "other_usable_L": 0,
+            "requested_field_inlet_L": 50
+          },
+          {
+            "awg_usable_fresh_L": 20,
+            "other_usable_L": 30,
+            "requested_field_inlet_L": 50
+          }
+        ]
+      },
+      "result": {
+        "status": "SYNTHETIC_DAILY_SCREEN_ONLY",
+        "days": [
+          {
+            "start_L": 0,
+            "fresh_L": 20,
+            "other_L": 0,
+            "requested_L": 50,
+            "delivered_L": 20,
+            "unmet_L": 30,
+            "loss_L": 0,
+            "overflow_L": 0,
+            "end_L": 0,
+            "residual_L": 0
+          },
+          {
+            "start_L": 0,
+            "fresh_L": 120,
+            "other_L": 0,
+            "requested_L": 50,
+            "delivered_L": 50,
+            "unmet_L": 0,
+            "loss_L": 0,
+            "overflow_L": 0,
+            "end_L": 70,
+            "residual_L": 0
+          },
+          {
+            "start_L": 70,
+            "fresh_L": 0,
+            "other_L": 0,
+            "requested_L": 50,
+            "delivered_L": 50,
+            "unmet_L": 0,
+            "loss_L": 3.5,
+            "overflow_L": 0,
+            "end_L": 16.5,
+            "residual_L": 0
+          },
+          {
+            "start_L": 16.5,
+            "fresh_L": 20,
+            "other_L": 30,
+            "requested_L": 50,
+            "delivered_L": 50,
+            "unmet_L": 0,
+            "loss_L": 0.8250000000000001,
+            "overflow_L": 0,
+            "end_L": 15.674999999999997,
+            "residual_L": 3.552713678800501e-15
+          }
+        ],
+        "total": {
+          "fresh_L": 160,
+          "other_L": 30,
+          "requested_L": 200,
+          "delivered_L": 170,
+          "unmet_L": 30,
+          "loss_L": 4.325,
+          "overflow_L": 0,
+          "end_L": 15.674999999999997,
+          "residual_L": 3.552713678800501e-15
+        },
+        "actual_storage_L": null,
+        "actual_lcow": null
+      }
+    },
+    {
+      "input": {
+        "capacity_L": 100,
+        "initial_L": 0,
+        "loss_fraction": 0.05,
+        "timing": "demand_before_supply",
+        "days": [
+          {
+            "awg_usable_fresh_L": 20,
+            "other_usable_L": 0,
+            "requested_field_inlet_L": 50
+          },
+          {
+            "awg_usable_fresh_L": 120,
+            "other_usable_L": 0,
+            "requested_field_inlet_L": 50
+          },
+          {
+            "awg_usable_fresh_L": 0,
+            "other_usable_L": 0,
+            "requested_field_inlet_L": 50
+          },
+          {
+            "awg_usable_fresh_L": 20,
+            "other_usable_L": 30,
+            "requested_field_inlet_L": 50
+          }
+        ]
+      },
+      "result": {
+        "status": "SYNTHETIC_DAILY_SCREEN_ONLY",
+        "days": [
+          {
+            "start_L": 0,
+            "fresh_L": 20,
+            "other_L": 0,
+            "requested_L": 50,
+            "delivered_L": 0,
+            "unmet_L": 50,
+            "loss_L": 0,
+            "overflow_L": 0,
+            "end_L": 20,
+            "residual_L": 0
+          },
+          {
+            "start_L": 20,
+            "fresh_L": 120,
+            "other_L": 0,
+            "requested_L": 50,
+            "delivered_L": 19,
+            "unmet_L": 31,
+            "loss_L": 1,
+            "overflow_L": 20,
+            "end_L": 100,
+            "residual_L": 0
+          },
+          {
+            "start_L": 100,
+            "fresh_L": 0,
+            "other_L": 0,
+            "requested_L": 50,
+            "delivered_L": 50,
+            "unmet_L": 0,
+            "loss_L": 5,
+            "overflow_L": 0,
+            "end_L": 45,
+            "residual_L": 0
+          },
+          {
+            "start_L": 45,
+            "fresh_L": 20,
+            "other_L": 30,
+            "requested_L": 50,
+            "delivered_L": 42.75,
+            "unmet_L": 7.25,
+            "loss_L": 2.25,
+            "overflow_L": 0,
+            "end_L": 50,
+            "residual_L": 0
+          }
+        ],
+        "total": {
+          "fresh_L": 160,
+          "other_L": 30,
+          "requested_L": 200,
+          "delivered_L": 111.75,
+          "unmet_L": 88.25,
+          "loss_L": 8.25,
+          "overflow_L": 20,
+          "end_L": 50,
+          "residual_L": 0
+        },
+        "actual_storage_L": null,
+        "actual_lcow": null
+      }
+    }
+  ],
+  "real_storage_capacity": null,
+  "real_daily_demand": null,
+  "actual_LCOW": null,
+  "input_main": "5b39bee787f9e098d76896f78202584e7357b8b5",
+  "source": {
+    "creator": "KitvisetLabs / Ketskaew-Chulamani-Research",
+    "commit": "beb2b924cce023de6c72c076a616ed788e0e087f",
+    "url": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/beb2b924cce023de6c72c076a616ed788e0e087f/02-Design-and-Architecture/pre_feasibility/daily_reserve_fixture.json",
+    "rights": "Apache-2.0 authorized original, outside rights separate; referenced only; AWG fixtures original",
+    "accessed": "2026-12-29"
+  }
+}
