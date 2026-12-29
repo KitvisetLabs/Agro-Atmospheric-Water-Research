@@ -1,0 +1,9 @@
+# AW-M04N — agricultural surroundings influence fog chemistry
+
+Wang, Lin, Chang, Huang & Lin (2023), [ESPR 30,96474–96485](https://doi.org/10.1007/s11356-023-29263-5), [primary author abstract](https://pubmed.ncbi.nlm.nih.gov/37567991/). Northern Taiwan tea plantation study, not a local Thai machine or crop test. Fog/rain chemical ratios 2.2 for K and 22 for Mg. Source identifies distinct agricultural factor in fog for K, ammonium and dissolved organic nitrogen, not in rain. Reported Na-based sea-salt correction yielded negative residual for chloride and magnesium, suggesting violated assumptions. No raw sample values or counts available here, no sign correction or fertilizer inference.
+
+**Independent counterexample:** with hypothetical fog volume 0.1× rain, the ratio of total transported mass for K is 2.2×0.1=.22, while Mg is 22×0.1=2.2. Same water-source volume ratio supports opposite mass rankings; neither is measured here. Positive enrichment cannot prove increased mass load for all elements. With a toy tracer subtraction total 6−(4×2)=−2, total remains positive; hold the partition rather than clipping to zero or labeling real concentration negative. Other toy values 10−3×2=4 and 4−2×2=0 illustrate distinct states. No numerical tracer correction values are asserted from the original paper.
+
+Method: [Paṭṭhāna §§27–31](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.1_root-pli-ms.json) motivates cross-condition testing and nonattachment to attribution. Observed negative residuals require method review, not denial of measured ions. Next get paired source volumes, analyte methods, soil-site parameters and uncertainty; no intended-use clearance. [AW-M04M](AW_M04M_TROPICAL_FOG_RAIN_CHEMISTRY_2026-12-29.md) a distinct Ecuador case; no pooling.
+
+[JSON](aw_m04n_tea_fog_chemistry.json); `node --test scripts/aw_m04n.test.mjs`.

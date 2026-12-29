@@ -235,3 +235,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M02R IN_PROGRESS: [Starch-derived sorbent rate, outdoor output and cost units](docs/AW_M02R_STARCH_SORBENT_COST_BOUNDARY_2026-12-29.md); verify full primary cost denominator, long-run cycling and specific analyte data; no local material rank.
 
 - AW-M01V IN_PROGRESS: [Passive coating peak versus dry-day dataset denominator](docs/AW_M01V_DEW_COATING_DENOMINATOR_2026-12-29.md); obtain full daily volume/time records and rainfall flags before annual output or cost calculation.
+
+- AW-M04N IN_PROGRESS: [Agricultural fog chemistry and tracer-correction guard](docs/AW_M04N_TEA_FOG_CHEMISTRY_2026-12-29.md); obtain primary paired samples, matched volumes, soil exposure and analyte scope before intended-use quality decision.

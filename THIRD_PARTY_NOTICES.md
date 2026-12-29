@@ -255,3 +255,6 @@ Wang et al., Separation and Purification Technology 382(1),135751 (2026), https:
 
 ## AW-M01V sources
 Chiu et al., Advanced Functional Materials 36,e19108 (2026; online 2025), https://doi.org/10.1002/adfm.202519108, publisher preview, University of Sydney report https://www.sydney.edu.au/news-opinion/news/2025/11/03/cooling-paint-harvests-water-from-thin-air.html. Article rights not confirmed; facts and independent math only.
+
+## AW-M04N sources
+Wang, Lin, Chang, Huang & Lin, Environmental Science and Pollution Research 30,96474–96485 (2023), https://doi.org/10.1007/s11356-023-29263-5; author abstract https://pubmed.ncbi.nlm.nih.gov/37567991/; public abstract only, rights not licensed for reuse, facts and original tests.

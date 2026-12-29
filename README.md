@@ -246,3 +246,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M02R: Starch-derived sorbent rate, outdoor output and cost units](docs/AW_M02R_STARCH_SORBENT_COST_BOUNDARY_2026-12-29.md) — source paired uptake kinetics and field output separated from ambiguous mass-based cost.
 
 - [AW-M01V: Passive coating peak versus dry-day dataset denominator](docs/AW_M01V_DEW_COATING_DENOMINATOR_2026-12-29.md) — six-month source with 106 valid rain-excluded days; optimum yield not all-day mean.
+
+- [AW-M04N: Agricultural fog chemistry and tracer-correction guard](docs/AW_M04N_TEA_FOG_CHEMISTRY_2026-12-29.md) — primary agricultural site enrichment varies by ion; tracer negative residual means assumption failure, not negative water concentration.

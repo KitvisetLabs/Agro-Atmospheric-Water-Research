@@ -1,0 +1,40 @@
+{
+  "source": "https://doi.org/10.1007/s11356-023-29263-5",
+  "location": "northern Taiwan tea plantation",
+  "source_scope": "abstract",
+  "fog_rain_enrichment": {
+    "K": 2.2,
+    "Mg": 22
+  },
+  "fog_ag_factor": [
+    "K",
+    "NH4",
+    "DON"
+  ],
+  "rain_ag_factor_reported": false,
+  "negative_seasalt_correction": [
+    "Cl",
+    "Mg"
+  ],
+  "source_sample_counts": null,
+  "source_absolute_concentrations": null,
+  "synthetic_volume_fraction": 0.1,
+  "synthetic_tracer_rows": [
+    {
+      "total": 6,
+      "tracer": 4,
+      "k": 2
+    },
+    {
+      "total": 10,
+      "tracer": 3,
+      "k": 2
+    },
+    {
+      "total": 4,
+      "tracer": 2,
+      "k": 2
+    }
+  ],
+  "actual_local": null
+}

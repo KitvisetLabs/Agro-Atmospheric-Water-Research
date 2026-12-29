@@ -259,3 +259,6 @@
 
 ## 2026-12-29 — AW-M01V Passive coating peak versus dry-day dataset denominator
 - [Passive coating peak versus dry-day dataset denominator](docs/AW_M01V_DEW_COATING_DENOMINATOR_2026-12-29.md): publisher figure-caption denominator vs institutional statement checked; bounded conditional yield and peak-only comparison.
+
+## 2026-12-29 — AW-M04N Agricultural fog chemistry and tracer-correction guard
+- [Agricultural fog chemistry and tracer-correction guard](docs/AW_M04N_TEA_FOG_CHEMISTRY_2026-12-29.md): actual agricultural fog/rain ion contrast, independent mass-load reversal and negative-source residual guard.
