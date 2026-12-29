@@ -1,0 +1,36 @@
+{
+  "status": "published_generated_fog_five_cycles",
+  "source": "https://doi.org/10.3390/biomimetics11110771",
+  "duration_per_cycle_h": 1,
+  "rows": [
+    {
+      "surface": "Al",
+      "first_mg_cm2_h": 166.5,
+      "fifth_mg_cm2_h": 192.9
+    },
+    {
+      "surface": "C6",
+      "first_mg_cm2_h": 217.9,
+      "fifth_mg_cm2_h": 173.3
+    },
+    {
+      "surface": "C10",
+      "first_mg_cm2_h": 335.8,
+      "fifth_mg_cm2_h": 279.6
+    },
+    {
+      "surface": "C14",
+      "first_mg_cm2_h": 304,
+      "fifth_mg_cm2_h": 265
+    },
+    {
+      "surface": "C18",
+      "first_mg_cm2_h": 423.3,
+      "fifth_mg_cm2_h": 262.7
+    }
+  ],
+  "intermediate_cycle_means": null,
+  "actual_local_L": null,
+  "actual_field_life_year": null,
+  "actual_chemical_stability": null
+}

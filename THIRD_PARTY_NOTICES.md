@@ -357,3 +357,6 @@ Original source navigation tool; uses only existing indexed records and owner co
 
 ## AW-M02Y sources
 - Parra-Vicente, Cabreizo-Vílchez, Rodríguez-Valverde and Montes Ruiz-Cabello, JCIS 721 (2026), [original article](https://doi.org/10.1016/j.jcis.2026.140673), Tables 3–4 and §2.4, accessed 2026-12-29; Creative Commons label, subtype unverified; only factual numbers and original calculations.
+
+## AW-M01AD sources
+- Mariia Savchenko, Hongru Tian, Thomas Beyna, Florian Zumbo, Jordy Queiros Campos, Guilhem Godeau, [Biomimetics 11(11),771](https://doi.org/10.3390/biomimetics11110771), 2026-10-23, §3.3 Table2/Fig10, accessed 2026-12-29. Publisher CC BY; factual numbers and original calculations only.

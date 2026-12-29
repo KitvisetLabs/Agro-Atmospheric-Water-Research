@@ -367,3 +367,6 @@
 
 ## 2026-12-29 — AW-M02Y Low-subcooling dew collector: drainage speed versus collected water
 - [Low-subcooling dew collector: drainage speed versus collected water](docs/AW_M02Y_DEW_DRAINAGE_TRADEOFF_2026-12-29.md): Table 4 six measured means and one unquantified noncollection result; adverse earliest shedding and cost premium controls.
+
+## 2026-12-29 — AW-M01AD Five fog cycles reverse the initial surface ranking
+- [Five fog cycles reverse the initial surface ranking](docs/AW_M01AD_FOG_CYCLE_RETENTION_2026-12-29.md): five materials first and fifth mean, retention and rank reversal; intermediate means and chemical stability not inferred.
