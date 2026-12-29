@@ -1,0 +1,13 @@
+{
+  "status": "synthetic",
+  "totalL": 100,
+  "atmosphericOnlyL": 70,
+  "qualityPassL": 80,
+  "overlapLowerL": 50,
+  "overlapUpperL": 70,
+  "actualJoint": null,
+  "relativeCostBound": [
+    1.4285714285714286,
+    2
+  ]
+}

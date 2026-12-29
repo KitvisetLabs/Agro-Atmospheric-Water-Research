@@ -729,3 +729,6 @@ Christian Schunk, Peter Trautwein, Herbert Hruschka, Ernst Frost, Leslie Dodson,
 
 ## AW-M04AN sources
 Schunk et al. (2018), Christian Schunk, Peter Trautwein, Herbert Hruschka, Ernst Frost, Leslie Dodson, Aissa Derhem, Jamila Bargach, Annette Menzel, https://doi.org/10.4209/aaqr.2016.12.0528 pp.246,249–251 Table 3, accessed 2026-12-29; source copyright retained, license unresolved, numerical facts only.
+
+## AW-G03AE sources
+Schunk et al. (2018), https://doi.org/10.4209/aaqr.2016.12.0528 pp.243,246,251 source of missing origin and quality linkage; Kutlu, Erdinc, Tapia-Brito (2026) https://doi.org/10.65582/aifsc.2026.015 Table 1, distinct device context. Accessed 2026-12-29; no source data reuse beyond factual summary.

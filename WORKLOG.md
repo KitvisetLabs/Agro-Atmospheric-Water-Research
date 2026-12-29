@@ -770,3 +770,6 @@
 
 ## 2026-12-29 — AW-M04AN First-flush nitrate sampling is not accepted volume
 - [First-flush nitrate sampling is not accepted volume](docs/AW_M04AN_MOROCCO_FIRST_FLUSH.md): recomputed nitrate-only sample counts and held unknown accepted volume.
+
+## 2026-12-29 — AW-G03AE Mixed-source event and farm accepted-volume uncertainty
+- [Mixed-source event and farm accepted-volume uncertainty](docs/AW_G03AE_FARM_SOURCE_ACCEPTANCE.md): exact marginal counterexample and interval for eligible agricultural supply.
