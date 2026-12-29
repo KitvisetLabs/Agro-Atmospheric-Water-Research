@@ -1,0 +1,34 @@
+{
+  "id": "AW-M03BY",
+  "owner": "Kanutsanan Pongpanna",
+  "source": "https://doi.org/10.1016/j.nanoen.2024.109471",
+  "access": "2026-12-30",
+  "lab": [
+    {
+      "RH": 30,
+      "uptake": 0.94,
+      "rate": 0.47
+    },
+    {
+      "RH": 80,
+      "uptake": 4.11,
+      "rate": 0.41
+    }
+  ],
+  "field": {
+    "RH": 30,
+    "L_kg_day": 1.33
+  },
+  "derived": {
+    "capacity_ratio": 4.372340425531916,
+    "rate_ratio": 0.8723404255319149,
+    "implied_hours": [
+      2,
+      10.02439024390244
+    ],
+    "conditional_equivalents": 1.4148936170212767
+  },
+  "actual_cycles": null,
+  "accepted": null,
+  "lcow": null
+}

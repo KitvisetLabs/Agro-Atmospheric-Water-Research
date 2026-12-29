@@ -999,3 +999,6 @@ Schemenauer, Bignell & Makepeace (2016), [conference primary report](https://www
 
 ## AW-M02BT sources
 Liu, He, Hu, Chen, Wu, Xu & Li (2017), [publisher abstract](https://doi.org/10.1016/j.egypro.2017.12.538); facts only, full text rights not asserted.
+
+## AW-M03BY sources
+Zhu, Yu, Li, Li, Zhan, Li, Mo, Sun & Zhang (2024), [publisher abstract](https://doi.org/10.1016/j.nanoen.2024.109471); no article redistribution, numerical facts and original arithmetic.

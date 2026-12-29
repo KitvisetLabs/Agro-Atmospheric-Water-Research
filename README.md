@@ -743,3 +743,5 @@ Use [CITATION.cff](CITATION.cff) for the owner-led original research repository 
 - [AW-M01BS: Silauti field yield and maintenance scope](docs/AW_M01BS_SILAUTI_SEASON_MAINTENANCE.md) — Silauti field yield and maintenance scope.
 
 - [AW-M02BT: Two-TEC measured peak and input denominator](docs/AW_M02BT_LIU_TEC_POWER_SCOPE.md) — Two-TEC measured peak and input denominator.
+
+- [AW-M03BY: NCHH material capacity, kinetics and day output](docs/AW_M03BY_NCHH_RATE_CAPACITY_SCOPE.md) — NCHH material capacity, kinetics and day output.

@@ -1044,3 +1044,6 @@
 
 ## 2026-12-30 — AW-M02BT Two-TEC measured peak and input denominator
 - [Two-TEC measured peak and input denominator](docs/AW_M02BT_LIU_TEC_POWER_SCOPE.md): Reported maximum 25.1g/h at 58.2W, 0.216m² condensation surface, 7kg prototype and two TECs. At density 1 kg/L approximation, derived 2.3187 kWh/L, 0.4313 L/kWh, 116.20g/.
+
+## 2026-12-30 — AW-M03BY NCHH material capacity, kinetics and day output
+- [NCHH material capacity, kinetics and day output](docs/AW_M03BY_NCHH_RATE_CAPACITY_SCOPE.md): NCHH reported 0.94g/g at30% RH and 4.11g/g at80%, rate approximately .47 and .41g/g/h. Capacity ratio4.372 while rate ratio .8723. Dividing capacity by respective mean ra.
