@@ -205,3 +205,6 @@
 
 ## 2026-12-29 — AW-M03P Operational fog interannual variance and paid cost risk
 - [Operational fog interannual variance and paid cost risk](docs/AW_M03P_OPERATIONAL_FOG_INTERANNUAL_2026-12-29.md): Ait el Kadi et al. 2024 original operational study, annual/monthly differences and independent cost sensitivity.
+
+## 2026-12-29 — AW-M02N Capillary interfacial enthalpy and rate boundary
+- [Capillary interfacial enthalpy and rate boundary](docs/AW_M02N_CAPILLARY_ENTHALPY_BOUNDARY_2026-12-29.md): Chen et al. 2026 primary article abstract and Results excerpt; units, theoretical day and energy-ledger tests.

@@ -212,3 +212,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M01R: Radiative dew drainage duration and coating lifetime boundary](docs/AW_M01R_RADIATIVE_DRAINAGE_DURATION_2026-12-29.md) — outdoor passive and indoor auxiliary-assisted tests show time-dependent recovery.
 
 - [AW-M03P: Operational fog interannual variance and paid cost risk](docs/AW_M03P_OPERATIONAL_FOG_INTERANNUAL_2026-12-29.md) — source long-term operational yield variation and conditional fixed-cost exposure.
+
+- [AW-M02N: Capillary interfacial enthalpy and rate boundary](docs/AW_M02N_CAPILLARY_ENTHALPY_BOUNDARY_2026-12-29.md) — source headline rates vs mean and theoretical extrapolations, interfacial heat not total energy.

@@ -1,0 +1,43 @@
+{
+  "source": {
+    "doi": "10.1016/j.applthermaleng.2026.131314",
+    "rate_per_kg_LiCl_h": {
+      "RH30_achieved": 1.08,
+      "RH90_headline": 1.75,
+      "RH90_mean": 1.55,
+      "pure_sorbent_comparator": 1.068
+    },
+    "theoretical_daily_per_kg_LiCl": {
+      "RH30": 25.92,
+      "RH90_headline": 42,
+      "RH90_mean": 37.2
+    },
+    "apparent_interfacial_kJ_kg": [
+      505,
+      446.82
+    ],
+    "source_reported_reduction_fraction": 0.816,
+    "source_stage_energy_boundary": null,
+    "actual_net_24h": null,
+    "actual_system_energy": null
+  },
+  "derived": {
+    "headline_to_mean_ratio": 1.129032258064516,
+    "source_pure_sorbent_ratio_vs_mean": 0.6890322580645162,
+    "conditional_bulk_reference_kJ_kg": 2428.3695652173906,
+    "interfacial_reported_kWh_kg": 0.12411666666666667,
+    "conditional_bulk_reference_kWh_kg": 0.6745471014492752,
+    "conditional_difference_kJ_kg": 1981.5495652173906
+  },
+  "synthetic": {
+    "heat_interfacial_kJ": 446.82,
+    "other_heat_kJ": 1981.5495652173906,
+    "equal_state_heat_kJ": 2428.3695652173906
+  },
+  "local": {
+    "actual_harvested_water": null,
+    "actual_heat_ledger": null,
+    "actual_quality": null,
+    "LCOW": null
+  }
+}

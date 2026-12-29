@@ -203,3 +203,6 @@ Do not interpret an empty table as confirmation that the repository contains no 
 
 ## AW-M03P sources
 - E082 Moussa Ait el Kadi, Lhoussaine Bouchaou, Giulio Castelli, Viviana Re, Yusuf Çakmakçı, Elena Bresci, Mohammed Hssaissone, [Journal of Arid Environments 222,105174 (2024)](https://doi.org/10.1016/j.jaridenv.2024.105174), publisher Highlights/Abstract/Results/Challenges excerpts; [institutional metadata](https://flore.unifi.it/handle/2158/1358184) states all rights reserved, full version gated. Limited facts and independent arithmetic only. Accessed 2026-12-29.
+
+## AW-M02N sources
+- E083 Zhenhui Chen, Jingsong Feng, Yue Lin, Yu Sun, Junjie Zhang, Leyang Guo, Yanpeng Cui, Yang Yang, Zhifu Liang, Daolun Feng, [Applied Thermal Engineering 300 Pt1,131314 (2026)](https://doi.org/10.1016/j.applthermaleng.2026.131314), publisher abstract/intro and Results excerpt, full data gated, rights not established. Limited source facts plus independent arithmetic; no laser or chemical fabrication details. Accessed 2026-12-29.
