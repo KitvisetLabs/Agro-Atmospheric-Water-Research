@@ -378,3 +378,5 @@
 - [Storage service depends on production chronology, not annual total](docs/AW_M04T_STORAGE_CHRONOLOGY_2026-12-29.md): six exact four-day permutations enumerated, served 20–40 L under same aggregate 40 L and nominal 10 L capacity; adverse empty-first and no-storage scenarios.
 
 - AW-M01AC tooling regression now directly reads the query descriptor, validates sample null paths against indexed bytes, and uses corrected common-source pin (not a field result).
+
+- Navigation refresh for 4f0c4de75f64cd09a7bf842bdd9e2cdecac4aa0c: 112 packets, 345 exact referenced blobs, 114 JSON records; prior indexed bytes unchanged; new query test verifies tooling descriptor. Re-run validator and query CI.

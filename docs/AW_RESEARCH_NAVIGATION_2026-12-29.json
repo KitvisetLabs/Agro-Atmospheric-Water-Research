@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "c7cce65a30f004112c4edf0625fd89822d819b1a",
-  "coverage": "101 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "4f0c4de75f64cd09a7bf842bdd9e2cdecac4aa0c",
+  "coverage": "112 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -1225,6 +1225,139 @@
       ],
       "scripts": [
         "scripts/aw_m03y.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03Z",
+      "document": "docs/AW_M03Z_NANOPOROUS_STORAGE_COST_2026-12-29.md",
+      "program": "AW-M03",
+      "records": [
+        "docs/aw_m03z_nanoporous_storage_cost.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03z.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01AA",
+      "document": "docs/AW_M01AA_FROST_DEW_TRANSFER_2026-12-29.md",
+      "program": "AW-M01",
+      "records": [
+        "docs/aw_m01aa_frost_dew_transfer.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01aa.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01AB",
+      "document": "docs/AW_M01AB_BIOFABRIC_FOG_VAPOR_2026-12-29.md",
+      "program": "AW-M01",
+      "records": [
+        "docs/aw_m01ab_biofabric_fog_vapor.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01ab.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04R",
+      "document": "docs/AW_M04R_NAMIB_FOG_QUALITY_2026-12-29.md",
+      "program": "AW-M04",
+      "records": [
+        "docs/aw_m04r_namib_fog_quality.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04r.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04S",
+      "document": "docs/AW_M04S_POLLUTION_QUALITY_GATES_2026-12-29.md",
+      "program": "AW-M04",
+      "records": [
+        "docs/aw_m04s_pollution_quality_gates.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04s.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02X",
+      "document": "docs/AW_M02X_HYBRID_JOINT_FAILURE_2026-12-29.md",
+      "program": "AW-M02",
+      "records": [
+        "docs/aw_m02x_hybrid_joint_failure.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02x.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01AC",
+      "document": "docs/AW_M01AC_CORPUS_QUERY_2026-12-29.md",
+      "program": "AW-M01",
+      "records": [
+        "docs/aw_m01ac_corpus_query.json"
+      ],
+      "scripts": [
+        "scripts/query_aw_corpus.mjs",
+        "scripts/query_aw_corpus.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02Y",
+      "document": "docs/AW_M02Y_DEW_DRAINAGE_TRADEOFF_2026-12-29.md",
+      "program": "AW-M02",
+      "records": [
+        "docs/aw_m02y_dew_drainage_tradeoff.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02y_dew_drainage_tradeoff.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01AD",
+      "document": "docs/AW_M01AD_FOG_CYCLE_RETENTION_2026-12-29.md",
+      "program": "AW-M01",
+      "records": [
+        "docs/aw_m01ad_fog_cycle_retention.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01ad_fog_cycle_retention.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03AA",
+      "document": "docs/AW_M03AA_DAYTIME_FILM_DEW_BOUNDARY_2026-12-29.md",
+      "program": "AW-M03",
+      "records": [
+        "docs/aw_m03aa_daytime_film_dew_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03aa_daytime_film_dew_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04T",
+      "document": "docs/AW_M04T_STORAGE_CHRONOLOGY_2026-12-29.md",
+      "program": "AW-M04",
+      "records": [
+        "docs/aw_m04t_storage_chronology.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04t_storage_chronology.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -2955,6 +3088,197 @@
         "actual_local_water"
       ],
       "declared_status": null
+    },
+    {
+      "path": "docs/aw_m03z_nanoporous_storage_cost.json",
+      "blob": "9b5feab230037952701e9d671e380088383a0517",
+      "top_level_fields": [
+        "source",
+        "reported_outdoor_kg_m2_day",
+        "reported_lab_uptake_kg_kg",
+        "reported_RH_pct",
+        "reported_monthly_cumulative_improvement_pct",
+        "projected_annual_kg_m2",
+        "projected_improvement_pct",
+        "reported_material_USD_m2",
+        "synthetic_days",
+        "synthetic_acceptance",
+        "actual_local_usable_L",
+        "actual_cycle_lifetime",
+        "actual_system_cost"
+      ],
+      "declared_status": null
+    },
+    {
+      "path": "docs/aw_m01aa_frost_dew_transfer.json",
+      "blob": "44b1e1a9695720d28bd42f43aeaedee48f2bf6eb",
+      "top_level_fields": [
+        "source",
+        "period_start",
+        "period_end",
+        "active_nights",
+        "frost_nights",
+        "dew_nights",
+        "reported_cumulative_improvement_pct",
+        "weak_dew_gain_pct_range",
+        "night_cooling_C_range",
+        "synthetic_cost_ratio",
+        "actual_cumulative_L",
+        "actual_missing_nights_reason",
+        "actual_local_L"
+      ],
+      "declared_status": null
+    },
+    {
+      "path": "docs/aw_m01ab_biofabric_fog_vapor.json",
+      "blob": "229b6f1c9a67c5ae59d1707765291dfc4ea6f57e",
+      "top_level_fields": [
+        "source",
+        "reported_vapor_mg_cm2_h",
+        "reported_fog_g_cm2_h",
+        "reported_average_cooling_C",
+        "reported_max_cooling_C",
+        "simulated_other_sample_cooling_C",
+        "synthetic_fog_duty",
+        "actual_inlet_fog_mass",
+        "actual_matched_duration",
+        "actual_usable_L",
+        "local"
+      ],
+      "declared_status": null
+    },
+    {
+      "path": "docs/aw_m04r_namib_fog_quality.json",
+      "blob": "1d694337478e6097824ff28cc7e8c3714cd941c3",
+      "top_level_fields": [
+        "source",
+        "collection_m2",
+        "monthly_mL",
+        "max_EC_mS_cm",
+        "source_referenced_Cr_Cd_Ni_mg_L",
+        "source_referenced_benchmark_mg_L",
+        "copper_unit_ambiguous",
+        "source_still_mL_day",
+        "source_still_EC_less_uS_cm",
+        "discussion_older_projection_8m2_month_gt_L",
+        "actual_still_feed_L",
+        "actual_batch_accepted_L",
+        "actual_local_quality"
+      ],
+      "declared_status": null
+    },
+    {
+      "path": "docs/aw_m04s_pollution_quality_gates.json",
+      "blob": "76e60e47899fc3c86781067216ee7c280a2a236d",
+      "top_level_fields": [
+        "source",
+        "study_scope",
+        "parameters_analyzed",
+        "source_listed_exceedance_types",
+        "source_min_pH",
+        "source_qualitative_correlations",
+        "synthetic_neutral_pH",
+        "synthetic_proxy_cases",
+        "actual_joint_sample_n",
+        "actual_local_quality",
+        "actual_release"
+      ],
+      "declared_status": null
+    },
+    {
+      "path": "docs/aw_m02x_hybrid_joint_failure.json",
+      "blob": "9b60647d885eb359d8fcc2be7d6cb256b98ef00e",
+      "top_level_fields": [
+        "status",
+        "conditional_question",
+        "synthetic_days",
+        "marginal_a_success",
+        "marginal_b_success",
+        "synthetic_service_target",
+        "example_intersection_counts",
+        "actual_joint_delivery_series",
+        "actual_shared_cost",
+        "actual_local_reliability"
+      ],
+      "declared_status": "SYNTHETIC_NOT_MEASURED"
+    },
+    {
+      "path": "docs/aw_m01ac_corpus_query.json",
+      "blob": "20a32fa4a6dc0042173af23372218aba39afb21a",
+      "top_level_fields": [
+        "status",
+        "snapshot_commit",
+        "packets_at_snapshot",
+        "records_at_snapshot",
+        "example_field",
+        "sample_exact_null_paths",
+        "v8_direct_checks",
+        "actual_local_result",
+        "common_corpus_url"
+      ],
+      "declared_status": "TOOLING_AND_ACTUAL_SOURCE_CHECK_NOT_SCIENTIFIC_RESULT"
+    },
+    {
+      "path": "docs/aw_m02y_dew_drainage_tradeoff.json",
+      "blob": "42f1069e75f6bf4077e9bd33c1865f14d5611c4c",
+      "top_level_fields": [
+        "id",
+        "status",
+        "source",
+        "duration_h",
+        "rows",
+        "gauge_noncollection",
+        "actual_local_L",
+        "actual_energy_kWh",
+        "actual_lifetime_cost",
+        "assumptions"
+      ],
+      "declared_status": "source_table_recomputed_chamber_only"
+    },
+    {
+      "path": "docs/aw_m01ad_fog_cycle_retention.json",
+      "blob": "44b25f2a1e4a477b383d2c1f2df2df58470c3475",
+      "top_level_fields": [
+        "status",
+        "source",
+        "duration_per_cycle_h",
+        "rows",
+        "intermediate_cycle_means",
+        "actual_local_L",
+        "actual_field_life_year",
+        "actual_chemical_stability"
+      ],
+      "declared_status": "published_generated_fog_five_cycles"
+    },
+    {
+      "path": "docs/aw_m03aa_daytime_film_dew_boundary.json",
+      "blob": "db8face6ffc98716fd0136625e4a02a75aed93dc",
+      "top_level_fields": [
+        "status",
+        "film",
+        "dew",
+        "synthetic",
+        "actual_local_L",
+        "actual_local_acceptance",
+        "actual_field_cost"
+      ],
+      "declared_status": "reported_outdoor_summary_not_matched"
+    },
+    {
+      "path": "docs/aw_m04t_storage_chronology.json",
+      "blob": "e48339216f2258d651ace2690684c897a952226a",
+      "top_level_fields": [
+        "status",
+        "demand_per_day_L",
+        "initial_L",
+        "capacity_L",
+        "accepted_production_multiset_L",
+        "cases",
+        "actual_local_L",
+        "actual_storage_quality",
+        "actual_storage_cost"
+      ],
+      "declared_status": "synthetic_exhaustive_chronology_not_field"
     }
   ],
   "snapshot_blob_index": {
@@ -3268,6 +3592,40 @@
     "scripts/aw_m02w.test.mjs": "2e2bf5a03ff5af7513cd55b76280b87fce9e72a8",
     "docs/AW_M03Y_PHASE_CHANGE_AGING_BOUNDARY_2026-12-29.md": "23fcc0ed53f397a324761460f568ac1a64d813fb",
     "docs/aw_m03y_phase_change_aging.json": "d9451606fc9223db3df54829a691328a9636c6ee",
-    "scripts/aw_m03y.test.mjs": "cf2360ffcdb933451088b5b3d962ffcc2df8a197"
+    "scripts/aw_m03y.test.mjs": "cf2360ffcdb933451088b5b3d962ffcc2df8a197",
+    "docs/AW_M03Z_NANOPOROUS_STORAGE_COST_2026-12-29.md": "f3f883d57fb04c56e71497b0e74be5945936aa10",
+    "docs/aw_m03z_nanoporous_storage_cost.json": "9b5feab230037952701e9d671e380088383a0517",
+    "scripts/aw_m03z.test.mjs": "d797faa83f7f32f518d4fda8daadccf496c9c68b",
+    "docs/AW_M01AA_FROST_DEW_TRANSFER_2026-12-29.md": "78035b7475cd96ed05e11b491da56d66579ba245",
+    "docs/aw_m01aa_frost_dew_transfer.json": "44b1e1a9695720d28bd42f43aeaedee48f2bf6eb",
+    "scripts/aw_m01aa.test.mjs": "d65489e837fd5731a1797888508532c67cf35503",
+    "docs/AW_M01AB_BIOFABRIC_FOG_VAPOR_2026-12-29.md": "e92f6d52af26fc12c0ddefb9f2ac972966631c3d",
+    "docs/aw_m01ab_biofabric_fog_vapor.json": "229b6f1c9a67c5ae59d1707765291dfc4ea6f57e",
+    "scripts/aw_m01ab.test.mjs": "65786f0d30b6eccdd912f5bb8bbe083ed9a15d61",
+    "docs/AW_M04R_NAMIB_FOG_QUALITY_2026-12-29.md": "aac1ffa893d2c0a8b9a4818de9579acccfe78cc1",
+    "docs/aw_m04r_namib_fog_quality.json": "1d694337478e6097824ff28cc7e8c3714cd941c3",
+    "scripts/aw_m04r.test.mjs": "73f894fbca0cd0db2728aec812fbe854e4a0da77",
+    "docs/AW_M04S_POLLUTION_QUALITY_GATES_2026-12-29.md": "4b61471962998b1a969712471ce6242cf11d87b6",
+    "docs/aw_m04s_pollution_quality_gates.json": "76e60e47899fc3c86781067216ee7c280a2a236d",
+    "scripts/aw_m04s.test.mjs": "02878f46c70dbd8a639c823f7f01c6a48869188a",
+    "docs/AW_M02X_HYBRID_JOINT_FAILURE_2026-12-29.md": "1296e67f0125914a7da5dd9d5380cc48078f8f57",
+    "docs/aw_m02x_hybrid_joint_failure.json": "9b60647d885eb359d8fcc2be7d6cb256b98ef00e",
+    "scripts/aw_m02x.test.mjs": "bfd56856b926ef0208053b5e1b4ef965aa97b06e",
+    "docs/AW_M01AC_CORPUS_QUERY_2026-12-29.md": "4c236b3c6395782436471c490a03fe8e28c37ee8",
+    "docs/aw_m01ac_corpus_query.json": "20a32fa4a6dc0042173af23372218aba39afb21a",
+    "scripts/query_aw_corpus.mjs": "f727c2e8fafdb6d5426a47688f89284a1f8b7433",
+    "scripts/query_aw_corpus.test.mjs": "016effdffa92fa082f007ee1923aec2150e25566",
+    "docs/AW_M02Y_DEW_DRAINAGE_TRADEOFF_2026-12-29.md": "7b1bb82d2ccb9949ea3a41a654fe7130be659d85",
+    "docs/aw_m02y_dew_drainage_tradeoff.json": "42f1069e75f6bf4077e9bd33c1865f14d5611c4c",
+    "scripts/aw_m02y_dew_drainage_tradeoff.test.mjs": "aab958153c27afee0aeceeaffc0dd10b1dc64550",
+    "docs/AW_M01AD_FOG_CYCLE_RETENTION_2026-12-29.md": "03cc110a6bedee58cc0335a46124de1795b42d91",
+    "docs/aw_m01ad_fog_cycle_retention.json": "44b25f2a1e4a477b383d2c1f2df2df58470c3475",
+    "scripts/aw_m01ad_fog_cycle_retention.test.mjs": "e90d194b42a6bde9a59341fee4662f122c52be76",
+    "docs/AW_M03AA_DAYTIME_FILM_DEW_BOUNDARY_2026-12-29.md": "30500b2a2800c3d9c170ba2710226ed6e2f27655",
+    "docs/aw_m03aa_daytime_film_dew_boundary.json": "db8face6ffc98716fd0136625e4a02a75aed93dc",
+    "scripts/aw_m03aa_daytime_film_dew_boundary.test.mjs": "2e29005aebcb7a27c265ff4bbaa5f61fbf48bed0",
+    "docs/AW_M04T_STORAGE_CHRONOLOGY_2026-12-29.md": "b00641e24a453c7aefe459b479ddf4a65c897b13",
+    "docs/aw_m04t_storage_chronology.json": "e48339216f2258d651ace2690684c897a952226a",
+    "scripts/aw_m04t_storage_chronology.test.mjs": "7d7db244fcd7096e1ccca213c3bc30e618a2b0e6"
   }
 }
