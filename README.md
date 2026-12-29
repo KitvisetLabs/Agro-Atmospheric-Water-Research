@@ -623,3 +623,5 @@ Use [CITATION.cff](CITATION.cff) for the owner-led original research repository 
 - [AW-G03AI: Dual utility acceptance and avoided cooling cost gate](docs/AW_G03AI_DUAL_UTILITY_ACCEPTED_COST.md) — quality-denominator and cooling allocation sensitivity.
 
 - [AW-M03BM: Early hydrogel prototype field scaling boundary](docs/AW_M03BM_EARLY_HYDROGEL_FIELD_SCALE.md) — measured single release and conditional material scaling.
+
+- [AW-M02BH: Passive solar device measured water recovery and area scope](docs/AW_M02BH_PASSIVE_DEVICE_RECOVERY.md) — field liquid recovery and outer footprint distinct from reported solar area.

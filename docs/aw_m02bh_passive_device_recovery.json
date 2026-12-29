@@ -1,0 +1,24 @@
+{
+  "source": "https://doi.org/10.1002/ntls.20220038",
+  "outer_m": [
+    0.32,
+    0.32
+  ],
+  "dry_sorbent_g": 101.9,
+  "device_mass_g": 3010,
+  "field_gain_g": 147.73,
+  "field_liquid_ml": 89,
+  "early_liquid_ml": 60,
+  "field_range_g_day": [
+    75,
+    105
+  ],
+  "reported_area_values": [
+    1339.3,
+    1399.28
+  ],
+  "conditional_recovery": 0.6024504163000068,
+  "conditional_outer_area_max_ml_m2_day": 1025.390625,
+  "actual_solar_area_m2": null,
+  "actual_accepted_l": null
+}

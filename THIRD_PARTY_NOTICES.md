@@ -819,3 +819,6 @@ Tiwari et al. (2025), [dual utility AWG](https://doi.org/10.1002/ep.70099), abst
 
 ## AW-M03BM sources
 Li, Shi, Alsaedi, Wu, Shi & Wang (2018), [Hybrid Hydrogel with High Water Vapor Harvesting Capacity for Deployable Solar-Driven Atmospheric Water Generator](https://doi.org/10.1021/acs.est.8b02852), ES&T 52 11367–11377. PubMed abstract and ACS publication; license unverified; factual values and original calculations only. Accessed 2026-12-29.
+
+## AW-M02BH sources
+C. Li, Pan, Ying, Shan, R. Wang, Zhang & J. Wang (2022/2023), [Atmospheric water harvesting with scale-up potentials using natural sunlight and passive cooling](https://doi.org/10.1002/ntls.20220038), [publisher PDF mirror, pp8–9](https://d-nb.info/1275663605/34#page=9), CC BY notice; original arithmetic, no figures copied. Accessed 2026-12-29.

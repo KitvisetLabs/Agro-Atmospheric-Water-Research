@@ -860,3 +860,6 @@
 
 ## 2026-12-29 — AW-M03BM Early hydrogel prototype field scaling boundary
 - [Early hydrogel prototype field scaling boundary](docs/AW_M03BM_EARLY_HYDROGEL_FIELD_SCALE.md): derived proportional 5.25 kg sorbent requirement for single 3kg release.
+
+## 2026-12-29 — AW-M02BH Passive solar device measured water recovery and area scope
+- [Passive solar device measured water recovery and area scope](docs/AW_M02BH_PASSIVE_DEVICE_RECOVERY.md): source p8–9 measured 147.73g gain and 89mL liquid; gross field range distinct from normalized claims.
