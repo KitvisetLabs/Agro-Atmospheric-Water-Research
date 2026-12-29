@@ -363,3 +363,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M02AE IN_PROGRESS: [Sorbent lifetime cycles: methodological correction and duty mismatch](docs/AW_M02AE_SORBENT_DUTY_KPI_2026-12-29.md); record complete comparable seven indicators and actual use-cycle severity, do not treat equilibrium or static lifetime as dynamic proof.
 
 - AW-M01AI IN_PROGRESS: [Field dew wiping: added water versus added energy and maintenance](docs/AW_M01AI_DEW_WIPING_INCREMENTAL_COST_2026-12-29.md); resolve 85/88-day conflict, excluded nights and local maintenance/quality before LCOW.
+
+- AW-M03AJ IN_PROGRESS: [Membrane seasonal economics and volume-weighted cost](docs/AW_M03AJ_MEMBRANE_SEASONAL_WEIGHTING_2026-12-29.md); retrieve monthly output and total costs with usable-water losses and membrane replacement observations.

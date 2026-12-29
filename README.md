@@ -376,3 +376,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M02AE: Sorbent lifetime cycles: methodological correction and duty mismatch](docs/AW_M02AE_SORBENT_DUTY_KPI_2026-12-29.md) — published characterization guideline corrected method footnotes, connects measured 192-cycle result to distinct duty and lifetime demands.
 
 - [AW-M01AI: Field dew wiping: added water versus added energy and maintenance](docs/AW_M01AI_DEW_WIPING_INCREMENTAL_COST_2026-12-29.md) — Finland paired panel source; failure coverage and incremental cost hurdle.
+
+- [AW-M03AJ: Membrane seasonal economics and volume-weighted cost](docs/AW_M03AJ_MEMBRANE_SEASONAL_WEIGHTING_2026-12-29.md) — Chad simulated seasonal endpoints demonstrate denominator and fixed-cost boundaries.

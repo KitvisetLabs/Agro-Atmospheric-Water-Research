@@ -465,3 +465,6 @@
 
 ## 2026-12-29 — AW-M01AI Field dew wiping: added water versus added energy and maintenance
 - [Field dew wiping: added water versus added energy and maintenance](docs/AW_M01AI_DEW_WIPING_INCREMENTAL_COST_2026-12-29.md): 6.67 versus best unwiped 5.09 mm gives 1.536 L per panel extra, not 70% versus best alternative; modeled energy and cost may reverse adoption.
+
+## 2026-12-29 — AW-M03AJ Membrane seasonal economics and volume-weighted cost
+- [Membrane seasonal economics and volume-weighted cost](docs/AW_M03AJ_MEMBRANE_SEASONAL_WEIGHTING_2026-12-29.md): Source modeled 3.3–32.5 US cents/L; synthetic paired 2/20 m³ daily extremes give 5.95 cents/L pooled vs 17.9 unweighted; not annual field cost.

@@ -447,3 +447,6 @@ Original source navigation tool; uses only existing indexed records and owner co
 
 ## AW-M01AI sources
 - S. Moradi Zavie Kord, J. Tuure, M. Räsänen, S. Galambosi, L. Alakukku, Agricultural and Forest Meteorology 375 (2025) 110891, https://doi.org/10.1016/j.agrformet.2025.110891 ; published version, CC BY-NC 4.0 https://creativecommons.org/licenses/by-nc/4.0/ ; accessed 2026-12-29. Derived arithmetic and factual observations only, no images, prose, code or data redistribution; no commercial license inferred.
+
+## AW-M03AJ sources
+- Marina Micari, Xuekui Duan, Kumar Varoon Agrawal (2023), Journal of Membrane Science 672, 121437, https://doi.org/10.1016/j.memsci.2023.121437 ; CC BY-NC-ND 4.0 https://creativecommons.org/licenses/by-nc-nd/4.0/ ; accessed 2026-12-29. Citation of factual values, original arithmetic only; no source figures, text, model code or datasets redistributed.

@@ -1,0 +1,59 @@
+{
+  "status": "MODEL_SOURCE_PLUS_SYNTHETIC_WEIGHTING_NOT_FIELD",
+  "source": {
+    "creator": "Micari, Duan, Agrawal",
+    "version": "2023 Journal of Membrane Science 672:121437",
+    "doi": "10.1016/j.memsci.2023.121437",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0376738823000935",
+    "license": "CC BY-NC-ND 4.0",
+    "locator": "§2 economic model, §3.1, §3.4 Figure 7 and conclusion",
+    "accessed": "2026-12-29"
+  },
+  "model": {
+    "vapor_molar_fraction_pct": [
+      0.8,
+      3
+    ],
+    "liquid_m3_day_range": [
+      2,
+      20
+    ],
+    "cost_USD_L_range": [
+      0.033,
+      0.325
+    ],
+    "membrane_area_m2": 2800,
+    "replace_years_assumption": 5,
+    "PV_cost_2019_USD_kWh": 0.068,
+    "fixed_op_fraction": 0.07,
+    "reported_months_under_005": 6
+  },
+  "synthetic": {
+    "days_equal": 1,
+    "pairs": [
+      {
+        "L": 2000,
+        "p": 0.325
+      },
+      {
+        "L": 20000,
+        "p": 0.033
+      }
+    ],
+    "quality_recovery": 0.8,
+    "not_paired_source_observations": true
+  },
+  "result": {
+    "worst_best_ratio": 9.848484848484848,
+    "unweighted_USD_L": 0.179,
+    "pooled_USD_L": 0.05954545454545455,
+    "pooled_80pct_USD_L": 0.07443181818181818
+  },
+  "gates": {
+    "field_validation": false,
+    "monthwise_actual": false,
+    "local_energy_price": false,
+    "verified_life": false,
+    "qualified_quality": false
+  }
+}
