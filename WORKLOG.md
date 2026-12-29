@@ -442,3 +442,6 @@
 
 ## 2026-12-29 — AW-M03AG Hybrid aero-sorption and desalination: field rate and life-cycle functional unit
 - [Hybrid aero-sorption and desalination: field rate and life-cycle functional unit](docs/AW_M03AG_HYBRID_LCA_WATER_ORIGIN_2026-12-29.md): reported 2.7±.3L/day/0.25m2; modeled 10L/m2/day ten years gives 36.5m3 and 17.4/36.5=.477 kg/m3 conditional; half new-air share doubles normalized burden.
+
+## 2026-12-29 — AW-G03R Chulamani regional water and rice source conflicts: AWG demand gate
+- [Chulamani regional water and rice source conflicts: AWG demand gate](docs/AW_G03R_KC_DISTRICT_SOURCE_GATE_2026-12-29.md): KC-R49/R50 provisional extracts, three well count interpretations and 11.7% area denominator difference; no actual capacity or cross-site transfer.

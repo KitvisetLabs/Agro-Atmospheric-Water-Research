@@ -1,0 +1,26 @@
+{
+  "status": "cross_repo_provisional_extraction_conflicts_not_local_supply",
+  "source": "https://mahasarakham.doae.go.th/yangsisurat/wp-content/uploads/2025/08/%E0%B9%81%E0%B8%9C%E0%B8%99%E0%B8%9E%E0%B8%B1%E0%B8%92%E0%B8%99%E0%B8%B2%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%80%E0%B8%81%E0%B8%A9%E0%B8%95%E0%B8%A3%E0%B8%A3%E0%B8%B0%E0%B8%94%E0%B8%B1%E0%B8%9A%E0%B8%AD%E0%B8%B3%E0%B9%80%E0%B8%A0%E0%B8%AD%E0%B8%A2%E0%B8%B2%E0%B8%87%E0%B8%AA%E0%B8%B5%E0%B8%AA%E0%B8%B8%E0%B8%A3%E0%B8%B2%E0%B8%8A-68.pdf#page=73",
+  "KC_R49": "0094415f4bb87f479f655b14977131a9482fe750",
+  "KC_R50": "0c816872163906c48e93dd8603f0694cdd925958",
+  "well_counts": {
+    "reported": 333,
+    "printed_sum": 323,
+    "chart_candidate": 363
+  },
+  "table22_area_rai": {
+    "reported": 82374.03,
+    "row_sum": 92011.84
+  },
+  "na_phu_literal": {
+    "area_rai": 10555.56,
+    "tons": 438.72,
+    "reported_ton_per_rai": 0.4
+  },
+  "actual_local_L": null,
+  "actual_asset_count": null,
+  "actual_site_supply": null,
+  "actual_crop_demand": null,
+  "visual_verified": false,
+  "site_scope": "Yang Si Surat/Na Phu, Maha Sarakham is KC; Na Pho, Buri Ram is AWG not the same site"
+}

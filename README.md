@@ -362,3 +362,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-G03Q: Greenhouse evaporative recycle: released mass versus net new atmospheric water](docs/AW_G03Q_GREENHOUSE_NEW_WATER_BOUNDARY_2026-12-29.md) — 24 seedlings over seven days, drip from stored water on day four; gross 3.03g/g/day release cannot identify new outside water.
 
 - [AW-M03AG: Hybrid aero-sorption and desalination: field rate and life-cycle functional unit](docs/AW_M03AG_HYBRID_LCA_WATER_ORIGIN_2026-12-29.md) — reported field hybrid volume and modeled life-cycle unit are distinct; atmospheric share and unit basis remain unresolved.
+
+- [AW-G03R: Chulamani regional water and rice source conflicts: AWG demand gate](docs/AW_G03R_KC_DISTRICT_SOURCE_GATE_2026-12-29.md) — reciprocal exact KC district extracts disagree on area, wells and implied productivity; do not size water systems from unvalidated counts.

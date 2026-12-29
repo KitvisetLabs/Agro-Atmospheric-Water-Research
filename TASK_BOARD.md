@@ -349,3 +349,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-G03Q IN_PROGRESS: [Greenhouse evaporative recycle: released mass versus net new atmospheric water](docs/AW_G03Q_GREENHOUSE_NEW_WATER_BOUNDARY_2026-12-29.md); measure initial/end stores, new atmospheric input, recycled ET, rain and delivered accepted volume separately.
 
 - AW-M03AG IN_PROGRESS: [Hybrid aero-sorption and desalination: field rate and life-cycle functional unit](docs/AW_M03AG_HYBRID_LCA_WATER_ORIGIN_2026-12-29.md); obtain separate feed-water source mass balances, actual daily output, material life, qualified acceptance and complete paid inventory.
+
+- AW-G03R IN_PROGRESS: [Chulamani regional water and rice source conflicts: AWG demand gate](docs/AW_G03R_KC_DISTRICT_SOURCE_GATE_2026-12-29.md); verify visual tables and district registry, independently measured actual water needs and qualified existing supply; Na Pho and Na Phu distinct.
