@@ -177,3 +177,6 @@ Do not interpret an empty table as confirmation that the repository contains no 
 
 ## AW-M02L sources
 - E072 Fu-Yao Zhong, Chao-Yang Guo, Zai-Dong Shao, Lu-Bing Zhong, George Zheng Chen, Yaoyao Zheng, John L. Zhou, Yu-Ming Zheng, Jun He, [Advanced Science e78196 (2026)](https://doi.org/10.1002/advs.78196), [PMC full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC13643102/), CC BY publisher PDF notice, §3.4, limited facts and independent arithmetic. Data by request not acquired; no procedures or figures reprinted. Accessed 2026-12-29.
+
+## AW-M03N sources
+- E073 Yuechao Chao, Junwei Liu, Zhihua Zhou, Hailu Wei, Guo Li, Xueqing Yang, Cheng Wang, Yahui Du, Jinyue Yan, [Chemical Engineering Journal 534,175276 (2026)](https://doi.org/10.1016/j.cej.2026.175276), publisher abstract/highlights and introduction, full article gated and rights unverified; limited facts and independent calculations, no recipes or source data. Accessed 2026-12-29.

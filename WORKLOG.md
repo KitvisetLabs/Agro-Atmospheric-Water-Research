@@ -178,3 +178,6 @@
 
 ## 2026-12-29 — AW-M02L Three-bed event counts and sorption kinetics versus field rate
 - [Three-bed event counts and sorption kinetics versus field rate](docs/AW_M02L_THREE_BED_EVENT_BOUNDARY_2026-12-29.md): Zhong et al. 2026 §3.4, conditional sorption amount and field rate contrasts.
+
+## 2026-12-29 — AW-M03N Membrane storage long-run projection and cost boundary
+- [Membrane storage long-run projection and cost boundary](docs/AW_M03N_MEMBRANE_PROJECTION_COST_2026-12-29.md): Chao et al. 2026 reported field and projections distinguished; independent conditional annual yield and cost.

@@ -1,0 +1,36 @@
+{
+  "source": {
+    "doi": "10.1016/j.cej.2026.175276",
+    "RH90_uptake_g_g": 8.07,
+    "field_daily_kg_m2": 1.09,
+    "month_cumulative_increase_percent": 154.11,
+    "projected_annual_kg_m2_highlights": 1878,
+    "projected_annual_kg_m2_abstract": 1880,
+    "projected_annual_increase_percent": 120.2,
+    "material_cost_USD_m2": 16.94,
+    "exact_projected_site": null,
+    "field_period_raw": null,
+    "actual_lifetime": null
+  },
+  "derived": {
+    "naive_constant_daily_annual_kg_m2": 397.85,
+    "projection_to_constant_rate_ratio": 4.7203719994972975,
+    "month_comparison_factor": 2.5411,
+    "projection_comparison_factor": 2.202,
+    "conditional_1year_cost_const_daily": 0.04257886137991705,
+    "conditional_1year_cost_projected": 0.009020234291799788
+  },
+  "synthetic": {
+    "accepted_share": 0.6,
+    "active_day_fraction": 0.5,
+    "conditional_gross_kg_m2": 198.925,
+    "conditional_accepted_kg_m2": 119.355,
+    "conditional_material_per_accepted_kg": 0.14192953793305685
+  },
+  "local": {
+    "actual_quality": null,
+    "actual_cost": null,
+    "actual_durability": null,
+    "actual_field_rate": null
+  }
+}

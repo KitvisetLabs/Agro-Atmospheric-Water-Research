@@ -185,3 +185,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M04J IN_PROGRESS: [Cross-site treated-water claims and source verification](docs/AW_M04J_INDIAN_SNAPSHOT_QUALITY_2026-12-29.md); selected physical/microbial comparator checks and DOI/list discrepancies; no local approval or independent standard claim.
 
 - AW-M02L IN_PROGRESS: [Three-bed event counts and sorption kinetics versus field rate](docs/AW_M02L_THREE_BED_EVENT_BOUNDARY_2026-12-29.md); source material and device time-bound arithmetic and contrasting outdoor observations, no primary data pooled.
+
+- AW-M03N IN_PROGRESS: [Membrane storage long-run projection and cost boundary](docs/AW_M03N_MEMBRANE_PROJECTION_COST_2026-12-29.md); source calendar/storage context and toy usable-yield/cost thresholds; actual material life/paid cost null.
