@@ -256,3 +256,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-G03G: Greenhouse tomato water recycling versus new atmospheric supply](docs/AW_G03G_TOMATO_RECYCLING_MASS_BALANCE_2026-12-29.md) — actual pot trial irrigation reduction and identified recycle pathway; no unmeasured net atmospheric credit.
 
 - [AW-M03T: Membrane-microchannel seasonal yield and LCOW sensitivity](docs/AW_M03T_MEMBRANE_SEASONAL_COST_2026-12-29.md) — paired experimental concentration response, modeled seasonal low and cost inversion.
+
+- [AW-M04O: Aerogel microbial reduction and evidence endpoint separation](docs/AW_M04O_AEROGEL_BIOLOGICAL_SCOPE_2026-12-29.md) — source bacterial inactivation and limited cell/animal endpoints are not universal pathogen clearance.

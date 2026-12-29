@@ -1,0 +1,22 @@
+{
+  "source": "https://doi.org/10.1038/s44221-026-00592-2",
+  "source_version": "2026-03-06",
+  "source_scope": "abstract",
+  "reported_uptake_g_g": 6,
+  "reported_rate_g_g_h": 1.78,
+  "reported_RH_pct": 95,
+  "reported_inactivation_lower_pct": 90,
+  "source_inactivation_strictly_greater": true,
+  "source_cell_growth_reported": true,
+  "source_rat_tissue_damage_absent_reported": true,
+  "source_human_clearance_observed": false,
+  "source_full_analyte_panel": null,
+  "source_detection_limits": null,
+  "source_storage_duration": null,
+  "synthetic_remaining_shares": [
+    0.09,
+    0.001,
+    0
+  ],
+  "actual_site": null
+}

@@ -274,3 +274,6 @@
 
 ## 2026-12-29 — AW-M03T Membrane-microchannel seasonal yield and LCOW sensitivity
 - [Membrane-microchannel seasonal yield and LCOW sensitivity](docs/AW_M03T_MEMBRANE_SEASONAL_COST_2026-12-29.md): measured rate contrast independent of scenario simulation, cost units, fixed-cost seasonal and denominator stress.
+
+## 2026-12-29 — AW-M04O Aerogel microbial reduction and evidence endpoint separation
+- [Aerogel microbial reduction and evidence endpoint separation](docs/AW_M04O_AEROGEL_BIOLOGICAL_SCOPE_2026-12-29.md): primary author abstract and metadata boundary, independent reduction-versus-residual nonidentifiability without experimental instructions.

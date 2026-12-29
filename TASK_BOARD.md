@@ -245,3 +245,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-G03G IN_PROGRESS: [Greenhouse tomato water recycling versus new atmospheric supply](docs/AW_G03G_TOMATO_RECYCLING_MASS_BALANCE_2026-12-29.md); obtain matched irrigation and outside-air/inventory/evapotranspiration balances, life and paid total costs.
 
 - AW-M03T IN_PROGRESS: [Membrane-microchannel seasonal yield and LCOW sensitivity](docs/AW_M03T_MEMBRANE_SEASONAL_COST_2026-12-29.md); verify full validation and model boundary and actual field lifespan/accepted output before local costs.
+
+- AW-M04O IN_PROGRESS: [Aerogel microbial reduction and evidence endpoint separation](docs/AW_M04O_AEROGEL_BIOLOGICAL_SCOPE_2026-12-29.md); obtain independent validated intended-use analyte measurements and storage recurrence evidence.

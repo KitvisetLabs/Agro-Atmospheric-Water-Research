@@ -270,3 +270,6 @@ Peng et al., Adv Compos Hybrid Mater 9,250 (2026), https://doi.org/10.1007/s4211
 
 ## AW-M03T sources
 Xu, Jin, Gong, Sun, Wu & Zhai, Applied Thermal Engineering 288,129659 (2026), https://doi.org/10.1016/j.applthermaleng.2025.129659; publisher preview and model/economics snippets only, rights unverified, numerical facts and independent analysis.
+
+## AW-M04O sources
+Cheng et al., Nature Water 4,348–359 (2026), https://doi.org/10.1038/s44221-026-00592-2, publisher abstract only; Crossmark https://crossmark.crossref.org/dialog/?doi=10.1038%2Fs44221-026-00592-2; rights unverified, limited factual claims only.
