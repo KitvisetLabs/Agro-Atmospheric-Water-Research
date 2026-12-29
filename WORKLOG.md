@@ -926,3 +926,6 @@
 
 ## 2026-12-30 — AW-M03BQ Microbead wash-induced uptake and retention scope
 - [Microbead wash-induced uptake and retention scope](docs/AW_M03BQ_MICROBEAD_WASH_UPTAKE.md): paired first-hour uptake drop varies by formulation; water immersion uptake not salt mass.
+
+## 2026-12-30 — AW-G03AN Peak and annual cost display intervals
+- [Peak and annual cost display intervals](docs/AW_G03AN_COST_DISPLAY_INTERVAL_SCOPE.md): Agrawal/Kumar (2025) peak cost highlight and abstract imply different conditional daily cost intervals..

@@ -885,3 +885,6 @@ Echeverría, Domínguez, Villacís & Violette (2020), [Fog harvesting potential 
 
 ## AW-M03BQ sources
 Lee, Nah, Wang, Chi, Kim, Zhang & Yang (2025), [Highly Scalable, Raspberry-Like Microbeads](https://doi.org/10.1002/adfm.202506725), publisher Fig3 text, reuse terms not confirmed, original arithmetic only. Accessed 2026-12-30 ICT.
+
+## AW-G03AN sources
+Agrawal and Kumar (2025), DOI https://doi.org/10.1016/j.jwpe.2025.108237 (bibliographic citation and derived arithmetic only).
