@@ -220,3 +220,6 @@
 
 ## 2026-12-29 — AW-M01S Steel fog mesh rate versus supplied fog fraction
 - [Steel fog mesh rate versus supplied fog fraction](docs/AW_M01S_STEEL_MESH_FOG_FRACTION_2026-12-29.md): recomputed reported rate and laboratory daily normalization; no field extrapolation or chemical process.
+
+## 2026-12-29 — AW-M03Q Continuous sorption global model screening and grid denominator
+- [Continuous sorption global model screening and grid denominator](docs/AW_M03Q_GLOBAL_SORPTION_SCREEN_2026-12-29.md): source ambiguity and explicit synthetic truth table; land/district mismatch and conditional inclusion-exclusion.

@@ -222,3 +222,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M02O: Evaporative augmentation and imported-water boundary](docs/AW_M02O_EVAPORATIVE_AUGMENTATION_BOUNDARY_2026-12-29.md) — field device-specific direction reverses and groundwater input prevents net atmospheric inference.
 
 - [AW-M01S: Steel fog mesh rate versus supplied fog fraction](docs/AW_M01S_STEEL_MESH_FOG_FRACTION_2026-12-29.md) — paired lab coating results with adverse copper outcome and generated-fog denominator.
+
+- [AW-M03Q: Continuous sorption global model screening and grid denominator](docs/AW_M03Q_GLOBAL_SORPTION_SCREEN_2026-12-29.md) — global modeled water/energy eligibility differs with boolean gate, denominator and overlap.

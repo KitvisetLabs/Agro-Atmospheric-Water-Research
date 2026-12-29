@@ -211,3 +211,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M02O IN_PROGRESS: [Evaporative augmentation and imported-water boundary](docs/AW_M02O_EVAPORATIVE_AUGMENTATION_BOUNDARY_2026-12-29.md); measure all imported water, inventory, auxiliary energy and paired accepted outputs before local comparison.
 
 - AW-M01S IN_PROGRESS: [Steel fog mesh rate versus supplied fog fraction](docs/AW_M01S_STEEL_MESH_FOG_FRACTION_2026-12-29.md); obtain natural-fog paired collected volumes, coating durability, leachate and paid cost per accepted liter.
+
+- AW-M03Q IN_PROGRESS: [Continuous sorption global model screening and grid denominator](docs/AW_M03Q_GLOBAL_SORPTION_SCREEN_2026-12-29.md); obtain original implementation and grid weights; verify seasonal gate and separate local measured cost.

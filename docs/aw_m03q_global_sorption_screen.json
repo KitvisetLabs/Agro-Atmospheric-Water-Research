@@ -1,0 +1,44 @@
+{
+  "source": "https://doi.org/10.1016/j.isci.2025.112160",
+  "fulltext": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11964679/",
+  "source_year": 2022,
+  "grid_deg": [
+    0.625,
+    0.5
+  ],
+  "sorbents_screened": 12,
+  "selected_hydrogels": 3,
+  "min_swy_g_g": 0.08,
+  "max_rsd": 0.5,
+  "passive_pct": 39.53,
+  "active_pct": 55.27,
+  "source_denominator_abstract": "districts",
+  "source_denominator_results": "land area / continent",
+  "implementation_gate_verified": false,
+  "source_reported_min_energy_MJ_kg": [
+    0.3,
+    1.4
+  ],
+  "model_replacement_assumption": "no sorbent replacement in year",
+  "synthetic": [
+    {
+      "min": 0.1,
+      "rsd": 0.4
+    },
+    {
+      "min": 0.01,
+      "rsd": 0.4
+    },
+    {
+      "min": 0.1,
+      "rsd": 0.8
+    },
+    {
+      "min": 0.01,
+      "rsd": 0.8
+    }
+  ],
+  "local_field": null,
+  "actual_whole_energy": null,
+  "actual_LCOW": null
+}

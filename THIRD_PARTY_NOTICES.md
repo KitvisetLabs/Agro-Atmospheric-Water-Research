@@ -219,3 +219,6 @@ Kgatla, Gidudu, Chirwa, Water 14(19), 2983 (2022), https://doi.org/10.3390/w1419
 
 ## AW-M01S sources
 Sartipizadeh et al., Advanced Engineering Materials 2025, 2402378, https://doi.org/10.1002/adem.202402378; CC Attribution as stated in publisher PDF; no figures, chemical instructions or text imported.
+
+## AW-M03Q sources
+Ying et al. iScience 28(4),112160 (2025), https://doi.org/10.1016/j.isci.2025.112160, public full text at https://pmc.ncbi.nlm.nih.gov/articles/PMC11964679/; exact license not verified, facts and independent checks only.
