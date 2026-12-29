@@ -193,3 +193,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M03M: Original Morocco project cost source-chain audit](docs/AW_M03M_MOROCCO_COST_CHAIN_2026-12-29.md) — historical area denominator differs between original project and subsequent review.
 
 - [AW-M04J: Cross-site treated-water claims and source verification](docs/AW_M04J_INDIAN_SNAPSHOT_QUALITY_2026-12-29.md) — actual published single samples, yeast/pH exceptions and missing analyte records.
+
+- [AW-M02L: Three-bed event counts and sorption kinetics versus field rate](docs/AW_M02L_THREE_BED_EVENT_BOUNDARY_2026-12-29.md) — actual multi-bed study distinguishes individual cycles, fractional and absolute uptake.

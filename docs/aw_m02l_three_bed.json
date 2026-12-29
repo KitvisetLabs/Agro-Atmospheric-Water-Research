@@ -1,0 +1,68 @@
+{
+  "source": {
+    "doi": "10.1002/advs.78196",
+    "kinetics": {
+      "RH70_equilibrium_g_g_approx": 2.4,
+      "RH70_fraction_90min_lower_approx": 0.85,
+      "RH90_equilibrium_g_g_approx": 4.2,
+      "RH90_fraction_90min_approx": 0.7
+    },
+    "lab": {
+      "output_L_m2": 3.47,
+      "hours": 8,
+      "RH_percent": 90,
+      "beds": 3
+    },
+    "outdoorA": {
+      "date": "2025-10-15",
+      "output_L_m2_day": 1.62,
+      "hours": 9,
+      "bed_events": 9,
+      "RH_percent_range": [
+        60,
+        65
+      ]
+    },
+    "outdoorB": {
+      "date": "2026-08-06",
+      "output_L_m2_day": 1.964,
+      "hours": null,
+      "RH_percent_range": [
+        63,
+        73
+      ]
+    },
+    "area_definition_exact": null,
+    "per_bed_event_log": null,
+    "pooled_replicates": false,
+    "microbial_challenge": false
+  },
+  "derived": {
+    "RH70_amount_at_fraction_approx": 2.04,
+    "RH90_amount_at_fraction_approx": 2.94,
+    "lab_rate_L_m2_h": 0.43375,
+    "field_A_rate_L_m2_h": 0.18000000000000002,
+    "field_A_vs_lab_rate_ratio": 0.414985590778098,
+    "field_B_vs_A_daily_ratio": 1.2123456790123457,
+    "mean_events_per_bed": 3
+  },
+  "synthetic": {
+    "same_9_event_counts": [
+      3,
+      3,
+      3
+    ],
+    "different_9_event_counts": [
+      4,
+      3,
+      2
+    ]
+  },
+  "local": {
+    "actual_footprint": null,
+    "actual_cycle_schedule": null,
+    "actual_water": null,
+    "quality": null,
+    "LCOW": null
+  }
+}

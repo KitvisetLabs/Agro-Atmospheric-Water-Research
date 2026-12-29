@@ -175,3 +175,6 @@
 
 ## 2026-12-29 — AW-M04J Cross-site treated-water claims and source verification
 - [Cross-site treated-water claims and source verification](docs/AW_M04J_INDIAN_SNAPSHOT_QUALITY_2026-12-29.md): Das et al. 2026 Tables 1–3 audited, metadata inconsistency, lab scope; Merlet et al. actual extreme raw-condensate context.
+
+## 2026-12-29 — AW-M02L Three-bed event counts and sorption kinetics versus field rate
+- [Three-bed event counts and sorption kinetics versus field rate](docs/AW_M02L_THREE_BED_EVENT_BOUNDARY_2026-12-29.md): Zhong et al. 2026 §3.4, conditional sorption amount and field rate contrasts.

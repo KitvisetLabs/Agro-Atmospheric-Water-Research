@@ -183,3 +183,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M03M IN_PROGRESS: [Original Morocco project cost source-chain audit](docs/AW_M03M_MOROCCO_COST_CHAIN_2026-12-29.md); trace original project and source-chain, correct previous unsupported Boolean to unknown; all local paid inputs null.
 
 - AW-M04J IN_PROGRESS: [Cross-site treated-water claims and source verification](docs/AW_M04J_INDIAN_SNAPSHOT_QUALITY_2026-12-29.md); selected physical/microbial comparator checks and DOI/list discrepancies; no local approval or independent standard claim.
+
+- AW-M02L IN_PROGRESS: [Three-bed event counts and sorption kinetics versus field rate](docs/AW_M02L_THREE_BED_EVENT_BOUNDARY_2026-12-29.md); source material and device time-bound arithmetic and contrasting outdoor observations, no primary data pooled.
