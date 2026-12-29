@@ -680,3 +680,6 @@
 
 ## 2026-12-29 — AW-M04AH Kutch dew water quality and acceptance gates
 - [Kutch dew water quality and acceptance gates](docs/AW-M04AH-KUTCH-DEW-QUALITY-2026-12-29.md): pH and TDS independent; no sterility from single historical sample.
+
+## 2026-12-29 — AW-M01AU Scallop origami fog array rate versus small-sample peak
+- [Scallop origami fog array rate versus small-sample peak](docs/AW-M01AU-ORIGAMI-FOG-ARRAY-SCALE-2026-12-29.md): unit conversion and conditional array ratio expose scale gap.

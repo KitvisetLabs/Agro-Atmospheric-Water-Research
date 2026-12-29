@@ -639,3 +639,6 @@ Sharan et al. 2011 https://doi.org/10.1016/j.jhydrol.2011.05.019, https://www.de
 
 ## AW-M04AH sources
 Sharan et al. 2011 Journal of Hydrology, https://doi.org/10.1016/j.jhydrol.2011.05.019, https://www.desertcultivation.org/files/Dokument/stkond.pdf#page=10 Table 3, accessed 2026-12-29. All rights reserved; numeric facts only; no reproduction of table.
+
+## AW-M01AU sources
+Xinran Dong, Wei Liu, Yuxin Song, Xiongfeng Zhou, Cong Wang, Ji-An Duan, ACS Applied Materials & Interfaces (2026) 18, 25440–25450, https://doi.org/10.1021/acsami.6c01553, https://pubmed.ncbi.nlm.nih.gov/42014345/, accessed 2026-12-29. Publisher abstract only; no figure or text copy.

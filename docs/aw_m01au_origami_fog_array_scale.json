@@ -1,0 +1,16 @@
+{
+  "status": "SOURCE_ABSTRACT_CONDITIONAL",
+  "source": "https://doi.org/10.1021/acsami.6c01553",
+  "peak_mg_cm2_h": 1797.29,
+  "stable_mg_cm2_h": 1600,
+  "stable_h": 10,
+  "array_m2": 0.4,
+  "array_h": 2,
+  "array_g": 2641.71,
+  "relative_gain_planar": 1.19,
+  "relative_gain_micro": 0.52,
+  "germination_fraction": 1,
+  "germination_days": 3,
+  "actual_matched_scale_efficiency": null,
+  "actual_accepted_cost": null
+}

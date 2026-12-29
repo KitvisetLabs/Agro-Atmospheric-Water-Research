@@ -487,3 +487,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M03AY IN_PROGRESS: [Kutch dew-only versus combined rain cost denominator](docs/AW-M03AY-KUTCH-DEW-RAIN-COST-2026-12-29.md); separate lifecycle cost allocation and accepted volume for each source.
 
 - AW-M04AH IN_PROGRESS: [Kutch dew water quality and acceptance gates](docs/AW-M04AH-KUTCH-DEW-QUALITY-2026-12-29.md); obtain repeat paired raw and treated tests by intended use.
+
+- AW-M01AU IN_PROGRESS: [Scallop origami fog array rate versus small-sample peak](docs/AW-M01AU-ORIGAMI-FOG-ARRAY-SCALE-2026-12-29.md); verify fog source, collector area conventions, paired array and single measurements.

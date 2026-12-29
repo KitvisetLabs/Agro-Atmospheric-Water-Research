@@ -500,3 +500,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M03AY: Kutch dew-only versus combined rain cost denominator](docs/AW-M03AY-KUTCH-DEW-RAIN-COST-2026-12-29.md) — same historical model separates measured dew, assumed output and rain-only additions.
 
 - [AW-M04AH: Kutch dew water quality and acceptance gates](docs/AW-M04AH-KUTCH-DEW-QUALITY-2026-12-29.md) — historic pH fails source comparator despite several ions within reported limits.
+
+- [AW-M01AU: Scallop origami fog array rate versus small-sample peak](docs/AW-M01AU-ORIGAMI-FOG-ARRAY-SCALE-2026-12-29.md) — Dong 2026 primary experiment: array output is not small-sample linear scaling.
