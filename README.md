@@ -516,3 +516,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-G03AA: Thai BAAC recovered building condensate versus annual reused volume](docs/AW-G03AA-BAAC-CONDENSATE-REUSE-2026-12-29.md) — Thai institutional 2024 actual reported reuse 249 m³; daily generation distinct.
 
 - [AW-M01AV: TEC airflow maximum yield and best SEC are different rows](docs/AW-M01AV-TEC-AIRFLOW-ROW-SCOPE-2026-12-29.md) — Hosienzade 2026 Table 6 resolves abstract row mismatch without editing source.
+
+- [AW-M02AX: Carbonized pollen hydrogel release-rate interpretation](docs/AW-M02AX-POLLEN-HYDROGEL-RELEASE-2026-12-29.md) — Peng 2026 laboratory uptake and percentage-point desorption vs kinetic model.

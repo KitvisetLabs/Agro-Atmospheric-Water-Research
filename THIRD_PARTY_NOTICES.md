@@ -663,3 +663,6 @@ Bank for Agriculture and Agricultural Cooperatives, Annual Report 2024 printed p
 
 ## AW-M01AV sources
 Mohammad Hosienzade, Alimohammad Shirzadifar, Seyed Mehdi Nassiri, Mohammad Eslami, Mohammad Amin Nematollahi, Results in Engineering 32 (2026) 111846 https://doi.org/10.1016/j.rineng.2026.111846, https://www.sciencedirect.com/science/article/pii/S2590123026028689/pdf#page=8 Table 6; CC BY-NC-ND4, facts and original arithmetic only; access 2026-12-29.
+
+## AW-M02AX sources
+Ying Peng et al., Separation and Purification Technology 388 (2026) 136749 https://doi.org/10.1016/j.seppur.2026.136749; publisher preview accessed 2026-12-29, facts and original analysis only.

@@ -503,3 +503,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-G03AA IN_PROGRESS: [Thai BAAC recovered building condensate versus annual reused volume](docs/AW-G03AA-BAAC-CONDENSATE-REUSE-2026-12-29.md); acquire matched period generated/reused volumes, quality and allocated HVAC expenditures.
 
 - AW-M01AV IN_PROGRESS: [TEC airflow maximum yield and best SEC are different rows](docs/AW-M01AV-TEC-AIRFLOW-ROW-SCOPE-2026-12-29.md); obtain measured replicate power/output and quality, use same-row operating point.
+
+- AW-M02AX IN_PROGRESS: [Carbonized pollen hydrogel release-rate interpretation](docs/AW-M02AX-POLLEN-HYDROGEL-RELEASE-2026-12-29.md); obtain matched humidity, mass release and liquid collector, process energy.

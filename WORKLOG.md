@@ -704,3 +704,6 @@
 
 ## 2026-12-29 — AW-M01AV TEC airflow maximum yield and best SEC are different rows
 - [TEC airflow maximum yield and best SEC are different rows](docs/AW-M01AV-TEC-AIRFLOW-ROW-SCOPE-2026-12-29.md): 15 mL/h row differs from 21.96% WRR and 5.95 SEC benchmark.
+
+## 2026-12-29 — AW-M02AX Carbonized pollen hydrogel release-rate interpretation
+- [Carbonized pollen hydrogel release-rate interpretation](docs/AW-M02AX-POLLEN-HYDROGEL-RELEASE-2026-12-29.md): 1.4 points/min aggregate is not fixed fractional rate or field yield.

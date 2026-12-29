@@ -1,0 +1,12 @@
+{
+  "status": "SOURCE_ABSTRACT",
+  "source": "https://doi.org/10.1016/j.seppur.2026.136749",
+  "uptake_g_g": 1.65,
+  "uptake_h": 3,
+  "light_kw_m2": 0.8,
+  "residual_fraction": 0.3,
+  "release_min": 50,
+  "reported_avg_pct_points_min": 1.4,
+  "actual_paired_liquid": null,
+  "actual_cost": null
+}
