@@ -587,3 +587,5 @@ Use [CITATION.cff](CITATION.cff) for the owner-led original research repository 
 - [AW-M03BI: Wood ionogel all-day yield denominator and night energy](docs/AW_M03BI_WOOD_IONOGEL_ENERGY_SCOPE.md) — actual one-day liquid mass and normalized solar area, night electricity unresolved.
 
 - [AW-M01BC: Scaled passive solar field system absolute and normalized yield](docs/AW_M01BC_SCALED_SOLAR_FIELD_YIELD.md) — actual field liquid batch and material uptake humidity sensitivity.
+
+- [AW-M02BD: Biomass sorbent paired collection versus material-only crossover](docs/AW_M02BD_BIOMASS_COLLECTION_CROSSOVER.md) — actual straw outdoor collected fraction and hypothetical raw biomass threshold.

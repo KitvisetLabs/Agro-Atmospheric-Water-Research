@@ -806,3 +806,6 @@
 
 ## 2026-12-29 — AW-M01BC Scaled passive solar field system absolute and normalized yield
 - [Scaled passive solar field system absolute and normalized yield](docs/AW_M01BC_SCALED_SOLAR_FIELD_YIELD.md): field total vs normalized area and humidity ratio negative inference.
+
+## 2026-12-29 — AW-M02BD Biomass sorbent paired collection versus material-only crossover
+- [Biomass sorbent paired collection versus material-only crossover](docs/AW_M02BD_BIOMASS_COLLECTION_CROSSOVER.md): derived conditional recovery thresholds and explicit non-comparability.

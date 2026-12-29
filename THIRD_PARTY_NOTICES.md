@@ -765,3 +765,6 @@ Feifei Pei, Jiqing Lu, Lin Li, Jie Yan, Tian Bai, Haijiao Yu, Dong Wang, Guangpi
 
 ## AW-M01BC sources
 Zhao Shao, Haotian Lv, Primož Poredoš, Shiqiang Su, Ruikun Sun, Hongbin Wang, Shuai Du, Ruzhu Wang (2024), https://doi.org/10.1016/j.energy.2024.131917 indexed primary publisher abstract, accessed 2026-12-29. Rights unresolved, facts only.
+
+## AW-M02BD sources
+Lizheng Jin et al. (2025), https://doi.org/10.1016/j.cej.2025.169134 primary abstract, full creator list AW-M02F; Naima Oumous, Abdelghani Koukouch, Mohamed Asbik (2025), https://doi.org/10.1016/j.jece.2025.120000 publisher abstract; accessed 2026-12-29, rights unverified, facts/original arithmetic only.

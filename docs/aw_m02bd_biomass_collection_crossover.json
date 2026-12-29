@@ -1,0 +1,15 @@
+{
+  "straw": {
+    "doi": "10.1016/j.cej.2025.169134",
+    "outdoorUptake": 0.81,
+    "collectedFraction": 0.69
+  },
+  "raw": {
+    "doi": "10.1016/j.jece.2025.120000",
+    "highRHUptake": 1.28,
+    "toyRelease": 0.85
+  },
+  "actualRawCollected": null,
+  "actualSameConditions": false,
+  "actualPaidCost": null
+}

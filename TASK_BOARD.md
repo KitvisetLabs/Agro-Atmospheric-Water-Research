@@ -571,3 +571,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M03BI IN_PROGRESS: [Wood ionogel all-day yield denominator and night energy](docs/AW_M03BI_WOOD_IONOGEL_ENERGY_SCOPE.md); obtain total physical footprint and measured night joule/heater energy.
 
 - AW-M01BC IN_PROGRESS: [Scaled passive solar field system absolute and normalized yield](docs/AW_M01BC_SCALED_SOLAR_FIELD_YIELD.md); verify source area definitions, matched mass recovery and long-term output.
+
+- AW-M02BD IN_PROGRESS: [Biomass sorbent paired collection versus material-only crossover](docs/AW_M02BD_BIOMASS_COLLECTION_CROSSOVER.md); compare matched residue costs, collected water and accepted outputs.
