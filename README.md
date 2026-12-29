@@ -185,3 +185,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M01O: Biomimetic condenser gross-mass and field interval audit](docs/AW_M01O_BIOMIMETIC_CONDENSER_SCOPE_2026-12-29.md) — retained water, active lab auxiliaries and partial field intervals block universal passive rank.
 
 - [AW-M02K: Hybrid dew-sorption capture and inventory identifiability](docs/AW_M02K_HYBRID_CAPTURE_INVENTORY_2026-12-29.md) — separate uptake/day harvest and prove incomplete inventory partition.
+
+- [AW-M04I: Hydrogel collected-water recovery and chemical retention boundary](docs/AW_M04I_HYDROGEL_RECOVERY_QUALITY_2026-12-29.md) — actual matched three-day recovered mass and chemical-specific adverse changes.

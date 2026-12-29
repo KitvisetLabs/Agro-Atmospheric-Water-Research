@@ -163,3 +163,6 @@
 
 ## 2026-12-29 — AW-M02K Hybrid dew-sorption capture and inventory identifiability
 - [Hybrid dew-sorption capture and inventory identifiability](docs/AW_M02K_HYBRID_CAPTURE_INVENTORY_2026-12-29.md): Yurui Liu et al. 2026 hybrid and Chang Liu et al. 2025 panel source; distinguish gross and day/night mass attribution.
+
+## 2026-12-29 — AW-M04I Hydrogel collected-water recovery and chemical retention boundary
+- [Hydrogel collected-water recovery and chemical retention boundary](docs/AW_M04I_HYDROGEL_RECOVERY_QUALITY_2026-12-29.md): Park et al. 2026 original matched composition and three-day field data; independent mass balance and chemical retention crosschecks.

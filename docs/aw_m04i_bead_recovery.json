@@ -1,0 +1,63 @@
+{
+  "source": {
+    "doi": "10.1016/j.polymertesting.2026.109367",
+    "field": {
+      "three_days": 3,
+      "sorbent_g": 2,
+      "uptake_mean_g_g": 1.77,
+      "release_mean_g_g": 1.19,
+      "collection_mean_g_g": 0.97,
+      "retained_by_difference": 0.58,
+      "uncollected_by_difference": 0.22,
+      "reported_release_fraction": 0.674,
+      "reported_collection_fraction": 0.552,
+      "raw_perday": null
+    },
+    "cycles": {
+      "n": 20,
+      "uptake_retention": 0.988,
+      "release_retention": 0.967,
+      "Li_retention": 0.975,
+      "Ti_retention": 1.003,
+      "Ca_mg_kg_before": 3596,
+      "Ca_mg_kg_after": 3316
+    },
+    "water": {
+      "Li_mg_L": [
+        0.242,
+        0.137
+      ],
+      "Ti_mg_L": [
+        0.011,
+        0.018
+      ],
+      "Al": {
+        "result": "below_quantification",
+        "LOQ_mg_L": 0.01
+      },
+      "TOC_mg_L": 14.9,
+      "EC_uS_cm": 85.98,
+      "tap_EC_uS_cm": 186.5,
+      "pH": 6.31,
+      "microbiology": null,
+      "Li_Ti_guideline_in_source": null
+    }
+  },
+  "derived": {
+    "release_over_uptake": 0.6723163841807909,
+    "collection_over_release": 0.8151260504201681,
+    "collection_over_uptake": 0.5480225988700564,
+    "collected_mean_g": 1.94,
+    "loss_fraction": 0.45197740112994345,
+    "Ca_retention": 0.9221357063403782,
+    "relative_Li_concentration_change": -0.43388429752066104,
+    "relative_Ti_concentration_change": 0.6363636363636362,
+    "EC_ratio": 0.4610187667560322
+  },
+  "local": {
+    "actual_required_quality": null,
+    "actual_safe_release": null,
+    "actual_total_energy": null,
+    "actual_LCOW": null
+  }
+}
