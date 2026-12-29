@@ -1,0 +1,18 @@
+{
+  "status": "current_publisher_abstract_and_crossmark_update",
+  "source": "https://doi.org/10.1038/s41893-026-01834-7",
+  "crossmark": "https://crossmark.crossref.org/dialog/?doi=10.1038/s41893-026-01834-7",
+  "published": "2026-05-12",
+  "update_date": "2026-06-24",
+  "affected": "Extended Data Fig. 3c Source Data",
+  "update_reason": "inadvertent duplication errors",
+  "reported_productivity_L_kg_day": [
+    3.77,
+    5.2
+  ],
+  "corrected_source_data_sha": null,
+  "actual_corrected_figure_result": null,
+  "actual_local_L": null,
+  "actual_cost": null,
+  "actual_quality": null
+}

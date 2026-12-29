@@ -335,3 +335,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M01AE IN_PROGRESS: [Thai evidence families and machine-readable comparison readiness](docs/AW_M01AE_THAI_EVIDENCE_READINESS_2026-12-29.md); select candidate comparisons by measured scope, then fill independent local volume, quality, paid lifecycle cost and matched demand.
 
 - AW-M01AF IN_PROGRESS: [Continuous industrial paper sorption: field hourly rate versus calendar service](docs/AW_M01AF_PAPER_FIELD_DUTY_2026-12-29.md); obtain exact daily series, device area, accepted-water quality and whole-system metering, verify manufacturing cost.
+
+- AW-M03AE IN_PROGRESS: [Revision-aware sorbent evidence: corrected public source-data notice](docs/AW_M03AE_CORRECTED_SORBENT_SOURCE_2026-12-29.md); retrieve corrected HTML source-data exact bytes and version before using Extended Data Fig3c; inspect full test and quality.

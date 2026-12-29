@@ -348,3 +348,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M01AE: Thai evidence families and machine-readable comparison readiness](docs/AW_M01AE_THAI_EVIDENCE_READINESS_2026-12-29.md) — seven exact source-derived packets are five underlying evidence families, with no qualified local end-to-end rate.
 
 - [AW-M01AF: Continuous industrial paper sorption: field hourly rate versus calendar service](docs/AW_M01AF_PAPER_FIELD_DUTY_2026-12-29.md) — 15-day reported sorption-paper device rate cannot translate to calendar supply without observed hours and auxiliary energy.
+
+- [AW-M03AE: Revision-aware sorbent evidence: corrected public source-data notice](docs/AW_M03AE_CORRECTED_SORBENT_SOURCE_2026-12-29.md) — publisher Crossmark verifies June source-data duplication correction; do not use stale affected figure data or claim unverified system cost.

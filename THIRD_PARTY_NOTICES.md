@@ -405,3 +405,6 @@ Original source navigation tool; uses only existing indexed records and owner co
 
 ## AW-M01AF sources
 - Yanhua Guan, Dexi Tang, Xiaoting Yu, Haibo Liu, Peng Chen, Jingfeng Wang, Lin Dai, Wenshuai Chen, Chenyu Li, Chuanling Si, [Advanced Energy Materials 16:e70889](https://doi.org/10.1002/aenm.70889), 28 Mar 2026; affiliations corrected 21 Apr 2026, primary publisher abstract, rights unverified, numerical facts only, accessed 29 Dec.
+
+## AW-M03AE sources
+- Zhaoyuan Bai, Jiaxing Xu, Pengfei Wang, Xiaoya He, Peng Xu, Dingyu Wang, Zifei Wang, Ziteng An, Shuhang Ye, Tian Qin, Xi Liu, Liwei Chen, Yujun Xie, Xiulan Huai, Min Xu, Ruzhu Wang, Tingxian Li, [Nature Sustainability 9,1075–1086](https://doi.org/10.1038/s41893-026-01834-7), 12 May 2026, [publisher Crossmark](https://crossmark.crossref.org/dialog/?doi=10.1038/s41893-026-01834-7) 24 June 2026 data update, accessed 29 Dec. Full source-data rights not verified; no copying or fabrication.

@@ -419,3 +419,6 @@
 
 ## 2026-12-29 — AW-M01AF Continuous industrial paper sorption: field hourly rate versus calendar service
 - [Continuous industrial paper sorption: field hourly rate versus calendar service](docs/AW_M01AF_PAPER_FIELD_DUTY_2026-12-29.md): 13.3 g/m2 device/hour, synthetic 24h 0.3192 L/m2/day versus 8h 0.1064, 15d 4.788 vs 1.596; no automatic continuous energy proof.
+
+## 2026-12-29 — AW-M03AE Revision-aware sorbent evidence: corrected public source-data notice
+- [Revision-aware sorbent evidence: corrected public source-data notice](docs/AW_M03AE_CORRECTED_SORBENT_SOURCE_2026-12-29.md): current Crossmark update 2026-06-24 explicitly affects Extended Data Fig3c source data; abstract 3.77–5.20 L/kg/day device range with source revision hold.
