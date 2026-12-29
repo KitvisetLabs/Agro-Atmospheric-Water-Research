@@ -512,3 +512,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M03AZ: Kothara rated processing versus source-specific annual budget](docs/AW-M03AZ-KOTHARA-MIXED-SOURCE-BUDGET-2026-12-29.md) — 2017 primary paper separates 500L/day process rating and potential dew/rain inputs.
 
 - [AW-M04AI: Vietnam aquaponics condensate trial equivalence and makeup demand](docs/AW-M04AI-VIETNAM-AQUAPONICS-CONDENSATE-2026-12-29.md) — Dec25 2026 primary trial reported no significant outcome difference, not equivalence.
+
+- [AW-G03AA: Thai BAAC recovered building condensate versus annual reused volume](docs/AW-G03AA-BAAC-CONDENSATE-REUSE-2026-12-29.md) — Thai institutional 2024 actual reported reuse 249 m³; daily generation distinct.

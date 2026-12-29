@@ -657,3 +657,6 @@ Girja Sharan, Anil Kumar Roy, Laurent Royon, Anne Mongruel, Daniel Beysens (2017
 
 ## AW-M04AI sources
 Thi Hong Xuyen Huynh, Thi Ngoc Bich Tran, Hoang Lam Nguyen, Trung Tri Tran, Thi Kim Anh Nguyen, published Dec 25 2026, Applied Environmental Research 49(1), https://doi.org/10.35762/AER.2027006, https://ph01.tci-thaijo.org/index.php/aer/article/view/270624. CC BY-NC 4.0, original numeric fact summary only, no article redistribution; access 2026-12-29.
+
+## AW-G03AA sources
+Bank for Agriculture and Agricultural Cooperatives, Annual Report 2024 printed p78 https://www.baac.or.th/file-upload/000244-849523-543577.pdf#page=78, accessed 2026-12-29; institution's reported aggregate facts only.

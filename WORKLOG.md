@@ -698,3 +698,6 @@
 
 ## 2026-12-29 — AW-M04AI Vietnam aquaponics condensate trial equivalence and makeup demand
 - [Vietnam aquaponics condensate trial equivalence and makeup demand](docs/AW-M04AI-VIETNAM-AQUAPONICS-CONDENSATE-2026-12-29.md): hot vs rainy supply variability and crop-specific acceptance scope.
+
+## 2026-12-29 — AW-G03AA Thai BAAC recovered building condensate versus annual reused volume
+- [Thai BAAC recovered building condensate versus annual reused volume](docs/AW-G03AA-BAAC-CONDENSATE-REUSE-2026-12-29.md): equivalent generation days cannot establish annual utilization.

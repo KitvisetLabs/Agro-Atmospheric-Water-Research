@@ -1,0 +1,16 @@
+{
+  "status": "INSTITUTIONAL_REPORTED_REUSE",
+  "source": "https://www.baac.or.th/file-upload/000244-849523-543577.pdf#page=78",
+  "site": "BAAC headquarters",
+  "project_since": 2017,
+  "fy": 2024,
+  "reported_daily_generation_l": [
+    6000,
+    8000
+  ],
+  "reported_annual_reused_l": 249000,
+  "actual_generation_days": null,
+  "actual_annual_generation_l": null,
+  "actual_use_fraction": null,
+  "actual_allocated_lcow": null
+}
