@@ -1,0 +1,25 @@
+{
+  "id": "AW-M04BA",
+  "status": "in_progress_source_scope",
+  "source": "https://doi.org/10.1016/j.atmosenv.2019.05.008",
+  "reported": {
+    "dew_n": 23,
+    "frost_n": 6,
+    "fog_n": 2,
+    "rain_n": 13,
+    "mean_dew_ph": 7.2,
+    "alkaline_vs_acidic_tic_approx": 4
+  },
+  "derived": {
+    "total_n": 44,
+    "fog_sample_share": 0.045454545454545456
+  },
+  "toy": {
+    "acidic_tic": 1,
+    "alkaline_tic": 4,
+    "max": 2
+  },
+  "actual_numeric_ion_rows": null,
+  "actual_microbiology": null,
+  "actual_accepted": null
+}

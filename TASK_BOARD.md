@@ -679,3 +679,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M02BO IN_PROGRESS: [Field HVAC condensate per rated cooling capacity is not electric SEC](docs/AW_M02BO_FAHU_RATED_CAPACITY_ENERGY.md); Collect refrigeration load, metered electricity, incremental capture/treatment and qualified actual output.
 
 - AW-M03BT IN_PROGRESS: [LiCl cellulose field capture, release and liquid collection discrepancy](docs/AW_M03BT_ZHU_RELEASE_COLLECTION_SCOPE.md); Obtain Fig5 source mass timeline exact numerator denominator and paired collected-water quality.
+
+- AW-M04BA IN_PROGRESS: [Nanjing pH and ionic burden are independent quality observations](docs/AW_M04BA_NANJING_PH_ION_SCOPE.md); Obtain paired sample ions/pH and end-use acceptance, stratified by collector and season.

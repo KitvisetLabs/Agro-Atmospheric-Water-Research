@@ -970,3 +970,6 @@
 
 ## 2026-12-30 — AW-M03BT LiCl cellulose field capture, release and liquid collection discrepancy
 - [LiCl cellulose field capture, release and liquid collection discrepancy](docs/AW_M03BT_ZHU_RELEASE_COLLECTION_SCOPE.md): LiCl cellulose field capture, release and liquid collection discrepancy; source-scoped checks, no local evidence.
+
+## 2026-12-30 — AW-M04BA Nanjing pH and ionic burden are independent quality observations
+- [Nanjing pH and ionic burden are independent quality observations](docs/AW_M04BA_NANJING_PH_ION_SCOPE.md): Nanjing pH and ionic burden are independent quality observations; source-scoped checks, no local evidence.
