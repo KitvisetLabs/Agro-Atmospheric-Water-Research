@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "601fd2ff7583bf8970999724dfa32dac61705d58",
-  "coverage": "90 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "c7cce65a30f004112c4edf0625fd89822d819b1a",
+  "coverage": "101 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -1093,6 +1093,138 @@
       ],
       "scripts": [
         "scripts/aw_m02t.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03W",
+      "document": "docs/AW_M03W_THAI_FT_COST_BOUNDARY_2026-12-29.md",
+      "program": "AW-M03",
+      "records": [
+        "docs/aw_m03w_thai_ft_cost.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03w.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01Z",
+      "document": "docs/AW_M01Z_NIEBLAS_FOG_COST_RANKING_2026-12-29.md",
+      "program": "AW-M01",
+      "records": [
+        "docs/aw_m01z_nieblas_fog_cost.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01z.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02U",
+      "document": "docs/AW_M02U_NIEBLAS_PILOT_RANK_CONFLICT_2026-12-29.md",
+      "program": "AW-M02",
+      "records": [
+        "docs/aw_m02u_nieblas_pilot_rank.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02u.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04Q",
+      "document": "docs/AW_M04Q_FOG_LETTUCE_QUALITY_ENDPOINTS_2026-12-29.md",
+      "program": "AW-M04",
+      "records": [
+        "docs/aw_m04q_fog_lettuce_endpoints.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04q.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03J",
+      "document": "docs/AW_G03J_THAI_PEPPER_WATER_DENOMINATOR_2026-12-29.md",
+      "program": "AW-G03",
+      "records": [
+        "docs/aw_g03j_thai_pepper_water.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03j.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03K",
+      "document": "docs/AW_G03K_PEPPER_HARVEST_ECONOMICS_2026-12-29.md",
+      "program": "AW-G03",
+      "records": [
+        "docs/aw_g03k_pepper_harvest_cost.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03k.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02V",
+      "document": "docs/AW_M02V_DEW_THERMAL_METRIC_2026-12-29.md",
+      "program": "AW-M02",
+      "records": [
+        "docs/aw_m02v_dew_thermal_metric.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02v.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03X",
+      "document": "docs/AW_M03X_LM002_MOF_SOURCE_CROSSWALK_2026-12-29.md",
+      "program": "AW-M03",
+      "records": [
+        "docs/aw_m03x_lm002_mof_source.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03x.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03L",
+      "document": "docs/AW_G03L_LM025_PANGOLA_MARGIN_WATER_2026-12-29.md",
+      "program": "AW-G03",
+      "records": [
+        "docs/aw_g03l_lm025_margin_water.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03l.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02W",
+      "document": "docs/AW_M02W_MOF_DESERT_FIELD_BOUNDARY_2026-12-29.md",
+      "program": "AW-M02",
+      "records": [
+        "docs/aw_m02w_mof_desert_field.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02w.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03Y",
+      "document": "docs/AW_M03Y_PHASE_CHANGE_AGING_BOUNDARY_2026-12-29.md",
+      "program": "AW-M03",
+      "records": [
+        "docs/aw_m03y_phase_change_aging.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03y.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -2609,6 +2741,220 @@
         "actual_local_water_L"
       ],
       "declared_status": null
+    },
+    {
+      "path": "docs/aw_m03w_thai_ft_cost.json",
+      "blob": "07f154222cb5397dda2660bec11848ac9b2964bc",
+      "top_level_fields": [
+        "source_current",
+        "source_future",
+        "current_Ft_THB_kWh",
+        "current_calculated_Ft_THB_kWh",
+        "announced_future_Ft_THB_kWh",
+        "future_p2_visual_verified",
+        "source_eligibility",
+        "class7_AWG_eligibility",
+        "synthetic_SEC_electric_kWh_L",
+        "synthetic_acceptance",
+        "historical_pond_THB_L",
+        "actual_meter_class",
+        "actual_base_rate",
+        "actual_paid_AWG_cost"
+      ],
+      "declared_status": null
+    },
+    {
+      "path": "docs/aw_m01z_nieblas_fog_cost.json",
+      "blob": "39790d9325469e36326bacd322698b079b250c18",
+      "top_level_fields": [
+        "source",
+        "prior_source",
+        "monitoring_years",
+        "type",
+        "synthetic_life_years",
+        "synthetic_fraction",
+        "actual_life_years",
+        "actual_storage_loss",
+        "actual_accepted_L",
+        "actual_local_cost"
+      ],
+      "declared_status": null
+    },
+    {
+      "path": "docs/aw_m02u_nieblas_pilot_rank.json",
+      "blob": "eed61f04cf29acbe09da581c21bb4ec6bb47e1ee",
+      "top_level_fields": [
+        "source",
+        "period",
+        "records",
+        "other_period",
+        "actual_scope_resolution",
+        "actual_accepted_L",
+        "actual_local_L"
+      ],
+      "declared_status": null
+    },
+    {
+      "path": "docs/aw_m04q_fog_lettuce_endpoints.json",
+      "blob": "a6df7936a55bdc112eb5da7dea9ab8ff6f999ffc",
+      "top_level_fields": [
+        "source",
+        "water_EC_dS_m",
+        "source_referenced_EC_threshold",
+        "water_Cu_mg_L",
+        "source_referenced_irrigation_Cu_limit",
+        "leaf_Cu_DW_mg_kg",
+        "leaf_Cu_FW_mg_kg",
+        "source_water_nondetect_leaf_detect",
+        "fresh_weight_g_plant",
+        "pool_counts",
+        "cycle2_minmax_C",
+        "actual_crop_water_use_L",
+        "actual_batch_acceptance",
+        "local_result"
+      ],
+      "declared_status": null
+    },
+    {
+      "path": "docs/aw_g03j_thai_pepper_water.json",
+      "blob": "f28a5257bc7087f9d27d4d382b59092165a88b1c",
+      "top_level_fields": [
+        "source",
+        "pdf",
+        "plants_per_method",
+        "events_per_month_fig3",
+        "drip_mean_L_per_event",
+        "ditch_mean_L_per_event",
+        "source_abstract_drip_L_p_month",
+        "source_abstract_ditch_L_p_month",
+        "source_reported_saving_pct",
+        "reported_MayJune_drip_month_L_range",
+        "actual_raw_total_L",
+        "actual_local_AWG_L",
+        "actual_accepted_L"
+      ],
+      "declared_status": null
+    },
+    {
+      "path": "docs/aw_g03k_pepper_harvest_cost.json",
+      "blob": "d4693ccd64f208349284ca1ddb7deb3bd83964b5",
+      "top_level_fields": [
+        "source",
+        "actual_two_harvest_g_plant",
+        "source_modeled_plants_per_rai",
+        "source_model_harvest_count",
+        "source_model_price_THB_kg",
+        "source_payback_drip_years",
+        "source_payback_ditch_years",
+        "source_unit_cost_THB_kg",
+        "actual_full_season_kg",
+        "actual_crop_revenue",
+        "actual_awg_budget"
+      ],
+      "declared_status": null
+    },
+    {
+      "path": "docs/aw_m02v_dew_thermal_metric.json",
+      "blob": "d404ff363da75b30211451e0e7e954dd41e4a3e7",
+      "top_level_fields": [
+        "source",
+        "preprint",
+        "materials",
+        "sites",
+        "TMCR_range",
+        "field_mm_day",
+        "full_R2_range",
+        "exclude_oxidized_iron_R2_range",
+        "preprint_R2",
+        "scenario_accepted_fraction",
+        "actual_raw_fit",
+        "actual_field_usable_L",
+        "local"
+      ],
+      "declared_status": null
+    },
+    {
+      "path": "docs/aw_m03x_lm002_mof_source.json",
+      "blob": "ea5e119a01ec1e9abb4ee34b73bbad5532464dd5",
+      "top_level_fields": [
+        "owner_source",
+        "owner_source_ref_page",
+        "primary",
+        "primary_first_release",
+        "lab_L_kg_cycle",
+        "lab_predicted_uptake_L_kg",
+        "lab_MOF_g",
+        "lab_active_cooling",
+        "modeled_L_kg_day",
+        "modeled_L_m2_day",
+        "model_RH_pct",
+        "model_hours",
+        "outdoor_prototype_MOF_g",
+        "outdoor_potential_L_kg",
+        "outdoor_active_cooling_for_visualization",
+        "actual_24h_field_L_kg",
+        "actual_paid_cost",
+        "actual_local_L"
+      ],
+      "declared_status": null
+    },
+    {
+      "path": "docs/aw_g03l_lm025_margin_water.json",
+      "blob": "294f2d9a7aec56116689d4ae33b4200c89d980ed",
+      "top_level_fields": [
+        "owner_source",
+        "owner_model",
+        "DLD_guidance_m3_rai_45d",
+        "synthetic_time_ratio",
+        "synthetic_supplement_fraction",
+        "synthetic_other_fresh_cost_THB",
+        "historical_fee_THB_m3",
+        "actual_local_fresh_cost",
+        "actual_metered_water_m3",
+        "actual_machine_lcow"
+      ],
+      "declared_status": null
+    },
+    {
+      "path": "docs/aw_m02w_mof_desert_field.json",
+      "blob": "453d42477fb573fe2d6dd64adac4c984c6ab039b",
+      "top_level_fields": [
+        "source",
+        "author_pdf",
+        "MOF801_lab",
+        "MOF801_desert",
+        "MOF303_lab",
+        "prior_2017_modeled_L_kg_day",
+        "synthetic_target_L",
+        "actual_field_acceptance",
+        "actual_cost",
+        "actual_local"
+      ],
+      "declared_status": null
+    },
+    {
+      "path": "docs/aw_m03y_phase_change_aging.json",
+      "blob": "d9451606fc9223db3df54829a691328a9636c6ee",
+      "top_level_fields": [
+        "source",
+        "rate_kg_m2_h",
+        "improvement_pct",
+        "night_ratio",
+        "condensation_efficiency",
+        "aging_hours",
+        "initial_reflectivity",
+        "aged_reflectivity_lower_bound",
+        "initial_emissivity",
+        "aged_emissivity_lower_bound",
+        "initial_transmittance",
+        "aged_transmittance",
+        "latent_loss_upper_fraction",
+        "actual_matched_day_hours",
+        "actual_source_water_external",
+        "actual_field_lifetime",
+        "actual_local_water"
+      ],
+      "declared_status": null
     }
   ],
   "snapshot_blob_index": {
@@ -2889,6 +3235,39 @@
     "scripts/aw_g03i.test.mjs": "ba806fd20a6ec22eb1104ced941bed8f876c2038",
     "docs/AW_M02T_PV_SIX_DAY_ENERGY_AUDIT_2026-12-29.md": "4391ab26b34c7e17d0e76b53171613dc7a55fdcc",
     "docs/aw_m02t_pv_six_day_energy.json": "28baf4890bb4bb681c1656b6fdf0eff1a46e0b6e",
-    "scripts/aw_m02t.test.mjs": "b1ebd26c1a08227cab560ebfa9b1c66795463d22"
+    "scripts/aw_m02t.test.mjs": "b1ebd26c1a08227cab560ebfa9b1c66795463d22",
+    "docs/AW_M03W_THAI_FT_COST_BOUNDARY_2026-12-29.md": "9e264d97c4a0a08d63494366caead1706ba10b9f",
+    "docs/aw_m03w_thai_ft_cost.json": "07f154222cb5397dda2660bec11848ac9b2964bc",
+    "scripts/aw_m03w.test.mjs": "63a18473cd375f345e2c2d36a28a0e14f51cbaa2",
+    "docs/AW_M01Z_NIEBLAS_FOG_COST_RANKING_2026-12-29.md": "644ada794a430af87964b4411a49ccd3ba3a7dc0",
+    "docs/aw_m01z_nieblas_fog_cost.json": "39790d9325469e36326bacd322698b079b250c18",
+    "scripts/aw_m01z.test.mjs": "970d4237ab69365aec579cd6e55a310cae9ad8ad",
+    "docs/AW_M02U_NIEBLAS_PILOT_RANK_CONFLICT_2026-12-29.md": "41811e5a74f523a3ab0ca1dbd842c8bdfbca2244",
+    "docs/aw_m02u_nieblas_pilot_rank.json": "eed61f04cf29acbe09da581c21bb4ec6bb47e1ee",
+    "scripts/aw_m02u.test.mjs": "78714315dbaddffef4bdb1f3c2ed4fc778e8b5be",
+    "docs/AW_M04Q_FOG_LETTUCE_QUALITY_ENDPOINTS_2026-12-29.md": "91d80b19ac55172142eb2ee29c5db8f5b4fd0baa",
+    "docs/aw_m04q_fog_lettuce_endpoints.json": "a6df7936a55bdc112eb5da7dea9ab8ff6f999ffc",
+    "scripts/aw_m04q.test.mjs": "24ee278bf3c758cba7c68b7f01db2fb22e8f73e9",
+    "docs/AW_G03J_THAI_PEPPER_WATER_DENOMINATOR_2026-12-29.md": "2798e7b0a57084a4b58108b4f021ca923d0efb8c",
+    "docs/aw_g03j_thai_pepper_water.json": "f28a5257bc7087f9d27d4d382b59092165a88b1c",
+    "scripts/aw_g03j.test.mjs": "4f803b68e8d911c759af0c5751e64c040c9b62b3",
+    "docs/AW_G03K_PEPPER_HARVEST_ECONOMICS_2026-12-29.md": "39b1f77425b1ce614d0d8f89cfb756a16460fe0b",
+    "docs/aw_g03k_pepper_harvest_cost.json": "d4693ccd64f208349284ca1ddb7deb3bd83964b5",
+    "scripts/aw_g03k.test.mjs": "6c5afccaba83048992893d9503e4ea85cdcb098c",
+    "docs/AW_M02V_DEW_THERMAL_METRIC_2026-12-29.md": "5cf8e85b44b4f178e1bc76b1898ae5b43454c158",
+    "docs/aw_m02v_dew_thermal_metric.json": "d404ff363da75b30211451e0e7e954dd41e4a3e7",
+    "scripts/aw_m02v.test.mjs": "f4f50d6c8e1969302be0b671ee0ddbb4210cad74",
+    "docs/AW_M03X_LM002_MOF_SOURCE_CROSSWALK_2026-12-29.md": "4e1998b11b5be1b150da19b7bd3b1d7540800eee",
+    "docs/aw_m03x_lm002_mof_source.json": "ea5e119a01ec1e9abb4ee34b73bbad5532464dd5",
+    "scripts/aw_m03x.test.mjs": "0eb5438768784db54f38f5c5c310a47e3adba112",
+    "docs/AW_G03L_LM025_PANGOLA_MARGIN_WATER_2026-12-29.md": "0432a8509b7becade50eea920c314131536b5566",
+    "docs/aw_g03l_lm025_margin_water.json": "294f2d9a7aec56116689d4ae33b4200c89d980ed",
+    "scripts/aw_g03l.test.mjs": "6957ed419bcc5965ee3aa685b57f5a1ea1f7f6f2",
+    "docs/AW_M02W_MOF_DESERT_FIELD_BOUNDARY_2026-12-29.md": "1cd57db0d2be8482ddbb0d9a26dd8e58c8c38dff",
+    "docs/aw_m02w_mof_desert_field.json": "453d42477fb573fe2d6dd64adac4c984c6ab039b",
+    "scripts/aw_m02w.test.mjs": "2e2bf5a03ff5af7513cd55b76280b87fce9e72a8",
+    "docs/AW_M03Y_PHASE_CHANGE_AGING_BOUNDARY_2026-12-29.md": "23fcc0ed53f397a324761460f568ac1a64d813fb",
+    "docs/aw_m03y_phase_change_aging.json": "d9451606fc9223db3df54829a691328a9636c6ee",
+    "scripts/aw_m03y.test.mjs": "cf2360ffcdb933451088b5b3d962ffcc2df8a197"
   }
 }

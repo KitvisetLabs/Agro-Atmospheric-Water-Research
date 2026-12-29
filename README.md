@@ -42,7 +42,7 @@ Initial design context: Na Pho / Buri Ram and wider Northeast Thailand. Record a
 Every material claim must carry a label and a source/dataset reference.
 
 ## Repository map
-- [Machine-readable research handoff index](docs/AW_RESEARCH_NAVIGATION_2026-12-29.json) — 90 README-linked research packets, exact JSON/script navigation and snapshot blob-byte checks; validate with `node scripts/validate_aw_research_navigation.mjs`. Source, derived and synthetic records remain separate; local usable-water quality and lifecycle cost unresolved.
+- [Machine-readable research handoff index](docs/AW_RESEARCH_NAVIGATION_2026-12-29.json) — 101 README-linked research packets, exact JSON/script navigation and snapshot blob-byte checks; validate with `node scripts/validate_aw_research_navigation.mjs`. Source, derived and synthetic records remain separate; local usable-water quality and lifecycle cost unresolved.
 - [TASK_BOARD.md](TASK_BOARD.md) — parallel lanes and milestones.
 - [WORKLOG.md](WORKLOG.md) — dated decisions, results and blockers.
 - [CONTRIBUTING.md](CONTRIBUTING.md) — contribution and evidence standards.
@@ -298,3 +298,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M02W: MOF laboratory-to-desert field yield and scale boundary](docs/AW_M02W_MOF_DESERT_FIELD_BOUNDARY_2026-12-29.md) — 2018 independently collected water shows actual desert output separated from 2017 continuous model and alternate sorbent lab result.
 
 - [AW-M03Y: Phase-change continuous water gain and accelerated-aging cost boundary](docs/AW_M03Y_PHASE_CHANGE_AGING_BOUNDARY_2026-12-29.md) — December 2026 source reports 214% gain but aging changes multiple properties; unknown interval, lifetime and usable volume.
+
+- [Shared owner corpus 29-source routing](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/c1e3f4e121d39ab66fe93091290ad785daf9537e/research/LM-COMMON-CORPUS-29-R01.md) — use exact public source/record locators from the common corpus; AW-M03X and AW-G03L are substantive local integrations, never a substitute for field evidence or authorization.
