@@ -1032,3 +1032,6 @@ Feng, Ge, Li, Wang & Ge (2024), [publisher abstract and snippets](https://doi.or
 
 ## AW-M03CA sources
 Kaimin Deng, Mengyao Zhu et al. (2024), [publisher abstract](https://doi.org/10.1016/j.jcis.2023.11.128); facts only, no protected article reused.
+
+## AW-M04BH sources
+Zabalketa, ICO, WaterFoundation & Munich Re Foundation, [2024 primary report](https://www.munichre-foundation.org/content/dam/munichre/foundation/publications/fog-nets/FOG-WATER-BOLIVIA_eng.pdf/_jcr_content/renditions/original./FOG-WATER-BOLIVIA_eng.pdf#page=51), printed p50 Table6, tests 13–14 February2023. Selected numeric facts; no table republication.

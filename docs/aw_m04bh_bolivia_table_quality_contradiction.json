@@ -1,0 +1,30 @@
+{
+  "id": "AW-M04BH",
+  "owner": "Kanutsanan Pongpanna",
+  "source": "https://www.munichre-foundation.org/content/dam/munichre/foundation/publications/fog-nets/FOG-WATER-BOLIVIA_eng.pdf/_jcr_content/renditions/original./FOG-WATER-BOLIVIA_eng.pdf#page=51",
+  "access": "2026-12-30",
+  "sites": 4,
+  "date": "2023-02-13/14",
+  "reported_pH_range": [
+    6.21,
+    6.49
+  ],
+  "listed_pH": [
+    6.5,
+    9
+  ],
+  "total_coliform_range": [
+    6,
+    9
+  ],
+  "faecal_coliform_range": [
+    2,
+    3
+  ],
+  "listed_coliform_upper_exclusive": 1,
+  "narrative_claim_all_within": true,
+  "later_school_coliform_nondetect": true,
+  "actual_sample_prevalence": null,
+  "actual_accepted": null,
+  "paired_followup": null
+}

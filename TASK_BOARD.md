@@ -749,3 +749,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M02BV IN_PROGRESS: [Internally cooled sorbent thermal energy and net-water boundary](docs/AW_M02BV_INTERNAL_COOLING_HEAT_SCOPE.md); obtain matched heat/electricity and consumptive cooling-water mass balance.
 
 - AW-M03CA IN_PROGRESS: [Macroporous aerogel capture-release versus estimated yield](docs/AW_M03CA_AEROGEL_CYCLE_DAY_ESTIMATE.md); measure collection and thermal/irradiance duty cycles at same field conditions.
+
+- AW-M04BH IN_PROGRESS: [Bolivia report water-quality narrative versus table](docs/AW_M04BH_BOLIVIA_TABLE_QUALITY_CONTRADICTION.md); obtain exact lab certificates, site-specific resampling and independent current intended-use quality evaluation.

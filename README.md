@@ -765,3 +765,5 @@ Use [CITATION.cff](CITATION.cff) for the owner-led original research repository 
 - [AW-M02BV: Internally cooled sorbent thermal energy and net-water boundary](docs/AW_M02BV_INTERNAL_COOLING_HEAT_SCOPE.md) — Internally cooled sorbent thermal energy and net-water boundary.
 
 - [AW-M03CA: Macroporous aerogel capture-release versus estimated yield](docs/AW_M03CA_AEROGEL_CYCLE_DAY_ESTIMATE.md) — Macroporous aerogel capture-release versus estimated yield.
+
+- [AW-M04BH: Bolivia report water-quality narrative versus table](docs/AW_M04BH_BOLIVIA_TABLE_QUALITY_CONTRADICTION.md) — Bolivia report water-quality narrative versus table.

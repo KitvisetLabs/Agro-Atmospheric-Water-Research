@@ -1077,3 +1077,6 @@
 
 ## 2026-12-30 — AW-M03CA Macroporous aerogel capture-release versus estimated yield
 - [Macroporous aerogel capture-release versus estimated yield](docs/AW_M03CA_AEROGEL_CYCLE_DAY_ESTIMATE.md): Reported 1.229g/g after4h at45%RH/25°C, 97.7% release in2h one sun. Ideal repeated capture/release upper bookkeeping 1.229×.977=1.200733g/g/cycle, four sequential 6h cycl.
+
+## 2026-12-30 — AW-M04BH Bolivia report water-quality narrative versus table
+- [Bolivia report water-quality narrative versus table](docs/AW_M04BH_BOLIVIA_TABLE_QUALITY_CONTRADICTION.md): Narrative says all within maximums, but Table6 listed historical NB512:2016 pH6.5–9.0; four sites pH6.21–6.49 all below lower bound, total coliforms6–9 CFU/100mL and faec.
