@@ -631,3 +631,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M02BJ IN_PROGRESS: [Solar thermoelectric generator RH throughput boundary](docs/AW_M02BJ_ISLAMABAD_TEC_RH_SCOPE.md); verify matched temperature, auxiliary PV and accepted batch.
 
 - AW-M04AV IN_PROGRESS: [Indoor yield validation interval versus quality acceptance](docs/AW_M04AV_INDOOR_PREDICTION_INTERVAL_SCOPE.md); retrieve paired site validation and sample-level quality.
+
+- AW-G03AL IN_PROGRESS: [Fog collector weather mixture cost reversal](docs/AW_G03AL_FAKFAK_WEATHER_MIX_COST.md); measure real cost and intended-use qualification by weather stratum.

@@ -855,3 +855,6 @@ Ahmed, Kumar, N. Shahzad, Waqas, Hussain, R. Shahzad, Iqbal & M.I. Shahzad (2025
 
 ## AW-M04AV sources
 Zeng, Mojiri, Ananpattarachai, Farsad & Westerhoff (2024), [Water Research 265 122227](https://doi.org/10.1016/j.watres.2024.122227), [author manuscript §3.2](https://pmc.ncbi.nlm.nih.gov/articles/PMC12118538/), rights unverified, original numerical illustration. Accessed 2026-12-29.
+
+## AW-G03AL sources
+Muhlisah, Jusmawandi & Tarman (2025), [Fakfak Cloudfisher](https://doi.org/10.61132/konstruksi.v3i2.959), [Table2 pp187–188](https://journal.aritekin.or.id/index.php/Konstruksi/article/download/959/1182#page=10). Original grouped arithmetic, reuse rights unverified. Accessed 2026-12-29.

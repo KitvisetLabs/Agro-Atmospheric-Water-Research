@@ -896,3 +896,6 @@
 
 ## 2026-12-29 — AW-M04AV Indoor yield validation interval versus quality acceptance
 - [Indoor yield validation interval versus quality acceptance](docs/AW_M04AV_INDOOR_PREDICTION_INTERVAL_SCOPE.md): conditional iid coverage diagnostic, no empirical calibration claim.
+
+## 2026-12-29 — AW-G03AL Fog collector weather mixture cost reversal
+- [Fog collector weather mixture cost reversal](docs/AW_G03AL_FAKFAK_WEATHER_MIX_COST.md): same absolute winner can reverse conditional cost rank under different weather mixes.

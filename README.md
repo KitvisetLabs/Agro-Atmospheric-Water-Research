@@ -647,3 +647,5 @@ Use [CITATION.cff](CITATION.cff) for the owner-led original research repository 
 - [AW-M02BJ: Solar thermoelectric generator RH throughput boundary](docs/AW_M02BJ_ISLAMABAD_TEC_RH_SCOPE.md) — observed rates at lower and moderate RH, no full system energy inference.
 
 - [AW-M04AV: Indoor yield validation interval versus quality acceptance](docs/AW_M04AV_INDOOR_PREDICTION_INTERVAL_SCOPE.md) — 8 of 10 office points in stated model interval, not safety.
+
+- [AW-G03AL: Fog collector weather mixture cost reversal](docs/AW_G03AL_FAKFAK_WEATHER_MIX_COST.md) — mixture-dependent conditional break-even despite consistent absolute ranking.

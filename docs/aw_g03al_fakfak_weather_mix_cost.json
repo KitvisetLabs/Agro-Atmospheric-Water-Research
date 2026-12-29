@@ -1,0 +1,18 @@
+{
+  "source": "https://doi.org/10.61132/konstruksi.v3i2.959",
+  "stratum_mean_65_ml": [
+    38.857142857142854,
+    86
+  ],
+  "stratum_mean_85_ml": [
+    16.857142857142858,
+    38.18181818181818
+  ],
+  "toy_cost_ratio_65_85": 2.28,
+  "cloud_share_crossover": 0.2862165963431786,
+  "observed_nonrain_cloud_share": 0.44,
+  "gross_ratio_observed_nonrain": 2.2713414634146343,
+  "actual_cost": null,
+  "actual_weather_distribution": null,
+  "actual_accepted_l": null
+}
