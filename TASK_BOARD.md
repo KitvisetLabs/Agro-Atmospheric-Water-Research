@@ -375,3 +375,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M01AJ IN_PROGRESS: [Fog wire collection onset versus steady reservoir yield](docs/AW_M01AJ_HAIRY_WIRE_EVENT_DURATION_2026-12-29.md); obtain actual onset times, reservoir fractions and local fog event chronology before cost or lifetime rank.
 
 - AW-M03AK IN_PROGRESS: [Folded mesh: projected efficiency versus same-material cost](docs/AW_M03AK_FOLDED_MESH_MATERIAL_DENOMINATOR_2026-12-29.md); obtain actual projected/material area, lifetime and usable field water under matched fog flux.
+
+- AW-M02AF IN_PROGRESS: [Solar extractor: atmosphere capture, chamber inventory and crop delivery](docs/AW_M02AF_SAWE_CAPTURE_COLLECTION_IRRIGATION_2026-12-29.md); recover actual paired mass balance, crop trial raw data, unit correction and local delivered-cost evidence.

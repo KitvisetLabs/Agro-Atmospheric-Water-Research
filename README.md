@@ -388,3 +388,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M01AJ: Fog wire collection onset versus steady reservoir yield](docs/AW_M01AJ_HAIRY_WIRE_EVENT_DURATION_2026-12-29.md) — Source lab reservoir rates and synthetic short-event counterexample.
 
 - [AW-M03AK: Folded mesh: projected efficiency versus same-material cost](docs/AW_M03AK_FOLDED_MESH_MATERIAL_DENOMINATOR_2026-12-29.md) — Matched 1 m/s published results and an ideal equal-material geometry counterexample.
+
+- [AW-M02AF: Solar extractor: atmosphere capture, chamber inventory and crop delivery](docs/AW_M02AF_SAWE_CAPTURE_COLLECTION_IRRIGATION_2026-12-29.md) — Corrected 2024 study field 35 days; generated versus collected water and separate irrigation controls.

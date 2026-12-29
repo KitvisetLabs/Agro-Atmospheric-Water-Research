@@ -1,0 +1,67 @@
+{
+  "status": "SOURCE_FIELD_AND_CONTROLLED_CROP_WITH_BOUNDARIES",
+  "source": {
+    "creator": "Yang, Pan, Nadia Farhat et al.",
+    "doi": "10.1038/s41467-024-50715-0",
+    "correction": "10.1038/s41467-025-58181-y",
+    "url": "https://www.nature.com/articles/s41467-024-50715-0",
+    "license": "CC BY 4.0",
+    "locator": "Fig.3–5 and Field tests, page6–7",
+    "accessed": "2026-12-29"
+  },
+  "lab": {
+    "illumination_h": 8,
+    "RH_pct": 65,
+    "produced_mL": 1.8,
+    "captured_g": 1.5,
+    "assumed_density_g_mL": 1
+  },
+  "field": {
+    "projected_dimensions_m": [
+      0.135,
+      0.24
+    ],
+    "generated_mL": 95,
+    "cylinder_mL": 85,
+    "held_mL": 10,
+    "summer_days": 10,
+    "fall_days": 25,
+    "array_units": 6,
+    "array_footprint_m": [
+      0.23,
+      0.93
+    ],
+    "array_one_day_mL": 480
+  },
+  "crop": {
+    "species": "Brassica rapa not Pangola",
+    "compartments": 10,
+    "mL_per_compartment_day": 9,
+    "days": 20,
+    "treatments": [
+      "atmospheric",
+      "tap",
+      "none"
+    ],
+    "soil_EC_body_uS_m": 145,
+    "figure_axis": "uS/cm",
+    "actual_daily_coupled_supply": null
+  },
+  "result": {
+    "lab_inventory_delta_g": -0.3,
+    "area_m2": 0.0324,
+    "gross_L_m2_day": 2.932098765432099,
+    "collected_L_m2_day": 2.6234567901234573,
+    "cylinder_fraction": 0.8947368421052632,
+    "array_footprint_L_m2_day": 2.244039270687237,
+    "array_six_evaporation_area_L_m2_day": 2.4691358024691357,
+    "crop_applied_L": 1.8
+  },
+  "gates": {
+    "local": false,
+    "annual_life": false,
+    "actual_end_use_supply_matching": false,
+    "all_quality": false,
+    "LCOW": false
+  }
+}

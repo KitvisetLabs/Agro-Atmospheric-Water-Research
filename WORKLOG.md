@@ -485,3 +485,6 @@
 
 ## 2026-12-29 — AW-M03AK Folded mesh: projected efficiency versus same-material cost
 - [Folded mesh: projected efficiency versus same-material cost](docs/AW_M03AK_FOLDED_MESH_MATERIAL_DENOMINATOR_2026-12-29.md): Three reported 60° gains 105/75/78% per projected area translate in ideal equal-material scenario to +2.57/−12.41/−10.71%; area and cost matter.
+
+## 2026-12-29 — AW-M02AF Solar extractor: atmosphere capture, chamber inventory and crop delivery
+- [Solar extractor: atmosphere capture, chamber inventory and crop delivery](docs/AW_M02AF_SAWE_CAPTURE_COLLECTION_IRRIGATION_2026-12-29.md): 1.8 mL produced versus 1.5 g contemporaneous atmospheric capture; field 95 generated/85 collected means 2.93 versus2.62 L/m²/day; trial 1.8L over20 days not measured independent field supply.

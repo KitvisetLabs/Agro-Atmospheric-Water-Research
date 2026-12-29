@@ -465,3 +465,6 @@ Original source navigation tool; uses only existing indexed records and owner co
 
 ## AW-M03AK sources
 - Sina Nikbakht, Mohammad Mahdi Heyhat (2025), Scientific Reports 15:19367 https://doi.org/10.1038/s41598-025-04345-1, CC BY-NC-ND 4.0 https://creativecommons.org/licenses/by-nc-nd/4.0/ ; accessed 2026-12-29. Selected facts, independent scenario arithmetic only; no figures, data tables or derivative source text redistributed.
+
+## AW-M02AF sources
+- Kaijie Yang, Tingting Pan, Nadia Farhat, Alejandra Ibarra Felix, Rebekah E. Waller, Pei-Ying Hong, Johannes S. Vrouwenvelder, Qiaoqiang Gan, Yu Han (2024) Nature Communications 15:6260 https://doi.org/10.1038/s41467-024-50715-0 ; author name corrected 21 March 2025 https://doi.org/10.1038/s41467-025-58181-y ; CC BY 4.0, accessed 2026-12-29; limited facts and independent arithmetic.
