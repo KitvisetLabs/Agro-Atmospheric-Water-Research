@@ -434,3 +434,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M04AA: Natural radiation fog microbiome: chemical disappearance is not microbiological safety](docs/AW_M04AA_NATURAL_FOG_MICROBIOME_SCOPE_2026-12-29.md) — 2026 primary 32-event natural fog microbiome; relative 16S reads and selective viability distinct from qualified water.
 
 - [AW-M02AM: Cellulose stabilized salt: mass-fraction retention versus absolute mass and cycle duty](docs/AW_M02AM_CELLULOSE_SALT_RETENTION_MASS_SCOPE_2026-12-29.md) — 2026 primary ten-cycle sorbent comparison separates relative composition, salt mass and 36-hour cycle.
+
+- [AW-M02AN: MXene alginate field beads: uptake-to-liquid losses and improvement headroom](docs/AW_M02AN_MXENE_BEADS_FIELD_MASS_BALANCE_2026-12-29.md) — 2026 primary three nonconsecutive rooftop tests resolve uptake, released and liquid water; conditional desorption versus collection headroom.

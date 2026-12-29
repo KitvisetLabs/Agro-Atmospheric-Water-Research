@@ -421,3 +421,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M04AA IN_PROGRESS: [Natural radiation fog microbiome: chemical disappearance is not microbiological safety](docs/AW_M04AA_NATURAL_FOG_MICROBIOME_SCOPE_2026-12-29.md); Record natural-fog source quality, post-treatment and storage outcomes separately under approved testing.
 
 - AW-M02AM IN_PROGRESS: [Cellulose stabilized salt: mass-fraction retention versus absolute mass and cycle duty](docs/AW_M02AM_CELLULOSE_SALT_RETENTION_MASS_SCOPE_2026-12-29.md); Measure total dry mass after each cycle, salt in output and internally transferred mass; pair energy and liquid recovery.
+
+- AW-M02AN IN_PROGRESS: [MXene alginate field beads: uptake-to-liquid losses and improvement headroom](docs/AW_M02AN_MXENE_BEADS_FIELD_MASS_BALANCE_2026-12-29.md); Independently measure residue and uncollected liquid, scale and lifetime under real ambient condition.

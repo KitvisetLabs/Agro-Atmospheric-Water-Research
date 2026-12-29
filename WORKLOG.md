@@ -565,3 +565,6 @@
 
 ## 2026-12-29 — AW-M02AM Cellulose stabilized salt: mass-fraction retention versus absolute mass and cycle duty
 - [Cellulose stabilized salt: mass-fraction retention versus absolute mass and cycle duty](docs/AW_M02AM_CELLULOSE_SALT_RETENTION_MASS_SCOPE_2026-12-29.md): CMC improves measured uptake retention, salt fraction ratio cannot directly mean mass retained.
+
+## 2026-12-29 — AW-M02AN MXene alginate field beads: uptake-to-liquid losses and improvement headroom
+- [MXene alginate field beads: uptake-to-liquid losses and improvement headroom](docs/AW_M02AN_MXENE_BEADS_FIELD_MASS_BALANCE_2026-12-29.md): 1.77 uptake,1.19 release,.97 liquid g/g, two derived losses; separate feasible ceiling scenarios not predictions.

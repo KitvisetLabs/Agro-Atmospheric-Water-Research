@@ -537,3 +537,6 @@ Original source navigation tool; uses only existing indexed records and owner co
 
 ## AW-M02AM sources
 - Taotao Meng, Bo Chen, Teng Li, Small Methods 2026 e02418, https://advanced.onlinelibrary.wiley.com/doi/10.1002/smtd.202502418, DOI 10.1002/smtd.202502418, CC BY 4.0, publisher open access and PMC https://pmc.ncbi.nlm.nih.gov/articles/PMC13159422/ ; accessed 2026-12-29. Selected numeric facts and original algebra only.
+
+## AW-M02AN sources
+- Tae Hui Park et al. (Chungnam National University and collaborators), Polymer Testing 163 (2026)109367, https://www.sciencedirect.com/science/article/pii/S0142941826002849, DOI 10.1016/j.polymertesting.2026.109367, CC BY 4.0 verified publisher license link, accessed 2026-12-29. Individual numeric facts and independent calculations only.

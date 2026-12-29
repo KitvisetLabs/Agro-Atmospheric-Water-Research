@@ -1,0 +1,53 @@
+{
+  "status": "FIELD_SMALL_BEAD_MASS_BALANCE",
+  "research_owner": "Kanutsanan Pongpanna",
+  "source": {
+    "creator": "Tae Hui Park et al. (Chungnam National University and collaborators)",
+    "doi": "10.1016/j.polymertesting.2026.109367",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0142941826002849",
+    "license": "CC BY 4.0",
+    "locator": "§3.4 Fig5, Table S8 as reported in article",
+    "accessed": "2026-12-29"
+  },
+  "facts": {
+    "test_dates": [
+      "2026-07-31",
+      "2026-08-03",
+      "2026-08-05"
+    ],
+    "sorbent_g": 2,
+    "uptake_g_g": 1.77,
+    "release_g_g": 1.19,
+    "collected_g_g": 0.97,
+    "reported_retained": 0.58,
+    "reported_uncollected": 0.22,
+    "reported_mean_release_pct": 67.4,
+    "reported_mean_yield_pct": 55.2,
+    "night_h": 12,
+    "day_h": 7,
+    "lab_cycles": 20,
+    "lab_cycle_h": 10,
+    "derived_losses": true
+  },
+  "derived": {
+    "release_ratio_of_means": 0.6723163841807909,
+    "collection_ratio_of_means": 0.8151260504201681,
+    "overall_ratio_of_means": 0.5480225988700564,
+    "field_total_mean_collected_g": 1.94,
+    "retained_loss_fraction": 0.7249999999999999,
+    "collection_loss_fraction": 0.27499999999999997,
+    "perfect_collection_g_g": 1.19,
+    "perfect_release_same_capture_g_g": 1.4427731092436975,
+    "perfect_both_g_g": 1.77,
+    "perfect_collection_gain": 0.2268041237113403,
+    "perfect_release_gain": 0.4873949579831933
+  },
+  "gates": {
+    "independent_loss_measurement": false,
+    "large_field_scale": false,
+    "yearly_lifetime": false,
+    "full_energy": false,
+    "usable_water_quality": false,
+    "LCOW": false
+  }
+}
