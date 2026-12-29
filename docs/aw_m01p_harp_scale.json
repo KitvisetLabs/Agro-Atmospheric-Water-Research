@@ -1,0 +1,51 @@
+{
+  "source": {
+    "E074": {
+      "doi": "10.1016/j.jwpe.2025.107884",
+      "layer_count_from": 1,
+      "layer_count_to": 4,
+      "output_ratio1_to4": 1.5,
+      "plateau_after_layer": 3,
+      "efficiency_percent_range": [
+        10,
+        20
+      ],
+      "corrected_curvature_gain_persisted": false
+    },
+    "E075": {
+      "doi": "10.1016/j.jwpe.2025.107902",
+      "observed_years": 2,
+      "units_reported": 24,
+      "n_comparator_types": 2,
+      "reported_relative_mean_daily_yield_range": [
+        1.8,
+        3.72
+      ],
+      "site": "Gran Canaria",
+      "source_mean_visibility_m": 658,
+      "comparators_absolute_yields": null,
+      "actual_maintenance_cost": null
+    }
+  },
+  "derived": {
+    "relative_output_per_layer": 0.375,
+    "relative_increment_over_3_added_layers": 0.16666666666666666,
+    "field_relative_gain_percent": [
+      80,
+      272
+    ]
+  },
+  "synthetic": {
+    "collector_cost_multiple": 2.5,
+    "low_gain_cost_per_gross_ratio": 1.3888888888888888,
+    "high_gain_cost_per_gross_ratio": 0.6720430107526881,
+    "usable_recovery_ratio": 0.5,
+    "high_gain_adjusted_ratio": 1.3440860215053763
+  },
+  "local": {
+    "actual_field_yield": null,
+    "actual_paid_cost": null,
+    "quality": null,
+    "actual_life": null
+  }
+}

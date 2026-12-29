@@ -1,0 +1,13 @@
+# AW-M01P — nonlinear fog harp scaling and long field comparisons
+
+L1/L5/L7/L8 and AW-M03. [Regalado, Fariña Carballo, Arencibia 2025 part I](https://doi.org/10.1016/j.jwpe.2025.107884), laboratory summary. [Regalado et al. 2025 part II](https://doi.org/10.1016/j.jwpe.2025.107902), original field comparison abstract/conclusion. Full data unavailable; no collector build instructions.
+
+- Part I laboratory artificial-fog comparison reports four overlapping collecting layers vs one produce 1.5× amount, with diminishing gain after third layer. If layers are merely counted as an accounting proxy, result per layer is 0.375 relative to one, combined gain per additional layer averages 0.167 of baseline total. No claim that physical layer surface or cost scales exactly with count. Source separately notes apparent curved-screen gain canceled after normalizing by number of filaments/projected shading; confirms normalizer can change finding. Reported lab efficiency 10–20% in tested conditions, not same metric as field daily amount.
+- Part II 24-unit deployment and two-year comparison in Gran Canaria, mean visibility 658 m under fog; reported mean daily ratios relative to two other 3D collectors 1.80–3.72 (80–272% greater). Abstract highlights approximate two- to four-fold. Exact absolute yields and full matched temporal/maintenance cost not available in excerpt; not a comparison against all collectors, nor separately validated structural life. Source site and measurement context differ from local Thai use.
+- Invented accounting case: a 2.5× price multiple combined with source ratio as sensitivity only implies cost per gross unit ratio 1.389 relative to first comparator but 0.672 relative to second. If the latter's higher gross yield has only half relative usable recovery, the ratio rises to 1.344 (reversal). These are assumed equal lifetimes, same time and comparable service, not observed price/recovery or proof of either option cheapest.
+
+## Conditional method and handoff
+
+[Paṭṭhāna 1.1 §§27.1,34.1](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.1_root-pli-ms.json) prompts analysis of ratios, causal conditions and adverse cases, not physical proof. Actual layer plateau and comparison dependence reject proportional scale gain; original cost controls show why gross performance alone not decisive. Next get paired field yield with elapsed time, area reference, installation/maintenance paid costs, usable water and safe structural review. No actual machine rank or design claim.
+
+[Selected facts and original exercises](aw_m01p_harp_scale.json); run `node --test scripts/aw_m04_harp_scale.test.mjs`.

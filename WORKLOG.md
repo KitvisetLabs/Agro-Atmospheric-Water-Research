@@ -181,3 +181,6 @@
 
 ## 2026-12-29 — AW-M03N Membrane storage long-run projection and cost boundary
 - [Membrane storage long-run projection and cost boundary](docs/AW_M03N_MEMBRANE_PROJECTION_COST_2026-12-29.md): Chao et al. 2026 reported field and projections distinguished; independent conditional annual yield and cost.
+
+## 2026-12-29 — AW-M01P Fog harp scaling plateau and field comparison scope
+- [Fog harp scaling plateau and field comparison scope](docs/AW_M01P_FOG_HARP_SCALE_BOUNDARY_2026-12-29.md): Regalado et al. 2025 companion studies, source-reported laboratory and field results; original arithmetic.

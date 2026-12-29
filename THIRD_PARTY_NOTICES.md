@@ -180,3 +180,7 @@ Do not interpret an empty table as confirmation that the repository contains no 
 
 ## AW-M03N sources
 - E073 Yuechao Chao, Junwei Liu, Zhihua Zhou, Hailu Wei, Guo Li, Xueqing Yang, Cheng Wang, Yahui Du, Jinyue Yan, [Chemical Engineering Journal 534,175276 (2026)](https://doi.org/10.1016/j.cej.2026.175276), publisher abstract/highlights and introduction, full article gated and rights unverified; limited facts and independent calculations, no recipes or source data. Accessed 2026-12-29.
+
+## AW-M01P sources
+- E074 Carlos M. Regalado, Carlos Fariña Carballo, María Teresa Arencibia, [Journal of Water Process Engineering 75,107884 (2025)](https://doi.org/10.1016/j.jwpe.2025.107884), publisher abstract/highlights.
+- E075 Carlos M. Regalado, Carlos Fariña Carballo, Axel Ritter, Saúl Oliva Cabrera, Gilberto M. Martel, Carmelo A. Mena, Gustavo Viera Ruiz, [JWPE 75,107902 (2025)](https://doi.org/10.1016/j.jwpe.2025.107902), abstract, introduction and conclusion snippets. Full papers gated, rights not established, limited factual comparisons and own calculations only, no figures or geometry instructions. Accessed 2026-12-29.

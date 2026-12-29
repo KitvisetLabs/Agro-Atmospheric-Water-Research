@@ -187,3 +187,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M02L IN_PROGRESS: [Three-bed event counts and sorption kinetics versus field rate](docs/AW_M02L_THREE_BED_EVENT_BOUNDARY_2026-12-29.md); source material and device time-bound arithmetic and contrasting outdoor observations, no primary data pooled.
 
 - AW-M03N IN_PROGRESS: [Membrane storage long-run projection and cost boundary](docs/AW_M03N_MEMBRANE_PROJECTION_COST_2026-12-29.md); source calendar/storage context and toy usable-yield/cost thresholds; actual material life/paid cost null.
+
+- AW-M01P IN_PROGRESS: [Fog harp scaling plateau and field comparison scope](docs/AW_M01P_FOG_HARP_SCALE_BOUNDARY_2026-12-29.md); actual layer plateau/source field ratios and synthetic cost/time sensitivity, actual local quantity and quality null.
