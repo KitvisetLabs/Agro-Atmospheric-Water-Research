@@ -732,3 +732,6 @@ Schunk et al. (2018), Christian Schunk, Peter Trautwein, Herbert Hruschka, Ernst
 
 ## AW-G03AE sources
 Schunk et al. (2018), https://doi.org/10.4209/aaqr.2016.12.0528 pp.243,246,251 source of missing origin and quality linkage; Kutlu, Erdinc, Tapia-Brito (2026) https://doi.org/10.65582/aifsc.2026.015 Table 1, distinct device context. Accessed 2026-12-29; no source data reuse beyond factual summary.
+
+## AW-M01BA sources
+Yurui Liu, Jiepin Wang, Qing Li, Meijie Chen (2026), https://doi.org/10.1016/j.jcis.2026.141171 publisher preview and PubMed https://pubmed.ncbi.nlm.nih.gov/42480321/ accessed 2026-12-29. Elsevier copyright, no redistribution/license inferred.

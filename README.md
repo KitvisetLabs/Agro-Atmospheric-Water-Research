@@ -565,3 +565,5 @@ Use [CITATION.cff](CITATION.cff) for the owner-led original research repository 
 - [AW-M04AN: First-flush nitrate sampling is not accepted volume](docs/AW_M04AN_MOROCCO_FIRST_FLUSH.md) — six mesh samples, historically reported nitrate screen, separate event and water-volume scope.
 
 - [AW-G03AE: Mixed-source event and farm accepted-volume uncertainty](docs/AW_G03AE_FARM_SOURCE_ACCEPTANCE.md) — original joint origin and quality overlap bounds, no fake supply.
+
+- [AW-M01BA: Directional radiative cooling and day/night yield scope](docs/AW_M01BA_DIRECTIONAL_COOLING_YIELD.md) — field average, reported higher daily result and separate material uptake.

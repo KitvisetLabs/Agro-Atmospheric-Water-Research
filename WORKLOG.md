@@ -773,3 +773,6 @@
 
 ## 2026-12-29 — AW-G03AE Mixed-source event and farm accepted-volume uncertainty
 - [Mixed-source event and farm accepted-volume uncertainty](docs/AW_G03AE_FARM_SOURCE_ACCEPTANCE.md): exact marginal counterexample and interval for eligible agricultural supply.
+
+## 2026-12-29 — AW-M01BA Directional radiative cooling and day/night yield scope
+- [Directional radiative cooling and day/night yield scope](docs/AW_M01BA_DIRECTIONAL_COOLING_YIELD.md): derived conditional area and output differences without claiming collection efficiency.
