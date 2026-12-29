@@ -386,3 +386,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-G03T: Cross-project utilization and usable-output break-even](docs/AW_G03T_PG_UTILIZATION_USABLE_OUTPUT_2026-12-29.md) — Reciprocal Pangola and water lifetime economics control, differentiated species and quality.
 
 - [AW-M01AJ: Fog wire collection onset versus steady reservoir yield](docs/AW_M01AJ_HAIRY_WIRE_EVENT_DURATION_2026-12-29.md) — Source lab reservoir rates and synthetic short-event counterexample.
+
+- [AW-M03AK: Folded mesh: projected efficiency versus same-material cost](docs/AW_M03AK_FOLDED_MESH_MATERIAL_DENOMINATOR_2026-12-29.md) — Matched 1 m/s published results and an ideal equal-material geometry counterexample.

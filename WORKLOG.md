@@ -482,3 +482,6 @@
 
 ## 2026-12-29 — AW-M01AJ Fog wire collection onset versus steady reservoir yield
 - [Fog wire collection onset versus steady reservoir yield](docs/AW_M01AJ_HAIRY_WIRE_EVENT_DURATION_2026-12-29.md): 6.36 versus 2.45 g/h steady; 12 vs4 min hypothetical onset reverses advantage at 15 min, break-even ≈17.01 min.
+
+## 2026-12-29 — AW-M03AK Folded mesh: projected efficiency versus same-material cost
+- [Folded mesh: projected efficiency versus same-material cost](docs/AW_M03AK_FOLDED_MESH_MATERIAL_DENOMINATOR_2026-12-29.md): Three reported 60° gains 105/75/78% per projected area translate in ideal equal-material scenario to +2.57/−12.41/−10.71%; area and cost matter.

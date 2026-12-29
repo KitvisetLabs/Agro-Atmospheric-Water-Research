@@ -373,3 +373,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-G03T IN_PROGRESS: [Cross-project utilization and usable-output break-even](docs/AW_G03T_PG_UTILIZATION_USABLE_OUTPUT_2026-12-29.md); establish actual lifetime, quality-qualified output, failure days and cost before ranking.
 
 - AW-M01AJ IN_PROGRESS: [Fog wire collection onset versus steady reservoir yield](docs/AW_M01AJ_HAIRY_WIRE_EVENT_DURATION_2026-12-29.md); obtain actual onset times, reservoir fractions and local fog event chronology before cost or lifetime rank.
+
+- AW-M03AK IN_PROGRESS: [Folded mesh: projected efficiency versus same-material cost](docs/AW_M03AK_FOLDED_MESH_MATERIAL_DENOMINATOR_2026-12-29.md); obtain actual projected/material area, lifetime and usable field water under matched fog flux.

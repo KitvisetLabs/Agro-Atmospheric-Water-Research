@@ -462,3 +462,6 @@ Original source navigation tool; uses only existing indexed records and owner co
 
 ## AW-M01AJ sources
 - Leyun Feng, Wonjae Choi, Kyoo-Chul Park (2025), Droplet 4:e166 https://doi.org/10.1002/dro2.166 ; publisher text, precise redistribution license unverified; factual values and original calculations only; accessed 2026-12-29.
+
+## AW-M03AK sources
+- Sina Nikbakht, Mohammad Mahdi Heyhat (2025), Scientific Reports 15:19367 https://doi.org/10.1038/s41598-025-04345-1, CC BY-NC-ND 4.0 https://creativecommons.org/licenses/by-nc-nd/4.0/ ; accessed 2026-12-29. Selected facts, independent scenario arithmetic only; no figures, data tables or derivative source text redistributed.

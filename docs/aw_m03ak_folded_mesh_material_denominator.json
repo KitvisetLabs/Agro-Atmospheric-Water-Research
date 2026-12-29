@@ -1,0 +1,56 @@
+{
+  "status": "PUBLISHED_LAB_FACTS_WITH_IDEAL_AREA_COUNTEREXAMPLE",
+  "source": {
+    "creator": "Sina Nikbakht, Mohammad Mahdi Heyhat",
+    "doi": "10.1038/s41598-025-04345-1",
+    "url": "https://www.nature.com/articles/s41598-025-04345-1",
+    "license": "CC BY-NC-ND 4.0",
+    "locator": "Eq.8–10, Fig.8, conclusions",
+    "accessed": "2026-12-29"
+  },
+  "lab": {
+    "wind_m_s": 1,
+    "angle_deg": 60,
+    "flat_pct": [
+      5.25,
+      2.9,
+      3.36
+    ],
+    "folded_pct": [
+      10.77,
+      5.08,
+      6
+    ],
+    "nominal_flux_g_s_m2": 37.8,
+    "replicates": 3,
+    "steady_minutes": 30
+  },
+  "scenario": {
+    "equal_material_ideal_projected_factor": 0.5,
+    "retention_same": true,
+    "no_extra_frame_cost": true,
+    "actual_source_area_match_verified": false
+  },
+  "result": {
+    "ratio_projected": [
+      2.051428571428571,
+      1.7517241379310347,
+      1.7857142857142858
+    ],
+    "ratio_material": [
+      1.0257142857142856,
+      0.8758620689655173,
+      0.8928571428571429
+    ],
+    "LWC_g_m3_at_1_and_4": [
+      37.8,
+      9.45
+    ]
+  },
+  "gates": {
+    "matched_field": false,
+    "actual_material_cost": false,
+    "usable_quality": false,
+    "LCOW": false
+  }
+}
