@@ -169,3 +169,6 @@
 
 ## 2026-12-29 — AW-M03L Fog mesh cost provenance and paid-labor break-even
 - [Fog mesh cost provenance and paid-labor break-even](docs/AW_M03L_FOG_MESH_COST_BOUNDARY_2026-12-29.md): Ghiasi et al. 2025 pp4/6/7, model vs observed context and contingent cost boundary.
+
+## 2026-12-29 — AW-M03M Original Morocco project cost source-chain audit
+- [Original Morocco project cost source-chain audit](docs/AW_M03M_MOROCCO_COST_CHAIN_2026-12-29.md): Dodson & Bargach 2015 original project, Qadir et al. 2018 source chain, actual denominator contrast and cost revision.

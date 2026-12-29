@@ -5,7 +5,7 @@
       "uptake_kg_m2_in_8h": 3.84,
       "reported_daily_kg_m2": 2.12,
       "average_daily_kg_m2": 1.74,
-      "actual_same_area_and_period": false,
+      "actual_same_area_and_period": null,
       "actual_linkage": null,
       "stage_separate_day_night_volumes": null
     },

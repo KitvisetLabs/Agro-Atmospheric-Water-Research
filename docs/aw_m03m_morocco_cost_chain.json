@@ -1,0 +1,53 @@
+{
+  "chain": {
+    "E068": {
+      "doi": "10.1016/j.proeng.2015.06.073",
+      "net_count": 20,
+      "total_area_m2": 600,
+      "approx_cost_unit_USD": 200,
+      "annual_avg_L_day": 6300,
+      "claimed_annual_L_if_same_weather": 2300000,
+      "primary_budget_total": null,
+      "includes_net_poles_gutters_rigging": true,
+      "UV_and_distribution_present": true,
+      "pipeline_m": 5980
+    },
+    "E069": {
+      "doi": "10.3390/w10040372",
+      "cites_E068": true,
+      "area_m2_per_unit": 40,
+      "unit_cost_USD": 200,
+      "reported_per_m2": 5,
+      "unsubsidized_examples_USD_m3": [
+        5.7,
+        16.6
+      ],
+      "volunteer_example_USD_m3": [
+        1.4,
+        1.6
+      ]
+    },
+    "E067": {
+      "doi": "10.1038/s41598-025-03919-3",
+      "cites_E069": true,
+      "conditional_raschel_cost_floor_USD_m3": 0.25,
+      "estimated_lifetime_m3_m2": 20
+    }
+  },
+  "derived": {
+    "E068_area_per_unit": 30,
+    "E068_partial_unit_cost_USD_m2": 6.666666666666667,
+    "E069_per_m2": 5,
+    "original_vs_review_ratio": 1.3333333333333333,
+    "reported_implied_L_m2_day": 10.5,
+    "annualized_if_constant_L": 2299500,
+    "partial_capital_total_USD": 4000,
+    "conditional_revised_floor_if_same_life": 0.33333333333333337
+  },
+  "local": {
+    "current_quote": null,
+    "lifetime": null,
+    "delivered_quality": null,
+    "LCOW": null
+  }
+}

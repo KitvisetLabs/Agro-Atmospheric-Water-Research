@@ -166,3 +166,7 @@ Do not interpret an empty table as confirmation that the repository contains no 
 
 ## AW-M03L sources
 - E067 Behzad Ghiasi, Zohreh Hashemi Aslani, Tarkan Alisoltani, [Scientific Reports 15,19254 (2025)](https://doi.org/10.1038/s41598-025-03919-3), [publisher PDF](https://www.nature.com/articles/s41598-025-03919-3.pdf), p.4 atmospheric availability, pp.6–7/Table 7, citing historical Qadir et al. source estimates. Limited selected facts and original calculations, underlying station dataset by request not acquired. Accessed 2026-12-29.
+
+## AW-M03M sources
+- E068 Leslie L. Dodson and Jamila Bargach, [Procedia Engineering 107,186–193 (2015)](https://doi.org/10.1016/j.proeng.2015.06.073), [project paper p.189](https://www.engineeringforchange.org/wp-content/uploads/2018/09/Harvesting-fresh-water-from-fog-in-rural-morocco-research-and-impact.pdf), CC BY-NC-ND source, limited facts and original arithmetic only.
+- E069 Manzoor Qadir, Gabriela C. Jiménez, Rebecca L. Farnum, Leslie L. Dodson, Vladimir Smakhtin, [Water 10(4),372 (2018)](https://doi.org/10.3390/w10040372), §2/Table 1/Ref26, CC BY 4.0, cited as upstream review (not independent field observation); E067 verified CC BY4.0 publisher p.10. Accessed 2026-12-29.

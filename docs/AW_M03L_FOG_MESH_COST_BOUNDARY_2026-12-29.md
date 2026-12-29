@@ -11,3 +11,5 @@ L1/L5/L7/L8; AW-M03. [Ghiasi, Hashemi Aslani & Alisoltani, Scientific Reports 15
 [Paṭṭhāna 1.1 §§27.1,34.1](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.1_root-pli-ms.json) motivates tracing conditions and revising assumptions, not empirical proof. Challenge headline cost with source arithmetic, no-free-input boundary and adverse alternative allocation. Next collect genuine paid input quotes and observed usable field outputs under comparable service/replacement and distribution conditions; real local decisions, water quality and LCOW remain null.
 
 [Structured facts and hypothetical sensitivity](aw_m03l_fog_mesh_cost.json); run `node --test scripts/aw_m03_fog_mesh_cost.test.mjs`.
+
+**2026-12-29 follow-up:** [AW-M03M source-chain audit](AW_M03M_MOROCCO_COST_CHAIN_2026-12-29.md) traces Qadir et al. §2 and the actual Dodson & Bargach project report, identifying the conflicting mesh-area and cost denominator. The source $5 figure is not a supported local floor.
