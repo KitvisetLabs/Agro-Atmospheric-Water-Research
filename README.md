@@ -308,3 +308,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M01AB: Bioinspired fog versus vapor collection rate and occurrence threshold](docs/AW_M01AB_BIOFABRIC_FOG_VAPOR_2026-12-29.md) — separate high-humidity and fog rates differ by two orders of magnitude; mixed-duty inference needs inlet and accepted yield measurements.
 
 - [AW-M04R: Namib fog gross-yield and usable-quality reversal](docs/AW_M04R_NAMIB_FOG_QUALITY_2026-12-29.md) — actual coastal/inland quantity and salinity plus separate post-treatment output; no gross volume as accepted yield.
+
+- [AW-M04S: Condensate contamination stress evidence and air-sensor nonidentification](docs/AW_M04S_POLLUTION_QUALITY_GATES_2026-12-29.md) — extreme exposure primary source reports multiple analyte exceptions; air proxy cannot certify accepted water.

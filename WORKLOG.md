@@ -355,3 +355,6 @@
 
 ## 2026-12-29 — AW-M04R Namib fog gross-yield and usable-quality reversal
 - [Namib fog gross-yield and usable-quality reversal](docs/AW_M04R_NAMIB_FOG_QUALITY_2026-12-29.md): field direction comparisons, source EC units and historical projection discrepancy; original conditional recovery threshold.
+
+## 2026-12-29 — AW-M04S Condensate contamination stress evidence and air-sensor nonidentification
+- [Condensate contamination stress evidence and air-sensor nonidentification](docs/AW_M04S_POLLUTION_QUALITY_GATES_2026-12-29.md): 2026 source pollutant observations plus adverse analytical proxy and denominator controls.

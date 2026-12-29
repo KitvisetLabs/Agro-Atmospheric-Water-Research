@@ -345,3 +345,6 @@ Han, Zhang, Cheng, Tuo, Wang & Ma, Colloids and Surfaces A (2026), https://doi.o
 
 ## AW-M04R sources
 Mupambwa, Handura, Howoses, Haulofu, Abaye, Miller, Kasarda, Maggs-Kölling, Marais, Gawanab & Mafwila, Soil & Tillage Research 254:106718 (Dec 2025), https://doi.org/10.1016/j.still.2025.106718, publisher indexed abstract/intro, rights unverified; factual values only.
+
+## AW-M04S sources
+Merlet, Doggaz, Ulanowski, Laporte, Abid & Lebental, Journal of Hazardous Materials Advances 23:101521 (Aug 2026), https://doi.org/10.1016/j.hazadv.2026.101521, publisher open access abstract, CC variant unverified; preprint https://doi.org/10.2139/ssrn.6888897 rights reserved; facts only.

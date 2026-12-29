@@ -295,3 +295,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M01AB IN_PROGRESS: [Bioinspired fog versus vapor collection rate and occurrence threshold](docs/AW_M01AB_BIOFABRIC_FOG_VAPOR_2026-12-29.md); measure local fog exposure, liquid water content/flow, matched time, drainage, durability and cost.
 
 - AW-M04R IN_PROGRESS: [Namib fog gross-yield and usable-quality reversal](docs/AW_M04R_NAMIB_FOG_QUALITY_2026-12-29.md); compare treated accepted volumes and waste using matched source-water and energy balances, local agricultural limits.
+
+- AW-M04S IN_PROGRESS: [Condensate contamination stress evidence and air-sensor nonidentification](docs/AW_M04S_POLLUTION_QUALITY_GATES_2026-12-29.md); obtain paired field sample QA and independent water testing without creating hazardous exposure.

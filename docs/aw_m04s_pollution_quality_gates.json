@@ -1,0 +1,45 @@
+{
+  "source": "https://doi.org/10.1016/j.hazadv.2026.101521",
+  "study_scope": "extreme outdoor and chamber exposure; untreated condensate",
+  "parameters_analyzed": 73,
+  "source_listed_exceedance_types": [
+    "pH",
+    "ammonium",
+    "nitrite",
+    "Cu",
+    "Al",
+    "Mn",
+    "Pb",
+    "Ni",
+    "benzo(a)pyrene",
+    "benzene",
+    "acrylamide"
+  ],
+  "source_min_pH": 3.5,
+  "source_qualitative_correlations": [
+    "PAHs/TVOC",
+    "nitrate/PM2.5",
+    "acrylamide/exhaust"
+  ],
+  "synthetic_neutral_pH": 7,
+  "synthetic_proxy_cases": [
+    {
+      "air_marker": 1,
+      "external": 1,
+      "internal": 0
+    },
+    {
+      "air_marker": 1,
+      "external": 0,
+      "internal": 1
+    },
+    {
+      "air_marker": 1,
+      "external": 1,
+      "internal": 2
+    }
+  ],
+  "actual_joint_sample_n": null,
+  "actual_local_quality": null,
+  "actual_release": null
+}
