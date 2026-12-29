@@ -755,3 +755,6 @@
 
 ## 2026-12-29 — AW-M04AM Hybrid MOF humidified test water-origin and acceptance boundary
 - [Hybrid MOF humidified test water-origin and acceptance boundary](docs/AW-M04AM-MOF-VCR-HUMIDIFIER-ORIGIN-2026-12-29.md): sensor artifact control cannot prove atmospheric origin or incremental usable water.
+
+## 2026-12-29 — AW-M03BE Sand solar still reported payback and accepted-volume economics
+- [Sand solar still reported payback and accepted-volume economics](docs/AW-M03BE-SAND-STILL-ACCEPTED-COST-SCOPE-2026-12-29.md): conditional acceptance changes cost and simple payback without assuming free water.

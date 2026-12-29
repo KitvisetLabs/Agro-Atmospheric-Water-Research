@@ -714,3 +714,6 @@ Carter, Verbrugghe, Lobos-Roco, del Río, Albornoz, Khan (2025), CC BY primary p
 
 ## AW-M04AM sources
 Al Hamadi, Dol, Osman, Amin 2026 https://doi.org/10.1016/j.rineng.2026.111854 §§2.3–2.5 and abstract, direct primary source accessed 2026-12-29; CC BY-NC-ND4, facts and own model.
+
+## AW-M03BE sources
+Rachid Safoui et al. 2024 https://doi.org/10.1088/2631-8695/ad970a primary IOP abstract accessed 2026-12-29; all rights reserved, numeric facts and original paid-cost illustration only.

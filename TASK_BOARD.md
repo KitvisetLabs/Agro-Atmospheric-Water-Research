@@ -537,3 +537,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-G03AD IN_PROGRESS: [Alto Hospicio fog seasonal supply and demand distinction](docs/AW-G03AD-ALTO-HOSPICIO-FOG-STORAGE-SCOPE-2026-12-29.md); collect local candidate trial, demand series, rights and storage quality.
 
 - AW-M04AM IN_PROGRESS: [Hybrid MOF humidified test water-origin and acceptance boundary](docs/AW-M04AM-MOF-VCR-HUMIDIFIER-ORIGIN-2026-12-29.md); record external source water and matched net water separately, verify quality.
+
+- AW-M03BE IN_PROGRESS: [Sand solar still reported payback and accepted-volume economics](docs/AW-M03BE-SAND-STILL-ACCEPTED-COST-SCOPE-2026-12-29.md); retrieve capex, actual annual cycles, maintenance and handling cost assumptions.

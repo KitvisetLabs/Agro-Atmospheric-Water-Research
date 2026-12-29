@@ -1,0 +1,18 @@
+{
+  "status": "SOURCE_MODEL_COST",
+  "source": "https://doi.org/10.1088/2631-8695/ad970a",
+  "collected_cost_usd_l": 0.086,
+  "source_payback_months": 18.25,
+  "collected_range_l_m2": [
+    0.56151,
+    0.64539
+  ],
+  "toy_accepted_fractions": [
+    1,
+    0.8,
+    0.5
+  ],
+  "actual_accepted_fraction": null,
+  "actual_lifetime_cost": null,
+  "actual_cash_payback": null
+}

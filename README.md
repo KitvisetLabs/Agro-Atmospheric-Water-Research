@@ -553,3 +553,5 @@ Use [CITATION.cff](CITATION.cff) for the owner-led original research repository 
 - [AW-G03AD: Alto Hospicio fog seasonal supply and demand distinction](docs/AW-G03AD-ALTO-HOSPICIO-FOG-STORAGE-SCOPE-2026-12-29.md) — source weekly versus annual demands; modeled zero in December requires separate inventory.
 
 - [AW-M04AM: Hybrid MOF humidified test water-origin and acceptance boundary](docs/AW-M04AM-MOF-VCR-HUMIDIFIER-ORIGIN-2026-12-29.md) — source identifies auxiliary ultrasonic humidifier and measurement mitigation, not mass provenance.
+
+- [AW-M03BE: Sand solar still reported payback and accepted-volume economics](docs/AW-M03BE-SAND-STILL-ACCEPTED-COST-SCOPE-2026-12-29.md) — Safoui cost and payback are modeled separate from collected yield.
