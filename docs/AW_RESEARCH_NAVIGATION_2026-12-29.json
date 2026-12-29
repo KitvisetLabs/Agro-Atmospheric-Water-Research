@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "1bf7a11fd726504ed197780383c43c6ee6808e19",
-  "coverage": "180 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "5cbbe4ec214455714fb4766690a63b518b69f706",
+  "coverage": "184 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -2174,6 +2174,54 @@
       ],
       "scripts": [
         "scripts/check-aw-g03y-na-phu-proposed-supply.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01AO",
+      "document": "docs/AW-M01AO-FROST-MELT-DRAINAGE-2026-12-29.md",
+      "program": "AW-M01",
+      "records": [
+        "docs/aw_m01ao_frost_melt_drainage.json"
+      ],
+      "scripts": [
+        "scripts/check-aw-m01ao-frost-melt-drainage.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02AQ",
+      "document": "docs/AW-M02AQ-FOAMED-HYDROGEL-FAN-BUDGET-2026-12-29.md",
+      "program": "AW-M02",
+      "records": [
+        "docs/aw_m02aq_foamed_hydrogel_fan_budget.json"
+      ],
+      "scripts": [
+        "scripts/check-aw-m02aq-foamed-hydrogel-fan-budget.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04AD",
+      "document": "docs/AW-M04AD-COLONY-COUNT-QUALITY-BOUNDARY-2026-12-29.md",
+      "program": "AW-M04",
+      "records": [
+        "docs/aw_m04ad_colony_count_quality_boundary.json"
+      ],
+      "scripts": [
+        "scripts/check-aw-m04ad-colony-count-quality-boundary.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03AU",
+      "document": "docs/AW-M03AU-PCM-COLLECTOR-COST-2026-12-29.md",
+      "program": "AW-M03",
+      "records": [
+        "docs/aw_m03au_pcm_collector_cost.json"
+      ],
+      "scripts": [
+        "scripts/check-aw-m03au-pcm-collector-cost.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -5185,6 +5233,58 @@
         "not_same_as"
       ],
       "declared_status": "PUBLIC_PROPOSAL_NOT_COMMISSIONED"
+    },
+    {
+      "path": "docs/aw_m01ao_frost_melt_drainage.json",
+      "blob": "f4d9d2af4d1b9690de847e51100143c69ed0fe5a",
+      "top_level_fields": [
+        "status",
+        "source",
+        "reported",
+        "synthetic",
+        "unknown",
+        "actual_lcow"
+      ],
+      "declared_status": "SOURCE_PREVIEW_CONDITIONAL"
+    },
+    {
+      "path": "docs/aw_m02aq_foamed_hydrogel_fan_budget.json",
+      "blob": "ff5462f3a04ce45b22b2d20f93fa75dca08b16f5",
+      "top_level_fields": [
+        "status",
+        "source",
+        "reported",
+        "synthetic",
+        "unknown",
+        "actual_lcow"
+      ],
+      "declared_status": "SOURCE_AVAILABLE_PREVIEW_FUTURE_ISSUE_DATE"
+    },
+    {
+      "path": "docs/aw_m04ad_colony_count_quality_boundary.json",
+      "blob": "f54905b3d6e165da6b9920b33ee25a58bf4659ca",
+      "top_level_fields": [
+        "status",
+        "source",
+        "reported",
+        "unknown",
+        "actual_accepted_water",
+        "actual_lcow"
+      ],
+      "declared_status": "SOURCE_CLAIM_REVIEW_NOT_WATER_QUALIFICATION"
+    },
+    {
+      "path": "docs/aw_m03au_pcm_collector_cost.json",
+      "blob": "4637000c5240ce071c22101be9eb491ce2b2ef3f",
+      "top_level_fields": [
+        "status",
+        "source",
+        "reported",
+        "synthetic",
+        "actual_local_lcow",
+        "unknown"
+      ],
+      "declared_status": "SOURCE_PREVIEW_CONDITIONAL_COST"
     }
   ],
   "snapshot_blob_index": {
@@ -5736,6 +5836,18 @@
     "scripts/check-aw-m02ap-multistage-latent-recovery.mjs": "0040fc67395b9a1709407fb79d75869fcf4dbb4c",
     "docs/AW-G03Y-NA-PHU-PROPOSED-SUPPLY-2026-12-29.md": "2cdc34aa8bd1d18b01bd81c70f9ae88991df8ac0",
     "docs/aw_g03y_na_phu_proposed_supply.json": "773b7c15ce2b1ee3eb1fe426726e41a95624b10a",
-    "scripts/check-aw-g03y-na-phu-proposed-supply.mjs": "6e2853b5f0b85df83c7105efcd5c7b8cfe8cc656"
+    "scripts/check-aw-g03y-na-phu-proposed-supply.mjs": "6e2853b5f0b85df83c7105efcd5c7b8cfe8cc656",
+    "docs/AW-M01AO-FROST-MELT-DRAINAGE-2026-12-29.md": "ec91c75222ac2841ba3dd4daeea29840978473dd",
+    "docs/aw_m01ao_frost_melt_drainage.json": "f4d9d2af4d1b9690de847e51100143c69ed0fe5a",
+    "scripts/check-aw-m01ao-frost-melt-drainage.mjs": "156271f3f6d25a546dbc2ea62067690c01912f6e",
+    "docs/AW-M02AQ-FOAMED-HYDROGEL-FAN-BUDGET-2026-12-29.md": "4f53832d85c49750cf1a14e13455a8399faf0c03",
+    "docs/aw_m02aq_foamed_hydrogel_fan_budget.json": "ff5462f3a04ce45b22b2d20f93fa75dca08b16f5",
+    "scripts/check-aw-m02aq-foamed-hydrogel-fan-budget.mjs": "2e807f4364551e12a550efd9d554bc34e0b52791",
+    "docs/AW-M04AD-COLONY-COUNT-QUALITY-BOUNDARY-2026-12-29.md": "25f7289361008cc3fac3256ef8b7c6eb3acca168",
+    "docs/aw_m04ad_colony_count_quality_boundary.json": "f54905b3d6e165da6b9920b33ee25a58bf4659ca",
+    "scripts/check-aw-m04ad-colony-count-quality-boundary.mjs": "7a03cafc0c77b69fc3aa1a1de6599d954535ac0e",
+    "docs/AW-M03AU-PCM-COLLECTOR-COST-2026-12-29.md": "21b55a13f87a99235f02b87ee6c564ef4a79a4f3",
+    "docs/aw_m03au_pcm_collector_cost.json": "4637000c5240ce071c22101be9eb491ce2b2ef3f",
+    "scripts/check-aw-m03au-pcm-collector-cost.mjs": "ce31a4554354fee629d410cba05edfc606647593"
   }
 }

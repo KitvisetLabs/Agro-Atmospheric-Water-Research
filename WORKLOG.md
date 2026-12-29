@@ -621,3 +621,5 @@
 
 ## 2026-12-29 — AW-M03AU PCM collector cost and multi-metric confounding
 - [PCM collector cost and multi-metric confounding](docs/AW-M03AU-PCM-COLLECTOR-COST-2026-12-29.md): thermal and exergy favor one configuration, overall efficiency and reported cost another, acceptance/duty could reverse rank.
+
+- 2026-12-29 ICT: Research owner Kanutsanan Pongpanna; refreshed navigation at `5cbbe4ec214455714fb4766690a63b518b69f706`; 184 packets, 561 blob identities, 186 records. Exact sources, quality and deployment boundaries retained.
