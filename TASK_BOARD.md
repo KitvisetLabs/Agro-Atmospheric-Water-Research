@@ -355,3 +355,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M03AH IN_PROGRESS: [Ecuador fog towers: measured unit output versus system projection](docs/AW_M03AH_ECUADOR_TOWER_PROJECTION_2026-12-29.md); resolve projected tower unit and crop demand arithmetic, verify daily records and safe water costs.
 
 - AW-M04V IN_PROGRESS: [Ecuador fog tower sampled water: source versus finished-water criteria](docs/AW_M04V_ECUADOR_RAW_QUALITY_GATE_2026-12-29.md); independent use-specific sample certificate and accepted volume after treatment; do not assume raw collected litres.
+
+- AW-M01AH IN_PROGRESS: [Ecuador paired fog fibers: monthly totals and small cost margin](docs/AW_M01AH_ECUADOR_FIBER_COST_2026-12-29.md); compare full installed cost, durability, calendar output, source separation and usable water.

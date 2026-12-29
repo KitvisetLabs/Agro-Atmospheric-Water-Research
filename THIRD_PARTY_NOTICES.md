@@ -435,3 +435,6 @@ Original source navigation tool; uses only existing indexed records and owner co
 
 ## AW-M04V sources
 - David Vinicio Carrera-Villacrés, Fabián Rodríguez-Espinosa, Theofilos Toulkeridis, [Sustainability 15:9237](https://doi.org/10.3390/su15129237), 7 Jun 2023, §4.1 Table6, accessed 29 Dec; numeric facts only. Source comparison columns INEN1108/TULSMA as printed, not verified current regulations or applicable local standards.
+
+## AW-M01AH sources
+- Fredi Portilla, Freddy Guamán, Bolívar Hernández, Paola Duque Sarango, [Emerging Research in Intelligent Systems, LNNS 1880 pp137–152](https://doi.org/10.1007/978-3-032-19845-7_10), 2026, [authors' institutional research record](https://pure.ups.edu.ec/en/publications/sustainable-fog-water-harvesting-in-the-ecuadorian-andes-a-compar-2/); publisher exclusive license, numerical facts only, accessed 29 Dec 2026.

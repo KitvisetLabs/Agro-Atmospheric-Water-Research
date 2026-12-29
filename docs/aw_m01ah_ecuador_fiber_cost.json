@@ -1,0 +1,30 @@
+{
+  "status": "published_field_abstract_monthly_values",
+  "source": "https://doi.org/10.1007/978-3-032-19845-7_10",
+  "area_each_m2": 1.5,
+  "months": [
+    "Oct",
+    "Nov",
+    "Dec"
+  ],
+  "saran_L": [
+    9.4,
+    11,
+    23.1
+  ],
+  "jute_L": [
+    10.4,
+    11.1,
+    24.4
+  ],
+  "reported_p": 0.3015,
+  "reported_pH": [
+    5.5,
+    6.5
+  ],
+  "synthetic_full_calendar_days": 92,
+  "actual_operating_days": null,
+  "actual_local_L": null,
+  "actual_cost": null,
+  "actual_quality": null
+}

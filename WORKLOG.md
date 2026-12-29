@@ -451,3 +451,6 @@
 
 ## 2026-12-29 — AW-M04V Ecuador fog tower sampled water: source versus finished-water criteria
 - [Ecuador fog tower sampled water: source versus finished-water criteria](docs/AW_M04V_ECUADOR_RAW_QUALITY_GATE_2026-12-29.md): color26 vs source table 15/75, pH5.11 vs6–9 source range, fecal4.5 vs absence, COD<10 cannot prove<4 and EC units mismatch.
+
+## 2026-12-29 — AW-M01AH Ecuador paired fog fibers: monthly totals and small cost margin
+- [Ecuador paired fog fibers: monthly totals and small cost margin](docs/AW_M01AH_ECUADOR_FIBER_COST_2026-12-29.md): three months 43.5 vs45.9 L, ratio1.05517, p=.3015; hypothetical 6% premium reverses unit cost.

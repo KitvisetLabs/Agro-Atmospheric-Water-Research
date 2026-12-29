@@ -368,3 +368,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M03AH: Ecuador fog towers: measured unit output versus system projection](docs/AW_M03AH_ECUADOR_TOWER_PROJECTION_2026-12-29.md) — actual community tower reports 20–80L/day, while modeled 553.71m³ per tower-year implies 19× reported peak.
 
 - [AW-M04V: Ecuador fog tower sampled water: source versus finished-water criteria](docs/AW_M04V_ECUADOR_RAW_QUALITY_GATE_2026-12-29.md) — actual Table6 reports raw sample color, pH and fecal indicators with censored COD; source-water and finished-water standards not interchangeable.
+
+- [AW-M01AH: Ecuador paired fog fibers: monthly totals and small cost margin](docs/AW_M01AH_ECUADOR_FIBER_COST_2026-12-29.md) — field monthly reported volumes favor jute slightly but nonsignificant study result and unknown duty/lifetime prevent categorical ranking.
