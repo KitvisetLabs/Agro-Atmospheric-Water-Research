@@ -746,3 +746,6 @@
 
 ## 2026-12-29 — AW-M01AY Alto Hospicio fog field and modeled potential are distinct
 - [Alto Hospicio fog field and modeled potential are distinct](docs/AW-M01AY-ALTO-HOSPICIO-FOG-FIELD-MODEL-2026-12-29.md): field month peak not daily peak; model annual ranges not field observed.
+
+## 2026-12-29 — AW-M03BD MOF-assisted compressor water gain does not offset active energy
+- [MOF-assisted compressor water gain does not offset active energy](docs/AW-M03BD-MOF-VCR-ENERGY-PENALTY-2026-12-29.md): 16.7% power increment exceeds 1.8–7.2% water gain.

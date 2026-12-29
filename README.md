@@ -547,3 +547,5 @@ Use [CITATION.cff](CITATION.cff) for the owner-led original research repository 
 - [AW-M02AZ: River-sand calcium chloride still capture-release-collection scope](docs/AW-M02AZ-SAND-CACL2-STILL-MASS-SCOPE-2026-12-29.md) — Safoui 2024 low-cost sand bed reports separate uptake, evaporation, liquid stages.
 
 - [AW-M01AY: Alto Hospicio fog field and modeled potential are distinct](docs/AW-M01AY-ALTO-HOSPICIO-FOG-FIELD-MODEL-2026-12-29.md) — Chile 2025 actual two SFC observations, different year and higher-altitude modeled yield.
+
+- [AW-M03BD: MOF-assisted compressor water gain does not offset active energy](docs/AW-M03BD-MOF-VCR-ENERGY-PENALTY-2026-12-29.md) — Al Hamadi 2026 primary adverse system outcome and exact conditional threshold.

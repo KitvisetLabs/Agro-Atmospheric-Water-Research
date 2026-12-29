@@ -705,3 +705,6 @@ Rachid Safoui, Rachida Belaaribi, Omar Achahour, Abdeslam Elfanaoui, Ahmed Ihlal
 
 ## AW-M01AY sources
 Virginia Carter, Nathalie Verbrugghe, Felipe Lobos-Roco, Camilo del Río, Francisco Albornoz, Ahmed Z. Khan, Frontiers in Environmental Science 13 (2025) https://doi.org/10.3389/fenvs.2025.1537058; direct article sections3.1/4.2 accessed 2026-12-29, CC BY, source facts and independent calculations.
+
+## AW-M03BD sources
+Mubarak Al Hamadi, Sharul Sham Dol, Abdeen Osman, Anang Amin, Results in Engineering 32 (2026) 111854, https://doi.org/10.1016/j.rineng.2026.111854 §3.6, publisher primary accessed 2026-12-29; CC BY-NC-ND4, factual values and original calculations only.

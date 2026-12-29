@@ -1,0 +1,22 @@
+{
+  "status": "PRIMARY_ADVERSE_ENERGY_SCOPE",
+  "source": "https://doi.org/10.1016/j.rineng.2026.111854",
+  "baseline_kw": 0.444,
+  "hybrid_kw": 0.518,
+  "reported_gain": [
+    0.018,
+    0.072
+  ],
+  "baseline_sec": [
+    1.14,
+    3.93
+  ],
+  "hybrid_sec": [
+    1.53,
+    7.51
+  ],
+  "cycle_increment_kwh": 0.037,
+  "source_capex_usd": 2995,
+  "actual_accepted_ratio": null,
+  "actual_lcow": null
+}
