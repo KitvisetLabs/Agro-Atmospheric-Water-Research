@@ -301,3 +301,6 @@
 
 ## 2026-12-29 — AW-G03I Pangola paid supplemental water versus cost-displacement boundary
 - [Pangola paid supplemental water versus cost-displacement boundary](docs/AW_G03I_PANGOLA_PAID_DISPLACEMENT_2026-12-29.md): conditional cross-repo comparison of simultaneous purchase plus machine versus machine substitution, no local market claim.
+
+## 2026-12-29 — AW-M02T Six-day PV sorption desorption-energy table reconciliation
+- [Six-day PV sorption desorption-energy table reconciliation](docs/AW_M02T_PV_SIX_DAY_ENERGY_AUDIT_2026-12-29.md): derived aggregate over 24 published cycles; retain actual zero rather than omitting failed event.

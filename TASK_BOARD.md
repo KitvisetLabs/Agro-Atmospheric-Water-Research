@@ -263,3 +263,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M04P IN_PROGRESS: [Water-electricity co-product and lettuce quality evidence boundary](docs/AW_M04P_WATER_ELECTRICITY_COPRODUCT_2026-12-29.md); measure same-day electrical Wh, water acceptance, area conventions and lettuce comparison.
 
 - AW-G03I IN_PROGRESS: [Pangola paid supplemental water versus cost-displacement boundary](docs/AW_G03I_PANGOLA_PAID_DISPLACEMENT_2026-12-29.md); seek actual paid invoices, seasonal usable displacement, incremental yield and equipment life without free labor.
+
+- AW-M02T IN_PROGRESS: [Six-day PV sorption desorption-energy table reconciliation](docs/AW_M02T_PV_SIX_DAY_ENERGY_AUDIT_2026-12-29.md); obtain all electricity loads, PV charge balance, separately timed water and device mass.

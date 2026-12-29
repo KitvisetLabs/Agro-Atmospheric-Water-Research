@@ -274,3 +274,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M04P: Water-electricity co-product and lettuce quality evidence boundary](docs/AW_M04P_WATER_ELECTRICITY_COPRODUCT_2026-12-29.md) — outdoor water yield and laboratory power density cannot be combined into realized daily energy credit.
 
 - [AW-G03I: Pangola paid supplemental water versus cost-displacement boundary](docs/AW_G03I_PANGOLA_PAID_DISPLACEMENT_2026-12-29.md) — reciprocal Pangola evidence distinguishes adding water from avoiding a paid fee, with partial substitution controls.
+
+- [AW-M02T: Six-day PV sorption desorption-energy table reconciliation](docs/AW_M02T_PV_SIX_DAY_ENERGY_AUDIT_2026-12-29.md) — newly inspectable table 4 shows zero-output paid energy event and aggregate energy boundary.

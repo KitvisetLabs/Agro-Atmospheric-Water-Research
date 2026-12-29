@@ -1,0 +1,23 @@
+{
+  "source": "https://doi.org/10.1016/j.enconman.2025.120576",
+  "locator": "Table 4 indexed publisher data; 6 days ×4 cycles",
+  "days": 6,
+  "cycles": 24,
+  "total_derived": {
+    "pv_kWh": 2.43,
+    "battery_kWh": 8.757,
+    "ESA_kWh": 10.379,
+    "water_kg": 0.972
+  },
+  "zero_water_event": {
+    "ESA_kWh": 0.384,
+    "pv_kWh": 0.164,
+    "battery_kWh": 0.259
+  },
+  "source_abstract_SEC_lab": 2.59,
+  "source_abstract_SEC_winter": 4.86,
+  "actual_full_system_kWh": null,
+  "actual_battery_charge_origin": null,
+  "actual_accepted_water_kg": null,
+  "actual_local_water_L": null
+}
