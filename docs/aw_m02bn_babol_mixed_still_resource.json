@@ -1,0 +1,22 @@
+{
+  "id": "AW-M02BN",
+  "status": "in_progress_source_scope",
+  "source": "https://doi.org/10.1093/ce/zkac061",
+  "reported": {
+    "A_peak_l_m2_day": 0.62,
+    "B_peak_l_m2_day": 2.12,
+    "B_peak_ml_h": 22.4,
+    "B_watt": 120
+  },
+  "derived": {
+    "gross_ratio": 3.4193548387096775,
+    "gross_l_kwh": 0.18666666666666665
+  },
+  "basin_liquid_input": true,
+  "source_partition": null,
+  "actual_qualified_atmospheric_water": null,
+  "toy": {
+    "B_atmospheric_share": 0.2,
+    "A_atmospheric_share": 1
+  }
+}

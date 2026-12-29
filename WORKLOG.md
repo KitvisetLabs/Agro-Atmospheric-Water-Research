@@ -949,3 +949,6 @@
 
 ## 2026-12-30 — AW-M01BM South African cloud-water actual site totals versus fog attribution
 - [South African cloud-water actual site totals versus fog attribution](docs/AW_M01BM_SOUTH_AFRICA_FOG_PARTITION.md): South African cloud-water actual site totals versus fog attribution; source-scoped checks only.
+
+## 2026-12-30 — AW-M02BN Hybrid solar still includes non-atmospheric basin water
+- [Hybrid solar still includes non-atmospheric basin water](docs/AW_M02BN_BABOL_MIXED_STILL_RESOURCE.md): Hybrid solar still includes non-atmospheric basin water; source-scoped checks only.

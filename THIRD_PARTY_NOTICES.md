@@ -906,3 +906,6 @@ Khalaf et al. (2024), original primary source DOI https://doi.org/10.1016/j.csce
 
 ## AW-M01BM sources
 Olivier and de Rautenbach (2002), Atmospheric Research 64, DOI https://doi.org/10.1016/S0169-8095(02)00094-7. Abstract and section snippets; derived numeric facts, no copied report.
+
+## AW-M02BN sources
+Shafeian, Ranjbar, Gorji (2022), Clean Energy 6:879–892, DOI https://doi.org/10.1093/ce/zkac061 §§2.1–2.2,4.2–4.4. OA CC BY-NC per publisher; numerical facts, no reproduced table.
