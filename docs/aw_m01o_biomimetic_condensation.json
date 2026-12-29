@@ -1,0 +1,58 @@
+{
+  "source": {
+    "doi": "10.1038/s41598-026-64402-1",
+    "stage": "article in press",
+    "lab": {
+      "rate_mg_cm2_h": 247.54,
+      "applied_mW_cm2": 56.3,
+      "temp_C": 25,
+      "RH_percent": 87,
+      "ratio_vs_fin_results": 4.75,
+      "ratio_vs_fin_abstract": 4.7,
+      "collected_includes_retained": true,
+      "mist_humidifier": true,
+      "AC": true,
+      "water_cooling": true,
+      "actual_total_electricity": null
+    },
+    "field": {
+      "date": "2026-05-23",
+      "intervals_h": 3,
+      "each_hours": 2,
+      "improvements": [
+        0.142,
+        0.398,
+        0.16
+      ],
+      "blower": true,
+      "thermoelectric": true,
+      "raw_volume_by_interval": null,
+      "total_24h": null
+    },
+    "lab_stability_cycles": 30
+  },
+  "derived": {
+    "gross_kg_m2_h": 2.4754,
+    "applied_kW_m2": 0.563,
+    "nominal_applied_kWh_per_gross_kg": 0.22743798981982707,
+    "sampled_hours": 6,
+    "unsampled_hours": 18,
+    "mean_unweighted_improvement": 0.23333333333333336
+  },
+  "synthetic": {
+    "baseline_masses": [
+      10,
+      1,
+      10
+    ],
+    "weighted_improvement": 0.16276190476190477,
+    "retained_fraction": 0.5,
+    "nominal_applied_kWh_per_delivered_kg": 0.45487597963965415
+  },
+  "local": {
+    "actual_gross": null,
+    "actual_usable": null,
+    "actual_LCOW": null,
+    "full_cycle_power": null
+  }
+}

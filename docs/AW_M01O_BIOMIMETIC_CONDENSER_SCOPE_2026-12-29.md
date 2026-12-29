@@ -1,0 +1,13 @@
+# AW-M01O — biomimetic condenser lab and sampled outdoor boundary
+
+L3/L4/L5/L6/L8. [Xie, Zeng, Xu and Zhong, Scientific Reports 2026](https://doi.org/10.1038/s41598-026-64402-1), [manufacturer-independent academic article-in-press PDF](https://www.nature.com/articles/s41598-026-64402-1_reference.pdf), Methods, §3.2–3.3, Fig 6, conclusion. CC BY 4.0; manuscript version subject to editorial correction.
+
+- At stated lab 25°C, 87% RH, 247.54 mg/cm²/h = 2.4754 kg/m²/h; 56.3 mW/cm² = 0.563 kW/m². Their quotient 0.22744 kWh/kg is merely applied-power/gross-mass under that area reference; not independently confirmed total power. Source Methods includes chamber artificial mist, temperature conditioning and circulating-water cooling; source combines retained surface water with collected mass in tests. Thus it is not a tank yield or equivalent ambient vapor/device efficiency. A hypothetical 50% retained fraction doubles the numerator-per-tank-mass even before auxiliary loads; not actual recovery. Source abstract cites 4.7× versus traditional fins, Results 4.75×, consistent with approximate rounding or truncation; no exact denominator inferred.
+- Source field coating gain relative to noncoated comparator was 14.2% morning, 39.8% noon, 16% evening on one day; active thermoelectric and blower still present. Three 2-hour samples cover six hours, not 24-hour measured operation. Lab 30 cycles stability does not establish years. Relative peak does not measure daily litres.
+- Unweighted mean of the three gains 23.33%; with illustrative baseline masses 10,1,10 the weighted gain is 16.28%. Neither represents a real daily gain without the matched interval figures; 18 unsampled hours remain unknown. No material or potable claim for local use.
+
+## Research method / next step
+
+[Paṭṭhāna 1.1 §§27.1,34.1](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.1_root-pli-ms.json) prompts dependency separation: gross vs drained, artificial mist vs ambient vapor, active vs passive contribution, peak vs weighted total. Test the tempting high-rate and passive-only interpretations against actual Methods and hypothetical recovery: reject those broad claims. Future complete matched 24h collection each comparison, actual electricity and maintenance, independent water chemistry and full cost. No physical prototype, operating procedure or approved design from this repo.
+
+[Selected source facts and test data](aw_m01o_biomimetic_condensation.json); `node --test scripts/aw_m04_biomimetic_condensation.test.mjs`.

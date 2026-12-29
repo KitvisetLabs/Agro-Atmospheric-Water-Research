@@ -171,3 +171,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M03K IN_PROGRESS: [Solar cogeneration energy accounting and source yield conflict](docs/AW_M03K_COGENERATION_ENERGY_BOUNDARY_2026-12-29.md); source daily yield vs stated percentage, energy units and conditional omitted-input threshold; no actual local cost.
 
 - AW-M01N IN_PROGRESS: [Recent vapor-compression field evidence and smart-control scope](docs/AW_M01N_UAE_FIELD_CONTROL_BOUNDARY_2026-12-29.md); nine-run UAE source and synthetic ratio/control counterexamples; Thai site, quality and cost null.
+
+- AW-M01O IN_PROGRESS: [Biomimetic condenser gross-mass and field interval audit](docs/AW_M01O_BIOMIMETIC_CONDENSER_SCOPE_2026-12-29.md); actual lab/field scope, unit conversions and hypothetical duration/weighting; local usable litres and energy null.

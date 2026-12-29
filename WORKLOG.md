@@ -157,3 +157,6 @@
 
 ## 2026-12-29 — AW-M01N Recent vapor-compression field evidence and smart-control scope
 - [Recent vapor-compression field evidence and smart-control scope](docs/AW_M01N_UAE_FIELD_CONTROL_BOUNDARY_2026-12-29.md): Kharseh, Khan & Yousef 2026 field observations, model forecasts and independent aggregation arithmetic.
+
+## 2026-12-29 — AW-M01O Biomimetic condenser gross-mass and field interval audit
+- [Biomimetic condenser gross-mass and field interval audit](docs/AW_M01O_BIOMIMETIC_CONDENSER_SCOPE_2026-12-29.md): Xie et al. 2026 original in-press CC BY source, controlled and six-hour sampled outdoor scope, arithmetic and adverse comparison.
