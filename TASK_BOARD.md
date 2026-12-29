@@ -323,3 +323,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M03AC IN_PROGRESS: [Maejo Thai vapor-compression trial: economic payback upper-bound audit](docs/AW_M03AC_MAEJO_PAYBACK_UPPER_BOUND_2026-12-29.md); obtain model formula, auxiliary metering and qualified local cost/yield; keep current PEA rates separate.
 
 - AW-G03O IN_PROGRESS: [Durian trial replication denominator and production scaling shortfall](docs/AW_G03O_DURIAN_REPLICATE_DENOMINATOR_2026-12-29.md); recover daily per-unit production, reservoir makeup and per-seedling allocation; public telemetry link returned error.
+
+- AW-M03AD IN_PROGRESS: [Thai innovation register commercial AWG: storage versus production rating](docs/AW_M03AD_THAI_REGISTER_CAPACITY_2026-12-29.md); compare actual field net liters, logged electricity, paid filters and replacement life against registered rating.

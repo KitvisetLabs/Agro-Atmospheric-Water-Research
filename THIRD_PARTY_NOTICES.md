@@ -387,3 +387,6 @@ Original source navigation tool; uses only existing indexed records and owner co
 
 ## AW-G03O sources
 - Panisara Hadkhuntod, Samran Wanon, Rojjana Muangsan, [Engineering and Technology Horizons 43(2):430201](https://doi.org/10.55003/ETH.430201), 24 Apr 2026, [PDF](https://ph01.tci-thaijo.org/index.php/lej/article/download/265651/175869/1064067) §§3.4,4.4,5; CC BY-NC-ND4.0, numerical facts only. Source-provided [telemetry locator](http://dsp.psru.ac.th/dfa) attempted 29 Dec, web inaccessible, HTTPS browser ERR_HTTP2_PROTOCOL_ERROR; actual logs not read.
+
+## AW-M03AD sources
+- Thai Bureau of the Budget, [Thai Innovation Register code 07020036](https://innovation.bb.go.th/item/07/0702/07020036), September 2566, developer PCI Inter PCL, [official detailed PDF](https://innovation.bb.go.th/PDF/07020036-277256.pdf), pp1–2, accessed 29 Dec 2026; factual official listing values only, no license inferred.

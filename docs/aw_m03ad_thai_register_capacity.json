@@ -1,0 +1,19 @@
+{
+  "status": "dated_official_registry_rated_not_measured",
+  "source": "https://innovation.bb.go.th/item/07/0702/07020036",
+  "detail": "https://innovation.bb.go.th/PDF/07020036-277256.pdf",
+  "reg_code": "07020036",
+  "announced": "2023-09",
+  "listed_THB": 53000,
+  "includes_VAT_delivery_install": true,
+  "rated_L_day": 17,
+  "tank_L": 13.5,
+  "rated_power_kW": 0.28,
+  "warranty_years": 1,
+  "synthetic_life_years": 10,
+  "actual_local_L": null,
+  "actual_energy": null,
+  "actual_lifetime": null,
+  "actual_quote": null,
+  "actual_quality": null
+}

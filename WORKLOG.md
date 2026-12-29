@@ -401,3 +401,6 @@
 
 ## 2026-12-29 — AW-G03O Durian trial replication denominator and production scaling shortfall
 - [Durian trial replication denominator and production scaling shortfall](docs/AW_G03O_DURIAN_REPLICATE_DENOMINATOR_2026-12-29.md): three units/15 seedlings, alternative denominator .38 or .127 L/plant/day, 3.78 modeled <4.2; public repository inaccessible in web and browser 29 Dec.
+
+## 2026-12-29 — AW-M03AD Thai innovation register commercial AWG: storage versus production rating
+- [Thai innovation register commercial AWG: storage versus production rating](docs/AW_M03AD_THAI_REGISTER_CAPACITY_2026-12-29.md): historical 53,000 THB including VAT delivery install, 17 L/day vs 13.5L tank, 280W nameplate; synthetic ten-year cost sensitivity.

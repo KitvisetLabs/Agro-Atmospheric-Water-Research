@@ -336,3 +336,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M03AC: Maejo Thai vapor-compression trial: economic payback upper-bound audit](docs/AW_M03AC_MAEJO_PAYBACK_UPPER_BOUND_2026-12-29.md) — primary Thai prototype and model assumptions conflict with headline payback even under zero operating costs.
 
 - [AW-G03O: Durian trial replication denominator and production scaling shortfall](docs/AW_G03O_DURIAN_REPLICATE_DENOMINATOR_2026-12-29.md) — three units serve five seedlings each; per-plant service depends on unconfirmed reporting denominator and reservoir.
+
+- [AW-M03AD: Thai innovation register commercial AWG: storage versus production rating](docs/AW_M03AD_THAI_REGISTER_CAPACITY_2026-12-29.md) — official 2023 registry distinguishes 13.5 L tank and 17 L/day rated output; conditional hardware floor, not local quotation.
