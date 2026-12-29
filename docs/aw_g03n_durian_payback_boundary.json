@@ -1,0 +1,21 @@
+{
+  "status": "published_thai_field_cost_inputs_conditional_payback_audit",
+  "source": "https://doi.org/10.55003/ETH.430201",
+  "material_THB": 4500,
+  "reported_annual_L_approx": 700,
+  "source_comparator_THB_per_1000_L": [
+    200,
+    500
+  ],
+  "source_payback_years": [
+    2.5,
+    3
+  ],
+  "field_days": 90,
+  "field_mean_L_day": 1.9,
+  "actual_water_displacement_fraction": null,
+  "actual_labor_savings": null,
+  "actual_lifetime": null,
+  "actual_local_L": null,
+  "actual_lcOW": null
+}

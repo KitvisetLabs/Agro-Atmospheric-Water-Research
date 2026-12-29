@@ -392,3 +392,6 @@
 
 ## 2026-12-29 — AW-M02AA Thai durian fog-AWG field trial: paired statistics consistency gate
 - [Thai durian fog-AWG field trial: paired statistics consistency gate](docs/AW_M02AA_DURIAN_PAIRED_STATS_2026-12-29.md): Table 2/text 1.5 vs .15 SD; variance triangle and paired t recomputation flag both readings; 1.9 L/day amount separate from 4.2 L/day optimal.
+
+## 2026-12-29 — AW-G03N Thai durian AWG payback: purchased-water savings versus unspecified benefits
+- [Thai durian AWG payback: purchased-water savings versus unspecified benefits](docs/AW_G03N_DURIAN_PAYBACK_BOUNDARY_2026-12-29.md): 4500 THB material vs 700L/year and .2–.5 THB/L water-only payback 12.86–32.14y; source 2.5–3y requires additional economic benefits.
