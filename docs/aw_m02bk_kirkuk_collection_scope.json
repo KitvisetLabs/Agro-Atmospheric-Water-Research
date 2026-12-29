@@ -1,0 +1,20 @@
+{
+  "source": "https://doi.org/10.1016/j.jrras.2024.100998",
+  "november_average_accumulated_g_m2": [
+    112,
+    73
+  ],
+  "september_table_max_g": [
+    25,
+    29
+  ],
+  "reported_cost_usd_l": [
+    2.54,
+    2.49
+  ],
+  "november_ratio": 1.5342465753424657,
+  "september_ratio": 0.8620689655172413,
+  "actual_modeled_overprediction": null,
+  "actual_uncollected_droplets": null,
+  "actual_water_accepted": null
+}

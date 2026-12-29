@@ -905,3 +905,6 @@
 
 ## 2026-12-30 — AW-M01BJ Atok equal-area fog field increment and downtime scope
 - [Atok equal-area fog field increment and downtime scope](docs/AW_M01BJ_ATOK_MESH_DOWNTIME.md): headline one month differs from visible17 rows; Raschel damage and gross output not daily certainty.
+
+## 2026-12-30 — AW-M02BK Kirkuk solar still simulated versus collected water
+- [Kirkuk solar still simulated versus collected water](docs/AW_M02BK_KIRKUK_COLLECTION_SCOPE.md): November silica112 vs composite73g/m², September table maxima25/29g not directly comparable.

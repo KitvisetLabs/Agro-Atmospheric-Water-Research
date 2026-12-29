@@ -653,3 +653,5 @@ Use [CITATION.cff](CITATION.cff) for the owner-led original research repository 
 - [AW-M03BP: Drum biomass gel material versus device mass productivity](docs/AW_M03BP_DRUM_GEL_DEVICE_MASS_SCOPE.md) — outdoor gel-mass yield versus whole-device denominator.
 
 - [AW-M01BJ: Atok equal-area fog field increment and downtime scope](docs/AW_M01BJ_ATOK_MESH_DOWNTIME.md) — visible 17 dated increments and rain/damage caveat.
+
+- [AW-M02BK: Kirkuk solar still simulated versus collected water](docs/AW_M02BK_KIRKUK_COLLECTION_SCOPE.md) — model excludes leakage and uncollected droplets; observed window distinctions.

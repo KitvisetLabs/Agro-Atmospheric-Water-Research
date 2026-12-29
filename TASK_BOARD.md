@@ -637,3 +637,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M03BP IN_PROGRESS: [Drum biomass gel material versus device mass productivity](docs/AW_M03BP_DRUM_GEL_DEVICE_MASS_SCOPE.md); retrieve exact installed mass and power/collection inventory.
 
 - AW-M01BJ IN_PROGRESS: [Atok equal-area fog field increment and downtime scope](docs/AW_M01BJ_ATOK_MESH_DOWNTIME.md); obtain original rain-separated series and complete operational days.
+
+- AW-M02BK IN_PROGRESS: [Kirkuk solar still simulated versus collected water](docs/AW_M02BK_KIRKUK_COLLECTION_SCOPE.md); retrieve matched same-hour recovery and actual annual operating schedule.

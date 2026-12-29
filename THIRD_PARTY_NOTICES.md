@@ -864,3 +864,6 @@ Zhou, Yan, Tang, Xu, Dai, Li, Chen & Si (2024), [Solar-Driven Drum-Type Atmosphe
 
 ## AW-M01BJ sources
 Tan, Estanislao, Gregorio & Navea (2019), [The potential of fog harvesting in tropical highlands: Atok, Benguet, Philippines](https://doi.org/10.1051/e3sconf/201911700007), [PDF Table2 and conclusion pp5–6](https://www.e3s-conferences.org/articles/e3sconf/pdf/2019/43/e3sconf_icwree18_00007.pdf#page=5), CC BY4.0, original derived aggregates. Accessed 2026-12-30 ICT.
+
+## AW-M02BK sources
+Danışmaz & Alhurmuzi (2024), [Theoretical and experimental study of atmospheric water generation employing desiccant materials](https://doi.org/10.1016/j.jrras.2024.100998), publisher §§4.1–4.3 Table3, open CC label subtype unverified; original arithmetic. Accessed 2026-12-30 ICT.
