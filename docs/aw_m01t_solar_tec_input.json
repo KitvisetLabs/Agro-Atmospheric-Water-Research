@@ -1,0 +1,21 @@
+{
+  "source": "https://doi.org/10.1016/j.applthermaleng.2024.124887",
+  "issue_year": 2025,
+  "water_ml_approx": 100,
+  "run_hours": 6,
+  "average_RH_pct": 66,
+  "temp_C": 31,
+  "reported_ml_per_Wh": 0.8333,
+  "pv_nameplate_W": 65,
+  "piezo_used_for_water": false,
+  "reported_bacterial_presence_most": true,
+  "source_actual_total_energy_Wh": null,
+  "source_actual_whole_LCW": null,
+  "source_actual_accepted_L": null,
+  "synthetic_accepted_share": [
+    1,
+    0.5
+  ],
+  "local": null,
+  "pangola_reciprocal": "https://github.com/KitvisetLabs/Pangola-Grass/blob/b307128537d73066afb953b3f3e997f24988626b/research/operations/PG_THAI_SWP_2025_WTP_DENOMINATOR_AUDIT_2026-12-29.md"
+}

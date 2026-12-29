@@ -1,0 +1,5 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+const read=()=>JSON.parse(readFileSync(new URL('../docs/aw_m01t_solar_tec_input.json',import.meta.url),'utf8'));
+test('nameplate, source energy and accepted-water separation',()=>{const d=read(),wh=d.water_ml_approx/d.reported_ml_per_Wh,near=(a,b,e=1e-5)=>Math.abs(a-b)<e;assert(near(wh,120,.005));assert(near(wh/d.run_hours,20,.001));assert(near(1/d.reported_ml_per_Wh,1.20005,.001));assert(near(d.pv_nameplate_W*d.run_hours/1000,.39));assert(near(d.pv_nameplate_W*d.run_hours/d.water_ml_approx,3.9));assert(d.pv_nameplate_W>d.water_ml_approx/d.reported_ml_per_Wh/d.run_hours);assert(!d.piezo_used_for_water);assert(d.reported_bacterial_presence_most);assert(near(1/d.reported_ml_per_Wh/.5,2/d.reported_ml_per_Wh));assert(d.water_ml_approx/d.run_hours<17);assert(d.source_actual_total_energy_Wh===null&&d.source_actual_whole_LCW===null&&d.source_actual_accepted_L===null&&d.local===null);});

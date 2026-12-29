@@ -226,3 +226,6 @@
 
 ## 2026-12-29 — AW-M04L Treated industrial AWG sample and irrigation denominator audit
 - [Treated industrial AWG sample and irrigation denominator audit](docs/AW_M04L_TREATED_INDUSTRIAL_IRRIGATION_2026-12-29.md): actual treated sample pH/ammonia and raw comparator EC, bounded overlap and censoring; low salinity not sufficient for irrigation crosscheck.
+
+## 2026-12-29 — AW-M01T Solar thermoelectric energy and accepted-water boundary
+- [Solar thermoelectric energy and accepted-water boundary](docs/AW_M01T_SOLAR_TEC_INPUT_BOUNDARY_2026-12-29.md): source best six-hour result vs theoretical nameplate denominator and independent quality gate.

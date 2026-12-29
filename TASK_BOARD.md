@@ -215,3 +215,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M03Q IN_PROGRESS: [Continuous sorption global model screening and grid denominator](docs/AW_M03Q_GLOBAL_SORPTION_SCREEN_2026-12-29.md); obtain original implementation and grid weights; verify seasonal gate and separate local measured cost.
 
 - AW-M04L IN_PROGRESS: [Treated industrial AWG sample and irrigation denominator audit](docs/AW_M04L_TREATED_INDUSTRIAL_IRRIGATION_2026-12-29.md); obtain matched sampling identifiers, sodium, reference methods and soil-specific conditions; no treatment or crop decision yet.
+
+- AW-M01T IN_PROGRESS: [Solar thermoelectric energy and accepted-water boundary](docs/AW_M01T_SOLAR_TEC_INPUT_BOUNDARY_2026-12-29.md); get primary full run-specific power traces, samples and maintenance; no feasibility or quality commitment.

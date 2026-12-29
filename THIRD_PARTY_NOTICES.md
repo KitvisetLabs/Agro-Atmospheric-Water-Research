@@ -225,3 +225,6 @@ Ying et al. iScience 28(4),112160 (2025), https://doi.org/10.1016/j.isci.2025.11
 
 ## AW-M04L sources
 Mudau et al. AQUA 74(6), 422–434, https://doi.org/10.2166/aqua.2025.026, author-shared publication copy plus EPA bibliographic record https://hero.epa.gov/reference/13300522/; raw comparator AQUA 74(4),349–364 https://doi.org/10.2166/aqua.2025.297. Rights no bulk redistribution; numerical facts only.
+
+## AW-M01T sources
+Imran et al. Applied Thermal Engineering 259 (2025),124887, https://doi.org/10.1016/j.applthermaleng.2024.124887; publisher abstract/highlights (open access Creative Commons, exact variant unverified); numerical facts only.
