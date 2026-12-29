@@ -1,0 +1,113 @@
+{
+  "task_id": "AW-M03G",
+  "input_main": "f58f76c7c6f7bbebdb29b3f5bdeef422f82cc362",
+  "source": {
+    "id": "E047",
+    "authors": "Fahad Faraz Ahmad, Chaouki Ghenai, Mayyada Al Bardan, Michael Bourgon, Abdallah Shanableh",
+    "doi": "https://doi.org/10.1016/j.cscee.2022.100270",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2666016422000925",
+    "version": "Case Studies in Chemical and Environmental Engineering 6,100270 (2022), abstract and §4.3 publisher indexed text",
+    "rights": "Creative Commons indicated; exact version license not independently verified, limited facts and original calculations only",
+    "accessed": "2026-12-29"
+  },
+  "reported": {
+    "max_rate_feb_L_h": 0.95,
+    "monthly_low_sec_feb_kWh_L": 0.84,
+    "monthly_max_sec_may_kWh_L": 3.47,
+    "year_average_sec_kWh_L": 2.25,
+    "year_average_rate_L_h": 0.36,
+    "year_average_reported_price_USD_L": 0.18,
+    "feb_price_USD_L": 0.07,
+    "may_price_USD_L": 0.28,
+    "source_tariff_AED_kWh": 0.3,
+    "source_tariff_USD_kWh": 0.082,
+    "zero_output_days_january": 2,
+    "zero_day_energy_kWh": null,
+    "year_daily_energy_max_kWh": 20,
+    "year_daily_energy_min_kWh": 1.99,
+    "rated_power_W": 760,
+    "max_daily_water_L": 29.8,
+    "annual_quality_test": null
+  },
+  "derived": {
+    "feb_electricity_cost_USD_L": 0.06888,
+    "may_electricity_cost_USD_L": 0.28454,
+    "year_electricity_cost_USD_L": 0.1845,
+    "may_to_feb_SEC": 4.130952380952381,
+    "rated_constant_24h_kWh": 18.24
+  },
+  "synthetic_aggregation": [
+    {
+      "id": "weighted",
+      "days": [
+        {
+          "gross": 1,
+          "energy": 1
+        },
+        {
+          "gross": 9,
+          "energy": 2
+        }
+      ],
+      "expect": 0.3
+    },
+    {
+      "id": "withZero",
+      "days": [
+        {
+          "gross": 1,
+          "energy": 1
+        },
+        {
+          "gross": 9,
+          "energy": 2
+        },
+        {
+          "gross": 0,
+          "energy": 2
+        }
+      ],
+      "expect": 0.5
+    },
+    {
+      "id": "unknownZeroEnergy",
+      "days": [
+        {
+          "gross": 1,
+          "energy": 1
+        },
+        {
+          "gross": 0,
+          "energy": null
+        }
+      ],
+      "expect": null
+    },
+    {
+      "id": "allZero",
+      "days": [
+        {
+          "gross": 0,
+          "energy": 2
+        }
+      ],
+      "expect": null
+    },
+    {
+      "id": "missingWater",
+      "days": [
+        {
+          "gross": null,
+          "energy": 2
+        }
+      ],
+      "expect": null
+    }
+  ],
+  "actual_local_energy_rate": null,
+  "actual_local_tariff": null,
+  "actual_local_quality": null,
+  "actual_LCOW": null,
+  "actual_annual_energy_total": null,
+  "actual_annual_water_total": null
+}

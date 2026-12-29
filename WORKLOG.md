@@ -115,3 +115,6 @@
 
 ## 2026-12-29 — AW-M02H high-flux report contrast
 - [Guo et al. and Ma et al. source audit](docs/AW_M02H_HIGH_FLUX_BOUNDARY_AUDIT_2026-12-29.md) (https://doi.org/10.1016/j.cej.2026.182597; https://doi.org/10.1021/acsami.5c07189): unlike field pairs and source/latent boundary; 13 checks, no local cost claim.
+
+## 2026-12-29 — AW-M03G historical active device annual cost
+- [Ahmad et al. 2022 source](https://doi.org/10.1016/j.cscee.2022.100270), [audit and original aggregation fixture](docs/AW_M03G_ANNUAL_ELECTRICITY_COST_2026-12-29.md); electricity-only cost reproduced, zero-output energy not imputed; 16 checks.

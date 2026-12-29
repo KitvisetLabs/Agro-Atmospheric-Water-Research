@@ -155,3 +155,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M01K: passive dew condensation and gravity collection](docs/AW_M01K_DEW_CONDENSATION_COLLECTION_2026-12-29.md) — actual colder setup loses in output, material outlier retained.
 
 - [AW-M02H: high-flux sorption and greenhouse recycling source boundaries](docs/AW_M02H_HIGH_FLUX_BOUNDARY_AUDIT_2026-12-29.md) — distinct field reports, latent-load screen, water source unresolved.
+
+- [AW-M03G: source annual electricity-only cost and zero-output intervals](docs/AW_M03G_ANNUAL_ELECTRICITY_COST_2026-12-29.md) — observed year variation and synthetic ratio-of-totals gate; actual Thai LCOW unknown.

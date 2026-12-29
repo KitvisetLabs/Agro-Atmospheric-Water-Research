@@ -108,3 +108,6 @@ Do not interpret an empty table as confirmation that the repository contains no 
 - E045 Leyang Guo, Jingsong Feng, Shengda Xu, Yanpeng Cui, Junjie Zhang, Yang Yang, Zichuang Wang, Ming Yang, Daolun Feng, [Chemical Engineering Journal 549,182597 (1 Dec 2026), publisher abstract/highlights/introduction](https://doi.org/10.1016/j.cej.2026.182597), reuse grant not verified, citation and limited factual observations only. Accessed 2026-12-29.
 - E046 Tao Ma, Jiangbo Wu, Xiaoze Du, Shujun Liu, Qincheng Bi, [ACS Applied Materials & Interfaces 17(30),43553–43564 (2025), publisher abstract](https://doi.org/10.1021/acsami.5c07189), publisher copyright, full article gated; limited facts only. Accessed 2026-12-29.
 - E032 Francisco Albornoz et al., [Sustainability 15(22),15720 (2023), crop-model latent heat only](https://doi.org/10.3390/su152215720), CC BY 4.0 article; limited factual reference only. Accessed 2026-12-29.
+
+## AW-M03G source reference
+- E047 Fahad Faraz Ahmad, Chaouki Ghenai, Mayyada Al Bardan, Michael Bourgon, Abdallah Shanableh, [Case Studies in Chemical and Environmental Engineering 6,100270 (2022)](https://doi.org/10.1016/j.cscee.2022.100270); explicit electricity cost in §4.3, Creative Commons indicated with exact grant unverified, cite limited source facts only. Accessed 2026-12-29.
