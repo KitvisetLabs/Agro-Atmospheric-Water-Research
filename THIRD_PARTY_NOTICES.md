@@ -717,3 +717,6 @@ Al Hamadi, Dol, Osman, Amin 2026 https://doi.org/10.1016/j.rineng.2026.111854 §
 
 ## AW-M03BE sources
 Rachid Safoui et al. 2024 https://doi.org/10.1088/2631-8695/ad970a primary IOP abstract accessed 2026-12-29; all rights reserved, numeric facts and original paid-cost illustration only.
+
+## AW-M03BF sources
+Çağrı Kutlu, Mehmet Tahir Erdinc, Emmanuel Tapia-Brito (2026), https://doi.org/10.65582/aifsc.2026.015, Table 1 and §3.3, CC BY 4.0, accessed 2026-12-29; factual observations and original arithmetic.

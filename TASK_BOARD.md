@@ -539,3 +539,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M04AM IN_PROGRESS: [Hybrid MOF humidified test water-origin and acceptance boundary](docs/AW-M04AM-MOF-VCR-HUMIDIFIER-ORIGIN-2026-12-29.md); record external source water and matched net water separately, verify quality.
 
 - AW-M03BE IN_PROGRESS: [Sand solar still reported payback and accepted-volume economics](docs/AW-M03BE-SAND-STILL-ACCEPTED-COST-SCOPE-2026-12-29.md); retrieve capex, actual annual cycles, maintenance and handling cost assumptions.
+
+- AW-M03BF IN_PROGRESS: [Three measured self-regulating condensation windows](docs/AW_M03BF_SELF_REGULATING_WINDOWS.md); obtain matched whole-device tests and accepted-water yields.

@@ -758,3 +758,6 @@
 
 ## 2026-12-29 — AW-M03BE Sand solar still reported payback and accepted-volume economics
 - [Sand solar still reported payback and accepted-volume economics](docs/AW-M03BE-SAND-STILL-ACCEPTED-COST-SCOPE-2026-12-29.md): conditional acceptance changes cost and simple payback without assuming free water.
+
+## 2026-12-29 — AW-M03BF Three measured self-regulating condensation windows
+- [Three measured self-regulating condensation windows](docs/AW_M03BF_SELF_REGULATING_WINDOWS.md): recomputed duration and energy pooling with negative inference controls.

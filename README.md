@@ -555,3 +555,5 @@ Use [CITATION.cff](CITATION.cff) for the owner-led original research repository 
 - [AW-M04AM: Hybrid MOF humidified test water-origin and acceptance boundary](docs/AW-M04AM-MOF-VCR-HUMIDIFIER-ORIGIN-2026-12-29.md) — source identifies auxiliary ultrasonic humidifier and measurement mitigation, not mass provenance.
 
 - [AW-M03BE: Sand solar still reported payback and accepted-volume economics](docs/AW-M03BE-SAND-STILL-ACCEPTED-COST-SCOPE-2026-12-29.md) — Safoui cost and payback are modeled separate from collected yield.
+
+- [AW-M03BF: Three measured self-regulating condensation windows](docs/AW_M03BF_SELF_REGULATING_WINDOWS.md) — three measured electrical-water windows with duration and acceptance boundaries.
