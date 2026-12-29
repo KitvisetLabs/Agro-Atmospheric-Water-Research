@@ -409,3 +409,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M03AO IN_PROGRESS: [Indoor plant TEC: complete-pair supplemental energy versus cultivation record](docs/AW_M03AO_INDOOR_TEC_PAIRED_ENERGY_2026-12-29.md); Acquire contemporaneous plant irrigation, wall-power and measured humidity mass balance.
 
 - AW-M04Z IN_PROGRESS: [Indoor TEC irrigation: fresh versus dry roots and excluded quality samples](docs/AW_M04Z_TEC_IRRIGATION_ENDPOINT_QUALITY_2026-12-29.md); Retain raw samples and matched dose, dry matter, microbiological and long-term assessment.
+
+- AW-M01AL IN_PROGRESS: [TPMS condenser treatment: retained mass, drainage and blank correction](docs/AW_M01AL_TPMS_COATING_DRAINAGE_BLANK_2026-12-29.md); Require randomized replicated matched cooling, blank subtraction, actual liquid capture and whole wall power.

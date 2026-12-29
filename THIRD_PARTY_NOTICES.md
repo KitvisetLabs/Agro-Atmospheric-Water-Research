@@ -519,3 +519,6 @@ Original source navigation tool; uses only existing indexed records and owner co
 
 ## AW-M04Z sources
 - Jae Soon Kim, Sung Min Jung, Woo Young Kim, Hyeong-Seok Lee, Dong Joo Kim, You Kyung Chung, Eun Hye Kim, Seung Won Han, Han Na Chu, Sustainability 2026 18(21)11185, https://www.mdpi.com/2071-1050/18/21/11185, DOI 10.3390/su182111185, CC BY 4.0, publisher footer, accessed 2026-12-29. Selected numerical facts and original calculations; no figures or source dataset copied.
+
+## AW-M01AL sources
+- Fatema Tuz Zohra, Hribhu Chowdhury, Bahram Asiabanpour, J. Manuf. Mater. Process. 2026 10(9)342, https://www.mdpi.com/2504-4494/10/9/342, DOI 10.3390/jmmp10090342, CC BY 4.0 publisher footer, accessed 2026-12-29; source numerical facts and original controls only.

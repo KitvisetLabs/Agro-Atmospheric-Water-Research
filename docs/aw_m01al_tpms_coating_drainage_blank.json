@@ -1,0 +1,64 @@
+{
+  "status": "EXPLORATORY_TPMS_TOTAL_MASS_NOT_QUALIFIED_SHED",
+  "research_owner": "Kanutsanan Pongpanna",
+  "source": {
+    "creator": "Fatema Tuz Zohra, Hribhu Chowdhury, Bahram Asiabanpour",
+    "doi": "10.3390/jmmp10090342",
+    "url": "https://www.mdpi.com/2504-4494/10/9/342",
+    "license": "CC BY 4.0",
+    "locator": "Sections 2.2–2.4, 3.3–3.5, 4, Fig7–9, Table1",
+    "accessed": "2026-12-29"
+  },
+  "facts": {
+    "geometry_count": 5,
+    "untreated_total_g_range": [
+      0.9,
+      1.4
+    ],
+    "treated_total_g_range": [
+      0.6,
+      1.2
+    ],
+    "increase_geometry": [
+      "Gyroid",
+      "Lidinoid"
+    ],
+    "decrease_geometry": [
+      "SplitP",
+      "Diamond",
+      "Schwarz"
+    ],
+    "runs_per_condition": 1,
+    "warmup_min": 30,
+    "steady_min": 60,
+    "total_min": 90,
+    "fan_overheat_beyond_approx_min": 100,
+    "cooling_upper_untreated_C": 8,
+    "cooling_upper_most_treated_C": 5,
+    "schwarz_same_range": true,
+    "blank_non_TPMS": null,
+    "humidity_conditioning_possible": true,
+    "full_energy": null
+  },
+  "synthetic": {
+    "pretreatment_total": 1.4,
+    "posttreatment_total": 0.6,
+    "pre_shed_fraction": 0.3,
+    "post_shed_fraction": 0.9,
+    "pre_beaker": 0.42,
+    "post_beaker": 0.54,
+    "pre_blank": 0,
+    "post_blank": 0.15,
+    "pre_net": 0.42,
+    "post_net": 0.39
+  },
+  "gates": {
+    "coating_causal": false,
+    "statistical_reproducibility": false,
+    "actual_blank_corrected": false,
+    "net_atmospheric_mass": false,
+    "field_duty": false,
+    "water_quality": false,
+    "LCOW": false
+  }
+}

@@ -545,3 +545,6 @@
 - [Indoor TEC irrigation: fresh versus dry roots and excluded quality samples](docs/AW_M04Z_TEC_IRRIGATION_ENDPOINT_QUALITY_2026-12-29.md): Independent aggregate endpoint decomposition and analyte-direction controls; no actual water approval.
 
 - 2026-12-29 ICT: Research owner Kanutsanan Pongpanna; refreshed navigation at `cad5e02bee192af7aaa6b4bc92336005c6fd9c46`; 162 packets, 495 blob identities, 164 records. Exact sources, quality and deployment boundaries retained.
+
+## 2026-12-29 — AW-M01AL TPMS condenser treatment: retained mass, drainage and blank correction
+- [TPMS condenser treatment: retained mass, drainage and blank correction](docs/AW_M01AL_TPMS_COATING_DRAINAGE_BLANK_2026-12-29.md): Source range and directional coating outcomes plus synthetic drainage/blank rank reversals.

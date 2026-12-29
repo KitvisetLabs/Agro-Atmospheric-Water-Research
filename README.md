@@ -422,3 +422,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M03AO: Indoor plant TEC: complete-pair supplemental energy versus cultivation record](docs/AW_M03AO_INDOOR_TEC_PAIRED_ENERGY_2026-12-29.md) — 2026 primary Table5 paired energy records, missing day1 creates false improvement if denominator unpaired.
 
 - [AW-M04Z: Indoor TEC irrigation: fresh versus dry roots and excluded quality samples](docs/AW_M04Z_TEC_IRRIGATION_ENDPOINT_QUALITY_2026-12-29.md) — Actual 2019 plant trial: fresh-root significance does not establish dry biomass, EC does not dominate chemistry, excluded results held.
+
+- [AW-M01AL: TPMS condenser treatment: retained mass, drainage and blank correction](docs/AW_M01AL_TPMS_COATING_DRAINAGE_BLANK_2026-12-29.md) — 2026 experiment combined retained + beaker mass; single trials, changed cooling, unquantified blank and fan limit.
