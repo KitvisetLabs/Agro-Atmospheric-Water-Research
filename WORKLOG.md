@@ -34,3 +34,6 @@
 
 ## 2026-12-29 — AW-M02B machine mass-balance controls
 - [Mass-balance screen](docs/AW_M02B_MASS_BALANCE_2026-12-29.md) independently implements cited FAO psychrometric relations, checks 3 controlled RH cases, separate fog/sorbent, and shared vapor conservation. 16 in-memory assertions passed; 17 stored Node tests pending CI. No real usable water, energy or cost. Next: calibrated full-system measurements and cost scenarios.
+
+## 2026-12-29 — AW-M01C field and paired-device evidence
+- [Four more sources](docs/AW_M01C_MACHINE_EVIDENCE_2026-12-29.md) add actual field and controlled comparative results, separating precipitation sources and humidifier inputs. Recalculated two matched-condition TEC changes and partial supply energy (not whole-system). No local trials or cheapest claim; next full system evidence, first-flush quality and paired cost controls.

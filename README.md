@@ -101,3 +101,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-M01B: gel, membrane, bioinspired and solar extractor evidence](docs/AW_M01B_MACHINE_EVIDENCE_2026-12-29.md) — four further sources, corrected versions and energy/collection boundary distinctions.
 
 - [AW-M02B: matched-condition mass-balance screens and negative controls](docs/AW_M02B_MASS_BALANCE_2026-12-29.md) — synthetic model, no real machine water, energy or cost claims.
+
+- [AW-M01C: deployment/paired-device evidence](docs/AW_M01C_MACHINE_EVIDENCE_2026-12-29.md) — four more sourced cases; gross device yield, mixed precipitation, external humidifier water and usable-water limits.

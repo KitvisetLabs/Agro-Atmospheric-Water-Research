@@ -1,0 +1,129 @@
+{
+  "task_id": "AW-M01C",
+  "input_main": "0a731a1e44903f772a55e4b43c0371c65c218145",
+  "cases": [
+    {
+      "id": "E009",
+      "lanes": [
+        "L1",
+        "L8"
+      ],
+      "authors": "Moussa Ait el Kadi; Lhoussaine Bouchaou; Giulio Castelli; Viviana Re; Yusuf Çakmakçı; Elena Bresci; Mohammed Hssaissone",
+      "year": 2024,
+      "doi_url": "https://doi.org/10.1016/j.jaridenv.2024.105174",
+      "edition": "Journal of Arid Environments 222, 105174",
+      "source_locator": "publisher abstract and highlights",
+      "rights": "publication license unverified; citation/factual synopsis only, no article material or dataset redistributed",
+      "finding": "Morocco Sidi Ifni operating project, annual mean fog harvesting rate reported as range 1.6–6 L/m²/day; variable output is a supply challenge",
+      "value_range": [
+        1.6,
+        6
+      ],
+      "unit": "L/m2/day annual average range (as published)",
+      "missing": "area basis details, time series, fog/rain separation, treatment loss, Thai comparability, local LCOW",
+      "accessed": "2026-12-29",
+      "evidence": "PEER_REVIEWED_RESULT_SOURCE_REPORT",
+      "net_usable_L": null,
+      "LCOW_thb_per_L": null
+    },
+    {
+      "id": "E010",
+      "lanes": [
+        "L1",
+        "L5",
+        "L8"
+      ],
+      "authors": "Christian Schunk; Peter Trautwein; Herbert Hruschka; Ernst Frost; Leslie Dodson; Aissa Derhem; Jamila Bargach; Annette Menzel",
+      "year": 2018,
+      "doi_url": "https://doi.org/10.4209/aaqr.2016.12.0528",
+      "edition": "Aerosol and Air Quality Research 18(1), 240–253",
+      "source_locator": "publisher/author-institution abstract",
+      "rights": "© Taiwan Association for Aerosol Research; exact reuse grant unverified; citation/factual synopsis only",
+      "finding": "Morocco field collector compared multiple mesh types; monofilament/3D structures tended to outperform woven mesh, with event-specific differences; first-flush inorganic quality exception",
+      "missing": "measured fog-only yield versus mixed rain; local material costs, event controls, full point-of-use quality",
+      "accessed": "2026-12-29",
+      "evidence": "PEER_REVIEWED_RESULT_SOURCE_REPORT",
+      "net_usable_L": null,
+      "LCOW_thb_per_L": null
+    },
+    {
+      "id": "E011",
+      "lanes": [
+        "L2",
+        "L4",
+        "L6",
+        "L8"
+      ],
+      "authors": "Anjali Mulchandani; Justin Edberg; Pierre Herckes; Paul Westerhoff",
+      "year": 2022,
+      "doi_url": "https://doi.org/10.1016/j.scitotenv.2022.153966",
+      "edition": "Science of the Total Environment 825, 153966",
+      "source_locator": "publisher abstract and university publication record",
+      "rights": "reuse grant unverified; citation/factual synopsis only",
+      "finding": "Outdoor arid southwestern US comparison over >1 year, 3.1–43.7°C, 6–85% RH; compressor >2x desiccant collected water under joint run-average thresholds RH >30%, T >20°C, dew point >5°C; desiccant had lower conductivity/metals/turbidity",
+      "missing": "actual unit models, duty and energy rows, condition-specific paired uncertainty, water process losses, local cost",
+      "accessed": "2026-12-29",
+      "evidence": "PEER_REVIEWED_RESULT_SOURCE_REPORT",
+      "net_usable_L": null,
+      "LCOW_thb_per_L": null
+    },
+    {
+      "id": "E012",
+      "lanes": [
+        "L3",
+        "L4",
+        "L5",
+        "L6",
+        "L7"
+      ],
+      "authors": "Wei He; Pengkun Yu; Zhongting Hu; Song Lv; Minghui Qin; Cairui Yu",
+      "year": 2020,
+      "doi_url": "https://doi.org/10.3390/en13010073",
+      "edition": "Energies 13(1),73; published 2019-12-21",
+      "source_locator": "sections 2.2 and 3.2, figure 11a descriptive text",
+      "rights": "CC BY 4.0; https://creativecommons.org/licenses/by/4.0/ ; two derived comparisons only; original publication not relicensed",
+      "finding": "Matched lab TEC devices differ by both surface treatment and airflow/reuse configuration; 10h tests at T24°C and 30m3/h; humidifier explicitly supplies chamber moisture",
+      "comparisons": [
+        {
+          "RH_percent": 60,
+          "A_g": 85.5,
+          "B_g": 51.3,
+          "duration_h": 10,
+          "T_C": 24,
+          "airflow_m3_h": 30,
+          "reported_supply_W": 52.3,
+          "reported_supply_kWh": 0.523,
+          "A_g_per_reported_supply_kWh": 163.47992351816444,
+          "B_g_per_reported_supply_kWh": 98.08795411089865,
+          "paired_improvement_percent": 66.66666666666667,
+          "actual_net_usable_L": null,
+          "actual_total_electric_kWh": null,
+          "actual_LCOW": null
+        },
+        {
+          "RH_percent": 90,
+          "A_g": 245.8,
+          "B_g": 171.4,
+          "duration_h": 10,
+          "T_C": 24,
+          "airflow_m3_h": 30,
+          "reported_supply_W": 52.3,
+          "reported_supply_kWh": 0.523,
+          "A_g_per_reported_supply_kWh": 469.980879541109,
+          "B_g_per_reported_supply_kWh": 327.7246653919694,
+          "paired_improvement_percent": 43.407234539089856,
+          "actual_net_usable_L": null,
+          "actual_total_electric_kWh": null,
+          "actual_LCOW": null
+        }
+      ],
+      "missing": "full system energy and humidifier water/power, separate surface vs airflow effects, maintenance/quality and real ambient supply",
+      "accessed": "2026-12-29",
+      "evidence": "PEER_REVIEWED_RESULT_SOURCE_REPORT",
+      "net_usable_L": null,
+      "LCOW_thb_per_L": null
+    }
+  ],
+  "all_net_usable_L": null,
+  "all_LCOW": null
+}
