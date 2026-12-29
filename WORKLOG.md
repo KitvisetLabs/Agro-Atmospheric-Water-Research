@@ -976,3 +976,6 @@
 
 ## 2026-12-30 — AW-G03AQ Sorbent material-only lifetime sensitivity versus field day
 - [Sorbent material-only lifetime sensitivity versus field day](docs/AW_G03AQ_ZHU_MATERIAL_LIFETIME_SCOPE.md): Sorbent material-only lifetime sensitivity versus field day; source-scoped checks, no local evidence.
+
+## 2026-12-30 — AW-M01BO Dalmatia dew measured scraping versus passive drainage
+- [Dalmatia dew measured scraping versus passive drainage](docs/AW_M01BO_DALMATIA_SCRAPING_SCOPE.md): Dalmatia dew measured scraping versus passive drainage; source-scoped checks, no local evidence.

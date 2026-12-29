@@ -933,3 +933,6 @@ Lei Hong, Bin Zhu, Xingna Yu, Shuangshuang Shi, Kui Chen, Li Xia (2019), Atmosph
 
 ## AW-G03AQ sources
 Zhu et al. 2023 Communications Engineering DOI https://doi.org/10.1038/s44172-023-00082-3 primary p2/p7. Material cost and field figures only, no claim actual total cost.
+
+## AW-M01BO sources
+Muselli, Beysens, Mileta, Milimouk (2009), Atmospheric Research 92:455–463 DOI https://doi.org/10.1016/j.atmosres.2009.01.004, abstract and dew yield section. Publisher excerpts, facts only.

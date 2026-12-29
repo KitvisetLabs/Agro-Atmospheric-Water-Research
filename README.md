@@ -699,3 +699,5 @@ Use [CITATION.cff](CITATION.cff) for the owner-led original research repository 
 - [AW-M04BA: Nanjing pH and ionic burden are independent quality observations](docs/AW_M04BA_NANJING_PH_ION_SCOPE.md) — Nanjing pH and ionic burden are independent quality observations.
 
 - [AW-G03AQ: Sorbent material-only lifetime sensitivity versus field day](docs/AW_G03AQ_ZHU_MATERIAL_LIFETIME_SCOPE.md) — Sorbent material-only lifetime sensitivity versus field day.
+
+- [AW-M01BO: Dalmatia dew measured scraping versus passive drainage](docs/AW_M01BO_DALMATIA_SCRAPING_SCOPE.md) — Dalmatia dew measured scraping versus passive drainage.

@@ -683,3 +683,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M04BA IN_PROGRESS: [Nanjing pH and ionic burden are independent quality observations](docs/AW_M04BA_NANJING_PH_ION_SCOPE.md); Obtain paired sample ions/pH and end-use acceptance, stratified by collector and season.
 
 - AW-G03AQ IN_PROGRESS: [Sorbent material-only lifetime sensitivity versus field day](docs/AW_G03AQ_ZHU_MATERIAL_LIFETIME_SCOPE.md); Obtain observed field durability, annual collected yield, acceptance and all costs before comparing.
+
+- AW-M01BO IN_PROGRESS: [Dalmatia dew measured scraping versus passive drainage](docs/AW_M01BO_DALMATIA_SCRAPING_SCOPE.md); Measure matched yearly gravity and scrape, labor and accepted water at actual roof.

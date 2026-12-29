@@ -1,0 +1,25 @@
+{
+  "id": "AW-M01BO",
+  "status": "in_progress_source_scope",
+  "source": "https://doi.org/10.1016/j.atmosres.2009.01.004",
+  "reported": {
+    "Zadar": {
+      "mean_annual_mm": 20,
+      "scraped_share": 0.51
+    },
+    "Komiza": {
+      "mean_annual_mm": 9.3,
+      "scraped_share": 0.27
+    },
+    "impluvium_area_m2": 1300,
+    "projected_l_y": 14000
+  },
+  "toy": {
+    "drain_equivalent_mm": [
+      9.8,
+      6.789000000000001
+    ]
+  },
+  "actual_same_year_drain": null,
+  "actual_impluvium_l": null
+}
