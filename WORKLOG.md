@@ -815,3 +815,6 @@
 
 ## 2026-12-29 — AW-G03AG Two passive dew collectors nightly availability bound
 - [Two passive dew collectors nightly availability bound](docs/AW_G03AG_KENYA_EVENT_OVERLAP.md): original exact overlap/union bounds and missing joint storage.
+
+## 2026-12-29 — AW-M03BJ Conical TEC water yield uncertainty by operating point
+- [Conical TEC water yield uncertainty by operating point](docs/AW_M03BJ_TEC_ENDPOINT_UNCERTAINTY.md): recompute four condensation fractions and per-point conditional resolution intervals.

@@ -1,0 +1,29 @@
+{
+  "doi": "10.1016/j.rineng.2026.110960",
+  "rows": [
+    {
+      "rh": 66.2,
+      "g": 8,
+      "kg": 0.266
+    },
+    {
+      "rh": 76.5,
+      "g": 12,
+      "kg": 0.307
+    },
+    {
+      "rh": 83.3,
+      "g": 16,
+      "kg": 0.334
+    },
+    {
+      "rh": 92.4,
+      "g": 19,
+      "kg": 0.371
+    }
+  ],
+  "nominalResolutionML": 0.5,
+  "vaporRelativeUncertainty": 0.01,
+  "actualRepeatUncertainty": null,
+  "actualAccepted": null
+}

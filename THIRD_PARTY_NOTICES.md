@@ -774,3 +774,6 @@ Juuso Tuure, A. Korpela, M. Hautala, M. Hakojärvi, H. Mikkola, M. Räsänen, J.
 
 ## AW-G03AG sources
 Tuure et al. (2019), J. Tuure, A. Korpela, M. Hautala, M. Hakojärvi, H. Mikkola, M. Räsänen, J. Duplissy, P. Pellikka, T. Petäjä, M. Kulmala, L. Alakukku, https://doi.org/10.1016/j.agrformet.2019.06.012 institutional manuscript Table3 https://helda.helsinki.fi/server/api/core/bitstreams/c7f7d018-e119-453d-8879-a3040d3bc468/content, accessed 2026-12-29, CC BY-NC-ND listed; selected facts and original arithmetic.
+
+## AW-M03BJ sources
+Seyedmahmood Kia, Ali Jahangiri, Mohammad Ameri (2026), https://doi.org/10.1016/j.rineng.2026.110960, primary full Table4 §3.5, accessed 2026-12-29. Creative Commons shown, exact grant not verified; facts and original arithmetic.

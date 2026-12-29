@@ -577,3 +577,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M04AQ IN_PROGRESS: [Dew gravity collection and manual residual recovery boundary](docs/AW_M04AQ_KENYA_GRAVITY_MANUAL_SCOPE.md); measure gravity-only collection and paid/manual maintenance with lot quality.
 
 - AW-G03AG IN_PROGRESS: [Two passive dew collectors nightly availability bound](docs/AW_G03AG_KENYA_EVENT_OVERLAP.md); obtain matched night identifiers, volume and accepted output.
+
+- AW-M03BJ IN_PROGRESS: [Conical TEC water yield uncertainty by operating point](docs/AW_M03BJ_TEC_ENDPOINT_UNCERTAINTY.md); obtain raw repeated yield and actual instrumentation uncertainty.

@@ -593,3 +593,5 @@ Use [CITATION.cff](CITATION.cff) for the owner-led original research repository 
 - [AW-M04AQ: Dew gravity collection and manual residual recovery boundary](docs/AW_M04AQ_KENYA_GRAVITY_MANUAL_SCOPE.md) — actual cumulative yield includes manual scraping, unattended usable yield unknown.
 
 - [AW-G03AG: Two passive dew collectors nightly availability bound](docs/AW_G03AG_KENYA_EVENT_OVERLAP.md) — calendar coverage not identified from individual event margins.
+
+- [AW-M03BJ: Conical TEC water yield uncertainty by operating point](docs/AW_M03BJ_TEC_ENDPOINT_UNCERTAINTY.md) — full Table4 inlet moisture and reporting-resolution sensitivity.
