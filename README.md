@@ -220,3 +220,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [AW-G03D: Thai irrigation adoption cost and conditional willingness audit](docs/AW_G03D_THAI_PUMP_COMPARATOR_2026-12-29.md) — historical Thai pump comparator is not AWG production or a present quote; exact grouped survey reconstruction and cost scope.
 
 - [AW-M02O: Evaporative augmentation and imported-water boundary](docs/AW_M02O_EVAPORATIVE_AUGMENTATION_BOUNDARY_2026-12-29.md) — field device-specific direction reverses and groundwater input prevents net atmospheric inference.
+
+- [AW-M01S: Steel fog mesh rate versus supplied fog fraction](docs/AW_M01S_STEEL_MESH_FOG_FRACTION_2026-12-29.md) — paired lab coating results with adverse copper outcome and generated-fog denominator.

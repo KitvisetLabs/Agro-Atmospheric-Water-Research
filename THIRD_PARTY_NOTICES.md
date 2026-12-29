@@ -216,3 +216,6 @@ Luangchosiri et al., Water 17(6), 858 (2025), https://doi.org/10.3390/w17060858,
 
 ## AW-M02O sources
 Kgatla, Gidudu, Chirwa, Water 14(19), 2983 (2022), https://doi.org/10.3390/w14192983, CC BY 4.0; independent derivations only.
+
+## AW-M01S sources
+Sartipizadeh et al., Advanced Engineering Materials 2025, 2402378, https://doi.org/10.1002/adem.202402378; CC Attribution as stated in publisher PDF; no figures, chemical instructions or text imported.

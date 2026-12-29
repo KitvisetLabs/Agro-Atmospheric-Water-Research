@@ -209,3 +209,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-G03D IN_PROGRESS: [Thai irrigation adoption cost and conditional willingness audit](docs/AW_G03D_THAI_PUMP_COMPARATOR_2026-12-29.md); collect independently eligible source-water availability, delivered volume and paid costs before comparing actual AWG supplement.
 
 - AW-M02O IN_PROGRESS: [Evaporative augmentation and imported-water boundary](docs/AW_M02O_EVAPORATIVE_AUGMENTATION_BOUNDARY_2026-12-29.md); measure all imported water, inventory, auxiliary energy and paired accepted outputs before local comparison.
+
+- AW-M01S IN_PROGRESS: [Steel fog mesh rate versus supplied fog fraction](docs/AW_M01S_STEEL_MESH_FOG_FRACTION_2026-12-29.md); obtain natural-fog paired collected volumes, coating durability, leachate and paid cost per accepted liter.

@@ -217,3 +217,6 @@
 
 ## 2026-12-29 — AW-M02O Evaporative augmentation and imported-water boundary
 - [Evaporative augmentation and imported-water boundary](docs/AW_M02O_EVAPORATIVE_AUGMENTATION_BOUNDARY_2026-12-29.md): source Table 5 minimum price differs from narrative; groundwater balance counterexample and opposite device outcomes.
+
+## 2026-12-29 — AW-M01S Steel fog mesh rate versus supplied fog fraction
+- [Steel fog mesh rate versus supplied fog fraction](docs/AW_M01S_STEEL_MESH_FOG_FRACTION_2026-12-29.md): recomputed reported rate and laboratory daily normalization; no field extrapolation or chemical process.

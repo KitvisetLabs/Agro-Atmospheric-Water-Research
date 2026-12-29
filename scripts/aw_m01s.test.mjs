@@ -1,0 +1,5 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+const read=()=>JSON.parse(readFileSync(new URL('../docs/aw_m01s_steel_fog_fraction.json',import.meta.url),'utf8'));
+test('rate/fraction and cost sensitivity',()=>{const d=read(),r=d.lab_rate_mg_cm2_h;assert(Math.abs(100*(r.modified/r.steel-1)-38.75598)<.001);assert(Math.abs(100*(r.copper/r.steel-1)+32.29665)<.001);assert(r.copper<r.steel&&r.steel<r.modified);assert(r.modified>d.similar_wetting_silica_steel_rate);assert(Math.abs(r.modified*.01-5.8)<1e-8);assert(Math.abs(r.modified*.01*24-139.2)<1e-8);assert(Math.round(r.modified*.01*24/10)*10===d.reported_day_normalized_L_m2);assert(d.test_hours===2&&d.replications===5);assert(d.generated_capture_pct_reported===14);assert(d.artificial_fog_generated_g_approx===400);assert((d.generated_capture_pct_reported/100*d.artificial_fog_generated_g_approx)===56.00000000000001||Math.abs(d.generated_capture_pct_reported/100*d.artificial_fog_generated_g_approx-56)<1e-8);assert(d.synthetic_cost_ratio>r.modified/r.steel);assert(!d.source_potential_is_observed);assert(Object.values(d.actual_local).every(x=>x===null));});

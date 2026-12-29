@@ -1,0 +1,25 @@
+{
+  "source": "https://doi.org/10.1002/adem.202402378",
+  "version": "https://boa.unimib.it/handle/10281/532262",
+  "lab_rate_mg_cm2_h": {
+    "steel": 418,
+    "copper": 283,
+    "modified": 580
+  },
+  "test_hours": 2,
+  "replications": 5,
+  "artificial_fog_generated_g_approx": 400,
+  "generated_capture_pct_reported": 14,
+  "reported_day_normalized_L_m2": 140,
+  "similar_wetting_silica_steel_rate": 505,
+  "source_potential_chile_L_m2_day": 18,
+  "source_potential_is_observed": false,
+  "actual_local": {
+    "field_yield": null,
+    "net_atmospheric_L": null,
+    "lifetime": null,
+    "cost": null,
+    "leachate": null
+  },
+  "synthetic_cost_ratio": 1.5
+}
