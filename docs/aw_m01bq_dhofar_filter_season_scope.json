@@ -1,0 +1,19 @@
+{
+  "id": "AW-M01BQ",
+  "status": "in_progress_source_scope",
+  "source": "https://doi.org/10.1089/ees.2006.06-0066",
+  "reported": {
+    "period_days": 76,
+    "ac_total_l_m2": 995.04,
+    "green_total_l_m2": 879.93,
+    "al_total_l_m2": 752.58
+  },
+  "derived": {
+    "ac_period_daily": 13.092631578947367,
+    "green_period_daily": 11.578026315789472,
+    "al_period_daily": 9.902368421052632
+  },
+  "rain_partition": null,
+  "annual_collection": null,
+  "actual_accepted": null
+}

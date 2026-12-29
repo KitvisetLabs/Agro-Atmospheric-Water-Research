@@ -1008,3 +1008,6 @@
 
 ## 2026-12-30 — AW-G03AS Commercial AWG warm-dry modeled fixed-cost crossover
 - [Commercial AWG warm-dry modeled fixed-cost crossover](docs/AW_G03AS_BAGHERI_FIXED_ENERGY_CROSSOVER.md): Commercial AWG warm-dry modeled fixed-cost crossover; source-scoped checks, no local evidence.
+
+## 2026-12-30 — AW-M01BQ Dhofar 76-day collector totals and rainfall attribution
+- [Dhofar 76-day collector totals and rainfall attribution](docs/AW_M01BQ_DHOFAR_FILTER_SEASON_SCOPE.md): Dhofar 76-day collector totals and rainfall attribution; source-scoped checks, no local evidence.
