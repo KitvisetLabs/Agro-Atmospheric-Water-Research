@@ -1,0 +1,49 @@
+{
+  "id": "AW-G03AU",
+  "owner": "Kanutsanan Pongpanna",
+  "source": "https://doi.org/10.3390/electronics10020141",
+  "dependency": {
+    "id": "AW-M02BS",
+    "sha": "4b5987f4985b1a0b1b8a31aca5f217c6294f6b3c",
+    "path": "docs/AW_M02BS_CASALLAS_TEC_OPTIMA.md",
+    "json": "docs/aw_m02bs_casallas_tec_optima.json",
+    "test": "scripts/aw_m02bs_casallas_tec_optima.test.mjs"
+  },
+  "assumption": {
+    "acceptance": 0.8,
+    "energy_only_budget_USD_per_accepted_L": 0.1,
+    "illustrative_tariff_USD_kWh": 0.15
+  },
+  "cases": [
+    {
+      "run": 4,
+      "W": 53.88,
+      "mL_h": 3.3,
+      "kWh_per_accepted_L": 20.40909090909091,
+      "hours_per_accepted_L": 378.78787878787875,
+      "energy_cost_USD_per_accepted_L": 3.0613636363636365,
+      "max_tariff_USD_kWh": 0.00489977728285078
+    },
+    {
+      "run": 8,
+      "W": 29.88,
+      "mL_h": 3.3,
+      "kWh_per_accepted_L": 11.318181818181818,
+      "hours_per_accepted_L": 378.78787878787875,
+      "energy_cost_USD_per_accepted_L": 1.6977272727272728,
+      "max_tariff_USD_kWh": 0.008835341365461848
+    },
+    {
+      "run": 11,
+      "W": 12.51,
+      "mL_h": 2.7,
+      "kWh_per_accepted_L": 5.791666666666666,
+      "hours_per_accepted_L": 462.96296296296293,
+      "energy_cost_USD_per_accepted_L": 0.8687499999999999,
+      "max_tariff_USD_kWh": 0.01726618705035972
+    }
+  ],
+  "actual_tariff": null,
+  "actual_acceptance": null,
+  "observed_LCOW": null
+}

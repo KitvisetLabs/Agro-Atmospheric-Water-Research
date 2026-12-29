@@ -990,3 +990,6 @@ Yinzhen Li, Jiewen Deng, Haoran Li (2024), https://doi.org/10.1016/j.applthermal
 
 ## AW-M04BE sources
 Schemenauer & Cereceda (1992), https://doi.org/10.1175/1520-0450(1992)031%3C0275:TQOFWC%3E2.0.CO;2; AMS publisher abstract viewed 2026-12-30; numeric facts only, no source redistribution.
+
+## AW-G03AU sources
+Casallas et al. (2021), https://doi.org/10.3390/electronics10020141 Tables 2–3 via exact 4b5987f4985b1a0b1b8a31aca5f217c6294f6b3c; CC BY; original hypothetical arithmetic, not quoted cost; accessed 2026-12-30.

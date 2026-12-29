@@ -1035,3 +1035,6 @@
 
 ## 2026-12-30 — AW-M04BE El Tofo historical stage-specific quality and storage
 - [El Tofo historical stage-specific quality and storage](docs/AW_M04BE_EL_TOFO_STAGE_QUALITY.md): 48m² collector first-flush exceedances; 2000L tank historically acceptable; 25000L tank low pH.
+
+## 2026-12-30 — AW-G03AU Equal accepted output TEC energy-only budget sensitivity
+- [Equal accepted output TEC energy-only budget sensitivity](docs/AW_G03AU_TEC_EQUAL_ACCEPTED_ENERGY_BUDGET.md): test8 and11 implied 378.8/463.0h per accepted L, energy 11.318/5.792kWh at hypothetical80% acceptance.
