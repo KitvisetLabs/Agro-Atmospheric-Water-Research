@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "be25aaff6ada4b82b4077050c9c64b6384306f99",
-  "coverage": "364 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "3a2060970348d560937510df1c1182a9f48877c5",
+  "coverage": "369 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -4382,6 +4382,66 @@
       ],
       "scripts": [
         "scripts/aw_g03bd_braid_accepted_lifecycle_crossover.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01CB",
+      "program": "AW-M01",
+      "document": "docs/AW_M01CB_YEPTHO_MULTILAYER_LAB_FOG_SOURCE_SCOPE.md",
+      "records": [
+        "docs/aw_m01cb_yeptho_multilayer_lab_fog_source_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01cb_yeptho_multilayer_lab_fog_source_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02CC",
+      "program": "AW-M02",
+      "document": "docs/AW_M02CC_RASHAD_VCR_AIRFLOW_ABSOLUTE_POWER.md",
+      "records": [
+        "docs/aw_m02cc_rashad_vcr_airflow_absolute_power.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02cc_rashad_vcr_airflow_absolute_power.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03CH",
+      "program": "AW-M03",
+      "document": "docs/AW_M03CH_BAKRI_HYBRID_RECIPROCAL_SCOPE.md",
+      "records": [
+        "docs/aw_m03ch_bakri_hybrid_reciprocal_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03ch_bakri_hybrid_reciprocal_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04BO",
+      "program": "AW-M04",
+      "document": "docs/AW_M04BO_MERLET_DIESEL_STRESS_ENDPOINT_SCOPE.md",
+      "records": [
+        "docs/aw_m04bo_merlet_diesel_stress_endpoint_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04bo_merlet_diesel_stress_endpoint_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03BE",
+      "program": "AW-G03",
+      "document": "docs/AW_G03BE_BAKRI_COST_VOLUME_COMPARATOR_SCOPE.md",
+      "records": [
+        "docs/aw_g03be_bakri_cost_volume_comparator_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03be_bakri_cost_volume_comparator_scope.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -10653,6 +10713,127 @@
         "actual_LCOW",
         "accepted"
       ]
+    },
+    {
+      "path": "docs/aw_m01cb_yeptho_multilayer_lab_fog_source_scope.json",
+      "blob": "d10230b6d7a622cb047ad40a03625427a2d0966d",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_g_cm2_h",
+        "reported_uncertainty_g_cm2_h",
+        "lab_temp_C",
+        "lab_RH_pct",
+        "lab_air_m_s",
+        "fog_source",
+        "layers",
+        "synthetic_density_kg_L",
+        "derived",
+        "actual_net_atmospheric_water",
+        "actual_field_yield",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_m02cc_rashad_vcr_airflow_absolute_power.json",
+      "blob": "a18bd7db30d0b7bc5efc7941c67da5cdad4a12cc",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "lower_yield_g_h",
+        "lower_SEC_kWh_kg",
+        "higher_yield_g_h",
+        "higher_SEC_kWh_kg",
+        "humid_peak_g_h",
+        "humid_peak_SEC",
+        "reported_vibration_SEC_range",
+        "derived",
+        "actual_matched_meter_W",
+        "actual_total_paid_energy",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_m03ch_bakri_hybrid_reciprocal_scope.json",
+      "blob": "3004757c96120214d8bc7c3d75f249a0f47deec7",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_morning_L_h",
+        "reported_morning_SEC",
+        "reported_morning_L_kWh",
+        "reported_evening_L_h",
+        "reported_evening_L_kWh",
+        "reported_afternoon_L_h",
+        "reported_afternoon_SEC",
+        "stated_session_h",
+        "derived",
+        "actual_raw_paired_trial",
+        "actual_daily_volume",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_m04bo_merlet_diesel_stress_endpoint_scope.json",
+      "blob": "793665aa382cfefeaeffb7b0a8af5c0bcb8baeb8",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "physicochemical_parameters",
+        "reported_low_pH",
+        "comparison_neutral_pH",
+        "reported_EU_exceedances",
+        "reported_WHO_exceedances",
+        "microbial_assessed",
+        "scope",
+        "derived",
+        "actual_local_contaminants",
+        "actual_treated_quality",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_g03be_bakri_cost_volume_comparator_scope.json",
+      "blob": "802d1bf74438821157dfaaf7d5447b3df7191ab1",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_daily_L",
+        "reported_AWG_NGN_day",
+        "reported_bottle_NGN_day",
+        "reported_discount_pct",
+        "reported_afternoon_energy_cost_above_NGN_L",
+        "synthetic_acceptance",
+        "derived",
+        "actual_paid_cost",
+        "actual_LCOW",
+        "accepted"
+      ]
     }
   ],
   "snapshot_blob_index": {
@@ -11756,6 +11937,21 @@
     "scripts/aw_m04bn_fenton_inhibition_removal_scope.test.mjs": "a274f808e2b2b61ea8d170db0d03fea6ea36e4fa",
     "docs/AW_G03BD_BRAID_ACCEPTED_LIFECYCLE_CROSSOVER.md": "119714ed04bdbcb34bf8352ece06468b1a00b559",
     "docs/aw_g03bd_braid_accepted_lifecycle_crossover.json": "6288155e181e304db0aecb308482ade3bd0104b4",
-    "scripts/aw_g03bd_braid_accepted_lifecycle_crossover.test.mjs": "ba15cd515d2b5ea1ac530bddd21b8808e05697a7"
+    "scripts/aw_g03bd_braid_accepted_lifecycle_crossover.test.mjs": "ba15cd515d2b5ea1ac530bddd21b8808e05697a7",
+    "docs/AW_M01CB_YEPTHO_MULTILAYER_LAB_FOG_SOURCE_SCOPE.md": "6e56e89ee843965dc217f526135a5e32a44fbc07",
+    "docs/aw_m01cb_yeptho_multilayer_lab_fog_source_scope.json": "d10230b6d7a622cb047ad40a03625427a2d0966d",
+    "scripts/aw_m01cb_yeptho_multilayer_lab_fog_source_scope.test.mjs": "64a6eaac872f0ca52bdc57fc0c5bd9db6a01c871",
+    "docs/AW_M02CC_RASHAD_VCR_AIRFLOW_ABSOLUTE_POWER.md": "f878c6cfa0f0be6b3c72eac0b9dd94ba69bc7b5e",
+    "docs/aw_m02cc_rashad_vcr_airflow_absolute_power.json": "a18bd7db30d0b7bc5efc7941c67da5cdad4a12cc",
+    "scripts/aw_m02cc_rashad_vcr_airflow_absolute_power.test.mjs": "c822f0de1376269814d4daaab3654d564e62ba07",
+    "docs/AW_M03CH_BAKRI_HYBRID_RECIPROCAL_SCOPE.md": "ffe32824681de1096058cd82abc9c315652d024f",
+    "docs/aw_m03ch_bakri_hybrid_reciprocal_scope.json": "3004757c96120214d8bc7c3d75f249a0f47deec7",
+    "scripts/aw_m03ch_bakri_hybrid_reciprocal_scope.test.mjs": "b74363d0ec598c107f5122a9a956515cda41226c",
+    "docs/AW_M04BO_MERLET_DIESEL_STRESS_ENDPOINT_SCOPE.md": "b9385bad2040be456cc2944a88f684ac9e8011c2",
+    "docs/aw_m04bo_merlet_diesel_stress_endpoint_scope.json": "793665aa382cfefeaeffb7b0a8af5c0bcb8baeb8",
+    "scripts/aw_m04bo_merlet_diesel_stress_endpoint_scope.test.mjs": "bb36a9113327735a0e988fbb9f86e4af5e13ee00",
+    "docs/AW_G03BE_BAKRI_COST_VOLUME_COMPARATOR_SCOPE.md": "c66aaf56b87cbaf8c06e091d19272861ecaf98cf",
+    "docs/aw_g03be_bakri_cost_volume_comparator_scope.json": "802d1bf74438821157dfaaf7d5447b3df7191ab1",
+    "scripts/aw_g03be_bakri_cost_volume_comparator_scope.test.mjs": "18bdbc819d92d33a2e510a70874885fd6f51f7d5"
   }
 }
