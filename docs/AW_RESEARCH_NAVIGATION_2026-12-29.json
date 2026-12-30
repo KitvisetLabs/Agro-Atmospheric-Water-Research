@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "716ab5f11bd1c6fb659624c4826cfe4f36327820",
-  "coverage": "640 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "1224aaef71ee25c1a579c68bfe1367e04fda7c96",
+  "coverage": "645 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -7694,6 +7694,66 @@
       ],
       "scripts": [
         "scripts/aw_g03dg_rafat_conditional_system_cost_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01EE",
+      "program": "AW-M01",
+      "document": "docs/AW_M01EE_ZHOU_MEASURED_MODEL_MATCH_SCOPE.md",
+      "records": [
+        "docs/aw_m01ee_zhou_measured_model_match_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01ee_zhou_measured_model_match_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02EG",
+      "program": "AW-M02",
+      "document": "docs/AW_M02EG_ZHOU_HEATER_COMPRESSOR_SCOPE.md",
+      "records": [
+        "docs/aw_m02eg_zhou_heater_compressor_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02eg_zhou_heater_compressor_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03EK",
+      "program": "AW-M03",
+      "document": "docs/AW_M03EK_ZHOU_RENDERED_UNIT_SCOPE.md",
+      "records": [
+        "docs/aw_m03ek_zhou_rendered_unit_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03ek_zhou_rendered_unit_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04DR",
+      "program": "AW-M04",
+      "document": "docs/AW_M04DR_ZHOU_CONDENSATE_QUALITY_SCOPE.md",
+      "records": [
+        "docs/aw_m04dr_zhou_condensate_quality_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04dr_zhou_condensate_quality_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03DH",
+      "program": "AW-G03",
+      "document": "docs/AW_G03DH_ZHOU_ECONOMIC_MODE_QUALIFIED_COST_SCOPE.md",
+      "records": [
+        "docs/aw_g03dh_zhou_economic_mode_qualified_cost_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03dh_zhou_economic_mode_qualified_cost_scope.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -20365,6 +20425,109 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01ee_zhou_measured_model_match_scope.json",
+      "blob": "2aee803e4e52dcb42048e4430e2011b0d2b68da7",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "measured_average_kg_h",
+        "computed_kg_h",
+        "conditional_relative_difference",
+        "actual_heater_power",
+        "actual_circulating_airflow",
+        "actual_annual_yield",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02eg_zhou_heater_compressor_scope.json",
+      "blob": "1be41d8ec1b217736588d7a85ec0a93653063343",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "appendix_a_40c10pct",
+        "conditional_efficiency",
+        "conditional_wrong_cooling_capacity",
+        "actual_whole_device_energy",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03ek_zhou_rendered_unit_scope.json",
+      "blob": "b4306fc5566e58ee409dca79c0362fcc329476e3",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "rendered_eq2_denominator",
+        "declared_flow_unit",
+        "declared_moisture_unit",
+        "dimensional_conversion_g_to_kg",
+        "conditional_numeric_ratio",
+        "actual_implementation_units",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04dr_zhou_condensate_quality_scope.json",
+      "blob": "b799e74ddde713bf6926bce6220220c5cd32f547",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_measured_kg_h",
+        "conditional_conversion_kg_l_assumed",
+        "conditional_l_h",
+        "actual_accepted_water",
+        "actual_chemical_assay",
+        "actual_potability",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03dh_zhou_economic_mode_qualified_cost_scope.json",
+      "blob": "766d5dcfc07ba3bbd6739606315fd3d25dc0a6e5",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "modeled_40c20pct_appendixB_10rph",
+        "modeled_40c20pct_appendixB_8rph",
+        "hypothetical_q",
+        "conditional_yield_q",
+        "actual_paid_tariff",
+        "actual_lcow",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -22296,6 +22459,21 @@
     "scripts/aw_m04dq_rafat_quality_cobalt_scope.test.mjs": "f214924edcb5e6a204584de52c828af31373daff",
     "docs/AW_G03DG_RAFAT_CONDITIONAL_SYSTEM_COST_SCOPE.md": "21c37a008c85e916411e88a30eb13e9c32d9d28d",
     "docs/aw_g03dg_rafat_conditional_system_cost_scope.json": "d928d7772c52a331556f567fdb972940a021b62b",
-    "scripts/aw_g03dg_rafat_conditional_system_cost_scope.test.mjs": "1c5742bd86279445cc70adb30d7d3e478761bd15"
+    "scripts/aw_g03dg_rafat_conditional_system_cost_scope.test.mjs": "1c5742bd86279445cc70adb30d7d3e478761bd15",
+    "docs/AW_M01EE_ZHOU_MEASURED_MODEL_MATCH_SCOPE.md": "5b77696ae960bd5e598e370a28ff852ed4a94487",
+    "docs/aw_m01ee_zhou_measured_model_match_scope.json": "2aee803e4e52dcb42048e4430e2011b0d2b68da7",
+    "scripts/aw_m01ee_zhou_measured_model_match_scope.test.mjs": "1fee73f9fd2d4310d4b01734abc2e6b008c58227",
+    "docs/AW_M02EG_ZHOU_HEATER_COMPRESSOR_SCOPE.md": "d696de5d5e9a143d0b69910ed1ef10a15d9727f7",
+    "docs/aw_m02eg_zhou_heater_compressor_scope.json": "1be41d8ec1b217736588d7a85ec0a93653063343",
+    "scripts/aw_m02eg_zhou_heater_compressor_scope.test.mjs": "0b0a3b1e69e31d4362ad83c77362a895ed5f132e",
+    "docs/AW_M03EK_ZHOU_RENDERED_UNIT_SCOPE.md": "9394a93660d3c9e1c9adc80880f67ee997e6453a",
+    "docs/aw_m03ek_zhou_rendered_unit_scope.json": "b4306fc5566e58ee409dca79c0362fcc329476e3",
+    "scripts/aw_m03ek_zhou_rendered_unit_scope.test.mjs": "0307c7d60e35ddf9c16dea455b477b59f82f4327",
+    "docs/AW_M04DR_ZHOU_CONDENSATE_QUALITY_SCOPE.md": "9427c4feccab7096b43bf2998cdea608b8e1c231",
+    "docs/aw_m04dr_zhou_condensate_quality_scope.json": "b799e74ddde713bf6926bce6220220c5cd32f547",
+    "scripts/aw_m04dr_zhou_condensate_quality_scope.test.mjs": "f465c51b4c0ab76a550126e9da635fd90bc89bcc",
+    "docs/AW_G03DH_ZHOU_ECONOMIC_MODE_QUALIFIED_COST_SCOPE.md": "43e28a3d1434181cd4e3882483ccd4c30a8f0c95",
+    "docs/aw_g03dh_zhou_economic_mode_qualified_cost_scope.json": "766d5dcfc07ba3bbd6739606315fd3d25dc0a6e5",
+    "scripts/aw_g03dh_zhou_economic_mode_qualified_cost_scope.test.mjs": "b97503ac55cb870a441931ad2d067d8e23024f0a"
   }
 }
