@@ -991,3 +991,5 @@ Use [CITATION.cff](CITATION.cff) for the owner-led original research repository 
 - [AW-G03BT: HEYDARI SALVAGE FACTOR SCOPE](docs/AW_G03BT_HEYDARI_SALVAGE_FACTOR_SCOPE.md) — Ali Heydari, Masoud Goharimanesh, Hossein Sahabi & Hassan Feizi (2026) [source](https://doi.org/10.1016/j.egyr.2026.109889); Clarify salvage basis, tariff timing and measured qualified annual volume.
 
 Five source-scope packets, accepted water/LCOW remains null.
+
+Navigation updated to source snapshot `6a5b9d2352a17db1fa418b8ccad445048841934c`: 444 packets, 446 record paths, 1,341 pinned files. [Machine navigation](docs/AW_RESEARCH_NAVIGATION_2026-12-29.json).

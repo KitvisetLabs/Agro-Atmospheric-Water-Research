@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "c860cc7532d1f6437e892863ca3223382dadf996",
-  "coverage": "439 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "6a5b9d2352a17db1fa418b8ccad445048841934c",
+  "coverage": "444 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -5282,6 +5282,66 @@
       ],
       "scripts": [
         "scripts/aw_g03bs_heydari_annualization_table_discrepancy.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01CQ",
+      "program": "AW-M01",
+      "document": "docs/AW_M01CQ_PARK_SOLAR_COLLECTED_MASS_SCOPE.md",
+      "records": [
+        "docs/aw_m01cq_park_solar_collected_mass_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01cq_park_solar_collected_mass_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02CR",
+      "program": "AW-M02",
+      "document": "docs/AW_M02CR_LIU_WHEEL_PEAK_DAILY_ENERGY_SCOPE.md",
+      "records": [
+        "docs/aw_m02cr_liu_wheel_peak_daily_energy_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02cr_liu_wheel_peak_daily_energy_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03CW",
+      "program": "AW-M03",
+      "document": "docs/AW_M03CW_PARK_CYCLE_RETENTION_DISTINCT_ENDPOINT.md",
+      "records": [
+        "docs/aw_m03cw_park_cycle_retention_distinct_endpoint.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03cw_park_cycle_retention_distinct_endpoint.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04CD",
+      "program": "AW-M04",
+      "document": "docs/AW_M04CD_PARK_INORGANIC_CENSOR_AND_MICROBIAL_SCOPE.md",
+      "records": [
+        "docs/aw_m04cd_park_inorganic_censor_and_microbial_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04cd_park_inorganic_censor_and_microbial_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03BT",
+      "program": "AW-G03",
+      "document": "docs/AW_G03BT_HEYDARI_SALVAGE_FACTOR_SCOPE.md",
+      "records": [
+        "docs/aw_g03bt_heydari_salvage_factor_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03bt_heydari_salvage_factor_scope.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -13234,6 +13294,119 @@
         "actual_accepted_LCOW",
         "accepted"
       ]
+    },
+    {
+      "path": "docs/aw_m01cq_park_solar_collected_mass_scope.json",
+      "blob": "e34ea1e942d5ed32d6f1c1b36773b716a6931359",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "n_days",
+        "dry_g",
+        "uptake_g_g",
+        "collected_g_g",
+        "conditional_collected_g",
+        "ratio_means",
+        "reported_mean_yield",
+        "actual_field_area_yield",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_m02cr_liu_wheel_peak_daily_energy_scope.json",
+      "blob": "8a59aea3895dfd5c944b1bf6f854da5139ad5a1a",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "daily_L",
+        "hours",
+        "SEC",
+        "peak_L_h",
+        "min_SEC",
+        "avg_L_h",
+        "conditional_kWh",
+        "avg_peak_ratio",
+        "actual_peak_min_coincidence",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_m03cw_park_cycle_retention_distinct_endpoint.json",
+      "blob": "e129af77f7965ea5039ddf8d5ab44e1aa4e2b3f1",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "cycles",
+        "uptake_retained",
+        "release_ratio_retained",
+        "conditional_product",
+        "Li_retained",
+        "Ti_retained",
+        "actual_collected_retention",
+        "actual_long_term_life",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_m04cd_park_inorganic_censor_and_microbial_scope.json",
+      "blob": "67419101350592d7119eae4ef673e028e713a1d2",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "Al_upper_mg_L",
+        "Al_operator",
+        "Ti_before_after",
+        "Li_before_after",
+        "conditional_Ti_delta",
+        "conditional_Li_delta",
+        "TOC_mg_L",
+        "actual_Al_mg_L",
+        "actual_microbiology",
+        "actual_potability",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_g03bt_heydari_salvage_factor_scope.json",
+      "blob": "07407969c2511d7e03585e0e03ff96b41d7d05a9",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "T5_salvage",
+        "T6_salvage",
+        "SSF",
+        "ASV",
+        "conditional_T5_ASV",
+        "conditional_T6_ASV",
+        "actual_salvage_basis",
+        "actual_accepted_LCOW",
+        "accepted"
+      ]
     }
   ],
   "snapshot_blob_index": {
@@ -14562,6 +14735,21 @@
     "scripts/aw_m04cc_vargas_preprint_event_cluster_scope.test.mjs": "95a16eb304f694bbd1b9d298d950d5695eae0fc3",
     "docs/AW_G03BS_HEYDARI_ANNUALIZATION_TABLE_DISCREPANCY.md": "04a15b0be9df36992bd4926523dc7a67bbd7187a",
     "docs/aw_g03bs_heydari_annualization_table_discrepancy.json": "63cb7332c5154dc8379e8f7e82dc59bd61b739ac",
-    "scripts/aw_g03bs_heydari_annualization_table_discrepancy.test.mjs": "e1a32a5a9b369697feb845074ffa679a1164f708"
+    "scripts/aw_g03bs_heydari_annualization_table_discrepancy.test.mjs": "e1a32a5a9b369697feb845074ffa679a1164f708",
+    "docs/AW_M01CQ_PARK_SOLAR_COLLECTED_MASS_SCOPE.md": "bf1d7478fd1ccbd092756162b52efd9fddf799c1",
+    "docs/aw_m01cq_park_solar_collected_mass_scope.json": "e34ea1e942d5ed32d6f1c1b36773b716a6931359",
+    "scripts/aw_m01cq_park_solar_collected_mass_scope.test.mjs": "590afd29ba0ba7dc5c401f4083ee23ce55a7a973",
+    "docs/AW_M02CR_LIU_WHEEL_PEAK_DAILY_ENERGY_SCOPE.md": "43e7068fa821c52ae05ccc3f43eacf5cd3e77573",
+    "docs/aw_m02cr_liu_wheel_peak_daily_energy_scope.json": "8a59aea3895dfd5c944b1bf6f854da5139ad5a1a",
+    "scripts/aw_m02cr_liu_wheel_peak_daily_energy_scope.test.mjs": "158154acbbc69dc43f32deef392381d62e133c8c",
+    "docs/AW_M03CW_PARK_CYCLE_RETENTION_DISTINCT_ENDPOINT.md": "74e874bfaec0f978a694ef9af6ea781202d0d403",
+    "docs/aw_m03cw_park_cycle_retention_distinct_endpoint.json": "e129af77f7965ea5039ddf8d5ab44e1aa4e2b3f1",
+    "scripts/aw_m03cw_park_cycle_retention_distinct_endpoint.test.mjs": "3d4fd6513ee98a3e974c801b0ed66597cd634781",
+    "docs/AW_M04CD_PARK_INORGANIC_CENSOR_AND_MICROBIAL_SCOPE.md": "a221ee3d70fa60a438e5859f29ef7850e97257c0",
+    "docs/aw_m04cd_park_inorganic_censor_and_microbial_scope.json": "67419101350592d7119eae4ef673e028e713a1d2",
+    "scripts/aw_m04cd_park_inorganic_censor_and_microbial_scope.test.mjs": "d04a09b572905ee76c8a1b8d37fccd36026acf7f",
+    "docs/AW_G03BT_HEYDARI_SALVAGE_FACTOR_SCOPE.md": "f69ffa3969488f247c420584fbed1cb31e0a29b6",
+    "docs/aw_g03bt_heydari_salvage_factor_scope.json": "07407969c2511d7e03585e0e03ff96b41d7d05a9",
+    "scripts/aw_g03bt_heydari_salvage_factor_scope.test.mjs": "885d71bb963bb5fd32ef0ed9d276de9a5abade21"
   }
 }
