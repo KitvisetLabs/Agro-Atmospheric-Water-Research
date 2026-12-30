@@ -1,0 +1,21 @@
+{
+  "id": "AW-M02DZ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Lucia Cattani, Paolo Cattani and Anna Magrini (2023-02-27)",
+  "source": "https://doi.org/10.3390/app13053094",
+  "rights": "CC BY 4.0 article, selected attributed numeric facts and new arithmetic only, no copied figures or equipment instructions.",
+  "access": "2026-12-30 ICT",
+  "total_l": 13965,
+  "total_kwh": 8231,
+  "days": 10,
+  "treatment_avg_kwh_day": 24,
+  "conditional_excluded_treatment_kwh": 7991,
+  "conditional_no_treatment_sec": 0.5722162549230219,
+  "whole_sec": 0.5894020766201218,
+  "latent_kj_per_kg": 2460,
+  "conditional_wet_full": 1.1593670270926983,
+  "conditional_wet_no_treatment": 1.1941872106119384,
+  "actual_treatment_daily_meter_series": null,
+  "accepted": null
+}

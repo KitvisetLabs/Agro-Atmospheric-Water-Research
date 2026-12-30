@@ -1,0 +1,40 @@
+{
+  "id": "AW-M01DX",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Lucia Cattani, Paolo Cattani and Anna Magrini (2023-02-27)",
+  "source": "https://doi.org/10.3390/app13053094",
+  "rights": "CC BY 4.0 article, selected attributed numeric facts and new arithmetic only, no copied figures or equipment instructions.",
+  "access": "2026-12-30 ICT",
+  "test_days": 10,
+  "water_l": [
+    1229,
+    1215,
+    1335,
+    1392,
+    1423,
+    1777,
+    1775,
+    1544,
+    1022,
+    1253
+  ],
+  "energy_kwh": [
+    772,
+    793,
+    813,
+    848,
+    827,
+    846,
+    864,
+    847,
+    795,
+    826
+  ],
+  "total_l": 13965,
+  "total_kwh": 8231,
+  "pooled_sec": 0.5894020766201218,
+  "mean_daily_sec": 0.6028701936411905,
+  "actual_year_l": null,
+  "accepted": null
+}

@@ -1,0 +1,18 @@
+{
+  "id": "AW-M03ED",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Lucia Cattani, Paolo Cattani and Anna Magrini (2023-02-27)",
+  "source": "https://doi.org/10.3390/app13053094",
+  "rights": "CC BY 4.0 article, selected attributed numeric facts and new arithmetic only, no copied figures or equipment instructions.",
+  "access": "2026-12-30 ICT",
+  "simulated_daily_l": 1585,
+  "annual_stop_hours": 120,
+  "conditional_active_days": 360,
+  "conditional_annual_l": 570600,
+  "source_section_53_total_l": 825543.5,
+  "source_table4_l": 570614.8,
+  "conditional_difference": 254928.69999999995,
+  "actual_annual_l": null,
+  "accepted": null
+}

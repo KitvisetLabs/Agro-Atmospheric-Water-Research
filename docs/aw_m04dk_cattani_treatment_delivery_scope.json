@@ -1,0 +1,17 @@
+{
+  "id": "AW-M04DK",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Lucia Cattani, Paolo Cattani and Anna Magrini (2023-02-27)",
+  "source": "https://doi.org/10.3390/app13053094",
+  "rights": "CC BY 4.0 article, selected attributed numeric facts and new arithmetic only, no copied figures or equipment instructions.",
+  "access": "2026-12-30 ICT",
+  "treatment_present": true,
+  "reported_metered_water": true,
+  "water_quality_reference_other_report": true,
+  "table3_paired_chemistry": null,
+  "table3_paired_microbiology": null,
+  "recipient_actual_consumption_l": null,
+  "actual_qualified_agricultural_l": null,
+  "accepted": null
+}
