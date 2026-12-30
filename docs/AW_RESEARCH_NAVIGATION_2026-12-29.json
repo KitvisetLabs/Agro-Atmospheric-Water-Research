@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "1d906f2446c70d4d3330d45136392829ed41e776",
-  "coverage": "520 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "fda9afadb67c043d14f90f0d2abb36e27adeccb4",
+  "coverage": "525 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -6254,6 +6254,66 @@
       ],
       "scripts": [
         "scripts/aw_g03ci_zheng_pp_dry_mass_yield_denominator.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01DG",
+      "program": "AW-M01",
+      "document": "docs/AW_M01DG_JI_WINTER_WINDOW_DENOMINATOR.md",
+      "records": [
+        "docs/aw_m01dg_ji_winter_window_denominator.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01dg_ji_winter_window_denominator.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02DI",
+      "program": "AW-M02",
+      "document": "docs/AW_M02DI_HAN_DIFFUSION_METRIC_SCOPE.md",
+      "records": [
+        "docs/aw_m02di_han_diffusion_metric_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02di_han_diffusion_metric_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03DM",
+      "program": "AW-M03",
+      "document": "docs/AW_M03DM_JI_COLLECTION_EFFICIENCY_POOL_SCOPE.md",
+      "records": [
+        "docs/aw_m03dm_ji_collection_efficiency_pool_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03dm_ji_collection_efficiency_pool_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04CT",
+      "program": "AW-M04",
+      "document": "docs/AW_M04CT_JI_METAL_ANALYTE_SCOPE.md",
+      "records": [
+        "docs/aw_m04ct_ji_metal_analyte_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04ct_ji_metal_analyte_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03CJ",
+      "program": "AW-G03",
+      "document": "docs/AW_G03CJ_JI_MODELED_MAP_COST_FILTER_SCOPE.md",
+      "records": [
+        "docs/aw_g03cj_ji_modeled_map_cost_filter_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03cj_ji_modeled_map_cost_filter_scope.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -16147,6 +16207,122 @@
         "actual_usable_LCOW",
         "accepted"
       ]
+    },
+    {
+      "path": "docs/aw_m01dg_ji_winter_window_denominator.json",
+      "blob": "bcca149a3b0cd2711586385f2c037814e903c304",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_start",
+        "reported_end",
+        "reported_daily_kg_basis_L",
+        "conditional_sum",
+        "conditional_calendar_mean",
+        "conditional_elapsed_h",
+        "conditional_elapsed_equiv_day",
+        "actual_day_bin_durations",
+        "actual_representative_annual_output",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_m02di_han_diffusion_metric_scope.json",
+      "blob": "20c70cf8fb43f0769067b37da5f39eb28603704a",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_MD_heterogeneous",
+        "reported_MD_homogeneous",
+        "reported_Fick_RH_pct",
+        "reported_Fick_hetero_coeff_scaled",
+        "reported_Fick_homo_coeff_scaled",
+        "conditional_MD_ratio",
+        "conditional_Fick_ratios",
+        "actual_same_metric",
+        "actual_system_net_SEC",
+        "actual_field_output_transfer",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_m03dm_ji_collection_efficiency_pool_scope.json",
+      "blob": "6814b60837495ba939445c2c806e34002f36e730",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_yields",
+        "reported_collection_fractions",
+        "reported_first_overnight_uptake",
+        "conditional_inferred_release",
+        "conditional_pooled_fraction",
+        "conditional_unweighted_mean",
+        "actual_paired_release_mass",
+        "actual_scope_first_overnight",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_m04ct_ji_metal_analyte_scope.json",
+      "blob": "9518fdfcdb8df148ec37ad757d42d6cde417d681",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_site",
+        "reported_water_yield_L_kg_day",
+        "reported_ion_chromatography",
+        "reported_ICP_MS",
+        "reported_WHO_comparison",
+        "actual_supplement_rows",
+        "actual_lithium_value",
+        "actual_microbiological_panel",
+        "actual_sampling_replicates",
+        "actual_qualified_potability",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_g03cj_ji_modeled_map_cost_filter_scope.json",
+      "blob": "837a06888874e5418c36b4ba4a12205fe96eb9d0",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_modeled_humid_USD_L",
+        "reported_arid_exceed_USD_L",
+        "reported_map_excluded_conditions",
+        "conditional_lower_arid_to_humid_high",
+        "conditional_synthetic_valid_cells",
+        "conditional_synthetic_excluded",
+        "actual_valid_coverage",
+        "actual_paid_LCOW",
+        "actual_local_usable_water",
+        "accepted"
+      ]
     }
   ],
   "snapshot_blob_index": {
@@ -17718,6 +17894,21 @@
     "scripts/aw_m04cs_zheng_pp_kit_censored_quality.test.mjs": "b21693f03acd64bc6d5acecc8de28ee7630ac09b",
     "docs/AW_G03CI_ZHENG_PP_DRY_MASS_YIELD_DENOMINATOR.md": "1d7826351a09fdf56269f2f513324be198cd9e85",
     "docs/aw_g03ci_zheng_pp_dry_mass_yield_denominator.json": "37fdbcf4f2fbeb7069e81cd1810651b9ce9c60b4",
-    "scripts/aw_g03ci_zheng_pp_dry_mass_yield_denominator.test.mjs": "4fc9c2e77533c0a74a836d42dc700e2417b66189"
+    "scripts/aw_g03ci_zheng_pp_dry_mass_yield_denominator.test.mjs": "4fc9c2e77533c0a74a836d42dc700e2417b66189",
+    "docs/AW_M01DG_JI_WINTER_WINDOW_DENOMINATOR.md": "8e995b6ff93e214abde4ccd1aa9aabab8450ccad",
+    "docs/aw_m01dg_ji_winter_window_denominator.json": "bcca149a3b0cd2711586385f2c037814e903c304",
+    "scripts/aw_m01dg_ji_winter_window_denominator.test.mjs": "02a5146b1fa8eceb6a99e3ee1d4bf067d1794027",
+    "docs/AW_M02DI_HAN_DIFFUSION_METRIC_SCOPE.md": "4088abe12643ce9b7481e5f7ff58083c4d4b980a",
+    "docs/aw_m02di_han_diffusion_metric_scope.json": "20c70cf8fb43f0769067b37da5f39eb28603704a",
+    "scripts/aw_m02di_han_diffusion_metric_scope.test.mjs": "b90a741a3b615ee09e36c9946c5d30f3f396839a",
+    "docs/AW_M03DM_JI_COLLECTION_EFFICIENCY_POOL_SCOPE.md": "80572f9aecf7858d8065a7d6b4c210008b8d842f",
+    "docs/aw_m03dm_ji_collection_efficiency_pool_scope.json": "6814b60837495ba939445c2c806e34002f36e730",
+    "scripts/aw_m03dm_ji_collection_efficiency_pool_scope.test.mjs": "cc17d26189e65ddedb02ee9811247509c824a29b",
+    "docs/AW_M04CT_JI_METAL_ANALYTE_SCOPE.md": "c56aafcc76e0bb5b12d5375d9d16774c291cd994",
+    "docs/aw_m04ct_ji_metal_analyte_scope.json": "9518fdfcdb8df148ec37ad757d42d6cde417d681",
+    "scripts/aw_m04ct_ji_metal_analyte_scope.test.mjs": "8db3feb57c9ed5a59173fe170c835bf52f91be90",
+    "docs/AW_G03CJ_JI_MODELED_MAP_COST_FILTER_SCOPE.md": "10f9c39f828d0cd81d1a8d90082636d3ec9974ee",
+    "docs/aw_g03cj_ji_modeled_map_cost_filter_scope.json": "837a06888874e5418c36b4ba4a12205fe96eb9d0",
+    "scripts/aw_g03cj_ji_modeled_map_cost_filter_scope.test.mjs": "e2133e8361f2368f2e94963770bd8f58f1d3e517"
   }
 }
