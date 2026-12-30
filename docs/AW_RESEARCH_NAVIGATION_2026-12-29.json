@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "b2f9520317ca2f8604da6beb29e7a53229637b96",
-  "coverage": "670 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "1894f854bf677537d54968bcd24adf626ec689d6",
+  "coverage": "675 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -8054,6 +8054,66 @@
       ],
       "scripts": [
         "scripts/aw_g03dm_campos_hydrocell_qualified_cost_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01EK",
+      "program": "AW-M01",
+      "document": "docs/AW_M01EK_CAMPOS_HYDROCELL_PDF_ASSEMBLY_SCOPE.md",
+      "records": [
+        "docs/aw_m01ek_campos_hydrocell_pdf_assembly_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01ek_campos_hydrocell_pdf_assembly_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02EM",
+      "program": "AW-M02",
+      "document": "docs/AW_M02EM_CAMPOS_HYDROCELL_TIME_POWER_SCOPE.md",
+      "records": [
+        "docs/aw_m02em_campos_hydrocell_time_power_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02em_campos_hydrocell_time_power_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03EQ",
+      "program": "AW-M03",
+      "document": "docs/AW_M03EQ_CAMPOS_HYDROCELL_LIFETIME_PROJECTION_SCOPE.md",
+      "records": [
+        "docs/aw_m03eq_campos_hydrocell_lifetime_projection_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03eq_campos_hydrocell_lifetime_projection_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04DX",
+      "program": "AW-M04",
+      "document": "docs/AW_M04DX_CAMPOS_HYDROCELL_PDF_QUALITY_SCOPE.md",
+      "records": [
+        "docs/aw_m04dx_campos_hydrocell_pdf_quality_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04dx_campos_hydrocell_pdf_quality_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03DN",
+      "program": "AW-G03",
+      "document": "docs/AW_G03DN_CAMPOS_HYDROCELL_SCALING_COST_SCOPE.md",
+      "records": [
+        "docs/aw_g03dn_campos_hydrocell_scaling_cost_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03dn_campos_hydrocell_scaling_cost_scope.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -21357,6 +21417,116 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01ek_campos_hydrocell_pdf_assembly_scope.json",
+      "blob": "e18a60b0e38b43ffd172cd049be34fab421f30b6",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "article_in_press",
+        "rights",
+        "access",
+        "measured_assembly_count",
+        "configuration_parallel_units",
+        "desorbing_units",
+        "adsorbing_units",
+        "source_group_identity",
+        "actual_operating_population",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02em_campos_hydrocell_time_power_scope.json",
+      "blob": "a4358a7b369bf9e0455a4395d74d37d16052faba",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "article_in_press",
+        "rights",
+        "access",
+        "adsorption_h",
+        "desorption_h",
+        "reported_pv_panels",
+        "reported_each_w",
+        "nominal_total_w",
+        "unassigned_day_h",
+        "actual_matched_energy_kwh",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03eq_campos_hydrocell_lifetime_projection_scope.json",
+      "blob": "e2189d5159903a2a2004f3bcf9c8324305e9a0df",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "article_in_press",
+        "rights",
+        "access",
+        "reported_pilot_days",
+        "reported_nitrogen_loss_nh3_mg_l",
+        "forecast_cycles_lower",
+        "conditional_cycles_per_day",
+        "conditional_forecast_days",
+        "actual_lifetime_cycles",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04dx_campos_hydrocell_pdf_quality_scope.json",
+      "blob": "46a70ea57494cc1be5138fb7c3503cb549c0f0da",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "article_in_press",
+        "rights",
+        "access",
+        "reported_nh3_mg_l",
+        "conditional_as_n_mg_l",
+        "reported_conductivity_upper_us_cm",
+        "reported_organics_below_detection",
+        "full_detection_limits",
+        "actual_local_potable",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03dn_campos_hydrocell_scaling_cost_scope.json",
+      "blob": "3b2f762c6deb3a36b11941e7628e130d9014555a",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "article_in_press",
+        "rights",
+        "access",
+        "reported_projection_units",
+        "stated_approx_yield_l_unit_day",
+        "projected_l_day",
+        "reported_waste_factor_conditional",
+        "actual_paid_lcow",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -23378,6 +23548,21 @@
     "scripts/aw_m04dw_campos_hydrocell_quality_scope.test.mjs": "dd162c999e65cc4b4e776c753dcd671b307e2f8b",
     "docs/AW_G03DM_CAMPOS_HYDROCELL_QUALIFIED_COST_SCOPE.md": "89e56ab0e214c27016d30eef0d1519af3dc5eb16",
     "docs/aw_g03dm_campos_hydrocell_qualified_cost_scope.json": "b9021bda385e620c07573a521f37f8ccc42c50fd",
-    "scripts/aw_g03dm_campos_hydrocell_qualified_cost_scope.test.mjs": "baf5b70b8e47a2dd9a875e87e251267010aed0a9"
+    "scripts/aw_g03dm_campos_hydrocell_qualified_cost_scope.test.mjs": "baf5b70b8e47a2dd9a875e87e251267010aed0a9",
+    "docs/AW_M01EK_CAMPOS_HYDROCELL_PDF_ASSEMBLY_SCOPE.md": "f8569bede6e9931288f9d4de86660cbd76b423fd",
+    "docs/aw_m01ek_campos_hydrocell_pdf_assembly_scope.json": "e18a60b0e38b43ffd172cd049be34fab421f30b6",
+    "scripts/aw_m01ek_campos_hydrocell_pdf_assembly_scope.test.mjs": "110ae75d160c59bf151670704250949d8c979bdd",
+    "docs/AW_M02EM_CAMPOS_HYDROCELL_TIME_POWER_SCOPE.md": "0a74390ed3bca5943e196266b4bfbb38eaea8602",
+    "docs/aw_m02em_campos_hydrocell_time_power_scope.json": "a4358a7b369bf9e0455a4395d74d37d16052faba",
+    "scripts/aw_m02em_campos_hydrocell_time_power_scope.test.mjs": "be90f2239a2ecf5c17df0dc1f990adfc1d7f818f",
+    "docs/AW_M03EQ_CAMPOS_HYDROCELL_LIFETIME_PROJECTION_SCOPE.md": "1977f75049322c6906547627aca0dcbd636a79ac",
+    "docs/aw_m03eq_campos_hydrocell_lifetime_projection_scope.json": "e2189d5159903a2a2004f3bcf9c8324305e9a0df",
+    "scripts/aw_m03eq_campos_hydrocell_lifetime_projection_scope.test.mjs": "17cab8f5857a9a2d78cdadf4906606dfeef48eb3",
+    "docs/AW_M04DX_CAMPOS_HYDROCELL_PDF_QUALITY_SCOPE.md": "c898feb34f061e0292d88d8fbb136ccdb04dc97a",
+    "docs/aw_m04dx_campos_hydrocell_pdf_quality_scope.json": "46a70ea57494cc1be5138fb7c3503cb549c0f0da",
+    "scripts/aw_m04dx_campos_hydrocell_pdf_quality_scope.test.mjs": "03eb77e1122f382c63a7c01226fe56c77800401a",
+    "docs/AW_G03DN_CAMPOS_HYDROCELL_SCALING_COST_SCOPE.md": "9b89cbf4f355c8fda0afd5501a41b3f13ab428da",
+    "docs/aw_g03dn_campos_hydrocell_scaling_cost_scope.json": "3b2f762c6deb3a36b11941e7628e130d9014555a",
+    "scripts/aw_g03dn_campos_hydrocell_scaling_cost_scope.test.mjs": "420c2962785eae8d7084d5368d8d0501ba0ffe68"
   }
 }

@@ -1,0 +1,13 @@
+{
+  "packets": 675,
+  "records": 677,
+  "paths": 2034,
+  "actual_run": 52815656281,
+  "actual_job": 163488281564,
+  "actual_summary": [
+    "2026-12-30T18:42:48.4079117Z ℹ tests 2011",
+    "2026-12-30T18:42:48.4079594Z ℹ pass 2011",
+    "2026-12-30T18:42:48.4079807Z ℹ fail 0"
+  ],
+  "scope": "source gate arithmetic; not scientific validation"
+}
