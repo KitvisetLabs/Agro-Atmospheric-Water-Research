@@ -1,0 +1,21 @@
+{
+  "id": "AW-M03DI",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Ashraf Khalifa, Nujud Badawi, Rahaf Mohammed Mustafa Bedaiwi, Hairul Islam Mohamed Ibrahim (2026)",
+  "source": "https://doi.org/10.3390/polym18232948",
+  "rights": "Publisher open access; source facts and original arithmetic only; no raw replicate data.",
+  "access": "2026-12-30 ICT",
+  "reported_RH_pct": 80,
+  "reported_temperature_C": 80,
+  "reported_cumulative_L_kg": 2.05,
+  "reported_equilibrium_g_g": 1.41,
+  "reported_batches": 2,
+  "conditional_capacity_L_kg": 2.82,
+  "conditional_ratio": 0.7269503546099291,
+  "conditional_mean_per_batch_L_kg": 1.025,
+  "actual_batch_adsorbed": null,
+  "actual_blank_corrected_condensate": null,
+  "actual_recovery_efficiency": null,
+  "accepted": null
+}

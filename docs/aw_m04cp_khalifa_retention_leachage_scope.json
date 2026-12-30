@@ -1,0 +1,20 @@
+{
+  "id": "AW-M04CP",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Ashraf Khalifa, Nujud Badawi, Rahaf Mohammed Mustafa Bedaiwi, Hairul Islam Mohamed Ibrahim (2026)",
+  "source": "https://doi.org/10.3390/polym18232948",
+  "rights": "Publisher open access; source facts and original arithmetic only; no raw replicate data.",
+  "access": "2026-12-30 ICT",
+  "reported_cycles": 50,
+  "reported_initial_g_g": 0.982,
+  "reported_final_g_g": 0.946,
+  "reported_provisional_sd": 0.012,
+  "conditional_retention": 0.9633401221995926,
+  "actual_Ca_condensate": null,
+  "actual_Cl_condensate": null,
+  "actual_salt_balance": null,
+  "actual_recalculated_SD": null,
+  "actual_potability": null,
+  "accepted": null
+}

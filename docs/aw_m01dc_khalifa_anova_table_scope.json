@@ -1,0 +1,43 @@
+{
+  "id": "AW-M01DC",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Ashraf Khalifa, Nujud Badawi, Rahaf Mohammed Mustafa Bedaiwi, Hairul Islam Mohamed Ibrahim (2026)",
+  "source": "https://doi.org/10.3390/polym18232948",
+  "rights": "Publisher open access; source facts and original arithmetic only; no raw replicate data.",
+  "access": "2026-12-30 ICT",
+  "reported_temperatures_C": [
+    40,
+    50,
+    60,
+    70,
+    80,
+    90
+  ],
+  "reported_mean_L_kg": [
+    0.38,
+    0.72,
+    1.19,
+    1.56,
+    0.712,
+    1.55
+  ],
+  "reported_sd": [
+    0.03,
+    0.04,
+    0.06,
+    0.07,
+    0.07,
+    0.08
+  ],
+  "reported_n": 3,
+  "reported_ss_between": 3.978,
+  "reported_ss_within": 0.0446,
+  "reported_F": 214.06,
+  "conditional_ss_between": 3.58756,
+  "conditional_ss_within": 0.0446,
+  "conditional_F": 193.05255605381166,
+  "actual_raw_triplicates": null,
+  "actual_valid_inference": null,
+  "accepted": null
+}
