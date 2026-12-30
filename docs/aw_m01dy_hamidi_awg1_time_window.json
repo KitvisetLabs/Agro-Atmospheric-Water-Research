@@ -1,0 +1,21 @@
+{
+  "id": "AW-M01DY",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Nasrollah Hamidi, Patience Ferguson, Alicia Dankwa and Hadyn Hines (2025)",
+  "source": "https://doi.org/10.30574/wjarr.2025.25.1.0154",
+  "rights": "CC BY 4.0 primary paper; selected facts and original calculations, no reproduced figures or operational instructions.",
+  "access": "2026-12-30 ICT",
+  "measured_ml": 2510,
+  "table_decimal_label": 8.33,
+  "prose_h": 8.55,
+  "conditional_table_decimal_rate": 301.3205282112845,
+  "conditional_prose_rate": 293.5672514619883,
+  "source_slope_ml_h": 295,
+  "source_extrapolated_daily_ml": 7500,
+  "conditional_daily_prose": 7045.6140350877195,
+  "table_date": "2024-07-16",
+  "prose_date": "2024-07-10",
+  "actual_daily_ml": null,
+  "accepted": null
+}

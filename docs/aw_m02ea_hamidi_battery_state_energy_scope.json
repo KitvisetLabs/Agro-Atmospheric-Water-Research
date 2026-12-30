@@ -1,0 +1,21 @@
+{
+  "id": "AW-M02EA",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Nasrollah Hamidi, Patience Ferguson, Alicia Dankwa and Hadyn Hines (2025)",
+  "source": "https://doi.org/10.30574/wjarr.2025.25.1.0154",
+  "rights": "CC BY 4.0 primary paper; selected facts and original calculations, no reproduced figures or operational instructions.",
+  "access": "2026-12-30 ICT",
+  "nominal_capacity_label": 2048,
+  "unit_printed": "W",
+  "soc_start": 100,
+  "soc_end": 18,
+  "prose_consumption_pct": 81,
+  "conditional_soc_drop_pct": 82,
+  "conditional_capacity_kwh_if_wh": 2.048,
+  "conditional_battery_sec82": 0.6690677290836654,
+  "conditional_battery_sec81": 0.6609083665338646,
+  "actual_wall_input_kwh": null,
+  "charger_efficiency": null,
+  "accepted": null
+}

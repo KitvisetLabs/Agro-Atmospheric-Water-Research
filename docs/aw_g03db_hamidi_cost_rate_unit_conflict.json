@@ -1,0 +1,40 @@
+{
+  "id": "AW-G03DB",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Nasrollah Hamidi, Patience Ferguson, Alicia Dankwa and Hadyn Hines (2025)",
+  "source": "https://doi.org/10.30574/wjarr.2025.25.1.0154",
+  "rights": "CC BY 4.0 primary paper; selected facts and original calculations, no reproduced figures or operational instructions.",
+  "access": "2026-12-30 ICT",
+  "reported_rates_ml_h": [
+    295,
+    226
+  ],
+  "reported_input_w": [
+    201,
+    555
+  ],
+  "conditional_yield_ml_wh": [
+    1.4676616915422886,
+    0.4072072072072072
+  ],
+  "abstract_yield_labels": [
+    1.56,
+    0.42
+  ],
+  "assumed_source_tariff_usd_kwh": 0.12,
+  "conditional_unit_costs": [
+    0.08176271186440677,
+    0.2946902654867256
+  ],
+  "abstract_costs": [
+    0.077,
+    0.29
+  ],
+  "exp7_reported_yield": 0.46,
+  "exp7_reported_cost": 0.34,
+  "conditional_exp7_cost": 0.2608695652173913,
+  "actual_paid_tariff": null,
+  "actual_lcow": null,
+  "accepted": null
+}

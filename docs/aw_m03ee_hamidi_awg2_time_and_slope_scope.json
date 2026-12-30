@@ -1,0 +1,27 @@
+{
+  "id": "AW-M03EE",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Nasrollah Hamidi, Patience Ferguson, Alicia Dankwa and Hadyn Hines (2025)",
+  "source": "https://doi.org/10.30574/wjarr.2025.25.1.0154",
+  "rights": "CC BY 4.0 primary paper; selected facts and original calculations, no reproduced figures or operational instructions.",
+  "access": "2026-12-30 ICT",
+  "exp5_ml": 575,
+  "exp5_clock_h": 2.75,
+  "exp5_prose_h": 3.75,
+  "exp5_rates": [
+    209.0909090909091,
+    153.33333333333334
+  ],
+  "exp5_printed_rate": 178,
+  "exp7_ml": 748,
+  "exp7_prose_h": 3.5666666666666664,
+  "exp7_clock_h": 3.6333333333333333,
+  "exp7_endpoint_rates": [
+    209.71962616822432,
+    205.87155963302752
+  ],
+  "exp7_slope": 226,
+  "actual_matching_elapsed": null,
+  "accepted": null
+}

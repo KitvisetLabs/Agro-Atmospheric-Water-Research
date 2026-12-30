@@ -1,0 +1,17 @@
+{
+  "id": "AW-M04DL",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Nasrollah Hamidi, Patience Ferguson, Alicia Dankwa and Hadyn Hines (2025)",
+  "source": "https://doi.org/10.30574/wjarr.2025.25.1.0154",
+  "rights": "CC BY 4.0 primary paper; selected facts and original calculations, no reproduced figures or operational instructions.",
+  "access": "2026-12-30 ICT",
+  "awg2_measurement": "before filtration and sanitizing",
+  "awg2_raw_ml": 725,
+  "reported_filter_present": true,
+  "paired_validated_water_quality": null,
+  "qualified_ml": null,
+  "stage_matched_awg1_vs_awg2": null,
+  "actual_potability": null,
+  "accepted": null
+}
