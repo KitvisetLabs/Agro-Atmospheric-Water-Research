@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "e8bb68a4d00af850cd9513f365cb58c4be9adeb2",
-  "coverage": "605 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "3cefa89b146bc9896a6de8e60a37109a969c3b9a",
+  "coverage": "610 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -7274,6 +7274,66 @@
       ],
       "scripts": [
         "scripts/aw_g03cz_mendoza_tariff_period_cost_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01DX",
+      "program": "AW-M01",
+      "document": "docs/AW_M01DX_CATTANI_DUBAI_MEASURED_POOLED_SCOPE.md",
+      "records": [
+        "docs/aw_m01dx_cattani_dubai_measured_pooled_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01dx_cattani_dubai_measured_pooled_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02DZ",
+      "program": "AW-M02",
+      "document": "docs/AW_M02DZ_CATTANI_TREATMENT_WET_BOUNDARY.md",
+      "records": [
+        "docs/aw_m02dz_cattani_treatment_wet_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02dz_cattani_treatment_wet_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03ED",
+      "program": "AW-M03",
+      "document": "docs/AW_M03ED_CATTANI_ANNUALIZATION_CONFLICT.md",
+      "records": [
+        "docs/aw_m03ed_cattani_annualization_conflict.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03ed_cattani_annualization_conflict.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04DK",
+      "program": "AW-M04",
+      "document": "docs/AW_M04DK_CATTANI_TREATMENT_DELIVERY_SCOPE.md",
+      "records": [
+        "docs/aw_m04dk_cattani_treatment_delivery_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04dk_cattani_treatment_delivery_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03DA",
+      "program": "AW-G03",
+      "document": "docs/AW_G03DA_CATTANI_COPRODUCT_FINANCIAL_SCOPE.md",
+      "records": [
+        "docs/aw_g03da_cattani_coproduct_financial_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03da_cattani_coproduct_financial_scope.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -19134,6 +19194,130 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01dx_cattani_dubai_measured_pooled_scope.json",
+      "blob": "492a19f777ffb5c0063efa6d90401d5062b7961a",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "test_days",
+        "water_l",
+        "energy_kwh",
+        "total_l",
+        "total_kwh",
+        "pooled_sec",
+        "mean_daily_sec",
+        "actual_year_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02dz_cattani_treatment_wet_boundary.json",
+      "blob": "c5dfcd5a8fbbb0a516798953fe569f69f1ce2c32",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "total_l",
+        "total_kwh",
+        "days",
+        "treatment_avg_kwh_day",
+        "conditional_excluded_treatment_kwh",
+        "conditional_no_treatment_sec",
+        "whole_sec",
+        "latent_kj_per_kg",
+        "conditional_wet_full",
+        "conditional_wet_no_treatment",
+        "actual_treatment_daily_meter_series",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03ed_cattani_annualization_conflict.json",
+      "blob": "d55bb6e23c7c7039d58f54e749c2e38fa9f9ed8b",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "simulated_daily_l",
+        "annual_stop_hours",
+        "conditional_active_days",
+        "conditional_annual_l",
+        "source_section_53_total_l",
+        "source_table4_l",
+        "conditional_difference",
+        "actual_annual_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04dk_cattani_treatment_delivery_scope.json",
+      "blob": "928f0504855cca2b3c3c5982863829a1504493f0",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "treatment_present",
+        "reported_metered_water",
+        "water_quality_reference_other_report",
+        "table3_paired_chemistry",
+        "table3_paired_microbiology",
+        "recipient_actual_consumption_l",
+        "actual_qualified_agricultural_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03da_cattani_coproduct_financial_scope.json",
+      "blob": "f092ee25cb43a96e2eb4a6f2108425f03d31fd66",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_fuel_l_day",
+        "reported_fuel_energy_kwh_l",
+        "reported_efficiency",
+        "printed_recovered_kwh",
+        "conditional_multiply",
+        "conditional_divide",
+        "net_table4",
+        "conditional_table5_net",
+        "water_credit",
+        "energy_maintenance",
+        "replacement",
+        "conditional_water_only_net",
+        "capex",
+        "actual_lcow",
+        "actual_verified_savings",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -20960,6 +21144,21 @@
     "scripts/aw_m04dj_mendoza_mining_water_quality_scope.test.mjs": "5046b5837d6a95d8175ec50a7ae6e02463daa303",
     "docs/AW_G03CZ_MENDOZA_TARIFF_PERIOD_COST_SCOPE.md": "87a4083c33aeea4e3c279b0c90ea900217333a51",
     "docs/aw_g03cz_mendoza_tariff_period_cost_scope.json": "075dac21a974ed675ee8f59c26318364cca57e56",
-    "scripts/aw_g03cz_mendoza_tariff_period_cost_scope.test.mjs": "f9d8550c0057ca4d80c92b52665d78ca01ea7f9a"
+    "scripts/aw_g03cz_mendoza_tariff_period_cost_scope.test.mjs": "f9d8550c0057ca4d80c92b52665d78ca01ea7f9a",
+    "docs/AW_M01DX_CATTANI_DUBAI_MEASURED_POOLED_SCOPE.md": "2720532b2cf882d65e6fc9eee3eca889dd64c3f3",
+    "docs/aw_m01dx_cattani_dubai_measured_pooled_scope.json": "492a19f777ffb5c0063efa6d90401d5062b7961a",
+    "scripts/aw_m01dx_cattani_dubai_measured_pooled_scope.test.mjs": "9c860365a85223e4a8f9973d26e12261dcced773",
+    "docs/AW_M02DZ_CATTANI_TREATMENT_WET_BOUNDARY.md": "fb73ab7a8276e1ed227208bb3d7ad010dbf8a30c",
+    "docs/aw_m02dz_cattani_treatment_wet_boundary.json": "c5dfcd5a8fbbb0a516798953fe569f69f1ce2c32",
+    "scripts/aw_m02dz_cattani_treatment_wet_boundary.test.mjs": "845a4721c5eff1ae55cfbb2d253e79ea8be912ec",
+    "docs/AW_M03ED_CATTANI_ANNUALIZATION_CONFLICT.md": "abd1ba011894a5e6e6ec821c78db256c2f7aa1fc",
+    "docs/aw_m03ed_cattani_annualization_conflict.json": "d55bb6e23c7c7039d58f54e749c2e38fa9f9ed8b",
+    "scripts/aw_m03ed_cattani_annualization_conflict.test.mjs": "637443b08d1959359132ab5ac2dcf3a3ca072ec8",
+    "docs/AW_M04DK_CATTANI_TREATMENT_DELIVERY_SCOPE.md": "1a82febec4da5e968f56072ff32bd574b2b983fb",
+    "docs/aw_m04dk_cattani_treatment_delivery_scope.json": "928f0504855cca2b3c3c5982863829a1504493f0",
+    "scripts/aw_m04dk_cattani_treatment_delivery_scope.test.mjs": "1200124f9fab50b010c6b57e24939b01f607bcd7",
+    "docs/AW_G03DA_CATTANI_COPRODUCT_FINANCIAL_SCOPE.md": "ae0f3c4b5365890a2eeb1fb4cc312e50e524d505",
+    "docs/aw_g03da_cattani_coproduct_financial_scope.json": "f092ee25cb43a96e2eb4a6f2108425f03d31fd66",
+    "scripts/aw_g03da_cattani_coproduct_financial_scope.test.mjs": "e62e3a888196211835e58c557489179d6dfcfff0"
   }
 }
