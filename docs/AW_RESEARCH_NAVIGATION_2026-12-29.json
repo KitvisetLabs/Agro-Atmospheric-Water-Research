@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "6a5b9d2352a17db1fa418b8ccad445048841934c",
-  "coverage": "444 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "883ad9b41b6606f49a25ef6ccf9cdda4dfbcc50f",
+  "coverage": "449 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -5342,6 +5342,66 @@
       ],
       "scripts": [
         "scripts/aw_g03bt_heydari_salvage_factor_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01CR",
+      "program": "AW-M01",
+      "document": "docs/AW_M01CR_BRAID_POST_FIRST_DROP_RATE_SCOPE.md",
+      "records": [
+        "docs/aw_m01cr_braid_post_first_drop_rate_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01cr_braid_post_first_drop_rate_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02CS",
+      "program": "AW-M02",
+      "document": "docs/AW_M02CS_LIU_WHEEL_THERMAL_EFFICIENCY_SCOPE.md",
+      "records": [
+        "docs/aw_m02cs_liu_wheel_thermal_efficiency_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02cs_liu_wheel_thermal_efficiency_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03CX",
+      "program": "AW-M03",
+      "document": "docs/AW_M03CX_PARK_LOSS_DIFFERENCE_MASS_SCOPE.md",
+      "records": [
+        "docs/aw_m03cx_park_loss_difference_mass_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03cx_park_loss_difference_mass_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04CE",
+      "program": "AW-M04",
+      "document": "docs/AW_M04CE_RUSSELL_RANGE_ENDPOINT_UNPAIRED_SCOPE.md",
+      "records": [
+        "docs/aw_m04ce_russell_range_endpoint_unpaired_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04ce_russell_range_endpoint_unpaired_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03BU",
+      "program": "AW-G03",
+      "document": "docs/AW_G03BU_HEYDARI_COST_ROW_INTERNAL_CLOSURE_SCOPE.md",
+      "records": [
+        "docs/aw_g03bu_heydari_cost_row_internal_closure_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03bu_heydari_cost_row_internal_closure_scope.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -13407,6 +13467,121 @@
         "actual_accepted_LCOW",
         "accepted"
       ]
+    },
+    {
+      "path": "docs/aw_m01cr_braid_post_first_drop_rate_scope.json",
+      "blob": "f8a19469f011fce212a59946d1cde911e308abac",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "duration_s",
+        "first_s",
+        "volume_ml",
+        "conditional_postfirst_s",
+        "conditional_postfirst_ml_s",
+        "conditional_volume_ratio",
+        "conditional_postfirst_ratio",
+        "actual_time_resolved_flow",
+        "actual_field_yield",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_m02cs_liu_wheel_thermal_efficiency_scope.json",
+      "blob": "ae3d11700b7ca65d15a7a04cb783b5954cd83ccf",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_daily_L",
+        "reported_SEC",
+        "reported_efficiency",
+        "conditional_numerator_kWh_L",
+        "conditional_day_numerator_kWh",
+        "actual_efficiency_denominator",
+        "actual_electric_thermal_split",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_m03cx_park_loss_difference_mass_scope.json",
+      "blob": "537c288080713deb93d0861828173497754afb6d",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "uptake",
+        "released",
+        "collected",
+        "reported_retained",
+        "reported_uncollected",
+        "conditional_retained",
+        "conditional_uncollected",
+        "reported_loss_terms_by_difference",
+        "actual_independent_loss_measure",
+        "actual_long_term_yield",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_m04ce_russell_range_endpoint_unpaired_scope.json",
+      "blob": "45a94a87842d0f482518ac88e91dd539733f74dc",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "PM25_urban",
+        "PM25_industrial",
+        "Al_urban",
+        "Al_industrial",
+        "conditional_PMmax_ratio",
+        "conditional_Almax_ratio",
+        "conditional_Almin_ratio",
+        "actual_matched_extrema",
+        "actual_causal_transfer",
+        "actual_potability",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_g03bu_heydari_cost_row_internal_closure_scope.json",
+      "blob": "2f2cd94f2e35a83db9b381719ba5dd9a7d9d261d",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "FAC",
+        "AMC",
+        "ASV",
+        "UAC",
+        "annual_L",
+        "reported_CPL",
+        "conditional_CPL",
+        "actual_cost_basis",
+        "actual_accepted_LCOW",
+        "accepted"
+      ]
     }
   ],
   "snapshot_blob_index": {
@@ -14750,6 +14925,21 @@
     "scripts/aw_m04cd_park_inorganic_censor_and_microbial_scope.test.mjs": "d04a09b572905ee76c8a1b8d37fccd36026acf7f",
     "docs/AW_G03BT_HEYDARI_SALVAGE_FACTOR_SCOPE.md": "f69ffa3969488f247c420584fbed1cb31e0a29b6",
     "docs/aw_g03bt_heydari_salvage_factor_scope.json": "07407969c2511d7e03585e0e03ff96b41d7d05a9",
-    "scripts/aw_g03bt_heydari_salvage_factor_scope.test.mjs": "885d71bb963bb5fd32ef0ed9d276de9a5abade21"
+    "scripts/aw_g03bt_heydari_salvage_factor_scope.test.mjs": "885d71bb963bb5fd32ef0ed9d276de9a5abade21",
+    "docs/AW_M01CR_BRAID_POST_FIRST_DROP_RATE_SCOPE.md": "d696125180900f0b7cc701079b81b7d5e995c9cd",
+    "docs/aw_m01cr_braid_post_first_drop_rate_scope.json": "f8a19469f011fce212a59946d1cde911e308abac",
+    "scripts/aw_m01cr_braid_post_first_drop_rate_scope.test.mjs": "22d74e5f71eefb38185be0c37dc047ac35a47a8a",
+    "docs/AW_M02CS_LIU_WHEEL_THERMAL_EFFICIENCY_SCOPE.md": "9a4630ebcd5ffe39f5af26fd68cf2b6e8385370b",
+    "docs/aw_m02cs_liu_wheel_thermal_efficiency_scope.json": "ae3d11700b7ca65d15a7a04cb783b5954cd83ccf",
+    "scripts/aw_m02cs_liu_wheel_thermal_efficiency_scope.test.mjs": "e5f961ce0ac93ceb5205a46eebd5073c57dc7174",
+    "docs/AW_M03CX_PARK_LOSS_DIFFERENCE_MASS_SCOPE.md": "6213b5b7a5cbb1e68aed927c6f5be25c8861c7f1",
+    "docs/aw_m03cx_park_loss_difference_mass_scope.json": "537c288080713deb93d0861828173497754afb6d",
+    "scripts/aw_m03cx_park_loss_difference_mass_scope.test.mjs": "bf96b23484ef4fa729ba6f6af026bef3015b50c4",
+    "docs/AW_M04CE_RUSSELL_RANGE_ENDPOINT_UNPAIRED_SCOPE.md": "51fd9349df9b467eaf5c03cc4d1b6e72699c3954",
+    "docs/aw_m04ce_russell_range_endpoint_unpaired_scope.json": "45a94a87842d0f482518ac88e91dd539733f74dc",
+    "scripts/aw_m04ce_russell_range_endpoint_unpaired_scope.test.mjs": "b2c179a938af25b74ac905c967871606e236aa5a",
+    "docs/AW_G03BU_HEYDARI_COST_ROW_INTERNAL_CLOSURE_SCOPE.md": "22077928dd500d8274af3525577d28f4ed0e2e3c",
+    "docs/aw_g03bu_heydari_cost_row_internal_closure_scope.json": "2f2cd94f2e35a83db9b381719ba5dd9a7d9d261d",
+    "scripts/aw_g03bu_heydari_cost_row_internal_closure_scope.test.mjs": "55c3e285e13ed1a198d0750abddb71d2dc7c564c"
   }
 }

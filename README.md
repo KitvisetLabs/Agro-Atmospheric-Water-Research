@@ -1002,3 +1002,5 @@ Navigation updated to source snapshot `6a5b9d2352a17db1fa418b8ccad445048841934c`
 - [AW-G03BU: HEYDARI COST ROW INTERNAL CLOSURE SCOPE](docs/AW_G03BU_HEYDARI_COST_ROW_INTERNAL_CLOSURE_SCOPE.md) — Ali Heydari, Masoud Goharimanesh, Hossein Sahabi & Hassan Feizi (2026) [source](https://doi.org/10.1016/j.egyr.2026.109889); Check original monetary base, cost equation, qualified annual production.
 
 Five source-scope packets; accepted water/LCOW remains null.
+
+Navigation R64 source snapshot `883ad9b41b6606f49a25ef6ccf9cdda4dfbcc50f`: 449 packets, 451 record paths and 1,356 pinned files. [Machine navigation](docs/AW_RESEARCH_NAVIGATION_2026-12-29.json).
