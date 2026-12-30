@@ -872,3 +872,13 @@ Use [CITATION.cff](CITATION.cff) for the owner-led original research repository 
 - [AW-M04BR: Prototype condensate screening upper detection bound versus guideline](docs/AW_M04BR_ZHENG_SCREENING_LEAD_CENSOR_BOUNDARY.md) — Prototype condensate screening upper detection bound versus guideline.
 
 - [AW-G03BH: Modeled absorption-desorption cost and accepted water break-even](docs/AW_G03BH_POTYKA_ABSORPTION_COST_UNIT_SCOPE.md) — Modeled absorption-desorption cost and accepted water break-even.
+
+- [AW-M01CF: Fog fiber total capture includes retained liquid](docs/AW_M01CF_KNAPCZYK_TOTAL_MESH_CAPTURE_SCOPE.md) — Fog fiber total capture includes retained liquid.
+
+- [AW-M02CG: Direct Table6 corrects unmatched TEC maximum yield and SEC](docs/AW_M02CG_HOSENZADE_TABLE6_ROW_CORRECTION.md) — Direct Table6 corrects unmatched TEC maximum yield and SEC.
+
+- [AW-M03CL: Hydrogel capture and reported collection percentage unmatched rows](docs/AW_M03CL_XU_CYCLE_RECOVERY_DENOMINATOR_CONFLICT.md) — Hydrogel capture and reported collection percentage unmatched rows.
+
+- [AW-M04BS: Lithium reported measurement relative to two nonregulatory screens](docs/AW_M04BS_XU_LITHIUM_SCREENING_REFERENCE_SCOPE.md) — Lithium reported measurement relative to two nonregulatory screens.
+
+- [AW-G03BI: Modeled yuan-per-volume reciprocal and seasonal cost boundary](docs/AW_G03BI_XU_MICROCHANNEL_RECIPROCAL_COST_SEASON_SCOPE.md) — Modeled yuan-per-volume reciprocal and seasonal cost boundary.

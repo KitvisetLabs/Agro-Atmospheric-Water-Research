@@ -1,0 +1,32 @@
+{
+  "id": "AW-M02CG",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "IN_PROGRESS_SOURCE_AND_DERIVED",
+  "authors": "Mohammad Hosienzade, Alimohammad Shirzadifar, Seyed Mehdi Nassiri, Mohammad Eslami & Mohammad Amin Nematollahi (2026)",
+  "source": "https://doi.org/10.1016/j.rineng.2026.111846",
+  "rights": "Primary Table6 self-contained https://www.sciencedirect.com/science/article/pii/S2590123026028689; source facts only, exact reuse terms unverified.",
+  "access": "2026-12-30",
+  "row_10_5": {
+    "ml_h": 13,
+    "inlet_ml_h": 59.237,
+    "WRR_pct": 21.96,
+    "Wh": 77.18,
+    "reported_SEC": 5.95
+  },
+  "row_12": {
+    "ml_h": 15,
+    "inlet_ml_h": 59.237,
+    "WRR_pct": 25.32,
+    "Wh": 96,
+    "reported_SEC": 6.41
+  },
+  "prior_conditional_implied_W": 89.25,
+  "derived_same_hour_W_from_table": 96,
+  "derived_ratio_SEC": [
+    5.936923076923078,
+    6.4
+  ],
+  "prior_assumption_valid": false,
+  "actual_field": null,
+  "accepted": null
+}

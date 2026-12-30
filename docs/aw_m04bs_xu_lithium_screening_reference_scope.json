@@ -1,0 +1,22 @@
+{
+  "id": "AW-M04BS",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "IN_PROGRESS_SOURCE_AND_DERIVED",
+  "authors": "Wan-Chuan Xu, Rui Jin, Wei-Wei Fang et al. (2026); US EPA; USGS",
+  "source": "https://doi.org/10.1038/s41467-026-79345-4",
+  "rights": "Nature AIP PDF p7 https://www.nature.com/articles/s41467-026-79345-4.pdf, CC BY-NC-ND4; EPA https://www.epa.gov/system/files/documents/2023-11/ucmr5-technical-fact-sheet-lithium-in-drinking-water.pdf#page=2, USGS https://www.usgs.gov/news/lithium-us-groundwater. Citation and arithmetic, no source copied.",
+  "access": "2026-12-30",
+  "reported_ppm": 0.016,
+  "conditional_water_density_kg_l": 1,
+  "derived_ug_L": 16,
+  "EPA_HRL_ug_L": 10,
+  "USGS_water_only_ug_L": 60,
+  "derived_ratios": [
+    1.6,
+    0.26666666666666666
+  ],
+  "regulatory_MCL": null,
+  "actual_total_exposure": null,
+  "actual_potability": null,
+  "accepted": null
+}

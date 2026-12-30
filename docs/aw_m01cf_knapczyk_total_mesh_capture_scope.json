@@ -1,0 +1,23 @@
+{
+  "id": "AW-M01CF",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "IN_PROGRESS_SOURCE_AND_DERIVED",
+  "authors": "Joanna Knapczyk-Korczak, Katarzyna Marszalik, Marcin Gajek & Urszula Stachewicz (2026)",
+  "source": "https://doi.org/10.3390/polym18030425",
+  "rights": "Primary published full text https://www.mdpi.com/2073-4360/18/3/425 Fig3; open access, source facts and independent arithmetic only.",
+  "access": "2026-12-30",
+  "hybrid_mg_cm2_h": 127,
+  "tpu_mg_cm2_h": 75,
+  "ca_mg_cm2_h": 74,
+  "hours": 2.5,
+  "includes_mesh_retained": true,
+  "derived_ratios": [
+    1.6933333333333334,
+    1.7162162162162162
+  ],
+  "derived_total_g_m2_h": 1270,
+  "hypothetical_hybrid_fraction": 0.5,
+  "hypothetical_tpu_fraction": 1,
+  "actual_drained_only": null,
+  "accepted": null
+}

@@ -1236,3 +1236,18 @@
 
 ## 2026-12-30 — AW-G03BH Modeled absorption-desorption cost and accepted water break-even
 - [Modeled absorption-desorption cost and accepted water break-even](docs/AW_G03BH_POTYKA_ABSORPTION_COST_UNIT_SCOPE.md): Julius Potyka, Antoine Dalibard & Günter E.M. Tovar (2026); source and original conditional arithmetic, actual acceptance unknown. Dedicated test.
+
+## 2026-12-30 — AW-M01CF Fog fiber total capture includes retained liquid
+- [Fog fiber total capture includes retained liquid](docs/AW_M01CF_KNAPCZYK_TOTAL_MESH_CAPTURE_SCOPE.md): Joanna Knapczyk-Korczak, Katarzyna Marszalik, Marcin Gajek & Urszula Stachewicz (2026); source and original conditional arithmetic, actual acceptance unknown. Dedicated test.
+
+## 2026-12-30 — AW-M02CG Direct Table6 corrects unmatched TEC maximum yield and SEC
+- [Direct Table6 corrects unmatched TEC maximum yield and SEC](docs/AW_M02CG_HOSENZADE_TABLE6_ROW_CORRECTION.md): Mohammad Hosienzade, Alimohammad Shirzadifar, Seyed Mehdi Nassiri, Mohammad Eslami & Mohammad Amin Nematollahi (2026); source and original conditional arithmetic, actual acceptance unknown. Dedicated test.
+
+## 2026-12-30 — AW-M03CL Hydrogel capture and reported collection percentage unmatched rows
+- [Hydrogel capture and reported collection percentage unmatched rows](docs/AW_M03CL_XU_CYCLE_RECOVERY_DENOMINATOR_CONFLICT.md): Wan-Chuan Xu, Rui Jin, Wei-Wei Fang et al. (2026); source and original conditional arithmetic, actual acceptance unknown. Dedicated test.
+
+## 2026-12-30 — AW-M04BS Lithium reported measurement relative to two nonregulatory screens
+- [Lithium reported measurement relative to two nonregulatory screens](docs/AW_M04BS_XU_LITHIUM_SCREENING_REFERENCE_SCOPE.md): Wan-Chuan Xu, Rui Jin, Wei-Wei Fang et al. (2026); US EPA; USGS; source and original conditional arithmetic, actual acceptance unknown. Dedicated test.
+
+## 2026-12-30 — AW-G03BI Modeled yuan-per-volume reciprocal and seasonal cost boundary
+- [Modeled yuan-per-volume reciprocal and seasonal cost boundary](docs/AW_G03BI_XU_MICROCHANNEL_RECIPROCAL_COST_SEASON_SCOPE.md): Mengjie Xu, Qianqian Jin, Yeben Gong, Yahui Sun, Wei Wu & Chong Zhai (2026); source and original conditional arithmetic, actual acceptance unknown. Dedicated test.

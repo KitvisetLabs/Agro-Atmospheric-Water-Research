@@ -1,0 +1,41 @@
+{
+  "id": "AW-M03CL",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "IN_PROGRESS_SOURCE_AND_DERIVED",
+  "authors": "Wan-Chuan Xu, Rui Jin, Wei-Wei Fang et al. (2026)",
+  "source": "https://doi.org/10.1038/s41467-026-79345-4",
+  "rights": "Nature article-in-press PDF https://www.nature.com/articles/s41467-026-79345-4.pdf#page=7, CC BY-NC-ND4.0, disclosed patent separate. Only independent factual calculations, no adapted material.",
+  "access": "2026-12-30",
+  "RH": [
+    15,
+    20,
+    30
+  ],
+  "captured_g": [
+    0.59,
+    0.79,
+    0.97
+  ],
+  "collected_g": [
+    0.24,
+    0.41,
+    0.65
+  ],
+  "reported_recovery_pct": [
+    50,
+    64.87,
+    83.76
+  ],
+  "derived_direct_division_pct": [
+    40.67796610169492,
+    51.89873417721519,
+    67.01030927835052
+  ],
+  "conditional_implied_capture_g": [
+    0.48,
+    0.6320332973639586,
+    0.7760267430754537
+  ],
+  "actual_paired_denominator": null,
+  "accepted": null
+}

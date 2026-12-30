@@ -1,0 +1,19 @@
+{
+  "id": "AW-G03BI",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "IN_PROGRESS_SOURCE_AND_DERIVED",
+  "authors": "Mengjie Xu, Qianqian Jin, Yeben Gong, Yahui Sun, Wei Wu & Chong Zhai (2026)",
+  "source": "https://doi.org/10.1016/j.applthermaleng.2025.129659",
+  "rights": "Primary publisher indexed abstract https://www.sciencedirect.com/science/article/abs/pii/S1359431125042516; full direct article unavailable, rights unverified; facts only.",
+  "access": "2026-12-30",
+  "reported_water_ml_per_yuan": 740,
+  "derived_yuan_per_gross_L": 1.3513513513513513,
+  "reported_summer_max_kg_day": 3.5,
+  "reported_winter_kg_day": 1.2,
+  "derived_winter_summer_ratio": 0.34285714285714286,
+  "hypothetical_accept_fraction": 0.5,
+  "derived_same_cost_accepted_yuan_L": 2.7027027027027026,
+  "actual_annual_cost": null,
+  "actual_accepted_LCOW": null,
+  "accepted": null
+}

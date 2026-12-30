@@ -855,3 +855,13 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M04BR IN_PROGRESS: [Prototype condensate screening upper detection bound versus guideline](docs/AW_M04BR_ZHENG_SCREENING_LEAD_CENSOR_BOUNDARY.md); Retrieve analytical limits and qualified independent sample-level chemistry/microbiology; no potability inference.
 
 - AW-G03BH IN_PROGRESS: [Modeled absorption-desorption cost and accepted water break-even](docs/AW_G03BH_POTYKA_ABSORPTION_COST_UNIT_SCOPE.md); Recover full scenario table cost numerator/distribution, compare matched climate and quality-accepted volume.
+
+- AW-M01CF IN_PROGRESS: [Fog fiber total capture includes retained liquid](docs/AW_M01CF_KNAPCZYK_TOTAL_MESH_CAPTURE_SCOPE.md); Retrieve drained and retained separated endpoint from measured run, natural fog flux and full cost.
+
+- AW-M02CG IN_PROGRESS: [Direct Table6 corrects unmatched TEC maximum yield and SEC](docs/AW_M02CG_HOSENZADE_TABLE6_ROW_CORRECTION.md); Raw paired data, measurement and mean-versus-ratio uncertainty, not extrapolation.
+
+- AW-M03CL IN_PROGRESS: [Hydrogel capture and reported collection percentage unmatched rows](docs/AW_M03CL_XU_CYCLE_RECOVERY_DENOMINATOR_CONFLICT.md); Check supplement and exact 80% uptake cycle denominator, source authors' paired raw measurements; no field transfer.
+
+- AW-M04BS IN_PROGRESS: [Lithium reported measurement relative to two nonregulatory screens](docs/AW_M04BS_XU_LITHIUM_SCREENING_REFERENCE_SCOPE.md); Recover source analytical and sample scope, current jurisdiction and qualified water assessment.
+
+- AW-G03BI IN_PROGRESS: [Modeled yuan-per-volume reciprocal and seasonal cost boundary](docs/AW_G03BI_XU_MICROCHANNEL_RECIPROCAL_COST_SEASON_SCOPE.md); Get exact capital/energy/winter seasonal assumptions and qualified accepted water, compare agricultural baseline.
