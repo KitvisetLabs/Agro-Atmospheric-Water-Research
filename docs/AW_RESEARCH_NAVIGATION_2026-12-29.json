@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "9297cb7f80a416b6457dad78d08ae33e5e9f37d1",
-  "coverage": "384 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "206d0bbdf57516c8f530a55e2964cf3f532ce7ce",
+  "coverage": "389 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -4622,6 +4622,66 @@
       ],
       "scripts": [
         "scripts/aw_g03bh_potyka_absorption_cost_unit_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01CF",
+      "program": "AW-M01",
+      "document": "docs/AW_M01CF_KNAPCZYK_TOTAL_MESH_CAPTURE_SCOPE.md",
+      "records": [
+        "docs/aw_m01cf_knapczyk_total_mesh_capture_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01cf_knapczyk_total_mesh_capture_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02CG",
+      "program": "AW-M02",
+      "document": "docs/AW_M02CG_HOSENZADE_TABLE6_ROW_CORRECTION.md",
+      "records": [
+        "docs/aw_m02cg_hosenzade_table6_row_correction.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02cg_hosenzade_table6_row_correction.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03CL",
+      "program": "AW-M03",
+      "document": "docs/AW_M03CL_XU_CYCLE_RECOVERY_DENOMINATOR_CONFLICT.md",
+      "records": [
+        "docs/aw_m03cl_xu_cycle_recovery_denominator_conflict.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03cl_xu_cycle_recovery_denominator_conflict.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04BS",
+      "program": "AW-M04",
+      "document": "docs/AW_M04BS_XU_LITHIUM_SCREENING_REFERENCE_SCOPE.md",
+      "records": [
+        "docs/aw_m04bs_xu_lithium_screening_reference_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04bs_xu_lithium_screening_reference_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03BI",
+      "program": "AW-G03",
+      "document": "docs/AW_G03BI_XU_MICROCHANNEL_RECIPROCAL_COST_SEASON_SCOPE.md",
+      "records": [
+        "docs/aw_g03bi_xu_microchannel_reciprocal_cost_season_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03bi_xu_microchannel_reciprocal_cost_season_scope.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -11366,6 +11426,118 @@
         "actual_accepted_LCOW",
         "accepted"
       ]
+    },
+    {
+      "path": "docs/aw_m01cf_knapczyk_total_mesh_capture_scope.json",
+      "blob": "7e7d5e8dfaffd69bb3000b5cdc297dc7d4cb999c",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "hybrid_mg_cm2_h",
+        "tpu_mg_cm2_h",
+        "ca_mg_cm2_h",
+        "hours",
+        "includes_mesh_retained",
+        "derived_ratios",
+        "derived_total_g_m2_h",
+        "hypothetical_hybrid_fraction",
+        "hypothetical_tpu_fraction",
+        "actual_drained_only",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_m02cg_hosenzade_table6_row_correction.json",
+      "blob": "d00bcdb5d006f0a5058a2c4ea2eadeeb98424080",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "row_10_5",
+        "row_12",
+        "prior_conditional_implied_W",
+        "derived_same_hour_W_from_table",
+        "derived_ratio_SEC",
+        "prior_assumption_valid",
+        "actual_field",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_m03cl_xu_cycle_recovery_denominator_conflict.json",
+      "blob": "545a2c3eed0d3da3c674ae59af931928d1814d48",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "RH",
+        "captured_g",
+        "collected_g",
+        "reported_recovery_pct",
+        "derived_direct_division_pct",
+        "conditional_implied_capture_g",
+        "actual_paired_denominator",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_m04bs_xu_lithium_screening_reference_scope.json",
+      "blob": "327e02101cb4cffc58e108b14d29f9e96b8531e1",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_ppm",
+        "conditional_water_density_kg_l",
+        "derived_ug_L",
+        "EPA_HRL_ug_L",
+        "USGS_water_only_ug_L",
+        "derived_ratios",
+        "regulatory_MCL",
+        "actual_total_exposure",
+        "actual_potability",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_g03bi_xu_microchannel_reciprocal_cost_season_scope.json",
+      "blob": "d7a2252183707e2b7bc71614bd6186db68f405a6",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_water_ml_per_yuan",
+        "derived_yuan_per_gross_L",
+        "reported_summer_max_kg_day",
+        "reported_winter_kg_day",
+        "derived_winter_summer_ratio",
+        "hypothetical_accept_fraction",
+        "derived_same_cost_accepted_yuan_L",
+        "actual_annual_cost",
+        "actual_accepted_LCOW",
+        "accepted"
+      ]
     }
   ],
   "snapshot_blob_index": {
@@ -12383,7 +12555,7 @@
     "docs/AW_M01BV_FOG_FIBER_GEOMETRY_CONFOUND.md": "01eab72558fa1c21da3a44da8800335f134ea84a",
     "docs/aw_m01bv_fog_fiber_geometry_confound.json": "1c8ffd5df7b7384b0f878abbc48466cc1ab73973",
     "scripts/aw_m01bv_fog_fiber_geometry_confound.test.mjs": "633bd971c926aac3d4069dc9ac01a7292b804e92",
-    "docs/AW_M02BW_TEC_RECIRCULATION_RECOVERY_SCOPE.md": "6a69b1a0b5225f7b04bc998ba9c49d9a0c771c5a",
+    "docs/AW_M02BW_TEC_RECIRCULATION_RECOVERY_SCOPE.md": "16e29722fd9a47e827977f0e2db318a7b256abba",
     "docs/aw_m02bw_tec_recirculation_recovery_scope.json": "ddceae9c5c543acb4d0a9a7cc00a99ff03a61173",
     "scripts/aw_m02bw_tec_recirculation_recovery_scope.test.mjs": "cd782d2e0459f51012aaade128e25364782ad723",
     "docs/AW_M03CB_CELLULOSE_AEROGEL_AREA_HOURS.md": "0718c7d133ce77543a9bbc29b4a3ccbb3bd52e1b",
@@ -12529,6 +12701,21 @@
     "scripts/aw_m04br_zheng_screening_lead_censor_boundary.test.mjs": "ac60bf0f89e9c39ff0bb450e8e8478855766dc1b",
     "docs/AW_G03BH_POTYKA_ABSORPTION_COST_UNIT_SCOPE.md": "f1e6c673f6bc96bf9eca670722da62ad980c4919",
     "docs/aw_g03bh_potyka_absorption_cost_unit_scope.json": "e0b8259f9f602f3cffcb03c8cee54a0b2eba1849",
-    "scripts/aw_g03bh_potyka_absorption_cost_unit_scope.test.mjs": "1519838838481ca8fa6497ce39cf58830d110eb7"
+    "scripts/aw_g03bh_potyka_absorption_cost_unit_scope.test.mjs": "1519838838481ca8fa6497ce39cf58830d110eb7",
+    "docs/AW_M01CF_KNAPCZYK_TOTAL_MESH_CAPTURE_SCOPE.md": "2528dd22ddb40bf7c59d6e0364f4ef44c3301a49",
+    "docs/aw_m01cf_knapczyk_total_mesh_capture_scope.json": "7e7d5e8dfaffd69bb3000b5cdc297dc7d4cb999c",
+    "scripts/aw_m01cf_knapczyk_total_mesh_capture_scope.test.mjs": "f02f625c77e94ad2f771f6b3297f2429ced99481",
+    "docs/AW_M02CG_HOSENZADE_TABLE6_ROW_CORRECTION.md": "ceb8cd96e832bf7ca4534a328215205d4824729f",
+    "docs/aw_m02cg_hosenzade_table6_row_correction.json": "d00bcdb5d006f0a5058a2c4ea2eadeeb98424080",
+    "scripts/aw_m02cg_hosenzade_table6_row_correction.test.mjs": "427e7123c83c9c814b175c63ce5fad7b9d0127f9",
+    "docs/AW_M03CL_XU_CYCLE_RECOVERY_DENOMINATOR_CONFLICT.md": "2e238325e7e4d21e87952d894d4bd3718d1d3716",
+    "docs/aw_m03cl_xu_cycle_recovery_denominator_conflict.json": "545a2c3eed0d3da3c674ae59af931928d1814d48",
+    "scripts/aw_m03cl_xu_cycle_recovery_denominator_conflict.test.mjs": "76fcbc63e3fb2b8f44674961237b59122c2fa6d8",
+    "docs/AW_M04BS_XU_LITHIUM_SCREENING_REFERENCE_SCOPE.md": "3ce27ce5c9406b500aeea6648ece6e193b351d5d",
+    "docs/aw_m04bs_xu_lithium_screening_reference_scope.json": "327e02101cb4cffc58e108b14d29f9e96b8531e1",
+    "scripts/aw_m04bs_xu_lithium_screening_reference_scope.test.mjs": "627198e39b665a7c5ca19d3fd8fb3077fe8f21fd",
+    "docs/AW_G03BI_XU_MICROCHANNEL_RECIPROCAL_COST_SEASON_SCOPE.md": "eba0fb74865dab0f1194272d31276c7b09a78a3e",
+    "docs/aw_g03bi_xu_microchannel_reciprocal_cost_season_scope.json": "d7a2252183707e2b7bc71614bd6186db68f405a6",
+    "scripts/aw_g03bi_xu_microchannel_reciprocal_cost_season_scope.test.mjs": "28041f2371ec56d24e37a3ec964510bef40df87b"
   }
 }
