@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "113b9dfeaecf5d31e4cd01120c4ccd5a5ca79602",
-  "coverage": "700 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "aa297d34f725b4f718005f43c227bd87a177bbd2",
+  "coverage": "705 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -8414,6 +8414,66 @@
       ],
       "scripts": [
         "scripts/aw_g03ds_xu_polyampholyte_cost_rights_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01EQ",
+      "program": "AW-M01",
+      "document": "docs/AW_M01EQ_XU_CYCLE_COUNT_SCOPE.md",
+      "records": [
+        "docs/aw_m01eq_xu_cycle_count_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01eq_xu_cycle_count_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02ES",
+      "program": "AW-M02",
+      "document": "docs/AW_M02ES_XU_THEORY_PRODUCT_SCOPE.md",
+      "records": [
+        "docs/aw_m02es_xu_theory_product_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02es_xu_theory_product_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03EW",
+      "program": "AW-M03",
+      "document": "docs/AW_M03EW_XU_GRAM_NORMALIZATION_SCOPE.md",
+      "records": [
+        "docs/aw_m03ew_xu_gram_normalization_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03ew_xu_gram_normalization_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04ED",
+      "program": "AW-M04",
+      "document": "docs/AW_M04ED_XU_QUALITY_SAMPLE_SCOPE.md",
+      "records": [
+        "docs/aw_m04ed_xu_quality_sample_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04ed_xu_quality_sample_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03DT",
+      "program": "AW-G03",
+      "document": "docs/AW_G03DT_XU_FIELD_CYCLE_DENOMINATOR_SCOPE.md",
+      "records": [
+        "docs/aw_g03dt_xu_field_cycle_denominator_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03dt_xu_field_cycle_denominator_scope.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -22377,6 +22437,117 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01eq_xu_cycle_count_scope.json",
+      "blob": "d3e950b940c9eda536d3f5e1e7acef7373b1a6ef",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "article_in_press",
+        "rights",
+        "access",
+        "sorption_min",
+        "desorption_min",
+        "reported_daily_cycles",
+        "conditional_floor",
+        "actual_cycle_count",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02es_xu_theory_product_scope.json",
+      "blob": "be021b0a4565aaf8d0532fe112f5595ffd6e1680",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "article_in_press",
+        "rights",
+        "access",
+        "uptake_g_g",
+        "fraction_a",
+        "fraction_b",
+        "reported_cycles",
+        "conditional_product",
+        "reported_theory_l_kg_day",
+        "matched_denominator",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03ew_xu_gram_normalization_scope.json",
+      "blob": "db2565a8bb7818c48052fd6b9f2916da84bd0211",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "article_in_press",
+        "rights",
+        "access",
+        "sample_g",
+        "water_g",
+        "conditional_g_g",
+        "reported_l_kg_day",
+        "indoor_g",
+        "conditional_indoor_g_g",
+        "field_transfer",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04ed_xu_quality_sample_scope.json",
+      "blob": "e2b3f4875494f06f49a94d946c490d5d74eaa38a",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "article_in_press",
+        "rights",
+        "access",
+        "gram_test_lithium_ppm",
+        "field_l_day",
+        "field_lithium_ppm",
+        "field_microbiology",
+        "qualified_field_l_day",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03dt_xu_field_cycle_denominator_scope.json",
+      "blob": "aab1f70f414c4db2cccd9fbbc5ed2130c2b79890",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "article_in_press",
+        "rights",
+        "access",
+        "loading_g",
+        "reported_field_ml_day",
+        "nominal_setting_min",
+        "conditional_max_daily_cycles",
+        "conditional_ml_cycle_if_48",
+        "actual_field_cycles",
+        "actual_lcow",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -24488,6 +24659,21 @@
     "scripts/aw_m04ec_xu_polyampholyte_lithium_quality_scope.test.mjs": "93b9111aa2c0edab4b0c15523ac400f0aafc082d",
     "docs/AW_G03DS_XU_POLYAMPHOLYTE_COST_RIGHTS_SCOPE.md": "097e8b2b217ea78816bc7b8438acc34ef65f28c6",
     "docs/aw_g03ds_xu_polyampholyte_cost_rights_scope.json": "11bb9a9c3aa7e1a729f546a7aeb9a28d48c84f7e",
-    "scripts/aw_g03ds_xu_polyampholyte_cost_rights_scope.test.mjs": "0fd163389cf8e1c7332ec6cd6fa07ff68a7a78a6"
+    "scripts/aw_g03ds_xu_polyampholyte_cost_rights_scope.test.mjs": "0fd163389cf8e1c7332ec6cd6fa07ff68a7a78a6",
+    "docs/AW_M01EQ_XU_CYCLE_COUNT_SCOPE.md": "576786b43e21cb1c0ddfdd0d92dc9c8606eaeafd",
+    "docs/aw_m01eq_xu_cycle_count_scope.json": "d3e950b940c9eda536d3f5e1e7acef7373b1a6ef",
+    "scripts/aw_m01eq_xu_cycle_count_scope.test.mjs": "5f633c7fb400ac162b16eaf43b3f9199ff451bb3",
+    "docs/AW_M02ES_XU_THEORY_PRODUCT_SCOPE.md": "9ee3409cffdf8903baa0156a0632e428ebeefa69",
+    "docs/aw_m02es_xu_theory_product_scope.json": "be021b0a4565aaf8d0532fe112f5595ffd6e1680",
+    "scripts/aw_m02es_xu_theory_product_scope.test.mjs": "1eff2c7f7e38aefb68abe3f640125682943a9f3c",
+    "docs/AW_M03EW_XU_GRAM_NORMALIZATION_SCOPE.md": "898eed30235f8dcbc3f826cfd568d52256783740",
+    "docs/aw_m03ew_xu_gram_normalization_scope.json": "db2565a8bb7818c48052fd6b9f2916da84bd0211",
+    "scripts/aw_m03ew_xu_gram_normalization_scope.test.mjs": "b0697b01c64ca11468c2a78aa8070a2c6e3b123e",
+    "docs/AW_M04ED_XU_QUALITY_SAMPLE_SCOPE.md": "0919e4d43e2c893779cb33a1a73c6c7f03f71077",
+    "docs/aw_m04ed_xu_quality_sample_scope.json": "e2b3f4875494f06f49a94d946c490d5d74eaa38a",
+    "scripts/aw_m04ed_xu_quality_sample_scope.test.mjs": "d33d76ccca239e098479e055bb8706d254259477",
+    "docs/AW_G03DT_XU_FIELD_CYCLE_DENOMINATOR_SCOPE.md": "5d271deabc6aa752530411363aca816d913cb5e4",
+    "docs/aw_g03dt_xu_field_cycle_denominator_scope.json": "aab1f70f414c4db2cccd9fbbc5ed2130c2b79890",
+    "scripts/aw_g03dt_xu_field_cycle_denominator_scope.test.mjs": "43bc60d7adbe10d76e25ce2852e63895f7a265db"
   }
 }
