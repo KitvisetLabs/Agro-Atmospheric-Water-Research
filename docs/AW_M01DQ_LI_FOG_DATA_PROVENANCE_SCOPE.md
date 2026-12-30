@@ -1,0 +1,6 @@
+# AW-M01DQ — LI FOG DATA PROVENANCE SCOPE
+Research-owner: Kanutsanan Pongpanna · 2026-12-30 ICT. Dingchen Li, Enhao Wei, Chuan Li, Yong Yang, Menghan Xiao, Xiangen Zhao and Yaping Du (2026), [primary accepted article](https://doi.org/10.1038/s41545-026-00680-6). Peer-reviewed accepted article released 22 Dec 2026, version not final. Exact reuse terms/data license not independently retrieved; selected source facts and original arithmetic only, no copied text/figure/data or implementation.
+
+Li et al. accepted article, Methods: 829/856 retained, 4 direct and 825 digitized (99.52% of retained), no partially digitized interpolated points retained; 26 passive and one single observation excluded. Records are not distinct field experiments or actual farmer water output. Data rights not inferred from article access.
+
+Machine-first: independent grouped evaluation and qualified water, whole cost. Scope is data provenance/validation only, not electrical construction or field experiment. [Owner public POI context](KC_MAP_PIN_CONTEXT_2026-12-30.md) not experiment site. [Record](aw_m01dq_li_fog_data_provenance_scope.json) / [offline test](../scripts/aw_m01dq_li_fog_data_provenance_scope.test.mjs).

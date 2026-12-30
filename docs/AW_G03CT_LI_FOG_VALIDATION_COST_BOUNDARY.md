@@ -1,0 +1,6 @@
+# AW-G03CT — LI FOG VALIDATION COST BOUNDARY
+Research-owner: Kanutsanan Pongpanna · 2026-12-30 ICT. Dingchen Li, Enhao Wei, Chuan Li, Yong Yang, Menghan Xiao, Xiangen Zhao and Yaping Du (2026), [primary accepted article](https://doi.org/10.1038/s41545-026-00680-6). Peer-reviewed accepted article released 22 Dec 2026, version not final. Exact reuse terms/data license not independently retrieved; selected source facts and original arithmetic only, no copied text/figure/data or implementation.
+
+Four study curve counts 10+11+14+8 =43, excluding S2 gives32. Candidate 27→26 pool is not final fold model dimension. Calibration sample count is not measurement labor/time/cost; reported transfer performance cannot establish real farm output or LCOW. No high-voltage engineering recommendation, no real model training.
+
+Machine-first: independent grouped evaluation and qualified water, whole cost. Scope is data provenance/validation only, not electrical construction or field experiment. [Owner public POI context](KC_MAP_PIN_CONTEXT_2026-12-30.md) not experiment site. [Record](aw_g03ct_li_fog_validation_cost_boundary.json) / [offline test](../scripts/aw_g03ct_li_fog_validation_cost_boundary.test.mjs).

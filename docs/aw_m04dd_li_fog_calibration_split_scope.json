@@ -1,0 +1,19 @@
+{
+  "id": "AW-M04DD",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Dingchen Li, Enhao Wei, Chuan Li, Yong Yang, Menghan Xiao, Xiangen Zhao and Yaping Du (2026)",
+  "source": "https://doi.org/10.1038/s41545-026-00680-6",
+  "rights": "Peer-reviewed accepted article released 22 Dec 2026, version not final. Exact reuse terms/data license not independently retrieved; selected source facts and original arithmetic only, no copied text/figure/data or implementation.",
+  "access": "2026-12-30 ICT",
+  "target_calibration_n": 50,
+  "curve_min_pp": 3.7,
+  "curve_max_pp": 19.6,
+  "record_min_pp": 2.8,
+  "record_max_pp": 4.6,
+  "upper_edge_difference_pp": 15.000000000000002,
+  "source_plus_target_consistent_gain": false,
+  "coverage_validated": false,
+  "qualified_water": null,
+  "accepted": null
+}

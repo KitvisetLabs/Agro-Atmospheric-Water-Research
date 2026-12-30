@@ -1,0 +1,20 @@
+{
+  "id": "AW-M01DQ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Dingchen Li, Enhao Wei, Chuan Li, Yong Yang, Menghan Xiao, Xiangen Zhao and Yaping Du (2026)",
+  "source": "https://doi.org/10.1038/s41545-026-00680-6",
+  "rights": "Peer-reviewed accepted article released 22 Dec 2026, version not final. Exact reuse terms/data license not independently retrieved; selected source facts and original arithmetic only, no copied text/figure/data or implementation.",
+  "access": "2026-12-30 ICT",
+  "initial": 856,
+  "retained": 829,
+  "direct": 4,
+  "digitized": 825,
+  "interpolated": 0,
+  "excluded": 27,
+  "excluded_passive": 26,
+  "excluded_single": 1,
+  "digitized_share": 0.9951749095295537,
+  "actual_farm_output": null,
+  "accepted": null
+}

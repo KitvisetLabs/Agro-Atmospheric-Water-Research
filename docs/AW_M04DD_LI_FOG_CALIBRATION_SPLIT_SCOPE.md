@@ -1,0 +1,6 @@
+# AW-M04DD — LI FOG CALIBRATION SPLIT SCOPE
+Research-owner: Kanutsanan Pongpanna · 2026-12-30 ICT. Dingchen Li, Enhao Wei, Chuan Li, Yong Yang, Menghan Xiao, Xiangen Zhao and Yaping Du (2026), [primary accepted article](https://doi.org/10.1038/s41545-026-00680-6). Peer-reviewed accepted article released 22 Dec 2026, version not final. Exact reuse terms/data license not independently retrieved; selected source facts and original arithmetic only, no copied text/figure/data or implementation.
+
+At 50 target observations source abstract reports leakage-free curve-level median error 3.7–19.6 pp vs optimistic record split 2.8–4.6 pp. Upper-edge difference 15pp, not paired improvement; source data not consistently beneficial; reported predictive interval not independently coverage validated. Efficiency errors provide no intended-use water quality evidence.
+
+Machine-first: independent grouped evaluation and qualified water, whole cost. Scope is data provenance/validation only, not electrical construction or field experiment. [Owner public POI context](KC_MAP_PIN_CONTEXT_2026-12-30.md) not experiment site. [Record](aw_m04dd_li_fog_calibration_split_scope.json) / [offline test](../scripts/aw_m04dd_li_fog_calibration_split_scope.test.mjs).

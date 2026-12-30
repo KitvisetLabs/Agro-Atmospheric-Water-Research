@@ -1,0 +1,19 @@
+{
+  "id": "AW-G03CT",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Dingchen Li, Enhao Wei, Chuan Li, Yong Yang, Menghan Xiao, Xiangen Zhao and Yaping Du (2026)",
+  "source": "https://doi.org/10.1038/s41545-026-00680-6",
+  "rights": "Peer-reviewed accepted article released 22 Dec 2026, version not final. Exact reuse terms/data license not independently retrieved; selected source facts and original arithmetic only, no copied text/figure/data or implementation.",
+  "access": "2026-12-30 ICT",
+  "curves_total": 43,
+  "specific_curves": 32,
+  "initial_predictors": 27,
+  "post_temp_candidate_pool": 26,
+  "actual_final_feature_count": null,
+  "calibration_n_example": 50,
+  "actual_sampling_cost": null,
+  "actual_qualified_yield": null,
+  "actual_lcow": null,
+  "accepted": null
+}
