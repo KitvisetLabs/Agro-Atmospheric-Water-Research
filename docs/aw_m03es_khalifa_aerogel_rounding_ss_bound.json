@@ -1,0 +1,33 @@
+{
+  "id": "AW-M03ES",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Ashraf Khalifa, Nujud Badawi, Rahaf Mohammed Mustafa Bedaiwi, Hairul Islam Mohamed Ibrahim (2026)",
+  "source": "https://doi.org/10.3390/polym18232948",
+  "rights": "Primary CC BY4.0, original arithmetic and factual source values only; continuation of R111 same study, not independent study.",
+  "access": "2026-12-31 ICT",
+  "scale": 2000,
+  "means_scaled": [
+    760,
+    1440,
+    2380,
+    3120,
+    1424,
+    3100
+  ],
+  "halfsteps_scaled": [
+    10,
+    10,
+    10,
+    10,
+    1,
+    10
+  ],
+  "vertices": 64,
+  "maximum_numerator": 29234285,
+  "denominator": 8000000,
+  "conditional_max_between_ss": 3.654285625,
+  "printed_between_ss": 3.978,
+  "actual_replicates": null,
+  "accepted": null
+}
