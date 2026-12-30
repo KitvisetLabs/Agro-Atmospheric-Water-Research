@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "0639df325c77ddc89e607b1ab2b92feb383147ec",
-  "coverage": "650 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "20df78415b536f8d42a35f38a7e78edfa4f5ff57",
+  "coverage": "655 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -7814,6 +7814,66 @@
       ],
       "scripts": [
         "scripts/aw_g03di_larocco_qualified_energy_cost_reversal.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01EG",
+      "program": "AW-M01",
+      "document": "docs/AW_M01EG_SINGH_DHANBAD_DEW_SAMPLE_SCOPE.md",
+      "records": [
+        "docs/aw_m01eg_singh_dhanbad_dew_sample_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01eg_singh_dhanbad_dew_sample_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02EI",
+      "program": "AW-M02",
+      "document": "docs/AW_M02EI_SINGH_DHANBAD_ENERGY_SCOPE.md",
+      "records": [
+        "docs/aw_m02ei_singh_dhanbad_energy_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02ei_singh_dhanbad_energy_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03EM",
+      "program": "AW-M03",
+      "document": "docs/AW_M03EM_SINGH_DHANBAD_EXPOSURE_SCOPE.md",
+      "records": [
+        "docs/aw_m03em_singh_dhanbad_exposure_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03em_singh_dhanbad_exposure_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04DT",
+      "program": "AW-M04",
+      "document": "docs/AW_M04DT_SINGH_DHANBAD_ION_SCOPE.md",
+      "records": [
+        "docs/aw_m04dt_singh_dhanbad_ion_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04dt_singh_dhanbad_ion_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03DJ",
+      "program": "AW-G03",
+      "document": "docs/AW_G03DJ_SINGH_DHANBAD_QUALIFIED_COST_SCOPE.md",
+      "records": [
+        "docs/aw_g03dj_singh_dhanbad_qualified_cost_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03dj_singh_dhanbad_qualified_cost_scope.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -20702,6 +20762,116 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01eg_singh_dhanbad_dew_sample_scope.json",
+      "blob": "4180ba77309709c6b568ab4f152d51487dced7be",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "dew_samples",
+        "reported_mean_l_m2",
+        "synthetic_equal_area_event_sum_l_m2",
+        "actual_event_count",
+        "actual_panel_area",
+        "actual_total_l",
+        "actual_annual_yield",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02ei_singh_dhanbad_energy_scope.json",
+      "blob": "71b20c796a1e932ad4fc87f3bd3b3749f985b25f",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "passive_cooling_reported",
+        "actual_energy_kwh",
+        "actual_collection_l",
+        "synthetic_energy_kwh",
+        "synthetic_yield_l",
+        "conditional_sec_kwh_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03em_singh_dhanbad_exposure_scope.json",
+      "blob": "38d2d29877e7f1b3bcad84f7a3c67cd52564de2e",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "dew_samples",
+        "synthetic_observation_nights",
+        "synthetic_equal_event_sum_l_m2",
+        "conditional_mean_per_exposure",
+        "actual_exposure_nights",
+        "actual_yield_distribution",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04dt_singh_dhanbad_ion_scope.json",
+      "blob": "6ce263c346477cc8ee6794cabe312d5b9c188c94",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_ph",
+        "sulfate_meq_l",
+        "nitrate_meq_l",
+        "conditional_sulfate_mg_l",
+        "conditional_nitrate_mg_l",
+        "dew_ionic_higher_than_rain_reported",
+        "actual_full_assay",
+        "actual_potability",
+        "actual_irrigation_qualification",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03dj_singh_dhanbad_qualified_cost_scope.json",
+      "blob": "ffc300b11d9e1cae89d8b5d120213dfb70f0c609",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_mean_l_m2",
+        "synthetic_qualified_fractions",
+        "synthetic_cost_index",
+        "conditional_indices",
+        "actual_paid_cost",
+        "actual_lcow",
+        "actual_qualified_volume",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -22663,6 +22833,21 @@
     "scripts/aw_m04ds_larocco_quality_chamber_scope.test.mjs": "212197afff07e89aeb69ee5a895a58c517afea8f",
     "docs/AW_G03DI_LAROCCO_QUALIFIED_ENERGY_COST_REVERSAL.md": "ab96903954c65d1b3c084a075d9d69b426634cac",
     "docs/aw_g03di_larocco_qualified_energy_cost_reversal.json": "3d3a8ac72d924b055193e913d9632bf7f34aed68",
-    "scripts/aw_g03di_larocco_qualified_energy_cost_reversal.test.mjs": "ca495720c7a3c92bfc1348dacd03794d30f6e4fa"
+    "scripts/aw_g03di_larocco_qualified_energy_cost_reversal.test.mjs": "ca495720c7a3c92bfc1348dacd03794d30f6e4fa",
+    "docs/AW_M01EG_SINGH_DHANBAD_DEW_SAMPLE_SCOPE.md": "61dd954dc69de94959959552aeb1e6db4c687488",
+    "docs/aw_m01eg_singh_dhanbad_dew_sample_scope.json": "4180ba77309709c6b568ab4f152d51487dced7be",
+    "scripts/aw_m01eg_singh_dhanbad_dew_sample_scope.test.mjs": "e2ee332836028c1ca76b93c4defc625ab22341cd",
+    "docs/AW_M02EI_SINGH_DHANBAD_ENERGY_SCOPE.md": "6ba586a1a86ccb7063a9f73da010549ec10c6ba3",
+    "docs/aw_m02ei_singh_dhanbad_energy_scope.json": "71b20c796a1e932ad4fc87f3bd3b3749f985b25f",
+    "scripts/aw_m02ei_singh_dhanbad_energy_scope.test.mjs": "bdab333a56aa31834ae47631ca22e31453681e83",
+    "docs/AW_M03EM_SINGH_DHANBAD_EXPOSURE_SCOPE.md": "7652f4fa767a7b148f69632e4ba61f552d11cd12",
+    "docs/aw_m03em_singh_dhanbad_exposure_scope.json": "38d2d29877e7f1b3bcad84f7a3c67cd52564de2e",
+    "scripts/aw_m03em_singh_dhanbad_exposure_scope.test.mjs": "2b139530f858842fd18553988fdaa7d2c2eeb217",
+    "docs/AW_M04DT_SINGH_DHANBAD_ION_SCOPE.md": "acfba3e9fa970f0aeb68c8c60d896551d2d2b67a",
+    "docs/aw_m04dt_singh_dhanbad_ion_scope.json": "6ce263c346477cc8ee6794cabe312d5b9c188c94",
+    "scripts/aw_m04dt_singh_dhanbad_ion_scope.test.mjs": "3e3c34bd9394fc9ff7dfb002f251ec19fceedada",
+    "docs/AW_G03DJ_SINGH_DHANBAD_QUALIFIED_COST_SCOPE.md": "60c76ee7d428a04c64099ccbf14b5248a33cf1d4",
+    "docs/aw_g03dj_singh_dhanbad_qualified_cost_scope.json": "ffc300b11d9e1cae89d8b5d120213dfb70f0c609",
+    "scripts/aw_g03dj_singh_dhanbad_qualified_cost_scope.test.mjs": "66d7ea70dfb15fc20da897109dcbaf8726a18cb3"
   }
 }
