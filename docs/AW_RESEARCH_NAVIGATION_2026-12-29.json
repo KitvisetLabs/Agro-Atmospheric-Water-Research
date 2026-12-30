@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "20df78415b536f8d42a35f38a7e78edfa4f5ff57",
-  "coverage": "655 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "9d115bcf7b04e61758c624229954cb35c5083aaa",
+  "coverage": "660 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -7874,6 +7874,66 @@
       ],
       "scripts": [
         "scripts/aw_g03dj_singh_dhanbad_qualified_cost_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01EH",
+      "program": "AW-M01",
+      "document": "docs/AW_M01EH_MALIK_DEW_FIELD_REFERENCE_SCOPE.md",
+      "records": [
+        "docs/aw_m01eh_malik_dew_field_reference_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01eh_malik_dew_field_reference_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02EJ",
+      "program": "AW-M02",
+      "document": "docs/AW_M02EJ_MALIK_DEW_ENERGY_BOUNDARY.md",
+      "records": [
+        "docs/aw_m02ej_malik_dew_energy_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02ej_malik_dew_energy_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03EN",
+      "program": "AW-M03",
+      "document": "docs/AW_M03EN_MALIK_DEW_CONTROL_RATIO_CONFLICT.md",
+      "records": [
+        "docs/aw_m03en_malik_dew_control_ratio_conflict.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03en_malik_dew_control_ratio_conflict.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04DU",
+      "program": "AW-M04",
+      "document": "docs/AW_M04DU_MALIK_DEW_RUNOFF_QUALITY_SCOPE.md",
+      "records": [
+        "docs/aw_m04du_malik_dew_runoff_quality_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04du_malik_dew_runoff_quality_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03DK",
+      "program": "AW-G03",
+      "document": "docs/AW_G03DK_MALIK_DEW_QUALIFICATION_RANKING_SCOPE.md",
+      "records": [
+        "docs/aw_g03dk_malik_dew_qualification_ranking_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03dk_malik_dew_qualification_ranking_scope.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -20872,6 +20932,109 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01eh_malik_dew_field_reference_scope.json",
+      "blob": "24e23bba1e695b84a4ab65e381f24c8146839e86",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "dewy_nights",
+        "years",
+        "field_means_l_m2",
+        "conditional_combined_flat_ratio",
+        "conditional_combined_spine_ratio",
+        "actual_annual_yield",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02ej_malik_dew_energy_boundary.json",
+      "blob": "424b816f631625c8c055d0a03f9151db46e1ec89",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "active_chamber_ice_pack",
+        "passive_outdoor_radiative",
+        "actual_ice_pack_recharge_kwh",
+        "actual_whole_system_energy",
+        "synthetic_kwh",
+        "synthetic_output_l",
+        "conditional_sec_kwh_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03en_malik_dew_control_ratio_conflict.json",
+      "blob": "431cc9a891a471996066a3f39f4f8d7aef2c9d9c",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "abstract_ratios",
+        "body_ratios_vs_perspex",
+        "conditional_stem_round_two",
+        "abstract_stem_reported",
+        "actual_paired_raw_rows",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04du_malik_dew_runoff_quality_scope.json",
+      "blob": "697ab5a406a090bb20085e224da3c004093f8903",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "table1_horizontal_collected_fractions",
+        "reported_replica_runoff_range",
+        "actual_matched_outdoor_runoff",
+        "actual_quality_assay",
+        "actual_potability",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03dk_malik_dew_qualification_ranking_scope.json",
+      "blob": "6b7d9a99af5d5b7f13020adf1880514e9756f0bf",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "field_harvested_l_m2",
+        "synthetic_collection_fraction",
+        "conditional_collected",
+        "actual_paid_cost",
+        "actual_lcow",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -22848,6 +23011,21 @@
     "scripts/aw_m04dt_singh_dhanbad_ion_scope.test.mjs": "3e3c34bd9394fc9ff7dfb002f251ec19fceedada",
     "docs/AW_G03DJ_SINGH_DHANBAD_QUALIFIED_COST_SCOPE.md": "60c76ee7d428a04c64099ccbf14b5248a33cf1d4",
     "docs/aw_g03dj_singh_dhanbad_qualified_cost_scope.json": "ffc300b11d9e1cae89d8b5d120213dfb70f0c609",
-    "scripts/aw_g03dj_singh_dhanbad_qualified_cost_scope.test.mjs": "66d7ea70dfb15fc20da897109dcbaf8726a18cb3"
+    "scripts/aw_g03dj_singh_dhanbad_qualified_cost_scope.test.mjs": "66d7ea70dfb15fc20da897109dcbaf8726a18cb3",
+    "docs/AW_M01EH_MALIK_DEW_FIELD_REFERENCE_SCOPE.md": "c09d497776ba32d4191624553a54b5b0ba02c286",
+    "docs/aw_m01eh_malik_dew_field_reference_scope.json": "24e23bba1e695b84a4ab65e381f24c8146839e86",
+    "scripts/aw_m01eh_malik_dew_field_reference_scope.test.mjs": "dc7ebb8f9ff38a5fd0c4cadad35bb3af822ecad9",
+    "docs/AW_M02EJ_MALIK_DEW_ENERGY_BOUNDARY.md": "e082ea81337764e073bdf092ab8cfd013e620657",
+    "docs/aw_m02ej_malik_dew_energy_boundary.json": "424b816f631625c8c055d0a03f9151db46e1ec89",
+    "scripts/aw_m02ej_malik_dew_energy_boundary.test.mjs": "212a2de1168daff9ce8dd48ed5b1bd48e62c3c8e",
+    "docs/AW_M03EN_MALIK_DEW_CONTROL_RATIO_CONFLICT.md": "160cf2fa32ee561246e8eb56a75f12c324b229a9",
+    "docs/aw_m03en_malik_dew_control_ratio_conflict.json": "431cc9a891a471996066a3f39f4f8d7aef2c9d9c",
+    "scripts/aw_m03en_malik_dew_control_ratio_conflict.test.mjs": "ec0bfe04db0c170f93a1e4ea9c9674a9d05040b1",
+    "docs/AW_M04DU_MALIK_DEW_RUNOFF_QUALITY_SCOPE.md": "6760878f6174bc94ff50af1ff3602bbbbcd10eb3",
+    "docs/aw_m04du_malik_dew_runoff_quality_scope.json": "697ab5a406a090bb20085e224da3c004093f8903",
+    "scripts/aw_m04du_malik_dew_runoff_quality_scope.test.mjs": "af759890fcef0e924524d8b6da296e330de1c312",
+    "docs/AW_G03DK_MALIK_DEW_QUALIFICATION_RANKING_SCOPE.md": "a486efb4fe65c4505510b6096a1b66e2c4435b88",
+    "docs/aw_g03dk_malik_dew_qualification_ranking_scope.json": "6b7d9a99af5d5b7f13020adf1880514e9756f0bf",
+    "scripts/aw_g03dk_malik_dew_qualification_ranking_scope.test.mjs": "8bea6ad649fb57d60a4892183fc24b13b9b332a6"
   }
 }

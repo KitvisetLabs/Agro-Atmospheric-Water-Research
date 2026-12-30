@@ -1,0 +1,15 @@
+{
+  "packets": 660,
+  "records": 662,
+  "paths": 1989,
+  "actual_run": 52810399144,
+  "actual_job": 163470372922,
+  "actual_summary": [
+    "2026-12-30T18:13:03.8546394Z ℹ tests 1966",
+    "2026-12-30T18:13:03.8547360Z ℹ pass 1966",
+    "2026-12-30T18:13:03.8547622Z ℹ fail 0"
+  ],
+  "scope": "source gate arithmetic; not scientific validation",
+  "source_commit": "9d115bcf7b04e61758c624229954cb35c5083aaa",
+  "owner": "Kanutsanan Pongpanna"
+}
