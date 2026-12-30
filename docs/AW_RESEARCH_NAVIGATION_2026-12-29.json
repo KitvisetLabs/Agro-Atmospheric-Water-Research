@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "a78c0f1a5b64b77a68d91041dfdad65187afa4cb",
-  "coverage": "500 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "34e7fa9e6caa98fbeb44f7a9d078f34be22bb655",
+  "coverage": "505 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -6014,6 +6014,66 @@
       ],
       "scripts": [
         "scripts/aw_m02dd_chulamani_poi_machine_input_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01DC",
+      "program": "AW-M01",
+      "document": "docs/AW_M01DC_KHALIFA_ANOVA_TABLE_SCOPE.md",
+      "records": [
+        "docs/aw_m01dc_khalifa_anova_table_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01dc_khalifa_anova_table_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02DE",
+      "program": "AW-M02",
+      "document": "docs/AW_M02DE_KHALIFA_TEMPERATURE_PEAK_SCOPE.md",
+      "records": [
+        "docs/aw_m02de_khalifa_temperature_peak_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02de_khalifa_temperature_peak_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03DI",
+      "program": "AW-M03",
+      "document": "docs/AW_M03DI_KHALIFA_TWO_BATCH_DENOMINATOR.md",
+      "records": [
+        "docs/aw_m03di_khalifa_two_batch_denominator.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03di_khalifa_two_batch_denominator.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04CP",
+      "program": "AW-M04",
+      "document": "docs/AW_M04CP_KHALIFA_RETENTION_LEACHAGE_SCOPE.md",
+      "records": [
+        "docs/aw_m04cp_khalifa_retention_leachage_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04cp_khalifa_retention_leachage_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03CF",
+      "program": "AW-G03",
+      "document": "docs/AW_G03CF_KHALIFA_CONCEPTUAL_LCA_BOUNDARY.md",
+      "records": [
+        "docs/aw_g03cf_khalifa_conceptual_lca_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03cf_khalifa_conceptual_lca_boundary.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -15432,6 +15492,125 @@
         "actual_LCOW",
         "accepted"
       ]
+    },
+    {
+      "path": "docs/aw_m01dc_khalifa_anova_table_scope.json",
+      "blob": "c7c59a0d5a0dcc51080fc7f708fa0c877f2cd787",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_temperatures_C",
+        "reported_mean_L_kg",
+        "reported_sd",
+        "reported_n",
+        "reported_ss_between",
+        "reported_ss_within",
+        "reported_F",
+        "conditional_ss_between",
+        "conditional_ss_within",
+        "conditional_F",
+        "actual_raw_triplicates",
+        "actual_valid_inference",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_m02de_khalifa_temperature_peak_scope.json",
+      "blob": "e536b086d1146335e648e55466bbdfade033a2e7",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_RH_pct",
+        "reported_70",
+        "reported_80",
+        "reported_90",
+        "conditional_80_to_70",
+        "conditional_90_to_70",
+        "model_shaded_peak_C",
+        "actual_paired_energy",
+        "actual_optimal_temperature",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_m03di_khalifa_two_batch_denominator.json",
+      "blob": "98883d1aecf7191e799923932a03ba737f74b7db",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_RH_pct",
+        "reported_temperature_C",
+        "reported_cumulative_L_kg",
+        "reported_equilibrium_g_g",
+        "reported_batches",
+        "conditional_capacity_L_kg",
+        "conditional_ratio",
+        "conditional_mean_per_batch_L_kg",
+        "actual_batch_adsorbed",
+        "actual_blank_corrected_condensate",
+        "actual_recovery_efficiency",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_m04cp_khalifa_retention_leachage_scope.json",
+      "blob": "ed9851653db4616aed8c3b68398eec9be7a62ee7",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_cycles",
+        "reported_initial_g_g",
+        "reported_final_g_g",
+        "reported_provisional_sd",
+        "conditional_retention",
+        "actual_Ca_condensate",
+        "actual_Cl_condensate",
+        "actual_salt_balance",
+        "actual_recalculated_SD",
+        "actual_potability",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_g03cf_khalifa_conceptual_lca_boundary.json",
+      "blob": "5a08280486275ac5a8e5e48ecc30e56428acd31d",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_illustrative_grid_normalization",
+        "reported_illustrative_indicators",
+        "actual_inventory",
+        "actual_integrated_prototype",
+        "actual_qualified_yield",
+        "actual_LCA",
+        "actual_paid_LCOW",
+        "accepted"
+      ]
     }
   ],
   "snapshot_blob_index": {
@@ -16943,6 +17122,21 @@
     "scripts/aw_g03ce_fotia_itemized_capex_scope.test.mjs": "4f34aff72c43764f91c40faa86b95e135a949379",
     "docs/AW_M02DD_CHULAMANI_POI_MACHINE_INPUT_SCOPE.md": "7a1242435203697dcb5cb5cc5db58d3e39924b7b",
     "docs/aw_m02dd_chulamani_poi_machine_input_scope.json": "fb57d38586831b2c7fd91058cf9592451e4347b1",
-    "scripts/aw_m02dd_chulamani_poi_machine_input_scope.test.mjs": "5abff1f43ced2d36a6e0b9faba953ba31d53cb44"
+    "scripts/aw_m02dd_chulamani_poi_machine_input_scope.test.mjs": "5abff1f43ced2d36a6e0b9faba953ba31d53cb44",
+    "docs/AW_M01DC_KHALIFA_ANOVA_TABLE_SCOPE.md": "609248aae369db163b0be04845a8706e7f329da0",
+    "docs/aw_m01dc_khalifa_anova_table_scope.json": "c7c59a0d5a0dcc51080fc7f708fa0c877f2cd787",
+    "scripts/aw_m01dc_khalifa_anova_table_scope.test.mjs": "45be992842526e6ec314b43b897bbc769b959a35",
+    "docs/AW_M02DE_KHALIFA_TEMPERATURE_PEAK_SCOPE.md": "6da3842c38d1d24762032ad42674bccf3f384cf4",
+    "docs/aw_m02de_khalifa_temperature_peak_scope.json": "e536b086d1146335e648e55466bbdfade033a2e7",
+    "scripts/aw_m02de_khalifa_temperature_peak_scope.test.mjs": "3a54f6d80bc55a9622b8f4c1f90113dcfdc82b12",
+    "docs/AW_M03DI_KHALIFA_TWO_BATCH_DENOMINATOR.md": "999111667664775a24abc5adf29216c19d44cc63",
+    "docs/aw_m03di_khalifa_two_batch_denominator.json": "98883d1aecf7191e799923932a03ba737f74b7db",
+    "scripts/aw_m03di_khalifa_two_batch_denominator.test.mjs": "95d0e0317cc241f501724c0c2ba6751608cd8cd0",
+    "docs/AW_M04CP_KHALIFA_RETENTION_LEACHAGE_SCOPE.md": "d3e0faf4c4be15451724fdd72827f30abe60bd15",
+    "docs/aw_m04cp_khalifa_retention_leachage_scope.json": "ed9851653db4616aed8c3b68398eec9be7a62ee7",
+    "scripts/aw_m04cp_khalifa_retention_leachage_scope.test.mjs": "3f5d5f6f4efdc81a40e5fb5196175c6514247dae",
+    "docs/AW_G03CF_KHALIFA_CONCEPTUAL_LCA_BOUNDARY.md": "efcb1d5ff47ce2e6b73afc023434db7a9f750180",
+    "docs/aw_g03cf_khalifa_conceptual_lca_boundary.json": "5a08280486275ac5a8e5e48ecc30e56428acd31d",
+    "scripts/aw_g03cf_khalifa_conceptual_lca_boundary.test.mjs": "29b52fa07cb98c0f4e4eaf07b225cf1d08bbfbd6"
   }
 }
