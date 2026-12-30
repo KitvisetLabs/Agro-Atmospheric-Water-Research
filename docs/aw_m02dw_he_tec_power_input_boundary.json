@@ -1,0 +1,18 @@
+{
+  "id": "AW-M02DW",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Wei He, Pengkun Yu, Zhongting Hu, Song Lv, Minghui Qin and Cairui Yu (2020 issue, published 2019)",
+  "source": "https://doi.org/10.3390/en13010073",
+  "rights": "Open access publisher article; selected numerical facts and original calculations only; no reproduced figure, table, operational instructions or device procedure.",
+  "access": "2026-12-30 ICT",
+  "reported_power_w": 52.3,
+  "test_h": 10,
+  "conditional_energy_kwh": 0.523,
+  "a60_g": 85.5,
+  "a90_g": 245.8,
+  "conditional_sec60": 6.116959064327485,
+  "conditional_sec90": 2.127746135069162,
+  "actual_whole_system_sec": null,
+  "accepted": null
+}

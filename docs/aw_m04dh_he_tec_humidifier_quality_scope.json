@@ -1,0 +1,18 @@
+{
+  "id": "AW-M04DH",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Wei He, Pengkun Yu, Zhongting Hu, Song Lv, Minghui Qin and Cairui Yu (2020 issue, published 2019)",
+  "source": "https://doi.org/10.3390/en13010073",
+  "rights": "Open access publisher article; selected numerical facts and original calculations only; no reproduced figure, table, operational instructions or device procedure.",
+  "access": "2026-12-30 ICT",
+  "mass_reading_precision_g": 0.3,
+  "reported_humidity_accuracy_pct": 3,
+  "humidified_chamber": true,
+  "source_water_balance": null,
+  "chemical_panel": null,
+  "microbial_panel": null,
+  "qualified_volume": null,
+  "potable": null,
+  "accepted": null
+}

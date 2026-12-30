@@ -1,0 +1,18 @@
+{
+  "id": "AW-M01DU",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Wei He, Pengkun Yu, Zhongting Hu, Song Lv, Minghui Qin and Cairui Yu (2020 issue, published 2019)",
+  "source": "https://doi.org/10.3390/en13010073",
+  "rights": "Open access publisher article; selected numerical facts and original calculations only; no reproduced figure, table, operational instructions or device procedure.",
+  "access": "2026-12-30 ICT",
+  "a60": 85.5,
+  "b60": 51.3,
+  "a90": 245.8,
+  "b90": 171.4,
+  "ratio60": 0.6666666666666667,
+  "ratio90": 0.43407234539089856,
+  "experiment_h": 10,
+  "ambient_net": null,
+  "accepted": null
+}

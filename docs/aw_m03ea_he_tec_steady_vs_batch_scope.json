@@ -1,0 +1,19 @@
+{
+  "id": "AW-M03EA",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Wei He, Pengkun Yu, Zhongting Hu, Song Lv, Minghui Qin and Cairui Yu (2020 issue, published 2019)",
+  "source": "https://doi.org/10.3390/en13010073",
+  "rights": "Open access publisher article; selected numerical facts and original calculations only; no reproduced figure, table, operational instructions or device procedure.",
+  "access": "2026-12-30 ICT",
+  "steady_a_g_h": 31,
+  "steady_b_g_h": 25,
+  "a10h_g": 245.8,
+  "b10h_g": 171.4,
+  "naive_steady_a_10h": 310,
+  "naive_steady_b_10h": 250,
+  "conditional_a_overstatement": 0.26118795768917824,
+  "conditional_b_overstatement": 0.45857642940490084,
+  "actual_daily": null,
+  "accepted": null
+}

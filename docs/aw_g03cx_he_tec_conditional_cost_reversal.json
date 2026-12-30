@@ -1,0 +1,21 @@
+{
+  "id": "AW-G03CX",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Wei He, Pengkun Yu, Zhongting Hu, Song Lv, Minghui Qin and Cairui Yu (2020 issue, published 2019)",
+  "source": "https://doi.org/10.3390/en13010073",
+  "rights": "Open access publisher article; selected numerical facts and original calculations only; no reproduced figure, table, operational instructions or device procedure.",
+  "access": "2026-12-30 ICT",
+  "a60": 0.0855,
+  "b60": 0.0513,
+  "a90": 0.2458,
+  "b90": 0.1714,
+  "ratio60": 1.6666666666666667,
+  "ratio90": 1.4340723453908986,
+  "synthetic_a_qualified_fraction": 0.5,
+  "synthetic_b_qualified_fraction": 1,
+  "qualified_ratio60": 0.8333333333333334,
+  "qualified_ratio90": 0.7170361726954493,
+  "actual_lcow": null,
+  "accepted": null
+}
