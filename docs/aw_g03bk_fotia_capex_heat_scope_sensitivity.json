@@ -1,0 +1,21 @@
+{
+  "id": "AW-G03BK",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "IN_PROGRESS",
+  "authors": "Antonio Fotia, Roberto Di Pietro, Roberta De Salvo, Davide La Rosa, Vincenza Brancato, Elpida Piperopoulos & Valeria Palomba (2026)",
+  "source": "https://doi.org/10.3390/en19184302",
+  "rights": "Primary published §6.3 https://www.mdpi.com/1996-1073/19/18/4302; follow-on AW-G03BJ, source estimate and original hypothetical arithmetic, open access.",
+  "access": "2026-12-30 ICT",
+  "source_estimated_CAPEX_EUR": 28000,
+  "source_estimated_OPEX_EUR": 700,
+  "conditional_gross_L_per_period": 140000,
+  "synthetic_period_count": 10,
+  "synthetic_accepted_fraction": 0.5,
+  "conditional_capital_per_gross_L": 0.02,
+  "conditional_existing_cost_per_accepted_L": 0.05,
+  "actual_paid_heat_cost": null,
+  "actual_discount_rate": null,
+  "actual_lifetime": null,
+  "actual_LCOW": null,
+  "accepted": null
+}

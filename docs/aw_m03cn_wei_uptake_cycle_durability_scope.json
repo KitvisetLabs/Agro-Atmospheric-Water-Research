@@ -1,0 +1,25 @@
+{
+  "id": "AW-M03CN",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "IN_PROGRESS",
+  "authors": "Guangchao Wei, Longkun Zhou, Wenjun Ying & Jiayun Wang (2026)",
+  "source": "https://doi.org/10.1016/j.energy.2026.143135",
+  "rights": "Primary Energy publisher indexed abstract and introduction https://www.sciencedirect.com/science/article/pii/S0360544226032433, 30 Dec 2026 article143135. Full reuse terms unverified; numerical facts and original arithmetic.",
+  "access": "2026-12-30 ICT",
+  "RH_pct": [
+    30,
+    90
+  ],
+  "uptake_g_g": [
+    1.39,
+    5.04
+  ],
+  "uptake_ratio": 3.6258992805755397,
+  "reported_near_equilibrium_h": 3,
+  "reported_cycles": 30,
+  "no_apparent_decay_reported": true,
+  "quantitative_capacity_retention": null,
+  "actual_lifetime": null,
+  "actual_collected_g_g": null,
+  "accepted": null
+}

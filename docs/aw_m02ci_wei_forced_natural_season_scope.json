@@ -1,0 +1,18 @@
+{
+  "id": "AW-M02CI",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "IN_PROGRESS",
+  "authors": "Guangchao Wei, Longkun Zhou, Wenjun Ying & Jiayun Wang (2026)",
+  "source": "https://doi.org/10.1016/j.energy.2026.143135",
+  "rights": "Primary Energy publisher indexed abstract and introduction https://www.sciencedirect.com/science/article/pii/S0360544226032433, 30 Dec 2026 article143135. Full reuse terms unverified; numerical facts and original arithmetic.",
+  "access": "2026-12-30 ICT",
+  "reported_forced_L_m2_day": 2.95,
+  "reported_relative_gain": 0.305,
+  "conditional_natural_L_m2_day": 2.2605363984674334,
+  "reported_winter_L_m2_day": 1.32,
+  "reported_winter_irradiance_W_m2": 553,
+  "ratio_winter_to_indoor": 0.44745762711864406,
+  "actual_fan_Wh": null,
+  "actual_matched_field_comparator": null,
+  "accepted": null
+}

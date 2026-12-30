@@ -1266,3 +1266,18 @@
 
 ## 2026-12-30 — AW-G03BJ Preliminary MOF system cost excludes heat and lifecycle
 - [Preliminary MOF system cost excludes heat and lifecycle](docs/AW_G03BJ_FOTIA_PRELIMINARY_COST_BOUNDARY.md): Antonio Fotia, Roberto Di Pietro, Roberta De Salvo, Davide La Rosa, Vincenza Brancato, Elpida Piperopoulos & Valeria Palomba (2026); source and original conditional arithmetic, actual acceptance unknown. Dedicated test.
+
+## 2026-12-30 — AW-M01CH Short natural fog event drainage depends on prior wetness
+- [Short natural fog event drainage depends on prior wetness](docs/AW_M01CH_MONTECINOS_PREWET_EVENT_BOUNDARY.md): Sonia Montecinos, Danilo Carvajal, Pilar Cereceda & Miguel Concha (2018); source and original conditional arithmetic, actual acceptance unknown. Dedicated test.
+
+## 2026-12-30 — AW-M02CI Internal-circulation gross yield versus comparator and season
+- [Internal-circulation gross yield versus comparator and season](docs/AW_M02CI_WEI_FORCED_NATURAL_SEASON_SCOPE.md): Guangchao Wei, Longkun Zhou, Wenjun Ying & Jiayun Wang (2026); source and original conditional arithmetic, actual acceptance unknown. Dedicated test.
+
+## 2026-12-30 — AW-M03CN Foamed hydrogel equilibrium uptake and short cycling
+- [Foamed hydrogel equilibrium uptake and short cycling](docs/AW_M03CN_WEI_UPTAKE_CYCLE_DURABILITY_SCOPE.md): Guangchao Wei, Longkun Zhou, Wenjun Ying & Jiayun Wang (2026); source and original conditional arithmetic, actual acceptance unknown. Dedicated test.
+
+## 2026-12-30 — AW-M04BU Mineralization prototype surrogate matrix and microbial observation
+- [Mineralization prototype surrogate matrix and microbial observation](docs/AW_M04BU_SANCHEZ_UNMATCHED_MICROBIAL_CAUSE_SCOPE.md): Andres Felipe Sanchez Rendon (2025), Polytechnique Montréal; Zeng, Mojiri, Ananpattarachaij, Farsad & Westerhoff (2024); source and original conditional arithmetic, actual acceptance unknown. Dedicated test.
+
+## 2026-12-30 — AW-G03BK Estimated MOF capital recovery under hypothetical duration
+- [Estimated MOF capital recovery under hypothetical duration](docs/AW_G03BK_FOTIA_CAPEX_HEAT_SCOPE_SENSITIVITY.md): Antonio Fotia, Roberto Di Pietro, Roberta De Salvo, Davide La Rosa, Vincenza Brancato, Elpida Piperopoulos & Valeria Palomba (2026); source and original conditional arithmetic, actual acceptance unknown. Dedicated test.

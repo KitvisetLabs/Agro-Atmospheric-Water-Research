@@ -1,0 +1,17 @@
+{
+  "id": "AW-M04BU",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "IN_PROGRESS",
+  "authors": "Andres Felipe Sanchez Rendon (2025), Polytechnique Montréal; Zeng, Mojiri, Ananpattarachaij, Farsad & Westerhoff (2024)",
+  "source": "https://publications.polymtl.ca/66394/1/2025_AndresFelipeSanchezRendon.pdf#page=95",
+  "rights": "Primary MSc thesis §5.2.1–2 p73–75; related source [Zeng et al](https://doi.org/10.1016/j.watres.2024.122227) cited by thesis, not independently verified in this packet. Rights unverified; no experimental procedures copied.",
+  "access": "2026-12-30 ICT",
+  "lab_uses_supplied_distilled_humidity": true,
+  "selected_experimental_matrix": "deionized surrogate",
+  "documented_visible_contamination": true,
+  "paired_heat_treated_microbiology_test": false,
+  "actual_microbiological_count": null,
+  "actual_cause": null,
+  "actual_potability": null,
+  "accepted": null
+}

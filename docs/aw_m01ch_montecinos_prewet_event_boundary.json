@@ -1,0 +1,22 @@
+{
+  "id": "AW-M01CH",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "IN_PROGRESS",
+  "authors": "Sonia Montecinos, Danilo Carvajal, Pilar Cereceda & Miguel Concha (2018)",
+  "source": "https://doi.org/10.1016/j.atmosres.2018.04.004",
+  "rights": "Primary PDF pp166–169 Table1 and text https://www.fogquest.org/wp-content/uploads/2022/08/c-Montecinos-et-al-Fog-collection-effic_AR-2018.pdf#page=4; source rights not verified, independent selected facts.",
+  "access": "2026-12-30 ICT",
+  "event_count": 27,
+  "short_events": 8,
+  "isolated_short_zero": 6,
+  "preceded_short_positive": 2,
+  "preceded_short_efficiency_pct": [
+    19.7,
+    32.4
+  ],
+  "positive_short_unweighted_fraction": 0.25,
+  "observed_max_efficiency_pct": 36.8,
+  "actual_pooled_flux": null,
+  "actual_annual": null,
+  "accepted": null
+}

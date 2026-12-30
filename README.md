@@ -892,3 +892,13 @@ Use [CITATION.cff](CITATION.cff) for the owner-led original research repository 
 - [AW-M04BT: Membrane saturation leakage distinct from sampled condensate](docs/AW_M04BT_ZHONG_SATURATION_LEAKAGE_GATE.md) — Membrane saturation leakage distinct from sampled condensate.
 
 - [AW-G03BJ: Preliminary MOF system cost excludes heat and lifecycle](docs/AW_G03BJ_FOTIA_PRELIMINARY_COST_BOUNDARY.md) — Preliminary MOF system cost excludes heat and lifecycle.
+
+- [AW-M01CH: Short natural fog event drainage depends on prior wetness](docs/AW_M01CH_MONTECINOS_PREWET_EVENT_BOUNDARY.md) — Short natural fog event drainage depends on prior wetness.
+
+- [AW-M02CI: Internal-circulation gross yield versus comparator and season](docs/AW_M02CI_WEI_FORCED_NATURAL_SEASON_SCOPE.md) — Internal-circulation gross yield versus comparator and season.
+
+- [AW-M03CN: Foamed hydrogel equilibrium uptake and short cycling](docs/AW_M03CN_WEI_UPTAKE_CYCLE_DURABILITY_SCOPE.md) — Foamed hydrogel equilibrium uptake and short cycling.
+
+- [AW-M04BU: Mineralization prototype surrogate matrix and microbial observation](docs/AW_M04BU_SANCHEZ_UNMATCHED_MICROBIAL_CAUSE_SCOPE.md) — Mineralization prototype surrogate matrix and microbial observation.
+
+- [AW-G03BK: Estimated MOF capital recovery under hypothetical duration](docs/AW_G03BK_FOTIA_CAPEX_HEAT_SCOPE_SENSITIVITY.md) — Estimated MOF capital recovery under hypothetical duration.

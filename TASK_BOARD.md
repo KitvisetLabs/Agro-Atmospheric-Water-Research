@@ -875,3 +875,13 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M04BT IN_PROGRESS: [Membrane saturation leakage distinct from sampled condensate](docs/AW_M04BT_ZHONG_SATURATION_LEAKAGE_GATE.md); Seek sample-matched stress chemistry, containment and qualified acceptance.
 
 - AW-G03BJ IN_PROGRESS: [Preliminary MOF system cost excludes heat and lifecycle](docs/AW_G03BJ_FOTIA_PRELIMINARY_COST_BOUNDARY.md); Obtain cost period, heat and cooling paid inputs, actual accepted liters and lifecycle funding.
+
+- AW-M01CH IN_PROGRESS: [Short natural fog event drainage depends on prior wetness](docs/AW_M01CH_MONTECINOS_PREWET_EVENT_BOUNDARY.md); Recover paired full event inflow/gutter and storage timeline, no extrapolation.
+
+- AW-M02CI IN_PROGRESS: [Internal-circulation gross yield versus comparator and season](docs/AW_M02CI_WEI_FORCED_NATURAL_SEASON_SCOPE.md); Direct matched fan energy, solar duration and actual accepted liters.
+
+- AW-M03CN IN_PROGRESS: [Foamed hydrogel equilibrium uptake and short cycling](docs/AW_M03CN_WEI_UPTAKE_CYCLE_DURABILITY_SCOPE.md); Obtain paired working capacity, release and collected fractions, long-term material loss.
+
+- AW-M04BU IN_PROGRESS: [Mineralization prototype surrogate matrix and microbial observation](docs/AW_M04BU_SANCHEZ_UNMATCHED_MICROBIAL_CAUSE_SCOPE.md); Qualified independent matched source and water-quality assessment; no potable recommendation.
+
+- AW-G03BK IN_PROGRESS: [Estimated MOF capital recovery under hypothetical duration](docs/AW_G03BK_FOTIA_CAPEX_HEAT_SCOPE_SENSITIVITY.md); Recover actual accounting period, heat/cooling price boundary, discount/service life and acceptance.
