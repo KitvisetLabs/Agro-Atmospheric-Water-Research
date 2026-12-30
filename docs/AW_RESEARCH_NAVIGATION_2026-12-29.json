@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "6206deca7073f84ef13de3da61f3fcc0a4232475",
-  "coverage": "424 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "4351bab3c14ae5df3e9b8a97fcc929d97ae34fa5",
+  "coverage": "429 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -5102,6 +5102,66 @@
       ],
       "scripts": [
         "scripts/aw_g03bp_guo_seasonal_cost_tie_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01CN",
+      "program": "AW-M01",
+      "document": "docs/AW_M01CN_KIA_FACTORIAL_ANOVA_SCOPE.md",
+      "records": [
+        "docs/aw_m01cn_kia_factorial_anova_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01cn_kia_factorial_anova_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02CO",
+      "program": "AW-M02",
+      "document": "docs/AW_M02CO_KIA_CONDENSATION_MASS_DENOMINATOR.md",
+      "records": [
+        "docs/aw_m02co_kia_condensation_mass_denominator.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02co_kia_condensation_mass_denominator.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03CT",
+      "program": "AW-M03",
+      "document": "docs/AW_M03CT_KIA_RESOLUTION_LOW_YIELD_SCOPE.md",
+      "records": [
+        "docs/aw_m03ct_kia_resolution_low_yield_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03ct_kia_resolution_low_yield_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04CA",
+      "program": "AW-M04",
+      "document": "docs/AW_M04CA_NAPOLITANO_DISSOLVED_ELEMENT_DENOMINATOR.md",
+      "records": [
+        "docs/aw_m04ca_napolitano_dissolved_element_denominator.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04ca_napolitano_dissolved_element_denominator.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03BQ",
+      "program": "AW-G03",
+      "document": "docs/AW_G03BQ_KIA_STANDALONE_OFFGRID_COST_BOUNDARY.md",
+      "records": [
+        "docs/aw_g03bq_kia_standalone_offgrid_cost_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03bq_kia_standalone_offgrid_cost_boundary.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -12714,6 +12774,123 @@
         "actual_LCOW",
         "accepted"
       ]
+    },
+    {
+      "path": "docs/aw_m01cn_kia_factorial_anova_scope.json",
+      "blob": "f92b05f82526c6aa28fa3a40dfc41ecfc7229a30",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "main_factor_levels",
+        "main_full_factorial",
+        "selected_combinations",
+        "condenser_heights",
+        "reported_runs",
+        "anova_dof",
+        "anova_ss",
+        "reported_total_ss",
+        "actual_complete_anova_scope",
+        "actual_generalization",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_m02co_kia_condensation_mass_denominator.json",
+      "blob": "ca837cab260eb1a0b7ba741325817e7dfccb1660",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "relative_humidity_pct",
+        "water_g_h",
+        "reported_vapor_kg",
+        "reported_condensation_pct",
+        "conditional_one_hour_pct",
+        "actual_matched_vapor_series",
+        "actual_full_energy",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_m03ct_kia_resolution_low_yield_scope.json",
+      "blob": "af3ec553c97b277dc5553a40238ee6f33b69e21a",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_resolution_mL",
+        "representative_rate_mL_h",
+        "selected_low_table4_rate_g_h",
+        "assumed_density_g_mL",
+        "assumed_vapor_relative_error",
+        "conditional_combined_high",
+        "conditional_combined_low",
+        "actual_low_row_uncertainty",
+        "actual_lifetime",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_m04ca_napolitano_dissolved_element_denominator.json",
+      "blob": "50ce93543dd6976a77b2f9508360d90e01070dbf",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "events",
+        "target_elements",
+        "quantified_elements",
+        "major_element_mass_fraction_range",
+        "water_basis_rho",
+        "water_basis_p",
+        "air_equivalent_rho",
+        "air_equivalent_p",
+        "unquantified_value",
+        "actual_total_potability",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_g03bq_kia_standalone_offgrid_cost_boundary.json",
+      "blob": "e9dd6453315d6cc9451448deb5c11031f563efc6",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_standalone_W",
+        "reported_nominal_device_W",
+        "projected_controller_W",
+        "projected_cable_W",
+        "projected_total_DC_W",
+        "reported_peak_mL_h",
+        "conditional_standalone_SEC",
+        "conditional_projected_SEC",
+        "actual_field_SEC",
+        "actual_all_cost",
+        "actual_accepted_LCOW",
+        "accepted"
+      ]
     }
   ],
   "snapshot_blob_index": {
@@ -13997,6 +14174,21 @@
     "scripts/aw_m04bz_luo_untested_condensate_analyte_scope.test.mjs": "9c0bd3c9ecbeb77c9534f417243e1e8bacd6288b",
     "docs/AW_G03BP_GUO_SEASONAL_COST_TIE_SCOPE.md": "0bdd5b5b6ddd3fecc9176cb84e892a9cf5fd163f",
     "docs/aw_g03bp_guo_seasonal_cost_tie_scope.json": "41a76601cbc7d64700fa6db99748f561b64e02d9",
-    "scripts/aw_g03bp_guo_seasonal_cost_tie_scope.test.mjs": "52dee798c45d21485f23646d72e4ee18b8d7395b"
+    "scripts/aw_g03bp_guo_seasonal_cost_tie_scope.test.mjs": "52dee798c45d21485f23646d72e4ee18b8d7395b",
+    "docs/AW_M01CN_KIA_FACTORIAL_ANOVA_SCOPE.md": "0e056d34687ce433e21e9a3540fdd76e7173fa9f",
+    "docs/aw_m01cn_kia_factorial_anova_scope.json": "f92b05f82526c6aa28fa3a40dfc41ecfc7229a30",
+    "scripts/aw_m01cn_kia_factorial_anova_scope.test.mjs": "ffea622dab881fff2b689c66f606a1598065208f",
+    "docs/AW_M02CO_KIA_CONDENSATION_MASS_DENOMINATOR.md": "0b3e7aa111455d0d8e6a7f6c5fc1a742ce403cb3",
+    "docs/aw_m02co_kia_condensation_mass_denominator.json": "ca837cab260eb1a0b7ba741325817e7dfccb1660",
+    "scripts/aw_m02co_kia_condensation_mass_denominator.test.mjs": "e4b8765e16508999a69b69dabde2ef0edeecc4be",
+    "docs/AW_M03CT_KIA_RESOLUTION_LOW_YIELD_SCOPE.md": "28abbaf1866f350006c4e5c031ce392f910ab929",
+    "docs/aw_m03ct_kia_resolution_low_yield_scope.json": "af3ec553c97b277dc5553a40238ee6f33b69e21a",
+    "scripts/aw_m03ct_kia_resolution_low_yield_scope.test.mjs": "bea1d78d2651864c68db0bf2a755668de6cd7309",
+    "docs/AW_M04CA_NAPOLITANO_DISSOLVED_ELEMENT_DENOMINATOR.md": "4dbeae2a5548a80418ec11bac0fef1aa52594f82",
+    "docs/aw_m04ca_napolitano_dissolved_element_denominator.json": "50ce93543dd6976a77b2f9508360d90e01070dbf",
+    "scripts/aw_m04ca_napolitano_dissolved_element_denominator.test.mjs": "1ab7f18dfb3aa9fa520ed00eef2ac8ab3bb17b26",
+    "docs/AW_G03BQ_KIA_STANDALONE_OFFGRID_COST_BOUNDARY.md": "1a9a802f9338a02526c7e185c773eb544ac9d46f",
+    "docs/aw_g03bq_kia_standalone_offgrid_cost_boundary.json": "e9dd6453315d6cc9451448deb5c11031f563efc6",
+    "scripts/aw_g03bq_kia_standalone_offgrid_cost_boundary.test.mjs": "101e67310518cba6eee81b658ce0bce35c222a4f"
   }
 }
