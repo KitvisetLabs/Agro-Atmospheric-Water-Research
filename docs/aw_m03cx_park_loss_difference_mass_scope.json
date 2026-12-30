@@ -1,0 +1,20 @@
+{
+  "id": "AW-M03CX",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Tae Hui Park et al. (2026)",
+  "source": "https://doi.org/10.1016/j.polymertesting.2026.109367",
+  "rights": "Published visible source text, selected facts and original arithmetic; exact reuse rights and raw data not verified.",
+  "access": "2026-12-30 ICT",
+  "uptake": 1.77,
+  "released": 1.19,
+  "collected": 0.97,
+  "reported_retained": 0.58,
+  "reported_uncollected": 0.22,
+  "conditional_retained": 0.5800000000000001,
+  "conditional_uncollected": 0.21999999999999997,
+  "reported_loss_terms_by_difference": true,
+  "actual_independent_loss_measure": null,
+  "actual_long_term_yield": null,
+  "accepted": null
+}

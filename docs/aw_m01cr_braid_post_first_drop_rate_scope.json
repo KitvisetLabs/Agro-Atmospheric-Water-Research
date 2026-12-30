@@ -1,0 +1,31 @@
+{
+  "id": "AW-M01CR",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Ali Shakersoureh, Seyed Abolfazl Mirdehghan, Majid Safarjohari & Hooshang Nosraty (2026)",
+  "source": "https://doi.org/10.1016/j.rineng.2026.112707",
+  "rights": "Published visible source text, selected facts and original arithmetic; exact reuse rights and raw data not verified.",
+  "access": "2026-12-30 ICT",
+  "duration_s": 1800,
+  "first_s": [
+    619,
+    745
+  ],
+  "volume_ml": [
+    36.4,
+    27
+  ],
+  "conditional_postfirst_s": [
+    1181,
+    1055
+  ],
+  "conditional_postfirst_ml_s": [
+    0.03082133784928027,
+    0.025592417061611375
+  ],
+  "conditional_volume_ratio": 1.348148148148148,
+  "conditional_postfirst_ratio": 1.20431523818484,
+  "actual_time_resolved_flow": null,
+  "actual_field_yield": null,
+  "accepted": null
+}

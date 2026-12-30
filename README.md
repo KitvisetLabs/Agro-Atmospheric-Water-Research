@@ -993,3 +993,12 @@ Use [CITATION.cff](CITATION.cff) for the owner-led original research repository 
 Five source-scope packets, accepted water/LCOW remains null.
 
 Navigation updated to source snapshot `6a5b9d2352a17db1fa418b8ccad445048841934c`: 444 packets, 446 record paths, 1,341 pinned files. [Machine navigation](docs/AW_RESEARCH_NAVIGATION_2026-12-29.json).
+
+## R64 water-machine evidence gates (2026-12-30 ICT)
+- [AW-M01CR: BRAID POST FIRST DROP RATE SCOPE](docs/AW_M01CR_BRAID_POST_FIRST_DROP_RATE_SCOPE.md) — Ali Shakersoureh, Seyed Abolfazl Mirdehghan, Majid Safarjohari & Hooshang Nosraty (2026) [source](https://doi.org/10.1016/j.rineng.2026.112707); Retrieve synchronized collection trace and field operation.
+- [AW-M02CS: LIU WHEEL THERMAL EFFICIENCY SCOPE](docs/AW_M02CS_LIU_WHEEL_THERMAL_EFFICIENCY_SCOPE.md) — Zhengmiao Liu, Shuai Du, Zhen Zhang, Boxiong Jiang & Ruzhu Wang (2026) [source](https://doi.org/10.1016/j.device.2026.101361); Obtain Eq definition and metered energy partition.
+- [AW-M03CX: PARK LOSS DIFFERENCE MASS SCOPE](docs/AW_M03CX_PARK_LOSS_DIFFERENCE_MASS_SCOPE.md) — Tae Hui Park et al. (2026) [source](https://doi.org/10.1016/j.polymertesting.2026.109367); Acquire paired mass accounting and separately observed loss endpoints.
+- [AW-M04CE: RUSSELL RANGE ENDPOINT UNPAIRED SCOPE](docs/AW_M04CE_RUSSELL_RANGE_ENDPOINT_UNPAIRED_SCOPE.md) — Matthew Russell, Alex Webster, Carl Abadam, Katelin Fisher, Stephanie Campbell, Carmen Atchley, Kana Radius, Paris Eisenman, Ashley Apodaca-Sparks, Astrid Gonzaga, Rui Liu, Patrick Hudson & Anjali Mulchandani (2025) [source](https://doi.org/10.1016/j.watres.2025.124213); Retrieve paired samples, detection censoring and independent quality criteria.
+- [AW-G03BU: HEYDARI COST ROW INTERNAL CLOSURE SCOPE](docs/AW_G03BU_HEYDARI_COST_ROW_INTERNAL_CLOSURE_SCOPE.md) — Ali Heydari, Masoud Goharimanesh, Hossein Sahabi & Hassan Feizi (2026) [source](https://doi.org/10.1016/j.egyr.2026.109889); Check original monetary base, cost equation, qualified annual production.
+
+Five source-scope packets; accepted water/LCOW remains null.

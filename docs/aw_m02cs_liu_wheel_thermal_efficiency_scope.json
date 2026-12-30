@@ -1,0 +1,17 @@
+{
+  "id": "AW-M02CS",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Zhengmiao Liu, Shuai Du, Zhen Zhang, Boxiong Jiang & Ruzhu Wang (2026)",
+  "source": "https://doi.org/10.1016/j.device.2026.101361",
+  "rights": "Publisher preview; exact equation/full supplement and reuse rights unverified.",
+  "access": "2026-12-30 ICT",
+  "reported_daily_L": 28.5,
+  "reported_SEC": 2.6,
+  "reported_efficiency": 0.262,
+  "conditional_numerator_kWh_L": 0.6812,
+  "conditional_day_numerator_kWh": 19.414200000000005,
+  "actual_efficiency_denominator": null,
+  "actual_electric_thermal_split": null,
+  "accepted": null
+}
