@@ -1,0 +1,16 @@
+{
+  "id": "AW-M02DU",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Fen Jiang, Qiongfen Yu, Ming Li et al. (2026)",
+  "source": "https://doi.org/10.1016/j.enconman.2025.120576",
+  "rights": "Publisher preview/abstract only, full paper unavailable without access. Exact reuse license not verified, selected factual data and original calculations only; no article text/figure or device procedure copied.",
+  "access": "2026-12-30 ICT",
+  "test_sec": 2.59,
+  "kunming_sec": 4.86,
+  "conditional_test_yield": 0.3861003861003861,
+  "conditional_kunming_yield": 0.20576131687242796,
+  "sec_ratio": 1.8764478764478767,
+  "actual_full_system_energy": null,
+  "accepted": null
+}

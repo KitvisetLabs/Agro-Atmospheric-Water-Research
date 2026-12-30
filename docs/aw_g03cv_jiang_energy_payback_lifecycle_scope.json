@@ -1,0 +1,18 @@
+{
+  "id": "AW-G03CV",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Fen Jiang, Qiongfen Yu, Ming Li et al. (2026)",
+  "source": "https://doi.org/10.1016/j.enconman.2025.120576",
+  "rights": "Publisher preview/abstract only, full paper unavailable without access. Exact reuse license not verified, selected factual data and original calculations only; no article text/figure or device procedure copied.",
+  "access": "2026-12-30 ICT",
+  "energy_payback_years": 6.72,
+  "reported_lifecycle_co2_ton": 35.84,
+  "actual_service_life": null,
+  "actual_capex": null,
+  "actual_opex": null,
+  "actual_lcow": null,
+  "synthetic_life_short": 5,
+  "synthetic_life_long": 10,
+  "accepted": null
+}

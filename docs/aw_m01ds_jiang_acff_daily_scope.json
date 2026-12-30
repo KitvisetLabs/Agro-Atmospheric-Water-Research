@@ -1,0 +1,15 @@
+{
+  "id": "AW-M01DS",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Fen Jiang, Qiongfen Yu, Ming Li et al. (2026)",
+  "source": "https://doi.org/10.1016/j.enconman.2025.120576",
+  "rights": "Publisher preview/abstract only, full paper unavailable without access. Exact reuse license not verified, selected factual data and original calculations only; no article text/figure or device procedure copied.",
+  "access": "2026-12-30 ICT",
+  "test_dwp": 0.96,
+  "kunming_dwp": 0.5,
+  "ratio": 0.5208333333333334,
+  "days_field": 6,
+  "actual_annual": null,
+  "accepted": null
+}
