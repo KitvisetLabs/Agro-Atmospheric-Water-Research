@@ -1,0 +1,113 @@
+{
+  "id": "AW-M02DD",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "evidence_class": "ACTUAL_ARCHIVE_API_READBACK_DERIVED_DAILY_MEAN_INPUT_PROXY",
+  "site": {
+    "name": "สวนสาระธรรมวาสนาบารมี",
+    "coordinates": [
+      15.6882795,
+      102.9898702
+    ],
+    "crs": "WGS84",
+    "scope": "Google Maps owner-designated public POI, not surveyed or device location",
+    "source": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/57d176913b382a9fa50d06de4a116fc28c793e18/datasets/m2-site-baseline/owner_designated_first_site_2026-12-30.json"
+  },
+  "sources": [
+    {
+      "creator": "ECMWF Copernicus Climate Change Service via Open-Meteo ERA5",
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=15.6882795&longitude=102.9898702&start_date=2025-04-01&end_date=2025-04-07&daily=temperature_2m_mean,relative_humidity_2m_mean&timezone=UTC&models=era5",
+      "docs": "https://open-meteo.com/en/docs/historical-weather-api",
+      "license": "https://open-meteo.com/en/license"
+    },
+    {
+      "creator": "ECMWF Copernicus Climate Change Service via Open-Meteo ERA5-Land",
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=15.6882795&longitude=102.9898702&start_date=2025-04-01&end_date=2025-04-07&daily=temperature_2m_mean,relative_humidity_2m_mean&timezone=UTC&models=era5_land",
+      "docs": "https://open-meteo.com/en/docs/historical-weather-api",
+      "license": "https://open-meteo.com/en/license"
+    },
+    {
+      "creator": "NASA POWER/MERRA-2",
+      "url": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M,RH2M&community=AG&longitude=102.9898702&latitude=15.6882795&start=20250401&end=20250407&format=JSON&time-standard=UTC",
+      "docs": "https://power.larc.nasa.gov/docs/services/api/temporal/daily/",
+      "api": "v2.10.6",
+      "redistribution": "derived aggregate only"
+    }
+  ],
+  "access": "2026-12-30 ICT",
+  "period": "2025-04-01 through 2025-04-07 UTC",
+  "days": 7,
+  "rows": [
+    {
+      "name": "ERA5",
+      "grid": [
+        15.75,
+        103
+      ],
+      "daily_mean_T_range": [
+        26.3,
+        31.8
+      ],
+      "daily_mean_RH_range": [
+        54,
+        71
+      ],
+      "rh_at_least_60": 2,
+      "proxy_range_g_m3": [
+        13.790455771595834,
+        20.53935135727747
+      ],
+      "proxy_mean_g_m3": 17.307218128160994
+    },
+    {
+      "name": "ERA5-Land",
+      "grid": [
+        15.700005,
+        103
+      ],
+      "daily_mean_T_range": [
+        25.7,
+        31.6
+      ],
+      "daily_mean_RH_range": [
+        51,
+        68
+      ],
+      "rh_at_least_60": 1,
+      "proxy_range_g_m3": [
+        12.660322288768626,
+        19.704681913304345
+      ],
+      "proxy_mean_g_m3": 15.816940078357701
+    },
+    {
+      "name": "NASA POWER MERRA2",
+      "api_point": [
+        15.688,
+        102.99
+      ],
+      "daily_mean_T_range": [
+        27.19,
+        33.06
+      ],
+      "daily_mean_RH_range": [
+        48.49,
+        62.2
+      ],
+      "rh_at_least_60": 1,
+      "proxy_range_g_m3": [
+        13.143909384018945,
+        19.61231979700246
+      ],
+      "proxy_mean_g_m3": 16.395168339204023
+    }
+  ],
+  "formula": "daily-mean T,RH inserted into approximate 216.7*RH/100*6.112*exp(17.62*T/(243.12+T))/(273.15+T); no hourly averaging; pressure enhancement omitted",
+  "formula_scope": "WMO CIMO guide p119 https://www.weather.gov/media/epz/mesonet/CWOP-WMO8.pdf#page=119; NOAA definition https://www.weather.gov/lmk/humidity; original conditional arithmetic",
+  "actual_site_measurements": null,
+  "actual_condensate": null,
+  "actual_energy": null,
+  "actual_potability": null,
+  "actual_LCOW": null,
+  "accepted": null
+}

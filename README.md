@@ -1097,3 +1097,5 @@ Navigation R74 source snapshot `33cfa8fc9cea11a27c2fa5f75797a5ab2dfaf2ec`: 499 p
 
 ## Designated KC site context (owner-directed)
 [Google Maps POI reference and scope](docs/KC_MAP_PIN_CONTEXT_2026-12-30.md) — WGS84 15.6882795°N, 102.9898702°E; not AWG test site or prior gridded climate proxy. Continue machine-first comparison; no site yield or parcel rights inferable.
+
+- [AW-M02DD Chulamani public POI machine input comparator](docs/AW_M02DD_CHULAMANI_POI_MACHINE_INPUT_SCOPE.md) — source-specific historical input difference; no measured machine/site output, see exact reproducible record.

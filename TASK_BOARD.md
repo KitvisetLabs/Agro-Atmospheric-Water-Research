@@ -1000,3 +1000,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - [AW-M03DH: zheng pe cycle projection scope](docs/AW_M03DH_ZHENG_PE_CYCLE_PROJECTION_SCOPE.md) — Jian Zheng, Chen Wang, Jin Qian, Youhong Guo & Zhe Qiang (2026); [primary](https://doi.org/10.1002/marc.70356); scope-only, accepted null.
 - [AW-M04CO: stanley outdoor bacterial scope](docs/AW_M04CO_STANLEY_OUTDOOR_BACTERIAL_SCOPE.md) — Garrett E. Stanley (2025 master's thesis); [primary](https://scholar.afit.edu/etd/8265/); scope-only, accepted null.
 - [AW-G03CE: fotia itemized capex scope](docs/AW_G03CE_FOTIA_ITEMIZED_CAPEX_SCOPE.md) — Antonio Fotia, Roberto Di Pietro, Roberta De Salvo, Davide La Rosa, Vincenza Brancato, Elpida Piperopoulos & Valeria Palomba (2026); [primary](https://doi.org/10.3390/en19184302); scope-only, accepted null.
+
+- [AW-M02DD Chulamani public POI machine input comparator](docs/AW_M02DD_CHULAMANI_POI_MACHINE_INPUT_SCOPE.md) — source-specific historical input difference; no measured machine/site output, see exact reproducible record.
