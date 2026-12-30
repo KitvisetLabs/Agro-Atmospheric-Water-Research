@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "3e35d943cfeeb1d8bfb9e3f5ec3bc65bcaff2faf",
-  "coverage": "474 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "7dd4e75e4da52e1cc9f4e2b3b4c3ce7c1b13a8b5",
+  "coverage": "479 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -5702,6 +5702,66 @@
       ],
       "scripts": [
         "scripts/aw_g03bz_aloraini_dispatch_accounting_comparator_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01CX",
+      "program": "AW-M01",
+      "document": "docs/AW_M01CX_LI_FOG_TRANSFER_SCOPE.md",
+      "records": [
+        "docs/aw_m01cx_li_fog_transfer_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01cx_li_fog_transfer_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02CY",
+      "program": "AW-M02",
+      "document": "docs/AW_M02CY_ALORAINI_CAPACITY_DELTA_CONFLICT.md",
+      "records": [
+        "docs/aw_m02cy_aloraini_capacity_delta_conflict.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02cy_aloraini_capacity_delta_conflict.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03DD",
+      "program": "AW-M03",
+      "document": "docs/AW_M03DD_PALOMBA_SORBENT_ANNUAL_SCOPE_CONFLICT.md",
+      "records": [
+        "docs/aw_m03dd_palomba_sorbent_annual_scope_conflict.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03dd_palomba_sorbent_annual_scope_conflict.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04CK",
+      "program": "AW-M04",
+      "document": "docs/AW_M04CK_HOSEINZADEH_MICROBIAL_JOINT_SCOPE.md",
+      "records": [
+        "docs/aw_m04ck_hoseinzadeh_microbial_joint_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04ck_hoseinzadeh_microbial_joint_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03CA",
+      "program": "AW-G03",
+      "document": "docs/AW_G03CA_ALORAINI_FIXED_BASELINE_SCOPE.md",
+      "records": [
+        "docs/aw_g03ca_aloraini_fixed_baseline_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03ca_aloraini_fixed_baseline_scope.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -14469,6 +14529,123 @@
         "actual_accepted_LCOW",
         "accepted"
       ]
+    },
+    {
+      "path": "docs/aw_m01cx_li_fog_transfer_scope.json",
+      "blob": "53478d881f7bef12100530daa95e94da15320839",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_curve_error_pp",
+        "reported_study_error_pp",
+        "conditional_range_gap_pp",
+        "reported_calibration_n",
+        "reported_curve_split_pp",
+        "reported_record_split_pp",
+        "actual_target_machine",
+        "actual_yield",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_m02cy_aloraini_capacity_delta_conflict.json",
+      "blob": "de390ea2db13633f6c4e2db250ac7f18e06f150c",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_usable_Wh",
+        "reported_annual_L",
+        "reported_ceiling_L",
+        "conditional_first_delta_L",
+        "conditional_last_delta_L",
+        "conditional_ceiling_gap_L",
+        "source_text_last_delta_under_L",
+        "source_conflict",
+        "actual_storage_sizing",
+        "actual_paid_LCOW",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_m03dd_palomba_sorbent_annual_scope_conflict.json",
+      "blob": "638d8cd8f5da67f3e9603c078e1679369d01740e",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_highlight_year_L_kg",
+        "reported_abstract_year_L_kg",
+        "conditional_abstract_over_highlight",
+        "reported_uptake_g_g",
+        "reported_working_capacity_g_g",
+        "actual_annual_qualified_water",
+        "actual_complete_cycle",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_m04ck_hoseinzadeh_microbial_joint_scope.json",
+      "blob": "acc35ee696d2264d52754de1b48b9e86b04e7351",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_HPC_fraction",
+        "reported_coliform_fraction",
+        "reported_joint_high_HPC_coliform_fraction",
+        "conditional_union_fraction",
+        "conditional_each_only_fraction",
+        "reported_acidity_abstract_approx",
+        "reported_acidity_results_approx",
+        "actual_common_sample_denominator",
+        "actual_disinfection_effectiveness",
+        "actual_potability",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_g03ca_aloraini_fixed_baseline_scope.json",
+      "blob": "2bfd8702e55d49a4ef9ba2bc356165189ba54901",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_fixed_model_L",
+        "reported_dynamic_model_L",
+        "conditional_gain_over_best_fixed",
+        "conditional_gain_over_nameplate_fixed",
+        "reported_usable_energy_kWh",
+        "assumed_dod",
+        "assumed_rte",
+        "assumed_eol_capacity",
+        "conditional_nominal_bol_kWh",
+        "conditional_nominal_eol_kWh",
+        "actual_machine_gain",
+        "actual_cost",
+        "accepted"
+      ]
     }
   ],
   "snapshot_blob_index": {
@@ -15902,6 +16079,21 @@
     "scripts/aw_m04cj_hoseinzadeh_condensate_overlap_scope.test.mjs": "d6497ffa29f78676ea415efe07b1f49a8f66d7d4",
     "docs/AW_G03BZ_ALORAINI_DISPATCH_ACCOUNTING_COMPARATOR_SCOPE.md": "08c6e7a0e41e022ecbd7bd13ce52e18b18c9dd38",
     "docs/aw_g03bz_aloraini_dispatch_accounting_comparator_scope.json": "4550ed987b7bc7ffce3d4aaeb8142efdd0dc0105",
-    "scripts/aw_g03bz_aloraini_dispatch_accounting_comparator_scope.test.mjs": "133f790522edbba66c68ebb18c08d58d0bc2e3da"
+    "scripts/aw_g03bz_aloraini_dispatch_accounting_comparator_scope.test.mjs": "133f790522edbba66c68ebb18c08d58d0bc2e3da",
+    "docs/AW_M01CX_LI_FOG_TRANSFER_SCOPE.md": "1a998dc8b475f8054b552894a1884df4d1b2ce47",
+    "docs/aw_m01cx_li_fog_transfer_scope.json": "53478d881f7bef12100530daa95e94da15320839",
+    "scripts/aw_m01cx_li_fog_transfer_scope.test.mjs": "a0ca3efa0b5412c2cd37111206b60d740b6372f0",
+    "docs/AW_M02CY_ALORAINI_CAPACITY_DELTA_CONFLICT.md": "c645bbf4203a09786f72e05864eebb4f59f6de40",
+    "docs/aw_m02cy_aloraini_capacity_delta_conflict.json": "de390ea2db13633f6c4e2db250ac7f18e06f150c",
+    "scripts/aw_m02cy_aloraini_capacity_delta_conflict.test.mjs": "c71dfbd5849f93f3b1a3d9c8f9494a9fb56a8eae",
+    "docs/AW_M03DD_PALOMBA_SORBENT_ANNUAL_SCOPE_CONFLICT.md": "b7058203d6e7b377e817b50f230ebc87ff43e2d3",
+    "docs/aw_m03dd_palomba_sorbent_annual_scope_conflict.json": "638d8cd8f5da67f3e9603c078e1679369d01740e",
+    "scripts/aw_m03dd_palomba_sorbent_annual_scope_conflict.test.mjs": "33a3ff80c5746612ee06e757eb53b0a50bff1298",
+    "docs/AW_M04CK_HOSEINZADEH_MICROBIAL_JOINT_SCOPE.md": "f6b690c7befe08077ffbac521f87e63a0d9c7e70",
+    "docs/aw_m04ck_hoseinzadeh_microbial_joint_scope.json": "acc35ee696d2264d52754de1b48b9e86b04e7351",
+    "scripts/aw_m04ck_hoseinzadeh_microbial_joint_scope.test.mjs": "73b063dadb6b4d6be51f84044873d0342025b42d",
+    "docs/AW_G03CA_ALORAINI_FIXED_BASELINE_SCOPE.md": "31399ecb34508541ba6c9e50fca3e222d3495b49",
+    "docs/aw_g03ca_aloraini_fixed_baseline_scope.json": "2bfd8702e55d49a4ef9ba2bc356165189ba54901",
+    "scripts/aw_g03ca_aloraini_fixed_baseline_scope.test.mjs": "e7d93078ef62ee228bfc074a2199740914a548c9"
   }
 }
