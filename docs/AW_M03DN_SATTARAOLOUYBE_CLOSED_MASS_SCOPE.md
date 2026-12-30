@@ -1,0 +1,6 @@
+# AW-M03DN — SATTARAOLOUYBE CLOSED MASS SCOPE
+Research-owner: Kanutsanan Pongpanna · 2026-12-30 ICT. Ali Sattaraolouybe, Mohammad Reza Mohammadizadeh, Fatemeh Serkani, Asma Eskandarli, Mostafa Parandin (2026), [primary article](https://doi.org/10.1038/s41598-026-74740-9) ([article-in-press PDF](https://www.nature.com/articles/s41598-026-74740-9_reference.pdf)). Article in Press, CC BY-NC-ND 4.0; citation, numerical facts and independent calculations only; no article prose, figures, tables, manufacturing instructions or licensed material copied.
+
+PDF p11/13: 5h closed desorption-driven condensation mass46.40g versus29.76g; relative +55.91%, theoretical available51.90g gives 89.40% versus57.34%, 5.50g gap (not measured leakage). Authors explicitly describe powered condenser cooling and heating, idealized scope. No new sorption-from-air amount, complete energy or field usable yield; no passive water claim.
+
+Machine-first next: actual paired capture, collected qualified water, full energy, cost and lifetime. [Owner public POI context](KC_MAP_PIN_CONTEXT_2026-12-30.md) is not the experiment site. No commissioning or local acceptance. [Record](aw_m03dn_sattaraolouybe_closed_mass_scope.json) / [offline test](../scripts/aw_m03dn_sattaraolouybe_closed_mass_scope.test.mjs).

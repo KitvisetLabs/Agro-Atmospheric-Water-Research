@@ -1,0 +1,6 @@
+# AW-G03CK — SATTARAOLOUYBE COST SCOPE
+Research-owner: Kanutsanan Pongpanna · 2026-12-30 ICT. Ali Sattaraolouybe, Mohammad Reza Mohammadizadeh, Fatemeh Serkani, Asma Eskandarli, Mostafa Parandin (2026), [primary article](https://doi.org/10.1038/s41598-026-74740-9) ([article-in-press PDF](https://www.nature.com/articles/s41598-026-74740-9_reference.pdf)). Article in Press, CC BY-NC-ND 4.0; citation, numerical facts and independent calculations only; no article prose, figures, tables, manufacturing instructions or licensed material copied.
+
+PDF pp11/13–15 gives closed condensation mass ratio 1.5591 and qualitative lower fabrication complexity, no matched installed cost, energy, lifetime or water acceptance. Conditional same-window equal quality unit-cost index .6414 if total cost same; total cost ratio 1.6 reverses apparent benefit. Illustrative only, not real LCOW or cheapest device. Next compare installed whole-device cost under matched venue, water quality and operating conditions.
+
+Machine-first next: actual paired capture, collected qualified water, full energy, cost and lifetime. [Owner public POI context](KC_MAP_PIN_CONTEXT_2026-12-30.md) is not the experiment site. No commissioning or local acceptance. [Record](aw_g03ck_sattaraolouybe_cost_scope.json) / [offline test](../scripts/aw_g03ck_sattaraolouybe_cost_scope.test.mjs).

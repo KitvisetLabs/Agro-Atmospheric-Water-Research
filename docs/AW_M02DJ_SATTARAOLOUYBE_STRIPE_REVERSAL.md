@@ -1,0 +1,6 @@
+# AW-M02DJ — SATTARAOLOUYBE STRIPE REVERSAL
+Research-owner: Kanutsanan Pongpanna · 2026-12-30 ICT. Ali Sattaraolouybe, Mohammad Reza Mohammadizadeh, Fatemeh Serkani, Asma Eskandarli, Mostafa Parandin (2026), [primary article](https://doi.org/10.1038/s41598-026-74740-9) ([article-in-press PDF](https://www.nature.com/articles/s41598-026-74740-9_reference.pdf)). Article in Press, CC BY-NC-ND 4.0; citation, numerical facts and independent calculations only; no article prose, figures, tables, manufacturing instructions or licensed material copied.
+
+PDF p11: comparison of hybrid striped versus eight-point pattern at 60° gives ratio 1.2284, at 30° 0.6660, direction reverses within the specific artificial-fog setup. Published uncertainty labels ±.0015/.0020 and ±.0018/.0017 respectively, both p<.01; no independent raw data. Do not transfer angle, mechanism or area scaling to actual field equipment.
+
+Machine-first next: actual paired capture, collected qualified water, full energy, cost and lifetime. [Owner public POI context](KC_MAP_PIN_CONTEXT_2026-12-30.md) is not the experiment site. No commissioning or local acceptance. [Record](aw_m02dj_sattaraolouybe_stripe_reversal.json) / [offline test](../scripts/aw_m02dj_sattaraolouybe_stripe_reversal.test.mjs).

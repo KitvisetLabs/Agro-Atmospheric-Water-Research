@@ -1,0 +1,6 @@
+# AW-M04CU — SATTARAOLOUYBE STORAGE WEAR SCOPE
+Research-owner: Kanutsanan Pongpanna · 2026-12-30 ICT. Ali Sattaraolouybe, Mohammad Reza Mohammadizadeh, Fatemeh Serkani, Asma Eskandarli, Mostafa Parandin (2026), [primary article](https://doi.org/10.1038/s41598-026-74740-9) ([article-in-press PDF](https://www.nature.com/articles/s41598-026-74740-9_reference.pdf)). Article in Press, CC BY-NC-ND 4.0; citation, numerical facts and independent calculations only; no article prose, figures, tables, manufacturing instructions or licensed material copied.
+
+PDF stability section pp13–14: ambient storage >90d with <3° contact-angle change; consecutive artificial fog cycles report approximately −10°/+10° angle shifts, unlike 5h closed condensation trial. Conditional contrast 67.3→47.3° if initial and shifted values match, not measured paired history or wear lifetime. Raman surface characterization is not leachate or microbiological water quality; no accepted water safety.
+
+Machine-first next: actual paired capture, collected qualified water, full energy, cost and lifetime. [Owner public POI context](KC_MAP_PIN_CONTEXT_2026-12-30.md) is not the experiment site. No commissioning or local acceptance. [Record](aw_m04cu_sattaraolouybe_storage_wear_scope.json) / [offline test](../scripts/aw_m04cu_sattaraolouybe_storage_wear_scope.test.mjs).

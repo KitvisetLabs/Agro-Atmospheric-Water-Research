@@ -1,0 +1,20 @@
+{
+  "id": "AW-M03DN",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Ali Sattaraolouybe, Mohammad Reza Mohammadizadeh, Fatemeh Serkani, Asma Eskandarli, Mostafa Parandin (2026)",
+  "source": "https://doi.org/10.1038/s41598-026-74740-9",
+  "rights": "Article in Press, CC BY-NC-ND 4.0; citation, numerical facts and independent calculations only; no article prose, figures, tables, manufacturing instructions or licensed material copied.",
+  "access": "2026-12-30 ICT",
+  "star_g": 46.4,
+  "control_g": 29.76,
+  "theoretical_available_g": 51.9,
+  "elapsed_h": 5,
+  "relative_gain": 0.5591397849462365,
+  "star_fraction": 0.8940269749518305,
+  "control_fraction": 0.5734104046242775,
+  "conditional_uncollected_g": 5.5,
+  "actual_air_capture_mass": null,
+  "actual_full_energy": null,
+  "accepted": null
+}

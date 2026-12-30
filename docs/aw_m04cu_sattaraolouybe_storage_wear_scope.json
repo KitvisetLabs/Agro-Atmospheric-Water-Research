@@ -1,0 +1,23 @@
+{
+  "id": "AW-M04CU",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Ali Sattaraolouybe, Mohammad Reza Mohammadizadeh, Fatemeh Serkani, Asma Eskandarli, Mostafa Parandin (2026)",
+  "source": "https://doi.org/10.1038/s41598-026-74740-9",
+  "rights": "Article in Press, CC BY-NC-ND 4.0; citation, numerical facts and independent calculations only; no article prose, figures, tables, manufacturing instructions or licensed material copied.",
+  "access": "2026-12-30 ICT",
+  "initial_contact_angle_deg": [
+    101.3,
+    34
+  ],
+  "storage_days": 90,
+  "reported_storage_change_abs_lt_deg": 3,
+  "reported_fog_hydrophobic_decrease_approx_deg": 10,
+  "reported_fog_hydrophilic_increase_approx_deg": 10,
+  "conditional_initial_contrast": 67.3,
+  "conditional_post_fog_contrast": 47.3,
+  "closed_test_h": 5,
+  "chemical_leachate": null,
+  "microbial_panel": null,
+  "accepted": null
+}
