@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "b8233e1131c5d9b10400b7a008aade3f2565ff04",
-  "coverage": "570 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "546326741f5bb6f82e36592e72edd7027e03b111",
+  "coverage": "575 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -6854,6 +6854,66 @@
       ],
       "scripts": [
         "scripts/aw_g03cs_kanooni_plate_only_lifetime_tradeoff.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01DQ",
+      "program": "AW-M01",
+      "document": "docs/AW_M01DQ_LI_FOG_DATA_PROVENANCE_SCOPE.md",
+      "records": [
+        "docs/aw_m01dq_li_fog_data_provenance_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01dq_li_fog_data_provenance_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02DS",
+      "program": "AW-M02",
+      "document": "docs/AW_M02DS_LI_FOG_LABEL_GRANULARITY_SCOPE.md",
+      "records": [
+        "docs/aw_m02ds_li_fog_label_granularity_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02ds_li_fog_label_granularity_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03DW",
+      "program": "AW-M03",
+      "document": "docs/AW_M03DW_LI_FOG_TRANSFER_ERROR_SCOPE.md",
+      "records": [
+        "docs/aw_m03dw_li_fog_transfer_error_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03dw_li_fog_transfer_error_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04DD",
+      "program": "AW-M04",
+      "document": "docs/AW_M04DD_LI_FOG_CALIBRATION_SPLIT_SCOPE.md",
+      "records": [
+        "docs/aw_m04dd_li_fog_calibration_split_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04dd_li_fog_calibration_split_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03CT",
+      "program": "AW-G03",
+      "document": "docs/AW_G03CT_LI_FOG_VALIDATION_COST_BOUNDARY.md",
+      "records": [
+        "docs/aw_g03ct_li_fog_validation_cost_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03ct_li_fog_validation_cost_boundary.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -17906,6 +17966,126 @@
         "conditional_qualified_cost_ratio"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01dq_li_fog_data_provenance_scope.json",
+      "blob": "2df9bb534526c879773742f2483b4ca7edf7f7f7",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "initial",
+        "retained",
+        "direct",
+        "digitized",
+        "interpolated",
+        "excluded",
+        "excluded_passive",
+        "excluded_single",
+        "digitized_share",
+        "actual_farm_output",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02ds_li_fog_label_granularity_scope.json",
+      "blob": "0337ae3f5b0f6276bbcf529dab97e23d7a4aa869",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "specific",
+        "repeated_curve_labels",
+        "total",
+        "curve_count_s2",
+        "conditional_repetition_ratio",
+        "curves_s1",
+        "curves_s3",
+        "curves_s4",
+        "actual_independent_labels",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03dw_li_fog_transfer_error_scope.json",
+      "blob": "b754061f6c9b4b3d7853cf65dd1f45db3cdeb05a",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "loco_min_pp",
+        "loco_max_pp",
+        "loso_min_pp",
+        "loso_max_pp",
+        "conditional_range_edge_ratio",
+        "within_rmse_min",
+        "within_rmse_max",
+        "actual_target_validation",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04dd_li_fog_calibration_split_scope.json",
+      "blob": "f376b6f3e868192791c20170dbb8a755ab95d215",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "target_calibration_n",
+        "curve_min_pp",
+        "curve_max_pp",
+        "record_min_pp",
+        "record_max_pp",
+        "upper_edge_difference_pp",
+        "source_plus_target_consistent_gain",
+        "coverage_validated",
+        "qualified_water",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03ct_li_fog_validation_cost_boundary.json",
+      "blob": "fd98c51d993d807163052a2f02ea6304cbbf477b",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "curves_total",
+        "specific_curves",
+        "initial_predictors",
+        "post_temp_candidate_pool",
+        "actual_final_feature_count",
+        "calibration_n_example",
+        "actual_sampling_cost",
+        "actual_qualified_yield",
+        "actual_lcow",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -19627,6 +19807,21 @@
     "scripts/aw_m04dc_kanooni_water_quality_boundary.test.mjs": "4cd8efcab4d059da2f0df4008d9ed4b4231f7a9f",
     "docs/AW_G03CS_KANOONI_PLATE_ONLY_LIFETIME_TRADEOFF.md": "9c77b8b68c39e2dd27566af041aae51dd26103b6",
     "docs/aw_g03cs_kanooni_plate_only_lifetime_tradeoff.json": "438cad13ad490d9b9daebd3cfeaa79788ca7f541",
-    "scripts/aw_g03cs_kanooni_plate_only_lifetime_tradeoff.test.mjs": "ab379a7a42f99098708d61593b961909bc7f838f"
+    "scripts/aw_g03cs_kanooni_plate_only_lifetime_tradeoff.test.mjs": "ab379a7a42f99098708d61593b961909bc7f838f",
+    "docs/AW_M01DQ_LI_FOG_DATA_PROVENANCE_SCOPE.md": "97ce759f7d89b4e61bfbd0289a3dda6310fdc412",
+    "docs/aw_m01dq_li_fog_data_provenance_scope.json": "2df9bb534526c879773742f2483b4ca7edf7f7f7",
+    "scripts/aw_m01dq_li_fog_data_provenance_scope.test.mjs": "627a5a6af8fe9b89ac0d80a9b45554afa45756e1",
+    "docs/AW_M02DS_LI_FOG_LABEL_GRANULARITY_SCOPE.md": "8ec0deeead72d514dc3c6de08a12b496ac0c3537",
+    "docs/aw_m02ds_li_fog_label_granularity_scope.json": "0337ae3f5b0f6276bbcf529dab97e23d7a4aa869",
+    "scripts/aw_m02ds_li_fog_label_granularity_scope.test.mjs": "3ac74a457f30cc461aae085667cf3013e65e4fe5",
+    "docs/AW_M03DW_LI_FOG_TRANSFER_ERROR_SCOPE.md": "f932ecd990b902098f27dc8d3f05096da2ed3437",
+    "docs/aw_m03dw_li_fog_transfer_error_scope.json": "b754061f6c9b4b3d7853cf65dd1f45db3cdeb05a",
+    "scripts/aw_m03dw_li_fog_transfer_error_scope.test.mjs": "97527a608907897f97271c4c714aabc712b723d4",
+    "docs/AW_M04DD_LI_FOG_CALIBRATION_SPLIT_SCOPE.md": "9b001b4aa876a4115f9e5bd307c7464ff1e2a217",
+    "docs/aw_m04dd_li_fog_calibration_split_scope.json": "f376b6f3e868192791c20170dbb8a755ab95d215",
+    "scripts/aw_m04dd_li_fog_calibration_split_scope.test.mjs": "3e3bbe002c962c78685338d0c73a2c9febeeef0e",
+    "docs/AW_G03CT_LI_FOG_VALIDATION_COST_BOUNDARY.md": "1935bff8f7681e4e20e11964281bfa1e39d1544f",
+    "docs/aw_g03ct_li_fog_validation_cost_boundary.json": "fd98c51d993d807163052a2f02ea6304cbbf477b",
+    "scripts/aw_g03ct_li_fog_validation_cost_boundary.test.mjs": "ed7776a47408a7495f9f46149347a2fcc729eded"
   }
 }
