@@ -1046,3 +1046,5 @@ Navigation R67 source snapshot `9796f213e4ec30dba8dab3e913058f9b06bcc0db`: 464 p
 - [AW-G03BY: SIX DAY CONTIGUOUS STARTUP SCOPE](docs/AW_G03BY_SIX_DAY_CONTIGUOUS_STARTUP_SCOPE.md) — Open-Meteo/Copernicus ERA5 and NASA Langley POWER Hourly v2.10.6 (accessed 2026-12-30 ICT) [source](https://open-meteo.com/en/docs/historical-weather-api?models=era5); Measure actual startup delays, duty, energy, qualified water and actual cost; no sizing advice.
 
 Five source-scope packets; public input reused, accepted water/LCOW remains null.
+
+Navigation R68 source snapshot `370bd966b8ce87bce3a44befef7e46fe8d0096a6`: 469 packets, 471 record paths and 1,416 pinned files. [Machine navigation](docs/AW_RESEARCH_NAVIGATION_2026-12-29.json).

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "9796f213e4ec30dba8dab3e913058f9b06bcc0db",
-  "coverage": "464 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "370bd966b8ce87bce3a44befef7e46fe8d0096a6",
+  "coverage": "469 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -5582,6 +5582,66 @@
       ],
       "scripts": [
         "scripts/aw_g03bx_six_day_raw_window_cost_sensitivity.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01CV",
+      "program": "AW-M01",
+      "document": "docs/AW_M01CV_KORD_EVENT_OVERLAP_LOWER_BOUND_SCOPE.md",
+      "records": [
+        "docs/aw_m01cv_kord_event_overlap_lower_bound_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01cv_kord_event_overlap_lower_bound_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02CW",
+      "program": "AW-M02",
+      "document": "docs/AW_M02CW_SIX_DAY_TIMESTAMP_SHIFT_SCOPE.md",
+      "records": [
+        "docs/aw_m02cw_six_day_timestamp_shift_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02cw_six_day_timestamp_shift_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03DB",
+      "program": "AW-M03",
+      "document": "docs/AW_M03DB_ZHANG_MPMH_DAILY_YIELD_SCOPE.md",
+      "records": [
+        "docs/aw_m03db_zhang_mpmh_daily_yield_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03db_zhang_mpmh_daily_yield_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04CI",
+      "program": "AW-M04",
+      "document": "docs/AW_M04CI_KAPLAN_NONDETECT_NUMERIC_SCOPE.md",
+      "records": [
+        "docs/aw_m04ci_kaplan_nondetect_numeric_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04ci_kaplan_nondetect_numeric_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03BY",
+      "program": "AW-G03",
+      "document": "docs/AW_G03BY_SIX_DAY_CONTIGUOUS_STARTUP_SCOPE.md",
+      "records": [
+        "docs/aw_g03by_six_day_contiguous_startup_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03by_six_day_contiguous_startup_scope.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -14107,6 +14167,122 @@
         "actual_accepted_LCOW",
         "accepted"
       ]
+    },
+    {
+      "path": "docs/aw_m01cv_kord_event_overlap_lower_bound_scope.json",
+      "blob": "cb1a5a1c409e5a3c1bc3bf2226b60067e983307c",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "field_count",
+        "simulated_counts",
+        "conditional_min_model_only",
+        "synthetic_overlap_if_all_observed",
+        "synthetic_overlap_if_some_missing",
+        "conditional_sim_only_overlap30",
+        "conditional_obs_only_overlap30",
+        "actual_event_overlap",
+        "actual_paired_false_positives",
+        "actual_field_yield",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_m02cw_six_day_timestamp_shift_scope.json",
+      "blob": "dd3af106561b6bb041b21bac21b36cdd1795642c",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "source_packet",
+        "strict_thresholds",
+        "records",
+        "per_day",
+        "aggregate",
+        "actual_physical_time_alignment",
+        "actual_machine_operation",
+        "actual_yield",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_m03db_zhang_mpmh_daily_yield_scope.json",
+      "blob": "3bc585c25f05996a3f0b2a753d8f6a58aeb3b02e",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_uptake_g_g",
+        "reported_fraction",
+        "reported_lab_daily_yield_g_g",
+        "reported_outdoor_daily_yield_g_g",
+        "reported_comparator_multiple",
+        "conditional_outdoor_lab_ratio",
+        "conditional_comparator_g_g",
+        "actual_same_conditions",
+        "actual_comparator_direct",
+        "actual_qualified_yield",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_m04ci_kaplan_nondetect_numeric_scope.json",
+      "blob": "0a2fdfa7e6f0330af28f183c63a2bedad27e3689",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_most_detection_limit_ug_L",
+        "reported_alcohol_detection_limit_ug_L",
+        "reported_LiCl_dichloromethane_first_ug_L",
+        "reported_LiCl_dichloromethane_second",
+        "reported_CaCl2_first_ug_L",
+        "reported_CaCl2_second",
+        "conditional_Li_reported_below_generic",
+        "actual_compound_specific_limit",
+        "actual_nondetect_concentration",
+        "actual_potability",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_g03by_six_day_contiguous_startup_scope.json",
+      "blob": "673464ec2ea574191256eafe4d2628994d9b91b5",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "source_packet",
+        "per_day",
+        "aggregate",
+        "toy_equal_cost_ratio_post1",
+        "toy_equal_cost_ratio_post2",
+        "actual_startup_duration",
+        "actual_machine_operation",
+        "actual_accepted_LCOW",
+        "accepted"
+      ]
     }
   ],
   "snapshot_blob_index": {
@@ -15510,6 +15686,21 @@
     "scripts/aw_m04ch_kaplan_equal_aliquot_concentration_scope.test.mjs": "a2799173152a368c092a25b02fb1126c922ecd16",
     "docs/AW_G03BX_SIX_DAY_RAW_WINDOW_COST_SENSITIVITY.md": "d4eb1a257e51a0ead5acc8638c14ee3784b49913",
     "docs/aw_g03bx_six_day_raw_window_cost_sensitivity.json": "8260ec6a897bf8a723bc8ebde0ce2020a8af0743",
-    "scripts/aw_g03bx_six_day_raw_window_cost_sensitivity.test.mjs": "79334237413f139be32b442c302b7080692b2f29"
+    "scripts/aw_g03bx_six_day_raw_window_cost_sensitivity.test.mjs": "79334237413f139be32b442c302b7080692b2f29",
+    "docs/AW_M01CV_KORD_EVENT_OVERLAP_LOWER_BOUND_SCOPE.md": "d7ac85f907f9faf748ff202f434ad01402ecf98c",
+    "docs/aw_m01cv_kord_event_overlap_lower_bound_scope.json": "cb1a5a1c409e5a3c1bc3bf2226b60067e983307c",
+    "scripts/aw_m01cv_kord_event_overlap_lower_bound_scope.test.mjs": "c86c9c922340ddef139277f8319ed0195b9127f6",
+    "docs/AW_M02CW_SIX_DAY_TIMESTAMP_SHIFT_SCOPE.md": "d53786974e8a7fe3b491a80d6a9c773aecc85ebb",
+    "docs/aw_m02cw_six_day_timestamp_shift_scope.json": "dd3af106561b6bb041b21bac21b36cdd1795642c",
+    "scripts/aw_m02cw_six_day_timestamp_shift_scope.test.mjs": "cde140c9cd4fa3b62c1c73fd7167ea685fd6c9c8",
+    "docs/AW_M03DB_ZHANG_MPMH_DAILY_YIELD_SCOPE.md": "2a1d9dc2df4f2bb89a6b2ab1a971df8d2e1cc71c",
+    "docs/aw_m03db_zhang_mpmh_daily_yield_scope.json": "3bc585c25f05996a3f0b2a753d8f6a58aeb3b02e",
+    "scripts/aw_m03db_zhang_mpmh_daily_yield_scope.test.mjs": "7dd71d751eb74d2ce11a0076cf3be31fe5c2fbf4",
+    "docs/AW_M04CI_KAPLAN_NONDETECT_NUMERIC_SCOPE.md": "78239a508f26a1643fa7712c3d8ecc3c3e27853c",
+    "docs/aw_m04ci_kaplan_nondetect_numeric_scope.json": "0a2fdfa7e6f0330af28f183c63a2bedad27e3689",
+    "scripts/aw_m04ci_kaplan_nondetect_numeric_scope.test.mjs": "17d6f28dd59ae66ad3220707de15dd8e231e023b",
+    "docs/AW_G03BY_SIX_DAY_CONTIGUOUS_STARTUP_SCOPE.md": "af672dd0b8430cecc52273748fdd78c84bdbea11",
+    "docs/aw_g03by_six_day_contiguous_startup_scope.json": "673464ec2ea574191256eafe4d2628994d9b91b5",
+    "scripts/aw_g03by_six_day_contiguous_startup_scope.test.mjs": "2cdc44851db8cd877144d85de87c6732376ac435"
   }
 }
