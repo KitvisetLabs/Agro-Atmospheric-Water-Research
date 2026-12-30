@@ -1417,3 +1417,10 @@ R55 overlap note: AW-M02CI in R54 repeated the forced/natural comparator arithme
 - [AW-M03DE: xu hphm material energy scope](docs/AW_M03DE_XU_HPHM_MATERIAL_ENERGY_SCOPE.md) — Wan-Chuan Xu, Rui Jin, Wei-Wei Fang et al. (2026); [primary](https://doi.org/10.1038/s41467-026-79345-4); scope-only, accepted null.
 - [AW-M04CL: hoseinzadeh turbidity scope](docs/AW_M04CL_HOSEINZADEH_TURBIDITY_SCOPE.md) — Edris Hoseinzadeh, Aida Zendeh-Nam & Ahmad Parchekani (2026); [primary](https://doi.org/10.1016/j.dwt.2026.101712); scope-only, accepted null.
 - [AW-G03CB: aloraini dcf replay scope](docs/AW_G03CB_ALORAINI_DCF_REPLAY_SCOPE.md) — Saleh A. Aloraini (2026); [primary](https://doi.org/10.1016/j.dwt.2026.101957); scope-only, accepted null.
+
+## 2026-12-30 R72 evidence, next actions
+- [AW-M01CZ: nie dual mode baseline scope](docs/AW_M01CZ_NIE_DUAL_MODE_BASELINE_SCOPE.md) — Shijin Nie, Chongting Xia, Kang Yuan, Lizhan Bai & Yonglong Zhang (2026); [primary](https://doi.org/10.1016/j.jcis.2026.141241); scope-only, accepted null.
+- [AW-M02DA: matzen electric cycle scope](docs/AW_M02DA_MATZEN_ELECTRIC_CYCLE_SCOPE.md) — Johannes Max Matzen & Paul Kohlenbach (2026 preprint); [primary](https://doi.org/10.2139/ssrn.7583158); scope-only, accepted null.
+- [AW-M03DF: zhong film lag scope](docs/AW_M03DF_ZHONG_FILM_LAG_SCOPE.md) — Fu-Yao Zhong, Chao-Yang Guo, Zai-Dong Shao, Lu-Bing Zhong, George Zheng Chen, Yaoyao Zheng, John L. Zhou, Yu-Ming Zheng & Jun He (2026); [primary](https://doi.org/10.1002/advs.78196); scope-only, accepted null.
+- [AW-M04CM: han organic censor scope](docs/AW_M04CM_HAN_ORGANIC_CENSOR_SCOPE.md) — Ruiheng Han, Xianzhang Wu, Yuan Zhu, Weiqing Yang, Jianshan Chen, Yan Qing, Peng Xiao & Tao Chen (2026); [primary](https://doi.org/10.1038/s41467-026-71259-5); scope-only, accepted null.
+- [AW-G03CC: aloraini dcf naive solar scope](docs/AW_G03CC_ALORAINI_DCF_NAIVE_SOLAR_SCOPE.md) — Saleh A. Aloraini (2026); [primary](https://doi.org/10.1016/j.dwt.2026.101957); scope-only, accepted null.

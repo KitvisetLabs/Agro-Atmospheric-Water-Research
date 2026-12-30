@@ -1,0 +1,20 @@
+{
+  "id": "AW-M01CZ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Shijin Nie, Chongting Xia, Kang Yuan, Lizhan Bai & Yonglong Zhang (2026)",
+  "source": "https://doi.org/10.1016/j.jcis.2026.141241",
+  "rights": "Primary published abstract/author metadata; full methods/terms not retrieved; original arithmetic.",
+  "access": "2026-12-30 ICT",
+  "reported_hourly_kg_m2": 0.116,
+  "reported_gain_over_bare_fraction": 2.14,
+  "reported_night_factor_over_RC": 1.7,
+  "reported_condensation_efficiency": 0.773,
+  "reported_accelerated_UV_h": 500,
+  "conditional_bare_hourly_kg_m2": 0.03694267515923567,
+  "conditional_full24h_kg_m2": 2.784,
+  "actual_24h_window": null,
+  "actual_lifetime_years": null,
+  "actual_qualified_volume": null,
+  "accepted": null
+}

@@ -1,0 +1,30 @@
+{
+  "id": "AW-M03DF",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Fu-Yao Zhong, Chao-Yang Guo, Zai-Dong Shao, Lu-Bing Zhong, George Zheng Chen, Yaoyao Zheng, John L. Zhou, Yu-Ming Zheng & Jun He (2026)",
+  "source": "https://doi.org/10.1002/advs.78196",
+  "rights": "Primary published article, original arithmetic; source raw/supporting material not imported.",
+  "access": "2026-12-30 ICT",
+  "reported_film_thickness_mm": [
+    0.14,
+    0.46
+  ],
+  "reported_lag_min": [
+    13,
+    2
+  ],
+  "reference_thickness_mm": 0.1,
+  "conditional_normalized_lag_min": [
+    6.63265306122449,
+    0.0945179584120983
+  ],
+  "conditional_D_cm2_s": [
+    4.188034188034189e-8,
+    0.0000029388888888888885
+  ],
+  "conditional_D_ratio": 70.17346938775509,
+  "actual_intrinsic_molecular_diffusion": null,
+  "actual_condensed_yield": null,
+  "accepted": null
+}

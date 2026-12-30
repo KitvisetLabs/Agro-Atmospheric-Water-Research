@@ -1,0 +1,23 @@
+{
+  "id": "AW-M04CM",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Ruiheng Han, Xianzhang Wu, Yuan Zhu, Weiqing Yang, Jianshan Chen, Yan Qing, Peng Xiao & Tao Chen (2026)",
+  "source": "https://doi.org/10.1038/s41467-026-71259-5",
+  "rights": "Primary Nature Communications article; factual reporting, no raw spectra or protected materials copied.",
+  "access": "2026-12-30 ICT",
+  "reported_TOC_upper_mg_L": 5,
+  "reported_TOC_relation": "strict_less_than",
+  "reported_glycerol_vapor_FTIR_non_detect": true,
+  "reported_glycerol_GCMS_non_detect": true,
+  "reported_ICP_scope": "selected elemental analysis",
+  "conditional_TOC_interval_mg_L": [
+    0,
+    5
+  ],
+  "actual_TOC_numeric": null,
+  "actual_detection_limits": null,
+  "actual_microbial_status": null,
+  "actual_potability": null,
+  "accepted": null
+}
