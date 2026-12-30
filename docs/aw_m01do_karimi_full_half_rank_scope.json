@@ -1,0 +1,19 @@
+{
+  "id": "AW-M01DO",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Faezeh Karimi and Ali Akbar Gharehaghaji (2026)",
+  "source": "https://doi.org/10.1038/s41598-026-79918-9",
+  "rights": "Article in Press 10 Nov 2026; exact reuse license not independently verified this pass. Selected factual measurements and original calculations only, no chart/table/text reproduction.",
+  "access": "2026-12-30 ICT",
+  "full_30048": 39.33,
+  "full_50096": 35.06,
+  "full_ref": 25.61,
+  "half_30048": 17.2,
+  "half_50096": 17.67,
+  "half_ref": 12.56,
+  "full_relative_gain": 0.5357282311597031,
+  "half_relative_gain": 0.3694267515923566,
+  "actual_field_rank": null,
+  "accepted": null
+}

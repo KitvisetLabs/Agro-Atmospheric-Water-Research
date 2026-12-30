@@ -1,0 +1,20 @@
+{
+  "id": "AW-M04DB",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Faezeh Karimi and Ali Akbar Gharehaghaji (2026)",
+  "source": "https://doi.org/10.1038/s41598-026-79918-9",
+  "rights": "Article in Press 10 Nov 2026; exact reuse license not independently verified this pass. Selected factual measurements and original calculations only, no chart/table/text reproduction.",
+  "access": "2026-12-30 ICT",
+  "reported_dynamic_angle_range": [
+    83.04,
+    85.62
+  ],
+  "reported_full_onset_r2": 0.9487,
+  "reported_half_onset_r2": 0.7725,
+  "conditional_r2_difference": 0.17620000000000002,
+  "actual_fiber_leachate": null,
+  "actual_microbiology": null,
+  "actual_potability": null,
+  "accepted": null
+}

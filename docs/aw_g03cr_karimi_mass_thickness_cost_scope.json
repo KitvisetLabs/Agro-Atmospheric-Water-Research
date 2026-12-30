@@ -1,0 +1,25 @@
+{
+  "id": "AW-G03CR",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Faezeh Karimi and Ali Akbar Gharehaghaji (2026)",
+  "source": "https://doi.org/10.1038/s41598-026-79918-9",
+  "rights": "Article in Press 10 Nov 2026; exact reuse license not independently verified this pass. Selected factual measurements and original calculations only, no chart/table/text reproduction.",
+  "access": "2026-12-30 ICT",
+  "reported_harp_thickness_mm": 3.03,
+  "reported_reference_thickness_mm": 13.49,
+  "harp_areal_mass_range": [
+    526.1,
+    596.8
+  ],
+  "ref_areal_mass": 595.3,
+  "conditional_thickness_ratio": 0.22461082283172717,
+  "conditional_mass_ratio_range": [
+    0.883756089366706,
+    1.0025197379472535
+  ],
+  "actual_installed_cost": null,
+  "actual_service_life": null,
+  "actual_lcow": null,
+  "accepted": null
+}

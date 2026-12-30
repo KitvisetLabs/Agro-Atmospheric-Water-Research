@@ -1,0 +1,17 @@
+{
+  "id": "AW-M03DU",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Faezeh Karimi and Ali Akbar Gharehaghaji (2026)",
+  "source": "https://doi.org/10.1038/s41598-026-79918-9",
+  "rights": "Article in Press 10 Nov 2026; exact reuse license not independently verified this pass. Selected factual measurements and original calculations only, no chart/table/text reproduction.",
+  "access": "2026-12-30 ICT",
+  "full_onset_s": 35,
+  "half_onset_s": 164,
+  "conditional_onset_ratio": 4.685714285714286,
+  "full_drainage_pct": 95.95,
+  "half_drainage_pct": 90.03,
+  "conditional_drainage_delta_pp": 5.920000000000002,
+  "actual_event_duration_distribution": null,
+  "accepted": null
+}

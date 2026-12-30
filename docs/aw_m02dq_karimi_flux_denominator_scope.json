@@ -1,0 +1,17 @@
+{
+  "id": "AW-M02DQ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Faezeh Karimi and Ali Akbar Gharehaghaji (2026)",
+  "source": "https://doi.org/10.1038/s41598-026-79918-9",
+  "rights": "Article in Press 10 Nov 2026; exact reuse license not independently verified this pass. Selected factual measurements and original calculations only, no chart/table/text reproduction.",
+  "access": "2026-12-30 ICT",
+  "full_rate_mg_cm2_min": 32.35,
+  "half_rate_mg_cm2_min": 7.37,
+  "full_LWF_g_m2_s": 13.708,
+  "half_LWF_g_m2_s": 7.138,
+  "conditional_full_efficiency": 0.3933226339850209,
+  "conditional_half_efficiency": 0.17208368357149528,
+  "actual_incident_profile": null,
+  "accepted": null
+}
