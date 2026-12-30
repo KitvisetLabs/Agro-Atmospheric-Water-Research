@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "9923f47f992361441cc0ec01c6d304d504ab0985",
-  "coverage": "540 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "765653c3ce170565f1c2cc2311ecde8a1ceb5692",
+  "coverage": "545 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -6494,6 +6494,66 @@
       ],
       "scripts": [
         "scripts/aw_g03cm_gao_voltage_energy_cost_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01DK",
+      "program": "AW-M01",
+      "document": "docs/AW_M01DK_CAMPOS_UPTAKE_WINDOW_SCOPE.md",
+      "records": [
+        "docs/aw_m01dk_campos_uptake_window_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01dk_campos_uptake_window_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02DM",
+      "program": "AW-M02",
+      "document": "docs/AW_M02DM_CAMPOS_ENERGY_MEAN_PRODUCT_SCOPE.md",
+      "records": [
+        "docs/aw_m02dm_campos_energy_mean_product_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02dm_campos_energy_mean_product_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03DQ",
+      "program": "AW-M03",
+      "document": "docs/AW_M03DQ_CAMPOS_CYCLE_RECOVERY_SCOPE.md",
+      "records": [
+        "docs/aw_m03dq_campos_cycle_recovery_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03dq_campos_cycle_recovery_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04CX",
+      "program": "AW-M04",
+      "document": "docs/AW_M04CX_CAMPOS_AMMONIA_MASS_TIME_SCOPE.md",
+      "records": [
+        "docs/aw_m04cx_campos_ammonia_mass_time_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04cx_campos_ammonia_mass_time_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03CN",
+      "program": "AW-G03",
+      "document": "docs/AW_G03CN_CAMPOS_E_FACTOR_BOUNDARY.md",
+      "records": [
+        "docs/aw_g03cn_campos_e_factor_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03cn_campos_e_factor_boundary.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -16846,6 +16906,123 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01dk_campos_uptake_window_scope.json",
+      "blob": "058966263e008a1d23f63efbe786ebca12615216",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "lab_50",
+        "lab_80",
+        "lab_h",
+        "pilot_mean",
+        "pilot_sd",
+        "pilot_days",
+        "pilot_rh_mean",
+        "conditional_pilot_to_lab",
+        "actual_matched_rh_time",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02dm_campos_energy_mean_product_scope.json",
+      "blob": "4fac8203e63e59b24dfa127728d496295a88e928",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "mean_L_day",
+        "sd_L_day",
+        "mean_kWh_L",
+        "sd_kWh_L",
+        "conditional_product",
+        "synthetic_covariance_cases",
+        "actual_mean_daily_full_energy",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03dq_campos_cycle_recovery_scope.json",
+      "blob": "4a7613dbf9b061fbf3e18d1807323f5cf227fbb5",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "mean_uptake_g_g",
+        "mean_desorption_loss_pct",
+        "conditional_released_g_g",
+        "reported_assemblies",
+        "reported_plate_count_range",
+        "reported_absorption_h",
+        "reported_desorption_h",
+        "actual_paired_product_mass",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04cx_campos_ammonia_mass_time_scope.json",
+      "blob": "1af2661d367966c96db20462be4052a97047f8ad",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_nh3_mg_L",
+        "reported_n_loss_g",
+        "reported_n_stock_g",
+        "conditional_volume_L",
+        "synthetic_year_L",
+        "synthetic_year_n_g",
+        "actual_paired_volume",
+        "actual_lifetime_cycles",
+        "actual_microbial_panel",
+        "actual_potability",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03cn_campos_e_factor_boundary.json",
+      "blob": "a92c01754995d30c85b4892d9f195e449112cd00",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "extraction_loss",
+        "all_acrylic_loss",
+        "all_acrylic_recovery",
+        "conditional_reduction_vs_extraction",
+        "conditional_reduction_vs_same_feed",
+        "actual_installed_capex",
+        "actual_whole_lifecycle_impact",
+        "actual_lcow",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -18477,6 +18654,21 @@
     "scripts/aw_m04cw_gao_filtration_requirement_scope.test.mjs": "a6dce174e44c9adedbce881dfd942cfe506a92d1",
     "docs/AW_G03CM_GAO_VOLTAGE_ENERGY_COST_SCOPE.md": "522cbbb727999f25b0fd65cf9f46136ed8e9902a",
     "docs/aw_g03cm_gao_voltage_energy_cost_scope.json": "4740d88f5e9059178d44c8e0742c005e6b0f478f",
-    "scripts/aw_g03cm_gao_voltage_energy_cost_scope.test.mjs": "a2d79607f0b45e7c45d3acc3f6f3bcdbb429643f"
+    "scripts/aw_g03cm_gao_voltage_energy_cost_scope.test.mjs": "a2d79607f0b45e7c45d3acc3f6f3bcdbb429643f",
+    "docs/AW_M01DK_CAMPOS_UPTAKE_WINDOW_SCOPE.md": "1f41bc7f375f87d0c861cfec400c86ff6417777a",
+    "docs/aw_m01dk_campos_uptake_window_scope.json": "058966263e008a1d23f63efbe786ebca12615216",
+    "scripts/aw_m01dk_campos_uptake_window_scope.test.mjs": "e5a30a2060ffd7de92e8bb4a5a81eab8f233847a",
+    "docs/AW_M02DM_CAMPOS_ENERGY_MEAN_PRODUCT_SCOPE.md": "8521e6fa3f4a0d0473ae8404c609bd55672df7f2",
+    "docs/aw_m02dm_campos_energy_mean_product_scope.json": "4fac8203e63e59b24dfa127728d496295a88e928",
+    "scripts/aw_m02dm_campos_energy_mean_product_scope.test.mjs": "a1abf3b9812760aca9352dca3f4abcb20214851d",
+    "docs/AW_M03DQ_CAMPOS_CYCLE_RECOVERY_SCOPE.md": "6ded9f701488cd53610ecf901ce8438497c3e7a7",
+    "docs/aw_m03dq_campos_cycle_recovery_scope.json": "4a7613dbf9b061fbf3e18d1807323f5cf227fbb5",
+    "scripts/aw_m03dq_campos_cycle_recovery_scope.test.mjs": "0ed5f865d03a389e35122f1fc07282a184a5957e",
+    "docs/AW_M04CX_CAMPOS_AMMONIA_MASS_TIME_SCOPE.md": "0bae97fb2ec737f18383ed80aa89f1e68c9b297a",
+    "docs/aw_m04cx_campos_ammonia_mass_time_scope.json": "1af2661d367966c96db20462be4052a97047f8ad",
+    "scripts/aw_m04cx_campos_ammonia_mass_time_scope.test.mjs": "1652e0b8168995feb913c5b1aef67364f67187aa",
+    "docs/AW_G03CN_CAMPOS_E_FACTOR_BOUNDARY.md": "0649d800488c8bff04fc036ba9ed435ff5cfb551",
+    "docs/aw_g03cn_campos_e_factor_boundary.json": "a92c01754995d30c85b4892d9f195e449112cd00",
+    "scripts/aw_g03cn_campos_e_factor_boundary.test.mjs": "a00ba837d06d196528e09cee443787cdd552b146"
   }
 }
