@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "9d115bcf7b04e61758c624229954cb35c5083aaa",
-  "coverage": "660 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "3426c8c8df540f1f072fc0152fa02374eb919afc",
+  "coverage": "665 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -7934,6 +7934,66 @@
       ],
       "scripts": [
         "scripts/aw_g03dk_malik_dew_qualification_ranking_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01EI",
+      "program": "AW-M01",
+      "document": "docs/AW_M01EI_ALMASARANI_SORPTION_COLLECTION_SCOPE.md",
+      "records": [
+        "docs/aw_m01ei_almasarani_sorption_collection_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01ei_almasarani_sorption_collection_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02EK",
+      "program": "AW-M02",
+      "document": "docs/AW_M02EK_ALMASARANI_ENERGY_BOUNDARY.md",
+      "records": [
+        "docs/aw_m02ek_almasarani_energy_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02ek_almasarani_energy_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03EO",
+      "program": "AW-M03",
+      "document": "docs/AW_M03EO_ALMASARANI_AREA_MASS_NORMALIZATION.md",
+      "records": [
+        "docs/aw_m03eo_almasarani_area_mass_normalization.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03eo_almasarani_area_mass_normalization.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04DV",
+      "program": "AW-M04",
+      "document": "docs/AW_M04DV_ALMASARANI_QUALITY_SCOPE.md",
+      "records": [
+        "docs/aw_m04dv_almasarani_quality_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04dv_almasarani_quality_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03DL",
+      "program": "AW-G03",
+      "document": "docs/AW_G03DL_ALMASARANI_LCOW_RANKING_SCOPE.md",
+      "records": [
+        "docs/aw_g03dl_almasarani_lcow_ranking_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03dl_almasarani_lcow_ranking_scope.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -21035,6 +21095,105 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01ei_almasarani_sorption_collection_scope.json",
+      "blob": "56c9648c4bcdc766d64be69e3564d1f7754f3fb8",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "simulated_kg_salt_m2",
+        "simulated_desorbed_ml_day",
+        "assumed_condensation_fraction",
+        "actual_collected_ml",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02ek_almasarani_energy_boundary.json",
+      "blob": "198123b4e89249a18a052d38ac98cc32f5221038",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "empirical_absorption_mae_pct",
+        "empirical_desorption_mae_pct",
+        "pde_absorption_mae_pct",
+        "pde_desorption_mae_pct",
+        "whole_device_kwh",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03eo_almasarani_area_mass_normalization.json",
+      "blob": "2081a4a516f0536c81214c107293640dc9a1e326",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "salt_g",
+        "simulated_ml",
+        "areas_m2",
+        "conditional_ml_m2",
+        "conditional_ml_kg",
+        "actual_scaleup",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04dv_almasarani_quality_scope.json",
+      "blob": "295bdce6edd4f12190e0d604933b6c639cdfb4d1",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_measurement_uncertainty_pct",
+        "experimental_system",
+        "measured_condensate_chemistry",
+        "microbiology",
+        "potable",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03dl_almasarani_lcow_ranking_scope.json",
+      "blob": "4be1904b323c8b818d2bddb063d17f0c0095ccea",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "simulated_ml",
+        "synthetic_recovery",
+        "synthetic_delivered_ml",
+        "actual_lcow",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -23026,6 +23185,21 @@
     "scripts/aw_m04du_malik_dew_runoff_quality_scope.test.mjs": "af759890fcef0e924524d8b6da296e330de1c312",
     "docs/AW_G03DK_MALIK_DEW_QUALIFICATION_RANKING_SCOPE.md": "a486efb4fe65c4505510b6096a1b66e2c4435b88",
     "docs/aw_g03dk_malik_dew_qualification_ranking_scope.json": "6b7d9a99af5d5b7f13020adf1880514e9756f0bf",
-    "scripts/aw_g03dk_malik_dew_qualification_ranking_scope.test.mjs": "8bea6ad649fb57d60a4892183fc24b13b9b332a6"
+    "scripts/aw_g03dk_malik_dew_qualification_ranking_scope.test.mjs": "8bea6ad649fb57d60a4892183fc24b13b9b332a6",
+    "docs/AW_M01EI_ALMASARANI_SORPTION_COLLECTION_SCOPE.md": "98d6f40555e6d577b351c51c7bd8896e489d4584",
+    "docs/aw_m01ei_almasarani_sorption_collection_scope.json": "56c9648c4bcdc766d64be69e3564d1f7754f3fb8",
+    "scripts/aw_m01ei_almasarani_sorption_collection_scope.test.mjs": "a6e24853c223c61186254daad888075daa22bad4",
+    "docs/AW_M02EK_ALMASARANI_ENERGY_BOUNDARY.md": "439296f7166d43f4f213e6121998cf859f4033d9",
+    "docs/aw_m02ek_almasarani_energy_boundary.json": "198123b4e89249a18a052d38ac98cc32f5221038",
+    "scripts/aw_m02ek_almasarani_energy_boundary.test.mjs": "42ee264925f8fabba3d83c37771c616efd267179",
+    "docs/AW_M03EO_ALMASARANI_AREA_MASS_NORMALIZATION.md": "b03194b7b2a8477c6d7d5fb2714a529cbc7423ab",
+    "docs/aw_m03eo_almasarani_area_mass_normalization.json": "2081a4a516f0536c81214c107293640dc9a1e326",
+    "scripts/aw_m03eo_almasarani_area_mass_normalization.test.mjs": "2012c8c9412d40fc9a88be2503c46af565fd5ade",
+    "docs/AW_M04DV_ALMASARANI_QUALITY_SCOPE.md": "0d54b5413e1d58de65fa845113f176fa2e271e2f",
+    "docs/aw_m04dv_almasarani_quality_scope.json": "295bdce6edd4f12190e0d604933b6c639cdfb4d1",
+    "scripts/aw_m04dv_almasarani_quality_scope.test.mjs": "c23379af13cd85ae5d50fb015c90f8b681e5a454",
+    "docs/AW_G03DL_ALMASARANI_LCOW_RANKING_SCOPE.md": "c2803d850dbd2c2d5b05b70c5a773aa94f3f4352",
+    "docs/aw_g03dl_almasarani_lcow_ranking_scope.json": "4be1904b323c8b818d2bddb063d17f0c0095ccea",
+    "scripts/aw_g03dl_almasarani_lcow_ranking_scope.test.mjs": "5791988f4b43a5cc860a1786a30e6306a579312e"
   }
 }
