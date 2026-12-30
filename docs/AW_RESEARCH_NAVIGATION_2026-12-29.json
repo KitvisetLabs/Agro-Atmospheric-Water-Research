@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "71e7cb490c0b84b48c1080c5a015a46196a0c199",
-  "coverage": "630 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "15a4823a4dccccb3ac0bc75ef819506b7ff701a9",
+  "coverage": "635 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -7574,6 +7574,66 @@
       ],
       "scripts": [
         "scripts/aw_g03de_li_mof_cost_assumption_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01EC",
+      "program": "AW-M01",
+      "document": "docs/AW_M01EC_LIN_FOG_CHAMBER_SOURCE_SCOPE.md",
+      "records": [
+        "docs/aw_m01ec_lin_fog_chamber_source_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01ec_lin_fog_chamber_source_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02EE",
+      "program": "AW-M02",
+      "document": "docs/AW_M02EE_LIN_FOG_ENERGY_SYSTEM_SCOPE.md",
+      "records": [
+        "docs/aw_m02ee_lin_fog_energy_system_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02ee_lin_fog_energy_system_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03EI",
+      "program": "AW-M03",
+      "document": "docs/AW_M03EI_LIN_FOG_RANKING_AREA_SCOPE.md",
+      "records": [
+        "docs/aw_m03ei_lin_fog_ranking_area_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03ei_lin_fog_ranking_area_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04DP",
+      "program": "AW-M04",
+      "document": "docs/AW_M04DP_LIN_FOG_QUALITY_AGING_SCOPE.md",
+      "records": [
+        "docs/aw_m04dp_lin_fog_quality_aging_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04dp_lin_fog_quality_aging_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03DF",
+      "program": "AW-G03",
+      "document": "docs/AW_G03DF_LIN_FOG_CONDITIONAL_COST_REVERSAL.md",
+      "records": [
+        "docs/aw_g03df_lin_fog_conditional_cost_reversal.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03df_lin_fog_conditional_cost_reversal.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -20025,6 +20085,118 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01ec_lin_fog_chamber_source_scope.json",
+      "blob": "160c66858f6fb8a8e82e07f6482db7684bf9f0db",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "window_h",
+        "reported_repetitions",
+        "humidifier_feed_ml_h",
+        "conditional_feed_ml",
+        "rate_g_m2h",
+        "sample_footprint_m2",
+        "conditional_mass_g",
+        "actual_airborne_capture_efficiency",
+        "actual_field_yield",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02ee_lin_fog_energy_system_scope.json",
+      "blob": "c4f95fdf87e4982328cf841d480f705a568d4ff1",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "fog_from_humidifier",
+        "source_energy_reported",
+        "actual_whole_system_sec",
+        "synthetic_input_wh",
+        "synthetic_volume_l",
+        "synthetic_sec_kwh_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03ei_lin_fog_ranking_area_scope.json",
+      "blob": "9f9d8d08ba06f16536f06daa5b5e31a9c184dec1",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "best_reported_rates",
+        "table_area_mm2",
+        "conditional_five_vs_bump_ratio",
+        "conclusion_bump_highest",
+        "conditional_mass_if_total_area",
+        "actual_rate_denominator",
+        "significance",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04dp_lin_fog_quality_aging_scope.json",
+      "blob": "54d825f12952d0c3fcc710e47954302daf14a12b",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "pc_angle_initial",
+        "pc_angle_day1",
+        "pc_angle_later_approx",
+        "conditional_angle_change",
+        "actual_quality_assay",
+        "actual_durability_yield",
+        "actual_potability",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03df_lin_fog_conditional_cost_reversal.json",
+      "blob": "ec14ee59ffb78e09929621cbb113a294368d469f",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "rates",
+        "synthetic_equal_cost",
+        "synthetic_five_cost_multiplier",
+        "conditional_bump_index",
+        "conditional_five_index",
+        "actual_paid_cost",
+        "actual_lcow",
+        "actual_qualified_volume",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -21926,6 +22098,21 @@
     "scripts/aw_m04do_li_mof_chromium_quality_scope.test.mjs": "6451be74c2505b7841864a43c42a24810cfd8813",
     "docs/AW_G03DE_LI_MOF_COST_ASSUMPTION_SCOPE.md": "b1979715459e46e76905634a2ff1803f413ff2d4",
     "docs/aw_g03de_li_mof_cost_assumption_scope.json": "dc387cbb8e2fa6efa845f0c4e52a306ce8837b4c",
-    "scripts/aw_g03de_li_mof_cost_assumption_scope.test.mjs": "7fc807112a1ceb96fa6d01c6c24791d6f39d7204"
+    "scripts/aw_g03de_li_mof_cost_assumption_scope.test.mjs": "7fc807112a1ceb96fa6d01c6c24791d6f39d7204",
+    "docs/AW_M01EC_LIN_FOG_CHAMBER_SOURCE_SCOPE.md": "eb4aadd5d2e691aaf846d66e97a21dc978eadb38",
+    "docs/aw_m01ec_lin_fog_chamber_source_scope.json": "160c66858f6fb8a8e82e07f6482db7684bf9f0db",
+    "scripts/aw_m01ec_lin_fog_chamber_source_scope.test.mjs": "e663fad197b2a1dc927055396d153b7489ded7c9",
+    "docs/AW_M02EE_LIN_FOG_ENERGY_SYSTEM_SCOPE.md": "c6f3d8789e21de525ccd9ed45924d2b1f1700ac4",
+    "docs/aw_m02ee_lin_fog_energy_system_scope.json": "c4f95fdf87e4982328cf841d480f705a568d4ff1",
+    "scripts/aw_m02ee_lin_fog_energy_system_scope.test.mjs": "a633db92097de51d4a5fbd0d27f5d7d40ed76330",
+    "docs/AW_M03EI_LIN_FOG_RANKING_AREA_SCOPE.md": "e18ddb04c089365541c5984eacc7df13b41d641f",
+    "docs/aw_m03ei_lin_fog_ranking_area_scope.json": "9f9d8d08ba06f16536f06daa5b5e31a9c184dec1",
+    "scripts/aw_m03ei_lin_fog_ranking_area_scope.test.mjs": "458ea68d99bd6e6643dc9d980157360dddd300c8",
+    "docs/AW_M04DP_LIN_FOG_QUALITY_AGING_SCOPE.md": "9bf3cf1c036505c627af62ef2175161f7bccfad7",
+    "docs/aw_m04dp_lin_fog_quality_aging_scope.json": "54d825f12952d0c3fcc710e47954302daf14a12b",
+    "scripts/aw_m04dp_lin_fog_quality_aging_scope.test.mjs": "83393bb94576306945c14a0d9fafd1286c6ee929",
+    "docs/AW_G03DF_LIN_FOG_CONDITIONAL_COST_REVERSAL.md": "b2a2ad75bc09acc0844d6fb649593aa278fb4def",
+    "docs/aw_g03df_lin_fog_conditional_cost_reversal.json": "ec14ee59ffb78e09929621cbb113a294368d469f",
+    "scripts/aw_g03df_lin_fog_conditional_cost_reversal.test.mjs": "222fdd3698c93a21d66a3aafd6f3d09fafcfb58d"
   }
 }
