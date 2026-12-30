@@ -1,0 +1,25 @@
+{
+  "id": "AW-M03DA",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Xueying Lu, Zhihu Ma, Ling Gong, Qiuyue Fan, Zhen Zhao, Xu Li & Zhiming Liu (2026)",
+  "source": "https://doi.org/10.1016/j.seppur.2026.140336",
+  "rights": "Publisher indexed abstract only; exact full methods and rights unavailable.",
+  "access": "2026-12-30 ICT",
+  "reported_lab_RH_range": [
+    30,
+    90
+  ],
+  "reported_lab_uptake_range": [
+    0.58,
+    1.62
+  ],
+  "reported_lab_released_fraction": 0.73,
+  "reported_outdoor_uptake_g_g": 0.74,
+  "reported_outdoor_collected_g": 0.82,
+  "conditional_min_dry_mass_g": 1.1081081081081081,
+  "actual_dry_mass_g": null,
+  "actual_same_sample_mass_balance": null,
+  "actual_recovery": null,
+  "accepted": null
+}

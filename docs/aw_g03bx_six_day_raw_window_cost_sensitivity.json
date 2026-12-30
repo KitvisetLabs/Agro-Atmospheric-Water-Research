@@ -1,0 +1,21 @@
+{
+  "id": "AW-G03BX",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Open-Meteo/Copernicus ERA5; NASA Langley POWER Project Hourly API v2.10.6 (accessed 2026-12-30 ICT)",
+  "source": "https://open-meteo.com/en/docs/historical-weather-api?models=era5",
+  "rights": "Public data; Open-Meteo CC BY4.0 credit Copernicus ERA5 and Open-Meteo; NASA POWER source/version/date, selected factual values not complete products; no raw redistribution or endorsement.",
+  "access": "2026-12-30 ICT",
+  "observed_label_slots_each": 144,
+  "observed_joint_labels": [
+    30,
+    21
+  ],
+  "toy_same_cost": 1,
+  "conditional_raw_window_cost_ratio": 1.4285714285714286,
+  "conditional_model_B_to_A_window_share": 0.7,
+  "actual_paid_cost": null,
+  "actual_machine_operating_hours": null,
+  "actual_accepted_LCOW": null,
+  "accepted": null
+}

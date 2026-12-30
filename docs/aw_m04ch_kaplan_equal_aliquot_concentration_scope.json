@@ -1,0 +1,26 @@
+{
+  "id": "AW-M04CH",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Aviv Kaplan, Igal Gozlan & Dror Avisar (2025)",
+  "source": "https://doi.org/10.1021/acsestwater.5c00836",
+  "rights": "CC BY4.0 paper; facts attributed and original arithmetic only.",
+  "access": "2026-12-30 ICT",
+  "reported_aliquot_ml": 5,
+  "reported_LiCl_1butanol_ug_L": [
+    1092,
+    176
+  ],
+  "reported_CaCl2_1butanol_ug_L": [
+    943,
+    124
+  ],
+  "conditional_Li_mean": 634,
+  "conditional_Ca_mean": 533.5,
+  "conditional_Li_two_aliquot_mass_ug": 6.34,
+  "conditional_Ca_two_aliquot_mass_ug": 5.335,
+  "actual_full_output_concentration": null,
+  "actual_paired_recovery": null,
+  "actual_potability": null,
+  "accepted": null
+}

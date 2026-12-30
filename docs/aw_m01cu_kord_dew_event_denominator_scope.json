@@ -1,0 +1,19 @@
+{
+  "id": "AW-M01CU",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Soroush Moradi Zavie Kord, Szabolcs Galambosi, Juhana Hirvilahti, Nahid Atashi, Tareq Hussein, Laura Alakukku, Petri Pellikka & Juuso Tuure (2026)",
+  "source": "https://doi.org/10.3390/atmos17070643",
+  "rights": "Primary open-access text; selected facts and arithmetic; exact reuse rights/raw data not independently verified.",
+  "access": "2026-12-30 ICT",
+  "observed_dew_days": 43,
+  "era5_simulated_days": 69,
+  "local_simulated_days": 56,
+  "conditional_era_excess": 26,
+  "conditional_local_excess": 13,
+  "conditional_era_count_ratio": 1.6046511627906976,
+  "conditional_local_count_ratio": 1.302325581395349,
+  "actual_joint_event_count": null,
+  "actual_daily_harvest_match": null,
+  "accepted": null
+}

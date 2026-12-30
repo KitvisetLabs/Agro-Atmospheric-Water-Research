@@ -1026,3 +1026,12 @@ Navigation R65 source snapshot `0208bd14fbbd13165c1b930eb1fde648734a5a0f`: 454 p
 Five source-scope packets. Actual public data only machine input proxy; accepted water/LCOW remains null.
 
 Navigation R66 source snapshot `d3b62ec3c2072faa4a3b7f7badbfbbad30544320`: 459 packets, 461 record paths and 1,386 pinned files. [Machine navigation](docs/AW_RESEARCH_NAVIGATION_2026-12-29.json).
+
+## R67 water-machine evidence gates (2026-12-30 ICT)
+- [AW-M01CU: KORD DEW EVENT DENOMINATOR SCOPE](docs/AW_M01CU_KORD_DEW_EVENT_DENOMINATOR_SCOPE.md) — Soroush Moradi Zavie Kord, Szabolcs Galambosi, Juhana Hirvilahti, Nahid Atashi, Tareq Hussein, Laura Alakukku, Petri Pellikka & Juuso Tuure (2026) [source](https://doi.org/10.3390/atmos17070643); Obtain paired days, actual measured collection and surface geometry. Machine input only.
+- [AW-M02CV: SIX DAY MACHINE THRESHOLD SWEEP](docs/AW_M02CV_SIX_DAY_MACHINE_THRESHOLD_SWEEP.md) — Open-Meteo/Copernicus ERA5; NASA Langley POWER Project Hourly API v2.10.6 (accessed 2026-12-30 ICT) [source](https://open-meteo.com/en/docs/historical-weather-api?models=era5); Resolve physical intervals, local calendar boundaries, matched measured power/operation and independent seasonal sample; no weather forecasting.
+- [AW-M03DA: LU OUTDOOR MASS DENOMINATOR SCOPE](docs/AW_M03DA_LU_OUTDOOR_MASS_DENOMINATOR_SCOPE.md) — Xueying Lu, Zhihu Ma, Ling Gong, Qiuyue Fan, Zhen Zhao, Xu Li & Zhiming Liu (2026) [source](https://doi.org/10.1016/j.seppur.2026.140336); Read full methods and paired dry mass, collection and actual quality.
+- [AW-M04CH: KAPLAN EQUAL ALIQUOT CONCENTRATION SCOPE](docs/AW_M04CH_KAPLAN_EQUAL_ALIQUOT_CONCENTRATION_SCOPE.md) — Aviv Kaplan, Igal Gozlan & Dror Avisar (2025) [source](https://doi.org/10.1021/acsestwater.5c00836); Get full collected sample distribution, raw limits, independent chemical/microbial qualification.
+- [AW-G03BX: SIX DAY RAW WINDOW COST SENSITIVITY](docs/AW_G03BX_SIX_DAY_RAW_WINDOW_COST_SENSITIVITY.md) — Open-Meteo/Copernicus ERA5; NASA Langley POWER Project Hourly API v2.10.6 (accessed 2026-12-30 ICT) [source](https://open-meteo.com/en/docs/historical-weather-api?models=era5); Only use actual measured energy, accepted water and paid lifetime costs for LCOW comparison.
+
+Five source-scope packets, actual public machine input threshold sweep, no accepted water/LCOW.
