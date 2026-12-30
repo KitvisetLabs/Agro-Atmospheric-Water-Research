@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "c50bbdfbf70fe92c1873ea314d69bec3a9bdc51e",
-  "coverage": "434 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "c860cc7532d1f6437e892863ca3223382dadf996",
+  "coverage": "439 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -5222,6 +5222,66 @@
       ],
       "scripts": [
         "scripts/aw_g03br_zheng_waste_feedstock_full_cost_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01CP",
+      "program": "AW-M01",
+      "document": "docs/AW_M01CP_YEPTHO_LAB_MESH_AREA_RATE_SCOPE.md",
+      "records": [
+        "docs/aw_m01cp_yeptho_lab_mesh_area_rate_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01cp_yeptho_lab_mesh_area_rate_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02CQ",
+      "program": "AW-M02",
+      "document": "docs/AW_M02CQ_HEYDARI_MOISTURE_NORMALIZATION_SCOPE.md",
+      "records": [
+        "docs/aw_m02cq_heydari_moisture_normalization_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02cq_heydari_moisture_normalization_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03CV",
+      "program": "AW-M03",
+      "document": "docs/AW_M03CV_HEYDARI_PEAK_ANNUAL_DENOMINATOR.md",
+      "records": [
+        "docs/aw_m03cv_heydari_peak_annual_denominator.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03cv_heydari_peak_annual_denominator.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04CC",
+      "program": "AW-M04",
+      "document": "docs/AW_M04CC_VARGAS_PREPRINT_EVENT_CLUSTER_SCOPE.md",
+      "records": [
+        "docs/aw_m04cc_vargas_preprint_event_cluster_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04cc_vargas_preprint_event_cluster_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03BS",
+      "program": "AW-G03",
+      "document": "docs/AW_G03BS_HEYDARI_ANNUALIZATION_TABLE_DISCREPANCY.md",
+      "records": [
+        "docs/aw_g03bs_heydari_annualization_table_discrepancy.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03bs_heydari_annualization_table_discrepancy.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -13065,6 +13125,115 @@
         "actual_accepted_LCOW",
         "accepted"
       ]
+    },
+    {
+      "path": "docs/aw_m01cp_yeptho_lab_mesh_area_rate_scope.json",
+      "blob": "899d47d7fa287d3739f4a118c94a9323bfa61aba",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_rate_g_cm2_h",
+        "reported_dispersion_g_cm2_h",
+        "conditional_rate_kg_m2_h",
+        "conditional_dispersion_kg_m2_h",
+        "reported_lab_generated_fog",
+        "actual_dispersion_type",
+        "actual_area_basis",
+        "actual_field_yield",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_m02cq_heydari_moisture_normalization_scope.json",
+      "blob": "b581e98b49a9b543c4a9981548530d753451ec5d",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "raw_reference_group_dew_C",
+        "raw_water_cc_h",
+        "comparison_dew_C",
+        "conditional_linear_interp",
+        "reported_table4",
+        "nearest_single_dew_C",
+        "nearest_single_water_cc_h",
+        "actual_same_conditions",
+        "actual_general_optimum",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_m03cv_heydari_peak_annual_denominator.json",
+      "blob": "a1722fdea0c1bf7a6a64599fadf6b5b226ef3012",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_raw_peak_cc_h",
+        "reported_economic_annual_L",
+        "conditional_full_year_L",
+        "synthetic_half_duty_L",
+        "actual_annual_observed",
+        "actual_accepted_volume",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_m04cc_vargas_preprint_event_cluster_scope.json",
+      "blob": "0be7db5e955a5cc18a712e4e9d14c9a8df33227d",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_events",
+        "reported_clusters",
+        "reported_chemical_parameters",
+        "conditional_event_shares",
+        "actual_cluster_water_volume",
+        "actual_microbial_results",
+        "actual_potability",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_g03bs_heydari_annualization_table_discrepancy.json",
+      "blob": "63cb7332c5154dc8379e8f7e82dc59bd61b739ac",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_initial_cost_USD",
+        "reported_CRF",
+        "reported_FAC_USD_y",
+        "conditional_product_USD_y",
+        "conditional_product_to_FAC",
+        "reported_refrigeration_cost_salvage",
+        "reported_CPL_USD_L",
+        "actual_confirmed_cost_scope",
+        "actual_accepted_LCOW",
+        "accepted"
+      ]
     }
   ],
   "snapshot_blob_index": {
@@ -14378,6 +14547,21 @@
     "scripts/aw_m04cb_napolitano_isotope_volume_missingness.test.mjs": "4558a5c4cffc65da711117fc415cfb76e5d13a18",
     "docs/AW_G03BR_ZHENG_WASTE_FEEDSTOCK_FULL_COST_BOUNDARY.md": "455757b9a97c0ce00ddf351b1c1d4b729dbc01e3",
     "docs/aw_g03br_zheng_waste_feedstock_full_cost_boundary.json": "c06efa670ccc4c826abf36bfd45e0ebe03472fa7",
-    "scripts/aw_g03br_zheng_waste_feedstock_full_cost_boundary.test.mjs": "dbd309ec0d538bb24c29938f618707ca23c29089"
+    "scripts/aw_g03br_zheng_waste_feedstock_full_cost_boundary.test.mjs": "dbd309ec0d538bb24c29938f618707ca23c29089",
+    "docs/AW_M01CP_YEPTHO_LAB_MESH_AREA_RATE_SCOPE.md": "58ade315f4c96e929c9f569f9498479de35e1839",
+    "docs/aw_m01cp_yeptho_lab_mesh_area_rate_scope.json": "899d47d7fa287d3739f4a118c94a9323bfa61aba",
+    "scripts/aw_m01cp_yeptho_lab_mesh_area_rate_scope.test.mjs": "a08ec0b3f4fbedb4bb26de4b718e2d301d74a353",
+    "docs/AW_M02CQ_HEYDARI_MOISTURE_NORMALIZATION_SCOPE.md": "97f85c1aaeac17cabff4fa9174f4abce062cbbbf",
+    "docs/aw_m02cq_heydari_moisture_normalization_scope.json": "b581e98b49a9b543c4a9981548530d753451ec5d",
+    "scripts/aw_m02cq_heydari_moisture_normalization_scope.test.mjs": "a69a7dfc3db24f64f780079b7738e0dda833572b",
+    "docs/AW_M03CV_HEYDARI_PEAK_ANNUAL_DENOMINATOR.md": "fbc6002cc3cc4308d2e7f0d1d68d5f386ba8e927",
+    "docs/aw_m03cv_heydari_peak_annual_denominator.json": "a1722fdea0c1bf7a6a64599fadf6b5b226ef3012",
+    "scripts/aw_m03cv_heydari_peak_annual_denominator.test.mjs": "17a0f6214d70754a1ca7af591f33bf88efa9c2cc",
+    "docs/AW_M04CC_VARGAS_PREPRINT_EVENT_CLUSTER_SCOPE.md": "974ab370a6ae8c4ef61131b4a5789908ea24a890",
+    "docs/aw_m04cc_vargas_preprint_event_cluster_scope.json": "0be7db5e955a5cc18a712e4e9d14c9a8df33227d",
+    "scripts/aw_m04cc_vargas_preprint_event_cluster_scope.test.mjs": "95a16eb304f694bbd1b9d298d950d5695eae0fc3",
+    "docs/AW_G03BS_HEYDARI_ANNUALIZATION_TABLE_DISCREPANCY.md": "04a15b0be9df36992bd4926523dc7a67bbd7187a",
+    "docs/aw_g03bs_heydari_annualization_table_discrepancy.json": "63cb7332c5154dc8379e8f7e82dc59bd61b739ac",
+    "scripts/aw_g03bs_heydari_annualization_table_discrepancy.test.mjs": "e1a32a5a9b369697feb845074ffa679a1164f708"
   }
 }
