@@ -769,3 +769,6 @@ Use [CITATION.cff](CITATION.cff) for the owner-led original research repository 
 - [AW-M04BH: Bolivia report water-quality narrative versus table](docs/AW_M04BH_BOLIVIA_TABLE_QUALITY_CONTRADICTION.md) — Bolivia report water-quality narrative versus table.
 
 - [AW-G03AX: Heat recovery cycle energy versus accepted delivery](docs/AW_G03AX_HEAT_RECOVERY_ACCEPTED_BREAK_EVEN.md) — Heat recovery cycle energy versus accepted delivery.
+
+## Owner research continuity (30 Dec 2026)
+- [Cross-disciplinary directions and model intake](RESEARCH_CONTINUITY.md) — machine-first water research, source and license gates, reproducible handoff.

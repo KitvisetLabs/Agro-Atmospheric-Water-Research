@@ -753,3 +753,5 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M04BH IN_PROGRESS: [Bolivia report water-quality narrative versus table](docs/AW_M04BH_BOLIVIA_TABLE_QUALITY_CONTRADICTION.md); obtain exact lab certificates, site-specific resampling and independent current intended-use quality evaluation.
 
 - AW-G03AX IN_PROGRESS: [Heat recovery cycle energy versus accepted delivery](docs/AW_G03AX_HEAT_RECOVERY_ACCEPTED_BREAK_EVEN.md); measure accepted output in both 4h desorption runs, ancillary energy and cost.
+
+- AW-FOUNDATIONS IN_PROGRESS: [Owner research continuity](RESEARCH_CONTINUITY.md), advance all program lanes; compare official model evidence and analytical baselines.
