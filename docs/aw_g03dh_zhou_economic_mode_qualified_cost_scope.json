@@ -6,11 +6,11 @@
   "source": "https://doi.org/10.3390/su16146193",
   "rights": "Publisher open access; factual numeric scope and original arithmetic only; no software, figures or operational procedures copied.",
   "access": "2026-12-31 ICT",
-  "modeled_40c20pct_appendixB_10rpm": {
+  "modeled_40c20pct_appendixB_10rph": {
     "production": 38.74,
     "printed_efficiency": 0.46
   },
-  "modeled_40c20pct_appendixB_8rpm": {
+  "modeled_40c20pct_appendixB_8rph": {
     "production": 37.09,
     "printed_efficiency": 0.45
   },
