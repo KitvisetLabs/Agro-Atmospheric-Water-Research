@@ -1,0 +1,16 @@
+{
+  "id": "AW-M02EF",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Mona Rafat, Gokul Chandrasekaran, Shubham Shrivastava, Alireza Farsad, Jirapat Ananpattarachai, Abigail Qiu, Shahnawaz Sinha, Paul Westerhoff, Patrick Phelan (5 Apr 2025)",
+  "source": "https://doi.org/10.3390/environments12040110",
+  "rights": "Publisher open access; factual numeric scope and original arithmetic only; no process instructions or figures copied.",
+  "access": "2026-12-31 ICT",
+  "bead_adsorption_reported_h": 7,
+  "bead_desorption_max_h": 1,
+  "conditional_cycle_bound_h": 8,
+  "synthetic_cycle_rate_per_day": 3,
+  "actual_energy_kwh": null,
+  "actual_sec": null,
+  "accepted": null
+}

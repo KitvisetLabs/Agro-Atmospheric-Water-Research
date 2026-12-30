@@ -1,0 +1,33 @@
+{
+  "id": "AW-M03EJ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Mona Rafat, Gokul Chandrasekaran, Shubham Shrivastava, Alireza Farsad, Jirapat Ananpattarachai, Abigail Qiu, Shahnawaz Sinha, Paul Westerhoff, Patrick Phelan (5 Apr 2025)",
+  "source": "https://doi.org/10.3390/environments12040110",
+  "rights": "Publisher open access; factual numeric scope and original arithmetic only; no process instructions or figures copied.",
+  "access": "2026-12-31 ICT",
+  "bead_loaded_g": 10,
+  "powder_loaded_g": 5,
+  "reported_powder_reduction_fraction": [
+    0.5,
+    0.8
+  ],
+  "conditional_powder_uptake_fraction": [
+    0.2,
+    0.5
+  ],
+  "conditional_powder_total_vs_bead": [
+    0.1,
+    0.25
+  ],
+  "coated_loaded_range_first": [
+    4.8,
+    6.4
+  ],
+  "coated_loaded_range_later": [
+    6.1,
+    6.6
+  ],
+  "actual_durability_yield": null,
+  "accepted": null
+}

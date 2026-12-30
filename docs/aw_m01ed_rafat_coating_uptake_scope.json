@@ -1,0 +1,20 @@
+{
+  "id": "AW-M01ED",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Mona Rafat, Gokul Chandrasekaran, Shubham Shrivastava, Alireza Farsad, Jirapat Ananpattarachai, Abigail Qiu, Shahnawaz Sinha, Paul Westerhoff, Patrick Phelan (5 Apr 2025)",
+  "source": "https://doi.org/10.3390/environments12040110",
+  "rights": "Publisher open access; factual numeric scope and original arithmetic only; no process instructions or figures copied.",
+  "access": "2026-12-31 ICT",
+  "abstract_coated_gg": 1.12,
+  "abstract_bead_gg": 0.56,
+  "conditional_ratio": 2,
+  "body_coated_gg": [
+    0.04,
+    0.18
+  ],
+  "body_commercial_gg": 0.25,
+  "matched_cycle_denominator": null,
+  "actual_collected_water": null,
+  "accepted": null
+}
