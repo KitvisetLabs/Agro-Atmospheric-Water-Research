@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "e04d11f97af31a1e0f5c235d97aa0d97c1d74bd2",
-  "coverage": "685 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "448fa526463eb2755acceccccf18188697144e08",
+  "coverage": "690 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -8234,6 +8234,66 @@
       ],
       "scripts": [
         "scripts/aw_g03dp_khalifa_aerogel_paired_recovery_cost_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01EN",
+      "program": "AW-M01",
+      "document": "docs/AW_M01EN_SAVCHENKO_FOG_UNIT_SCOPE.md",
+      "records": [
+        "docs/aw_m01en_savchenko_fog_unit_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01en_savchenko_fog_unit_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02EP",
+      "program": "AW-M02",
+      "document": "docs/AW_M02EP_SAVCHENKO_ARTIFICIAL_FOG_ENERGY_SCOPE.md",
+      "records": [
+        "docs/aw_m02ep_savchenko_artificial_fog_energy_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02ep_savchenko_artificial_fog_energy_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03ET",
+      "program": "AW-M03",
+      "document": "docs/AW_M03ET_SAVCHENKO_CYCLE_RANK_RETENTION_SCOPE.md",
+      "records": [
+        "docs/aw_m03et_savchenko_cycle_rank_retention_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03et_savchenko_cycle_rank_retention_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04EA",
+      "program": "AW-M04",
+      "document": "docs/AW_M04EA_SAVCHENKO_SURFACE_QUALITY_SCOPE.md",
+      "records": [
+        "docs/aw_m04ea_savchenko_surface_quality_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04ea_savchenko_surface_quality_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03DQ",
+      "program": "AW-G03",
+      "document": "docs/AW_G03DQ_SAVCHENKO_QUALIFIED_YIELD_COST_SCOPE.md",
+      "records": [
+        "docs/aw_g03dq_savchenko_qualified_yield_cost_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03dq_savchenko_qualified_yield_cost_scope.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -21865,6 +21925,113 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01en_savchenko_fog_unit_scope.json",
+      "blob": "d0af7b7a1f76a81a831b92b89df6535065fb77f7",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "initial_c18_mg_cm2_h",
+        "initial_raw_mg_cm2_h",
+        "conditional_c18_kg_m2_h",
+        "conditional_ratio",
+        "actual_incident_capture_fraction",
+        "actual_outdoor_yield",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02ep_savchenko_artificial_fog_energy_scope.json",
+      "blob": "2d11c659da3515158c65f963c0a7c32b9723de8c",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "cycles",
+        "cycle_h",
+        "specimens_per_surface",
+        "artificial_fog",
+        "actual_matched_whole_energy",
+        "actual_passive_field_sec",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03et_savchenko_cycle_rank_retention_scope.json",
+      "blob": "850b9baba14c9ea5d03cb504f8a2d3a357a29433",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "first",
+        "fifth",
+        "labels",
+        "c18_retention",
+        "c10_retention",
+        "c14_retention",
+        "actual_lifetime",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04ea_savchenko_surface_quality_scope.json",
+      "blob": "0c3c5ace0dd10b1e6ac6060485e93d8e148f4788",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "c18_contact_first_deg",
+        "c18_contact_fifth_deg",
+        "conditional_difference_deg",
+        "roughness_identical",
+        "chemical_cause_proven",
+        "actual_condensate_chemical_panel",
+        "actual_potability",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03dq_savchenko_qualified_yield_cost_scope.json",
+      "blob": "5ddd8a7e0a522434b18a6f63e1e2dbc26ed71f91",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "c18_fifth_rate",
+        "raw_fifth_rate",
+        "conditional_ratio",
+        "synthetic_qualified_fraction",
+        "synthetic_qualified_rate",
+        "actual_paid_lcow",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -23931,6 +24098,21 @@
     "scripts/aw_m04dz_khalifa_aerogel_cycle_rounding_scope.test.mjs": "012a59e1e4a4230919869d59ee5a02bf82b2e0fa",
     "docs/AW_G03DP_KHALIFA_AEROGEL_PAIRED_RECOVERY_COST_SCOPE.md": "b5ac57b210c8ee14b9a6fa39e9b2533cc41b4a89",
     "docs/aw_g03dp_khalifa_aerogel_paired_recovery_cost_scope.json": "30401e50bd60f195481bfbc73414e15c1f13d60f",
-    "scripts/aw_g03dp_khalifa_aerogel_paired_recovery_cost_scope.test.mjs": "8fa9d0b82d9b2c60e35051f0554bc14cbec90658"
+    "scripts/aw_g03dp_khalifa_aerogel_paired_recovery_cost_scope.test.mjs": "8fa9d0b82d9b2c60e35051f0554bc14cbec90658",
+    "docs/AW_M01EN_SAVCHENKO_FOG_UNIT_SCOPE.md": "8ffab363e7da8850bc53a4a030ebeb2c732011da",
+    "docs/aw_m01en_savchenko_fog_unit_scope.json": "d0af7b7a1f76a81a831b92b89df6535065fb77f7",
+    "scripts/aw_m01en_savchenko_fog_unit_scope.test.mjs": "2b485425848222fcecc85b5eecefaa11c9f8998b",
+    "docs/AW_M02EP_SAVCHENKO_ARTIFICIAL_FOG_ENERGY_SCOPE.md": "0a98c0a479d5522a4e9c5943b8e6863aeba065ab",
+    "docs/aw_m02ep_savchenko_artificial_fog_energy_scope.json": "2d11c659da3515158c65f963c0a7c32b9723de8c",
+    "scripts/aw_m02ep_savchenko_artificial_fog_energy_scope.test.mjs": "9ed7adc4e8bfab688194bb59f691bd0be3233969",
+    "docs/AW_M03ET_SAVCHENKO_CYCLE_RANK_RETENTION_SCOPE.md": "cbde498522fc678f1aff3eb0729267364587fcee",
+    "docs/aw_m03et_savchenko_cycle_rank_retention_scope.json": "850b9baba14c9ea5d03cb504f8a2d3a357a29433",
+    "scripts/aw_m03et_savchenko_cycle_rank_retention_scope.test.mjs": "6d299fadc70b8a80aeb6049f5d149082faeb5c47",
+    "docs/AW_M04EA_SAVCHENKO_SURFACE_QUALITY_SCOPE.md": "9e5c330f831d2b470fd4cbddef66e037bf7f185e",
+    "docs/aw_m04ea_savchenko_surface_quality_scope.json": "0c3c5ace0dd10b1e6ac6060485e93d8e148f4788",
+    "scripts/aw_m04ea_savchenko_surface_quality_scope.test.mjs": "3d7f17b68cc49f1ba5f211f3617836626b1dddf2",
+    "docs/AW_G03DQ_SAVCHENKO_QUALIFIED_YIELD_COST_SCOPE.md": "147ae18feb8847a6ccc4f186844e7e8cc08bc343",
+    "docs/aw_g03dq_savchenko_qualified_yield_cost_scope.json": "5ddd8a7e0a522434b18a6f63e1e2dbc26ed71f91",
+    "scripts/aw_g03dq_savchenko_qualified_yield_cost_scope.test.mjs": "2a6bdb596ecd4b8bb0bc6fb0abb9479eb46f8450"
   }
 }
