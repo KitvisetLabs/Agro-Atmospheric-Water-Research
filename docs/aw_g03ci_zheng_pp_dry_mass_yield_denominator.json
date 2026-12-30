@@ -1,0 +1,17 @@
+{
+  "id": "AW-G03CI",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Jian Zheng, Zhe Qiang, Anthony Griffin (2026)",
+  "source": "https://doi.org/10.1557/s43578-026-02008-z",
+  "rights": "Primary publisher text, exact reuse rights not established. Citation and numerical facts with independent arithmetic; no experimental fabrication instructions or source figures.",
+  "access": "2026-12-30 ICT",
+  "reported_dry_mass_yield": 0.88,
+  "reported_lab_uptake_g_g": 0.58,
+  "conditional_uptake_per_initial_dry_mass": 0.5104,
+  "conditional_initial_to_final_mass_ratio": 1.1363636363636365,
+  "actual_raw_accepted_feed_cost": null,
+  "actual_processing_resource_cost": null,
+  "actual_usable_LCOW": null,
+  "accepted": null
+}

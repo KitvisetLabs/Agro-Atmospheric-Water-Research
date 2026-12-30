@@ -1,0 +1,21 @@
+{
+  "id": "AW-M01DF",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Jian Zheng, Zhe Qiang, Anthony Griffin (2026)",
+  "source": "https://doi.org/10.1557/s43578-026-02008-z",
+  "rights": "Primary publisher text, exact reuse rights not established. Citation and numerical facts with independent arithmetic; no experimental fabrication instructions or source figures.",
+  "access": "2026-12-30 ICT",
+  "reported_field_h": 36,
+  "reported_overnight_hours": 12,
+  "reported_field_max_g_g": 0.38,
+  "reported_field_peak_RH_pct": 80,
+  "reported_lab_equilibrium_g_g": 0.58,
+  "reported_lab_RH_pct": 78,
+  "conditional_cross_scope_ratio": 0.6551724137931035,
+  "conditional_endpoint_per_hour": 0.03166666666666667,
+  "actual_field_liquid_mass": null,
+  "actual_same_conditions": null,
+  "actual_accepted_output": null,
+  "accepted": null
+}

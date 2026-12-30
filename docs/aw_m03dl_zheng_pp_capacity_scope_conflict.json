@@ -1,0 +1,21 @@
+{
+  "id": "AW-M03DL",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Jian Zheng, Zhe Qiang, Anthony Griffin (2026)",
+  "source": "https://doi.org/10.1557/s43578-026-02008-z",
+  "rights": "Primary publisher text, exact reuse rights not established. Citation and numerical facts with independent arithmetic; no experimental fabrication instructions or source figures.",
+  "access": "2026-12-30 ICT",
+  "reported_57RH_kinetic_eq": 0.26,
+  "reported_57RH_comparison": 0.32,
+  "reported_100RH_static_24h": 1.07,
+  "reported_100RH_equilibrium": 1.14,
+  "conditional_57_gap": 0.06,
+  "conditional_100_gap": 0.06999999999999984,
+  "reported_lab_cycles": 45,
+  "reported_intro_working_loss_lt": 0.01,
+  "reported_results_working_loss_lt": 0.02,
+  "actual_equivalent_scope": null,
+  "actual_long_term_life": null,
+  "accepted": null
+}

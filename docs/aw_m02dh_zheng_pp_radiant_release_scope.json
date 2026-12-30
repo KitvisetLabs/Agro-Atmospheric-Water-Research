@@ -1,0 +1,19 @@
+{
+  "id": "AW-M02DH",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Jian Zheng, Zhe Qiang, Anthony Griffin (2026)",
+  "source": "https://doi.org/10.1557/s43578-026-02008-z",
+  "rights": "Primary publisher text, exact reuse rights not established. Citation and numerical facts with independent arithmetic; no experimental fabrication instructions or source figures.",
+  "access": "2026-12-30 ICT",
+  "reported_min_irradiance_W_m2": 400,
+  "reported_release_minutes": 20,
+  "reported_release_fraction_gt": 0.9,
+  "reported_field_peak_W_m2": 500,
+  "conditional_incident_kWh_m2": 0.13333333333333333,
+  "actual_illuminated_area": null,
+  "actual_absorbed_heat": null,
+  "actual_condensate": null,
+  "actual_net_SEC": null,
+  "accepted": null
+}

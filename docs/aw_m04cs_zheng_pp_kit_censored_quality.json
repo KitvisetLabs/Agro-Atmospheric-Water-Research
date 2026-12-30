@@ -1,0 +1,22 @@
+{
+  "id": "AW-M04CS",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Jian Zheng, Zhe Qiang, Anthony Griffin (2026)",
+  "source": "https://doi.org/10.1557/s43578-026-02008-z",
+  "rights": "Primary publisher text, exact reuse rights not established. Citation and numerical facts with independent arithmetic; no experimental fabrication instructions or source figures.",
+  "access": "2026-12-30 ICT",
+  "reported_bacteria_detected": false,
+  "reported_lead_upper_ppb": 15,
+  "reported_copper_upper_ppm": 0.5,
+  "reported_iron_upper_ppm": 0.1,
+  "reported_total_nitrate_nitrite_upper_ppm": 0.5,
+  "reported_total_hardness_upper_ppm": 50,
+  "reported_total_chlorine_upper_ppm": 2,
+  "conditional_lead_upper_mg_L": 0.015,
+  "actual_bacterial_detection_limit": null,
+  "actual_replicate_samples": null,
+  "actual_organics": null,
+  "actual_potability": null,
+  "accepted": null
+}
