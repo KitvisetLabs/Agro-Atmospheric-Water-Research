@@ -1004,3 +1004,12 @@ Navigation updated to source snapshot `6a5b9d2352a17db1fa418b8ccad445048841934c`
 Five source-scope packets; accepted water/LCOW remains null.
 
 Navigation R64 source snapshot `883ad9b41b6606f49a25ef6ccf9cdda4dfbcc50f`: 449 packets, 451 record paths and 1,356 pinned files. [Machine navigation](docs/AW_RESEARCH_NAVIGATION_2026-12-29.json).
+
+## R65 water-machine evidence gates (2026-12-30 ICT)
+- [AW-M01CS: GUAN MODULE AREAL DENOMINATOR SCOPE](docs/AW_M01CS_GUAN_MODULE_AREAL_DENOMINATOR_SCOPE.md) — Weixin Guan, Yaxuan Zhao, He Shan, Yan Zhe Wong, Chuxin Lei, Debapriyo Roy, Yuyang Wang, Xiaomeng Liu, Ghim Wei Ho, Keith P. Johnston & Guihua Yu (2026) [source](https://doi.org/10.1038/s44221-026-00645-6); Retrieve exact source data Fig4, deployed area/time and individually measured module yields.
+- [AW-M02CT: ZHONG KINETIC TIMECONSTANT SCOPE](docs/AW_M02CT_ZHONG_KINETIC_TIMECONSTANT_SCOPE.md) — Fu-Yao Zhong, Chao-Yang Guo, Zai-Dong Shao, Lu-Bing Zhong, George Zheng Chen, Yaoyao Zheng, John L. Zhou, Yu-Ming Zheng & Jun He (2026) [source](https://doi.org/10.1002/advs.78196); Obtain paired duration, liquid collection, energy boundary and time-fit residuals.
+- [AW-M03CY: ZHONG STATIC ENRICHMENT VS DYNAMIC SCOPE](docs/AW_M03CY_ZHONG_STATIC_ENRICHMENT_VS_DYNAMIC_SCOPE.md) — Fu-Yao Zhong, Chao-Yang Guo, Zai-Dong Shao, Lu-Bing Zhong, George Zheng Chen, Yaoyao Zheng, John L. Zhou, Yu-Ming Zheng & Jun He (2026) [source](https://doi.org/10.1002/advs.78196); Seek independently observed time-resolved distribution and paired integrated mass balance.
+- [AW-M04CF: ABADAM STORAGE MEDIAN SCOPE](docs/AW_M04CF_ABADAM_STORAGE_MEDIAN_SCOPE.md) — Carl Abadam, Jace Chilcoat, Jay Kramer, Katelin Fisher, Rui Liu & Anjali Mulchandani (2026 AAAR, session 2UA.22) [source](https://aaarabstracts.com/2026/pdf_files/AbstractBook.pdf#page=131); Retrieve full peer-reviewed data, paired storage measurements and independent microbial results.
+- [AW-G03BV: GUAN BATCH COST DENOMINATOR SCOPE](docs/AW_G03BV_GUAN_BATCH_COST_DENOMINATOR_SCOPE.md) — Weixin Guan, Yaxuan Zhao, He Shan, Yan Zhe Wong, Chuxin Lei, Debapriyo Roy, Yuyang Wang, Xiaomeng Liu, Ghim Wei Ho, Keith P. Johnston & Guihua Yu (2026) [source](https://doi.org/10.1038/s44221-026-00645-6); Get matched labor, energy, component cost, service life, qualified water and actual operation.
+
+Five source-scope packets; accepted water/LCOW remains null.

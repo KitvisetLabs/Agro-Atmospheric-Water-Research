@@ -1,0 +1,28 @@
+{
+  "id": "AW-M02CT",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Fu-Yao Zhong, Chao-Yang Guo, Zai-Dong Shao, Lu-Bing Zhong, George Zheng Chen, Yaoyao Zheng, John L. Zhou, Yu-Ming Zheng & Jun He (2026)",
+  "source": "https://doi.org/10.1002/advs.78196",
+  "rights": "Primary publisher text, exact reuse rights and raw data not independently verified.",
+  "access": "2026-12-30 ICT",
+  "reported_initial_rates": [
+    0.049,
+    0.023
+  ],
+  "reported_time85_min": [
+    90,
+    300
+  ],
+  "reported_fit_time_constant_min": [
+    40.12,
+    110.72
+  ],
+  "reported_equilibrium_approx_g_g": 2.4,
+  "conditional_initial_ratio": 2.130434782608696,
+  "conditional_time85_ratio": 3.3333333333333335,
+  "conditional_fit_time_ratio": 2.7597208374875377,
+  "actual_collected_rate_ratio": null,
+  "actual_energy_ratio": null,
+  "accepted": null
+}

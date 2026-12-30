@@ -1,0 +1,20 @@
+{
+  "id": "AW-M03CY",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Fu-Yao Zhong, Chao-Yang Guo, Zai-Dong Shao, Lu-Bing Zhong, George Zheng Chen, Yaoyao Zheng, John L. Zhou, Yu-Ming Zheng & Jun He (2026)",
+  "source": "https://doi.org/10.1002/advs.78196",
+  "rights": "Primary publisher text, exact reuse rights and raw data not independently verified.",
+  "access": "2026-12-30 ICT",
+  "reported_Cl_C_ratios": [
+    10.8,
+    1.27
+  ],
+  "conditional_surface_enrichment": 8.503937007874017,
+  "reported_deliquescence_rate": 0.0004,
+  "reported_saline_uptake_rate": 0.0014,
+  "conditional_distinct_rate_ratio": 3.5,
+  "actual_temporal_migration": null,
+  "actual_integrated_rate_decomposition": null,
+  "accepted": null
+}

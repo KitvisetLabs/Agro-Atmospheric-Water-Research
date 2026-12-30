@@ -1,0 +1,39 @@
+{
+  "id": "AW-M04CF",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Carl Abadam, Jace Chilcoat, Jay Kramer, Katelin Fisher, Rui Liu & Anjali Mulchandani (2026 AAAR, session 2UA.22)",
+  "source": "https://aaarabstracts.com/2026/pdf_files/AbstractBook.pdf#page=131",
+  "rights": "Conference abstract only; copyright AAAR; paraphrased facts, raw data and reuse rights unavailable.",
+  "access": "2026-12-30 ICT",
+  "reported_metals_n": 8,
+  "reported_other_n": 12,
+  "reported_dissolved_med_before_ppb": [
+    32,
+    49,
+    119
+  ],
+  "reported_dissolved_med_week_ppb": [
+    17,
+    26,
+    100
+  ],
+  "conditional_median_reduction_fraction": [
+    0.46875,
+    0.46938775510204084,
+    0.15966386554621848
+  ],
+  "reported_pH_median": [
+    6.6,
+    6.4
+  ],
+  "reported_turbidity_median": [
+    2.33,
+    1.94
+  ],
+  "actual_paired_median_change": null,
+  "actual_removed_mass": null,
+  "actual_microbiology": null,
+  "actual_potability": null,
+  "accepted": null
+}
