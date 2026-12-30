@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "fda9afadb67c043d14f90f0d2abb36e27adeccb4",
-  "coverage": "525 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "600fe05e03732f4a2e5e14a9b89ede2a0e38e0d9",
+  "coverage": "530 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -6314,6 +6314,66 @@
       ],
       "scripts": [
         "scripts/aw_g03cj_ji_modeled_map_cost_filter_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01DH",
+      "program": "AW-M01",
+      "document": "docs/AW_M01DH_SATTARAOLOUYBE_FOG_ANGLE_LABEL_SCOPE.md",
+      "records": [
+        "docs/aw_m01dh_sattaraolouybe_fog_angle_label_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01dh_sattaraolouybe_fog_angle_label_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02DJ",
+      "program": "AW-M02",
+      "document": "docs/AW_M02DJ_SATTARAOLOUYBE_STRIPE_REVERSAL.md",
+      "records": [
+        "docs/aw_m02dj_sattaraolouybe_stripe_reversal.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02dj_sattaraolouybe_stripe_reversal.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03DN",
+      "program": "AW-M03",
+      "document": "docs/AW_M03DN_SATTARAOLOUYBE_CLOSED_MASS_SCOPE.md",
+      "records": [
+        "docs/aw_m03dn_sattaraolouybe_closed_mass_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03dn_sattaraolouybe_closed_mass_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04CU",
+      "program": "AW-M04",
+      "document": "docs/AW_M04CU_SATTARAOLOUYBE_STORAGE_WEAR_SCOPE.md",
+      "records": [
+        "docs/aw_m04cu_sattaraolouybe_storage_wear_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04cu_sattaraolouybe_storage_wear_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03CK",
+      "program": "AW-G03",
+      "document": "docs/AW_G03CK_SATTARAOLOUYBE_COST_SCOPE.md",
+      "records": [
+        "docs/aw_g03ck_sattaraolouybe_cost_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03ck_sattaraolouybe_cost_scope.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -16323,6 +16383,128 @@
         "actual_local_usable_water",
         "accepted"
       ]
+    },
+    {
+      "path": "docs/aw_m01dh_sattaraolouybe_fog_angle_label_scope.json",
+      "blob": "67343af5c4eb8ad4d0714c1536efdbdf7e84e688",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "star30",
+        "star60",
+        "hydrophobic30",
+        "hydrophilic30",
+        "hydrophobic60",
+        "hydrophilic60",
+        "body_ratio30",
+        "body_ratio60",
+        "abstract_ratios30",
+        "abstract_ratios60",
+        "angle_label_resolution",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02dj_sattaraolouybe_stripe_reversal.json",
+      "blob": "340c7a71e6d9fdf225b8f639e2a32fe24661ff87",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "striped60",
+        "star8_60",
+        "striped30",
+        "star8_30",
+        "ratio60",
+        "ratio30",
+        "actual_field_optimal_angle",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03dn_sattaraolouybe_closed_mass_scope.json",
+      "blob": "801615b7352a346b9f065b5deadf663fac5767db",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "star_g",
+        "control_g",
+        "theoretical_available_g",
+        "elapsed_h",
+        "relative_gain",
+        "star_fraction",
+        "control_fraction",
+        "conditional_uncollected_g",
+        "actual_air_capture_mass",
+        "actual_full_energy",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04cu_sattaraolouybe_storage_wear_scope.json",
+      "blob": "fc19b79c27236881d434e9567308139174e6e6a5",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "initial_contact_angle_deg",
+        "storage_days",
+        "reported_storage_change_abs_lt_deg",
+        "reported_fog_hydrophobic_decrease_approx_deg",
+        "reported_fog_hydrophilic_increase_approx_deg",
+        "conditional_initial_contrast",
+        "conditional_post_fog_contrast",
+        "closed_test_h",
+        "chemical_leachate",
+        "microbial_panel",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03ck_sattaraolouybe_cost_scope.json",
+      "blob": "c4f4c6d803fcd899a39c5d36aeea9fe3bd02ef7d",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "star_g",
+        "control_g",
+        "hypothetical_total_cost_ratio_break_even",
+        "synthetic_equal_cost_index_ratio",
+        "synthetic_cost_ratio1_6_result",
+        "actual_capex",
+        "actual_opex",
+        "actual_qualified_water_lifetime",
+        "actual_lcow",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -17909,6 +18091,21 @@
     "scripts/aw_m04ct_ji_metal_analyte_scope.test.mjs": "8db3feb57c9ed5a59173fe170c835bf52f91be90",
     "docs/AW_G03CJ_JI_MODELED_MAP_COST_FILTER_SCOPE.md": "10f9c39f828d0cd81d1a8d90082636d3ec9974ee",
     "docs/aw_g03cj_ji_modeled_map_cost_filter_scope.json": "837a06888874e5418c36b4ba4a12205fe96eb9d0",
-    "scripts/aw_g03cj_ji_modeled_map_cost_filter_scope.test.mjs": "e2133e8361f2368f2e94963770bd8f58f1d3e517"
+    "scripts/aw_g03cj_ji_modeled_map_cost_filter_scope.test.mjs": "e2133e8361f2368f2e94963770bd8f58f1d3e517",
+    "docs/AW_M01DH_SATTARAOLOUYBE_FOG_ANGLE_LABEL_SCOPE.md": "53e4be2f66d8281dcc5d817acb77a5a89b269c3f",
+    "docs/aw_m01dh_sattaraolouybe_fog_angle_label_scope.json": "67343af5c4eb8ad4d0714c1536efdbdf7e84e688",
+    "scripts/aw_m01dh_sattaraolouybe_fog_angle_label_scope.test.mjs": "bbfc238d19187984687c7f83f267852b40812c8f",
+    "docs/AW_M02DJ_SATTARAOLOUYBE_STRIPE_REVERSAL.md": "834fd2355d909049c84faca7ad4cf6f15730e27e",
+    "docs/aw_m02dj_sattaraolouybe_stripe_reversal.json": "340c7a71e6d9fdf225b8f639e2a32fe24661ff87",
+    "scripts/aw_m02dj_sattaraolouybe_stripe_reversal.test.mjs": "f099c5a80dba82087ee5a291b97f2f6c1cb30622",
+    "docs/AW_M03DN_SATTARAOLOUYBE_CLOSED_MASS_SCOPE.md": "18d4c65561b1091eb36bc7d60234226770cbfd54",
+    "docs/aw_m03dn_sattaraolouybe_closed_mass_scope.json": "801615b7352a346b9f065b5deadf663fac5767db",
+    "scripts/aw_m03dn_sattaraolouybe_closed_mass_scope.test.mjs": "fa38d3cc56cf5e3d241cde72d7b5cee3ab37e254",
+    "docs/AW_M04CU_SATTARAOLOUYBE_STORAGE_WEAR_SCOPE.md": "3ebb06d47cfc5e65e6d5d6d811d45a3d3ba270ef",
+    "docs/aw_m04cu_sattaraolouybe_storage_wear_scope.json": "fc19b79c27236881d434e9567308139174e6e6a5",
+    "scripts/aw_m04cu_sattaraolouybe_storage_wear_scope.test.mjs": "c02eb82a0ab6ecdabe8da7ef0bb8e14a7a4bb29b",
+    "docs/AW_G03CK_SATTARAOLOUYBE_COST_SCOPE.md": "25c585be0fbc7ce435734e96a53ca09cb791ae35",
+    "docs/aw_g03ck_sattaraolouybe_cost_scope.json": "c4f4c6d803fcd899a39c5d36aeea9fe3bd02ef7d",
+    "scripts/aw_g03ck_sattaraolouybe_cost_scope.test.mjs": "0dadd691da10a4f570750888e7729323a63650c8"
   }
 }
