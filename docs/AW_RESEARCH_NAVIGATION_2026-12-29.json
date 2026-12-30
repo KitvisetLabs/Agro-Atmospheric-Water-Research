@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "f20b6995f01c6e865271748de2558c104a38085b",
-  "coverage": "600 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "e8bb68a4d00af850cd9513f365cb58c4be9adeb2",
+  "coverage": "605 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -7214,6 +7214,66 @@
       ],
       "scripts": [
         "scripts/aw_g03cy_kim_matched_cost_utilization_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01DW",
+      "program": "AW-M01",
+      "document": "docs/AW_M01DW_MENDOZA_MODELED_SEASON_YIELD.md",
+      "records": [
+        "docs/aw_m01dw_mendoza_modeled_season_yield.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01dw_mendoza_modeled_season_yield.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02DY",
+      "program": "AW-M02",
+      "document": "docs/AW_M02DY_MENDOZA_PSH_COMPRESSOR_SCOPE.md",
+      "records": [
+        "docs/aw_m02dy_mendoza_psh_compressor_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02dy_mendoza_psh_compressor_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03EC",
+      "program": "AW-M03",
+      "document": "docs/AW_M03EC_MENDOZA_MODEL_LINEAR_SIZE_SCOPE.md",
+      "records": [
+        "docs/aw_m03ec_mendoza_model_linear_size_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03ec_mendoza_model_linear_size_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04DJ",
+      "program": "AW-M04",
+      "document": "docs/AW_M04DJ_MENDOZA_MINING_WATER_QUALITY_SCOPE.md",
+      "records": [
+        "docs/aw_m04dj_mendoza_mining_water_quality_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04dj_mendoza_mining_water_quality_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03CZ",
+      "program": "AW-G03",
+      "document": "docs/AW_G03CZ_MENDOZA_TARIFF_PERIOD_COST_SCOPE.md",
+      "records": [
+        "docs/aw_g03cz_mendoza_tariff_period_cost_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03cz_mendoza_tariff_period_cost_scope.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -18961,6 +19021,119 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01dw_mendoza_modeled_season_yield.json",
+      "blob": "edd93f4120e16ed6269aa21ff3fb7886bdcd1a07",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "jan_full_min25",
+        "jan_quarter_min25",
+        "aug_full_max75",
+        "aug_quarter_max75",
+        "sep_quarter_max75",
+        "abstract_aug_low",
+        "conditional_season_ratio",
+        "actual_collected_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02dy_mendoza_psh_compressor_scope.json",
+      "blob": "690d24bfeb50d88203978a011805fc6c2f07f608",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "power_kw",
+        "psh_jan",
+        "psh_aug",
+        "yield_jan",
+        "yield_aug",
+        "conditional_energy_jan",
+        "conditional_energy_aug",
+        "conditional_sec_jan",
+        "conditional_sec_aug",
+        "actual_total_input",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03ec_mendoza_model_linear_size_scope.json",
+      "blob": "51b9d4dc2f72afd282dd6fa0e6833692329768a1",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "jan_power",
+        "jan_min25",
+        "aug_max75",
+        "jan_energy_l_ratio",
+        "actual_size_scaling",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04dj_mendoza_mining_water_quality_scope.json",
+      "blob": "a6b8676c3ebe4cb29acc4021a22add7a4f153204",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "source_groundwater_context",
+        "local_air_as_measured",
+        "local_condensate_as_measured",
+        "local_condensate_microbiology",
+        "other_study_as_lt_mg_l",
+        "other_rainwater_as_max_mg_l",
+        "qualified_local_volume",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03cz_mendoza_tariff_period_cost_scope.json",
+      "blob": "075dac21a974ed675ee8f59c26318364cca57e56",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "historical_tariffs",
+        "reported_cost_bounds",
+        "conditional_aug_sec",
+        "conditional_jan_sec",
+        "conditional_aug_cost",
+        "conditional_jan_cost",
+        "actual_bill",
+        "actual_pv_lcow",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -20772,6 +20945,21 @@
     "scripts/aw_m04di_kim_quality_excluded_replicate.test.mjs": "3f2599d5eec794e61037b5d21b3f9229f6b6f078",
     "docs/AW_G03CY_KIM_MATCHED_COST_UTILIZATION_SCOPE.md": "3ec5fb6cf2105ed6243b6a83dce970f9470d5ca3",
     "docs/aw_g03cy_kim_matched_cost_utilization_scope.json": "fabffab33951558697a5f30e9ae66ad7ec8a70a4",
-    "scripts/aw_g03cy_kim_matched_cost_utilization_scope.test.mjs": "299d259bac636ce1d24dbe54c811eadfe5809be9"
+    "scripts/aw_g03cy_kim_matched_cost_utilization_scope.test.mjs": "299d259bac636ce1d24dbe54c811eadfe5809be9",
+    "docs/AW_M01DW_MENDOZA_MODELED_SEASON_YIELD.md": "6665a10f91fb066e96abb4475c4b4a3cfb200bda",
+    "docs/aw_m01dw_mendoza_modeled_season_yield.json": "edd93f4120e16ed6269aa21ff3fb7886bdcd1a07",
+    "scripts/aw_m01dw_mendoza_modeled_season_yield.test.mjs": "91215cbb6c47001fc47ac0b8be5a16304dfc9df3",
+    "docs/AW_M02DY_MENDOZA_PSH_COMPRESSOR_SCOPE.md": "6b5a6e920dd410408bc54d0898d2ee394a7bf2be",
+    "docs/aw_m02dy_mendoza_psh_compressor_scope.json": "690d24bfeb50d88203978a011805fc6c2f07f608",
+    "scripts/aw_m02dy_mendoza_psh_compressor_scope.test.mjs": "b3f8a82017cc9058cfc3c0484971138626ec8e23",
+    "docs/AW_M03EC_MENDOZA_MODEL_LINEAR_SIZE_SCOPE.md": "b8b6384d134a31e5dd8e299a1444ebec7369c420",
+    "docs/aw_m03ec_mendoza_model_linear_size_scope.json": "51b9d4dc2f72afd282dd6fa0e6833692329768a1",
+    "scripts/aw_m03ec_mendoza_model_linear_size_scope.test.mjs": "113a16b8030c7e39d91e7e83aa83322c0acbef58",
+    "docs/AW_M04DJ_MENDOZA_MINING_WATER_QUALITY_SCOPE.md": "617da0fd49cdd3f49315d542c0f0381a7b31b042",
+    "docs/aw_m04dj_mendoza_mining_water_quality_scope.json": "a6b8676c3ebe4cb29acc4021a22add7a4f153204",
+    "scripts/aw_m04dj_mendoza_mining_water_quality_scope.test.mjs": "5046b5837d6a95d8175ec50a7ae6e02463daa303",
+    "docs/AW_G03CZ_MENDOZA_TARIFF_PERIOD_COST_SCOPE.md": "87a4083c33aeea4e3c279b0c90ea900217333a51",
+    "docs/aw_g03cz_mendoza_tariff_period_cost_scope.json": "075dac21a974ed675ee8f59c26318364cca57e56",
+    "scripts/aw_g03cz_mendoza_tariff_period_cost_scope.test.mjs": "f9d8550c0057ca4d80c92b52665d78ca01ea7f9a"
   }
 }
