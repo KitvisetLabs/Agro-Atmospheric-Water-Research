@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "729ad0afa3a1c7db55ba6130127ad11fd0dd2286",
-  "coverage": "414 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "7fbe8009f19201a3c80f3bd61aad6d446c2ddba7",
+  "coverage": "419 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -4982,6 +4982,66 @@
       ],
       "scripts": [
         "scripts/aw_g03bn_schunk_donated_test_cost_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01CL",
+      "program": "AW-M01",
+      "document": "docs/AW_M01CL_LUO_CONDENSER_ENDPOINT_RATIO_SCOPE.md",
+      "records": [
+        "docs/aw_m01cl_luo_condenser_endpoint_ratio_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01cl_luo_condenser_endpoint_ratio_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02CM",
+      "program": "AW-M02",
+      "document": "docs/AW_M02CM_LUO_REGENERATION_OBJECTIVE_SCOPE.md",
+      "records": [
+        "docs/aw_m02cm_luo_regeneration_objective_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02cm_luo_regeneration_objective_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03CR",
+      "program": "AW-M03",
+      "document": "docs/AW_M03CR_LUO_FRONTAL_AREA_SCALING_SCOPE.md",
+      "records": [
+        "docs/aw_m03cr_luo_frontal_area_scaling_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03cr_luo_frontal_area_scaling_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04BY",
+      "program": "AW-M04",
+      "document": "docs/AW_M04BY_SCHUNK_URANIUM_WELL_RANGE_SCOPE.md",
+      "records": [
+        "docs/aw_m04by_schunk_uranium_well_range_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04by_schunk_uranium_well_range_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03BO",
+      "program": "AW-G03",
+      "document": "docs/AW_G03BO_LUO_PROCESS_SEC_OVERHEAD_SENSITIVITY.md",
+      "records": [
+        "docs/aw_g03bo_luo_process_sec_overhead_sensitivity.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03bo_luo_process_sec_overhead_sensitivity.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -12380,6 +12440,117 @@
         "actual_accepted_LCOW",
         "accepted"
       ]
+    },
+    {
+      "path": "docs/aw_m01cl_luo_condenser_endpoint_ratio_scope.json",
+      "blob": "ca38423418d6cdb175b20625b55ac28d1231b077",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "condensation_C",
+        "production_g_h",
+        "reported_secant_g_h_C",
+        "conditional_endpoint_ratio",
+        "conditional_rounded_ratio_bounds",
+        "actual_field_rate",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_m02cm_luo_regeneration_objective_scope.json",
+      "blob": "aaee7fd35146590c3d2473222e4ca51a43f70129",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "water_max_g_h",
+        "water_max_temp_C",
+        "thermal_max_pct",
+        "thermal_max_temp_C",
+        "exergy_max_pct",
+        "exergy_max_temp_C",
+        "condensation_test_exergy_pct",
+        "condensation_test_C",
+        "actual_joint_optimum",
+        "actual_full_system_energy",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_m03cr_luo_frontal_area_scaling_scope.json",
+      "blob": "f6e780a49651eff1f38dc89a5444adfa6d034c2c",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "simulated_g_day_unit",
+        "effective_each_m2",
+        "effective_total_m2",
+        "units_projected",
+        "conditional_kg_m2_day",
+        "conditional_g_h_array",
+        "actual_array_output",
+        "actual_site_area",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_m04by_schunk_uranium_well_range_scope.json",
+      "blob": "bfc738bf6afc2aab7fd326c86d75f7e26c72bd48",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "first_uranium_mg_L",
+        "steady_uranium_mg_L",
+        "well_reported_range_mg_L",
+        "source_historical_comparator_mg_L",
+        "mesh_max",
+        "conditional_well_min_over_mesh_max",
+        "paired_events",
+        "actual_current_regulatory",
+        "actual_total_quality",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_g03bo_luo_process_sec_overhead_sensitivity.json",
+      "blob": "9501cc85ff462d2ce31acfbc957d29f773712890",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_process_reduction_fraction",
+        "synthetic_baseline_process",
+        "synthetic_new_process",
+        "synthetic_new_overhead",
+        "conditional_full_new",
+        "assumed_baseline_overhead",
+        "actual_full_energy",
+        "actual_cost",
+        "accepted"
+      ]
     }
   ],
   "snapshot_blob_index": {
@@ -13633,6 +13804,21 @@
     "scripts/aw_m04bx_schunk_aluminum_source_scope.test.mjs": "3d470c59eaec02f0c8245adec8ee32f7a610236f",
     "docs/AW_G03BN_SCHUNK_DONATED_TEST_COST_SCOPE.md": "59e5f9cbf84d0532ba7f835f4a0c1abd04720689",
     "docs/aw_g03bn_schunk_donated_test_cost_scope.json": "b5e590769de16e42da24a6d3078e676afed9e877",
-    "scripts/aw_g03bn_schunk_donated_test_cost_scope.test.mjs": "9da8a07b623a604c37987bc9b77408d2d807b7be"
+    "scripts/aw_g03bn_schunk_donated_test_cost_scope.test.mjs": "9da8a07b623a604c37987bc9b77408d2d807b7be",
+    "docs/AW_M01CL_LUO_CONDENSER_ENDPOINT_RATIO_SCOPE.md": "db0645aa6c7a31d8598dda45705898eeaa939f0a",
+    "docs/aw_m01cl_luo_condenser_endpoint_ratio_scope.json": "ca38423418d6cdb175b20625b55ac28d1231b077",
+    "scripts/aw_m01cl_luo_condenser_endpoint_ratio_scope.test.mjs": "945055802be2beaee2e37c6bfe74171b2e9ba694",
+    "docs/AW_M02CM_LUO_REGENERATION_OBJECTIVE_SCOPE.md": "831a1fe1b262b90534f22a1cc78f1edde8de3471",
+    "docs/aw_m02cm_luo_regeneration_objective_scope.json": "aaee7fd35146590c3d2473222e4ca51a43f70129",
+    "scripts/aw_m02cm_luo_regeneration_objective_scope.test.mjs": "5c2a45fac07e69db1a586bb86c47422a52621d82",
+    "docs/AW_M03CR_LUO_FRONTAL_AREA_SCALING_SCOPE.md": "b5f1ec40de282db3e7a1c211bd9e76a3025fef3f",
+    "docs/aw_m03cr_luo_frontal_area_scaling_scope.json": "f6e780a49651eff1f38dc89a5444adfa6d034c2c",
+    "scripts/aw_m03cr_luo_frontal_area_scaling_scope.test.mjs": "ae8e7285df85167289bdf55ed7a8be39be046ab6",
+    "docs/AW_M04BY_SCHUNK_URANIUM_WELL_RANGE_SCOPE.md": "90b17a1c55fb699005769b0637d43a715d89ea53",
+    "docs/aw_m04by_schunk_uranium_well_range_scope.json": "bfc738bf6afc2aab7fd326c86d75f7e26c72bd48",
+    "scripts/aw_m04by_schunk_uranium_well_range_scope.test.mjs": "e3fdecc001c51c34784f15c00e8015207144e72c",
+    "docs/AW_G03BO_LUO_PROCESS_SEC_OVERHEAD_SENSITIVITY.md": "55d96750fd7f3975f2d7ef7d3f8b48328ce234c8",
+    "docs/aw_g03bo_luo_process_sec_overhead_sensitivity.json": "9501cc85ff462d2ce31acfbc957d29f773712890",
+    "scripts/aw_g03bo_luo_process_sec_overhead_sensitivity.test.mjs": "5cb6124251de179defe2e21a16ea470d9973779c"
   }
 }
