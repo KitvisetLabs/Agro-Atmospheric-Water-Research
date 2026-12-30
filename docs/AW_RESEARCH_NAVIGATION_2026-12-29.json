@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "b2d8de25696087377bf61b292e28eb8fc44a59a9",
-  "coverage": "494 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "33cfa8fc9cea11a27c2fa5f75797a5ab2dfaf2ec",
+  "coverage": "499 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -5942,6 +5942,66 @@
       ],
       "scripts": [
         "scripts/aw_g03cd_ban_du_administrative_baseline_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01DB",
+      "program": "AW-M01",
+      "document": "docs/AW_M01DB_WU_SEASONAL_EVAPORATION_SCOPE.md",
+      "records": [
+        "docs/aw_m01db_wu_seasonal_evaporation_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01db_wu_seasonal_evaporation_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02DC",
+      "program": "AW-M02",
+      "document": "docs/AW_M02DC_FOTIA_HOURLY_SOURCE_SCOPE_CONFLICT.md",
+      "records": [
+        "docs/aw_m02dc_fotia_hourly_source_scope_conflict.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02dc_fotia_hourly_source_scope_conflict.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03DH",
+      "program": "AW-M03",
+      "document": "docs/AW_M03DH_ZHENG_PE_CYCLE_PROJECTION_SCOPE.md",
+      "records": [
+        "docs/aw_m03dh_zheng_pe_cycle_projection_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03dh_zheng_pe_cycle_projection_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04CO",
+      "program": "AW-M04",
+      "document": "docs/AW_M04CO_STANLEY_OUTDOOR_BACTERIAL_SCOPE.md",
+      "records": [
+        "docs/aw_m04co_stanley_outdoor_bacterial_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04co_stanley_outdoor_bacterial_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03CE",
+      "program": "AW-G03",
+      "document": "docs/AW_G03CE_FOTIA_ITEMIZED_CAPEX_SCOPE.md",
+      "records": [
+        "docs/aw_g03ce_fotia_itemized_capex_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03ce_fotia_itemized_capex_scope.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -15207,6 +15267,135 @@
         "actual_accepted_LCOW",
         "accepted"
       ]
+    },
+    {
+      "path": "docs/aw_m01db_wu_seasonal_evaporation_scope.json",
+      "blob": "6069ed9ff68cdd6f827e6101ed0a22b0e6c29c22",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_one_sun_evap_kg_m2_h",
+        "reported_one_sun_efficiency",
+        "reported_outdoor_winter_evap_kg_m2_h",
+        "reported_outdoor_winter_efficiency",
+        "reported_outdoor_T_C",
+        "reported_outdoor_RH_pct",
+        "reported_cycle_count",
+        "conditional_rate_ratio",
+        "conditional_efficiency_ratio",
+        "actual_air_only_input",
+        "actual_recovered_liquid",
+        "actual_field_lifetime",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_m02dc_fotia_hourly_source_scope_conflict.json",
+      "blob": "22cb6775403b0d70c919c6afa8bb7f77694d781c",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_table2_30_70_kg_kg_hour",
+        "reported_table3_30_70_kg_kg_hour",
+        "conditional_literal_ratio",
+        "reported_thermal_SEC_kWh_L",
+        "reported_test_sorbent_kg_abstract",
+        "reported_test_sorbent_kg_conclusion_approx",
+        "actual_same_cycle_scope",
+        "actual_condensate",
+        "actual_auxiliary_energy",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_m03dh_zheng_pe_cycle_projection_scope.json",
+      "blob": "39a02bcb9af3850bde45ecbe001f6b0619ddeff3",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_equilibrium_90RH_g_g",
+        "reported_working_capacity_g_g",
+        "reported_sorption_minutes",
+        "reported_regeneration_minutes",
+        "reported_DVS_cycles",
+        "reported_projection_cycles_per_day",
+        "reported_projection_L_kg_day",
+        "conditional_protocol_minutes",
+        "conditional_cycles_24h",
+        "conditional_working_g_g_day",
+        "conditional_projection_conservative_same_protocol",
+        "actual_device_duty",
+        "actual_qualified_water",
+        "actual_full_material_cost",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_m04co_stanley_outdoor_bacterial_scope.json",
+      "blob": "d65badec7d8faf8c048cf65a6a33a21bdf94e1da",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_culturable_CFU_mL",
+        "reported_chemical_samples_n",
+        "reported_visually_distinct_phenotypes",
+        "conditional_max_min_ratio",
+        "reported_chemical_averages_mg_L",
+        "actual_microbiological_sample_count",
+        "actual_pair_mapping",
+        "actual_taxonomic_identity",
+        "actual_regulatory_clearance",
+        "actual_potability",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_g03ce_fotia_itemized_capex_scope.json",
+      "blob": "13d6d3f0afec11fb08669001575945cdffc5e4dd",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_capex_components_EUR",
+        "reported_approx_capex_EUR",
+        "conditional_item_sum_EUR",
+        "conditional_approx_minus_sum_EUR",
+        "reported_structure_rule_fraction",
+        "reported_pipe_EUR",
+        "reported_HEX_EUR",
+        "reported_structure_EUR",
+        "conditional_structure_rule_EUR",
+        "conditional_structure_residual_EUR",
+        "conditional_sorbent_share_of_item_sum",
+        "actual_quoted_period_and_scope",
+        "actual_installed_cost",
+        "actual_usable_LCOW",
+        "accepted"
+      ]
     }
   ],
   "snapshot_blob_index": {
@@ -16700,6 +16889,21 @@
     "scripts/aw_m04cn_merlet_rank_pvalue_scope.test.mjs": "8b265542e6a7cc1c49b0794db84df916d9c40525",
     "docs/AW_G03CD_BAN_DU_ADMINISTRATIVE_BASELINE_SCOPE.md": "0971f3d38f6ac778914ddeb6a4d0bc6f4f0c5a3a",
     "docs/aw_g03cd_ban_du_administrative_baseline_scope.json": "f83440e85426f23d1e811c29b5073358b3402c7b",
-    "scripts/aw_g03cd_ban_du_administrative_baseline_scope.test.mjs": "769a360d50505677a4dc599d0a828f6ea03f08ff"
+    "scripts/aw_g03cd_ban_du_administrative_baseline_scope.test.mjs": "769a360d50505677a4dc599d0a828f6ea03f08ff",
+    "docs/AW_M01DB_WU_SEASONAL_EVAPORATION_SCOPE.md": "0b3118f0518cae61f29eaa50ebd4a0269b3024cf",
+    "docs/aw_m01db_wu_seasonal_evaporation_scope.json": "6069ed9ff68cdd6f827e6101ed0a22b0e6c29c22",
+    "scripts/aw_m01db_wu_seasonal_evaporation_scope.test.mjs": "ee467fa3ebe5c6d4109743f01f4c91a5c3a0669a",
+    "docs/AW_M02DC_FOTIA_HOURLY_SOURCE_SCOPE_CONFLICT.md": "ab31f1ddf7bcc8152552c4e7ecf94d14a3fd9f34",
+    "docs/aw_m02dc_fotia_hourly_source_scope_conflict.json": "22cb6775403b0d70c919c6afa8bb7f77694d781c",
+    "scripts/aw_m02dc_fotia_hourly_source_scope_conflict.test.mjs": "043b5161dd1638cb1ee28a16a33ae0a148094957",
+    "docs/AW_M03DH_ZHENG_PE_CYCLE_PROJECTION_SCOPE.md": "c364c76187508793127fb65b45d9a2ad82fc070f",
+    "docs/aw_m03dh_zheng_pe_cycle_projection_scope.json": "39a02bcb9af3850bde45ecbe001f6b0619ddeff3",
+    "scripts/aw_m03dh_zheng_pe_cycle_projection_scope.test.mjs": "a4b8197f95aa7c2d2c00ef7330d57d1a270152d0",
+    "docs/AW_M04CO_STANLEY_OUTDOOR_BACTERIAL_SCOPE.md": "7d3c6f0d73692b40b84b5c5c7f6e3da17e64f5a9",
+    "docs/aw_m04co_stanley_outdoor_bacterial_scope.json": "d65badec7d8faf8c048cf65a6a33a21bdf94e1da",
+    "scripts/aw_m04co_stanley_outdoor_bacterial_scope.test.mjs": "6f3f7e2339ff92546fdb08a9f24b71bcb3a07bb3",
+    "docs/AW_G03CE_FOTIA_ITEMIZED_CAPEX_SCOPE.md": "98014e6ff2d5c180d254328c9660c8dcab280cf0",
+    "docs/aw_g03ce_fotia_itemized_capex_scope.json": "13d6d3f0afec11fb08669001575945cdffc5e4dd",
+    "scripts/aw_g03ce_fotia_itemized_capex_scope.test.mjs": "4f34aff72c43764f91c40faa86b95e135a949379"
   }
 }

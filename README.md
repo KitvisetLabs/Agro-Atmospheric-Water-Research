@@ -1058,7 +1058,7 @@ Navigation R68 source snapshot `370bd966b8ce87bce3a44befef7e46fe8d0096a6`: 469 p
 
 Five source-scope packets; accepted water/LCOW remains null.
 
-Navigation R73 source snapshot `b2d8de25696087377bf61b292e28eb8fc44a59a9`: 494 packets, 496 record paths and 1,491 pinned files. [Machine navigation](docs/AW_RESEARCH_NAVIGATION_2026-12-29.json).
+Navigation R74 source snapshot `33cfa8fc9cea11a27c2fa5f75797a5ab2dfaf2ec`: 499 packets, 501 record paths and 1,506 pinned files. [Machine navigation](docs/AW_RESEARCH_NAVIGATION_2026-12-29.json).
 
 ## 2026-12-30 R70 machine evidence
 - [AW-M01CX: li fog transfer scope](docs/AW_M01CX_LI_FOG_TRANSFER_SCOPE.md) — Dingchen Li, Enhao Wei, Chuan Li, Yong Yang, Menghan Xiao, Xiangen Zhao & Yaping Du (2026); [primary](https://doi.org/10.1038/s41545-026-00680-6); scope-only, accepted null.
@@ -1094,3 +1094,6 @@ Navigation R73 source snapshot `b2d8de25696087377bf61b292e28eb8fc44a59a9`: 494 p
 - [AW-M03DH: zheng pe cycle projection scope](docs/AW_M03DH_ZHENG_PE_CYCLE_PROJECTION_SCOPE.md) — Jian Zheng, Chen Wang, Jin Qian, Youhong Guo & Zhe Qiang (2026); [primary](https://doi.org/10.1002/marc.70356); scope-only, accepted null.
 - [AW-M04CO: stanley outdoor bacterial scope](docs/AW_M04CO_STANLEY_OUTDOOR_BACTERIAL_SCOPE.md) — Garrett E. Stanley (2025 master's thesis); [primary](https://scholar.afit.edu/etd/8265/); scope-only, accepted null.
 - [AW-G03CE: fotia itemized capex scope](docs/AW_G03CE_FOTIA_ITEMIZED_CAPEX_SCOPE.md) — Antonio Fotia, Roberto Di Pietro, Roberta De Salvo, Davide La Rosa, Vincenza Brancato, Elpida Piperopoulos & Valeria Palomba (2026); [primary](https://doi.org/10.3390/en19184302); scope-only, accepted null.
+
+## Designated KC site context (owner-directed)
+[Google Maps POI reference and scope](docs/KC_MAP_PIN_CONTEXT_2026-12-30.md) — WGS84 15.6882795°N, 102.9898702°E; not AWG test site or prior gridded climate proxy. Continue machine-first comparison; no site yield or parcel rights inferable.

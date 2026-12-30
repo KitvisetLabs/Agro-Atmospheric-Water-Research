@@ -1,0 +1,6 @@
+# Owner-designated KC site map pin — water alternatives context
+Research-owner: Kanutsanan Pongpanna · 2026-12-30 ICT.
+
+สวนสาระธรรมวาสนาบารมี ต.บ้านดู่ อ.นาโพธิ์ จ.บุรีรัมย์: public Google Maps selected-place WGS84 pin latitude **15.6882795**, longitude **102.9898702**, [owner map](https://maps.app.goo.gl/uof8z2L8Yu5VcW9c8), [coordinate map](https://www.google.com/maps?q=15.6882795,102.9898702). Place ID 0x31185d23288c4989:0x5949b38bf2cf9f66, Plus Code MXQQ+8W. [KC canonical pin](https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/57d176913b382a9fa50d06de4a116fc28c793e18/datasets/m2-site-baseline/owner_designated_first_site_2026-12-30.json). This is the owner-designated Chulamani site, not an AWG test station or previous gridded proxy. Numeric map pin is not a surveyed parcel, land rights, water rights, actual site output, approval or field measurement. No actual construction or test authorized.
+
+Next: only as required for a machine comparison, use independently documented public climate inputs at this reference point and record actual grid/cell, timestamp, resolution and limits; preserve prior archive as a distinct proxy. Compare machine-specific accepted liters and lifecycle economics with other existing-water options, not forecasting.
