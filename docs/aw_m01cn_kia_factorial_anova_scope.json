@@ -1,0 +1,33 @@
+{
+  "id": "AW-M01CN",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "IN_PROGRESS",
+  "authors": "Seyedmahmood Kia, Ali Jahangiri & Mohammad Ameri (2026)",
+  "source": "https://doi.org/10.1016/j.rineng.2026.110960",
+  "rights": "Primary publisher open-access full text https://www.sciencedirect.com/science/article/pii/S2590123026019924; Creative Commons label, exact subtype unverified; factual paraphrases and arithmetic.",
+  "access": "2026-12-30 ICT",
+  "main_factor_levels": [
+    3,
+    4,
+    4
+  ],
+  "main_full_factorial": 48,
+  "selected_combinations": 24,
+  "condenser_heights": 2,
+  "reported_runs": 48,
+  "anova_dof": [
+    2,
+    2,
+    4,
+    8
+  ],
+  "anova_ss": [
+    35.27,
+    51.29,
+    1.44
+  ],
+  "reported_total_ss": 88,
+  "actual_complete_anova_scope": null,
+  "actual_generalization": null,
+  "accepted": null
+}

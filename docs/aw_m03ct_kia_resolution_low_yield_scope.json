@@ -1,0 +1,19 @@
+{
+  "id": "AW-M03CT",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "IN_PROGRESS",
+  "authors": "Seyedmahmood Kia, Ali Jahangiri & Mohammad Ameri (2026)",
+  "source": "https://doi.org/10.1016/j.rineng.2026.110960",
+  "rights": "Primary publisher open-access full text https://www.sciencedirect.com/science/article/pii/S2590123026019924; Creative Commons label, exact subtype unverified; factual paraphrases and arithmetic.",
+  "access": "2026-12-30 ICT",
+  "reported_resolution_mL": 0.5,
+  "representative_rate_mL_h": 19,
+  "selected_low_table4_rate_g_h": 8,
+  "assumed_density_g_mL": 1,
+  "assumed_vapor_relative_error": 0.01,
+  "conditional_combined_high": 0.028151745516455436,
+  "conditional_combined_low": 0.06329494450586082,
+  "actual_low_row_uncertainty": null,
+  "actual_lifetime": null,
+  "accepted": null
+}

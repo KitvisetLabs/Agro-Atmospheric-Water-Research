@@ -1,0 +1,42 @@
+{
+  "id": "AW-M02CO",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "IN_PROGRESS",
+  "authors": "Seyedmahmood Kia, Ali Jahangiri & Mohammad Ameri (2026)",
+  "source": "https://doi.org/10.1016/j.rineng.2026.110960",
+  "rights": "Primary publisher open-access full text https://www.sciencedirect.com/science/article/pii/S2590123026019924; Creative Commons label, exact subtype unverified; factual paraphrases and arithmetic.",
+  "access": "2026-12-30 ICT",
+  "relative_humidity_pct": [
+    66.2,
+    76.5,
+    83.3,
+    92.4
+  ],
+  "water_g_h": [
+    8,
+    12,
+    16,
+    19
+  ],
+  "reported_vapor_kg": [
+    0.266,
+    0.307,
+    0.334,
+    0.371
+  ],
+  "reported_condensation_pct": [
+    3.01,
+    3.9,
+    4.78,
+    5.12
+  ],
+  "conditional_one_hour_pct": [
+    3.007518796992481,
+    3.908794788273615,
+    4.790419161676647,
+    5.121293800539084
+  ],
+  "actual_matched_vapor_series": null,
+  "actual_full_energy": null,
+  "accepted": null
+}

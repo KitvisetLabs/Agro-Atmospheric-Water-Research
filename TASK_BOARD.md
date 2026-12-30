@@ -935,3 +935,13 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M04BZ IN_PROGRESS: [Collected condensate explicitly not characterized for water quality](docs/AW_M04BZ_LUO_UNTESTED_CONDENSATE_ANALYTE_SCOPE.md); Qualified independent intended-use assessment and real contaminant/time stability measurements; no claim of drinking water.
 
 - AW-G03BP IN_PROGRESS: [Seasonal raw yield ratio and conditional accepted-water cost tie](docs/AW_G03BP_GUO_SEASONAL_COST_TIE_SCOPE.md); Paid seasonal cost, matched service duration, actual accepted litres and storage losses.
+
+- AW-M01CN IN_PROGRESS: [Controlled runs and reduced ANOVA degrees of freedom](docs/AW_M01CN_KIA_FACTORIAL_ANOVA_SCOPE.md); Retrieve exact fitted sample units, factors, residual degrees and complete effect estimates.
+
+- AW-M02CO IN_PROGRESS: [Table 4 vapor mass versus collected one-hour water](docs/AW_M02CO_KIA_CONDENSATION_MASS_DENOMINATOR.md); Exact sample-integrated dry-air/vapor mass and full-system energy with uncertainty.
+
+- AW-M03CT IN_PROGRESS: [Representative cylinder resolution is not uniform relative uncertainty](docs/AW_M03CT_KIA_RESOLUTION_LOW_YIELD_SCOPE.md); Report row-specific measured uncertainty, repetition and collection interval rather than universal relative precision.
+
+- AW-M04CA IN_PROGRESS: [Filtered fog element concentration changes with water-versus-air basis](docs/AW_M04CA_NAPOLITANO_DISSOLVED_ELEMENT_DENOMINATOR.md); Retrieve full analytical matrix, censor bounds, paired time observations and qualified intended-use assessment.
+
+- AW-G03BQ IN_PROGRESS: [Standalone measured power and projected off-grid system boundary](docs/AW_G03BQ_KIA_STANDALONE_OFFGRID_COST_BOUNDARY.md); Independent matched field volume, wall/battery input, lifecycle paid costs and accepted water; no installation advice.

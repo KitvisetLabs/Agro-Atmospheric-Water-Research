@@ -952,3 +952,13 @@ Use [CITATION.cff](CITATION.cff) for the owner-led original research repository 
 - [AW-M04BZ: Collected condensate explicitly not characterized for water quality](docs/AW_M04BZ_LUO_UNTESTED_CONDENSATE_ANALYTE_SCOPE.md) — Collected condensate explicitly not characterized for water quality.
 
 - [AW-G03BP: Seasonal raw yield ratio and conditional accepted-water cost tie](docs/AW_G03BP_GUO_SEASONAL_COST_TIE_SCOPE.md) — Seasonal raw yield ratio and conditional accepted-water cost tie.
+
+- [AW-M01CN: Controlled runs and reduced ANOVA degrees of freedom](docs/AW_M01CN_KIA_FACTORIAL_ANOVA_SCOPE.md) — Controlled runs and reduced ANOVA degrees of freedom.
+
+- [AW-M02CO: Table 4 vapor mass versus collected one-hour water](docs/AW_M02CO_KIA_CONDENSATION_MASS_DENOMINATOR.md) — Table 4 vapor mass versus collected one-hour water.
+
+- [AW-M03CT: Representative cylinder resolution is not uniform relative uncertainty](docs/AW_M03CT_KIA_RESOLUTION_LOW_YIELD_SCOPE.md) — Representative cylinder resolution is not uniform relative uncertainty.
+
+- [AW-M04CA: Filtered fog element concentration changes with water-versus-air basis](docs/AW_M04CA_NAPOLITANO_DISSOLVED_ELEMENT_DENOMINATOR.md) — Filtered fog element concentration changes with water-versus-air basis.
+
+- [AW-G03BQ: Standalone measured power and projected off-grid system boundary](docs/AW_G03BQ_KIA_STANDALONE_OFFGRID_COST_BOUNDARY.md) — Standalone measured power and projected off-grid system boundary.

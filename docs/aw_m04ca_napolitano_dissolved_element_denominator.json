@@ -1,0 +1,23 @@
+{
+  "id": "AW-M04CA",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "IN_PROGRESS",
+  "authors": "Denise C. Napolitano, Dani Khoury, Alexandra J. Boris, Andrea L. Clements, Jeffrey L. Collett & Pierre Herckes (2026)",
+  "source": "https://doi.org/10.1016/j.atmosenv.2026.122327",
+  "rights": "Author institutional abstract https://asu.elsevierpure.com/en/publications/time-resolved-dissolved-element-composition-across-coastal-fog-ev/ and publisher indexed abstract https://www.sciencedirect.com/science/article/pii/S1352231026005571; full text inaccessible; rights unconfirmed.",
+  "access": "2026-12-30 ICT",
+  "events": 4,
+  "target_elements": 21,
+  "quantified_elements": 19,
+  "major_element_mass_fraction_range": [
+    0.94,
+    0.98
+  ],
+  "water_basis_rho": -0.44,
+  "water_basis_p": 0.057,
+  "air_equivalent_rho": 0.24,
+  "air_equivalent_p": 0.318,
+  "unquantified_value": null,
+  "actual_total_potability": null,
+  "accepted": null
+}

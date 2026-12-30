@@ -1358,3 +1358,18 @@ R55 overlap note: AW-M02CI in R54 repeated the forced/natural comparator arithme
 
 ## 2026-12-30 — AW-G03BP Seasonal raw yield ratio and conditional accepted-water cost tie
 - [Seasonal raw yield ratio and conditional accepted-water cost tie](docs/AW_G03BP_GUO_SEASONAL_COST_TIE_SCOPE.md): Leyang Guo, Jingsong Feng, Shengda Xu, Yanpeng Cui, Junjie Zhang, Yang Yang, Zichuang Wang, Ming Yang & Daolun Feng (2026); original arithmetic/source scope; actual accepted water unknown. Dedicated test.
+
+## 2026-12-30 — AW-M01CN Controlled runs and reduced ANOVA degrees of freedom
+- [Controlled runs and reduced ANOVA degrees of freedom](docs/AW_M01CN_KIA_FACTORIAL_ANOVA_SCOPE.md): Seyedmahmood Kia, Ali Jahangiri & Mohammad Ameri (2026); source facts and arithmetic, accepted water unknown. Dedicated test.
+
+## 2026-12-30 — AW-M02CO Table 4 vapor mass versus collected one-hour water
+- [Table 4 vapor mass versus collected one-hour water](docs/AW_M02CO_KIA_CONDENSATION_MASS_DENOMINATOR.md): Seyedmahmood Kia, Ali Jahangiri & Mohammad Ameri (2026); source facts and arithmetic, accepted water unknown. Dedicated test.
+
+## 2026-12-30 — AW-M03CT Representative cylinder resolution is not uniform relative uncertainty
+- [Representative cylinder resolution is not uniform relative uncertainty](docs/AW_M03CT_KIA_RESOLUTION_LOW_YIELD_SCOPE.md): Seyedmahmood Kia, Ali Jahangiri & Mohammad Ameri (2026); source facts and arithmetic, accepted water unknown. Dedicated test.
+
+## 2026-12-30 — AW-M04CA Filtered fog element concentration changes with water-versus-air basis
+- [Filtered fog element concentration changes with water-versus-air basis](docs/AW_M04CA_NAPOLITANO_DISSOLVED_ELEMENT_DENOMINATOR.md): Denise C. Napolitano, Dani Khoury, Alexandra J. Boris, Andrea L. Clements, Jeffrey L. Collett & Pierre Herckes (2026); source facts and arithmetic, accepted water unknown. Dedicated test.
+
+## 2026-12-30 — AW-G03BQ Standalone measured power and projected off-grid system boundary
+- [Standalone measured power and projected off-grid system boundary](docs/AW_G03BQ_KIA_STANDALONE_OFFGRID_COST_BOUNDARY.md): Seyedmahmood Kia, Ali Jahangiri & Mohammad Ameri (2026); source facts and arithmetic, accepted water unknown. Dedicated test.

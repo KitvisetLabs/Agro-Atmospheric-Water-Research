@@ -1,0 +1,21 @@
+{
+  "id": "AW-G03BQ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "IN_PROGRESS",
+  "authors": "Seyedmahmood Kia, Ali Jahangiri & Mohammad Ameri (2026)",
+  "source": "https://doi.org/10.1016/j.rineng.2026.110960",
+  "rights": "Primary publisher open-access full text https://www.sciencedirect.com/science/article/pii/S2590123026019924; Creative Commons label, exact subtype unverified; factual paraphrases and arithmetic.",
+  "access": "2026-12-30 ICT",
+  "reported_standalone_W": 50.6,
+  "reported_nominal_device_W": 50,
+  "projected_controller_W": 1.5,
+  "projected_cable_W": 0.5,
+  "projected_total_DC_W": 52,
+  "reported_peak_mL_h": 19,
+  "conditional_standalone_SEC": 2.6631578947368424,
+  "conditional_projected_SEC": 2.736842105263158,
+  "actual_field_SEC": null,
+  "actual_all_cost": null,
+  "actual_accepted_LCOW": null,
+  "accepted": null
+}
