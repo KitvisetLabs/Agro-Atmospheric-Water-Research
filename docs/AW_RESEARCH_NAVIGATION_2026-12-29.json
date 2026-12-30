@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "f52dfabca1745341e7dfca086baa5faa513536c9",
-  "coverage": "349 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "bc2532b9b3c5f21c53ed994a59f117c5cdfa7f16",
+  "coverage": "354 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -4202,6 +4202,66 @@
       ],
       "scripts": [
         "scripts/aw_g03ba_solar_grid_annual_cost_decimal.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01BY",
+      "program": "AW-M01",
+      "document": "docs/AW_M01BY_VALENCIA_MISSING_WINTER_SCOPE.md",
+      "records": [
+        "docs/aw_m01by_valencia_missing_winter_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01by_valencia_missing_winter_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02BZ",
+      "program": "AW-M02",
+      "document": "docs/AW_M02BZ_TEC_DESICCANT_MOISTURE_RECOVERY.md",
+      "records": [
+        "docs/aw_m02bz_tec_desiccant_moisture_recovery.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02bz_tec_desiccant_moisture_recovery.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03CE",
+      "program": "AW-M03",
+      "document": "docs/AW_M03CE_DUAL_TEMPLATE_FIELD_CYCLE_DENOMINATOR.md",
+      "records": [
+        "docs/aw_m03ce_dual_template_field_cycle_denominator.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03ce_dual_template_field_cycle_denominator.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04BL",
+      "program": "AW-M04",
+      "document": "docs/AW_M04BL_DELTA_BARRAGE_SAMPLE_AND_CAMPAIGN_SCOPE.md",
+      "records": [
+        "docs/aw_m04bl_delta_barrage_sample_and_campaign_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04bl_delta_barrage_sample_and_campaign_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03BB",
+      "program": "AW-G03",
+      "document": "docs/AW_G03BB_TE_REVIEW_CAPACITY_COST_UNIT.md",
+      "records": [
+        "docs/aw_g03bb_te_review_capacity_cost_unit.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03bb_te_review_capacity_cost_unit.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -10111,6 +10171,141 @@
         "accepted"
       ],
       "declared_status": "IN_PROGRESS_SOURCE_AND_DERIVED"
+    },
+    {
+      "path": "docs/aw_m01by_valencia_missing_winter_scope.json",
+      "blob": "20b168eb223a3d717adb0d26e9c485524187623a",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "source",
+        "authors",
+        "access",
+        "rights",
+        "site",
+        "year",
+        "season_fog_L_m2_d",
+        "published_annual_label",
+        "published_annual_reduction_error",
+        "derived",
+        "actual_winter_yield",
+        "actual_calendar_annual",
+        "accepted"
+      ],
+      "declared_status": "IN_PROGRESS_SOURCE_AND_DERIVED"
+    },
+    {
+      "path": "docs/aw_m02bz_tec_desiccant_moisture_recovery.json",
+      "blob": "f82a0246ef077e16a8faf229411af5969faf707e",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "source",
+        "authors",
+        "access",
+        "rights",
+        "desiccant_g",
+        "captured_moisture_g",
+        "recovered_liquid_ml",
+        "peak_bed_C",
+        "reported_efficiency_improvement_pct",
+        "synthetic_density_g_ml",
+        "derived",
+        "actual_retained_g",
+        "actual_leak_g",
+        "actual_total_energy",
+        "accepted"
+      ],
+      "declared_status": "IN_PROGRESS_SOURCE_AND_DERIVED"
+    },
+    {
+      "path": "docs/aw_m03ce_dual_template_field_cycle_denominator.json",
+      "blob": "d52a539452c15de769b3ac37578faa17875ddece",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "source",
+        "authors",
+        "access",
+        "rights",
+        "start_hour",
+        "end_next_hour",
+        "elapsed_h",
+        "initial_sorption_h",
+        "initial_uptake_g_g",
+        "initial_desorption_h",
+        "initial_release_g_g",
+        "later_cycles",
+        "later_each_ad_h",
+        "later_each_de_h",
+        "published_accumulated_g_g",
+        "lab_fog_uptake_g_g",
+        "lab_fog_time_min",
+        "lab_fog_input",
+        "derived",
+        "actual_net_drained_liquid",
+        "actual_total_electricity",
+        "accepted"
+      ],
+      "declared_status": "IN_PROGRESS_SOURCE_AND_DERIVED"
+    },
+    {
+      "path": "docs/aw_m04bl_delta_barrage_sample_and_campaign_scope.json",
+      "blob": "fcb636b6d3df80d5540df370107213c64567529e",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "source",
+        "authors",
+        "access",
+        "rights",
+        "pilot_area_m2",
+        "installation_period",
+        "quality_sampling_period",
+        "fog_samples",
+        "rain_samples",
+        "conclusion_mentions_samples",
+        "fog_pH_range",
+        "rain_pH_range",
+        "fog_mean_pH",
+        "TDS_reported_upper_mg_L",
+        "sodium_pct_upper",
+        "derived",
+        "actual_volume_weighted_quality",
+        "actual_paired_yield_quality",
+        "accepted"
+      ],
+      "declared_status": "IN_PROGRESS_SOURCE_AND_DERIVED"
+    },
+    {
+      "path": "docs/aw_g03bb_te_review_capacity_cost_unit.json",
+      "blob": "282c416de6c44f3ad93600a818a87fe294f3489d",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "source",
+        "authors",
+        "access",
+        "rights",
+        "review_default_capex_USD",
+        "review_default_dew_USD",
+        "review_method",
+        "synthetic_daily_L",
+        "synthetic_years",
+        "synthetic_paid_capex_USD",
+        "synthetic_accepted_fraction",
+        "synthetic_availability",
+        "derived",
+        "actual_paid_capex",
+        "actual_accepted",
+        "actual_LCOW"
+      ],
+      "declared_status": "IN_PROGRESS_SOURCE_AND_DERIVED"
     }
   ],
   "snapshot_blob_index": {
@@ -11169,6 +11364,21 @@
     "scripts/aw_m04bk_choachi_missing_chloride_flag.test.mjs": "66ef8b7c0dd00305c4f6e9367781e06e967f48f9",
     "docs/AW_G03BA_SOLAR_GRID_ANNUAL_COST_DECIMAL.md": "2912cc83a35f8f9c94afb187377fbd4f6239f12c",
     "docs/aw_g03ba_solar_grid_annual_cost_decimal.json": "aad8a6a084b00b9647c3c6dab0392591c1fdc692",
-    "scripts/aw_g03ba_solar_grid_annual_cost_decimal.test.mjs": "0a8245a273934ad772a41b428ce78f04d60bf05f"
+    "scripts/aw_g03ba_solar_grid_annual_cost_decimal.test.mjs": "0a8245a273934ad772a41b428ce78f04d60bf05f",
+    "docs/AW_M01BY_VALENCIA_MISSING_WINTER_SCOPE.md": "46ebce9b401bc703fba5ea572b08146b9d957822",
+    "docs/aw_m01by_valencia_missing_winter_scope.json": "20b168eb223a3d717adb0d26e9c485524187623a",
+    "scripts/aw_m01by_valencia_missing_winter_scope.test.mjs": "61c65039dbb4d8c42ce9343697fa6021c66f617e",
+    "docs/AW_M02BZ_TEC_DESICCANT_MOISTURE_RECOVERY.md": "44f140cf194a26320111fc6cfaa28644b702481e",
+    "docs/aw_m02bz_tec_desiccant_moisture_recovery.json": "f82a0246ef077e16a8faf229411af5969faf707e",
+    "scripts/aw_m02bz_tec_desiccant_moisture_recovery.test.mjs": "c24a490bbfb28f8ad7355cccb5ea4377c6104367",
+    "docs/AW_M03CE_DUAL_TEMPLATE_FIELD_CYCLE_DENOMINATOR.md": "602c45e0aba34790c2bd74aff87d581c345d93a3",
+    "docs/aw_m03ce_dual_template_field_cycle_denominator.json": "d52a539452c15de769b3ac37578faa17875ddece",
+    "scripts/aw_m03ce_dual_template_field_cycle_denominator.test.mjs": "f86a3fa163b600ddd9ea53c11f13c9b87ea7672f",
+    "docs/AW_M04BL_DELTA_BARRAGE_SAMPLE_AND_CAMPAIGN_SCOPE.md": "7210f04af24bb41d15c60c8dc1de32f138b94e24",
+    "docs/aw_m04bl_delta_barrage_sample_and_campaign_scope.json": "fcb636b6d3df80d5540df370107213c64567529e",
+    "scripts/aw_m04bl_delta_barrage_sample_and_campaign_scope.test.mjs": "f878033f4a7dddb893798e50f854a4cbf12e5f25",
+    "docs/AW_G03BB_TE_REVIEW_CAPACITY_COST_UNIT.md": "4d62ebfaad8ca50af83947a7e6628822833d1931",
+    "docs/aw_g03bb_te_review_capacity_cost_unit.json": "282c416de6c44f3ad93600a818a87fe294f3489d",
+    "scripts/aw_g03bb_te_review_capacity_cost_unit.test.mjs": "81e65d6466cd857eeeeffe27d07f591233de93ab"
   }
 }
