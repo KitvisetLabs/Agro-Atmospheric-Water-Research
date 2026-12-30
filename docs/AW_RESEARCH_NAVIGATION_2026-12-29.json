@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "a1a8884e51ec6c5961fd190154ce9e3f433d8018",
-  "coverage": "510 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "13a9a6beabab39524415db143a53d5eef61cd70b",
+  "coverage": "515 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -6134,6 +6134,66 @@
       ],
       "scripts": [
         "scripts/aw_g03cg_li_building_preliminary_lcow_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01DE",
+      "program": "AW-M01",
+      "document": "docs/AW_M01DE_SANGLE_TEST_WINDOW_ENDPOINT_SCOPE.md",
+      "records": [
+        "docs/aw_m01de_sangle_test_window_endpoint_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01de_sangle_test_window_endpoint_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02DG",
+      "program": "AW-M02",
+      "document": "docs/AW_M02DG_SANGLE_DEWPOINT_COOLING_SCOPE.md",
+      "records": [
+        "docs/aw_m02dg_sangle_dewpoint_cooling_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02dg_sangle_dewpoint_cooling_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03DK",
+      "program": "AW-M03",
+      "document": "docs/AW_M03DK_KUTLU_CUMULATIVE_VALIDATION_SCOPE.md",
+      "records": [
+        "docs/aw_m03dk_kutlu_cumulative_validation_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03dk_kutlu_cumulative_validation_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04CR",
+      "program": "AW-M04",
+      "document": "docs/AW_M04CR_SANGLE_TDS_ONLY_QUALITY_SCOPE.md",
+      "records": [
+        "docs/aw_m04cr_sangle_tds_only_quality_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04cr_sangle_tds_only_quality_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03CH",
+      "program": "AW-G03",
+      "document": "docs/AW_G03CH_SANGLE_NOMINAL_BATTERY_COST_SCOPE.md",
+      "records": [
+        "docs/aw_g03ch_sangle_nominal_battery_cost_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03ch_sangle_nominal_battery_cost_scope.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -15786,6 +15846,127 @@
         "actual_usable_LCOW",
         "accepted"
       ]
+    },
+    {
+      "path": "docs/aw_m01de_sangle_test_window_endpoint_scope.json",
+      "blob": "a0fb47ced9669d068d1d1adcf57621cae59bf0a8",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_trial_minutes",
+        "reported_const_RH_pct",
+        "reported_temp_endpoints_C",
+        "reported_temp_yield_endpoints_mL_h",
+        "reported_const_temp_C",
+        "reported_RH_endpoints_pct",
+        "reported_RH_yield_endpoints_mL_h",
+        "conditional_temp_ratio",
+        "conditional_RH_ratio",
+        "conditional_peak_24h_L",
+        "actual_all_day_duration",
+        "actual_annual_usable_yield",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_m02dg_sangle_dewpoint_cooling_scope.json",
+      "blob": "14aa21b6811aaeb648c12e4945062eae84450644",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_T_C",
+        "reported_RH_pct",
+        "reported_aggregate_cooling_delta_C",
+        "reported_low_RH_yield_mL_h",
+        "magnus_a",
+        "magnus_b",
+        "conditional_Dew_C",
+        "conditional_cold_surface_C",
+        "actual_matched_low_RH_surface",
+        "actual_exhaust_condition",
+        "actual_source_resolution",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_m03dk_kutlu_cumulative_validation_scope.json",
+      "blob": "25106e32c84ea74401b4180cb27343e282318b22",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_cumulative_relative_discrepancy",
+        "reported_scope",
+        "synthetic_observed",
+        "synthetic_model",
+        "conditional_cumulative_ratio",
+        "actual_hourly_error",
+        "actual_interval_coverage",
+        "actual_full_energy_closure",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_m04cr_sangle_tds_only_quality_scope.json",
+      "blob": "68ae1a9d38fc3c5c7762bda2687c416f0c45844b",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_TDS_upper_ppm",
+        "reported_filtered_scope",
+        "actual_TDS_sample_rows",
+        "actual_microbial",
+        "actual_specific_ions",
+        "actual_organics",
+        "actual_drinking_clearance",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_g03ch_sangle_nominal_battery_cost_scope.json",
+      "blob": "c1d73318bd4b51a5f0c992ed2593f03aeacb1035",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_peak_mL_h",
+        "reported_estimated_L_kWh",
+        "reported_battery_V",
+        "reported_battery_Ah",
+        "conditional_sec_kWh_L",
+        "conditional_paired_peak_W",
+        "conditional_nameplate_Wh",
+        "conditional_ideal_duration_h",
+        "cost_table_currency",
+        "actual_cost_table_values",
+        "actual_matched_power",
+        "actual_battery_usable_Wh",
+        "actual_paid_LCOW",
+        "accepted"
+      ]
     }
   ],
   "snapshot_blob_index": {
@@ -17327,6 +17508,21 @@
     "scripts/aw_m04cq_li_chromium_water_quality_hold.test.mjs": "019920ad25ea2d958cda37dc880040af3987bdc4",
     "docs/AW_G03CG_LI_BUILDING_PRELIMINARY_LCOW_SCOPE.md": "7e61663283f7ae89490b45e578b39f1bfd22fc49",
     "docs/aw_g03cg_li_building_preliminary_lcow_scope.json": "1ece7cf2478a33efb7be2d42e95c0823aec34fe0",
-    "scripts/aw_g03cg_li_building_preliminary_lcow_scope.test.mjs": "2d4af94308c46367ef446de9ecfce71782ce28c6"
+    "scripts/aw_g03cg_li_building_preliminary_lcow_scope.test.mjs": "2d4af94308c46367ef446de9ecfce71782ce28c6",
+    "docs/AW_M01DE_SANGLE_TEST_WINDOW_ENDPOINT_SCOPE.md": "9a23f968000c0d08a0490662600083de9efa6cd3",
+    "docs/aw_m01de_sangle_test_window_endpoint_scope.json": "a0fb47ced9669d068d1d1adcf57621cae59bf0a8",
+    "scripts/aw_m01de_sangle_test_window_endpoint_scope.test.mjs": "5be6b1168bb50b7d89de0423274e5f25d16b4fd0",
+    "docs/AW_M02DG_SANGLE_DEWPOINT_COOLING_SCOPE.md": "e52f2665d432a4398b617352ae2f0f87f209d6c5",
+    "docs/aw_m02dg_sangle_dewpoint_cooling_scope.json": "14aa21b6811aaeb648c12e4945062eae84450644",
+    "scripts/aw_m02dg_sangle_dewpoint_cooling_scope.test.mjs": "7c21637a9b2056731adaed7b0162439b358ce3bf",
+    "docs/AW_M03DK_KUTLU_CUMULATIVE_VALIDATION_SCOPE.md": "a8658bd33cead90dfe24e1fb98eb0c0c5f0c5d71",
+    "docs/aw_m03dk_kutlu_cumulative_validation_scope.json": "25106e32c84ea74401b4180cb27343e282318b22",
+    "scripts/aw_m03dk_kutlu_cumulative_validation_scope.test.mjs": "f8072ddf55924aa3a5e34564ab00ce04333d9aaa",
+    "docs/AW_M04CR_SANGLE_TDS_ONLY_QUALITY_SCOPE.md": "26ea38fe3049544719ee4794071bc55f9c410255",
+    "docs/aw_m04cr_sangle_tds_only_quality_scope.json": "68ae1a9d38fc3c5c7762bda2687c416f0c45844b",
+    "scripts/aw_m04cr_sangle_tds_only_quality_scope.test.mjs": "64dd0dca1266e79d989ae88c4e98fb3dbaa166bd",
+    "docs/AW_G03CH_SANGLE_NOMINAL_BATTERY_COST_SCOPE.md": "7f60d96bf73ed0cf77f2c81bb46e7d21a3a03c17",
+    "docs/aw_g03ch_sangle_nominal_battery_cost_scope.json": "c1d73318bd4b51a5f0c992ed2593f03aeacb1035",
+    "scripts/aw_g03ch_sangle_nominal_battery_cost_scope.test.mjs": "7fb6a074ffa3da86e4350ff338434646a7db28a2"
   }
 }
