@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "600fe05e03732f4a2e5e14a9b89ede2a0e38e0d9",
-  "coverage": "530 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "1c58c0790d0b65ccde3cd712a245ecd97b537ac1",
+  "coverage": "535 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -6374,6 +6374,66 @@
       ],
       "scripts": [
         "scripts/aw_g03ck_sattaraolouybe_cost_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01DI",
+      "program": "AW-M01",
+      "document": "docs/AW_M01DI_LIU_FOG_MESH_RATE_SCOPE.md",
+      "records": [
+        "docs/aw_m01di_liu_fog_mesh_rate_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01di_liu_fog_mesh_rate_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02DK",
+      "program": "AW-M02",
+      "document": "docs/AW_M02DK_LIU_FOG_RH_INTERACTION_SCOPE.md",
+      "records": [
+        "docs/aw_m02dk_liu_fog_rh_interaction_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02dk_liu_fog_rh_interaction_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03DO",
+      "program": "AW-M03",
+      "document": "docs/AW_M03DO_LIU_EVAPORATED_WATER_BALANCE_SCOPE.md",
+      "records": [
+        "docs/aw_m03do_liu_evaporated_water_balance_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03do_liu_evaporated_water_balance_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04CV",
+      "program": "AW-M04",
+      "document": "docs/AW_M04CV_LIU_CYCLE_AND_NO_LEAKAGE_SCOPE.md",
+      "records": [
+        "docs/aw_m04cv_liu_cycle_and_no_leakage_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04cv_liu_cycle_and_no_leakage_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03CL",
+      "program": "AW-G03",
+      "document": "docs/AW_G03CL_LIU_AREA_MASS_COST_BOUNDARY.md",
+      "records": [
+        "docs/aw_g03cl_liu_area_mass_cost_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03cl_liu_area_mass_cost_boundary.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -16505,6 +16565,118 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01di_liu_fog_mesh_rate_scope.json",
+      "blob": "4ad8051bae2937783b1ed7c95d4904fffb9f3633",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "cu",
+        "cuo",
+        "pattern",
+        "ratio_cu",
+        "ratio_cuo",
+        "conditional_kg_m2_h",
+        "actual_field_yield",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02dk_liu_fog_rh_interaction_scope.json",
+      "blob": "c7d72f6199311dd6963d1f08bf7d6af81a922232",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "no_fog22",
+        "no_fog40",
+        "fog22",
+        "fog40",
+        "rh_increment_no_fog",
+        "rh_increment_fog",
+        "interaction",
+        "actual_independent_moisture_split",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03do_liu_evaporated_water_balance_scope.json",
+      "blob": "9a39174482d1c97bfe16636468c83d21067f2208",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_uptake",
+        "evaporation_low",
+        "evaporation_high",
+        "residual_computed_low",
+        "residual_computed_high",
+        "reported_residual",
+        "actual_collected_usable_water",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04cv_liu_cycle_and_no_leakage_scope.json",
+      "blob": "f9c79643bdc06e70819eca0d8886baa52ae1b064",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "mesh_cycles",
+        "hydrogel_cycles",
+        "reported_hydrogel_uptake_pct",
+        "field_days",
+        "actual_analyte_detection_limit",
+        "actual_microbial_panel",
+        "actual_potability",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03cl_liu_area_mass_cost_boundary.json",
+      "blob": "cde9cfa4e9412862d66a907d8a3d55e7148295f1",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "mesh_rate_kg_m2_h",
+        "interval_h",
+        "conditional_mesh_supply",
+        "reported_pv_consumption",
+        "conditional_min_ratio",
+        "conditional_max_ratio",
+        "actual_field_area_ratio",
+        "actual_lcow",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -18106,6 +18278,21 @@
     "scripts/aw_m04cu_sattaraolouybe_storage_wear_scope.test.mjs": "c02eb82a0ab6ecdabe8da7ef0bb8e14a7a4bb29b",
     "docs/AW_G03CK_SATTARAOLOUYBE_COST_SCOPE.md": "25c585be0fbc7ce435734e96a53ca09cb791ae35",
     "docs/aw_g03ck_sattaraolouybe_cost_scope.json": "c4f4c6d803fcd899a39c5d36aeea9fe3bd02ef7d",
-    "scripts/aw_g03ck_sattaraolouybe_cost_scope.test.mjs": "0dadd691da10a4f570750888e7729323a63650c8"
+    "scripts/aw_g03ck_sattaraolouybe_cost_scope.test.mjs": "0dadd691da10a4f570750888e7729323a63650c8",
+    "docs/AW_M01DI_LIU_FOG_MESH_RATE_SCOPE.md": "12bb81316e8082c09c4c27446ab99a469f18e358",
+    "docs/aw_m01di_liu_fog_mesh_rate_scope.json": "4ad8051bae2937783b1ed7c95d4904fffb9f3633",
+    "scripts/aw_m01di_liu_fog_mesh_rate_scope.test.mjs": "ba8f73e6b25e9cf785a9bfb973af5ef20302b5ea",
+    "docs/AW_M02DK_LIU_FOG_RH_INTERACTION_SCOPE.md": "f9b47e988874e41794c44e680f0196e57ca91cc2",
+    "docs/aw_m02dk_liu_fog_rh_interaction_scope.json": "c7d72f6199311dd6963d1f08bf7d6af81a922232",
+    "scripts/aw_m02dk_liu_fog_rh_interaction_scope.test.mjs": "c0127174b992749bd62d758de1234dd8ba243e15",
+    "docs/AW_M03DO_LIU_EVAPORATED_WATER_BALANCE_SCOPE.md": "183df7760da65143653a0e3d3de896b59caf6f22",
+    "docs/aw_m03do_liu_evaporated_water_balance_scope.json": "9a39174482d1c97bfe16636468c83d21067f2208",
+    "scripts/aw_m03do_liu_evaporated_water_balance_scope.test.mjs": "80207bd370ef1ec710a86a24c01f43081f79a350",
+    "docs/AW_M04CV_LIU_CYCLE_AND_NO_LEAKAGE_SCOPE.md": "ab23eaee687e26857512874af48efa6c4ca818d8",
+    "docs/aw_m04cv_liu_cycle_and_no_leakage_scope.json": "f9c79643bdc06e70819eca0d8886baa52ae1b064",
+    "scripts/aw_m04cv_liu_cycle_and_no_leakage_scope.test.mjs": "8deafcb59439b5f40385fcaae0d62f89982f9db9",
+    "docs/AW_G03CL_LIU_AREA_MASS_COST_BOUNDARY.md": "905e43fd91568e0822f85d85707a12bd798e314e",
+    "docs/aw_g03cl_liu_area_mass_cost_boundary.json": "cde9cfa4e9412862d66a907d8a3d55e7148295f1",
+    "scripts/aw_g03cl_liu_area_mass_cost_boundary.test.mjs": "620982a9f955a67b27b64863be4e790773b7297f"
   }
 }
