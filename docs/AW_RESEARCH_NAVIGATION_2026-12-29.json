@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "b5c36f69830a94d3a622afd9b6d71ea7bb959c12",
-  "coverage": "715 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "387226cdee0acf966f90c52b6f956d83d017d9ef",
+  "coverage": "720 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -8594,6 +8594,66 @@
       ],
       "scripts": [
         "scripts/aw_g03dv_ajiwiguna_cross_source_energy_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01ET",
+      "program": "AW-M01",
+      "document": "docs/AW_M01ET_HUO_HYBRID_ORIGIN_SCOPE.md",
+      "records": [
+        "docs/aw_m01et_huo_hybrid_origin_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01et_huo_hybrid_origin_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02EV",
+      "program": "AW-M02",
+      "document": "docs/AW_M02EV_HUO_HYBRID_POWER_SCOPE.md",
+      "records": [
+        "docs/aw_m02ev_huo_hybrid_power_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02ev_huo_hybrid_power_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03EZ",
+      "program": "AW-M03",
+      "document": "docs/AW_M03EZ_HUO_HYBRID_RH_ENERGY_LABEL_SCOPE.md",
+      "records": [
+        "docs/aw_m03ez_huo_hybrid_rh_energy_label_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03ez_huo_hybrid_rh_energy_label_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04EG",
+      "program": "AW-M04",
+      "document": "docs/AW_M04EG_HUO_HYBRID_VALIDATION_QUALITY_SCOPE.md",
+      "records": [
+        "docs/aw_m04eg_huo_hybrid_validation_quality_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04eg_huo_hybrid_validation_quality_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03DW",
+      "program": "AW-G03",
+      "document": "docs/AW_G03DW_HUO_HYBRID_NET_COST_SCOPE.md",
+      "records": [
+        "docs/aw_g03dw_huo_hybrid_net_cost_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03dw_huo_hybrid_net_cost_scope.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -22900,6 +22960,121 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01et_huo_hybrid_origin_scope.json",
+      "blob": "72dd7a741cead23dad1d7d1988be64dd1794efbc",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "primary_article",
+        "rights",
+        "access",
+        "modeled_total_kg_h",
+        "modeled_components_kg_h",
+        "modeled_saline_evaporation_kg_h",
+        "conditional_net_air_balance_kg_h",
+        "conditional_net_air_fraction",
+        "actual_atmospheric_water",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02ev_huo_hybrid_power_scope.json",
+      "blob": "4f1ac45ca93efef75f3f400a8f4345b19b2615f3",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "primary_article",
+        "rights",
+        "access",
+        "modeled_compressor_kw",
+        "modeled_fan_kw",
+        "modeled_total_water_kg_h",
+        "reported_compressor_kwh_m3",
+        "reported_with_fan_kwh_m3",
+        "conditional_compressor_kwh_m3",
+        "conditional_with_fan_kwh_m3",
+        "actual_wall_energy",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03ez_huo_hybrid_rh_energy_label_scope.json",
+      "blob": "32b2068283a3e24ee0dbfb2343004a6c16781cdd",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "primary_article",
+        "rights",
+        "access",
+        "rh_pct",
+        "modeled_total_kg_h",
+        "printed_sec_kwh_m3",
+        "conditional_implied_kw",
+        "reference_compressor_kw",
+        "reference_with_fan_kw",
+        "actual_matched_energy_boundary",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04eg_huo_hybrid_validation_quality_scope.json",
+      "blob": "94e2ceb78d76268e562f5fb0adc56b8c39f8fc66",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "primary_article",
+        "rights",
+        "access",
+        "abstract_model_validation_wording",
+        "section_3_experimental_validation",
+        "actual_molecular_source_tracer",
+        "actual_brine_quality",
+        "actual_product_quality",
+        "qualified_atmospheric_water",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03dw_huo_hybrid_net_cost_scope.json",
+      "blob": "f667f72fe126bfcce8330cce7afe13a3dfb2ad83",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "primary_article",
+        "rights",
+        "access",
+        "modeled_compressor_fan_kw",
+        "modeled_total_kg_h",
+        "conditional_net_air_kg_h",
+        "conditional_total_kwh_l",
+        "conditional_net_allocated_kwh_l",
+        "synthetic_tariff_usd_kwh",
+        "conditional_net_electricity_usd_l",
+        "actual_lcow",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -25056,6 +25231,21 @@
     "scripts/aw_m04ef_ajiwiguna_water_qualification_scope.test.mjs": "9b6fda3c8268002b91d5e5857eb0d0baed6a83e7",
     "docs/AW_G03DV_AJIWIGUNA_CROSS_SOURCE_ENERGY_SCOPE.md": "4dfbbfddaeae1b73e8c8a417d0a05b27e4b4084c",
     "docs/aw_g03dv_ajiwiguna_cross_source_energy_scope.json": "3e70c48f91a60327fbf78d54341448bbf5f8e07b",
-    "scripts/aw_g03dv_ajiwiguna_cross_source_energy_scope.test.mjs": "c2255af6abd77f4827ab3b424af4eb4e3e4740de"
+    "scripts/aw_g03dv_ajiwiguna_cross_source_energy_scope.test.mjs": "c2255af6abd77f4827ab3b424af4eb4e3e4740de",
+    "docs/AW_M01ET_HUO_HYBRID_ORIGIN_SCOPE.md": "a5b77376a341319c2a4d61bfa2152df245734bf0",
+    "docs/aw_m01et_huo_hybrid_origin_scope.json": "72dd7a741cead23dad1d7d1988be64dd1794efbc",
+    "scripts/aw_m01et_huo_hybrid_origin_scope.test.mjs": "49d9441a9392db6e114c72373466598aa5b596a8",
+    "docs/AW_M02EV_HUO_HYBRID_POWER_SCOPE.md": "0a5373d8168db14ac85372b82f6fde7801d5a567",
+    "docs/aw_m02ev_huo_hybrid_power_scope.json": "4f1ac45ca93efef75f3f400a8f4345b19b2615f3",
+    "scripts/aw_m02ev_huo_hybrid_power_scope.test.mjs": "c62534f91cb0579175602117449a56d66330f50e",
+    "docs/AW_M03EZ_HUO_HYBRID_RH_ENERGY_LABEL_SCOPE.md": "81f8a0df80c28cfb758dd21e8949be66bf28f592",
+    "docs/aw_m03ez_huo_hybrid_rh_energy_label_scope.json": "32b2068283a3e24ee0dbfb2343004a6c16781cdd",
+    "scripts/aw_m03ez_huo_hybrid_rh_energy_label_scope.test.mjs": "39bb67ea3c0e0763d56731c47e40d9f4700ff31d",
+    "docs/AW_M04EG_HUO_HYBRID_VALIDATION_QUALITY_SCOPE.md": "95d52f0c26896854f5319530a1d4ffe5958d8e98",
+    "docs/aw_m04eg_huo_hybrid_validation_quality_scope.json": "94e2ceb78d76268e562f5fb0adc56b8c39f8fc66",
+    "scripts/aw_m04eg_huo_hybrid_validation_quality_scope.test.mjs": "38fce7c337a134d1e3edeac08d9aa19e2d201442",
+    "docs/AW_G03DW_HUO_HYBRID_NET_COST_SCOPE.md": "0c5662c6456d7bf16ca3d9a04163df71cee883f6",
+    "docs/aw_g03dw_huo_hybrid_net_cost_scope.json": "f667f72fe126bfcce8330cce7afe13a3dfb2ad83",
+    "scripts/aw_g03dw_huo_hybrid_net_cost_scope.test.mjs": "f63e4687358c8b67c9f7b1a960f4b05d58d271e7"
   }
 }
