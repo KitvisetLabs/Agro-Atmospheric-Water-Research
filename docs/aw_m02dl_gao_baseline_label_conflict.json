@@ -1,0 +1,17 @@
+{
+  "id": "AW-M02DL",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Hanpeng Gao, Li Li, Yamin Hu, Oliveira Henriques Moita Ana Sofia, Xi Wang, Zong Meng, Zhiwu Han, Yan Liu (2026)",
+  "source": "https://doi.org/10.1038/s41378-026-01240-1",
+  "rights": "CC BY-NC-ND 4.0 primary article; factual numbers, citations and original arithmetic only, no article text, figures, methods or data replication.",
+  "access": "2026-12-30 ICT",
+  "reported_optimized": 9.7,
+  "abstract_unprocessed_pct": 125,
+  "abstract_non_uv_pct": 430,
+  "conclusion_untreated_ratio": 4.3,
+  "conditional_unprocessed": 7.76,
+  "conditional_non_uv": 2.255813953488372,
+  "actual_control_identity": null,
+  "accepted": null
+}

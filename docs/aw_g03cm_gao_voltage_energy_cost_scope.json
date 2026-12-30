@@ -1,0 +1,23 @@
+{
+  "id": "AW-G03CM",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Hanpeng Gao, Li Li, Yamin Hu, Oliveira Henriques Moita Ana Sofia, Xi Wang, Zong Meng, Zhiwu Han, Yan Liu (2026)",
+  "source": "https://doi.org/10.1038/s41378-026-01240-1",
+  "rights": "CC BY-NC-ND 4.0 primary article; factual numbers, citations and original arithmetic only, no article text, figures, methods or data replication.",
+  "access": "2026-12-30 ICT",
+  "reported_voltage_V": 5,
+  "synthetic_equal_V_current_A": [
+    0.001,
+    0.01
+  ],
+  "synthetic_power_W": [
+    0.005,
+    0.05
+  ],
+  "actual_loaded_integrated_Wh": null,
+  "actual_full_device_input_Wh": null,
+  "actual_qualified_lifetime_L": null,
+  "actual_lcow": null,
+  "accepted": null
+}
