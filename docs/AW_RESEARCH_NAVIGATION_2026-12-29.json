@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "fc790bcd7d200b293bc542e53e0c5ee1637a3cbe",
-  "coverage": "409 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "729ad0afa3a1c7db55ba6130127ad11fd0dd2286",
+  "coverage": "414 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -4922,6 +4922,66 @@
       ],
       "scripts": [
         "scripts/aw_g03bm_schunk_dual_mesh_full_cost_sensitivity.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01CK",
+      "program": "AW-M01",
+      "document": "docs/AW_M01CK_SCHUNK_POSITION_MODEL_SELECTION_SCOPE.md",
+      "records": [
+        "docs/aw_m01ck_schunk_position_model_selection_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01ck_schunk_position_model_selection_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02CL",
+      "program": "AW-M02",
+      "document": "docs/AW_M02CL_PARK_PREHUMIDITY_RELEASE_TIME_SCOPE.md",
+      "records": [
+        "docs/aw_m02cl_park_prehumidity_release_time_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02cl_park_prehumidity_release_time_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03CQ",
+      "program": "AW-M03",
+      "document": "docs/AW_M03CQ_BAI_EMM8_SORBENT_MASS_DENOMINATOR.md",
+      "records": [
+        "docs/aw_m03cq_bai_emm8_sorbent_mass_denominator.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03cq_bai_emm8_sorbent_mass_denominator.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04BX",
+      "program": "AW-M04",
+      "document": "docs/AW_M04BX_SCHUNK_ALUMINUM_SOURCE_SCOPE.md",
+      "records": [
+        "docs/aw_m04bx_schunk_aluminum_source_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04bx_schunk_aluminum_source_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03BN",
+      "program": "AW-G03",
+      "document": "docs/AW_G03BN_SCHUNK_DONATED_TEST_COST_SCOPE.md",
+      "records": [
+        "docs/aw_g03bn_schunk_donated_test_cost_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03bn_schunk_donated_test_cost_scope.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -12214,6 +12274,112 @@
         "actual_accepted_LCOW",
         "accepted"
       ]
+    },
+    {
+      "path": "docs/aw_m01ck_schunk_position_model_selection_scope.json",
+      "blob": "7b6eb2c6612937da50487b92da586d74a322b92a",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "event_AIC",
+        "event_BIC",
+        "day_AIC",
+        "day_BIC",
+        "conditional_delta_AIC",
+        "conditional_delta_BIC",
+        "actual_universal_independence",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_m02cl_park_prehumidity_release_time_scope.json",
+      "blob": "0d7fb00747344578b07b1512fe17d00bb3cc7bf8",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "pre_RH",
+        "inventory_g_g_range",
+        "half_release_minutes_range",
+        "residual_pct_range",
+        "inventory_range_ratio",
+        "time_range_ratio",
+        "actual_condensate",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_m03cq_bai_emm8_sorbent_mass_denominator.json",
+      "blob": "9d15600d0a2a6bc3dd171ccf378271173c6ffa3c",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_electric_productivity_g_g_day",
+        "reported_denominator",
+        "synthetic_sorbent_mass_fractions",
+        "conditional_system_productivity_g_g_day",
+        "actual_fraction",
+        "actual_electric_SEC",
+        "actual_solar_productivity",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_m04bx_schunk_aluminum_source_scope.json",
+      "blob": "8db67f71030ff150b6f95e5d8753a476749a3e1d",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "first_Al_mg_L",
+        "steady_Al_mg_L",
+        "table_guideline",
+        "first_max",
+        "steady_max",
+        "conditional_max_ratio",
+        "paired_events",
+        "actual_regulatory_status",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_g03bn_schunk_donated_test_cost_scope.json",
+      "blob": "b5e590769de16e42da24a6d3078e676afed9e877",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_analysis_free_to_researchers",
+        "actual_paid_market_cost",
+        "synthetic_service_cost",
+        "synthetic_accept_L",
+        "synthetic_testing_costs",
+        "conditional_cost_per_L",
+        "actual_accepted_LCOW",
+        "accepted"
+      ]
     }
   ],
   "snapshot_blob_index": {
@@ -13452,6 +13618,21 @@
     "scripts/aw_m04bw_schunk_first_flush_event_scope.test.mjs": "e3fc7aa0fc82c71cd6c9f0c673773413bb256a57",
     "docs/AW_G03BM_SCHUNK_DUAL_MESH_FULL_COST_SENSITIVITY.md": "ecb53730dfe94e0bdaa6ea9b50bfb699d0d49204",
     "docs/aw_g03bm_schunk_dual_mesh_full_cost_sensitivity.json": "085f0f649f8b61f4dd6500d09eb3f420b5c9b630",
-    "scripts/aw_g03bm_schunk_dual_mesh_full_cost_sensitivity.test.mjs": "0098cb35c4c63a876200b4c24df931e292975711"
+    "scripts/aw_g03bm_schunk_dual_mesh_full_cost_sensitivity.test.mjs": "0098cb35c4c63a876200b4c24df931e292975711",
+    "docs/AW_M01CK_SCHUNK_POSITION_MODEL_SELECTION_SCOPE.md": "582fb7c8ded83122c1b055ac4aaeb1f2f642b478",
+    "docs/aw_m01ck_schunk_position_model_selection_scope.json": "7b6eb2c6612937da50487b92da586d74a322b92a",
+    "scripts/aw_m01ck_schunk_position_model_selection_scope.test.mjs": "1a30bbb7c8bfc34e1663d8b91e08108ee8b3a229",
+    "docs/AW_M02CL_PARK_PREHUMIDITY_RELEASE_TIME_SCOPE.md": "1c5223e71f285168f4f0644dababea5af43190ca",
+    "docs/aw_m02cl_park_prehumidity_release_time_scope.json": "0d7fb00747344578b07b1512fe17d00bb3cc7bf8",
+    "scripts/aw_m02cl_park_prehumidity_release_time_scope.test.mjs": "97d5fc31630b4391b06603307fd37b47691fe9c0",
+    "docs/AW_M03CQ_BAI_EMM8_SORBENT_MASS_DENOMINATOR.md": "c526319777fa9f85bb13b98b8b9dec40fc59f28f",
+    "docs/aw_m03cq_bai_emm8_sorbent_mass_denominator.json": "9d15600d0a2a6bc3dd171ccf378271173c6ffa3c",
+    "scripts/aw_m03cq_bai_emm8_sorbent_mass_denominator.test.mjs": "8d2cf84ec899eeb2d897d14756f59effa32aea5f",
+    "docs/AW_M04BX_SCHUNK_ALUMINUM_SOURCE_SCOPE.md": "e060e078171bacbe0314720a741d857fe814b34c",
+    "docs/aw_m04bx_schunk_aluminum_source_scope.json": "8db67f71030ff150b6f95e5d8753a476749a3e1d",
+    "scripts/aw_m04bx_schunk_aluminum_source_scope.test.mjs": "3d470c59eaec02f0c8245adec8ee32f7a610236f",
+    "docs/AW_G03BN_SCHUNK_DONATED_TEST_COST_SCOPE.md": "59e5f9cbf84d0532ba7f835f4a0c1abd04720689",
+    "docs/aw_g03bn_schunk_donated_test_cost_scope.json": "b5e590769de16e42da24a6d3078e676afed9e877",
+    "scripts/aw_g03bn_schunk_donated_test_cost_scope.test.mjs": "9da8a07b623a604c37987bc9b77408d2d807b7be"
   }
 }
