@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "a974db27c259fedfc437a161835b71dcadcf8931",
-  "coverage": "550 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "2e20eb625fbe41987ab81760c6a2707db379efef",
+  "coverage": "555 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -6614,6 +6614,66 @@
       ],
       "scripts": [
         "scripts/aw_g03co_huang_footprint_cost_denominator.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01DM",
+      "program": "AW-M01",
+      "document": "docs/AW_M01DM_WU_FOG_ARRAY_INPUT_SCOPE.md",
+      "records": [
+        "docs/aw_m01dm_wu_fog_array_input_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01dm_wu_fog_array_input_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02DO",
+      "program": "AW-M02",
+      "document": "docs/AW_M02DO_WU_LUBRICANT_DROPLET_RATIO_SCOPE.md",
+      "records": [
+        "docs/aw_m02do_wu_lubricant_droplet_ratio_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02do_wu_lubricant_droplet_ratio_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03DS",
+      "program": "AW-M03",
+      "document": "docs/AW_M03DS_WU_EFFICIENCY_THEORETICAL_DENOMINATOR.md",
+      "records": [
+        "docs/aw_m03ds_wu_efficiency_theoretical_denominator.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03ds_wu_efficiency_theoretical_denominator.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04CZ",
+      "program": "AW-M04",
+      "document": "docs/AW_M04CZ_WU_DYE_REMOVAL_NOT_POTABILITY.md",
+      "records": [
+        "docs/aw_m04cz_wu_dye_removal_not_potability.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04cz_wu_dye_removal_not_potability.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03CP",
+      "program": "AW-G03",
+      "document": "docs/AW_G03CP_WU_SMALL_AREA_COST_DIMENSION_SCOPE.md",
+      "records": [
+        "docs/aw_g03cp_wu_small_area_cost_dimension_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03cp_wu_small_area_cost_dimension_scope.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -17195,6 +17255,119 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01dm_wu_fog_array_input_scope.json",
+      "blob": "52ce33cf42542a5cd12c94a1f80df91fd202b1f9",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_min_mass_g",
+        "reported_duration_min",
+        "reported_generator_ml_h",
+        "conditional_min_avg_ml_h",
+        "conditional_min_generator_fraction",
+        "actual_incident_fog_mass",
+        "actual_field_yield",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02do_wu_lubricant_droplet_ratio_scope.json",
+      "blob": "81692e924a5b429571fa908fc3160fb1dea1110d",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_retention_gain_pct",
+        "reported_collection_gain_pct",
+        "diameter_under_mm",
+        "diameter_air_mm",
+        "conditional_diameter_ratio",
+        "conditional_sphere_volume_ratio",
+        "actual_droplet_volume_ratio",
+        "actual_causal_relation",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03ds_wu_efficiency_theoretical_denominator.json",
+      "blob": "14e14e226b4722ca3494d0a13369e8651731409c",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_wcr",
+        "reported_eta_pct",
+        "conditional_theoretical_wcr",
+        "reported_high_wcr",
+        "reported_high_flow",
+        "actual_high_flow_eta",
+        "actual_field_capacity",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04cz_wu_dye_removal_not_potability.json",
+      "blob": "530b45a82cc7bd662b5b67d61c991c2be751aa79",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_dye_test",
+        "reported_uvvis_screen",
+        "actual_degradation_products",
+        "actual_microbiology",
+        "actual_lubricant_leachate",
+        "actual_potability",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03cp_wu_small_area_cost_dimension_scope.json",
+      "blob": "26eabfa9c83ed351941901171233f98949b9cef0",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_cost_yuan",
+        "reported_active_cm2",
+        "reported_wcr_mg_cm2_h",
+        "reported_cost_label",
+        "conditional_volume_L_h",
+        "conditional_cost_per_L_h",
+        "conditional_material_per_m2",
+        "actual_installed_capex",
+        "actual_lifetime_usable_L",
+        "actual_lcow",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -18856,6 +19029,21 @@
     "scripts/aw_m04cy_huang_lubricant_water_quality_scope.test.mjs": "41aee49d7b73648c84c9f44d448bf577ce3937df",
     "docs/AW_G03CO_HUANG_FOOTPRINT_COST_DENOMINATOR.md": "db626c90b31ef19bb5836df9ad8044502fdbf7dd",
     "docs/aw_g03co_huang_footprint_cost_denominator.json": "46db78dc3a79f062f26d782ea23991f0ae5c6b0e",
-    "scripts/aw_g03co_huang_footprint_cost_denominator.test.mjs": "99ee08d034af0d81cd6ef7634ae7fb5d4a0a228f"
+    "scripts/aw_g03co_huang_footprint_cost_denominator.test.mjs": "99ee08d034af0d81cd6ef7634ae7fb5d4a0a228f",
+    "docs/AW_M01DM_WU_FOG_ARRAY_INPUT_SCOPE.md": "4abd169d84ec8dfdacc2fed3bd3c5250ea8198fc",
+    "docs/aw_m01dm_wu_fog_array_input_scope.json": "52ce33cf42542a5cd12c94a1f80df91fd202b1f9",
+    "scripts/aw_m01dm_wu_fog_array_input_scope.test.mjs": "34878e04d2555fc48213e56c5773c13f5f306f90",
+    "docs/AW_M02DO_WU_LUBRICANT_DROPLET_RATIO_SCOPE.md": "33f96a77073d476d05fb59cdedba533fb8eac393",
+    "docs/aw_m02do_wu_lubricant_droplet_ratio_scope.json": "81692e924a5b429571fa908fc3160fb1dea1110d",
+    "scripts/aw_m02do_wu_lubricant_droplet_ratio_scope.test.mjs": "92d9ec7dc84d09c9a88b4592a573438fa9589a09",
+    "docs/AW_M03DS_WU_EFFICIENCY_THEORETICAL_DENOMINATOR.md": "45bcd4930c9310fad77ea9e36de94588075b888d",
+    "docs/aw_m03ds_wu_efficiency_theoretical_denominator.json": "14e14e226b4722ca3494d0a13369e8651731409c",
+    "scripts/aw_m03ds_wu_efficiency_theoretical_denominator.test.mjs": "9e37e63c18298e39e4d75ae47a53c9e3259afe33",
+    "docs/AW_M04CZ_WU_DYE_REMOVAL_NOT_POTABILITY.md": "b49840c7b4f2700404ad316314c51309589faf5e",
+    "docs/aw_m04cz_wu_dye_removal_not_potability.json": "530b45a82cc7bd662b5b67d61c991c2be751aa79",
+    "scripts/aw_m04cz_wu_dye_removal_not_potability.test.mjs": "4813f69dea62e1b9694b657c9ccd56002c0d0809",
+    "docs/AW_G03CP_WU_SMALL_AREA_COST_DIMENSION_SCOPE.md": "1044c2ed12a83e6503facaaeb7cfd35516372226",
+    "docs/aw_g03cp_wu_small_area_cost_dimension_scope.json": "26eabfa9c83ed351941901171233f98949b9cef0",
+    "scripts/aw_g03cp_wu_small_area_cost_dimension_scope.test.mjs": "809f7195c57e2f7e37304f9ac00a6d5c321cc2e7"
   }
 }
