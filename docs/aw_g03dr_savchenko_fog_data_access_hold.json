@@ -1,0 +1,20 @@
+{
+  "id": "AW-G03DR",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Mariia Savchenko, Hongru Tian, Thomas Beyna, Florian Zumbo, Jordy Queiros Campos, Guilhem Godeau (2026)",
+  "source": "https://doi.org/10.3390/biomimetics11110771",
+  "rights": "Paper CC BY4.0, factual source values/own arithmetic only; separately cited raw dataset rights unverified. Same study R113.",
+  "access": "2026-12-31 ICT",
+  "cited_repository": "https://doi.org/10.6084/m9.figshare.33004304",
+  "api": "https://api.figshare.com/v2/articles/33004304",
+  "doi_status": 404,
+  "api_status": 404,
+  "api_excerpt": "Entity not found: ArticleVersion",
+  "article_reports_open_data": true,
+  "actual_data_license": null,
+  "raw_file_count": null,
+  "actual_paired_rows": null,
+  "actual_lcow": null,
+  "accepted": null
+}

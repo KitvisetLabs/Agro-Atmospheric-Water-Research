@@ -1,0 +1,28 @@
+{
+  "id": "AW-M03EU",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Mariia Savchenko, Hongru Tian, Thomas Beyna, Florian Zumbo, Jordy Queiros Campos, Guilhem Godeau (2026)",
+  "source": "https://doi.org/10.3390/biomimetics11110771",
+  "rights": "Paper CC BY4.0, factual source values/own arithmetic only; separately cited raw dataset rights unverified. Same study R113.",
+  "access": "2026-12-31 ICT",
+  "c18_endpoints": [
+    423.3,
+    262.7
+  ],
+  "c10_endpoints": [
+    335.8,
+    279.6
+  ],
+  "conditional_monotone_middle_count": 3,
+  "conditional_c18_sum_interval": [
+    1474.1,
+    1955.9
+  ],
+  "conditional_c10_sum_interval": [
+    1454.2,
+    1622.8000000000002
+  ],
+  "actual_cumulative_mass": null,
+  "accepted": null
+}

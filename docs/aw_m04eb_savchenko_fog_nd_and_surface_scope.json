@@ -1,0 +1,16 @@
+{
+  "id": "AW-M04EB",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Mariia Savchenko, Hongru Tian, Thomas Beyna, Florian Zumbo, Jordy Queiros Campos, Guilhem Godeau (2026)",
+  "source": "https://doi.org/10.3390/biomimetics11110771",
+  "rights": "Paper CC BY4.0, factual source values/own arithmetic only; separately cited raw dataset rights unverified. Same study R113.",
+  "access": "2026-12-31 ICT",
+  "reported_c6_fifth_angle": "n/d",
+  "reported_c6_first_rate": 217.9,
+  "reported_c6_fifth_rate": 173.3,
+  "conditional_c6_retention": 0.7953189536484626,
+  "actual_leachate": null,
+  "actual_water_quality": null,
+  "accepted": null
+}

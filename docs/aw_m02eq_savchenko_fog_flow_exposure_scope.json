@@ -1,0 +1,16 @@
+{
+  "id": "AW-M02EQ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Mariia Savchenko, Hongru Tian, Thomas Beyna, Florian Zumbo, Jordy Queiros Campos, Guilhem Godeau (2026)",
+  "source": "https://doi.org/10.3390/biomimetics11110771",
+  "rights": "Paper CC BY4.0, factual source values/own arithmetic only; separately cited raw dataset rights unverified. Same study R113.",
+  "access": "2026-12-31 ICT",
+  "reported_velocity_m_s": 0.84,
+  "reported_volumetric_flow_m3_h": 0.77,
+  "conditional_air_volume_l_h": 770,
+  "actual_liquid_water_content": null,
+  "actual_incident_liquid_flow": null,
+  "actual_sec": null,
+  "accepted": null
+}

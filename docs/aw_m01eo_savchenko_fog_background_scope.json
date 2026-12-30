@@ -1,0 +1,16 @@
+{
+  "id": "AW-M01EO",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Mariia Savchenko, Hongru Tian, Thomas Beyna, Florian Zumbo, Jordy Queiros Campos, Guilhem Godeau (2026)",
+  "source": "https://doi.org/10.3390/biomimetics11110771",
+  "rights": "Paper CC BY4.0, factual source values/own arithmetic only; separately cited raw dataset rights unverified. Same study R113.",
+  "access": "2026-12-31 ICT",
+  "reported_plate_face_cm2": 16,
+  "reported_blank_max_g_h": 0.05,
+  "conditional_blank_mg_cm2_h": 3.125,
+  "c18_initial_rate": 423.3,
+  "conditional_blank_to_rate": 0.007382471060713442,
+  "actual_blank_corrected_rate": null,
+  "accepted": null
+}
