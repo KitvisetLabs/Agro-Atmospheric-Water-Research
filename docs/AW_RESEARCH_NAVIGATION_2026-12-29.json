@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "e4b707c6505c47e99ec72aac093adca5f191fca0",
-  "coverage": "620 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "503537e726c4e98a08314d99529b933f9662ef7a",
+  "coverage": "625 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -7454,6 +7454,66 @@
       ],
       "scripts": [
         "scripts/aw_g03dc_abdelwadood_qualified_cost_reversal.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01EA",
+      "program": "AW-M01",
+      "document": "docs/AW_M01EA_KUTLU_PAIRED_WINDOW.md",
+      "records": [
+        "docs/aw_m01ea_kutlu_paired_window.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01ea_kutlu_paired_window.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02EC",
+      "program": "AW-M02",
+      "document": "docs/AW_M02EC_KUTLU_COMPONENT_BOUNDARY.md",
+      "records": [
+        "docs/aw_m02ec_kutlu_component_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02ec_kutlu_component_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03EG",
+      "program": "AW-M03",
+      "document": "docs/AW_M03EG_KUTLU_VALIDATION_SCOPE.md",
+      "records": [
+        "docs/aw_m03eg_kutlu_validation_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03eg_kutlu_validation_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04DN",
+      "program": "AW-M04",
+      "document": "docs/AW_M04DN_KUTLU_COLLECTED_QUALITY_SCOPE.md",
+      "records": [
+        "docs/aw_m04dn_kutlu_collected_quality_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04dn_kutlu_collected_quality_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03DD",
+      "program": "AW-G03",
+      "document": "docs/AW_G03DD_KUTLU_COST_QUALIFIED_REVERSAL.md",
+      "records": [
+        "docs/aw_g03dd_kutlu_cost_qualified_reversal.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03dd_kutlu_cost_qualified_reversal.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -19682,6 +19742,121 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01ea_kutlu_paired_window.json",
+      "blob": "6464745b884627702a3c76399471e216ebc51036",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "hours",
+        "water_l",
+        "device_kwh",
+        "sec",
+        "wp",
+        "conditional_pooled_sec",
+        "unweighted_sec",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02ec_kutlu_component_boundary.json",
+      "blob": "f9d5e56af2ec414749c1f877ea8844c2234e585e",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "measured_outdoor_sec",
+        "measured_indoor_sec",
+        "conditional_relative_reduction",
+        "model_low_compressor_sec",
+        "model_high_compressor_sec",
+        "synthetic_low_aux",
+        "synthetic_high_aux",
+        "synthetic_low_total",
+        "synthetic_high_total",
+        "actual_whole_device_optimum",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03eg_kutlu_validation_scope.json",
+      "blob": "fa4e87c59c9a07315b4803233e2e991c619bda15",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_model_relative_bias",
+        "synthetic_collected",
+        "synthetic_predicted",
+        "synthetic_time_series_observed",
+        "synthetic_time_series_predicted",
+        "instantaneous_direct_measurement",
+        "formal_uncertainty",
+        "experimental_energy_closure",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04dn_kutlu_collected_quality_scope.json",
+      "blob": "ab67de8c38ea9769ad076facad05d1a9390a1af2",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "collected_l",
+        "actual_qualified_volume",
+        "actual_potability",
+        "actual_quality_assay",
+        "synthetic_fraction",
+        "synthetic_outdoor_qualified",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03dd_kutlu_cost_qualified_reversal.json",
+      "blob": "23f08d5fef61ddcb29ececbf0a1d24b1155393fd",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "tariff_bounds",
+        "conditional_outdoor_energy_cost",
+        "conditional_indoor_energy_cost",
+        "synthetic_outdoor_q",
+        "synthetic_indoor_q",
+        "synthetic_outdoor_cost",
+        "synthetic_indoor_cost",
+        "actual_paid_tariff",
+        "actual_lcow",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -21553,6 +21728,21 @@
     "scripts/aw_m04dm_abdelwadood_quality_imputation_scope.test.mjs": "df3f8b7afc5012f56598549dfa0b647c3c5fbf5d",
     "docs/AW_G03DC_ABDELWADOOD_QUALIFIED_COST_REVERSAL.md": "7fde477f51e07b96d7998741d1b8676f9e32bd34",
     "docs/aw_g03dc_abdelwadood_qualified_cost_reversal.json": "5a7e45ec9c09a7dc0c6cb88bc30dfe071b876437",
-    "scripts/aw_g03dc_abdelwadood_qualified_cost_reversal.test.mjs": "91af7a8a84330298919beb74e33aed6e1d52a040"
+    "scripts/aw_g03dc_abdelwadood_qualified_cost_reversal.test.mjs": "91af7a8a84330298919beb74e33aed6e1d52a040",
+    "docs/AW_M01EA_KUTLU_PAIRED_WINDOW.md": "86125e8f41f4cf7f03fcee9cb48ec1f50ddc2d0d",
+    "docs/aw_m01ea_kutlu_paired_window.json": "6464745b884627702a3c76399471e216ebc51036",
+    "scripts/aw_m01ea_kutlu_paired_window.test.mjs": "d50fef0626e186fcff459201c7b73f6a25a45fca",
+    "docs/AW_M02EC_KUTLU_COMPONENT_BOUNDARY.md": "9be18337ed7af02a2bddbfe68dfd5e271cd080e9",
+    "docs/aw_m02ec_kutlu_component_boundary.json": "f9d5e56af2ec414749c1f877ea8844c2234e585e",
+    "scripts/aw_m02ec_kutlu_component_boundary.test.mjs": "e706fcd2c4c81decb28cc2d0b8a62e6312a90c75",
+    "docs/AW_M03EG_KUTLU_VALIDATION_SCOPE.md": "a4e60dd1dcf1703495b6fd66b98b95a8f023d503",
+    "docs/aw_m03eg_kutlu_validation_scope.json": "fa4e87c59c9a07315b4803233e2e991c619bda15",
+    "scripts/aw_m03eg_kutlu_validation_scope.test.mjs": "3999426d5452f530fb4089eede5801a217f7d776",
+    "docs/AW_M04DN_KUTLU_COLLECTED_QUALITY_SCOPE.md": "42dfacf761e9c9d00d1b74c852f84096ffe13bcb",
+    "docs/aw_m04dn_kutlu_collected_quality_scope.json": "ab67de8c38ea9769ad076facad05d1a9390a1af2",
+    "scripts/aw_m04dn_kutlu_collected_quality_scope.test.mjs": "a8539e0acb392f230e5a29b6240ca5d24822447e",
+    "docs/AW_G03DD_KUTLU_COST_QUALIFIED_REVERSAL.md": "c4045abf9de61efd2e76b20b96e2cf158c8d7911",
+    "docs/aw_g03dd_kutlu_cost_qualified_reversal.json": "23f08d5fef61ddcb29ececbf0a1d24b1155393fd",
+    "scripts/aw_g03dd_kutlu_cost_qualified_reversal.test.mjs": "88cfd4417b769f17d781047308896f92726ee2c5"
   }
 }
