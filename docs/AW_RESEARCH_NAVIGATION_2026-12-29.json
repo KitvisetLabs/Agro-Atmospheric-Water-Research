@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "3cefa89b146bc9896a6de8e60a37109a969c3b9a",
-  "coverage": "610 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "0bcd38b29b20c5f5f6a9f522107457d90cb316d8",
+  "coverage": "615 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -7334,6 +7334,66 @@
       ],
       "scripts": [
         "scripts/aw_g03da_cattani_coproduct_financial_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01DY",
+      "program": "AW-M01",
+      "document": "docs/AW_M01DY_HAMIDI_AWG1_TIME_WINDOW.md",
+      "records": [
+        "docs/aw_m01dy_hamidi_awg1_time_window.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01dy_hamidi_awg1_time_window.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02EA",
+      "program": "AW-M02",
+      "document": "docs/AW_M02EA_HAMIDI_BATTERY_STATE_ENERGY_SCOPE.md",
+      "records": [
+        "docs/aw_m02ea_hamidi_battery_state_energy_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02ea_hamidi_battery_state_energy_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03EE",
+      "program": "AW-M03",
+      "document": "docs/AW_M03EE_HAMIDI_AWG2_TIME_AND_SLOPE_SCOPE.md",
+      "records": [
+        "docs/aw_m03ee_hamidi_awg2_time_and_slope_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03ee_hamidi_awg2_time_and_slope_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04DL",
+      "program": "AW-M04",
+      "document": "docs/AW_M04DL_HAMIDI_PRETREATMENT_STAGE_SCOPE.md",
+      "records": [
+        "docs/aw_m04dl_hamidi_pretreatment_stage_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04dl_hamidi_pretreatment_stage_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03DB",
+      "program": "AW-G03",
+      "document": "docs/AW_G03DB_HAMIDI_COST_RATE_UNIT_CONFLICT.md",
+      "records": [
+        "docs/aw_g03db_hamidi_cost_rate_unit_conflict.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03db_hamidi_cost_rate_unit_conflict.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -19318,6 +19378,133 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01dy_hamidi_awg1_time_window.json",
+      "blob": "8d6448e8a024ac5ffcba633f1e8948cce666d60b",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "measured_ml",
+        "table_decimal_label",
+        "prose_h",
+        "conditional_table_decimal_rate",
+        "conditional_prose_rate",
+        "source_slope_ml_h",
+        "source_extrapolated_daily_ml",
+        "conditional_daily_prose",
+        "table_date",
+        "prose_date",
+        "actual_daily_ml",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02ea_hamidi_battery_state_energy_scope.json",
+      "blob": "38d556c51e51295028d7ce7fe0f42b43fb9a8e51",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "nominal_capacity_label",
+        "unit_printed",
+        "soc_start",
+        "soc_end",
+        "prose_consumption_pct",
+        "conditional_soc_drop_pct",
+        "conditional_capacity_kwh_if_wh",
+        "conditional_battery_sec82",
+        "conditional_battery_sec81",
+        "actual_wall_input_kwh",
+        "charger_efficiency",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03ee_hamidi_awg2_time_and_slope_scope.json",
+      "blob": "3add8055becb8d16fb242f4fc75b1952f5cd26ae",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "exp5_ml",
+        "exp5_clock_h",
+        "exp5_prose_h",
+        "exp5_rates",
+        "exp5_printed_rate",
+        "exp7_ml",
+        "exp7_prose_h",
+        "exp7_clock_h",
+        "exp7_endpoint_rates",
+        "exp7_slope",
+        "actual_matching_elapsed",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04dl_hamidi_pretreatment_stage_scope.json",
+      "blob": "4d0c979ac7347105f17618ff5d8d1055f92b392e",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "awg2_measurement",
+        "awg2_raw_ml",
+        "reported_filter_present",
+        "paired_validated_water_quality",
+        "qualified_ml",
+        "stage_matched_awg1_vs_awg2",
+        "actual_potability",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03db_hamidi_cost_rate_unit_conflict.json",
+      "blob": "929df93f210f651859eb7de5a043e50112c640a2",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_rates_ml_h",
+        "reported_input_w",
+        "conditional_yield_ml_wh",
+        "abstract_yield_labels",
+        "assumed_source_tariff_usd_kwh",
+        "conditional_unit_costs",
+        "abstract_costs",
+        "exp7_reported_yield",
+        "exp7_reported_cost",
+        "conditional_exp7_cost",
+        "actual_paid_tariff",
+        "actual_lcow",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -21159,6 +21346,21 @@
     "scripts/aw_m04dk_cattani_treatment_delivery_scope.test.mjs": "1200124f9fab50b010c6b57e24939b01f607bcd7",
     "docs/AW_G03DA_CATTANI_COPRODUCT_FINANCIAL_SCOPE.md": "ae0f3c4b5365890a2eeb1fb4cc312e50e524d505",
     "docs/aw_g03da_cattani_coproduct_financial_scope.json": "f092ee25cb43a96e2eb4a6f2108425f03d31fd66",
-    "scripts/aw_g03da_cattani_coproduct_financial_scope.test.mjs": "e62e3a888196211835e58c557489179d6dfcfff0"
+    "scripts/aw_g03da_cattani_coproduct_financial_scope.test.mjs": "e62e3a888196211835e58c557489179d6dfcfff0",
+    "docs/AW_M01DY_HAMIDI_AWG1_TIME_WINDOW.md": "8f5bc143eb7c8b6ec9d64b8ba1229a7cb945a66a",
+    "docs/aw_m01dy_hamidi_awg1_time_window.json": "8d6448e8a024ac5ffcba633f1e8948cce666d60b",
+    "scripts/aw_m01dy_hamidi_awg1_time_window.test.mjs": "584ac4670e0c97cb415ed7146bfd57db65e6a15e",
+    "docs/AW_M02EA_HAMIDI_BATTERY_STATE_ENERGY_SCOPE.md": "d6f97157520004942422a740f1bba64ec50a629e",
+    "docs/aw_m02ea_hamidi_battery_state_energy_scope.json": "38d556c51e51295028d7ce7fe0f42b43fb9a8e51",
+    "scripts/aw_m02ea_hamidi_battery_state_energy_scope.test.mjs": "17cb3b67e1b4955c8dc4b3fd7d624a384860fdf2",
+    "docs/AW_M03EE_HAMIDI_AWG2_TIME_AND_SLOPE_SCOPE.md": "4837ad4dae69e22d325697c37ca9f1f8912f480e",
+    "docs/aw_m03ee_hamidi_awg2_time_and_slope_scope.json": "3add8055becb8d16fb242f4fc75b1952f5cd26ae",
+    "scripts/aw_m03ee_hamidi_awg2_time_and_slope_scope.test.mjs": "5a3e3d56d0648d67bb15673c0cc72d6dd8c63fbd",
+    "docs/AW_M04DL_HAMIDI_PRETREATMENT_STAGE_SCOPE.md": "d8554493e98bbb3baa62081bf35542ef0bdbe49c",
+    "docs/aw_m04dl_hamidi_pretreatment_stage_scope.json": "4d0c979ac7347105f17618ff5d8d1055f92b392e",
+    "scripts/aw_m04dl_hamidi_pretreatment_stage_scope.test.mjs": "12e4b697ae228b1b0e5060e3dbc86ce25022e33d",
+    "docs/AW_G03DB_HAMIDI_COST_RATE_UNIT_CONFLICT.md": "29dcc2915a0ea74fc5e4df6f69ca3591a2a534cb",
+    "docs/aw_g03db_hamidi_cost_rate_unit_conflict.json": "929df93f210f651859eb7de5a043e50112c640a2",
+    "scripts/aw_g03db_hamidi_cost_rate_unit_conflict.test.mjs": "f5c46a3c8d10fc69d29f7d3df1ec52686583b8c4"
   }
 }
