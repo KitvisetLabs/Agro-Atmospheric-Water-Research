@@ -1,0 +1,50 @@
+{
+  "id": "AW-G03BW",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Open-Meteo/Copernicus ERA5; NASA Langley Research Center POWER Project, Hourly API v2.10.6 (accessed 2026-12-30 ICT)",
+  "source": "https://open-meteo.com/en/docs/historical-weather-api?models=era5",
+  "rights": "Public data; Open-Meteo CC BY4.0 credit Copernicus ERA5 and Open-Meteo; NASA POWER facts with source/version/date; full exact raw hashes retained, no raw NASA product redistributed; not an endorsement.",
+  "access": "2026-12-30 ICT",
+  "toy_solar": [
+    0,
+    0,
+    500,
+    500
+  ],
+  "toy_dew_A": [
+    12,
+    12,
+    24,
+    24
+  ],
+  "toy_dew_B": [
+    24,
+    24,
+    12,
+    12
+  ],
+  "toy_dew_threshold": 20,
+  "toy_solar_threshold": 300,
+  "toy_joint": [
+    2,
+    0
+  ],
+  "toy_expected_independent_count": [
+    1,
+    1
+  ],
+  "toy_startup_hour": 1,
+  "toy_post_startup": [
+    1,
+    0
+  ],
+  "actual_label_joint_counts": [
+    7,
+    0
+  ],
+  "actual_machine_operating_hours": null,
+  "actual_qualified_volume": null,
+  "actual_accepted_LCOW": null,
+  "accepted": null
+}

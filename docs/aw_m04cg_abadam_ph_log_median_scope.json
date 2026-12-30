@@ -1,0 +1,20 @@
+{
+  "id": "AW-M04CG",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Carl Abadam, Jace Chilcoat, Jay Kramer, Katelin Fisher, Rui Liu & Anjali Mulchandani (2026 AAAR, session 2UA.22)",
+  "source": "https://aaarabstracts.com/2026/pdf_files/AbstractBook.pdf#page=131",
+  "rights": "Preliminary AAAR abstract; paraphrased facts only; raw data/rights unverified.",
+  "access": "2026-12-30 ICT",
+  "n": 12,
+  "pH_medians": [
+    6.6,
+    6.4
+  ],
+  "conditional_difference": -0.2,
+  "conditional_activity_ratio": 1.5848931924611136,
+  "actual_paired_median_ratio": null,
+  "actual_buffering": null,
+  "actual_potability": null,
+  "accepted": null
+}

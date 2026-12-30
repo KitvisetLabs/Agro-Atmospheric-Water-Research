@@ -1,0 +1,32 @@
+{
+  "id": "AW-M01CT",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Sergio Parra-Vicente, Miguel Cabreizo-Vílchez, Francisco Javier Montes Ruiz-Cabello & Miguel Ángel Rodríguez-Valverde (2026)",
+  "source": "https://doi.org/10.1016/j.advwatres.2026.105392",
+  "rights": "Visible publisher source; selected facts and original arithmetic, exact reuse/raw data rights unverified.",
+  "access": "2026-12-30 ICT",
+  "reported_experiment_h": [
+    3,
+    8
+  ],
+  "toy_onset_h": [
+    1,
+    2
+  ],
+  "toy_rate": [
+    1,
+    1.1666666666666667
+  ],
+  "toy_collected_3h": [
+    2,
+    1.1666666666666667
+  ],
+  "toy_collected_8h": [
+    7,
+    7
+  ],
+  "actual_time_resolved_field_yield": null,
+  "actual_surface_ranking": null,
+  "accepted": null
+}

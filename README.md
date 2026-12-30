@@ -1015,3 +1015,12 @@ Navigation R64 source snapshot `883ad9b41b6606f49a25ef6ccf9cdda4dfbcc50f`: 449 p
 Five source-scope packets; accepted water/LCOW remains null.
 
 Navigation R65 source snapshot `0208bd14fbbd13165c1b930eb1fde648734a5a0f`: 454 packets, 456 record paths and 1,371 pinned files. [Machine navigation](docs/AW_RESEARCH_NAVIGATION_2026-12-29.json).
+
+## R66 water-machine evidence gates (2026-12-30 ICT)
+- [AW-M01CT: PARRA DURATION ONSET RATE SCOPE](docs/AW_M01CT_PARRA_DURATION_ONSET_RATE_SCOPE.md) — Sergio Parra-Vicente, Miguel Cabreizo-Vílchez, Francisco Javier Montes Ruiz-Cabello & Miguel Ángel Rodríguez-Valverde (2026) [source](https://doi.org/10.1016/j.advwatres.2026.105392); Retrieve actual onset/rate traces and independent outdoor duration.
+- [AW-M02CU: PUBLIC GRID JOINT MACHINE WINDOW SCOPE](docs/AW_M02CU_PUBLIC_GRID_JOINT_MACHINE_WINDOW_SCOPE.md) — Open-Meteo/Copernicus ERA5; NASA Langley Research Center POWER Project, Hourly API v2.10.6 (accessed 2026-12-30 ICT) [source](https://open-meteo.com/en/docs/historical-weather-api?models=era5); Resolve exact timestamp interval and source grid comparability; pre-register months/threshold sweeps and independent measured machine conditions.
+- [AW-M03CZ: ZHONG DROPLET LIQUID RATE SCOPE](docs/AW_M03CZ_ZHONG_DROPLET_LIQUID_RATE_SCOPE.md) — Fu-Yao Zhong, Chao-Yang Guo, Zai-Dong Shao, Lu-Bing Zhong, George Zheng Chen, Yaoyao Zheng, John L. Zhou, Yu-Ming Zheng & Jun He (2026) [source](https://doi.org/10.1002/advs.78196); Retrieve independent measured droplet volume and matched integrated vapor/condensate.
+- [AW-M04CG: ABADAM PH LOG MEDIAN SCOPE](docs/AW_M04CG_ABADAM_PH_LOG_MEDIAN_SCOPE.md) — Carl Abadam, Jace Chilcoat, Jay Kramer, Katelin Fisher, Rui Liu & Anjali Mulchandani (2026 AAAR, session 2UA.22) [source](https://aaarabstracts.com/2026/pdf_files/AbstractBook.pdf#page=131); Retrieve paired pH, buffer chemistry and independent microbial/quality results.
+- [AW-G03BW: JOINT HOURS STARTUP DENOMINATOR SCOPE](docs/AW_G03BW_JOINT_HOURS_STARTUP_DENOMINATOR_SCOPE.md) — Open-Meteo/Copernicus ERA5; NASA Langley Research Center POWER Project, Hourly API v2.10.6 (accessed 2026-12-30 ICT) [source](https://open-meteo.com/en/docs/historical-weather-api?models=era5); Pre-register matched interval rules and missing data, compare real measured energy/water and lifetime cost only.
+
+Five source-scope packets. Actual public data only machine input proxy; accepted water/LCOW remains null.

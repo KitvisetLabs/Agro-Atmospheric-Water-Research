@@ -1,0 +1,25 @@
+{
+  "id": "AW-M03CZ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Fu-Yao Zhong, Chao-Yang Guo, Zai-Dong Shao, Lu-Bing Zhong, George Zheng Chen, Yaoyao Zheng, John L. Zhou, Yu-Ming Zheng & Jun He (2026)",
+  "source": "https://doi.org/10.1002/advs.78196",
+  "rights": "Visible publisher source; selected facts and original arithmetic, exact reuse/raw data rights unverified.",
+  "access": "2026-12-30 ICT",
+  "reported_collapse_s": [
+    1.25,
+    6
+  ],
+  "reported_apparent_uL_s": [
+    32,
+    6.7
+  ],
+  "conditional_rate_ratio": 4.776119402985074,
+  "conditional_volume_products_uL": [
+    40,
+    40.2
+  ],
+  "actual_droplet_volume_measured": null,
+  "actual_vapor_uptake_rate": null,
+  "accepted": null
+}
