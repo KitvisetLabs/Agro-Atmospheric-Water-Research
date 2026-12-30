@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "0892798f2d510cfdc6b8813f797d1c28d0e67c2e",
-  "coverage": "585 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "ce91d87a933ac7421bc83865bf5e25f09c351ef8",
+  "coverage": "590 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -7034,6 +7034,66 @@
       ],
       "scripts": [
         "scripts/aw_g03cv_jiang_energy_payback_lifecycle_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01DT",
+      "program": "AW-M01",
+      "document": "docs/AW_M01DT_AL_DUAIS_GLAZING_MEASURED_WINDOW.md",
+      "records": [
+        "docs/aw_m01dt_al_duais_glazing_measured_window.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01dt_al_duais_glazing_measured_window.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02DV",
+      "program": "AW-M02",
+      "document": "docs/AW_M02DV_AL_DUAIS_TRANSMISSION_OUTCOME_SCOPE.md",
+      "records": [
+        "docs/aw_m02dv_al_duais_transmission_outcome_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02dv_al_duais_transmission_outcome_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03DZ",
+      "program": "AW-M03",
+      "document": "docs/AW_M03DZ_AL_DUAIS_RENDERED_FACTOR_CONFLICT.md",
+      "records": [
+        "docs/aw_m03dz_al_duais_rendered_factor_conflict.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03dz_al_duais_rendered_factor_conflict.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04DG",
+      "program": "AW-M04",
+      "document": "docs/AW_M04DG_AL_DUAIS_CAPTURE_QUALITY_SCOPE.md",
+      "records": [
+        "docs/aw_m04dg_al_duais_capture_quality_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04dg_al_duais_capture_quality_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03CW",
+      "program": "AW-G03",
+      "document": "docs/AW_G03CW_AL_DUAIS_TWO_DAY_COST_SENSITIVITY.md",
+      "records": [
+        "docs/aw_g03cw_al_duais_two_day_cost_sensitivity.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03cw_al_duais_two_day_cost_sensitivity.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -18428,6 +18488,121 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01dt_al_duais_glazing_measured_window.json",
+      "blob": "2393f5a92af80e2c0896c3a095cf70b4f30196c9",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "area",
+        "glass_dry_kg",
+        "glass_wet_kg",
+        "acryl_dry_kg",
+        "acryl_wet_kg",
+        "glass_dry_areal",
+        "acryl_dry_areal",
+        "glass_dry_vs_wet",
+        "acryl_dry_vs_wet",
+        "actual_annual",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02dv_al_duais_transmission_outcome_scope.json",
+      "blob": "f174be9e105541bcbdfd518e756652259f785b27",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "glass_3mm_power_pct",
+        "acryl_3mm_power_pct",
+        "glass_dry_kg",
+        "acryl_dry_kg",
+        "relative_glass_yield",
+        "glass_inner_temp_dry",
+        "acryl_inner_temp_dry",
+        "actual_energy_balance",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03dz_al_duais_rendered_factor_conflict.json",
+      "blob": "a3ef4c3c55187bc22a0757add294ce3c45406a03",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "interest",
+        "glass",
+        "acryl",
+        "printed_glass",
+        "printed_acryl",
+        "actual_author_formula",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04dg_al_duais_capture_quality_scope.json",
+      "blob": "bbfdd237e5886e7a71b2c312779da23aaa8eeafd",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "sorbent_mass_kg",
+        "glass_dry_kg",
+        "acryl_dry_kg",
+        "glass_collected_per_sorbent",
+        "acryl_collected_per_sorbent",
+        "cylinder_resolution_ml",
+        "qa_panel",
+        "potable",
+        "qualified_volume",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03cw_al_duais_two_day_cost_sensitivity.json",
+      "blob": "62c213119b5a12e09fd8edfac299ee6de85e2278",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "glass",
+        "acryl",
+        "days_assumed",
+        "synthetic_acceptance",
+        "glass_conditional_qualified_cost",
+        "acryl_conditional_qualified_cost",
+        "actual_lcow",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -20194,6 +20369,21 @@
     "scripts/aw_m04df_jiang_pv_field_quality_boundary.test.mjs": "ef07365ba233197e092407d52162e6dbd2b78495",
     "docs/AW_G03CV_JIANG_ENERGY_PAYBACK_LIFECYCLE_SCOPE.md": "5ab317c38c16394521c2cedfc60557ec670ad2a7",
     "docs/aw_g03cv_jiang_energy_payback_lifecycle_scope.json": "be70c6dcb81474b39282dc361873f13f1ce9ab71",
-    "scripts/aw_g03cv_jiang_energy_payback_lifecycle_scope.test.mjs": "956015c7836d37d38bd61844ea1ffae931fc8236"
+    "scripts/aw_g03cv_jiang_energy_payback_lifecycle_scope.test.mjs": "956015c7836d37d38bd61844ea1ffae931fc8236",
+    "docs/AW_M01DT_AL_DUAIS_GLAZING_MEASURED_WINDOW.md": "ee0fc14c2c315d2afab1c14a0376aec6458bb3bc",
+    "docs/aw_m01dt_al_duais_glazing_measured_window.json": "2393f5a92af80e2c0896c3a095cf70b4f30196c9",
+    "scripts/aw_m01dt_al_duais_glazing_measured_window.test.mjs": "924dbb626bf55c3e7d0390a316aa8b110ebd06be",
+    "docs/AW_M02DV_AL_DUAIS_TRANSMISSION_OUTCOME_SCOPE.md": "7f83abbbb7f873099cf2cb7ec1bb28b349e2305f",
+    "docs/aw_m02dv_al_duais_transmission_outcome_scope.json": "f174be9e105541bcbdfd518e756652259f785b27",
+    "scripts/aw_m02dv_al_duais_transmission_outcome_scope.test.mjs": "9ddb5f2427de50c566a2da908c6097a985125d87",
+    "docs/AW_M03DZ_AL_DUAIS_RENDERED_FACTOR_CONFLICT.md": "819339ceaf13ff7f87e4beec404f04c527b26631",
+    "docs/aw_m03dz_al_duais_rendered_factor_conflict.json": "a3ef4c3c55187bc22a0757add294ce3c45406a03",
+    "scripts/aw_m03dz_al_duais_rendered_factor_conflict.test.mjs": "0d37cc41920226f18252d7b70d20e743dbe40965",
+    "docs/AW_M04DG_AL_DUAIS_CAPTURE_QUALITY_SCOPE.md": "a17d6253e75600ea3621604aa8717e179b3bc45a",
+    "docs/aw_m04dg_al_duais_capture_quality_scope.json": "bbfdd237e5886e7a71b2c312779da23aaa8eeafd",
+    "scripts/aw_m04dg_al_duais_capture_quality_scope.test.mjs": "599e7e81adeae5199b1094e4d6142872729a26c3",
+    "docs/AW_G03CW_AL_DUAIS_TWO_DAY_COST_SENSITIVITY.md": "1c7ddc4986e5f434986d8116fe5e749e10e4f99c",
+    "docs/aw_g03cw_al_duais_two_day_cost_sensitivity.json": "62c213119b5a12e09fd8edfac299ee6de85e2278",
+    "scripts/aw_g03cw_al_duais_two_day_cost_sensitivity.test.mjs": "65fcd94e33d1de2c7f969c36027a344e16bba227"
   }
 }
