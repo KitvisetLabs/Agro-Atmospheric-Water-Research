@@ -1098,3 +1098,18 @@ Talaat A. Salem, Mohie El Din M. Omar, H.A.A. El Gammal et al. (2017), [primary 
 
 ## AW-G03BB sources
 M. Webber, A. Aliyu, S.-H. Jin, M.M. Sadiq, B. Sohani & A. Elseragy (2024 online, 2025 issue), [primary source](https://doi.org/10.1007/s13762-024-05720-7), accessed 2026-12-30. Springer CC BY 4.0 article, primary for own comparative method; secondary source for field data; original arithmetic only, not actual source prices.
+
+## AW-M01BZ sources
+Abdulaziz S. Alzahrani & Ahmed M. Abdelbaki (2025 online, 2026 issue), [primary source](https://doi.org/10.1007/s43995-025-00250-w), accessed 2026-12-30. Springer OA full article, exact license subtype unverified; facts/independent arithmetic only.
+
+## AW-M02CA sources
+Valeria Palomba, Antonio Fotia, Roberta De Salvo, Mohamed Chairi, Vincenza Brancato & Andrea Frazzica (2026), [primary source](https://doi.org/10.1016/j.jwpe.2026.110566), accessed 2026-12-30. Elsevier OA full article, CC subtype unverified; facts and independent calculation only.
+
+## AW-M03CF sources
+Yaohui Feng, Zichun Weng, Quanwen Pan, Larisa G. Gordeeva & Tianshu Ge (2026), [primary source](https://doi.org/10.1016/j.rser.2026.117258), accessed 2026-12-30. Publisher primary abstract, exact rights unverified; facts and independent arithmetic only.
+
+## AW-M04BM sources
+Ning An, Wenxuan Zhang, Hengtong Liu, Yuzhao Cui, Zhining Wang, Jieshan Qiu & Qian Li (2026), [primary source](https://doi.org/10.1016/j.watres.2026.126293), accessed 2026-12-30. Publisher primary abstract and introduction preview, full quality tables unavailable; rights unverified, facts only.
+
+## AW-G03BC sources
+Abdulaziz S. Alzahrani & Ahmed M. Abdelbaki (2025 online, 2026 issue), [primary source](https://doi.org/10.1007/s43995-025-00250-w), accessed 2026-12-30. Springer OA full article, exact license subtype unverified; facts/independent arithmetic only.

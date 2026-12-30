@@ -795,3 +795,13 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M04BL IN_PROGRESS: [Egypt fog/rain sample count and separate campaign](docs/AW_M04BL_DELTA_BARRAGE_SAMPLE_AND_CAMPAIGN_SCOPE.md); Obtain original samples/table, date and water origin paired with flow, current intended-use criteria and all relevant contaminant assays.
 
 - AW-G03BB IN_PROGRESS: [Installed-capacity index versus lifetime accepted cost](docs/AW_G03BB_TE_REVIEW_CAPACITY_COST_UNIT.md); Trace each reviewed row back to primary cashflow/time basis, accept water quality, obtain source actual costs and compare matched lifecycle.
+
+- AW-M01BZ IN_PROGRESS: [Estimated fog-day yield versus campaign calendar](docs/AW_M01BZ_AL_BAHA_FOG_DAY_DENOMINATOR.md); Meter actual machine collection across calendar days and quality, test site-specific acceptance.
+
+- AW-M02CA IN_PROGRESS: [Sorbent hourly versus annual projection and condensation](docs/AW_M02CA_PALOMBA_HOUR_YEAR_CONDENSATION_SCOPE.md); Resolve reported denominator with full mass and energy inventory, validate actual drainage and campaign.
+
+- AW-M03CF IN_PROGRESS: [Three-bed hybrid yield and SEC joint comparison](docs/AW_M03CF_FENG_HYBRID_YIELD_ENERGY_DENOMINATOR.md); Obtain energy carrier split, meter actual paid electricity and accepted volume in matched conditions.
+
+- AW-M04BM IN_PROGRESS: [Hydrogel water quality and power density evidence boundaries](docs/AW_M04BM_PADCL_QUALITY_AND_POWER_SCOPE.md); Obtain full water-quality table with controls, actual liquid/energy logs, intended-use crop and water safety review.
+
+- AW-G03BC IN_PROGRESS: [Fog estimated cost denominator and sensitivity to uptime](docs/AW_G03BC_AL_BAHA_COST_FOG_DUTY_SCOPE.md); Verify original cost sheet, lifetime/repair/quality and actual duty; compare farmer paid delivered water.

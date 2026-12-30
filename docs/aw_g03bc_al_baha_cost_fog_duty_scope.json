@@ -1,0 +1,35 @@
+{
+  "id": "AW-G03BC",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "IN_PROGRESS_SOURCE_AND_DERIVED",
+  "authors": "Abdulaziz S. Alzahrani & Ahmed M. Abdelbaki (2025 online, 2026 issue)",
+  "source": "https://doi.org/10.1007/s43995-025-00250-w",
+  "rights": "Springer OA full article, exact license subtype unverified; facts/independent arithmetic only.",
+  "access": "2026-12-30",
+  "source_cost_USD_L": [
+    0.05,
+    0.1
+  ],
+  "source_initial_mesh_USD_m2": [
+    10,
+    15
+  ],
+  "estimated_fog_day_L_m2": 2,
+  "fog_days": 6,
+  "campaign_days": 49,
+  "derived": {
+    "conditional_fixed_cost_multiplier": 8.166666666666666,
+    "synthetic_same_cost_basis_USD_L": [
+      0.4083333333333334,
+      0.8166666666666668
+    ],
+    "conditional_capital_only_USD_L_campaign": [
+      0.8333333333333334,
+      1.25
+    ]
+  },
+  "actual_paid_cost": null,
+  "actual_cost_period": null,
+  "actual_LCOW": null,
+  "accepted": null
+}

@@ -1,0 +1,7 @@
+# AW-M04BM — Hydrogel water quality and power density evidence boundaries
+
+Research owner: Kanutsanan Pongpanna. IN_PROGRESS. Ning An, Wenxuan Zhang, Hengtong Liu, Yuzhao Cui, Zhining Wang, Jieshan Qiu & Qian Li (2026), [primary source](https://doi.org/10.1016/j.watres.2026.126293), accessed 2026-12-30. Publisher primary abstract and introduction preview, full quality tables unavailable; rights unverified, facts only.
+
+Preview reports equilibration after 10 hours, uptake 1.21–4.53 g/g at 30–90% RH, 86% release under one sun in 30 min, field yield 5.31 L/m²_sorbent/day and 0.59 W/m² power. Applying release fraction across endpoints conditionally gives 1.0406 to 3.8958 g/g, not same paired trials. At constant reported power, 30-min and 24-hour synthetic energies 0.295 and 14.16 Wh/m² are distinct; neither is measured. Intro specifies metal salt ion quality; lettuce use is not full pathogen/organic/long-term acceptance. Do not infer drinking safety or farm suitability from excerpt.
+
+Conditional inquiry and non-harm, not doctrine as physical proof; [canonical AW-M04A](AW_M04A_ABHIDHAMMA_EVIDENCE_GATE_2026-12-29.md). Input `docs/aw_m04bm_padcl_quality_and_power_scope.json`. Reproduce `node --test scripts/aw_m04bm_padcl_quality_and_power_scope.test.mjs`. Tests check original arithmetic and unknowns, not actual field performance. Next: Obtain full water-quality table with controls, actual liquid/energy logs, intended-use crop and water safety review.

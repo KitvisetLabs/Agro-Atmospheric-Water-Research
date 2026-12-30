@@ -1,0 +1,37 @@
+{
+  "id": "AW-M02CA",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "IN_PROGRESS_SOURCE_AND_DERIVED",
+  "authors": "Valeria Palomba, Antonio Fotia, Roberta De Salvo, Mohamed Chairi, Vincenza Brancato & Andrea Frazzica (2026)",
+  "source": "https://doi.org/10.1016/j.jwpe.2026.110566",
+  "rights": "Elsevier OA full article, CC subtype unverified; facts and independent calculation only.",
+  "access": "2026-12-30",
+  "highlights_yearly_L_kg": [
+    0.2,
+    0.35
+  ],
+  "section_6_1_hourly_L_kg": [
+    0.2,
+    0.35
+  ],
+  "section_6_1_yearly_L_kg": 900,
+  "reported_condensation_efficiency": 0.6,
+  "desorption_heat_kWh_per_desorbed_L": [
+    1.7,
+    2.4
+  ],
+  "derived": {
+    "model_hour_equivalents": [
+      2571.4285714285716,
+      4500
+    ],
+    "conditional_collected_L_kg_year": 540,
+    "conditional_heat_kWh_per_collected_L": [
+      2.8333333333333335,
+      4
+    ]
+  },
+  "actual_yearly_liquid": null,
+  "actual_total_energy": null,
+  "accepted": null
+}

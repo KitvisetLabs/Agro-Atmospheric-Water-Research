@@ -1,0 +1,25 @@
+{
+  "id": "AW-M03CF",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "IN_PROGRESS_SOURCE_AND_DERIVED",
+  "authors": "Yaohui Feng, Zichun Weng, Quanwen Pan, Larisa G. Gordeeva & Tianshu Ge (2026)",
+  "source": "https://doi.org/10.1016/j.rser.2026.117258",
+  "rights": "Publisher primary abstract, exact rights unverified; facts and independent arithmetic only.",
+  "access": "2026-12-30",
+  "baseline_yield_kg_day": 19.7,
+  "baseline_SEC_kWh_kg": 2.9,
+  "baseline_RH_pct": 60,
+  "hybrid_yield_kg_day": 10.56,
+  "hybrid_SEC_kWh_kg": 4.53,
+  "hybrid_hours": 24,
+  "day_night_electricity_ratio": 0.6,
+  "derived": {
+    "baseline_energy_kWh_day": 57.129999999999995,
+    "hybrid_energy_kWh_day": 47.836800000000004,
+    "yield_ratio": 0.5360406091370559,
+    "SEC_ratio": 1.5620689655172415,
+    "conditional_day_fraction": 0.37499999999999994
+  },
+  "actual_paid_electricity": null,
+  "accepted": null
+}

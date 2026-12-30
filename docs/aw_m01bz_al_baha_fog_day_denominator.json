@@ -1,0 +1,20 @@
+{
+  "id": "AW-M01BZ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "IN_PROGRESS_SOURCE_AND_DERIVED",
+  "authors": "Abdulaziz S. Alzahrani & Ahmed M. Abdelbaki (2025 online, 2026 issue)",
+  "source": "https://doi.org/10.1007/s43995-025-00250-w",
+  "rights": "Springer OA full article, exact license subtype unverified; facts/independent arithmetic only.",
+  "access": "2026-12-30",
+  "weeks": 7,
+  "fog_days": 6,
+  "estimated_fog_day_L_m2": 2,
+  "synthetic_nofog_L_m2": 0,
+  "derived": {
+    "campaign_days": 49,
+    "conditional_total_L_m2": 12,
+    "conditional_calendar_L_m2_day": 0.24489795918367346
+  },
+  "actual_collected": null,
+  "accepted": null
+}

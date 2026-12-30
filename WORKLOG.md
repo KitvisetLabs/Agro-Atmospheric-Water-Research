@@ -1146,3 +1146,18 @@
 
 ## 2026-12-30 — AW-G03BB Installed-capacity index versus lifetime accepted cost
 - [Installed-capacity index versus lifetime accepted cost](docs/AW_G03BB_TE_REVIEW_CAPACITY_COST_UNIT.md): Webber et al. Reproduce with dedicated test; actual accepted output remains unknown.
+
+## 2026-12-30 — AW-M01BZ Estimated fog-day yield versus campaign calendar
+- [Estimated fog-day yield versus campaign calendar](docs/AW_M01BZ_AL_BAHA_FOG_DAY_DENOMINATOR.md): Abdulaziz S. Alzahrani & Ahmed M. Abdelbaki (2025 online, 2026 issue). Conditional source arithmetic only; accepted output unknown. Reproduce with dedicated test.
+
+## 2026-12-30 — AW-M02CA Sorbent hourly versus annual projection and condensation
+- [Sorbent hourly versus annual projection and condensation](docs/AW_M02CA_PALOMBA_HOUR_YEAR_CONDENSATION_SCOPE.md): Valeria Palomba, Antonio Fotia, Roberta De Salvo, Mohamed Chairi, Vincenza Brancato & Andrea Frazzica (2026). Conditional source arithmetic only; accepted output unknown. Reproduce with dedicated test.
+
+## 2026-12-30 — AW-M03CF Three-bed hybrid yield and SEC joint comparison
+- [Three-bed hybrid yield and SEC joint comparison](docs/AW_M03CF_FENG_HYBRID_YIELD_ENERGY_DENOMINATOR.md): Yaohui Feng, Zichun Weng, Quanwen Pan, Larisa G. Gordeeva & Tianshu Ge (2026). Conditional source arithmetic only; accepted output unknown. Reproduce with dedicated test.
+
+## 2026-12-30 — AW-M04BM Hydrogel water quality and power density evidence boundaries
+- [Hydrogel water quality and power density evidence boundaries](docs/AW_M04BM_PADCL_QUALITY_AND_POWER_SCOPE.md): Ning An, Wenxuan Zhang, Hengtong Liu, Yuzhao Cui, Zhining Wang, Jieshan Qiu & Qian Li (2026). Conditional source arithmetic only; accepted output unknown. Reproduce with dedicated test.
+
+## 2026-12-30 — AW-G03BC Fog estimated cost denominator and sensitivity to uptime
+- [Fog estimated cost denominator and sensitivity to uptime](docs/AW_G03BC_AL_BAHA_COST_FOG_DUTY_SCOPE.md): Abdulaziz S. Alzahrani & Ahmed M. Abdelbaki (2025 online, 2026 issue). Conditional source arithmetic only; accepted output unknown. Reproduce with dedicated test.

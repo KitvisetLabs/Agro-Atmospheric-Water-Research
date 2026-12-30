@@ -1,0 +1,7 @@
+# AW-M02CA — Sorbent hourly versus annual projection and condensation
+
+Research owner: Kanutsanan Pongpanna. IN_PROGRESS. Valeria Palomba, Antonio Fotia, Roberta De Salvo, Mohamed Chairi, Vincenza Brancato & Andrea Frazzica (2026), [primary source](https://doi.org/10.1016/j.jwpe.2026.110566), accessed 2026-12-30. Elsevier OA full article, CC subtype unverified; facts and independent calculation only.
+
+Highlights attach a yearly label to 0.20–0.35; §6.1 and Table 2 label those hourly and 900 as theoretical annual. Conclusion wording is also ambiguous. Treat 900/0.35–900/0.20 = 2571–4500 rate-equivalent hours (not operating logs). §6.2 denominator is desorbed mass, §6.3 reports about 60% condensation, with wall retention. If projected 900 is upstream and 60% transfers unchanged, 540 L/kg/year conditional; 1.7–2.4 thermal kWh/desorbed L becomes 2.83–4.0 thermal kWh/collected L. Denominator of annual projection and matched efficiency need verification; not total energy or actual field output.
+
+Conditional inquiry and non-harm, not doctrine as physical proof; [canonical AW-M04A](AW_M04A_ABHIDHAMMA_EVIDENCE_GATE_2026-12-29.md). Input `docs/aw_m02ca_palomba_hour_year_condensation_scope.json`. Reproduce `node --test scripts/aw_m02ca_palomba_hour_year_condensation_scope.test.mjs`. Tests check original arithmetic and unknowns, not actual field performance. Next: Resolve reported denominator with full mass and energy inventory, validate actual drainage and campaign.

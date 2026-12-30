@@ -1,0 +1,35 @@
+{
+  "id": "AW-M04BM",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "IN_PROGRESS_SOURCE_AND_DERIVED",
+  "authors": "Ning An, Wenxuan Zhang, Hengtong Liu, Yuzhao Cui, Zhining Wang, Jieshan Qiu & Qian Li (2026)",
+  "source": "https://doi.org/10.1016/j.watres.2026.126293",
+  "rights": "Publisher primary abstract and introduction preview, full quality tables unavailable; rights unverified, facts only.",
+  "access": "2026-12-30",
+  "uptake_g_g": [
+    1.21,
+    4.53
+  ],
+  "uptake_RH_pct": [
+    30,
+    90
+  ],
+  "adsorption_hours": 10,
+  "release_fraction": 0.86,
+  "release_minutes": 30,
+  "reported_field_L_m2_day": 5.31,
+  "power_W_m2": 0.59,
+  "quality_measured_class": "metal salt ions per introduction",
+  "derived": {
+    "conditional_release_g_g": [
+      1.0406,
+      3.8958000000000004
+    ],
+    "synthetic_energy_Wh_m2_30min": 0.295,
+    "synthetic_energy_Wh_m2_24h": 14.16
+  },
+  "actual_electricity_Wh": null,
+  "actual_quality_table": null,
+  "actual_net_drained_liquid": null,
+  "accepted": null
+}

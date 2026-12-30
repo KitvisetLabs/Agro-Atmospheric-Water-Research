@@ -1,0 +1,7 @@
+# AW-G03BC — Fog estimated cost denominator and sensitivity to uptime
+
+Research owner: Kanutsanan Pongpanna. IN_PROGRESS. Abdulaziz S. Alzahrani & Ahmed M. Abdelbaki (2025 online, 2026 issue), [primary source](https://doi.org/10.1007/s43995-025-00250-w), accessed 2026-12-30. Springer OA full article, exact license subtype unverified; facts/independent arithmetic only.
+
+Section 5.4 reports $0.05–0.10/L based on 2 L/m²/day, with initial mesh cost $10–15/m² from earlier references; abstract qualifies 2 as fog-day estimated output. If cost numerator was fixed for 49 calendar days but denominator assumed 2 each day, six fog days would multiply that estimate by 49/6 = 8.17, giving $0.408–0.817/L under this explicit counterfactual. Separately, allocating entire mesh CAPEX over 12 L campaign output gives $0.833–1.25/L, not LCOW. Actual source costing already may account for duty; obtain cash-flow before reinterpreting. No paid cost or usable water verified.
+
+Conditional inquiry and non-harm, not doctrine as physical proof; [canonical AW-M04A](AW_M04A_ABHIDHAMMA_EVIDENCE_GATE_2026-12-29.md). Input `docs/aw_g03bc_al_baha_cost_fog_duty_scope.json`. Reproduce `node --test scripts/aw_g03bc_al_baha_cost_fog_duty_scope.test.mjs`. Tests check original arithmetic and unknowns, not actual field performance. Next: Verify original cost sheet, lifetime/repair/quality and actual duty; compare farmer paid delivered water.

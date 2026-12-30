@@ -42,7 +42,7 @@ Initial design context: Na Pho / Buri Ram and wider Northeast Thailand. Record a
 Every material claim must carry a label and a source/dataset reference.
 
 ## Repository map
-- [Machine-readable research handoff index](docs/AW_RESEARCH_NAVIGATION_2026-12-29.json) — 197 README-linked research packets, exact JSON/script navigation and snapshot blob-byte checks; validate with `node scripts/validate_aw_research_navigation.mjs`. Source, derived and synthetic records remain separate; local usable-water quality and lifecycle cost unresolved.
+- [Machine-readable research handoff index](docs/AW_RESEARCH_NAVIGATION_2026-12-29.json) — 359 README-linked research packets (navigation snapshot to be refreshed), exact JSON/script navigation and snapshot blob-byte checks; validate with `node scripts/validate_aw_research_navigation.mjs`. Source, derived and synthetic records remain separate; local usable-water quality and lifecycle cost unresolved.
 - [TASK_BOARD.md](TASK_BOARD.md) — parallel lanes and milestones.
 - [WORKLOG.md](WORKLOG.md) — dated decisions, results and blockers.
 - [CONTRIBUTING.md](CONTRIBUTING.md) — contribution and evidence standards.
@@ -812,3 +812,13 @@ Use [CITATION.cff](CITATION.cff) for the owner-led original research repository 
 - [AW-M04BL: Egypt fog/rain sample count and separate campaign](docs/AW_M04BL_DELTA_BARRAGE_SAMPLE_AND_CAMPAIGN_SCOPE.md) — Egypt fog/rain sample count and separate campaign.
 
 - [AW-G03BB: Installed-capacity index versus lifetime accepted cost](docs/AW_G03BB_TE_REVIEW_CAPACITY_COST_UNIT.md) — Installed-capacity index versus lifetime accepted cost.
+
+- [AW-M01BZ: Estimated fog-day yield versus campaign calendar](docs/AW_M01BZ_AL_BAHA_FOG_DAY_DENOMINATOR.md) — Estimated fog-day yield versus campaign calendar.
+
+- [AW-M02CA: Sorbent hourly versus annual projection and condensation](docs/AW_M02CA_PALOMBA_HOUR_YEAR_CONDENSATION_SCOPE.md) — Sorbent hourly versus annual projection and condensation.
+
+- [AW-M03CF: Three-bed hybrid yield and SEC joint comparison](docs/AW_M03CF_FENG_HYBRID_YIELD_ENERGY_DENOMINATOR.md) — Three-bed hybrid yield and SEC joint comparison.
+
+- [AW-M04BM: Hydrogel water quality and power density evidence boundaries](docs/AW_M04BM_PADCL_QUALITY_AND_POWER_SCOPE.md) — Hydrogel water quality and power density evidence boundaries.
+
+- [AW-G03BC: Fog estimated cost denominator and sensitivity to uptime](docs/AW_G03BC_AL_BAHA_COST_FOG_DUTY_SCOPE.md) — Fog estimated cost denominator and sensitivity to uptime.
