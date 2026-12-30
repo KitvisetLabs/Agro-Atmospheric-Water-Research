@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "33cfa8fc9cea11a27c2fa5f75797a5ab2dfaf2ec",
-  "coverage": "499 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "a78c0f1a5b64b77a68d91041dfdad65187afa4cb",
+  "coverage": "500 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -6002,6 +6002,18 @@
       ],
       "scripts": [
         "scripts/aw_g03ce_fotia_itemized_capex_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02DD",
+      "program": "AW-M02",
+      "document": "docs/AW_M02DD_CHULAMANI_POI_MACHINE_INPUT_SCOPE.md",
+      "records": [
+        "docs/aw_m02dd_chulamani_poi_machine_input_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02dd_chulamani_poi_machine_input_scope.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -15396,6 +15408,30 @@
         "actual_usable_LCOW",
         "accepted"
       ]
+    },
+    {
+      "path": "docs/aw_m02dd_chulamani_poi_machine_input_scope.json",
+      "blob": "fb57d38586831b2c7fd91058cf9592451e4347b1",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "evidence_class",
+        "site",
+        "sources",
+        "access",
+        "period",
+        "days",
+        "rows",
+        "formula",
+        "formula_scope",
+        "actual_site_measurements",
+        "actual_condensate",
+        "actual_energy",
+        "actual_potability",
+        "actual_LCOW",
+        "accepted"
+      ]
     }
   ],
   "snapshot_blob_index": {
@@ -16904,6 +16940,9 @@
     "scripts/aw_m04co_stanley_outdoor_bacterial_scope.test.mjs": "6f3f7e2339ff92546fdb08a9f24b71bcb3a07bb3",
     "docs/AW_G03CE_FOTIA_ITEMIZED_CAPEX_SCOPE.md": "98014e6ff2d5c180d254328c9660c8dcab280cf0",
     "docs/aw_g03ce_fotia_itemized_capex_scope.json": "13d6d3f0afec11fb08669001575945cdffc5e4dd",
-    "scripts/aw_g03ce_fotia_itemized_capex_scope.test.mjs": "4f34aff72c43764f91c40faa86b95e135a949379"
+    "scripts/aw_g03ce_fotia_itemized_capex_scope.test.mjs": "4f34aff72c43764f91c40faa86b95e135a949379",
+    "docs/AW_M02DD_CHULAMANI_POI_MACHINE_INPUT_SCOPE.md": "7a1242435203697dcb5cb5cc5db58d3e39924b7b",
+    "docs/aw_m02dd_chulamani_poi_machine_input_scope.json": "fb57d38586831b2c7fd91058cf9592451e4347b1",
+    "scripts/aw_m02dd_chulamani_poi_machine_input_scope.test.mjs": "5abff1f43ced2d36a6e0b9faba953ba31d53cb44"
   }
 }
