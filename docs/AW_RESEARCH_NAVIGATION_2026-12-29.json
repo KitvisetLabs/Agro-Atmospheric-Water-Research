@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "206d0bbdf57516c8f530a55e2964cf3f532ce7ce",
-  "coverage": "389 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "fa5d2b033f93f21f86ef7edf619f6ab56afd178e",
+  "coverage": "394 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -4682,6 +4682,66 @@
       ],
       "scripts": [
         "scripts/aw_g03bi_xu_microchannel_reciprocal_cost_season_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01CG",
+      "program": "AW-M01",
+      "document": "docs/AW_M01CG_GHORBANI_NESTED_EFFICIENCY_BASELINE.md",
+      "records": [
+        "docs/aw_m01cg_ghorbani_nested_efficiency_baseline.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01cg_ghorbani_nested_efficiency_baseline.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02CH",
+      "program": "AW-M02",
+      "document": "docs/AW_M02CH_KUTLU_POOLED_SEC_WEIGHTING.md",
+      "records": [
+        "docs/aw_m02ch_kutlu_pooled_sec_weighting.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02ch_kutlu_pooled_sec_weighting.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03CM",
+      "program": "AW-M03",
+      "document": "docs/AW_M03CM_FOTIA_CHARACTERISTIC_TIME_ENDPOINT.md",
+      "records": [
+        "docs/aw_m03cm_fotia_characteristic_time_endpoint.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03cm_fotia_characteristic_time_endpoint.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04BT",
+      "program": "AW-M04",
+      "document": "docs/AW_M04BT_ZHONG_SATURATION_LEAKAGE_GATE.md",
+      "records": [
+        "docs/aw_m04bt_zhong_saturation_leakage_gate.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04bt_zhong_saturation_leakage_gate.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03BJ",
+      "program": "AW-G03",
+      "document": "docs/AW_G03BJ_FOTIA_PRELIMINARY_COST_BOUNDARY.md",
+      "records": [
+        "docs/aw_g03bj_fotia_preliminary_cost_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03bj_fotia_preliminary_cost_boundary.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -11538,6 +11598,110 @@
         "actual_accepted_LCOW",
         "accepted"
       ]
+    },
+    {
+      "path": "docs/aw_m01cg_ghorbani_nested_efficiency_baseline.json",
+      "blob": "6436784c880ba6f8ffbad7deeb122e270dcc3506",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "same_geometry_gain",
+        "combined_gain",
+        "onset_relative_reduction",
+        "relative_increment",
+        "baseline_efficiency",
+        "natural_field",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_m02ch_kutlu_pooled_sec_weighting.json",
+      "blob": "f07c3acabdbf2c7bae82a8d09409cff74c90b266",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "hours",
+        "water_L",
+        "kWh",
+        "pooled_SEC",
+        "arithmetic_SEC",
+        "annual_SEC",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_m03cm_fotia_characteristic_time_endpoint.json",
+      "blob": "51ae158b7e2ca69f613813d34be8c7ac7399ed92",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "tau_min",
+        "fraction_at_tau",
+        "time_factor_reported",
+        "exact_time_factor_80",
+        "fraction_at_1_6",
+        "equal_two_leg_min",
+        "actual_cycle_liquid",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_m04bt_zhong_saturation_leakage_gate.json",
+      "blob": "d825173ab3b1e364ecfe7d1c6005fc35b8f8ae9d",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "prolonged_saturated_leakage_reported",
+        "normal_condensate_inorganic_screen_reported",
+        "leakage_fraction",
+        "microbial_challenge",
+        "actual_accepted",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_g03bj_fotia_preliminary_cost_boundary.json",
+      "blob": "e2ce6ef9be666656c25ff4c53dc3c3b055b8feba",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_OPEX_EUR",
+        "reported_OPEX_EUR_gross_L",
+        "implied_gross_L",
+        "reported_CAPEX_EUR",
+        "sorbent_share",
+        "implied_sorbent_EUR",
+        "conditional_accept_fraction",
+        "conditional_OPEX_EUR_accepted_L",
+        "actual_heat_cost",
+        "actual_LCOW",
+        "accepted"
+      ]
     }
   ],
   "snapshot_blob_index": {
@@ -12716,6 +12880,21 @@
     "scripts/aw_m04bs_xu_lithium_screening_reference_scope.test.mjs": "627198e39b665a7c5ca19d3fd8fb3077fe8f21fd",
     "docs/AW_G03BI_XU_MICROCHANNEL_RECIPROCAL_COST_SEASON_SCOPE.md": "eba0fb74865dab0f1194272d31276c7b09a78a3e",
     "docs/aw_g03bi_xu_microchannel_reciprocal_cost_season_scope.json": "d7a2252183707e2b7bc71614bd6186db68f405a6",
-    "scripts/aw_g03bi_xu_microchannel_reciprocal_cost_season_scope.test.mjs": "28041f2371ec56d24e37a3ec964510bef40df87b"
+    "scripts/aw_g03bi_xu_microchannel_reciprocal_cost_season_scope.test.mjs": "28041f2371ec56d24e37a3ec964510bef40df87b",
+    "docs/AW_M01CG_GHORBANI_NESTED_EFFICIENCY_BASELINE.md": "e003e8c58da52387e11b60e769e6214d4d59f791",
+    "docs/aw_m01cg_ghorbani_nested_efficiency_baseline.json": "6436784c880ba6f8ffbad7deeb122e270dcc3506",
+    "scripts/aw_m01cg_ghorbani_nested_efficiency_baseline.test.mjs": "a8b24d2771fd9f4627f86d6ac3aa65b67390c25e",
+    "docs/AW_M02CH_KUTLU_POOLED_SEC_WEIGHTING.md": "a0718f0b82cdf1d4b82c8a0f68c90390e0a8d131",
+    "docs/aw_m02ch_kutlu_pooled_sec_weighting.json": "f07c3acabdbf2c7bae82a8d09409cff74c90b266",
+    "scripts/aw_m02ch_kutlu_pooled_sec_weighting.test.mjs": "940e86068d5f92090b1980e2605a6b2c889753d7",
+    "docs/AW_M03CM_FOTIA_CHARACTERISTIC_TIME_ENDPOINT.md": "0adae69c03d77b750a098ddd75d43e713288d883",
+    "docs/aw_m03cm_fotia_characteristic_time_endpoint.json": "51ae158b7e2ca69f613813d34be8c7ac7399ed92",
+    "scripts/aw_m03cm_fotia_characteristic_time_endpoint.test.mjs": "d95ce8f67b4c2d4d7fc2f3b8c8866b3268aba688",
+    "docs/AW_M04BT_ZHONG_SATURATION_LEAKAGE_GATE.md": "086e6be3ca8b914f10044a1e02e4ede7151ec8ea",
+    "docs/aw_m04bt_zhong_saturation_leakage_gate.json": "d825173ab3b1e364ecfe7d1c6005fc35b8f8ae9d",
+    "scripts/aw_m04bt_zhong_saturation_leakage_gate.test.mjs": "710603848719391f94e20ffc0c2f3c5c97e4ca3b",
+    "docs/AW_G03BJ_FOTIA_PRELIMINARY_COST_BOUNDARY.md": "ef5873e22a38b9a9ca6833886eedd90f852b67ec",
+    "docs/aw_g03bj_fotia_preliminary_cost_boundary.json": "e2ce6ef9be666656c25ff4c53dc3c3b055b8feba",
+    "scripts/aw_g03bj_fotia_preliminary_cost_boundary.test.mjs": "ced46c0e0a328049e5889cfc4f6ca5a286eaa90b"
   }
 }
