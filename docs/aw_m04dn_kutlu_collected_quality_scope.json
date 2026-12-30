@@ -1,0 +1,20 @@
+{
+  "id": "AW-M04DN",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Çağrı Kutlu, Mehmet Tahir Erdinc, Emmanuel Tapia-Brito (29 Oct 2026)",
+  "source": "https://doi.org/10.65582/aifsc.2026.015",
+  "rights": "Publisher CC BY 4.0; factual observations and independent arithmetic only. Raw data on request; not acquired.",
+  "access": "2026-12-31 ICT",
+  "collected_l": [
+    11.9,
+    7,
+    4.5
+  ],
+  "actual_qualified_volume": null,
+  "actual_potability": null,
+  "actual_quality_assay": null,
+  "synthetic_fraction": 0.5,
+  "synthetic_outdoor_qualified": 3.5,
+  "accepted": null
+}

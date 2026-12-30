@@ -1,0 +1,24 @@
+{
+  "id": "AW-M03EG",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Çağrı Kutlu, Mehmet Tahir Erdinc, Emmanuel Tapia-Brito (29 Oct 2026)",
+  "source": "https://doi.org/10.65582/aifsc.2026.015",
+  "rights": "Publisher CC BY 4.0; factual observations and independent arithmetic only. Raw data on request; not acquired.",
+  "access": "2026-12-31 ICT",
+  "reported_model_relative_bias": -0.06,
+  "synthetic_collected": 100,
+  "synthetic_predicted": 94,
+  "synthetic_time_series_observed": [
+    0,
+    100
+  ],
+  "synthetic_time_series_predicted": [
+    94,
+    0
+  ],
+  "instantaneous_direct_measurement": false,
+  "formal_uncertainty": null,
+  "experimental_energy_closure": null,
+  "accepted": null
+}

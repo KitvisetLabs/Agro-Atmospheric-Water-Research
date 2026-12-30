@@ -1,0 +1,37 @@
+{
+  "id": "AW-M01EA",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Çağrı Kutlu, Mehmet Tahir Erdinc, Emmanuel Tapia-Brito (29 Oct 2026)",
+  "source": "https://doi.org/10.65582/aifsc.2026.015",
+  "rights": "Publisher CC BY 4.0; factual observations and independent arithmetic only. Raw data on request; not acquired.",
+  "access": "2026-12-31 ICT",
+  "hours": [
+    36,
+    24,
+    24
+  ],
+  "water_l": [
+    11.9,
+    7,
+    4.5
+  ],
+  "device_kwh": [
+    10.44,
+    7.2,
+    7.2
+  ],
+  "sec": [
+    0.8773109243697478,
+    1.0285714285714287,
+    1.6
+  ],
+  "wp": [
+    1.1398467432950192,
+    0.9722222222222222,
+    0.625
+  ],
+  "conditional_pooled_sec": 1.0615384615384615,
+  "unweighted_sec": 1.1686274509803922,
+  "accepted": null
+}

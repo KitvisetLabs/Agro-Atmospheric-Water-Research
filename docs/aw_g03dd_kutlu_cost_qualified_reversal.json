@@ -1,0 +1,28 @@
+{
+  "id": "AW-G03DD",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Çağrı Kutlu, Mehmet Tahir Erdinc, Emmanuel Tapia-Brito (29 Oct 2026)",
+  "source": "https://doi.org/10.65582/aifsc.2026.015",
+  "rights": "Publisher CC BY 4.0; factual observations and independent arithmetic only. Raw data on request; not acquired.",
+  "access": "2026-12-31 ICT",
+  "tariff_bounds": [
+    0.1,
+    0.3
+  ],
+  "conditional_outdoor_energy_cost": [
+    0.10285714285714287,
+    0.3085714285714286
+  ],
+  "conditional_indoor_energy_cost": [
+    0.16000000000000003,
+    0.48
+  ],
+  "synthetic_outdoor_q": 0.5,
+  "synthetic_indoor_q": 1,
+  "synthetic_outdoor_cost": 0.20571428571428574,
+  "synthetic_indoor_cost": 0.16000000000000003,
+  "actual_paid_tariff": null,
+  "actual_lcow": null,
+  "accepted": null
+}
