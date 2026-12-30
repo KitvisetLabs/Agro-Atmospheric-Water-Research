@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "7dd4e75e4da52e1cc9f4e2b3b4c3ce7c1b13a8b5",
-  "coverage": "479 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "848041595f3e1ac13fe284db8af2fb87d832e233",
+  "coverage": "484 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -5762,6 +5762,66 @@
       ],
       "scripts": [
         "scripts/aw_g03ca_aloraini_fixed_baseline_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01CY",
+      "program": "AW-M01",
+      "document": "docs/AW_M01CY_GUO_FIELD_DENOMINATOR_CONFLICT.md",
+      "records": [
+        "docs/aw_m01cy_guo_field_denominator_conflict.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01cy_guo_field_denominator_conflict.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02CZ",
+      "program": "AW-M02",
+      "document": "docs/AW_M02CZ_HOSEINZADEH_EVENT_WEIGHT_SCOPE.md",
+      "records": [
+        "docs/aw_m02cz_hoseinzadeh_event_weight_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02cz_hoseinzadeh_event_weight_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03DE",
+      "program": "AW-M03",
+      "document": "docs/AW_M03DE_XU_HPHM_MATERIAL_ENERGY_SCOPE.md",
+      "records": [
+        "docs/aw_m03de_xu_hphm_material_energy_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03de_xu_hphm_material_energy_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04CL",
+      "program": "AW-M04",
+      "document": "docs/AW_M04CL_HOSEINZADEH_TURBIDITY_SCOPE.md",
+      "records": [
+        "docs/aw_m04cl_hoseinzadeh_turbidity_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04cl_hoseinzadeh_turbidity_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03CB",
+      "program": "AW-G03",
+      "document": "docs/AW_G03CB_ALORAINI_DCF_REPLAY_SCOPE.md",
+      "records": [
+        "docs/aw_g03cb_aloraini_dcf_replay_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03cb_aloraini_dcf_replay_scope.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -14646,6 +14706,136 @@
         "actual_cost",
         "accepted"
       ]
+    },
+    {
+      "path": "docs/aw_m01cy_guo_field_denominator_conflict.json",
+      "blob": "d1d85f75827f9327c5925b521d2fc7c6c2321a58",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_highlight_field_L_m2_day",
+        "reported_intro_field_L_m2_day",
+        "conditional_highlight_intro_ratios",
+        "actual_matched_area",
+        "actual_same_experiment",
+        "actual_qualified_yield",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_m02cz_hoseinzadeh_event_weight_scope.json",
+      "blob": "907273e44a871c9f0760c8196b1b98187d440e09",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_events",
+        "reported_mean_mL",
+        "reported_location_n",
+        "reported_location_means_mL",
+        "conditional_weighted_location_mean_mL",
+        "reported_outliers_n",
+        "reported_outlier_each_mL",
+        "reported_exclusion_mean_mL",
+        "conditional_exclusion_mean_mL",
+        "actual_same_weighting",
+        "actual_removal_justification",
+        "actual_net_usable_water",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_m03de_xu_hphm_material_energy_scope.json",
+      "blob": "7969addf83bc5e3ae924198eb76dddd0e49d4475",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_field_sorbent_kg",
+        "reported_field_daily_L",
+        "reported_field_specific_L_kg_day",
+        "reported_theoretical_L_kg_day",
+        "reported_material_cost_USD_kg",
+        "reported_SEC_kWh_L",
+        "conditional_field_energy_kWh_day",
+        "conditional_material_cost_USD",
+        "conditional_field_to_theory",
+        "reported_RH_abstract_pct",
+        "reported_RH_body_pct",
+        "actual_material_life",
+        "actual_full_paid_LCOW",
+        "actual_qualified_water",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_m04cl_hoseinzadeh_turbidity_scope.json",
+      "blob": "7b9ca5a84d716aa35e32111abdf58138701037f3",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_turbidity_mean_NTU",
+        "reported_turbidity_max_NTU",
+        "reported_table_comparator_NTU",
+        "reported_turbidity_exceed_fraction_approx",
+        "reported_acidity_fraction_approx",
+        "conditional_union_bounds",
+        "conditional_overlap_bounds",
+        "actual_joint_quality_samples",
+        "actual_separate_aliquot_protocol",
+        "actual_qualified_water",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_g03cb_aloraini_dcf_replay_scope.json",
+      "blob": "ae5de0366ccf6fe095e430be2f955348b4d3fccb",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_capex_components_SAR",
+        "reported_capex_SAR",
+        "reported_annual_opex_SAR",
+        "reported_replacement_SAR",
+        "reported_replacement_year",
+        "reported_life_years",
+        "reported_discount",
+        "reported_deg",
+        "reported_availability",
+        "reported_gross_L_year",
+        "reported_LCOW_SAR_m3",
+        "conditional_year1_m3",
+        "conditional_discounted_cost_SAR",
+        "conditional_discounted_output_m3",
+        "conditional_LCOW_SAR_m3",
+        "actual_accepted_yield",
+        "actual_vendor_cost",
+        "actual_LCOW",
+        "accepted"
+      ]
     }
   ],
   "snapshot_blob_index": {
@@ -16094,6 +16284,21 @@
     "scripts/aw_m04ck_hoseinzadeh_microbial_joint_scope.test.mjs": "73b063dadb6b4d6be51f84044873d0342025b42d",
     "docs/AW_G03CA_ALORAINI_FIXED_BASELINE_SCOPE.md": "31399ecb34508541ba6c9e50fca3e222d3495b49",
     "docs/aw_g03ca_aloraini_fixed_baseline_scope.json": "2bfd8702e55d49a4ef9ba2bc356165189ba54901",
-    "scripts/aw_g03ca_aloraini_fixed_baseline_scope.test.mjs": "e7d93078ef62ee228bfc074a2199740914a548c9"
+    "scripts/aw_g03ca_aloraini_fixed_baseline_scope.test.mjs": "e7d93078ef62ee228bfc074a2199740914a548c9",
+    "docs/AW_M01CY_GUO_FIELD_DENOMINATOR_CONFLICT.md": "5c3174248e9583d6e3300196ecdd84962f4a5bcf",
+    "docs/aw_m01cy_guo_field_denominator_conflict.json": "d1d85f75827f9327c5925b521d2fc7c6c2321a58",
+    "scripts/aw_m01cy_guo_field_denominator_conflict.test.mjs": "f4a60a2ff994678bd96770ad57fa5643bb1816d5",
+    "docs/AW_M02CZ_HOSEINZADEH_EVENT_WEIGHT_SCOPE.md": "80ee87aa0a79ea1e8dd57bdd81afd55581658563",
+    "docs/aw_m02cz_hoseinzadeh_event_weight_scope.json": "907273e44a871c9f0760c8196b1b98187d440e09",
+    "scripts/aw_m02cz_hoseinzadeh_event_weight_scope.test.mjs": "7af9c8a08fc0f81519598e4dfb7b3e6247bb7679",
+    "docs/AW_M03DE_XU_HPHM_MATERIAL_ENERGY_SCOPE.md": "e5fadd2eb401427afed083ab11b1281233a5b992",
+    "docs/aw_m03de_xu_hphm_material_energy_scope.json": "7969addf83bc5e3ae924198eb76dddd0e49d4475",
+    "scripts/aw_m03de_xu_hphm_material_energy_scope.test.mjs": "ac9fc30ed879cc08265205a920a196cb58f77086",
+    "docs/AW_M04CL_HOSEINZADEH_TURBIDITY_SCOPE.md": "0fd1be6f6a5c6d0688c244f549a7698d3784f246",
+    "docs/aw_m04cl_hoseinzadeh_turbidity_scope.json": "7b9ca5a84d716aa35e32111abdf58138701037f3",
+    "scripts/aw_m04cl_hoseinzadeh_turbidity_scope.test.mjs": "4dde1e99dd7534e6349f7f98e303a6eecbe113a5",
+    "docs/AW_G03CB_ALORAINI_DCF_REPLAY_SCOPE.md": "5138ae63ba3788c91e654546c24a8e74cbac5d30",
+    "docs/aw_g03cb_aloraini_dcf_replay_scope.json": "ae5de0366ccf6fe095e430be2f955348b4d3fccb",
+    "scripts/aw_g03cb_aloraini_dcf_replay_scope.test.mjs": "ef4bdd83251ee7058152f3d60af1021304712ff8"
   }
 }
