@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "1224aaef71ee25c1a579c68bfe1367e04fda7c96",
-  "coverage": "645 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "0639df325c77ddc89e607b1ab2b92feb383147ec",
+  "coverage": "650 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -7754,6 +7754,66 @@
       ],
       "scripts": [
         "scripts/aw_g03dh_zhou_economic_mode_qualified_cost_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01EF",
+      "program": "AW-M01",
+      "document": "docs/AW_M01EF_LAROCCO_VOLUME_EFFICIENCY_SCOPE.md",
+      "records": [
+        "docs/aw_m01ef_larocco_volume_efficiency_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01ef_larocco_volume_efficiency_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02EH",
+      "program": "AW-M02",
+      "document": "docs/AW_M02EH_LAROCCO_ENERGY_DENOMINATOR_SCOPE.md",
+      "records": [
+        "docs/aw_m02eh_larocco_energy_denominator_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02eh_larocco_energy_denominator_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03EL",
+      "program": "AW-M03",
+      "document": "docs/AW_M03EL_LAROCCO_SHORT_TRIAL_SCOPE.md",
+      "records": [
+        "docs/aw_m03el_larocco_short_trial_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03el_larocco_short_trial_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04DS",
+      "program": "AW-M04",
+      "document": "docs/AW_M04DS_LAROCCO_QUALITY_CHAMBER_SCOPE.md",
+      "records": [
+        "docs/aw_m04ds_larocco_quality_chamber_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04ds_larocco_quality_chamber_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03DI",
+      "program": "AW-G03",
+      "document": "docs/AW_G03DI_LAROCCO_QUALIFIED_ENERGY_COST_REVERSAL.md",
+      "records": [
+        "docs/aw_g03di_larocco_qualified_energy_cost_reversal.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03di_larocco_qualified_energy_cost_reversal.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -20528,6 +20588,120 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01ef_larocco_volume_efficiency_scope.json",
+      "blob": "1e67311cad0f707cf5e6948622b5f55c0baa529d",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "window_h",
+        "trials_per_device",
+        "desiccant_ml",
+        "niti_ml",
+        "desiccant_ml_wh",
+        "niti_ml_wh",
+        "conditional_volume_ratio",
+        "conditional_efficiency_ratio",
+        "actual_annual_yield",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02eh_larocco_energy_denominator_scope.json",
+      "blob": "de40a9ec720cead8b3d82b3038d0b0c72db03e2e",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "conditional_desiccant_wh",
+        "conditional_niti_wh",
+        "published_desiccant_peak_w",
+        "published_niti_average_worded_w",
+        "conditional_halfhour_wheel_wh",
+        "conditional_halfhour_niti_wh",
+        "actual_matched_integrated_wh",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03el_larocco_short_trial_scope.json",
+      "blob": "393de0b709067483b6db39d2f23b332d5a7d6176",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "rh_pct_reported",
+        "trial_h",
+        "trials_per_device",
+        "conditional_observed_trial_hours",
+        "source_repo",
+        "source_repo_root_license_label",
+        "source_data_folder",
+        "source_data_retrieved",
+        "actual_fatigue_lifetime",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04ds_larocco_quality_chamber_scope.json",
+      "blob": "e7bfb43750f56da2d41d39d2ee371c9caa76e96e",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "wheel_collected_ml",
+        "niti_collected_ml",
+        "humidifier_source_reported",
+        "actual_water_quality_assay",
+        "actual_qualified_water",
+        "actual_potability",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03di_larocco_qualified_energy_cost_reversal.json",
+      "blob": "3d3a8ac72d924b055193e913d9632bf7f34aed68",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "desiccant_ml_wh",
+        "niti_ml_wh",
+        "conditional_desiccant_kwh_l",
+        "conditional_niti_kwh_l",
+        "synthetic_niti_q",
+        "synthetic_niti_kwh_qualified_l",
+        "actual_paid_tariff",
+        "actual_lcow",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -22474,6 +22648,21 @@
     "scripts/aw_m04dr_zhou_condensate_quality_scope.test.mjs": "f465c51b4c0ab76a550126e9da635fd90bc89bcc",
     "docs/AW_G03DH_ZHOU_ECONOMIC_MODE_QUALIFIED_COST_SCOPE.md": "43e28a3d1434181cd4e3882483ccd4c30a8f0c95",
     "docs/aw_g03dh_zhou_economic_mode_qualified_cost_scope.json": "766d5dcfc07ba3bbd6739606315fd3d25dc0a6e5",
-    "scripts/aw_g03dh_zhou_economic_mode_qualified_cost_scope.test.mjs": "b97503ac55cb870a441931ad2d067d8e23024f0a"
+    "scripts/aw_g03dh_zhou_economic_mode_qualified_cost_scope.test.mjs": "b97503ac55cb870a441931ad2d067d8e23024f0a",
+    "docs/AW_M01EF_LAROCCO_VOLUME_EFFICIENCY_SCOPE.md": "f7fe92283dac800e929d8b21809ae867d25538b4",
+    "docs/aw_m01ef_larocco_volume_efficiency_scope.json": "1e67311cad0f707cf5e6948622b5f55c0baa529d",
+    "scripts/aw_m01ef_larocco_volume_efficiency_scope.test.mjs": "d3185bb6b4a470a7636c3c678f626203459b154f",
+    "docs/AW_M02EH_LAROCCO_ENERGY_DENOMINATOR_SCOPE.md": "193b2991253ea1c33b86e33d3abc2bae114f7d4e",
+    "docs/aw_m02eh_larocco_energy_denominator_scope.json": "de40a9ec720cead8b3d82b3038d0b0c72db03e2e",
+    "scripts/aw_m02eh_larocco_energy_denominator_scope.test.mjs": "c1bb891140382142667337890b025b62a60d062f",
+    "docs/AW_M03EL_LAROCCO_SHORT_TRIAL_SCOPE.md": "ce4987d91c03e8fe663ae9240fae38977c203ced",
+    "docs/aw_m03el_larocco_short_trial_scope.json": "393de0b709067483b6db39d2f23b332d5a7d6176",
+    "scripts/aw_m03el_larocco_short_trial_scope.test.mjs": "a4bb92b41de5b7d01fd972090e1b4582f99cf12e",
+    "docs/AW_M04DS_LAROCCO_QUALITY_CHAMBER_SCOPE.md": "2733e33c96780e4874fdda4f4593cc4f6cade134",
+    "docs/aw_m04ds_larocco_quality_chamber_scope.json": "e7bfb43750f56da2d41d39d2ee371c9caa76e96e",
+    "scripts/aw_m04ds_larocco_quality_chamber_scope.test.mjs": "212197afff07e89aeb69ee5a895a58c517afea8f",
+    "docs/AW_G03DI_LAROCCO_QUALIFIED_ENERGY_COST_REVERSAL.md": "ab96903954c65d1b3c084a075d9d69b426634cac",
+    "docs/aw_g03di_larocco_qualified_energy_cost_reversal.json": "3d3a8ac72d924b055193e913d9632bf7f34aed68",
+    "scripts/aw_g03di_larocco_qualified_energy_cost_reversal.test.mjs": "ca495720c7a3c92bfc1348dacd03794d30f6e4fa"
   }
 }
