@@ -1,0 +1,18 @@
+{
+  "id": "AW-G03CN",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "V. Campos, C. A. Tanaka, D. G. Marques, N. P. A. Granado (published 10 Dec 2025; 2026 issue)",
+  "source": "https://doi.org/10.1038/s41545-025-00534-7",
+  "rights": "Primary open-access publisher article, precise reuse rights not verified; factual observations and independent arithmetic only, no article text, tables, manufacturing steps or hazardous procedures copied. Patent mentioned by authors; use rights unverified.",
+  "access": "2026-12-30 ICT",
+  "extraction_loss": 0.9005,
+  "all_acrylic_loss": 0.1549,
+  "all_acrylic_recovery": 0.0565,
+  "conditional_reduction_vs_extraction": 0.9372570794003332,
+  "conditional_reduction_vs_same_feed": 0.6352485474499677,
+  "actual_installed_capex": null,
+  "actual_whole_lifecycle_impact": null,
+  "actual_lcow": null,
+  "accepted": null
+}

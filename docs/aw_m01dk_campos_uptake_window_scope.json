@@ -1,0 +1,19 @@
+{
+  "id": "AW-M01DK",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "V. Campos, C. A. Tanaka, D. G. Marques, N. P. A. Granado (published 10 Dec 2025; 2026 issue)",
+  "source": "https://doi.org/10.1038/s41545-025-00534-7",
+  "rights": "Primary open-access publisher article, precise reuse rights not verified; factual observations and independent arithmetic only, no article text, tables, manufacturing steps or hazardous procedures copied. Patent mentioned by authors; use rights unverified.",
+  "access": "2026-12-30 ICT",
+  "lab_50": 0.64,
+  "lab_80": 0.82,
+  "lab_h": 42,
+  "pilot_mean": 0.43,
+  "pilot_sd": 0.09,
+  "pilot_days": 79,
+  "pilot_rh_mean": 80.02,
+  "conditional_pilot_to_lab": 0.524390243902439,
+  "actual_matched_rh_time": null,
+  "accepted": null
+}

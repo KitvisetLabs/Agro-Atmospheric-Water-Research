@@ -1,0 +1,6 @@
+# AW-G03CN — CAMPOS E FACTOR BOUNDARY
+Research-owner: Kanutsanan Pongpanna · 2026-12-30 ICT. V. Campos, C. A. Tanaka, D. G. Marques, N. P. A. Granado (published 10 Dec 2025; 2026 issue), [primary publication](https://doi.org/10.1038/s41545-025-00534-7), [article-in-press PDF](https://www.nature.com/articles/s41545-025-00534-7_reference.pdf). Primary open-access publisher article, precise reuse rights not verified; factual observations and independent arithmetic only, no article text, tables, manufacturing steps or hazardous procedures copied. Patent mentioned by authors; use rights unverified.
+
+Table2 scenario E-factors .9005 extraction+ammonia loss, .1549 all-acrylic loss, .0565 all-acrylic recovery. Conditional relative reductions93.73% and63.52%, separate feed/extraction/credit boundaries; not measured cost or life-cycle emissions. Patent and actual production rights unverified, no cheapest-machine claim.
+
+Machine-first next: paired ambient capture, qualified water, full energy/cost/lifetime. [Owner public POI context](KC_MAP_PIN_CONTEXT_2026-12-30.md) is not experiment site. [Record](aw_g03cn_campos_e_factor_boundary.json) / [offline test](../scripts/aw_g03cn_campos_e_factor_boundary.test.mjs).

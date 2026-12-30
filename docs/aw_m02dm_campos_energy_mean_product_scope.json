@@ -1,0 +1,20 @@
+{
+  "id": "AW-M02DM",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "V. Campos, C. A. Tanaka, D. G. Marques, N. P. A. Granado (published 10 Dec 2025; 2026 issue)",
+  "source": "https://doi.org/10.1038/s41545-025-00534-7",
+  "rights": "Primary open-access publisher article, precise reuse rights not verified; factual observations and independent arithmetic only, no article text, tables, manufacturing steps or hazardous procedures copied. Patent mentioned by authors; use rights unverified.",
+  "access": "2026-12-30 ICT",
+  "mean_L_day": 5.6,
+  "sd_L_day": 1,
+  "mean_kWh_L": 0.99,
+  "sd_kWh_L": 0.27,
+  "conditional_product": 5.544,
+  "synthetic_covariance_cases": [
+    5.813999999999999,
+    5.273999999999999
+  ],
+  "actual_mean_daily_full_energy": null,
+  "accepted": null
+}

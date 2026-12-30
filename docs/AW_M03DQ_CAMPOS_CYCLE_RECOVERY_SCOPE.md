@@ -1,0 +1,6 @@
+# AW-M03DQ — CAMPOS CYCLE RECOVERY SCOPE
+Research-owner: Kanutsanan Pongpanna · 2026-12-30 ICT. V. Campos, C. A. Tanaka, D. G. Marques, N. P. A. Granado (published 10 Dec 2025; 2026 issue), [primary publication](https://doi.org/10.1038/s41545-025-00534-7), [article-in-press PDF](https://www.nature.com/articles/s41545-025-00534-7_reference.pdf). Primary open-access publisher article, precise reuse rights not verified; factual observations and independent arithmetic only, no article text, tables, manufacturing steps or hazardous procedures copied. Patent mentioned by authors; use rights unverified.
+
+79 measurement days during June2024–Mar2025, five assemblies 25–50 plates, uptake mean.43 and desorption loss5.98% separate mean scopes. Conditional .404286g/g not collected product, daily 18h cycle not complete 24h downtime or 79 consecutive cycles. Need paired mass, condenser capture and source timing.
+
+Machine-first next: paired ambient capture, qualified water, full energy/cost/lifetime. [Owner public POI context](KC_MAP_PIN_CONTEXT_2026-12-30.md) is not experiment site. [Record](aw_m03dq_campos_cycle_recovery_scope.json) / [offline test](../scripts/aw_m03dq_campos_cycle_recovery_scope.test.mjs).

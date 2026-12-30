@@ -1,0 +1,20 @@
+{
+  "id": "AW-M04CX",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "V. Campos, C. A. Tanaka, D. G. Marques, N. P. A. Granado (published 10 Dec 2025; 2026 issue)",
+  "source": "https://doi.org/10.1038/s41545-025-00534-7",
+  "rights": "Primary open-access publisher article, precise reuse rights not verified; factual observations and independent arithmetic only, no article text, tables, manufacturing steps or hazardous procedures copied. Patent mentioned by authors; use rights unverified.",
+  "access": "2026-12-30 ICT",
+  "reported_nh3_mg_L": 0.09,
+  "reported_n_loss_g": 0.00044,
+  "reported_n_stock_g": 1140,
+  "conditional_volume_L": 5.936507936507937,
+  "synthetic_year_L": 2043.9999999999998,
+  "synthetic_year_n_g": 0.15149647058823526,
+  "actual_paired_volume": null,
+  "actual_lifetime_cycles": null,
+  "actual_microbial_panel": null,
+  "actual_potability": null,
+  "accepted": null
+}

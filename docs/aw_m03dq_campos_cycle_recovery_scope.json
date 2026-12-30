@@ -1,0 +1,21 @@
+{
+  "id": "AW-M03DQ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "V. Campos, C. A. Tanaka, D. G. Marques, N. P. A. Granado (published 10 Dec 2025; 2026 issue)",
+  "source": "https://doi.org/10.1038/s41545-025-00534-7",
+  "rights": "Primary open-access publisher article, precise reuse rights not verified; factual observations and independent arithmetic only, no article text, tables, manufacturing steps or hazardous procedures copied. Patent mentioned by authors; use rights unverified.",
+  "access": "2026-12-30 ICT",
+  "mean_uptake_g_g": 0.43,
+  "mean_desorption_loss_pct": 5.98,
+  "conditional_released_g_g": 0.40428600000000003,
+  "reported_assemblies": 5,
+  "reported_plate_count_range": [
+    25,
+    50
+  ],
+  "reported_absorption_h": 12,
+  "reported_desorption_h": 6,
+  "actual_paired_product_mass": null,
+  "accepted": null
+}
