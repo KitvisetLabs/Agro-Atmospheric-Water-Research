@@ -1,0 +1,16 @@
+{
+  "id": "AW-M02EE",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Chia-Yi Lin, Ting-An Teng, Haw-Kai Chang, Po-Yu Chen (2025)",
+  "source": "https://doi.org/10.3390/biomimetics10030143",
+  "rights": "Publisher CC BY 4.0; selected factual observations and original calculations; no images or experimental procedure copied.",
+  "access": "2026-12-31 ICT",
+  "fog_from_humidifier": true,
+  "source_energy_reported": null,
+  "actual_whole_system_sec": null,
+  "synthetic_input_wh": 1,
+  "synthetic_volume_l": 0.00075,
+  "synthetic_sec_kwh_l": 1.3333333333333333,
+  "accepted": null
+}

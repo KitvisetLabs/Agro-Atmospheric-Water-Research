@@ -1,0 +1,29 @@
+{
+  "id": "AW-M03EI",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Chia-Yi Lin, Ting-An Teng, Haw-Kai Chang, Po-Yu Chen (2025)",
+  "source": "https://doi.org/10.3390/biomimetics10030143",
+  "rights": "Publisher CC BY 4.0; selected factual observations and original calculations; no images or experimental procedure copied.",
+  "access": "2026-12-31 ICT",
+  "best_reported_rates": [
+    364.5,
+    341.6,
+    366.2
+  ],
+  "table_area_mm2": [
+    1404.34,
+    1396.37,
+    1445.83
+  ],
+  "conditional_five_vs_bump_ratio": 1.0046639231824417,
+  "conclusion_bump_highest": true,
+  "conditional_mass_if_total_area": [
+    1.02376386,
+    0.9539999840000001,
+    1.058925892
+  ],
+  "actual_rate_denominator": null,
+  "significance": null,
+  "accepted": null
+}

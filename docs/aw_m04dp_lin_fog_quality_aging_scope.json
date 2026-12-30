@@ -1,0 +1,17 @@
+{
+  "id": "AW-M04DP",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Chia-Yi Lin, Ting-An Teng, Haw-Kai Chang, Po-Yu Chen (2025)",
+  "source": "https://doi.org/10.3390/biomimetics10030143",
+  "rights": "Publisher CC BY 4.0; selected factual observations and original calculations; no images or experimental procedure copied.",
+  "access": "2026-12-31 ICT",
+  "pc_angle_initial": 3.2,
+  "pc_angle_day1": 18.4,
+  "pc_angle_later_approx": 25,
+  "conditional_angle_change": 15.2,
+  "actual_quality_assay": null,
+  "actual_durability_yield": null,
+  "actual_potability": null,
+  "accepted": null
+}

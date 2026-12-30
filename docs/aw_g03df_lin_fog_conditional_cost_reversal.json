@@ -1,0 +1,21 @@
+{
+  "id": "AW-G03DF",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Chia-Yi Lin, Ting-An Teng, Haw-Kai Chang, Po-Yu Chen (2025)",
+  "source": "https://doi.org/10.3390/biomimetics10030143",
+  "rights": "Publisher CC BY 4.0; selected factual observations and original calculations; no images or experimental procedure copied.",
+  "access": "2026-12-31 ICT",
+  "rates": [
+    364.5,
+    366.2
+  ],
+  "synthetic_equal_cost": 1,
+  "synthetic_five_cost_multiplier": 1.01,
+  "conditional_bump_index": 0.0027434842249657062,
+  "conditional_five_index": 0.00275805570726379,
+  "actual_paid_cost": null,
+  "actual_lcow": null,
+  "actual_qualified_volume": null,
+  "accepted": null
+}

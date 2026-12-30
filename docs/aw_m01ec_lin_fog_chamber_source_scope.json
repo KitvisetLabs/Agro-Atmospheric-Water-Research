@@ -1,0 +1,19 @@
+{
+  "id": "AW-M01EC",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Chia-Yi Lin, Ting-An Teng, Haw-Kai Chang, Po-Yu Chen (2025)",
+  "source": "https://doi.org/10.3390/biomimetics10030143",
+  "rights": "Publisher CC BY 4.0; selected factual observations and original calculations; no images or experimental procedure copied.",
+  "access": "2026-12-31 ICT",
+  "window_h": 2,
+  "reported_repetitions": 3,
+  "humidifier_feed_ml_h": 136,
+  "conditional_feed_ml": 272,
+  "rate_g_m2h": 366.2,
+  "sample_footprint_m2": 0.001024,
+  "conditional_mass_g": 0.7499775999999999,
+  "actual_airborne_capture_efficiency": null,
+  "actual_field_yield": null,
+  "accepted": null
+}
