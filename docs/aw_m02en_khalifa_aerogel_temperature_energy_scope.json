@@ -1,0 +1,23 @@
+{
+  "id": "AW-M02EN",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Ashraf Khalifa, Nujud Badawi, Rahaf Mohammed Mustafa Bedaiwi, Hairul Islam Mohamed Ibrahim (24 Nov 2026)",
+  "source": "https://doi.org/10.3390/polym18232948",
+  "rights": "Publisher CC BY4.0 https://creativecommons.org/licenses/by/4.0/; factual observed summary values and original arithmetic only; no figures or procedures copied.",
+  "access": "2026-12-31 ICT",
+  "rh_pct": 60,
+  "temperature_c": [
+    70,
+    80,
+    90
+  ],
+  "reported_yield_l_kg": [
+    1.56,
+    0.712,
+    1.55
+  ],
+  "ratio_80_over_70": 0.4564102564102564,
+  "actual_whole_device_sec": null,
+  "accepted": null
+}

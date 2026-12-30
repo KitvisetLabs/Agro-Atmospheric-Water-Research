@@ -1,0 +1,51 @@
+{
+  "id": "AW-M03ER",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Ashraf Khalifa, Nujud Badawi, Rahaf Mohammed Mustafa Bedaiwi, Hairul Islam Mohamed Ibrahim (24 Nov 2026)",
+  "source": "https://doi.org/10.3390/polym18232948",
+  "rights": "Publisher CC BY4.0 https://creativecommons.org/licenses/by/4.0/; factual observed summary values and original arithmetic only; no figures or procedures copied.",
+  "access": "2026-12-31 ICT",
+  "rh_means": [
+    0.18,
+    0.31,
+    0.49,
+    0.72,
+    0.98,
+    1.22,
+    1.41
+  ],
+  "rh_sd": [
+    0.01,
+    0.02,
+    0.02,
+    0.03,
+    0.04,
+    0.05,
+    0.05
+  ],
+  "temp_means": [
+    0.38,
+    0.72,
+    1.19,
+    1.56,
+    0.712,
+    1.55
+  ],
+  "temp_sd": [
+    0.03,
+    0.04,
+    0.06,
+    0.07,
+    0.07,
+    0.08
+  ],
+  "n_per_group": 3,
+  "reported_rh_between_ss": 3.887657,
+  "reported_temp_between_ss": 3.978,
+  "conditional_temp_between_ss": 3.58756,
+  "conditional_temp_f": 193.05255605381163,
+  "reported_temp_f": 214.06,
+  "actual_replication": null,
+  "accepted": null
+}

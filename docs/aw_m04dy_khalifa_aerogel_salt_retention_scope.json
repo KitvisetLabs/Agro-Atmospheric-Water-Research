@@ -1,0 +1,18 @@
+{
+  "id": "AW-M04DY",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Ashraf Khalifa, Nujud Badawi, Rahaf Mohammed Mustafa Bedaiwi, Hairul Islam Mohamed Ibrahim (24 Nov 2026)",
+  "source": "https://doi.org/10.3390/polym18232948",
+  "rights": "Publisher CC BY4.0 https://creativecommons.org/licenses/by/4.0/; factual observed summary values and original arithmetic only; no figures or procedures copied.",
+  "access": "2026-12-31 ICT",
+  "initial_uptake": 0.982,
+  "cycle50_uptake": 0.946,
+  "conditional_retention_pct": 96.33401221995926,
+  "reported_retention_pct": 96.3,
+  "provisional_constant_sd": 0.012,
+  "gravimetric_specimens": 3,
+  "actual_chemical_salt_retention": null,
+  "actual_potability": null,
+  "accepted": null
+}
