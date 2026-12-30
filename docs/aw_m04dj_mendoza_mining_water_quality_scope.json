@@ -1,0 +1,17 @@
+{
+  "id": "AW-M04DJ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Julio A. Mendoza-Escamilla, Francisco Josué Hernandez-Rangel, Pedro Cruz-Alcántar, María Zenaida Saavedra-Leos, Josefa Morales-Morales, Rafael A. Figueroa-Diaz, César Manuel Valencia-Castillo and Francisco J. Martinez-Lopez (2019-08-09)",
+  "source": "https://doi.org/10.3390/app9163278",
+  "rights": "CC BY 4.0 paper; selected numerical facts and original arithmetic only, no reused figures or operational instructions.",
+  "access": "2026-12-30 ICT",
+  "source_groundwater_context": true,
+  "local_air_as_measured": null,
+  "local_condensate_as_measured": null,
+  "local_condensate_microbiology": null,
+  "other_study_as_lt_mg_l": 0.007,
+  "other_rainwater_as_max_mg_l": 0.004,
+  "qualified_local_volume": null,
+  "accepted": null
+}
