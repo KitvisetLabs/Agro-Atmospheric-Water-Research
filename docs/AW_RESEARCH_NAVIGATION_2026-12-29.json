@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "77ef960d7f05adfff690f2e00c760625ee017bb3",
-  "coverage": "489 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "b2d8de25696087377bf61b292e28eb8fc44a59a9",
+  "coverage": "494 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -5882,6 +5882,66 @@
       ],
       "scripts": [
         "scripts/aw_g03cc_aloraini_dcf_naive_solar_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01DA",
+      "program": "AW-M01",
+      "document": "docs/AW_M01DA_ESPINO_FIELD_RANK_SCOPE.md",
+      "records": [
+        "docs/aw_m01da_espino_field_rank_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01da_espino_field_rank_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02DB",
+      "program": "AW-M02",
+      "document": "docs/AW_M02DB_ESPINO_WEIGHTED_CAMPAIGN_SCOPE.md",
+      "records": [
+        "docs/aw_m02db_espino_weighted_campaign_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02db_espino_weighted_campaign_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03DG",
+      "program": "AW-M03",
+      "document": "docs/AW_M03DG_AN_PADCL_RELEASE_AND_AREA_SCOPE.md",
+      "records": [
+        "docs/aw_m03dg_an_padcl_release_and_area_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03dg_an_padcl_release_and_area_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04CN",
+      "program": "AW-M04",
+      "document": "docs/AW_M04CN_MERLET_RANK_PVALUE_SCOPE.md",
+      "records": [
+        "docs/aw_m04cn_merlet_rank_pvalue_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04cn_merlet_rank_pvalue_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03CD",
+      "program": "AW-G03",
+      "document": "docs/AW_G03CD_BAN_DU_ADMINISTRATIVE_BASELINE_SCOPE.md",
+      "records": [
+        "docs/aw_g03cd_ban_du_administrative_baseline_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03cd_ban_du_administrative_baseline_scope.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -15021,6 +15081,132 @@
         "actual_accepted_LCOW",
         "accepted"
       ]
+    },
+    {
+      "path": "docs/aw_m01da_espino_field_rank_scope.json",
+      "blob": "a48db9bf5e48d541625173aa5cc39b87a301cabc",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_n",
+        "reported_C_min_mL_h",
+        "reported_TEC_max_mL_h",
+        "reported_U_water",
+        "reported_U_SEC",
+        "conditional_minimum_group_gaps_mL_h",
+        "actual_individual_pairs",
+        "actual_other_climate",
+        "actual_qualified_output",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_m02db_espino_weighted_campaign_scope.json",
+      "blob": "a4387b4a49bd516b4cf4072256db0df1f0b17957",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_n",
+        "reported_nominal_hours",
+        "reported_C_mean_mL_h",
+        "reported_TEC_mean_mL_h",
+        "reported_C_SEC",
+        "reported_TEC_SEC",
+        "conditional_nominal_total_h",
+        "conditional_C_nominal_mL",
+        "conditional_TEC_nominal_mL",
+        "conditional_sec_ratio",
+        "actual_total_volume",
+        "actual_pooled_SEC",
+        "actual_accepted_output",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_m03dg_an_padcl_release_and_area_scope.json",
+      "blob": "4401b1537f024c28c5bfc3d74d41dd3ab030db03",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_equilibrium_uptake_g_g",
+        "reported_equilibrium_h",
+        "reported_release_frac",
+        "reported_release_min",
+        "reported_sorbent_area_daily_L",
+        "conditional_release_if_matched_g_g",
+        "conditional_cycle_h",
+        "conditional_nominal_cycles_day",
+        "actual_matched_uptake_release",
+        "actual_sorbent_loading_kg_m2",
+        "actual_qualified_output",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_m04cn_merlet_rank_pvalue_scope.json",
+      "blob": "d2bf0031bfb6061deb66ec1352d5939f0b15ae1c",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_pairs_n",
+        "reported_spearman_rho",
+        "reported_p_upper",
+        "conditional_exact_no_tie_two_sided_min_p",
+        "reported_organic_fraction_upper",
+        "actual_original_test_method",
+        "actual_raw_pairs",
+        "actual_sensor_clearance",
+        "actual_potability",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_g03cd_ban_du_administrative_baseline_scope.json",
+      "blob": "f83440e85426f23d1e811c29b5073358b3402c7b",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_na_pho_irrigated_rai",
+        "reported_ban_du_irrigated_rai",
+        "reported_si_sawang_irrigated_rai",
+        "conditional_ban_du_share_of_listed_na_pho",
+        "owner_designated_KC_site",
+        "kc_map_reference",
+        "kc_source_commit",
+        "kc_source_path",
+        "actual_site_parcel",
+        "actual_irrigated_share_of_ban_du",
+        "actual_water_right",
+        "actual_AWG_site_yield",
+        "actual_crop_demand",
+        "actual_accepted_LCOW",
+        "accepted"
+      ]
     }
   ],
   "snapshot_blob_index": {
@@ -16499,6 +16685,21 @@
     "scripts/aw_m04cm_han_organic_censor_scope.test.mjs": "813ca823c31656abd8a50fff4b78d9fa0d5ef378",
     "docs/AW_G03CC_ALORAINI_DCF_NAIVE_SOLAR_SCOPE.md": "63d48baa95c742c277bf12b82c978f9f764ac277",
     "docs/aw_g03cc_aloraini_dcf_naive_solar_scope.json": "05d17ab9e4699567f261980d173aa1cdfdc1340b",
-    "scripts/aw_g03cc_aloraini_dcf_naive_solar_scope.test.mjs": "77d27deb01731eee7b3724e3e32bae13f74dd23f"
+    "scripts/aw_g03cc_aloraini_dcf_naive_solar_scope.test.mjs": "77d27deb01731eee7b3724e3e32bae13f74dd23f",
+    "docs/AW_M01DA_ESPINO_FIELD_RANK_SCOPE.md": "70f12b8bd08514716b4157345520dd59ace95036",
+    "docs/aw_m01da_espino_field_rank_scope.json": "a48db9bf5e48d541625173aa5cc39b87a301cabc",
+    "scripts/aw_m01da_espino_field_rank_scope.test.mjs": "9c657e04cff42fe0089832127b42da171da140cd",
+    "docs/AW_M02DB_ESPINO_WEIGHTED_CAMPAIGN_SCOPE.md": "17bfae80aa4408cfb8f3d05f2967325b8440756c",
+    "docs/aw_m02db_espino_weighted_campaign_scope.json": "a4387b4a49bd516b4cf4072256db0df1f0b17957",
+    "scripts/aw_m02db_espino_weighted_campaign_scope.test.mjs": "1dfcee9d0f4f5da5f5cccfc3d60fdf23ffd6631d",
+    "docs/AW_M03DG_AN_PADCL_RELEASE_AND_AREA_SCOPE.md": "b8550c8408aaa80672126356c1fe79e22a684dde",
+    "docs/aw_m03dg_an_padcl_release_and_area_scope.json": "4401b1537f024c28c5bfc3d74d41dd3ab030db03",
+    "scripts/aw_m03dg_an_padcl_release_and_area_scope.test.mjs": "37dcb654832b6fd60751c049e312d07213b798ae",
+    "docs/AW_M04CN_MERLET_RANK_PVALUE_SCOPE.md": "d7efd6e20c3247b3de579d49fba0202596fe521b",
+    "docs/aw_m04cn_merlet_rank_pvalue_scope.json": "d2bf0031bfb6061deb66ec1352d5939f0b15ae1c",
+    "scripts/aw_m04cn_merlet_rank_pvalue_scope.test.mjs": "8b265542e6a7cc1c49b0794db84df916d9c40525",
+    "docs/AW_G03CD_BAN_DU_ADMINISTRATIVE_BASELINE_SCOPE.md": "0971f3d38f6ac778914ddeb6a4d0bc6f4f0c5a3a",
+    "docs/aw_g03cd_ban_du_administrative_baseline_scope.json": "f83440e85426f23d1e811c29b5073358b3402c7b",
+    "scripts/aw_g03cd_ban_du_administrative_baseline_scope.test.mjs": "769a360d50505677a4dc599d0a828f6ea03f08ff"
   }
 }
