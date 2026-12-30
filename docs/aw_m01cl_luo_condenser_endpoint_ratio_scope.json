@@ -1,0 +1,25 @@
+{
+  "id": "AW-M01CL",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "IN_PROGRESS",
+  "authors": "Zecheng Luo, Tao Li, Chunbo Zhou, Jie Wu, Jiwu Wu & Yijian He (2026)",
+  "source": "https://doi.org/10.1016/j.rineng.2026.112912",
+  "rights": "Publisher open-access article https://www.sciencedirect.com/science/article/pii/S2590123026039253, Creative Commons label; exact subtype not confirmed; factual excerpts and original arithmetic only.",
+  "access": "2026-12-30 ICT",
+  "condensation_C": [
+    25,
+    17
+  ],
+  "production_g_h": [
+    0.1,
+    4.9
+  ],
+  "reported_secant_g_h_C": 0.6,
+  "conditional_endpoint_ratio": 49,
+  "conditional_rounded_ratio_bounds": [
+    32.333333333333336,
+    99
+  ],
+  "actual_field_rate": null,
+  "accepted": null
+}

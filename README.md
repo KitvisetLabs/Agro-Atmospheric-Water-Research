@@ -932,3 +932,13 @@ Use [CITATION.cff](CITATION.cff) for the owner-led original research repository 
 - [AW-M04BX: Aluminum source narrative and tabular guideline mismatch](docs/AW_M04BX_SCHUNK_ALUMINUM_SOURCE_SCOPE.md) — Aluminum source narrative and tabular guideline mismatch.
 
 - [AW-G03BN: Donated analytical testing is not zero lifecycle cost](docs/AW_G03BN_SCHUNK_DONATED_TEST_COST_SCOPE.md) — Donated analytical testing is not zero lifecycle cost.
+
+- [AW-M01CL: Condensation-boundary measured output and rounded endpoint ratio](docs/AW_M01CL_LUO_CONDENSER_ENDPOINT_RATIO_SCOPE.md) — Condensation-boundary measured output and rounded endpoint ratio.
+
+- [AW-M02CM: Distinct extrema for regeneration water, thermal and exergy objectives](docs/AW_M02CM_LUO_REGENERATION_OBJECTIVE_SCOPE.md) — Distinct extrema for regeneration water, thermal and exergy objectives.
+
+- [AW-M03CR: Hami simulated daily volume and frontal-area denominator](docs/AW_M03CR_LUO_FRONTAL_AREA_SCALING_SCOPE.md) — Hami simulated daily volume and frontal-area denominator.
+
+- [AW-M04BY: Separate mesh and well uranium records do not establish safety](docs/AW_M04BY_SCHUNK_URANIUM_WELL_RANGE_SCOPE.md) — Separate mesh and well uranium records do not establish safety.
+
+- [AW-G03BO: Modeled process-specific energy reduction and omitted overhead sensitivity](docs/AW_G03BO_LUO_PROCESS_SEC_OVERHEAD_SENSITIVITY.md) — Modeled process-specific energy reduction and omitted overhead sensitivity.

@@ -1,0 +1,20 @@
+{
+  "id": "AW-M02CM",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "IN_PROGRESS",
+  "authors": "Zecheng Luo, Tao Li, Chunbo Zhou, Jie Wu, Jiwu Wu & Yijian He (2026)",
+  "source": "https://doi.org/10.1016/j.rineng.2026.112912",
+  "rights": "Publisher open-access article https://www.sciencedirect.com/science/article/pii/S2590123026039253, Creative Commons label; exact subtype not confirmed; factual excerpts and original arithmetic only.",
+  "access": "2026-12-30 ICT",
+  "water_max_g_h": 4.8,
+  "water_max_temp_C": 110,
+  "thermal_max_pct": 3.85,
+  "thermal_max_temp_C": 90,
+  "exergy_max_pct": 17.49,
+  "exergy_max_temp_C": 80,
+  "condensation_test_exergy_pct": 47.22,
+  "condensation_test_C": 17,
+  "actual_joint_optimum": null,
+  "actual_full_system_energy": null,
+  "accepted": null
+}

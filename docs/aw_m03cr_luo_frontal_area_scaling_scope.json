@@ -1,0 +1,18 @@
+{
+  "id": "AW-M03CR",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "IN_PROGRESS",
+  "authors": "Zecheng Luo, Tao Li, Chunbo Zhou, Jie Wu, Jiwu Wu & Yijian He (2026)",
+  "source": "https://doi.org/10.1016/j.rineng.2026.112912",
+  "rights": "Publisher open-access article https://www.sciencedirect.com/science/article/pii/S2590123026039253, Creative Commons label; exact subtype not confirmed; factual excerpts and original arithmetic only.",
+  "access": "2026-12-30 ICT",
+  "simulated_g_day_unit": 110,
+  "effective_each_m2": 0.00599,
+  "effective_total_m2": 0.01198,
+  "units_projected": 200,
+  "conditional_kg_m2_day": 9.181969949916528,
+  "conditional_g_h_array": 916.6666666666666,
+  "actual_array_output": null,
+  "actual_site_area": null,
+  "accepted": null
+}

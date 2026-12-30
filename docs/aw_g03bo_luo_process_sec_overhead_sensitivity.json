@@ -1,0 +1,28 @@
+{
+  "id": "AW-G03BO",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "IN_PROGRESS",
+  "authors": "Zecheng Luo, Tao Li, Chunbo Zhou, Jie Wu, Jiwu Wu & Yijian He (2026)",
+  "source": "https://doi.org/10.1016/j.rineng.2026.112912",
+  "rights": "Publisher open-access article https://www.sciencedirect.com/science/article/pii/S2590123026039253, Creative Commons label; exact subtype not confirmed; factual excerpts and original arithmetic only.",
+  "access": "2026-12-30 ICT",
+  "reported_process_reduction_fraction": 0.32,
+  "synthetic_baseline_process": 1,
+  "synthetic_new_process": 0.68,
+  "synthetic_new_overhead": [
+    0,
+    0.2,
+    0.32,
+    0.5
+  ],
+  "conditional_full_new": [
+    0.68,
+    0.88,
+    1,
+    1.18
+  ],
+  "assumed_baseline_overhead": 0,
+  "actual_full_energy": null,
+  "actual_cost": null,
+  "accepted": null
+}

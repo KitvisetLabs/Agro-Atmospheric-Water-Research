@@ -1328,3 +1328,18 @@ R55 overlap note: AW-M02CI in R54 repeated the forced/natural comparator arithme
 
 ## 2026-12-30 — AW-G03BN Donated analytical testing is not zero lifecycle cost
 - [Donated analytical testing is not zero lifecycle cost](docs/AW_G03BN_SCHUNK_DONATED_TEST_COST_SCOPE.md): Christian Schunk, Peter Trautwein, Herbert Hruschka, Ernst Frost, Leslie Dodson, Aissa Derhem, Jamila Bargach & Annette Menzel (2018); source and original conditional arithmetic, no actual accepted water. Dedicated test.
+
+## 2026-12-30 — AW-M01CL Condensation-boundary measured output and rounded endpoint ratio
+- [Condensation-boundary measured output and rounded endpoint ratio](docs/AW_M01CL_LUO_CONDENSER_ENDPOINT_RATIO_SCOPE.md): Zecheng Luo, Tao Li, Chunbo Zhou, Jie Wu, Jiwu Wu & Yijian He (2026); original arithmetic and source scope; actual accepted water unknown. Dedicated test.
+
+## 2026-12-30 — AW-M02CM Distinct extrema for regeneration water, thermal and exergy objectives
+- [Distinct extrema for regeneration water, thermal and exergy objectives](docs/AW_M02CM_LUO_REGENERATION_OBJECTIVE_SCOPE.md): Zecheng Luo, Tao Li, Chunbo Zhou, Jie Wu, Jiwu Wu & Yijian He (2026); original arithmetic and source scope; actual accepted water unknown. Dedicated test.
+
+## 2026-12-30 — AW-M03CR Hami simulated daily volume and frontal-area denominator
+- [Hami simulated daily volume and frontal-area denominator](docs/AW_M03CR_LUO_FRONTAL_AREA_SCALING_SCOPE.md): Zecheng Luo, Tao Li, Chunbo Zhou, Jie Wu, Jiwu Wu & Yijian He (2026); original arithmetic and source scope; actual accepted water unknown. Dedicated test.
+
+## 2026-12-30 — AW-M04BY Separate mesh and well uranium records do not establish safety
+- [Separate mesh and well uranium records do not establish safety](docs/AW_M04BY_SCHUNK_URANIUM_WELL_RANGE_SCOPE.md): Christian Schunk, Peter Trautwein, Herbert Hruschka, Ernst Frost, Leslie Dodson, Aissa Derhem, Jamila Bargach & Annette Menzel (2018); original arithmetic and source scope; actual accepted water unknown. Dedicated test.
+
+## 2026-12-30 — AW-G03BO Modeled process-specific energy reduction and omitted overhead sensitivity
+- [Modeled process-specific energy reduction and omitted overhead sensitivity](docs/AW_G03BO_LUO_PROCESS_SEC_OVERHEAD_SENSITIVITY.md): Zecheng Luo, Tao Li, Chunbo Zhou, Jie Wu, Jiwu Wu & Yijian He (2026); original arithmetic and source scope; actual accepted water unknown. Dedicated test.

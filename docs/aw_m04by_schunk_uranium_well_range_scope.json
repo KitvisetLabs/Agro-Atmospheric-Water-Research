@@ -1,0 +1,36 @@
+{
+  "id": "AW-M04BY",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "IN_PROGRESS",
+  "authors": "Christian Schunk, Peter Trautwein, Herbert Hruschka, Ernst Frost, Leslie Dodson, Aissa Derhem, Jamila Bargach & Annette Menzel (2018)",
+  "source": "https://doi.org/10.4209/aaqr.2016.12.0528",
+  "rights": "Primary AAQR PDF https://aaqr.org/articles/aaqr-16-12-fog-0528.pdf, publisher copyright, reuse terms unverified; selected facts and independent arithmetic. pp243,246. §3.2 p247. Table3 p251; original descriptive arithmetic.",
+  "access": "2026-12-30 ICT",
+  "first_uranium_mg_L": [
+    0.000013,
+    0.000061,
+    0.00012,
+    0.000031,
+    0.0001,
+    0.000069
+  ],
+  "steady_uranium_mg_L": [
+    0.000015,
+    0.000029,
+    0.000025,
+    0.000028,
+    0.000011,
+    0.000018
+  ],
+  "well_reported_range_mg_L": [
+    0.0011,
+    0.022
+  ],
+  "source_historical_comparator_mg_L": 0.03,
+  "mesh_max": 0.00012,
+  "conditional_well_min_over_mesh_max": 9.166666666666668,
+  "paired_events": false,
+  "actual_current_regulatory": null,
+  "actual_total_quality": null,
+  "accepted": null
+}

@@ -915,3 +915,13 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M04BX IN_PROGRESS: [Aluminum source narrative and tabular guideline mismatch](docs/AW_M04BX_SCHUNK_ALUMINUM_SOURCE_SCOPE.md); Retrieve precise applicable intended-use standard and qualified event-paired sampling.
 
 - AW-G03BN IN_PROGRESS: [Donated analytical testing is not zero lifecycle cost](docs/AW_G03BN_SCHUNK_DONATED_TEST_COST_SCOPE.md); Obtain paid testing quote and actual intended-use qualifying yield, independent economic and cash accounting.
+
+- AW-M01CL IN_PROGRESS: [Condensation-boundary measured output and rounded endpoint ratio](docs/AW_M01CL_LUO_CONDENSER_ENDPOINT_RATIO_SCOPE.md); Retrieve raw paired water and temperature series and uncertainty for this machine.
+
+- AW-M02CM IN_PROGRESS: [Distinct extrema for regeneration water, thermal and exergy objectives](docs/AW_M02CM_LUO_REGENERATION_OBJECTIVE_SCOPE.md); Matched measured input, condensate and objective-specific full-system energy, including cooling.
+
+- AW-M03CR IN_PROGRESS: [Hami simulated daily volume and frontal-area denominator](docs/AW_M03CR_LUO_FRONTAL_AREA_SCALING_SCOPE.md); Independent measured array duty, wall-plug energy, ground area and collected quality.
+
+- AW-M04BY IN_PROGRESS: [Separate mesh and well uranium records do not establish safety](docs/AW_M04BY_SCHUNK_URANIUM_WELL_RANGE_SCOPE.md); Qualified independent intended-use assessment and repeated event-paired samples; no water-use recommendation.
+
+- AW-G03BO IN_PROGRESS: [Modeled process-specific energy reduction and omitted overhead sensitivity](docs/AW_G03BO_LUO_PROCESS_SEC_OVERHEAD_SENSITIVITY.md); Meter total auxiliary/regeneration energy and paid lifecycle costs per qualified litre.
