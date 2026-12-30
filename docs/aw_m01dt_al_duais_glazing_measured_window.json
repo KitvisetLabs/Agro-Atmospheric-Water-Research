@@ -1,0 +1,20 @@
+{
+  "id": "AW-M01DT",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Husam S. Al-Duais, Muhammad Azzam Ismail, Zakaria Alcheikh Mahmoud Awad and Karam M. Al-Obaidi (2022)",
+  "source": "https://doi.org/10.3390/en15093026",
+  "rights": "Open access publisher article; selected factual values and original calculations only, exact PDF rendering unavailable; no copied figures/table.",
+  "access": "2026-12-30 ICT",
+  "area": 0.36,
+  "glass_dry_kg": 0.22,
+  "glass_wet_kg": 0.18,
+  "acryl_dry_kg": 0.16,
+  "acryl_wet_kg": 0.125,
+  "glass_dry_areal": 0.6111111111111112,
+  "acryl_dry_areal": 0.4444444444444445,
+  "glass_dry_vs_wet": 0.22222222222222232,
+  "acryl_dry_vs_wet": 0.28,
+  "actual_annual": null,
+  "accepted": null
+}

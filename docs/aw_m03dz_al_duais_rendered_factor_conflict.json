@@ -1,0 +1,38 @@
+{
+  "id": "AW-M03DZ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Husam S. Al-Duais, Muhammad Azzam Ismail, Zakaria Alcheikh Mahmoud Awad and Karam M. Al-Obaidi (2022)",
+  "source": "https://doi.org/10.3390/en15093026",
+  "rights": "Open access publisher article; selected factual values and original calculations only, exact PDF rendering unavailable; no copied figures/table.",
+  "access": "2026-12-30 ICT",
+  "interest": 0.12,
+  "glass": {
+    "n": 10,
+    "c": 75.15,
+    "y1": 0.22,
+    "y2": 0.18,
+    "crf": 0.176984164159844,
+    "sff": 0.056984164159844024,
+    "ac": 14.438941939781662,
+    "standard_peak_cost": 0.17981247745680776,
+    "literal_peak_cost": 0.13654779276392556,
+    "equal_two_day_cost": 0.19779372520248853
+  },
+  "acryl": {
+    "n": 5,
+    "c": 81.15,
+    "y1": 0.16,
+    "y2": 0.125,
+    "crf": 0.27740973194104873,
+    "sff": 0.1574097319410487,
+    "ac": 23.3338097596653,
+    "standard_peak_cost": 0.3995515369805702,
+    "literal_peak_cost": 0.19357549641264984,
+    "equal_two_day_cost": 0.44861926959221915
+  },
+  "printed_glass": 0.18,
+  "printed_acryl": 0.4,
+  "actual_author_formula": null,
+  "accepted": null
+}

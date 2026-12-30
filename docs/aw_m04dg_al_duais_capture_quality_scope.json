@@ -1,0 +1,19 @@
+{
+  "id": "AW-M04DG",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Husam S. Al-Duais, Muhammad Azzam Ismail, Zakaria Alcheikh Mahmoud Awad and Karam M. Al-Obaidi (2022)",
+  "source": "https://doi.org/10.3390/en15093026",
+  "rights": "Open access publisher article; selected factual values and original calculations only, exact PDF rendering unavailable; no copied figures/table.",
+  "access": "2026-12-30 ICT",
+  "sorbent_mass_kg": 2,
+  "glass_dry_kg": 0.22,
+  "acryl_dry_kg": 0.16,
+  "glass_collected_per_sorbent": 0.11,
+  "acryl_collected_per_sorbent": 0.08,
+  "cylinder_resolution_ml": 5,
+  "qa_panel": null,
+  "potable": null,
+  "qualified_volume": null,
+  "accepted": null
+}
