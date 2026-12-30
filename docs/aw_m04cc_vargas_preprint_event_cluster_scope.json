@@ -1,0 +1,25 @@
+{
+  "id": "AW-M04CC",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "IN_PROGRESS",
+  "authors": "Constanza Vargas, Fernando D. Alfaro, Diego Rivera, Nathalie Verbrugghe, María del Pilar Fernández Murillo, Pablo Osses & Camilo del Rio (2026)",
+  "source": "https://doi.org/10.2139/ssrn.7232994",
+  "rights": "SSRN preprint indexed author abstract https://papers.ssrn.com/sol3/Delivery.cfm/d7f65e42-ec5c-44af-8b58-0aecf92e4cdf-MECA.pdf?abstractid=7232994&mirid=1 ; full PDF unavailable, peer review unverified; selected facts/arithmetic.",
+  "access": "2026-12-30 ICT",
+  "reported_events": 28,
+  "reported_clusters": [
+    19,
+    6,
+    3
+  ],
+  "reported_chemical_parameters": 7,
+  "conditional_event_shares": [
+    0.6785714285714286,
+    0.21428571428571427,
+    0.10714285714285714
+  ],
+  "actual_cluster_water_volume": null,
+  "actual_microbial_results": null,
+  "actual_potability": null,
+  "accepted": null
+}

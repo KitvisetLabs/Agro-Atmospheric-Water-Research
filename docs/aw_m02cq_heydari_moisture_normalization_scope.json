@@ -1,0 +1,31 @@
+{
+  "id": "AW-M02CQ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "IN_PROGRESS",
+  "authors": "Ali Heydari, Masoud Goharimanesh, Hossein Sahabi & Hassan Feizi (2026)",
+  "source": "https://doi.org/10.1016/j.egyr.2026.109889",
+  "rights": "Publisher full primary text https://www.sciencedirect.com/science/article/pii/S2352484726008589; factual paraphrases and original arithmetic, exact reuse terms not independently established.",
+  "access": "2026-12-30 ICT",
+  "raw_reference_group_dew_C": [
+    2.7,
+    6.8
+  ],
+  "raw_water_cc_h": [
+    40,
+    192
+  ],
+  "comparison_dew_C": 3.55,
+  "conditional_linear_interp": 71.51219512195121,
+  "reported_table4": 71.5122,
+  "nearest_single_dew_C": [
+    3.6,
+    3.5
+  ],
+  "nearest_single_water_cc_h": [
+    89,
+    71.1
+  ],
+  "actual_same_conditions": false,
+  "actual_general_optimum": null,
+  "accepted": null
+}

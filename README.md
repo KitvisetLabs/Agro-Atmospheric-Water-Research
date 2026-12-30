@@ -972,3 +972,13 @@ Use [CITATION.cff](CITATION.cff) for the owner-led original research repository 
 - [AW-M04CB: Fog isotope sample coverage changes with available volume](docs/AW_M04CB_NAPOLITANO_ISOTOPE_VOLUME_MISSINGNESS.md) — Fog isotope sample coverage changes with available volume.
 
 - [AW-G03BR: Low-cost waste feedstock cannot certify lowest cost per accepted litre](docs/AW_G03BR_ZHENG_WASTE_FEEDSTOCK_FULL_COST_BOUNDARY.md) — Low-cost waste feedstock cannot certify lowest cost per accepted litre.
+
+- [AW-M01CP: Generated-fog multilayer rate is not outdoor area yield](docs/AW_M01CP_YEPTHO_LAB_MESH_AREA_RATE_SCOPE.md) — Generated-fog multilayer rate is not outdoor area yield.
+
+- [AW-M02CQ: Interpolated comparator versus nearest single measurement](docs/AW_M02CQ_HEYDARI_MOISTURE_NORMALIZATION_SCOPE.md) — Interpolated comparator versus nearest single measurement.
+
+- [AW-M03CV: Annual volume assumptions numerically equal continuous raw peak](docs/AW_M03CV_HEYDARI_PEAK_ANNUAL_DENOMINATOR.md) — Annual volume assumptions numerically equal continuous raw peak.
+
+- [AW-M04CC: Chemical cluster event counts are not water-volume or safety shares](docs/AW_M04CC_VARGAS_PREPRINT_EVENT_CLUSTER_SCOPE.md) — Chemical cluster event counts are not water-volume or safety shares.
+
+- [AW-G03BS: Reported annual cost factors and totals require reconciliation](docs/AW_G03BS_HEYDARI_ANNUALIZATION_TABLE_DISCREPANCY.md) — Reported annual cost factors and totals require reconciliation.

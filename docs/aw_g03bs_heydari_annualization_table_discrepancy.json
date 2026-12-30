@@ -1,0 +1,37 @@
+{
+  "id": "AW-G03BS",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "IN_PROGRESS",
+  "authors": "Ali Heydari, Masoud Goharimanesh, Hossein Sahabi & Hassan Feizi (2026)",
+  "source": "https://doi.org/10.1016/j.egyr.2026.109889",
+  "rights": "Publisher full primary text https://www.sciencedirect.com/science/article/pii/S2352484726008589; factual paraphrases and original arithmetic, exact reuse terms not independently established.",
+  "access": "2026-12-30 ICT",
+  "reported_initial_cost_USD": [
+    2112,
+    3202
+  ],
+  "reported_CRF": 0.263,
+  "reported_FAC_USD_y": [
+    55.54,
+    84.23
+  ],
+  "conditional_product_USD_y": [
+    555.456,
+    842.1260000000001
+  ],
+  "conditional_product_to_FAC": [
+    10.00100828231905,
+    9.997934227709843
+  ],
+  "reported_refrigeration_cost_salvage": [
+    302,
+    604
+  ],
+  "reported_CPL_USD_L": [
+    0.0355,
+    0.0538
+  ],
+  "actual_confirmed_cost_scope": null,
+  "actual_accepted_LCOW": null,
+  "accepted": null
+}

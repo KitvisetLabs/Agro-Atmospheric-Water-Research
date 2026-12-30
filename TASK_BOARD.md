@@ -955,3 +955,13 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M04CB IN_PROGRESS: [Fog isotope sample coverage changes with available volume](docs/AW_M04CB_NAPOLITANO_ISOTOPE_VOLUME_MISSINGNESS.md); Retrieve exact sample volumes, analytical detection and missingness, independent intended-use testing.
 
 - AW-G03BR IN_PROGRESS: [Low-cost waste feedstock cannot certify lowest cost per accepted litre](docs/AW_G03BR_ZHENG_WASTE_FEEDSTOCK_FULL_COST_BOUNDARY.md); Independent paid feedstock, processing, safe disposal and service/accepted output lifecycle evidence.
+
+- AW-M01CP IN_PROGRESS: [Generated-fog multilayer rate is not outdoor area yield](docs/AW_M01CP_YEPTHO_LAB_MESH_AREA_RATE_SCOPE.md); Retrieve exact projected/effective area, supplied-fog mass/energy and outdoor observed drainage.
+
+- AW-M02CQ IN_PROGRESS: [Interpolated comparator versus nearest single measurement](docs/AW_M02CQ_HEYDARI_MOISTURE_NORMALIZATION_SCOPE.md); Matched repeated conditions and independent physical series, not single nearest rows or universal controls.
+
+- AW-M03CV IN_PROGRESS: [Annual volume assumptions numerically equal continuous raw peak](docs/AW_M03CV_HEYDARI_PEAK_ANNUAL_DENOMINATOR.md); Independent full-year metered runtime, ambient availability, actual qualified water and losses.
+
+- AW-M04CC IN_PROGRESS: [Chemical cluster event counts are not water-volume or safety shares](docs/AW_M04CC_VARGAS_PREPRINT_EVENT_CLUSTER_SCOPE.md); Retrieve full primary preprint/peer review, measured event volumes and qualified intended-use assessment.
+
+- AW-G03BS IN_PROGRESS: [Reported annual cost factors and totals require reconciliation](docs/AW_G03BS_HEYDARI_ANNUALIZATION_TABLE_DISCREPANCY.md); Obtain source erratum, full row-level salvage and annualization, independent paid full costs and actual accepted water; do not assert lowest cost.

@@ -1388,3 +1388,18 @@ R55 overlap note: AW-M02CI in R54 repeated the forced/natural comparator arithme
 
 ## 2026-12-30 — AW-G03BR Low-cost waste feedstock cannot certify lowest cost per accepted litre
 - [Low-cost waste feedstock cannot certify lowest cost per accepted litre](docs/AW_G03BR_ZHENG_WASTE_FEEDSTOCK_FULL_COST_BOUNDARY.md): Jian Zheng, Zhe Qiang & Anthony Griffin (2026); source facts and independent arithmetic; no actual accepted water. Dedicated test.
+
+## 2026-12-30 — AW-M01CP Generated-fog multilayer rate is not outdoor area yield
+- [Generated-fog multilayer rate is not outdoor area yield](docs/AW_M01CP_YEPTHO_LAB_MESH_AREA_RATE_SCOPE.md): Kiyekali H. Yeptho, Imsongti Imsong & Debarun Dhar Purkayastha (2026); source and original arithmetic, no actual accepted water. Dedicated test.
+
+## 2026-12-30 — AW-M02CQ Interpolated comparator versus nearest single measurement
+- [Interpolated comparator versus nearest single measurement](docs/AW_M02CQ_HEYDARI_MOISTURE_NORMALIZATION_SCOPE.md): Ali Heydari, Masoud Goharimanesh, Hossein Sahabi & Hassan Feizi (2026); source and original arithmetic, no actual accepted water. Dedicated test.
+
+## 2026-12-30 — AW-M03CV Annual volume assumptions numerically equal continuous raw peak
+- [Annual volume assumptions numerically equal continuous raw peak](docs/AW_M03CV_HEYDARI_PEAK_ANNUAL_DENOMINATOR.md): Ali Heydari, Masoud Goharimanesh, Hossein Sahabi & Hassan Feizi (2026); source and original arithmetic, no actual accepted water. Dedicated test.
+
+## 2026-12-30 — AW-M04CC Chemical cluster event counts are not water-volume or safety shares
+- [Chemical cluster event counts are not water-volume or safety shares](docs/AW_M04CC_VARGAS_PREPRINT_EVENT_CLUSTER_SCOPE.md): Constanza Vargas, Fernando D. Alfaro, Diego Rivera, Nathalie Verbrugghe, María del Pilar Fernández Murillo, Pablo Osses & Camilo del Rio (2026); source and original arithmetic, no actual accepted water. Dedicated test.
+
+## 2026-12-30 — AW-G03BS Reported annual cost factors and totals require reconciliation
+- [Reported annual cost factors and totals require reconciliation](docs/AW_G03BS_HEYDARI_ANNUALIZATION_TABLE_DISCREPANCY.md): Ali Heydari, Masoud Goharimanesh, Hossein Sahabi & Hassan Feizi (2026); source and original arithmetic, no actual accepted water. Dedicated test.

@@ -1,0 +1,18 @@
+{
+  "id": "AW-M01CP",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "IN_PROGRESS",
+  "authors": "Kiyekali H. Yeptho, Imsongti Imsong & Debarun Dhar Purkayastha (2026)",
+  "source": "https://doi.org/10.1016/j.colsurfa.2026.141227",
+  "rights": "Publisher indexed author abstract https://www.sciencedirect.com/science/article/abs/pii/S092777572601767X; exact full text not retrieved, reuse terms unverified.",
+  "access": "2026-12-30 ICT",
+  "reported_rate_g_cm2_h": 12.64,
+  "reported_dispersion_g_cm2_h": 0.32,
+  "conditional_rate_kg_m2_h": 126.4,
+  "conditional_dispersion_kg_m2_h": 3.2,
+  "reported_lab_generated_fog": true,
+  "actual_dispersion_type": null,
+  "actual_area_basis": null,
+  "actual_field_yield": null,
+  "accepted": null
+}
