@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "1c58c0790d0b65ccde3cd712a245ecd97b537ac1",
-  "coverage": "535 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "9923f47f992361441cc0ec01c6d304d504ab0985",
+  "coverage": "540 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -6434,6 +6434,66 @@
       ],
       "scripts": [
         "scripts/aw_g03cl_liu_area_mass_cost_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01DJ",
+      "program": "AW-M01",
+      "document": "docs/AW_M01DJ_GAO_FOG_TILT_UNIT_CONFLICT.md",
+      "records": [
+        "docs/aw_m01dj_gao_fog_tilt_unit_conflict.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01dj_gao_fog_tilt_unit_conflict.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02DL",
+      "program": "AW-M02",
+      "document": "docs/AW_M02DL_GAO_BASELINE_LABEL_CONFLICT.md",
+      "records": [
+        "docs/aw_m02dl_gao_baseline_label_conflict.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02dl_gao_baseline_label_conflict.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03DP",
+      "program": "AW-M03",
+      "document": "docs/AW_M03DP_GAO_SYSTEM_TIME_WINDOW_CONFLICT.md",
+      "records": [
+        "docs/aw_m03dp_gao_system_time_window_conflict.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03dp_gao_system_time_window_conflict.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04CW",
+      "program": "AW-M04",
+      "document": "docs/AW_M04CW_GAO_FILTRATION_REQUIREMENT_SCOPE.md",
+      "records": [
+        "docs/aw_m04cw_gao_filtration_requirement_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04cw_gao_filtration_requirement_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03CM",
+      "program": "AW-G03",
+      "document": "docs/AW_G03CM_GAO_VOLTAGE_ENERGY_COST_SCOPE.md",
+      "records": [
+        "docs/aw_g03cm_gao_voltage_energy_cost_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03cm_gao_voltage_energy_cost_scope.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -16677,6 +16737,115 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01dj_gao_fog_tilt_unit_conflict.json",
+      "blob": "92736abdb2dbf73cd824f62791c2ad054cfeb4c0",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_90_g",
+        "reported_15_mg",
+        "reported_gain_pct",
+        "literal_ratio",
+        "implied_15_g",
+        "actual_source_correction",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02dl_gao_baseline_label_conflict.json",
+      "blob": "9d761354603cdcc6edd3f65fce40d38d4dd359cb",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_optimized",
+        "abstract_unprocessed_pct",
+        "abstract_non_uv_pct",
+        "conclusion_untreated_ratio",
+        "conditional_unprocessed",
+        "conditional_non_uv",
+        "actual_control_identity",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03dp_gao_system_time_window_conflict.json",
+      "blob": "7aca1dd8f087fb99d5f489e4aa604640d912a351",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_ml",
+        "reported_area_m2",
+        "caption_h",
+        "caption_h_uncertainty",
+        "prose_h",
+        "conditional_prose_L_m2_h",
+        "conditional_caption_L_m2_h",
+        "actual_matched_duration",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04cw_gao_filtration_requirement_scope.json",
+      "blob": "8ec15c87fc1ca160fcd85b180ff96566d6523315",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_raw_ml",
+        "reported_requirement_L",
+        "conditional_raw_ratio",
+        "integrated_filtration",
+        "actual_compliant_irrigation",
+        "actual_potability",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03cm_gao_voltage_energy_cost_scope.json",
+      "blob": "4740d88f5e9059178d44c8e0742c005e6b0f478f",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_voltage_V",
+        "synthetic_equal_V_current_A",
+        "synthetic_power_W",
+        "actual_loaded_integrated_Wh",
+        "actual_full_device_input_Wh",
+        "actual_qualified_lifetime_L",
+        "actual_lcow",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -18293,6 +18462,21 @@
     "scripts/aw_m04cv_liu_cycle_and_no_leakage_scope.test.mjs": "8deafcb59439b5f40385fcaae0d62f89982f9db9",
     "docs/AW_G03CL_LIU_AREA_MASS_COST_BOUNDARY.md": "905e43fd91568e0822f85d85707a12bd798e314e",
     "docs/aw_g03cl_liu_area_mass_cost_boundary.json": "cde9cfa4e9412862d66a907d8a3d55e7148295f1",
-    "scripts/aw_g03cl_liu_area_mass_cost_boundary.test.mjs": "620982a9f955a67b27b64863be4e790773b7297f"
+    "scripts/aw_g03cl_liu_area_mass_cost_boundary.test.mjs": "620982a9f955a67b27b64863be4e790773b7297f",
+    "docs/AW_M01DJ_GAO_FOG_TILT_UNIT_CONFLICT.md": "cb6264307aca36f0abc8a1479976d32949150a90",
+    "docs/aw_m01dj_gao_fog_tilt_unit_conflict.json": "92736abdb2dbf73cd824f62791c2ad054cfeb4c0",
+    "scripts/aw_m01dj_gao_fog_tilt_unit_conflict.test.mjs": "162fa0c30229fcc67a993a9602689d73364e209b",
+    "docs/AW_M02DL_GAO_BASELINE_LABEL_CONFLICT.md": "185efe934e3a1faadb7ca5a055469aea75b27ae1",
+    "docs/aw_m02dl_gao_baseline_label_conflict.json": "9d761354603cdcc6edd3f65fce40d38d4dd359cb",
+    "scripts/aw_m02dl_gao_baseline_label_conflict.test.mjs": "75f03ec7bc88f912f8acb8417211016ea150e2c7",
+    "docs/AW_M03DP_GAO_SYSTEM_TIME_WINDOW_CONFLICT.md": "d955d35cd5abd975842865a22c83b16b6e80159b",
+    "docs/aw_m03dp_gao_system_time_window_conflict.json": "7aca1dd8f087fb99d5f489e4aa604640d912a351",
+    "scripts/aw_m03dp_gao_system_time_window_conflict.test.mjs": "4019d9e1d189c373b39a5420715d1c3dfd7489a4",
+    "docs/AW_M04CW_GAO_FILTRATION_REQUIREMENT_SCOPE.md": "724f6d95df18723a4e309248ab226a9b4070c418",
+    "docs/aw_m04cw_gao_filtration_requirement_scope.json": "8ec15c87fc1ca160fcd85b180ff96566d6523315",
+    "scripts/aw_m04cw_gao_filtration_requirement_scope.test.mjs": "a6dce174e44c9adedbce881dfd942cfe506a92d1",
+    "docs/AW_G03CM_GAO_VOLTAGE_ENERGY_COST_SCOPE.md": "522cbbb727999f25b0fd65cf9f46136ed8e9902a",
+    "docs/aw_g03cm_gao_voltage_energy_cost_scope.json": "4740d88f5e9059178d44c8e0742c005e6b0f478f",
+    "scripts/aw_g03cm_gao_voltage_energy_cost_scope.test.mjs": "a2d79607f0b45e7c45d3acc3f6f3bcdbb429643f"
   }
 }
