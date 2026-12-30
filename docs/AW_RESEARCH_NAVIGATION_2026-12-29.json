@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "448fa526463eb2755acceccccf18188697144e08",
-  "coverage": "690 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "bc6b54f9e766fd1751c36e2666602df2b8c8792c",
+  "coverage": "695 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -8294,6 +8294,66 @@
       ],
       "scripts": [
         "scripts/aw_g03dq_savchenko_qualified_yield_cost_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01EO",
+      "program": "AW-M01",
+      "document": "docs/AW_M01EO_SAVCHENKO_FOG_BACKGROUND_SCOPE.md",
+      "records": [
+        "docs/aw_m01eo_savchenko_fog_background_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01eo_savchenko_fog_background_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02EQ",
+      "program": "AW-M02",
+      "document": "docs/AW_M02EQ_SAVCHENKO_FOG_FLOW_EXPOSURE_SCOPE.md",
+      "records": [
+        "docs/aw_m02eq_savchenko_fog_flow_exposure_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02eq_savchenko_fog_flow_exposure_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03EU",
+      "program": "AW-M03",
+      "document": "docs/AW_M03EU_SAVCHENKO_FOG_CUMULATIVE_ENDPOINT_SCOPE.md",
+      "records": [
+        "docs/aw_m03eu_savchenko_fog_cumulative_endpoint_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03eu_savchenko_fog_cumulative_endpoint_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04EB",
+      "program": "AW-M04",
+      "document": "docs/AW_M04EB_SAVCHENKO_FOG_ND_AND_SURFACE_SCOPE.md",
+      "records": [
+        "docs/aw_m04eb_savchenko_fog_nd_and_surface_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04eb_savchenko_fog_nd_and_surface_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03DR",
+      "program": "AW-G03",
+      "document": "docs/AW_G03DR_SAVCHENKO_FOG_DATA_ACCESS_HOLD.md",
+      "records": [
+        "docs/aw_g03dr_savchenko_fog_data_access_hold.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03dr_savchenko_fog_data_access_hold.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -22032,6 +22092,115 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01eo_savchenko_fog_background_scope.json",
+      "blob": "a873a307563671cc2ad5899c99a890a872560f1c",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_plate_face_cm2",
+        "reported_blank_max_g_h",
+        "conditional_blank_mg_cm2_h",
+        "c18_initial_rate",
+        "conditional_blank_to_rate",
+        "actual_blank_corrected_rate",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02eq_savchenko_fog_flow_exposure_scope.json",
+      "blob": "395c975f04619ffc57afee03cf8a1a841949ef05",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_velocity_m_s",
+        "reported_volumetric_flow_m3_h",
+        "conditional_air_volume_l_h",
+        "actual_liquid_water_content",
+        "actual_incident_liquid_flow",
+        "actual_sec",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03eu_savchenko_fog_cumulative_endpoint_scope.json",
+      "blob": "3b22b71bcd3bf7c3dadad1c431b002c3857af722",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "c18_endpoints",
+        "c10_endpoints",
+        "conditional_monotone_middle_count",
+        "conditional_c18_sum_interval",
+        "conditional_c10_sum_interval",
+        "actual_cumulative_mass",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04eb_savchenko_fog_nd_and_surface_scope.json",
+      "blob": "d7d2315b74ec247036176960c5a9f9a25e53ffaf",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_c6_fifth_angle",
+        "reported_c6_first_rate",
+        "reported_c6_fifth_rate",
+        "conditional_c6_retention",
+        "actual_leachate",
+        "actual_water_quality",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03dr_savchenko_fog_data_access_hold.json",
+      "blob": "c1a5540d3f4dc80fa1e30f89d9b12af66fb28b5f",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "cited_repository",
+        "api",
+        "doi_status",
+        "api_status",
+        "api_excerpt",
+        "article_reports_open_data",
+        "actual_data_license",
+        "raw_file_count",
+        "actual_paired_rows",
+        "actual_lcow",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -24113,6 +24282,21 @@
     "scripts/aw_m04ea_savchenko_surface_quality_scope.test.mjs": "3d7f17b68cc49f1ba5f211f3617836626b1dddf2",
     "docs/AW_G03DQ_SAVCHENKO_QUALIFIED_YIELD_COST_SCOPE.md": "147ae18feb8847a6ccc4f186844e7e8cc08bc343",
     "docs/aw_g03dq_savchenko_qualified_yield_cost_scope.json": "5ddd8a7e0a522434b18a6f63e1e2dbc26ed71f91",
-    "scripts/aw_g03dq_savchenko_qualified_yield_cost_scope.test.mjs": "2a6bdb596ecd4b8bb0bc6fb0abb9479eb46f8450"
+    "scripts/aw_g03dq_savchenko_qualified_yield_cost_scope.test.mjs": "2a6bdb596ecd4b8bb0bc6fb0abb9479eb46f8450",
+    "docs/AW_M01EO_SAVCHENKO_FOG_BACKGROUND_SCOPE.md": "80015f45fd3447b8b8e8cb69f01ea45e1b9c1683",
+    "docs/aw_m01eo_savchenko_fog_background_scope.json": "a873a307563671cc2ad5899c99a890a872560f1c",
+    "scripts/aw_m01eo_savchenko_fog_background_scope.test.mjs": "88184387caa24cb221b24835cbdfe8e7429a9aa7",
+    "docs/AW_M02EQ_SAVCHENKO_FOG_FLOW_EXPOSURE_SCOPE.md": "c601ba77b62e5c7ab38b177e212096fa6e6bb8e3",
+    "docs/aw_m02eq_savchenko_fog_flow_exposure_scope.json": "395c975f04619ffc57afee03cf8a1a841949ef05",
+    "scripts/aw_m02eq_savchenko_fog_flow_exposure_scope.test.mjs": "b0799a7838ec012b1a5da52bf5d6b0ffea3f502c",
+    "docs/AW_M03EU_SAVCHENKO_FOG_CUMULATIVE_ENDPOINT_SCOPE.md": "9bddad53a0e6157fef413e7f57411b8f5fa4f811",
+    "docs/aw_m03eu_savchenko_fog_cumulative_endpoint_scope.json": "3b22b71bcd3bf7c3dadad1c431b002c3857af722",
+    "scripts/aw_m03eu_savchenko_fog_cumulative_endpoint_scope.test.mjs": "41db0b5ed6525b3ab11d1193acc331be3b3e2beb",
+    "docs/AW_M04EB_SAVCHENKO_FOG_ND_AND_SURFACE_SCOPE.md": "57208c20ec5274438f763190af13633127566f40",
+    "docs/aw_m04eb_savchenko_fog_nd_and_surface_scope.json": "d7d2315b74ec247036176960c5a9f9a25e53ffaf",
+    "scripts/aw_m04eb_savchenko_fog_nd_and_surface_scope.test.mjs": "9e4ab19b7a25ecd30753ccdaf7674be6fdb6bb89",
+    "docs/AW_G03DR_SAVCHENKO_FOG_DATA_ACCESS_HOLD.md": "0aaccecca48422fafa0ce92dc018fc408035961d",
+    "docs/aw_g03dr_savchenko_fog_data_access_hold.json": "c1a5540d3f4dc80fa1e30f89d9b12af66fb28b5f",
+    "scripts/aw_g03dr_savchenko_fog_data_access_hold.test.mjs": "db55b444942b4feed63042d42d4efadd56eedaeb"
   }
 }
