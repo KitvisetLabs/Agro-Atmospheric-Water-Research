@@ -1410,3 +1410,10 @@ R55 overlap note: AW-M02CI in R54 repeated the forced/natural comparator arithme
 - [AW-M03DD: palomba sorbent annual scope conflict](docs/AW_M03DD_PALOMBA_SORBENT_ANNUAL_SCOPE_CONFLICT.md) — Valeria Palomba, Antonio Fotia, Roberta De Salvo, Mohamed Chairi, Vincenza Brancato & Andrea Frazzica (2026); [primary](https://doi.org/10.1016/j.jwpe.2026.110566); scope-only, accepted null.
 - [AW-M04CK: hoseinzadeh microbial joint scope](docs/AW_M04CK_HOSEINZADEH_MICROBIAL_JOINT_SCOPE.md) — Edris Hoseinzadeh, Aida Zendeh-Nam & Ahmad Parchekani (2026); [primary](https://doi.org/10.1016/j.dwt.2026.101712); scope-only, accepted null.
 - [AW-G03CA: aloraini fixed baseline scope](docs/AW_G03CA_ALORAINI_FIXED_BASELINE_SCOPE.md) — Saleh A. Aloraini (2026); [primary](https://doi.org/10.1016/j.dwt.2026.101957); scope-only, accepted null.
+
+## 2026-12-30 R71 evidence, next actions
+- [AW-M01CY: guo field denominator conflict](docs/AW_M01CY_GUO_FIELD_DENOMINATOR_CONFLICT.md) — Leyang Guo, Jingsong Feng, Shengda Xu, Yanpeng Cui, Junjie Zhang, Yang Yang, Zichuang Wang, Ming Yang & Daolun Feng (2026); [primary](https://doi.org/10.1016/j.cej.2026.182597); scope-only, accepted null.
+- [AW-M02CZ: hoseinzadeh event weight scope](docs/AW_M02CZ_HOSEINZADEH_EVENT_WEIGHT_SCOPE.md) — Edris Hoseinzadeh, Aida Zendeh-Nam & Ahmad Parchekani (2026); [primary](https://doi.org/10.1016/j.dwt.2026.101712); scope-only, accepted null.
+- [AW-M03DE: xu hphm material energy scope](docs/AW_M03DE_XU_HPHM_MATERIAL_ENERGY_SCOPE.md) — Wan-Chuan Xu, Rui Jin, Wei-Wei Fang et al. (2026); [primary](https://doi.org/10.1038/s41467-026-79345-4); scope-only, accepted null.
+- [AW-M04CL: hoseinzadeh turbidity scope](docs/AW_M04CL_HOSEINZADEH_TURBIDITY_SCOPE.md) — Edris Hoseinzadeh, Aida Zendeh-Nam & Ahmad Parchekani (2026); [primary](https://doi.org/10.1016/j.dwt.2026.101712); scope-only, accepted null.
+- [AW-G03CB: aloraini dcf replay scope](docs/AW_G03CB_ALORAINI_DCF_REPLAY_SCOPE.md) — Saleh A. Aloraini (2026); [primary](https://doi.org/10.1016/j.dwt.2026.101957); scope-only, accepted null.

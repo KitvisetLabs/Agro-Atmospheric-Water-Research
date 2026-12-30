@@ -1,0 +1,26 @@
+{
+  "id": "AW-M04CL",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Edris Hoseinzadeh, Aida Zendeh-Nam & Ahmad Parchekani (2026)",
+  "source": "https://doi.org/10.1016/j.dwt.2026.101712",
+  "rights": "Primary publisher OA; no raw samples, no standards determination from table alone.",
+  "access": "2026-12-30 ICT",
+  "reported_turbidity_mean_NTU": 4.8,
+  "reported_turbidity_max_NTU": 33.6,
+  "reported_table_comparator_NTU": 5,
+  "reported_turbidity_exceed_fraction_approx": 0.25,
+  "reported_acidity_fraction_approx": 0.45,
+  "conditional_union_bounds": [
+    0.45,
+    0.7
+  ],
+  "conditional_overlap_bounds": [
+    0,
+    0.25
+  ],
+  "actual_joint_quality_samples": null,
+  "actual_separate_aliquot_protocol": null,
+  "actual_qualified_water": null,
+  "accepted": null
+}

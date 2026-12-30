@@ -1,0 +1,32 @@
+{
+  "id": "AW-M02CZ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Edris Hoseinzadeh, Aida Zendeh-Nam & Ahmad Parchekani (2026)",
+  "source": "https://doi.org/10.1016/j.dwt.2026.101712",
+  "rights": "Primary publisher OA paper; raw event identities and exact license subtype not retrieved; factual arithmetic.",
+  "access": "2026-12-30 ICT",
+  "reported_events": 20,
+  "reported_mean_mL": 322.5,
+  "reported_location_n": [
+    8,
+    6,
+    4,
+    2
+  ],
+  "reported_location_means_mL": [
+    218.8,
+    408.3,
+    462.5,
+    500
+  ],
+  "conditional_weighted_location_mean_mL": 352.51,
+  "reported_outliers_n": 2,
+  "reported_outlier_each_mL": 50,
+  "reported_exclusion_mean_mL": 342,
+  "conditional_exclusion_mean_mL": 352.77777777777777,
+  "actual_same_weighting": null,
+  "actual_removal_justification": null,
+  "actual_net_usable_water": null,
+  "accepted": null
+}

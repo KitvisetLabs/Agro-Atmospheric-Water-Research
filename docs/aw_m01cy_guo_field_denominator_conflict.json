@@ -1,0 +1,25 @@
+{
+  "id": "AW-M01CY",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Leyang Guo, Jingsong Feng, Shengda Xu, Yanpeng Cui, Junjie Zhang, Yang Yang, Zichuang Wang, Ming Yang & Daolun Feng (2026)",
+  "source": "https://doi.org/10.1016/j.cej.2026.182597",
+  "rights": "Primary publication preview, exact full text and rights not retrieved; original arithmetic.",
+  "access": "2026-12-30 ICT",
+  "reported_highlight_field_L_m2_day": [
+    16.8,
+    12
+  ],
+  "reported_intro_field_L_m2_day": [
+    6.51,
+    6.14
+  ],
+  "conditional_highlight_intro_ratios": [
+    2.580645161290323,
+    1.954397394136808
+  ],
+  "actual_matched_area": null,
+  "actual_same_experiment": null,
+  "actual_qualified_yield": null,
+  "accepted": null
+}
