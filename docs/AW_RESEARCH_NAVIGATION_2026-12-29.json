@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "371a29ea8e81048f218ac6743992eb77588a17e5",
-  "coverage": "595 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "f20b6995f01c6e865271748de2558c104a38085b",
+  "coverage": "600 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -7154,6 +7154,66 @@
       ],
       "scripts": [
         "scripts/aw_g03cx_he_tec_conditional_cost_reversal.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01DV",
+      "program": "AW-M01",
+      "document": "docs/AW_M01DV_KIM_INDOOR_OBSERVED_WINDOW.md",
+      "records": [
+        "docs/aw_m01dv_kim_indoor_observed_window.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01dv_kim_indoor_observed_window.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02DX",
+      "program": "AW-M02",
+      "document": "docs/AW_M02DX_KIM_SUPPLEMENTAL_MATCHED_ENERGY.md",
+      "records": [
+        "docs/aw_m02dx_kim_supplemental_matched_energy.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02dx_kim_supplemental_matched_energy.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03EB",
+      "program": "AW-M03",
+      "document": "docs/AW_M03EB_KIM_FRESH_DRY_GROWTH_SCOPE.md",
+      "records": [
+        "docs/aw_m03eb_kim_fresh_dry_growth_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03eb_kim_fresh_dry_growth_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04DI",
+      "program": "AW-M04",
+      "document": "docs/AW_M04DI_KIM_QUALITY_EXCLUDED_REPLICATE.md",
+      "records": [
+        "docs/aw_m04di_kim_quality_excluded_replicate.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04di_kim_quality_excluded_replicate.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03CY",
+      "program": "AW-G03",
+      "document": "docs/AW_G03CY_KIM_MATCHED_COST_UTILIZATION_SCOPE.md",
+      "records": [
+        "docs/aw_g03cy_kim_matched_cost_utilization_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03cy_kim_matched_cost_utilization_scope.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -18782,6 +18842,125 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01dv_kim_indoor_observed_window.json",
+      "blob": "8d4dd565fd858e361b740463f41d5c7eefbad1a8",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "mean_ml",
+        "n",
+        "total_l",
+        "days_inclusive",
+        "rounded_product_l",
+        "observed_fraction",
+        "all_day_extrapolation_l",
+        "actual_full_period_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02dx_kim_supplemental_matched_energy.json",
+      "blob": "684781de9aca9eb78dfbdc214d6f8796357b3cd8",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "normalized_ml",
+        "normalized_kwh",
+        "day1_ml",
+        "day1_kwh",
+        "printed_pooled_sec",
+        "ratio_normalized",
+        "naive_day1_denominator",
+        "energy_2019",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03eb_kim_fresh_dry_growth_scope.json",
+      "blob": "cc6091bc2f65d988e92d32b5b580fa417a39a2b8",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "humata_fresh_delta",
+        "humata_dry_delta",
+        "hedera_fresh_delta",
+        "hedera_dry_delta",
+        "root_fresh_holm",
+        "root_dry_holm",
+        "hedera_root_n_per_arm",
+        "nominal_n_per_arm",
+        "irrigation_volume_per_pot",
+        "equivalence",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04di_kim_quality_excluded_replicate.json",
+      "blob": "3a462d73a0f77f72cf24c4fef1fae48712955ba1",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "n_collected",
+        "n_toc_k_retained",
+        "ec_condensate",
+        "ec_tap",
+        "toc_retained_mean",
+        "toc_excluded_value",
+        "k_retained_nd",
+        "all_sample_k_zero",
+        "microbiology_2019",
+        "microbiology_separate_2018",
+        "qualified_irrigation_volume",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03cy_kim_matched_cost_utilization_scope.json",
+      "blob": "fabffab33951558697a5f30e9ae66ad7ec8a70a4",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_sec",
+        "synthetic_tariff_per_kwh",
+        "synthetic_qualified_fraction",
+        "conditional_electric_cost",
+        "actual_incremental_dehumidification_cost",
+        "actual_demand_fraction",
+        "actual_lcow",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -20578,6 +20757,21 @@
     "scripts/aw_m04dh_he_tec_humidifier_quality_scope.test.mjs": "fff0c148e032ed9ecab970edea8c64c5d8898769",
     "docs/AW_G03CX_HE_TEC_CONDITIONAL_COST_REVERSAL.md": "4b2956e33f0d86231704f65200c8b00d4ec05bac",
     "docs/aw_g03cx_he_tec_conditional_cost_reversal.json": "aadfc56876322057af11ee4cf06a333355c00b95",
-    "scripts/aw_g03cx_he_tec_conditional_cost_reversal.test.mjs": "a8591db2ca0041636ecb26f321587593766b2c64"
+    "scripts/aw_g03cx_he_tec_conditional_cost_reversal.test.mjs": "a8591db2ca0041636ecb26f321587593766b2c64",
+    "docs/AW_M01DV_KIM_INDOOR_OBSERVED_WINDOW.md": "c90fc5988de1fccd8f56f3a4ee26e19497f20f8d",
+    "docs/aw_m01dv_kim_indoor_observed_window.json": "8d4dd565fd858e361b740463f41d5c7eefbad1a8",
+    "scripts/aw_m01dv_kim_indoor_observed_window.test.mjs": "41dc686a57ed70e92551523aeb4f0365bc2d4a79",
+    "docs/AW_M02DX_KIM_SUPPLEMENTAL_MATCHED_ENERGY.md": "c1caf545f798bdcaef8db1f46e029082fc73c027",
+    "docs/aw_m02dx_kim_supplemental_matched_energy.json": "684781de9aca9eb78dfbdc214d6f8796357b3cd8",
+    "scripts/aw_m02dx_kim_supplemental_matched_energy.test.mjs": "d9e51db4ccf0da4b227c255c9965021b1f59be46",
+    "docs/AW_M03EB_KIM_FRESH_DRY_GROWTH_SCOPE.md": "bc7a8f0193e70edfa2ab297d6d3b17c4bfb01daf",
+    "docs/aw_m03eb_kim_fresh_dry_growth_scope.json": "cc6091bc2f65d988e92d32b5b580fa417a39a2b8",
+    "scripts/aw_m03eb_kim_fresh_dry_growth_scope.test.mjs": "f7a18cbbd5f52e245f4d48e5f1cd0ea09251148f",
+    "docs/AW_M04DI_KIM_QUALITY_EXCLUDED_REPLICATE.md": "2fc719d191c90e937508953e96c66507d1824d11",
+    "docs/aw_m04di_kim_quality_excluded_replicate.json": "3a462d73a0f77f72cf24c4fef1fae48712955ba1",
+    "scripts/aw_m04di_kim_quality_excluded_replicate.test.mjs": "3f2599d5eec794e61037b5d21b3f9229f6b6f078",
+    "docs/AW_G03CY_KIM_MATCHED_COST_UTILIZATION_SCOPE.md": "3ec5fb6cf2105ed6243b6a83dce970f9470d5ca3",
+    "docs/aw_g03cy_kim_matched_cost_utilization_scope.json": "fabffab33951558697a5f30e9ae66ad7ec8a70a4",
+    "scripts/aw_g03cy_kim_matched_cost_utilization_scope.test.mjs": "299d259bac636ce1d24dbe54c811eadfe5809be9"
   }
 }

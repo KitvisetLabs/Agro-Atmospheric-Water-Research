@@ -1,0 +1,10 @@
+{
+  "packets": 600,
+  "records": 602,
+  "paths": 1809,
+  "actual_run": 52789264156,
+  "actual_job": 163397940242,
+  "actual_summary": [],
+  "corrected_failure": 52789048441,
+  "scope": "source gate arithmetic; not independent scientific validation"
+}
