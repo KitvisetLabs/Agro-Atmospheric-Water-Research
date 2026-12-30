@@ -1176,3 +1176,18 @@
 
 ## 2026-12-30 — AW-G03BD Braided collector conditional cost crossover with acceptance
 - [Braided collector conditional cost crossover with acceptance](docs/AW_G03BD_BRAID_ACCEPTED_LIFECYCLE_CROSSOVER.md): Ali Shakersoureh, Seyed Abolfazl Mirdehghan, Majid Safarjohari & Hooshang Nosraty (2026); original conditional calculations, accepted water unknown. Reproduce dedicated test.
+
+## 2026-12-30 — AW-M01CB Multilayer laboratory fog mass rate and source boundary
+- [Multilayer laboratory fog mass rate and source boundary](docs/AW_M01CB_YEPTHO_MULTILAYER_LAB_FOG_SOURCE_SCOPE.md): Kiyekali H. Yeptho, Imsongti Imsong & Debarun Dhar Purkayastha (2026); conditional calculations, accepted water unknown. Dedicated test.
+
+## 2026-12-30 — AW-M02CC VCR airflow gain versus absolute inferred input
+- [VCR airflow gain versus absolute inferred input](docs/AW_M02CC_RASHAD_VCR_AIRFLOW_ABSOLUTE_POWER.md): Muhammad I. Rashad, Anas M. Shishiny, Maya O. Mostafa, Youssef Mohab, Shehab Ahmed & Mohamed A. Farahat (2026); conditional calculations, accepted water unknown. Dedicated test.
+
+## 2026-12-30 — AW-M03CH Hybrid AWG reported reciprocal efficiency mismatch
+- [Hybrid AWG reported reciprocal efficiency mismatch](docs/AW_M03CH_BAKRI_HYBRID_RECIPROCAL_SCOPE.md): Jamiu Ayodeji Bakri, Ismaila Badmus, Ridwan Abiola Oyetunde & Arowolo Modupe (2026); conditional calculations, accepted water unknown. Dedicated test.
+
+## 2026-12-30 — AW-M04BO Untreated condensate acidification and unmeasured microbial scope
+- [Untreated condensate acidification and unmeasured microbial scope](docs/AW_M04BO_MERLET_DIESEL_STRESS_ENDPOINT_SCOPE.md): Thomas Merlet, Amira Doggaz, Yan Ulanowski, Stéphane Laporte, Mohamed Ali Abid & Bérengère Lebental (2026); conditional calculations, accepted water unknown. Dedicated test.
+
+## 2026-12-30 — AW-G03BE Reported gross bottle comparison versus accepted water cost
+- [Reported gross bottle comparison versus accepted water cost](docs/AW_G03BE_BAKRI_COST_VOLUME_COMPARATOR_SCOPE.md): Jamiu Ayodeji Bakri, Ismaila Badmus, Ridwan Abiola Oyetunde & Arowolo Modupe (2026); conditional calculations, accepted water unknown. Dedicated test.

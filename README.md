@@ -42,7 +42,7 @@ Initial design context: Na Pho / Buri Ram and wider Northeast Thailand. Record a
 Every material claim must carry a label and a source/dataset reference.
 
 ## Repository map
-- [Machine-readable research handoff index](docs/AW_RESEARCH_NAVIGATION_2026-12-29.json) — 364 README-linked research packets, exact JSON/script navigation and snapshot blob-byte checks; validate with `node scripts/validate_aw_research_navigation.mjs`. Source, derived and synthetic records remain separate; local usable-water quality and lifecycle cost unresolved.
+- [Machine-readable research handoff index](docs/AW_RESEARCH_NAVIGATION_2026-12-29.json) — 369 README-linked research packets (navigation snapshot to be refreshed), exact JSON/script navigation and snapshot blob-byte checks; validate with `node scripts/validate_aw_research_navigation.mjs`. Source, derived and synthetic records remain separate; local usable-water quality and lifecycle cost unresolved.
 - [TASK_BOARD.md](TASK_BOARD.md) — parallel lanes and milestones.
 - [WORKLOG.md](WORKLOG.md) — dated decisions, results and blockers.
 - [CONTRIBUTING.md](CONTRIBUTING.md) — contribution and evidence standards.
@@ -832,3 +832,13 @@ Use [CITATION.cff](CITATION.cff) for the owner-led original research repository 
 - [AW-M04BN: Purification removal versus residual and drinking safety](docs/AW_M04BN_FENTON_INHIBITION_REMOVAL_SCOPE.md) — Purification removal versus residual and drinking safety.
 
 - [AW-G03BD: Braided collector conditional cost crossover with acceptance](docs/AW_G03BD_BRAID_ACCEPTED_LIFECYCLE_CROSSOVER.md) — Braided collector conditional cost crossover with acceptance.
+
+- [AW-M01CB: Multilayer laboratory fog mass rate and source boundary](docs/AW_M01CB_YEPTHO_MULTILAYER_LAB_FOG_SOURCE_SCOPE.md) — Multilayer laboratory fog mass rate and source boundary.
+
+- [AW-M02CC: VCR airflow gain versus absolute inferred input](docs/AW_M02CC_RASHAD_VCR_AIRFLOW_ABSOLUTE_POWER.md) — VCR airflow gain versus absolute inferred input.
+
+- [AW-M03CH: Hybrid AWG reported reciprocal efficiency mismatch](docs/AW_M03CH_BAKRI_HYBRID_RECIPROCAL_SCOPE.md) — Hybrid AWG reported reciprocal efficiency mismatch.
+
+- [AW-M04BO: Untreated condensate acidification and unmeasured microbial scope](docs/AW_M04BO_MERLET_DIESEL_STRESS_ENDPOINT_SCOPE.md) — Untreated condensate acidification and unmeasured microbial scope.
+
+- [AW-G03BE: Reported gross bottle comparison versus accepted water cost](docs/AW_G03BE_BAKRI_COST_VOLUME_COMPARATOR_SCOPE.md) — Reported gross bottle comparison versus accepted water cost.

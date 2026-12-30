@@ -815,3 +815,13 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M04BN IN_PROGRESS: [Purification removal versus residual and drinking safety](docs/AW_M04BN_FENTON_INHIBITION_REMOVAL_SCOPE.md); Obtain original analytical controls and full residuals/material balance with qualified water safety review, not human use.
 
 - AW-G03BD IN_PROGRESS: [Braided collector conditional cost crossover with acceptance](docs/AW_G03BD_BRAID_ACCEPTED_LIFECYCLE_CROSSOVER.md); Measure field life, paid material/maintenance/treatment and intended-use accepted water; compare no-free-input farmer economics.
+
+- AW-M01CB IN_PROGRESS: [Multilayer laboratory fog mass rate and source boundary](docs/AW_M01CB_YEPTHO_MULTILAYER_LAB_FOG_SOURCE_SCOPE.md); Obtain supplied fog water balance, exact area and actual passive field net liquid, leaching and durability.
+
+- AW-M02CC IN_PROGRESS: [VCR airflow gain versus absolute inferred input](docs/AW_M02CC_RASHAD_VCR_AIRFLOW_ABSOLUTE_POWER.md); Get exact simultaneous meter, vibration/fan subsystem boundaries, matched seasonal net water and quality.
+
+- AW-M03CH IN_PROGRESS: [Hybrid AWG reported reciprocal efficiency mismatch](docs/AW_M03CH_BAKRI_HYBRID_RECIPROCAL_SCOPE.md); Obtain original per-trial times, volumes, total system kWh, definition and uncertainty before techno-economic ranking.
+
+- AW-M04BO IN_PROGRESS: [Untreated condensate acidification and unmeasured microbial scope](docs/AW_M04BO_MERLET_DIESEL_STRESS_ENDPOINT_SCOPE.md); Use existing public analytical evidence and qualified water testing review; actual treatment/acceptance, uncertainty and repeated samples required.
+
+- AW-G03BE IN_PROGRESS: [Reported gross bottle comparison versus accepted water cost](docs/AW_G03BE_BAKRI_COST_VOLUME_COMPARATOR_SCOPE.md); Get metered tariff, cost numerator/time and actual use-quality denominator; compare farmer alternatives, not bottled retail alone.

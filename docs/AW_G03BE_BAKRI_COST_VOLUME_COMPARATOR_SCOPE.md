@@ -1,0 +1,7 @@
+# AW-G03BE — Reported gross bottle comparison versus accepted water cost
+
+Research owner: Kanutsanan Pongpanna. IN_PROGRESS. Jamiu Ayodeji Bakri, Ismaila Badmus, Ridwan Abiola Oyetunde & Arowolo Modupe (2026), [primary source](https://doi.org/10.24018/ejenergy.2026.6.3.7189), accessed 2026-12-30. Original PDF https://eu-opensci.org/index.php/ejenergy/article/download/7189/14607#page=1 CC BY-NC-SA 4.0; no article text/figures reproduced; facts and original arithmetic only, no relicensing.
+
+Abstract reported 3.7 L/day at319.5 NGN compared with bottled1000 NGN, ratio68.05% discount, gross rate86.35 vs270.27 NGN/L. Results text separately reports afternoon energy cost above150 NGN/L, not same condition; no contradiction unless matched denominators. If fixed reported daily outlay and half accepted, conditional172.70 NGN/accepted L; no OPEX/CAPEX/quality lifecycle reconciliation. The reported source currency equivalents are historical, not live exchange rates. No vendor/price claim; reference source CC BY-NC-SA terms and facts only.
+
+Conditional inquiry, counterexample and non-harm, not doctrine as physical proof; [AW-M04A](AW_M04A_ABHIDHAMMA_EVIDENCE_GATE_2026-12-29.md). Input `docs/aw_g03be_bakri_cost_volume_comparator_scope.json`. Reproduce `node --test scripts/aw_g03be_bakri_cost_volume_comparator_scope.test.mjs`. Original arithmetic not field validation. Next: Get metered tariff, cost numerator/time and actual use-quality denominator; compare farmer alternatives, not bottled retail alone.

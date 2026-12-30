@@ -1,0 +1,25 @@
+{
+  "id": "AW-M01CB",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "IN_PROGRESS_SOURCE_AND_DERIVED",
+  "authors": "Kiyekali H. Yeptho, Imsongti Imsong & Debarun Dhar Purkayastha (2026)",
+  "source": "https://doi.org/10.1016/j.colsurfa.2026.141227",
+  "rights": "Elsevier primary abstract and preview; full lab metering tables/rights unverified; facts and original arithmetic only.",
+  "access": "2026-12-30",
+  "reported_g_cm2_h": 12.64,
+  "reported_uncertainty_g_cm2_h": 0.32,
+  "lab_temp_C": 26,
+  "lab_RH_pct": 90,
+  "lab_air_m_s": 1.5,
+  "fog_source": "humidifier-generated fog",
+  "layers": 3,
+  "synthetic_density_kg_L": 1,
+  "derived": {
+    "conditional_L_m2_h": 126.4,
+    "conditional_uncertainty_L_m2_h": 3.2,
+    "conditional_per_layer_if_equal_area_L_m2_h": 42.13333333333333
+  },
+  "actual_net_atmospheric_water": null,
+  "actual_field_yield": null,
+  "accepted": null
+}

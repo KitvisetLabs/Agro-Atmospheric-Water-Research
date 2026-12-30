@@ -1,0 +1,7 @@
+# AW-M03CH — Hybrid AWG reported reciprocal efficiency mismatch
+
+Research owner: Kanutsanan Pongpanna. IN_PROGRESS. Jamiu Ayodeji Bakri, Ismaila Badmus, Ridwan Abiola Oyetunde & Arowolo Modupe (2026), [primary source](https://doi.org/10.24018/ejenergy.2026.6.3.7189), accessed 2026-12-30. Original PDF https://eu-opensci.org/index.php/ejenergy/article/download/7189/14607#page=1 CC BY-NC-SA 4.0; no article text/figures reproduced; facts and original arithmetic only, no relicensing.
+
+Primary PDF abstract reports morning 3.96 L/h, 1.34 kWh/L and1.5 L/kWh. Same-scope reciprocal product2.01 not1 (1/1.34≈0.7463; 1/1.5≈0.6667), and conditional inferred inputs5.3064 vs2.64 kW. May reflect distinct trials or reporting; don't select either as verified paired measurement. Nominal2.5-hour window × peak3.96=9.9 L not source observed session or day. Text reports different efficiencies in results/discussion as well; retain label mismatch and request raw matched records. No efficacy claim.
+
+Conditional inquiry, counterexample and non-harm, not doctrine as physical proof; [AW-M04A](AW_M04A_ABHIDHAMMA_EVIDENCE_GATE_2026-12-29.md). Input `docs/aw_m03ch_bakri_hybrid_reciprocal_scope.json`. Reproduce `node --test scripts/aw_m03ch_bakri_hybrid_reciprocal_scope.test.mjs`. Original arithmetic not field validation. Next: Obtain original per-trial times, volumes, total system kWh, definition and uncertainty before techno-economic ranking.

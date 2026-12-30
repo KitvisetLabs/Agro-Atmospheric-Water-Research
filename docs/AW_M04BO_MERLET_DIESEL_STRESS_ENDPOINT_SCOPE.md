@@ -1,0 +1,7 @@
+# AW-M04BO — Untreated condensate acidification and unmeasured microbial scope
+
+Research owner: Kanutsanan Pongpanna. IN_PROGRESS. Thomas Merlet, Amira Doggaz, Yan Ulanowski, Stéphane Laporte, Mohamed Ali Abid & Bérengère Lebental (2026), [primary source](https://doi.org/10.1016/j.hazadv.2026.101521), accessed 2026-12-30. Elsevier OA article full primary text, exact CC subtype unverified; facts and independent calculations only.
+
+Merlet et al. untreated water stress test measured73 physicochemical parameters, pH as low3.5; hydrogen-ion activity ratio vs hypothetical pH7=10^3.5≈3162, not titratable acidity or metal mass. Eleven EU exceedance categories reported, WHO Cu/Pb in study, not portable compliance conclusion. Extreme source exposure not typical local conditions. Correlations between air indicators and water are insufficient for water safety or causal transfer; microbiology explicitly unassessed. Do not reproduce exposure, drink untreated water, or substitute air sensors for qualified analysis.
+
+Conditional inquiry, counterexample and non-harm, not doctrine as physical proof; [AW-M04A](AW_M04A_ABHIDHAMMA_EVIDENCE_GATE_2026-12-29.md). Input `docs/aw_m04bo_merlet_diesel_stress_endpoint_scope.json`. Reproduce `node --test scripts/aw_m04bo_merlet_diesel_stress_endpoint_scope.test.mjs`. Original arithmetic not field validation. Next: Use existing public analytical evidence and qualified water testing review; actual treatment/acceptance, uncertainty and repeated samples required.

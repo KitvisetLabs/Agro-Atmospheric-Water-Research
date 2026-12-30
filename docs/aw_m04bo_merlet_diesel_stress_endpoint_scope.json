@@ -1,0 +1,38 @@
+{
+  "id": "AW-M04BO",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "IN_PROGRESS_SOURCE_AND_DERIVED",
+  "authors": "Thomas Merlet, Amira Doggaz, Yan Ulanowski, Stéphane Laporte, Mohamed Ali Abid & Bérengère Lebental (2026)",
+  "source": "https://doi.org/10.1016/j.hazadv.2026.101521",
+  "rights": "Elsevier OA article full primary text, exact CC subtype unverified; facts and independent calculations only.",
+  "access": "2026-12-30",
+  "physicochemical_parameters": 73,
+  "reported_low_pH": 3.5,
+  "comparison_neutral_pH": 7,
+  "reported_EU_exceedances": [
+    "pH",
+    "ammonium",
+    "nitrite",
+    "Cu",
+    "Al",
+    "Mn",
+    "Pb",
+    "Ni",
+    "benzo(a)pyrene",
+    "benzene",
+    "acrylamide"
+  ],
+  "reported_WHO_exceedances": [
+    "Cu",
+    "Pb"
+  ],
+  "microbial_assessed": false,
+  "scope": "extreme controlled diesel stress test, not a representative local exposure",
+  "derived": {
+    "conditional_activity_ratio_vs_pH7": 3162.2776601683795,
+    "EU_parameter_count": 11
+  },
+  "actual_local_contaminants": null,
+  "actual_treated_quality": null,
+  "accepted": null
+}

@@ -1,0 +1,28 @@
+{
+  "id": "AW-M03CH",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "IN_PROGRESS_SOURCE_AND_DERIVED",
+  "authors": "Jamiu Ayodeji Bakri, Ismaila Badmus, Ridwan Abiola Oyetunde & Arowolo Modupe (2026)",
+  "source": "https://doi.org/10.24018/ejenergy.2026.6.3.7189",
+  "rights": "Original PDF https://eu-opensci.org/index.php/ejenergy/article/download/7189/14607#page=1 CC BY-NC-SA 4.0; no article text/figures reproduced; facts and original arithmetic only, no relicensing.",
+  "access": "2026-12-30",
+  "reported_morning_L_h": 3.96,
+  "reported_morning_SEC": 1.34,
+  "reported_morning_L_kWh": 1.5,
+  "reported_evening_L_h": 2.8,
+  "reported_evening_L_kWh": 1,
+  "reported_afternoon_L_h": 1.62,
+  "reported_afternoon_SEC": 3.5,
+  "stated_session_h": 2.5,
+  "derived": {
+    "SEC_efficiency_product": 2.0100000000000002,
+    "reciprocal_of_SEC": 0.7462686567164178,
+    "reciprocal_of_efficiency": 0.6666666666666666,
+    "conditional_peak_session_L": 9.9,
+    "conditional_W_from_SEC": 5306.4,
+    "conditional_W_from_efficiency": 2640
+  },
+  "actual_raw_paired_trial": null,
+  "actual_daily_volume": null,
+  "accepted": null
+}

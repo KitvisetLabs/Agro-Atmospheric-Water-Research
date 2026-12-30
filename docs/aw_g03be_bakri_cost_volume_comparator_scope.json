@@ -1,0 +1,30 @@
+{
+  "id": "AW-G03BE",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "IN_PROGRESS_SOURCE_AND_DERIVED",
+  "authors": "Jamiu Ayodeji Bakri, Ismaila Badmus, Ridwan Abiola Oyetunde & Arowolo Modupe (2026)",
+  "source": "https://doi.org/10.24018/ejenergy.2026.6.3.7189",
+  "rights": "Original PDF https://eu-opensci.org/index.php/ejenergy/article/download/7189/14607#page=1 CC BY-NC-SA 4.0; no article text/figures reproduced; facts and original arithmetic only, no relicensing.",
+  "access": "2026-12-30",
+  "reported_daily_L": 3.7,
+  "reported_AWG_NGN_day": 319.5,
+  "reported_bottle_NGN_day": 1000,
+  "reported_discount_pct": 68.05,
+  "reported_afternoon_energy_cost_above_NGN_L": 150,
+  "synthetic_acceptance": [
+    1,
+    0.5
+  ],
+  "derived": {
+    "gross_AWG_NGN_L": 86.35135135135134,
+    "gross_bottle_NGN_L": 270.27027027027026,
+    "discount_pct": 68.05,
+    "conditional_same_cash_AWG_accepted_NGN_L": [
+      86.35135135135134,
+      172.70270270270268
+    ]
+  },
+  "actual_paid_cost": null,
+  "actual_LCOW": null,
+  "accepted": null
+}

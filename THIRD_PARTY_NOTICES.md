@@ -1128,3 +1128,18 @@ Lan Wang, Boran Xu, Die Jia, Qingping Yang, Lingyi Zhao, Qiangqiang Sun & Shaobi
 
 ## AW-G03BD sources
 Ali Shakersoureh, Seyed Abolfazl Mirdehghan, Majid Safarjohari & Hooshang Nosraty (2026), [primary source](https://doi.org/10.1016/j.rineng.2026.112707), accessed 2026-12-30. Elsevier OA full article; exact CC subtype unverified; selected facts and original arithmetic only.
+
+## AW-M01CB sources
+Kiyekali H. Yeptho, Imsongti Imsong & Debarun Dhar Purkayastha (2026), [primary source](https://doi.org/10.1016/j.colsurfa.2026.141227), accessed 2026-12-30. Elsevier primary abstract and preview; full lab metering tables/rights unverified; facts and original arithmetic only.
+
+## AW-M02CC sources
+Muhammad I. Rashad, Anas M. Shishiny, Maya O. Mostafa, Youssef Mohab, Shehab Ahmed & Mohamed A. Farahat (2026), [primary source](https://doi.org/10.1016/j.jwpe.2025.109298), accessed 2026-12-30. Publisher primary abstract and snippets; full row-level balance and rights unverified; selected facts only.
+
+## AW-M03CH sources
+Jamiu Ayodeji Bakri, Ismaila Badmus, Ridwan Abiola Oyetunde & Arowolo Modupe (2026), [primary source](https://doi.org/10.24018/ejenergy.2026.6.3.7189), accessed 2026-12-30. Original PDF https://eu-opensci.org/index.php/ejenergy/article/download/7189/14607#page=1 CC BY-NC-SA 4.0; no article text/figures reproduced; facts and original arithmetic only, no relicensing.
+
+## AW-M04BO sources
+Thomas Merlet, Amira Doggaz, Yan Ulanowski, Stéphane Laporte, Mohamed Ali Abid & Bérengère Lebental (2026), [primary source](https://doi.org/10.1016/j.hazadv.2026.101521), accessed 2026-12-30. Elsevier OA article full primary text, exact CC subtype unverified; facts and independent calculations only.
+
+## AW-G03BE sources
+Jamiu Ayodeji Bakri, Ismaila Badmus, Ridwan Abiola Oyetunde & Arowolo Modupe (2026), [primary source](https://doi.org/10.24018/ejenergy.2026.6.3.7189), accessed 2026-12-30. Original PDF https://eu-opensci.org/index.php/ejenergy/article/download/7189/14607#page=1 CC BY-NC-SA 4.0; no article text/figures reproduced; facts and original arithmetic only, no relicensing.

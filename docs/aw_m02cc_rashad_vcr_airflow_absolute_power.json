@@ -1,0 +1,29 @@
+{
+  "id": "AW-M02CC",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "IN_PROGRESS_SOURCE_AND_DERIVED",
+  "authors": "Muhammad I. Rashad, Anas M. Shishiny, Maya O. Mostafa, Youssef Mohab, Shehab Ahmed & Mohamed A. Farahat (2026)",
+  "source": "https://doi.org/10.1016/j.jwpe.2025.109298",
+  "rights": "Publisher primary abstract and snippets; full row-level balance and rights unverified; selected facts only.",
+  "access": "2026-12-30",
+  "lower_yield_g_h": 97,
+  "lower_SEC_kWh_kg": 1.79,
+  "higher_yield_g_h": 161,
+  "higher_SEC_kWh_kg": 1.59,
+  "humid_peak_g_h": 354,
+  "humid_peak_SEC": 0.885,
+  "reported_vibration_SEC_range": [
+    0.79,
+    0.98
+  ],
+  "derived": {
+    "lower_conditional_power_W": 173.63,
+    "higher_conditional_power_W": 255.99,
+    "humid_peak_conditional_W": 313.29,
+    "SEC_reduction": 0.11173184357541899,
+    "absolute_power_change": 0.47434199159131496
+  },
+  "actual_matched_meter_W": null,
+  "actual_total_paid_energy": null,
+  "accepted": null
+}
