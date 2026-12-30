@@ -1,0 +1,16 @@
+{
+  "id": "AW-M01EE",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Shiyu Zhou, Xiaoqian Wang, Hanbing Jia, Jiying Liu (19 July 2024)",
+  "source": "https://doi.org/10.3390/su16146193",
+  "rights": "Publisher open access; factual numeric scope and original arithmetic only; no software, figures or operational procedures copied.",
+  "access": "2026-12-31 ICT",
+  "measured_average_kg_h": 61.5,
+  "computed_kg_h": 62.1,
+  "conditional_relative_difference": 0.009756097560975632,
+  "actual_heater_power": null,
+  "actual_circulating_airflow": null,
+  "actual_annual_yield": null,
+  "accepted": null
+}

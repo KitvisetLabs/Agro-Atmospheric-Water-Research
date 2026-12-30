@@ -1,0 +1,16 @@
+{
+  "id": "AW-M04DR",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Shiyu Zhou, Xiaoqian Wang, Hanbing Jia, Jiying Liu (19 July 2024)",
+  "source": "https://doi.org/10.3390/su16146193",
+  "rights": "Publisher open access; factual numeric scope and original arithmetic only; no software, figures or operational procedures copied.",
+  "access": "2026-12-31 ICT",
+  "reported_measured_kg_h": 61.5,
+  "conditional_conversion_kg_l_assumed": 1,
+  "conditional_l_h": 61.5,
+  "actual_accepted_water": null,
+  "actual_chemical_assay": null,
+  "actual_potability": null,
+  "accepted": null
+}

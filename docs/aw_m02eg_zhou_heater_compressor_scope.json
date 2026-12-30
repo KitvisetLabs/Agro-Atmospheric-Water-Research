@@ -1,0 +1,20 @@
+{
+  "id": "AW-M02EG",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Shiyu Zhou, Xiaoqian Wang, Hanbing Jia, Jiying Liu (19 July 2024)",
+  "source": "https://doi.org/10.3390/su16146193",
+  "rights": "Publisher open access; factual numeric scope and original arithmetic only; no software, figures or operational procedures copied.",
+  "access": "2026-12-31 ICT",
+  "appendix_a_40c10pct": {
+    "m": 21.2,
+    "qh": 58.83,
+    "qc": 55.2,
+    "pc": 19.64,
+    "printed_efficiency": 0.27
+  },
+  "conditional_efficiency": 0.2701669427806805,
+  "conditional_wrong_cooling_capacity": 0.18591598702095938,
+  "actual_whole_device_energy": null,
+  "accepted": null
+}

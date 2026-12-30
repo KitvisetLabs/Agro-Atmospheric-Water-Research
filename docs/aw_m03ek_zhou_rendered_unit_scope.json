@@ -1,0 +1,16 @@
+{
+  "id": "AW-M03EK",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Shiyu Zhou, Xiaoqian Wang, Hanbing Jia, Jiying Liu (19 July 2024)",
+  "source": "https://doi.org/10.3390/su16146193",
+  "rights": "Publisher open access; factual numeric scope and original arithmetic only; no software, figures or operational procedures copied.",
+  "access": "2026-12-31 ICT",
+  "rendered_eq2_denominator": 3600,
+  "declared_flow_unit": "m3/h",
+  "declared_moisture_unit": "g/kg",
+  "dimensional_conversion_g_to_kg": 1000,
+  "conditional_numeric_ratio": 3.6,
+  "actual_implementation_units": null,
+  "accepted": null
+}
