@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "765653c3ce170565f1c2cc2311ecde8a1ceb5692",
-  "coverage": "545 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "a974db27c259fedfc437a161835b71dcadcf8931",
+  "coverage": "550 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -6554,6 +6554,66 @@
       ],
       "scripts": [
         "scripts/aw_g03cn_campos_e_factor_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01DL",
+      "program": "AW-M01",
+      "document": "docs/AW_M01DL_HUANG_SECOND_NIGHT_COLLECTION_SCOPE.md",
+      "records": [
+        "docs/aw_m01dl_huang_second_night_collection_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01dl_huang_second_night_collection_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02DN",
+      "program": "AW-M02",
+      "document": "docs/AW_M02DN_HUANG_CONTACT_HYSTERESIS_SCOPE.md",
+      "records": [
+        "docs/aw_m02dn_huang_contact_hysteresis_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02dn_huang_contact_hysteresis_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03DR",
+      "program": "AW-M03",
+      "document": "docs/AW_M03DR_HUANG_CONVECTION_OPEN_CLOSED_SCOPE.md",
+      "records": [
+        "docs/aw_m03dr_huang_convection_open_closed_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03dr_huang_convection_open_closed_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04CY",
+      "program": "AW-M04",
+      "document": "docs/AW_M04CY_HUANG_LUBRICANT_WATER_QUALITY_SCOPE.md",
+      "records": [
+        "docs/aw_m04cy_huang_lubricant_water_quality_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04cy_huang_lubricant_water_quality_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03CO",
+      "program": "AW-G03",
+      "document": "docs/AW_G03CO_HUANG_FOOTPRINT_COST_DENOMINATOR.md",
+      "records": [
+        "docs/aw_g03co_huang_footprint_cost_denominator.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03co_huang_footprint_cost_denominator.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -17023,6 +17083,118 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01dl_huang_second_night_collection_scope.json",
+      "blob": "568209a01c1f5cf6cb3bebf8e2e34ebad3422746",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_high_RH",
+        "reported_low_RH",
+        "high_ml",
+        "low_ml",
+        "window_h",
+        "conditional_volume_ratio",
+        "actual_matched_humidity_effect",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02dn_huang_contact_hysteresis_scope.json",
+      "blob": "653f1cba3bd961cc5ffa9bdc6ca4fdb0e257ff2a",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "static_src_hydro",
+        "static_src_phobic",
+        "static_non_slip_hydro",
+        "static_non_slip_phobic",
+        "hyst_src_hydro",
+        "hyst_src_phobic",
+        "hyst_non_slip_hydro",
+        "hyst_non_slip_phobic",
+        "conditional_hydro_hyst_ratio",
+        "actual_yield_from_hyst",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03dr_huang_convection_open_closed_scope.json",
+      "blob": "a15fdfc402a8fa5377b80a8651527a06a4e72aac",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "partially_open_g_m2_night",
+        "reported_gain",
+        "conditional_open_g_m2_night",
+        "measurement_rel_uncertainty",
+        "conditional_partial_range",
+        "actual_closed_yield",
+        "actual_optimal_coefficient",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04cy_huang_lubricant_water_quality_scope.json",
+      "blob": "d33239215847e4a6e19bb730b0c4d6f981622904",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_two_sided_collection",
+        "reported_oil_infused_surface",
+        "actual_lubricant_mass_loss",
+        "actual_water_organic_contaminants",
+        "actual_microbial_panel",
+        "actual_potability",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03co_huang_footprint_cost_denominator.json",
+      "blob": "46db78dc3a79f062f26d782ea23991f0ae5c6b0e",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_partial_g_m2_night",
+        "synthetic_active_to_footprint",
+        "synthetic_footprint_g_m2_night",
+        "synthetic_same_cost_ratio",
+        "actual_mirror_ground_footprint",
+        "actual_annual_qualified_water",
+        "actual_lcow",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -18669,6 +18841,21 @@
     "scripts/aw_m04cx_campos_ammonia_mass_time_scope.test.mjs": "1652e0b8168995feb913c5b1aef67364f67187aa",
     "docs/AW_G03CN_CAMPOS_E_FACTOR_BOUNDARY.md": "0649d800488c8bff04fc036ba9ed435ff5cfb551",
     "docs/aw_g03cn_campos_e_factor_boundary.json": "a92c01754995d30c85b4892d9f195e449112cd00",
-    "scripts/aw_g03cn_campos_e_factor_boundary.test.mjs": "a00ba837d06d196528e09cee443787cdd552b146"
+    "scripts/aw_g03cn_campos_e_factor_boundary.test.mjs": "a00ba837d06d196528e09cee443787cdd552b146",
+    "docs/AW_M01DL_HUANG_SECOND_NIGHT_COLLECTION_SCOPE.md": "9d5b1cd5181c5820d45ac5cdcfef24deddf6f53d",
+    "docs/aw_m01dl_huang_second_night_collection_scope.json": "568209a01c1f5cf6cb3bebf8e2e34ebad3422746",
+    "scripts/aw_m01dl_huang_second_night_collection_scope.test.mjs": "62b6fa31a3738765935aa035282129a4a9e801b8",
+    "docs/AW_M02DN_HUANG_CONTACT_HYSTERESIS_SCOPE.md": "52def097f595c28163fa9b90f29059888f41f654",
+    "docs/aw_m02dn_huang_contact_hysteresis_scope.json": "653f1cba3bd961cc5ffa9bdc6ca4fdb0e257ff2a",
+    "scripts/aw_m02dn_huang_contact_hysteresis_scope.test.mjs": "4b41c73a85dfeccf14902f93a152d80d79082c57",
+    "docs/AW_M03DR_HUANG_CONVECTION_OPEN_CLOSED_SCOPE.md": "e2f5198acb5a818dff613012bbd07668b1ec76aa",
+    "docs/aw_m03dr_huang_convection_open_closed_scope.json": "a15fdfc402a8fa5377b80a8651527a06a4e72aac",
+    "scripts/aw_m03dr_huang_convection_open_closed_scope.test.mjs": "3797ed91dcbd6dddb2f3907ddbad3a1bb6194e77",
+    "docs/AW_M04CY_HUANG_LUBRICANT_WATER_QUALITY_SCOPE.md": "87c7342ad76b223ba331d582cb7fa392631d64d8",
+    "docs/aw_m04cy_huang_lubricant_water_quality_scope.json": "d33239215847e4a6e19bb730b0c4d6f981622904",
+    "scripts/aw_m04cy_huang_lubricant_water_quality_scope.test.mjs": "41aee49d7b73648c84c9f44d448bf577ce3937df",
+    "docs/AW_G03CO_HUANG_FOOTPRINT_COST_DENOMINATOR.md": "db626c90b31ef19bb5836df9ad8044502fdbf7dd",
+    "docs/aw_g03co_huang_footprint_cost_denominator.json": "46db78dc3a79f062f26d782ea23991f0ae5c6b0e",
+    "scripts/aw_g03co_huang_footprint_cost_denominator.test.mjs": "99ee08d034af0d81cd6ef7634ae7fb5d4a0a228f"
   }
 }
