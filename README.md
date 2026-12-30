@@ -912,3 +912,13 @@ Use [CITATION.cff](CITATION.cff) for the owner-led original research repository 
 - [AW-M04BV: Analyte values and nonregulatory lithium screening references](docs/AW_M04BV_PARK_LITHIUM_NONREGULATORY_SCREEN_SCOPE.md) — Analyte values and nonregulatory lithium screening references.
 
 - [AW-G03BL: Historical fog mesh expense versus condition-specific yield](docs/AW_G03BL_FERNANDEZ_MESH_MATERIAL_COST_SCOPE.md) — Historical fog mesh expense versus condition-specific yield.
+
+- [AW-M01CJ: Morocco mesh yield includes rain with no robust local separation](docs/AW_M01CJ_SCHUNK_FOG_RAIN_EVENT_DENOMINATOR.md) — Morocco mesh yield includes rain with no robust local separation.
+
+- [AW-M02CK: Solar regeneration efficiency changes with energy boundary](docs/AW_M02CK_PARK_INCIDENT_ABSORBED_ENERGY_SCOPE.md) — Solar regeneration efficiency changes with energy boundary.
+
+- [AW-M03CP: High-humidity five-cycle series distinct from twenty-cycle retention test](docs/AW_M03CP_PARK_SEPARATE_HIGH_RH_SERIES_SCOPE.md) — High-humidity five-cycle series distinct from twenty-cycle retention test.
+
+- [AW-M04BW: First flush nitrate and steady-state samples from different fog events](docs/AW_M04BW_SCHUNK_FIRST_FLUSH_EVENT_SCOPE.md) — First flush nitrate and steady-state samples from different fog events.
+
+- [AW-G03BM: Dual mesh quantity multipliers vs total installed cost](docs/AW_G03BM_SCHUNK_DUAL_MESH_FULL_COST_SENSITIVITY.md) — Dual mesh quantity multipliers vs total installed cost.

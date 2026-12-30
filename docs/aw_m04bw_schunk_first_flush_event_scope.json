@@ -1,0 +1,32 @@
+{
+  "id": "AW-M04BW",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "IN_PROGRESS",
+  "authors": "Christian Schunk, Peter Trautwein, Herbert Hruschka, Ernst Frost, Leslie Dodson, Aissa Derhem, Jamila Bargach & Annette Menzel (2018)",
+  "source": "https://doi.org/10.4209/aaqr.2016.12.0528",
+  "rights": "Primary AAQR PDF https://aaqr.org/articles/aaqr-16-12-fog-0528.pdf, publisher copyright, reuse terms unverified; selected facts and independent arithmetic. Table3 p251 and sampling p246.",
+  "access": "2026-12-30 ICT",
+  "first_flush_nitrate_mg_L": [
+    20,
+    200,
+    100,
+    160,
+    210,
+    120
+  ],
+  "steady_nitrate_mg_L": [
+    3.5,
+    3,
+    3,
+    3,
+    2.4,
+    3.5
+  ],
+  "historical_comparison_mg_L": 50,
+  "first_exceed_count": 5,
+  "steady_exceed_count": 0,
+  "same_event": false,
+  "actual_accepted": null,
+  "actual_potability": null,
+  "accepted": null
+}

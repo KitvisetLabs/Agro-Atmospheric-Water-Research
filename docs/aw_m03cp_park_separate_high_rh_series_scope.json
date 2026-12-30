@@ -1,0 +1,23 @@
+{
+  "id": "AW-M03CP",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "IN_PROGRESS",
+  "authors": "Tae Hui Park, In Beom Heo, Jin Man Kim et al. (2026)",
+  "source": "https://doi.org/10.1016/j.polymertesting.2026.109367",
+  "rights": "Primary CC BY4.0 PDF https://www.sciencedirect.com/science/article/pii/S0142941826002849/pdf, source facts and original arithmetic only. §3.4 pp8–9; [publisher supplement locator](https://ars.els-cdn.com/content/image/1-s2.0-S0142941826002849-mmc1.docx) unavailable through direct retrieval, contents unverified.",
+  "access": "2026-12-30 ICT",
+  "baseline_cycles": 20,
+  "baseline_nominal_hours": 200,
+  "separate_high_RH_cycles": 5,
+  "separate_nominal_hours": 55,
+  "high_RH_uptake_g_g": 1.85,
+  "release_pct_range": [
+    97.7,
+    99.1
+  ],
+  "post_series_Li_mg_kg": 81292,
+  "actual_independent_combined_cycles": null,
+  "actual_Li_loss_percent": null,
+  "actual_lifetime": null,
+  "accepted": null
+}

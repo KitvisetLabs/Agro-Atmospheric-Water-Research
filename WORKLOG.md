@@ -1298,3 +1298,18 @@
 - [Historical fog mesh expense versus condition-specific yield](docs/AW_G03BL_FERNANDEZ_MESH_MATERIAL_COST_SCOPE.md): Daniel M. Fernandez, Alicia Torregrosa, Peter S. Weiss-Penzias et al. (2018); source and original conditional arithmetic, actual acceptance unknown. Dedicated test.
 
 R55 overlap note: AW-M02CI in R54 repeated the forced/natural comparator arithmetic already present in AW-M02AQ; treat it as a source-scope revisit, not independent new evidence. Preserve both, use prior energy crossover for next source check.
+
+## 2026-12-30 — AW-M01CJ Morocco mesh yield includes rain with no robust local separation
+- [Morocco mesh yield includes rain with no robust local separation](docs/AW_M01CJ_SCHUNK_FOG_RAIN_EVENT_DENOMINATOR.md): Christian Schunk, Peter Trautwein, Herbert Hruschka, Ernst Frost, Leslie Dodson, Aissa Derhem, Jamila Bargach & Annette Menzel (2018); source and original conditional arithmetic, actual acceptance unknown. Dedicated test.
+
+## 2026-12-30 — AW-M02CK Solar regeneration efficiency changes with energy boundary
+- [Solar regeneration efficiency changes with energy boundary](docs/AW_M02CK_PARK_INCIDENT_ABSORBED_ENERGY_SCOPE.md): Tae Hui Park, In Beom Heo, Jin Man Kim et al. (2026); source and original conditional arithmetic, actual acceptance unknown. Dedicated test.
+
+## 2026-12-30 — AW-M03CP High-humidity five-cycle series distinct from twenty-cycle retention test
+- [High-humidity five-cycle series distinct from twenty-cycle retention test](docs/AW_M03CP_PARK_SEPARATE_HIGH_RH_SERIES_SCOPE.md): Tae Hui Park, In Beom Heo, Jin Man Kim et al. (2026); source and original conditional arithmetic, actual acceptance unknown. Dedicated test.
+
+## 2026-12-30 — AW-M04BW First flush nitrate and steady-state samples from different fog events
+- [First flush nitrate and steady-state samples from different fog events](docs/AW_M04BW_SCHUNK_FIRST_FLUSH_EVENT_SCOPE.md): Christian Schunk, Peter Trautwein, Herbert Hruschka, Ernst Frost, Leslie Dodson, Aissa Derhem, Jamila Bargach & Annette Menzel (2018); source and original conditional arithmetic, actual acceptance unknown. Dedicated test.
+
+## 2026-12-30 — AW-G03BM Dual mesh quantity multipliers vs total installed cost
+- [Dual mesh quantity multipliers vs total installed cost](docs/AW_G03BM_SCHUNK_DUAL_MESH_FULL_COST_SENSITIVITY.md): Christian Schunk, Peter Trautwein, Herbert Hruschka, Ernst Frost, Leslie Dodson, Aissa Derhem, Jamila Bargach & Annette Menzel (2018); source and original conditional arithmetic, actual acceptance unknown. Dedicated test.

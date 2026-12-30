@@ -1,0 +1,22 @@
+{
+  "id": "AW-M02CK",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "IN_PROGRESS",
+  "authors": "Tae Hui Park, In Beom Heo, Jin Man Kim et al. (2026)",
+  "source": "https://doi.org/10.1016/j.polymertesting.2026.109367",
+  "rights": "Primary CC BY4.0 PDF https://www.sciencedirect.com/science/article/pii/S0142941826002849/pdf, source facts and original arithmetic only. §3.3 p8.",
+  "access": "2026-12-30 ICT",
+  "incident_eff_pct": 35.6,
+  "absorbed_eff_pct": 37.5,
+  "conditional_absorptance": 0.9493333333333334,
+  "plateau_loss_pct": [
+    5,
+    32.2,
+    50.5,
+    12.3
+  ],
+  "desorbed_mass_g": 2.563,
+  "actual_collected_in_test": null,
+  "actual_full_system_SEC": null,
+  "accepted": null
+}

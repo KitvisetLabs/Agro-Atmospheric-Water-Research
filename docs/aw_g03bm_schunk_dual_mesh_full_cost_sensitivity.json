@@ -1,0 +1,22 @@
+{
+  "id": "AW-G03BM",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "IN_PROGRESS",
+  "authors": "Christian Schunk, Peter Trautwein, Herbert Hruschka, Ernst Frost, Leslie Dodson, Aissa Derhem, Jamila Bargach & Annette Menzel (2018)",
+  "source": "https://doi.org/10.4209/aaqr.2016.12.0528",
+  "rights": "Primary AAQR PDF https://aaqr.org/articles/aaqr-16-12-fog-0528.pdf, publisher copyright, reuse terms unverified; selected facts and independent arithmetic. p250 discussion and p251 conclusion.",
+  "access": "2026-12-30 ICT",
+  "reported_mesh_quantity_multiplier": 1.5,
+  "reported_grid_quantity_multiplier": 2,
+  "synthetic_baseline_fractions": {
+    "mesh": 0.2,
+    "grid": 0.5,
+    "other": 0.3
+  },
+  "conditional_cost_ratio": 1.6,
+  "conditional_yield_ratio_for_tie": 1.6,
+  "actual_grid_cost": null,
+  "actual_maintenance_cost": null,
+  "actual_accepted_LCOW": null,
+  "accepted": null
+}

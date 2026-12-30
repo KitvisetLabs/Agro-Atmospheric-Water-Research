@@ -895,3 +895,13 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M04BV IN_PROGRESS: [Analyte values and nonregulatory lithium screening references](docs/AW_M04BV_PARK_LITHIUM_NONREGULATORY_SCREEN_SCOPE.md); Qualified intended-use risk assessment and paired water sample volumes; no potable recommendation.
 
 - AW-G03BL IN_PROGRESS: [Historical fog mesh expense versus condition-specific yield](docs/AW_G03BL_FERNANDEZ_MESH_MATERIAL_COST_SCOPE.md); Matched installed lifecycle, paid maintenance and qualified water in local intended use.
+
+- AW-M01CJ IN_PROGRESS: [Morocco mesh yield includes rain with no robust local separation](docs/AW_M01CJ_SCHUNK_FOG_RAIN_EVENT_DENOMINATOR.md); Matched local origin-segregated measurement and usable water, not actual weather-forecasting task.
+
+- AW-M02CK IN_PROGRESS: [Solar regeneration efficiency changes with energy boundary](docs/AW_M02CK_PARK_INCIDENT_ABSORBED_ENERGY_SCOPE.md); Collect integral source paired energy/condensate plus auxiliary input and uncertainty.
+
+- AW-M03CP IN_PROGRESS: [High-humidity five-cycle series distinct from twenty-cycle retention test](docs/AW_M03CP_PARK_SEPARATE_HIGH_RH_SERIES_SCOPE.md); Retrieve supplement and paired initial/final dry masses; distinguish different exposure histories.
+
+- AW-M04BW IN_PROGRESS: [First flush nitrate and steady-state samples from different fog events](docs/AW_M04BW_SCHUNK_FIRST_FLUSH_EVENT_SCOPE.md); Qualified event-paired organic/inorganic/microbiological sampling and independent intended-use acceptance.
+
+- AW-G03BM IN_PROGRESS: [Dual mesh quantity multipliers vs total installed cost](docs/AW_G03BM_SCHUNK_DUAL_MESH_FULL_COST_SENSITIVITY.md); Obtain paid cost breakdown, matched service and quality-accepted water without assuming donated inputs.

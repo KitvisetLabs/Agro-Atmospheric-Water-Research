@@ -1,0 +1,24 @@
+{
+  "id": "AW-M01CJ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "IN_PROGRESS",
+  "authors": "Christian Schunk, Peter Trautwein, Herbert Hruschka, Ernst Frost, Leslie Dodson, Aissa Derhem, Jamila Bargach & Annette Menzel (2018)",
+  "source": "https://doi.org/10.4209/aaqr.2016.12.0528",
+  "rights": "Primary AAQR PDF https://aaqr.org/articles/aaqr-16-12-fog-0528.pdf, publisher copyright, reuse terms unverified; selected facts and independent arithmetic. pp243,246.",
+  "access": "2026-12-30 ICT",
+  "events": [
+    159,
+    141
+  ],
+  "reported_likely_rain_fraction": [
+    0.19,
+    0.28
+  ],
+  "conditional_weighted_event_fraction": 0.23229999999999998,
+  "observed_fog_days": 245,
+  "observed_days": 554,
+  "day_fraction": 0.44223826714801445,
+  "actual_rain_volume_fraction": null,
+  "actual_fog_only_water": null,
+  "accepted": null
+}
