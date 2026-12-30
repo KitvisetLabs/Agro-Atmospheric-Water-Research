@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "2e20eb625fbe41987ab81760c6a2707db379efef",
-  "coverage": "555 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "8cd7bd7df83118b3decdacf5fce4c2f0e0c19fb3",
+  "coverage": "560 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -6674,6 +6674,66 @@
       ],
       "scripts": [
         "scripts/aw_g03cp_wu_small_area_cost_dimension_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01DN",
+      "program": "AW-M01",
+      "document": "docs/AW_M01DN_XU_FIELD_SCALE_DENOMINATOR.md",
+      "records": [
+        "docs/aw_m01dn_xu_field_scale_denominator.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01dn_xu_field_scale_denominator.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02DP",
+      "program": "AW-M02",
+      "document": "docs/AW_M02DP_XU_THEORETICAL_CYCLE_ROUNDING_SCOPE.md",
+      "records": [
+        "docs/aw_m02dp_xu_theoretical_cycle_rounding_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02dp_xu_theoretical_cycle_rounding_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03DT",
+      "program": "AW-M03",
+      "document": "docs/AW_M03DT_XU_SINGLE_CYCLE_VS_MEASURED_DAY.md",
+      "records": [
+        "docs/aw_m03dt_xu_single_cycle_vs_measured_day.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03dt_xu_single_cycle_vs_measured_day.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04DA",
+      "program": "AW-M04",
+      "document": "docs/AW_M04DA_XU_LITHIUM_AND_WATER_SAFETY_SCOPE.md",
+      "records": [
+        "docs/aw_m04da_xu_lithium_and_water_safety_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04da_xu_lithium_and_water_safety_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03CQ",
+      "program": "AW-G03",
+      "document": "docs/AW_G03CQ_XU_FIELD_ENERGY_MATERIAL_COST_SCOPE.md",
+      "records": [
+        "docs/aw_g03cq_xu_field_energy_material_cost_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03cq_xu_field_energy_material_cost_scope.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -17368,6 +17428,120 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01dn_xu_field_scale_denominator.json",
+      "blob": "9a3a04d23f015eb065256d1ab0c77235f1c97618",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "field_ml",
+        "field_sorbent_g",
+        "field_body_specific",
+        "conditional_field_specific",
+        "indoor_ml",
+        "indoor_sorbent_g",
+        "conditional_indoor_specific",
+        "field_RH_mean",
+        "indoor_RH_range",
+        "actual_matched_scale_effect",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02dp_xu_theoretical_cycle_rounding_scope.json",
+      "blob": "5b44f7602233cc1cb672d009584fb5aa4e6b287a",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "rh",
+        "ads_min",
+        "des_min",
+        "reported_cycles",
+        "conditional_floor_cycles",
+        "actual_unrounded_cycle_timing",
+        "actual_30rh_theoretical_output_Lkg",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03dt_xu_single_cycle_vs_measured_day.json",
+      "blob": "909c789ec2161d84825214851ae7ca2f992475de",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "single_collection_g",
+        "reported_cycle_counts",
+        "conditional_products_g",
+        "reported_24h_g",
+        "actual_matched_cycle_series",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04da_xu_lithium_and_water_safety_scope.json",
+      "blob": "7a2eb79dfd9c128fc90ba3be87501402da632f5c",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_li_ppm",
+        "author_cited_threshold_ppm",
+        "conditional_ratio",
+        "actual_regulatory_acceptance",
+        "actual_microbiology",
+        "actual_full_analyte_table",
+        "actual_potability",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03cq_xu_field_energy_material_cost_scope.json",
+      "blob": "f192f24a5e045e8cf355c090a65adebdb6fa6468",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_field_L",
+        "reported_sec_kWh_L",
+        "conditional_field_kWh",
+        "reported_sorbent_cost_USD_kg",
+        "sorbent_kg",
+        "conditional_sorbent_cost_USD",
+        "actual_installed_capex",
+        "actual_opex",
+        "actual_lifetime_qualified_L",
+        "actual_lcow",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -19044,6 +19218,21 @@
     "scripts/aw_m04cz_wu_dye_removal_not_potability.test.mjs": "4813f69dea62e1b9694b657c9ccd56002c0d0809",
     "docs/AW_G03CP_WU_SMALL_AREA_COST_DIMENSION_SCOPE.md": "1044c2ed12a83e6503facaaeb7cfd35516372226",
     "docs/aw_g03cp_wu_small_area_cost_dimension_scope.json": "26eabfa9c83ed351941901171233f98949b9cef0",
-    "scripts/aw_g03cp_wu_small_area_cost_dimension_scope.test.mjs": "809f7195c57e2f7e37304f9ac00a6d5c321cc2e7"
+    "scripts/aw_g03cp_wu_small_area_cost_dimension_scope.test.mjs": "809f7195c57e2f7e37304f9ac00a6d5c321cc2e7",
+    "docs/AW_M01DN_XU_FIELD_SCALE_DENOMINATOR.md": "c40fde93cf9f6792e037bc8ccbdea0ce566ddc26",
+    "docs/aw_m01dn_xu_field_scale_denominator.json": "9a3a04d23f015eb065256d1ab0c77235f1c97618",
+    "scripts/aw_m01dn_xu_field_scale_denominator.test.mjs": "59b97091679f923a029708ae68d6444eb9af6479",
+    "docs/AW_M02DP_XU_THEORETICAL_CYCLE_ROUNDING_SCOPE.md": "435a72d72d11001cc1c3f59373420e8cddc6921f",
+    "docs/aw_m02dp_xu_theoretical_cycle_rounding_scope.json": "5b44f7602233cc1cb672d009584fb5aa4e6b287a",
+    "scripts/aw_m02dp_xu_theoretical_cycle_rounding_scope.test.mjs": "4999e1e0238ff31229f4e3a2ea6add01e7ad8965",
+    "docs/AW_M03DT_XU_SINGLE_CYCLE_VS_MEASURED_DAY.md": "fce752693b76fcfd3d7d4dd138413e7236c04358",
+    "docs/aw_m03dt_xu_single_cycle_vs_measured_day.json": "909c789ec2161d84825214851ae7ca2f992475de",
+    "scripts/aw_m03dt_xu_single_cycle_vs_measured_day.test.mjs": "01c9536a097798d130b3e3aa8a18662764c9e90d",
+    "docs/AW_M04DA_XU_LITHIUM_AND_WATER_SAFETY_SCOPE.md": "9c72d87abde6206c96e0642b0fafed393a7e823a",
+    "docs/aw_m04da_xu_lithium_and_water_safety_scope.json": "7a2eb79dfd9c128fc90ba3be87501402da632f5c",
+    "scripts/aw_m04da_xu_lithium_and_water_safety_scope.test.mjs": "391203e8024fcafe16bb87884d051975fdbf3aff",
+    "docs/AW_G03CQ_XU_FIELD_ENERGY_MATERIAL_COST_SCOPE.md": "afa0e5aaebdc948c4e99e81425469cca70a14417",
+    "docs/aw_g03cq_xu_field_energy_material_cost_scope.json": "f192f24a5e045e8cf355c090a65adebdb6fa6468",
+    "scripts/aw_g03cq_xu_field_energy_material_cost_scope.test.mjs": "ca2b3b97804d41b1c6e1f302896cb795bee6e563"
   }
 }
