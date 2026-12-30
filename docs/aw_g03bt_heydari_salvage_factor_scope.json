@@ -1,0 +1,33 @@
+{
+  "id": "AW-G03BT",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Ali Heydari, Masoud Goharimanesh, Hossein Sahabi & Hassan Feizi (2026)",
+  "source": "https://doi.org/10.1016/j.egyr.2026.109889",
+  "rights": "Publisher Tables5/6 Eq8–9 visible, raw data and rights unverified.",
+  "access": "2026-12-30 ICT",
+  "T5_salvage": [
+    422.4,
+    640.4
+  ],
+  "T6_salvage": [
+    42.24,
+    64.04
+  ],
+  "SSF": 0.033,
+  "ASV": [
+    1.4,
+    2.11
+  ],
+  "conditional_T5_ASV": [
+    13.9392,
+    21.1332
+  ],
+  "conditional_T6_ASV": [
+    1.39392,
+    2.1133200000000003
+  ],
+  "actual_salvage_basis": null,
+  "actual_accepted_LCOW": null,
+  "accepted": null
+}

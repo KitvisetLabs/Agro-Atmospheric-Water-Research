@@ -982,3 +982,12 @@ Use [CITATION.cff](CITATION.cff) for the owner-led original research repository 
 - [AW-M04CC: Chemical cluster event counts are not water-volume or safety shares](docs/AW_M04CC_VARGAS_PREPRINT_EVENT_CLUSTER_SCOPE.md) — Chemical cluster event counts are not water-volume or safety shares.
 
 - [AW-G03BS: Reported annual cost factors and totals require reconciliation](docs/AW_G03BS_HEYDARI_ANNUALIZATION_TABLE_DISCREPANCY.md) — Reported annual cost factors and totals require reconciliation.
+
+## R63 water-machine evidence gates (2026-12-30 ICT)
+- [AW-M01CQ: PARK SOLAR COLLECTED MASS SCOPE](docs/AW_M01CQ_PARK_SOLAR_COLLECTED_MASS_SCOPE.md) — Tae Hui Park et al. (2026) [source](https://doi.org/10.1016/j.polymertesting.2026.109367); Retrieve raw paired days and actual area.
+- [AW-M02CR: LIU WHEEL PEAK DAILY ENERGY SCOPE](docs/AW_M02CR_LIU_WHEEL_PEAK_DAILY_ENERGY_SCOPE.md) — Zhengmiao Liu, Shuai Du, Zhen Zhang, Boxiong Jiang & Ruzhu Wang (2026) [source](https://doi.org/10.1016/j.device.2026.101361); Retrieve time-aligned water/energy and distinct parameter tests.
+- [AW-M03CW: PARK CYCLE RETENTION DISTINCT ENDPOINT](docs/AW_M03CW_PARK_CYCLE_RETENTION_DISTINCT_ENDPOINT.md) — Tae Hui Park et al. (2026) [source](https://doi.org/10.1016/j.polymertesting.2026.109367); Obtain cycle-wise actual liquid and uncertainty.
+- [AW-M04CD: PARK INORGANIC CENSOR AND MICROBIAL SCOPE](docs/AW_M04CD_PARK_INORGANIC_CENSOR_AND_MICROBIAL_SCOPE.md) — Tae Hui Park et al. (2026) [source](https://doi.org/10.1016/j.polymertesting.2026.109367); Retrieve replicate analytes and independent microbial panel.
+- [AW-G03BT: HEYDARI SALVAGE FACTOR SCOPE](docs/AW_G03BT_HEYDARI_SALVAGE_FACTOR_SCOPE.md) — Ali Heydari, Masoud Goharimanesh, Hossein Sahabi & Hassan Feizi (2026) [source](https://doi.org/10.1016/j.egyr.2026.109889); Clarify salvage basis, tariff timing and measured qualified annual volume.
+
+Five source-scope packets, accepted water/LCOW remains null.

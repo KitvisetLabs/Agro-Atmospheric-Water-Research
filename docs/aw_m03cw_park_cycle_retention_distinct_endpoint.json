@@ -1,0 +1,18 @@
+{
+  "id": "AW-M03CW",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Tae Hui Park et al. (2026)",
+  "source": "https://doi.org/10.1016/j.polymertesting.2026.109367",
+  "rights": "Publisher section3.3/Fig5 visible; supplemental raw data and exact reuse rights unverified.",
+  "access": "2026-12-30 ICT",
+  "cycles": 20,
+  "uptake_retained": 0.988,
+  "release_ratio_retained": 0.967,
+  "conditional_product": 0.9553959999999999,
+  "Li_retained": 0.975,
+  "Ti_retained": 1.003,
+  "actual_collected_retention": null,
+  "actual_long_term_life": null,
+  "accepted": null
+}

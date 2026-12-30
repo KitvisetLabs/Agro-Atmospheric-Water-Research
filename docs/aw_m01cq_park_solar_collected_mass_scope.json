@@ -1,0 +1,18 @@
+{
+  "id": "AW-M01CQ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Tae Hui Park et al. (2026)",
+  "source": "https://doi.org/10.1016/j.polymertesting.2026.109367",
+  "rights": "Publisher section3.3/Fig5 visible; supplemental raw data and exact reuse rights unverified.",
+  "access": "2026-12-30 ICT",
+  "n_days": 3,
+  "dry_g": 2,
+  "uptake_g_g": 1.77,
+  "collected_g_g": 0.97,
+  "conditional_collected_g": 1.94,
+  "ratio_means": 0.5480225988700564,
+  "reported_mean_yield": 0.552,
+  "actual_field_area_yield": null,
+  "accepted": null
+}

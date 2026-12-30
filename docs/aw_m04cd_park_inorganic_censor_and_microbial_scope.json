@@ -1,0 +1,26 @@
+{
+  "id": "AW-M04CD",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Tae Hui Park et al. (2026)",
+  "source": "https://doi.org/10.1016/j.polymertesting.2026.109367",
+  "rights": "Publisher section3.3/Fig5 visible; supplemental raw data and exact reuse rights unverified.",
+  "access": "2026-12-30 ICT",
+  "Al_upper_mg_L": 0.01,
+  "Al_operator": "<",
+  "Ti_before_after": [
+    0.011,
+    0.018
+  ],
+  "Li_before_after": [
+    0.242,
+    0.137
+  ],
+  "conditional_Ti_delta": 0.007,
+  "conditional_Li_delta": -0.105,
+  "TOC_mg_L": 14.9,
+  "actual_Al_mg_L": null,
+  "actual_microbiology": null,
+  "actual_potability": null,
+  "accepted": null
+}
