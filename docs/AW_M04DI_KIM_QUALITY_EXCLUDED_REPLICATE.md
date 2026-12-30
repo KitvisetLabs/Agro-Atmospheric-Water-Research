@@ -9,3 +9,5 @@ Table1 one widely discrepant observation omitted for TOC/K (2/3 retained); lower
 Machine-readable: [record](../docs/aw_m04di_kim_quality_excluded_replicate.json); [test](../scripts/aw_m04di_kim_quality_excluded_replicate.test.mjs). Reproduce: `node --test scripts/aw_m04di_kim_quality_excluded_replicate.test.mjs`. Arithmetic and null-boundary checks only. No original experiment, no water safety or device installation claim.
 
 Next: obtain matched-period gross/net/qualified water, demand, full energy and lifecycle cost; retain missing values as null. Crosswalk to Pangola/KC only as methodology, not outcome transfer.
+
+CI correction: first run 52789048441 revealed binary floating-point difference 0.16666666666666669 vs 0.16666666666666666. Exact integer hundredths check plus tight numerical comparison verifies the same source relationship; no evidence relaxation, accepted remains null.
