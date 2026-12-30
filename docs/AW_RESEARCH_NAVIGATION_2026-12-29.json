@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "0bcd38b29b20c5f5f6a9f522107457d90cb316d8",
-  "coverage": "615 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "e4b707c6505c47e99ec72aac093adca5f191fca0",
+  "coverage": "620 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -7394,6 +7394,66 @@
       ],
       "scripts": [
         "scripts/aw_g03db_hamidi_cost_rate_unit_conflict.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01DZ",
+      "program": "AW-M01",
+      "document": "docs/AW_M01DZ_ABDELWADOOD_IMPUTATION_DENOMINATOR.md",
+      "records": [
+        "docs/aw_m01dz_abdelwadood_imputation_denominator.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01dz_abdelwadood_imputation_denominator.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02EB",
+      "program": "AW-M02",
+      "document": "docs/AW_M02EB_ABDELWADOOD_WINTER_PAIRED_SCOPE.md",
+      "records": [
+        "docs/aw_m02eb_abdelwadood_winter_paired_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02eb_abdelwadood_winter_paired_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03EF",
+      "program": "AW-M03",
+      "document": "docs/AW_M03EF_ABDELWADOOD_NAMEPLATE_AVAILABILITY.md",
+      "records": [
+        "docs/aw_m03ef_abdelwadood_nameplate_availability.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03ef_abdelwadood_nameplate_availability.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04DM",
+      "program": "AW-M04",
+      "document": "docs/AW_M04DM_ABDELWADOOD_QUALITY_IMPUTATION_SCOPE.md",
+      "records": [
+        "docs/aw_m04dm_abdelwadood_quality_imputation_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04dm_abdelwadood_quality_imputation_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03DC",
+      "program": "AW-G03",
+      "document": "docs/AW_G03DC_ABDELWADOOD_QUALIFIED_COST_REVERSAL.md",
+      "records": [
+        "docs/aw_g03dc_abdelwadood_qualified_cost_reversal.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03dc_abdelwadood_qualified_cost_reversal.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -19505,6 +19565,123 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01dz_abdelwadood_imputation_denominator.json",
+      "blob": "bbfe7a2dcf034a7f0ee0b2fa108b4e762d90aac9",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "approx_entries",
+        "approx_confident_estimates",
+        "approx_fallback_estimates",
+        "conditional_estimates_sum",
+        "conditional_confident_share",
+        "conditional_share_against_entries",
+        "conditional_numeric_residual",
+        "actual_measured_fraction",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02eb_abdelwadood_winter_paired_scope.json",
+      "blob": "02f2afad6683dd48cdce09e289e38e8962860638",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "coastal_avg_lh",
+        "desert_avg_lh",
+        "reported_avg_kw_both",
+        "conditional_coastal_sec",
+        "conditional_desert_sec",
+        "actual_aggregate_sec",
+        "whole_skid_scope_reported",
+        "raw_paired_series_retrieved",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03ef_abdelwadood_nameplate_availability.json",
+      "blob": "61fb98ae306c61c9cb7b1cad8e173263b5b9e058",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "nominal_l_day",
+        "reported_coastal_lh",
+        "reported_desert_lh",
+        "conditional_coastal_day",
+        "conditional_desert_day",
+        "synthetic_availability",
+        "conditional_desert_peak_days",
+        "actual_duty_fraction",
+        "actual_year_yield",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04dm_abdelwadood_quality_imputation_scope.json",
+      "blob": "e048a63d29262bab791aff023765b51ce41465f5",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "gross_separate_instrumentation",
+        "net_product_metric_reported",
+        "paired_pre_post_sampling_reported",
+        "water_quality_channel_imputation",
+        "actual_potability_panel_rows_retrieved",
+        "accepted_qualified_volume",
+        "site_quality",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03dc_abdelwadood_qualified_cost_reversal.json",
+      "blob": "5a7e45ec9c09a7dc0c6cb88bc30dfe071b876437",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "conditional_coastal_sec",
+        "conditional_desert_sec",
+        "synthetic_tariff",
+        "synthetic_qualified_fraction",
+        "conditional_cost_full_coastal",
+        "conditional_cost_full_desert",
+        "conditional_cost_half_desert",
+        "actual_paid_tariff",
+        "actual_lcow",
+        "actual_qualified_volume",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -21361,6 +21538,21 @@
     "scripts/aw_m04dl_hamidi_pretreatment_stage_scope.test.mjs": "12e4b697ae228b1b0e5060e3dbc86ce25022e33d",
     "docs/AW_G03DB_HAMIDI_COST_RATE_UNIT_CONFLICT.md": "29dcc2915a0ea74fc5e4df6f69ca3591a2a534cb",
     "docs/aw_g03db_hamidi_cost_rate_unit_conflict.json": "929df93f210f651859eb7de5a043e50112c640a2",
-    "scripts/aw_g03db_hamidi_cost_rate_unit_conflict.test.mjs": "f5c46a3c8d10fc69d29f7d3df1ec52686583b8c4"
+    "scripts/aw_g03db_hamidi_cost_rate_unit_conflict.test.mjs": "f5c46a3c8d10fc69d29f7d3df1ec52686583b8c4",
+    "docs/AW_M01DZ_ABDELWADOOD_IMPUTATION_DENOMINATOR.md": "0fcd7ee43968bdd2d3cc92710376b1b5040f4c1f",
+    "docs/aw_m01dz_abdelwadood_imputation_denominator.json": "bbfe7a2dcf034a7f0ee0b2fa108b4e762d90aac9",
+    "scripts/aw_m01dz_abdelwadood_imputation_denominator.test.mjs": "1cbbcf97dca0bb36ffbd72d09d1de4274ccec088",
+    "docs/AW_M02EB_ABDELWADOOD_WINTER_PAIRED_SCOPE.md": "53ba50e7ecbae7171a9b4cc35bcafa3f8a9bb3dc",
+    "docs/aw_m02eb_abdelwadood_winter_paired_scope.json": "02f2afad6683dd48cdce09e289e38e8962860638",
+    "scripts/aw_m02eb_abdelwadood_winter_paired_scope.test.mjs": "08ddc0383f5f62a7f96065ab8b81dc29937d185d",
+    "docs/AW_M03EF_ABDELWADOOD_NAMEPLATE_AVAILABILITY.md": "091d25d42045a07f25f9d7147c8fc569c2a4ab80",
+    "docs/aw_m03ef_abdelwadood_nameplate_availability.json": "61fb98ae306c61c9cb7b1cad8e173263b5b9e058",
+    "scripts/aw_m03ef_abdelwadood_nameplate_availability.test.mjs": "30c31cdf2491c7981f497f353fa89f9cdb60e88c",
+    "docs/AW_M04DM_ABDELWADOOD_QUALITY_IMPUTATION_SCOPE.md": "585f0f31ba97e03769f095636ccc8b716ff0a0e9",
+    "docs/aw_m04dm_abdelwadood_quality_imputation_scope.json": "e048a63d29262bab791aff023765b51ce41465f5",
+    "scripts/aw_m04dm_abdelwadood_quality_imputation_scope.test.mjs": "df3f8b7afc5012f56598549dfa0b647c3c5fbf5d",
+    "docs/AW_G03DC_ABDELWADOOD_QUALIFIED_COST_REVERSAL.md": "7fde477f51e07b96d7998741d1b8676f9e32bd34",
+    "docs/aw_g03dc_abdelwadood_qualified_cost_reversal.json": "5a7e45ec9c09a7dc0c6cb88bc30dfe071b876437",
+    "scripts/aw_g03dc_abdelwadood_qualified_cost_reversal.test.mjs": "91af7a8a84330298919beb74e33aed6e1d52a040"
   }
 }
