@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "7fbe8009f19201a3c80f3bd61aad6d446c2ddba7",
-  "coverage": "419 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "6206deca7073f84ef13de3da61f3fcc0a4232475",
+  "coverage": "424 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -5042,6 +5042,66 @@
       ],
       "scripts": [
         "scripts/aw_g03bo_luo_process_sec_overhead_sensitivity.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01CM",
+      "program": "AW-M01",
+      "document": "docs/AW_M01CM_LIU_RADIATIVE_HYBRID_DAILY_ENDPOINT_SCOPE.md",
+      "records": [
+        "docs/aw_m01cm_liu_radiative_hybrid_daily_endpoint_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01cm_liu_radiative_hybrid_daily_endpoint_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02CN",
+      "program": "AW-M02",
+      "document": "docs/AW_M02CN_GUO_RADIANT_UTILIZATION_RELATIVE_SCOPE.md",
+      "records": [
+        "docs/aw_m02cn_guo_radiant_utilization_relative_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02cn_guo_radiant_utilization_relative_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03CS",
+      "program": "AW-M03",
+      "document": "docs/AW_M03CS_GUO_HOURLY_FIELD_TRANSFER_SCOPE.md",
+      "records": [
+        "docs/aw_m03cs_guo_hourly_field_transfer_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03cs_guo_hourly_field_transfer_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04BZ",
+      "program": "AW-M04",
+      "document": "docs/AW_M04BZ_LUO_UNTESTED_CONDENSATE_ANALYTE_SCOPE.md",
+      "records": [
+        "docs/aw_m04bz_luo_untested_condensate_analyte_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04bz_luo_untested_condensate_analyte_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03BP",
+      "program": "AW-G03",
+      "document": "docs/AW_G03BP_GUO_SEASONAL_COST_TIE_SCOPE.md",
+      "records": [
+        "docs/aw_g03bp_guo_seasonal_cost_tie_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03bp_guo_seasonal_cost_tie_scope.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -12551,6 +12611,109 @@
         "actual_cost",
         "accepted"
       ]
+    },
+    {
+      "path": "docs/aw_m01cm_liu_radiative_hybrid_daily_endpoint_scope.json",
+      "blob": "2929f977a863d5d166915d84252c1fa9455740b0",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_outdoor_daily_kg_m2",
+        "reported_average_daily_kg_m2",
+        "conditional_ratio",
+        "actual_number_days",
+        "actual_dew_share",
+        "actual_sorption_share",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_m02cn_guo_radiant_utilization_relative_scope.json",
+      "blob": "c0def531c7344b74e15c9dc8605de2650343ec07",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_initial_pct",
+        "reported_optimized_pct",
+        "irradiance_kW_m2",
+        "conditional_pp",
+        "conditional_relative_fraction",
+        "actual_whole_system_SEC",
+        "actual_accepted_energy",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_m03cs_guo_hourly_field_transfer_scope.json",
+      "blob": "22349a95dddcaea676bf72e547fd7c9f7f7976b9",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_RH_pct",
+        "reported_hourly_L_m2",
+        "conditional_24h_L_m2",
+        "reported_field_season_daily_L_m2",
+        "actual_matched_hours",
+        "actual_field_to_lab_efficiency",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_m04bz_luo_untested_condensate_analyte_scope.json",
+      "blob": "419d325f3dde9d389b6b65e8e56a12c17ae8682f",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_liquid_collection",
+        "reported_unmeasured_classes",
+        "actual_independent_results",
+        "actual_potability",
+        "actual_intended_use_clearance",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_g03bp_guo_seasonal_cost_tie_scope.json",
+      "blob": "41a76601cbc7d64700fa6db99748f561b64e02d9",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_summer_daily_L_m2",
+        "reported_autumn_daily_L_m2",
+        "conditional_equal_cost_raw_ratio",
+        "synthetic_summer_acceptance",
+        "synthetic_autumn_acceptance",
+        "conditional_summer_accepted",
+        "conditional_autumn_accepted",
+        "actual_season_accepted_fraction",
+        "actual_LCOW",
+        "accepted"
+      ]
     }
   ],
   "snapshot_blob_index": {
@@ -13819,6 +13982,21 @@
     "scripts/aw_m04by_schunk_uranium_well_range_scope.test.mjs": "e3fdecc001c51c34784f15c00e8015207144e72c",
     "docs/AW_G03BO_LUO_PROCESS_SEC_OVERHEAD_SENSITIVITY.md": "55d96750fd7f3975f2d7ef7d3f8b48328ce234c8",
     "docs/aw_g03bo_luo_process_sec_overhead_sensitivity.json": "9501cc85ff462d2ce31acfbc957d29f773712890",
-    "scripts/aw_g03bo_luo_process_sec_overhead_sensitivity.test.mjs": "5cb6124251de179defe2e21a16ea470d9973779c"
+    "scripts/aw_g03bo_luo_process_sec_overhead_sensitivity.test.mjs": "5cb6124251de179defe2e21a16ea470d9973779c",
+    "docs/AW_M01CM_LIU_RADIATIVE_HYBRID_DAILY_ENDPOINT_SCOPE.md": "2f8a63bc338ed07a371e7a52bcddf6c5be72f1f1",
+    "docs/aw_m01cm_liu_radiative_hybrid_daily_endpoint_scope.json": "2929f977a863d5d166915d84252c1fa9455740b0",
+    "scripts/aw_m01cm_liu_radiative_hybrid_daily_endpoint_scope.test.mjs": "9022d20bd61f610a6192cc09feb85779588bde57",
+    "docs/AW_M02CN_GUO_RADIANT_UTILIZATION_RELATIVE_SCOPE.md": "0cc887ad36ca2308719fd60cd27132ccf37c0c4f",
+    "docs/aw_m02cn_guo_radiant_utilization_relative_scope.json": "c0def531c7344b74e15c9dc8605de2650343ec07",
+    "scripts/aw_m02cn_guo_radiant_utilization_relative_scope.test.mjs": "165b51897e7eeb4f10118bea515fc02105a8345a",
+    "docs/AW_M03CS_GUO_HOURLY_FIELD_TRANSFER_SCOPE.md": "3615e23a375c76c4b1e1f3a33b6723603f8b16aa",
+    "docs/aw_m03cs_guo_hourly_field_transfer_scope.json": "22349a95dddcaea676bf72e547fd7c9f7f7976b9",
+    "scripts/aw_m03cs_guo_hourly_field_transfer_scope.test.mjs": "17ae931bf63483372e8419b08a681c3f763d3e90",
+    "docs/AW_M04BZ_LUO_UNTESTED_CONDENSATE_ANALYTE_SCOPE.md": "7c41153f2b4093d60166b4097835b54c2a6a622e",
+    "docs/aw_m04bz_luo_untested_condensate_analyte_scope.json": "419d325f3dde9d389b6b65e8e56a12c17ae8682f",
+    "scripts/aw_m04bz_luo_untested_condensate_analyte_scope.test.mjs": "9c0bd3c9ecbeb77c9534f417243e1e8bacd6288b",
+    "docs/AW_G03BP_GUO_SEASONAL_COST_TIE_SCOPE.md": "0bdd5b5b6ddd3fecc9176cb84e892a9cf5fd163f",
+    "docs/aw_g03bp_guo_seasonal_cost_tie_scope.json": "41a76601cbc7d64700fa6db99748f561b64e02d9",
+    "scripts/aw_g03bp_guo_seasonal_cost_tie_scope.test.mjs": "52dee798c45d21485f23646d72e4ee18b8d7395b"
   }
 }
