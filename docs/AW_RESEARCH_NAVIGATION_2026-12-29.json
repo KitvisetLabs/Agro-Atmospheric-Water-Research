@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "848041595f3e1ac13fe284db8af2fb87d832e233",
-  "coverage": "484 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "77ef960d7f05adfff690f2e00c760625ee017bb3",
+  "coverage": "489 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -5822,6 +5822,66 @@
       ],
       "scripts": [
         "scripts/aw_g03cb_aloraini_dcf_replay_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01CZ",
+      "program": "AW-M01",
+      "document": "docs/AW_M01CZ_NIE_DUAL_MODE_BASELINE_SCOPE.md",
+      "records": [
+        "docs/aw_m01cz_nie_dual_mode_baseline_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01cz_nie_dual_mode_baseline_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02DA",
+      "program": "AW-M02",
+      "document": "docs/AW_M02DA_MATZEN_ELECTRIC_CYCLE_SCOPE.md",
+      "records": [
+        "docs/aw_m02da_matzen_electric_cycle_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02da_matzen_electric_cycle_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03DF",
+      "program": "AW-M03",
+      "document": "docs/AW_M03DF_ZHONG_FILM_LAG_SCOPE.md",
+      "records": [
+        "docs/aw_m03df_zhong_film_lag_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03df_zhong_film_lag_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04CM",
+      "program": "AW-M04",
+      "document": "docs/AW_M04CM_HAN_ORGANIC_CENSOR_SCOPE.md",
+      "records": [
+        "docs/aw_m04cm_han_organic_censor_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04cm_han_organic_censor_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03CC",
+      "program": "AW-G03",
+      "document": "docs/AW_G03CC_ALORAINI_DCF_NAIVE_SOLAR_SCOPE.md",
+      "records": [
+        "docs/aw_g03cc_aloraini_dcf_naive_solar_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03cc_aloraini_dcf_naive_solar_scope.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -14836,6 +14896,131 @@
         "actual_LCOW",
         "accepted"
       ]
+    },
+    {
+      "path": "docs/aw_m01cz_nie_dual_mode_baseline_scope.json",
+      "blob": "81a1cd862533f497a41e98e9f5886f6d4c65e24f",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_hourly_kg_m2",
+        "reported_gain_over_bare_fraction",
+        "reported_night_factor_over_RC",
+        "reported_condensation_efficiency",
+        "reported_accelerated_UV_h",
+        "conditional_bare_hourly_kg_m2",
+        "conditional_full24h_kg_m2",
+        "actual_24h_window",
+        "actual_lifetime_years",
+        "actual_qualified_volume",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_m02da_matzen_electric_cycle_scope.json",
+      "blob": "63a3725cd3f51ea0b92663778c04a38728a62535",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_footprint_m2",
+        "reported_specific_L_m2_cycle",
+        "reported_electric_Wh_L",
+        "reported_thermal_efficiency_frac",
+        "conditional_L_cycle",
+        "conditional_electric_Wh_cycle_outer",
+        "actual_paired_cycle_energy",
+        "actual_thermal_input",
+        "actual_qualified_output",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_m03df_zhong_film_lag_scope.json",
+      "blob": "0ecf34da103445e4b75c8623bf38e6acba190b64",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_film_thickness_mm",
+        "reported_lag_min",
+        "reference_thickness_mm",
+        "conditional_normalized_lag_min",
+        "conditional_D_cm2_s",
+        "conditional_D_ratio",
+        "actual_intrinsic_molecular_diffusion",
+        "actual_condensed_yield",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_m04cm_han_organic_censor_scope.json",
+      "blob": "71c9ef7103738734a7b5220ad55a3165ba1dbe31",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_TOC_upper_mg_L",
+        "reported_TOC_relation",
+        "reported_glycerol_vapor_FTIR_non_detect",
+        "reported_glycerol_GCMS_non_detect",
+        "reported_ICP_scope",
+        "conditional_TOC_interval_mg_L",
+        "actual_TOC_numeric",
+        "actual_detection_limits",
+        "actual_microbial_status",
+        "actual_potability",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_g03cc_aloraini_dcf_naive_solar_scope.json",
+      "blob": "05d17ab9e4699567f261980d173aa1cdfdc1340b",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_optimal_gross_L_year",
+        "reported_naive_gross_L_year",
+        "reported_solar_gross_L_year",
+        "reported_optimal_capex_SAR",
+        "reported_battery_component_SAR",
+        "reported_opex_SAR_year",
+        "reported_replacement_year",
+        "reported_discount",
+        "reported_deg",
+        "reported_availability",
+        "reported_life_year",
+        "reported_naive_LCOW",
+        "reported_solar_LCOW",
+        "conditional_naive_LCOW",
+        "conditional_solar_LCOW",
+        "conditional_relative_reduction",
+        "actual_equal_cost_accounting",
+        "actual_accepted_LCOW",
+        "accepted"
+      ]
     }
   ],
   "snapshot_blob_index": {
@@ -16299,6 +16484,21 @@
     "scripts/aw_m04cl_hoseinzadeh_turbidity_scope.test.mjs": "4dde1e99dd7534e6349f7f98e303a6eecbe113a5",
     "docs/AW_G03CB_ALORAINI_DCF_REPLAY_SCOPE.md": "5138ae63ba3788c91e654546c24a8e74cbac5d30",
     "docs/aw_g03cb_aloraini_dcf_replay_scope.json": "ae5de0366ccf6fe095e430be2f955348b4d3fccb",
-    "scripts/aw_g03cb_aloraini_dcf_replay_scope.test.mjs": "ef4bdd83251ee7058152f3d60af1021304712ff8"
+    "scripts/aw_g03cb_aloraini_dcf_replay_scope.test.mjs": "ef4bdd83251ee7058152f3d60af1021304712ff8",
+    "docs/AW_M01CZ_NIE_DUAL_MODE_BASELINE_SCOPE.md": "9620d09d3191a9f947c0059e80f9a16ae20b4d00",
+    "docs/aw_m01cz_nie_dual_mode_baseline_scope.json": "81a1cd862533f497a41e98e9f5886f6d4c65e24f",
+    "scripts/aw_m01cz_nie_dual_mode_baseline_scope.test.mjs": "7377e89e009cb9013bd1ac917cc47d559c822232",
+    "docs/AW_M02DA_MATZEN_ELECTRIC_CYCLE_SCOPE.md": "ea0ee1c0f7f6eaf8169cc81fde874826558b54f5",
+    "docs/aw_m02da_matzen_electric_cycle_scope.json": "63a3725cd3f51ea0b92663778c04a38728a62535",
+    "scripts/aw_m02da_matzen_electric_cycle_scope.test.mjs": "da9f402118ecc3baecf2879e6713d3b2f6e8aceb",
+    "docs/AW_M03DF_ZHONG_FILM_LAG_SCOPE.md": "eb008e4244d4221fe08e198be6656b4ddc7599f3",
+    "docs/aw_m03df_zhong_film_lag_scope.json": "0ecf34da103445e4b75c8623bf38e6acba190b64",
+    "scripts/aw_m03df_zhong_film_lag_scope.test.mjs": "bf1b5c7ea9cd27bafb499101c55d1f5b7b442822",
+    "docs/AW_M04CM_HAN_ORGANIC_CENSOR_SCOPE.md": "d1a6b121532eda0a20d64a16e617d1fca4c4786d",
+    "docs/aw_m04cm_han_organic_censor_scope.json": "71c9ef7103738734a7b5220ad55a3165ba1dbe31",
+    "scripts/aw_m04cm_han_organic_censor_scope.test.mjs": "813ca823c31656abd8a50fff4b78d9fa0d5ef378",
+    "docs/AW_G03CC_ALORAINI_DCF_NAIVE_SOLAR_SCOPE.md": "63d48baa95c742c277bf12b82c978f9f764ac277",
+    "docs/aw_g03cc_aloraini_dcf_naive_solar_scope.json": "05d17ab9e4699567f261980d173aa1cdfdc1340b",
+    "scripts/aw_g03cc_aloraini_dcf_naive_solar_scope.test.mjs": "77d27deb01731eee7b3724e3e32bae13f74dd23f"
   }
 }

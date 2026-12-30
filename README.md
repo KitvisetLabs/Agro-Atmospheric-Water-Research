@@ -1058,7 +1058,7 @@ Navigation R68 source snapshot `370bd966b8ce87bce3a44befef7e46fe8d0096a6`: 469 p
 
 Five source-scope packets; accepted water/LCOW remains null.
 
-Navigation R71 source snapshot `848041595f3e1ac13fe284db8af2fb87d832e233`: 484 packets, 486 record paths and 1,461 pinned files. [Machine navigation](docs/AW_RESEARCH_NAVIGATION_2026-12-29.json).
+Navigation R72 source snapshot `77ef960d7f05adfff690f2e00c760625ee017bb3`: 489 packets, 491 record paths and 1,476 pinned files. [Machine navigation](docs/AW_RESEARCH_NAVIGATION_2026-12-29.json).
 
 ## 2026-12-30 R70 machine evidence
 - [AW-M01CX: li fog transfer scope](docs/AW_M01CX_LI_FOG_TRANSFER_SCOPE.md) — Dingchen Li, Enhao Wei, Chuan Li, Yong Yang, Menghan Xiao, Xiangen Zhao & Yaping Du (2026); [primary](https://doi.org/10.1038/s41545-026-00680-6); scope-only, accepted null.
