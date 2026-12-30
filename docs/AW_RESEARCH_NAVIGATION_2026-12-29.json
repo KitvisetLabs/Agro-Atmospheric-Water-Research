@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "18db04ff958b2567327ab64319b11ff6fe8d50e4",
-  "coverage": "334 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "63ae35ed3010ad2e06e45756984a60d5be7d5903",
+  "coverage": "339 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -4022,6 +4022,66 @@
       ],
       "scripts": [
         "scripts/aw_g03ax_heat_recovery_accepted_break_even.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01BV",
+      "program": "AW-M01",
+      "document": "docs/AW_M01BV_FOG_FIBER_GEOMETRY_CONFOUND.md",
+      "records": [
+        "docs/aw_m01bv_fog_fiber_geometry_confound.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01bv_fog_fiber_geometry_confound.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02BW",
+      "program": "AW-M02",
+      "document": "docs/AW_M02BW_TEC_RECIRCULATION_RECOVERY_SCOPE.md",
+      "records": [
+        "docs/aw_m02bw_tec_recirculation_recovery_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02bw_tec_recirculation_recovery_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03CB",
+      "program": "AW-M03",
+      "document": "docs/AW_M03CB_CELLULOSE_AEROGEL_AREA_HOURS.md",
+      "records": [
+        "docs/aw_m03cb_cellulose_aerogel_area_hours.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03cb_cellulose_aerogel_area_hours.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04BI",
+      "program": "AW-M04",
+      "document": "docs/AW_M04BI_ATACAMA_FOG_EVENT_WEIGHT_SCOPE.md",
+      "records": [
+        "docs/aw_m04bi_atacama_fog_event_weight_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04bi_atacama_fog_event_weight_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03AY",
+      "program": "AW-G03",
+      "document": "docs/AW_G03AY_TEC_ACCEPTED_ELECTRICITY_FLOOR.md",
+      "records": [
+        "docs/aw_g03ay_tec_accepted_electricity_floor.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03ay_tec_accepted_electricity_floor.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -9569,6 +9629,116 @@
         "actual_cost"
       ],
       "declared_status": "in_progress_source_scope"
+    },
+    {
+      "path": "docs/aw_m01bv_fog_fiber_geometry_confound.json",
+      "blob": "1c8ffd5df7b7384b0f878abbc48466cc1ab73973",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "source",
+        "authors",
+        "access",
+        "rights",
+        "diameter_um",
+        "derived",
+        "field_yield",
+        "matched_projected_area_yield",
+        "accepted"
+      ],
+      "declared_status": "IN_PROGRESS_SOURCE_AND_DERIVED"
+    },
+    {
+      "path": "docs/aw_m02bw_tec_recirculation_recovery_scope.json",
+      "blob": "ddceae9c5c543acb4d0a9a7cc00a99ff03a61173",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "source",
+        "authors",
+        "access",
+        "rights",
+        "T_C",
+        "RH_pct",
+        "max_yield_ml_h",
+        "max_yield_gate_pct",
+        "max_yield_V",
+        "recovery_at_max_yield_pct",
+        "max_recovery_pct",
+        "max_recovery_gate_pct",
+        "SEC_kWh_L",
+        "derived",
+        "accepted",
+        "actual_long_run"
+      ],
+      "declared_status": "IN_PROGRESS_SOURCE_AND_DERIVED"
+    },
+    {
+      "path": "docs/aw_m03cb_cellulose_aerogel_area_hours.json",
+      "blob": "c030956915c025071f7b29232904ffe9aa086c25",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "source",
+        "authors",
+        "access",
+        "rights",
+        "days",
+        "total_g",
+        "reported_g_m2_h",
+        "lab_uptake_g_g",
+        "lab_RH_pct",
+        "lab_cycles",
+        "derived",
+        "actual_area_m2",
+        "actual_active_hours",
+        "accepted"
+      ],
+      "declared_status": "IN_PROGRESS_SOURCE_AND_DERIVED"
+    },
+    {
+      "path": "docs/aw_m04bi_atacama_fog_event_weight_scope.json",
+      "blob": "fb6e8c775fedfffb0457645da2a02e571c17fb78",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "source",
+        "authors",
+        "access",
+        "rights",
+        "event_count",
+        "cluster_counts",
+        "parameters",
+        "derived",
+        "actual_volume_fraction",
+        "accepted"
+      ],
+      "declared_status": "IN_PROGRESS_SOURCE_AND_DERIVED"
+    },
+    {
+      "path": "docs/aw_g03ay_tec_accepted_electricity_floor.json",
+      "blob": "3975cfb762d69da7e5c9eecb26a9fa3e995f10f3",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "source",
+        "authors",
+        "access",
+        "rights",
+        "gross_SEC_kWh_L",
+        "synthetic_tariff_THB_kWh",
+        "synthetic_accepted_fractions",
+        "derived",
+        "actual_tariff",
+        "actual_accepted_fraction",
+        "actual_LCOW"
+      ],
+      "declared_status": "IN_PROGRESS_SOURCE_AND_DERIVED"
     }
   ],
   "snapshot_blob_index": {
@@ -10582,6 +10752,21 @@
     "scripts/aw_m04bh_bolivia_table_quality_contradiction.test.mjs": "55daea052c4b7afc3610fb9673c3c4b198e450c0",
     "docs/AW_G03AX_HEAT_RECOVERY_ACCEPTED_BREAK_EVEN.md": "9400e8a327b8e065da111eb7ba738ae63b403a34",
     "docs/aw_g03ax_heat_recovery_accepted_break_even.json": "71f19d8c981c978f63223c8e993330c073b4a3d4",
-    "scripts/aw_g03ax_heat_recovery_accepted_break_even.test.mjs": "a6d644d7ed826f5683c52ea34d9220bf3e004255"
+    "scripts/aw_g03ax_heat_recovery_accepted_break_even.test.mjs": "a6d644d7ed826f5683c52ea34d9220bf3e004255",
+    "docs/AW_M01BV_FOG_FIBER_GEOMETRY_CONFOUND.md": "01eab72558fa1c21da3a44da8800335f134ea84a",
+    "docs/aw_m01bv_fog_fiber_geometry_confound.json": "1c8ffd5df7b7384b0f878abbc48466cc1ab73973",
+    "scripts/aw_m01bv_fog_fiber_geometry_confound.test.mjs": "633bd971c926aac3d4069dc9ac01a7292b804e92",
+    "docs/AW_M02BW_TEC_RECIRCULATION_RECOVERY_SCOPE.md": "6a69b1a0b5225f7b04bc998ba9c49d9a0c771c5a",
+    "docs/aw_m02bw_tec_recirculation_recovery_scope.json": "ddceae9c5c543acb4d0a9a7cc00a99ff03a61173",
+    "scripts/aw_m02bw_tec_recirculation_recovery_scope.test.mjs": "cd782d2e0459f51012aaade128e25364782ad723",
+    "docs/AW_M03CB_CELLULOSE_AEROGEL_AREA_HOURS.md": "0718c7d133ce77543a9bbc29b4a3ccbb3bd52e1b",
+    "docs/aw_m03cb_cellulose_aerogel_area_hours.json": "c030956915c025071f7b29232904ffe9aa086c25",
+    "scripts/aw_m03cb_cellulose_aerogel_area_hours.test.mjs": "e5febe66f4fee7642cbb30101b24a554773b53ef",
+    "docs/AW_M04BI_ATACAMA_FOG_EVENT_WEIGHT_SCOPE.md": "d40a030513ededc76abbee9bb73c80d27b3ea3ff",
+    "docs/aw_m04bi_atacama_fog_event_weight_scope.json": "fb6e8c775fedfffb0457645da2a02e571c17fb78",
+    "scripts/aw_m04bi_atacama_fog_event_weight_scope.test.mjs": "60576050cfb2688263aa79f3212fff7b0f1737b4",
+    "docs/AW_G03AY_TEC_ACCEPTED_ELECTRICITY_FLOOR.md": "43b70b9a8d31b167e1536b6d4751437258ada3d6",
+    "docs/aw_g03ay_tec_accepted_electricity_floor.json": "3975cfb762d69da7e5c9eecb26a9fa3e995f10f3",
+    "scripts/aw_g03ay_tec_accepted_electricity_floor.test.mjs": "cfa67ca1245decf85a667eaaa0f6aaef5b78c9f7"
   }
 }
