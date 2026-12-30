@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "bc2532b9b3c5f21c53ed994a59f117c5cdfa7f16",
-  "coverage": "354 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "9280a48891853702080d9951204e8436bfd4b6d2",
+  "coverage": "359 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -4262,6 +4262,66 @@
       ],
       "scripts": [
         "scripts/aw_g03bb_te_review_capacity_cost_unit.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01BZ",
+      "program": "AW-M01",
+      "document": "docs/AW_M01BZ_AL_BAHA_FOG_DAY_DENOMINATOR.md",
+      "records": [
+        "docs/aw_m01bz_al_baha_fog_day_denominator.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01bz_al_baha_fog_day_denominator.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02CA",
+      "program": "AW-M02",
+      "document": "docs/AW_M02CA_PALOMBA_HOUR_YEAR_CONDENSATION_SCOPE.md",
+      "records": [
+        "docs/aw_m02ca_palomba_hour_year_condensation_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02ca_palomba_hour_year_condensation_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03CF",
+      "program": "AW-M03",
+      "document": "docs/AW_M03CF_FENG_HYBRID_YIELD_ENERGY_DENOMINATOR.md",
+      "records": [
+        "docs/aw_m03cf_feng_hybrid_yield_energy_denominator.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03cf_feng_hybrid_yield_energy_denominator.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04BM",
+      "program": "AW-M04",
+      "document": "docs/AW_M04BM_PADCL_QUALITY_AND_POWER_SCOPE.md",
+      "records": [
+        "docs/aw_m04bm_padcl_quality_and_power_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04bm_padcl_quality_and_power_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03BC",
+      "program": "AW-G03",
+      "document": "docs/AW_G03BC_AL_BAHA_COST_FOG_DUTY_SCOPE.md",
+      "records": [
+        "docs/aw_g03bc_al_baha_cost_fog_duty_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03bc_al_baha_cost_fog_duty_scope.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -10306,6 +10366,120 @@
         "actual_LCOW"
       ],
       "declared_status": "IN_PROGRESS_SOURCE_AND_DERIVED"
+    },
+    {
+      "path": "docs/aw_m01bz_al_baha_fog_day_denominator.json",
+      "blob": "b79865b2836bc5f4b5d24f62de3ceaddb90f6cb5",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "weeks",
+        "fog_days",
+        "estimated_fog_day_L_m2",
+        "synthetic_nofog_L_m2",
+        "derived",
+        "actual_collected",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_m02ca_palomba_hour_year_condensation_scope.json",
+      "blob": "d824f7e7e3cc3647f8f892802dda71d1f7524ac3",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "highlights_yearly_L_kg",
+        "section_6_1_hourly_L_kg",
+        "section_6_1_yearly_L_kg",
+        "reported_condensation_efficiency",
+        "desorption_heat_kWh_per_desorbed_L",
+        "derived",
+        "actual_yearly_liquid",
+        "actual_total_energy",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_m03cf_feng_hybrid_yield_energy_denominator.json",
+      "blob": "ddc2798c07d75084785707967ce8b98b2dc99045",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "baseline_yield_kg_day",
+        "baseline_SEC_kWh_kg",
+        "baseline_RH_pct",
+        "hybrid_yield_kg_day",
+        "hybrid_SEC_kWh_kg",
+        "hybrid_hours",
+        "day_night_electricity_ratio",
+        "derived",
+        "actual_paid_electricity",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_m04bm_padcl_quality_and_power_scope.json",
+      "blob": "f3150ccab47263dd31b43b3a8f7ab7a04016f79c",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "uptake_g_g",
+        "uptake_RH_pct",
+        "adsorption_hours",
+        "release_fraction",
+        "release_minutes",
+        "reported_field_L_m2_day",
+        "power_W_m2",
+        "quality_measured_class",
+        "derived",
+        "actual_electricity_Wh",
+        "actual_quality_table",
+        "actual_net_drained_liquid",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_g03bc_al_baha_cost_fog_duty_scope.json",
+      "blob": "b31ad92b3df11aed714aafab8d6bdca5731804b1",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "source_cost_USD_L",
+        "source_initial_mesh_USD_m2",
+        "estimated_fog_day_L_m2",
+        "fog_days",
+        "campaign_days",
+        "derived",
+        "actual_paid_cost",
+        "actual_cost_period",
+        "actual_LCOW",
+        "accepted"
+      ]
     }
   ],
   "snapshot_blob_index": {
@@ -11379,6 +11553,21 @@
     "scripts/aw_m04bl_delta_barrage_sample_and_campaign_scope.test.mjs": "f878033f4a7dddb893798e50f854a4cbf12e5f25",
     "docs/AW_G03BB_TE_REVIEW_CAPACITY_COST_UNIT.md": "4d62ebfaad8ca50af83947a7e6628822833d1931",
     "docs/aw_g03bb_te_review_capacity_cost_unit.json": "282c416de6c44f3ad93600a818a87fe294f3489d",
-    "scripts/aw_g03bb_te_review_capacity_cost_unit.test.mjs": "81e65d6466cd857eeeeffe27d07f591233de93ab"
+    "scripts/aw_g03bb_te_review_capacity_cost_unit.test.mjs": "81e65d6466cd857eeeeffe27d07f591233de93ab",
+    "docs/AW_M01BZ_AL_BAHA_FOG_DAY_DENOMINATOR.md": "41f9d662a33c787c4552daa76155f98f29b3c713",
+    "docs/aw_m01bz_al_baha_fog_day_denominator.json": "b79865b2836bc5f4b5d24f62de3ceaddb90f6cb5",
+    "scripts/aw_m01bz_al_baha_fog_day_denominator.test.mjs": "6cea2382283c0b8b3833aa08e87e3773d77b0ed9",
+    "docs/AW_M02CA_PALOMBA_HOUR_YEAR_CONDENSATION_SCOPE.md": "3fca0b3ee8f132b6a7fff9423916bdaeb18a5065",
+    "docs/aw_m02ca_palomba_hour_year_condensation_scope.json": "d824f7e7e3cc3647f8f892802dda71d1f7524ac3",
+    "scripts/aw_m02ca_palomba_hour_year_condensation_scope.test.mjs": "f22305c7d3034bb27adc8f2ffbb86b53480a27ab",
+    "docs/AW_M03CF_FENG_HYBRID_YIELD_ENERGY_DENOMINATOR.md": "e92ac575b8e16e9f4e8fae38abffcbb1e271f5c3",
+    "docs/aw_m03cf_feng_hybrid_yield_energy_denominator.json": "ddc2798c07d75084785707967ce8b98b2dc99045",
+    "scripts/aw_m03cf_feng_hybrid_yield_energy_denominator.test.mjs": "594db929c6b4e2e1272a2a6e6be122e818a78b8c",
+    "docs/AW_M04BM_PADCL_QUALITY_AND_POWER_SCOPE.md": "99e624361c22d7d1aa48db7dbbd4c7b6fefc04d2",
+    "docs/aw_m04bm_padcl_quality_and_power_scope.json": "f3150ccab47263dd31b43b3a8f7ab7a04016f79c",
+    "scripts/aw_m04bm_padcl_quality_and_power_scope.test.mjs": "b24f72fdb8a66ebd099590c4415c2cb7412229fe",
+    "docs/AW_G03BC_AL_BAHA_COST_FOG_DUTY_SCOPE.md": "5d0e1929f9c6d69da21f0ad063056d2a23a8acd9",
+    "docs/aw_g03bc_al_baha_cost_fog_duty_scope.json": "b31ad92b3df11aed714aafab8d6bdca5731804b1",
+    "scripts/aw_g03bc_al_baha_cost_fog_duty_scope.test.mjs": "6e2ec2c4af42b0d71e2eac1ce42317816820e95f"
   }
 }
