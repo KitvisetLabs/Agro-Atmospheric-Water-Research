@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "34e7fa9e6caa98fbeb44f7a9d078f34be22bb655",
-  "coverage": "505 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "2e7f2b10f1133e14b234c179aa38052cb2e00659",
+  "coverage": "510 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -6074,6 +6074,66 @@
       ],
       "scripts": [
         "scripts/aw_g03cf_khalifa_conceptual_lca_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01DD",
+      "program": "AW-M01",
+      "document": "docs/AW_M01DD_LI_BUILDING_SIMULATED_YIELD_BOUNDARY.md",
+      "records": [
+        "docs/aw_m01dd_li_building_simulated_yield_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01dd_li_building_simulated_yield_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02DF",
+      "program": "AW-M02",
+      "document": "docs/AW_M02DF_LI_AUXILIARY_ENERGY_DENOMINATOR.md",
+      "records": [
+        "docs/aw_m02df_li_auxiliary_energy_denominator.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02df_li_auxiliary_energy_denominator.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03DJ",
+      "program": "AW-M03",
+      "document": "docs/AW_M03DJ_LI_MODULE_CYCLE_COUNT_SCOPE.md",
+      "records": [
+        "docs/aw_m03dj_li_module_cycle_count_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03dj_li_module_cycle_count_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04CQ",
+      "program": "AW-M04",
+      "document": "docs/AW_M04CQ_LI_CHROMIUM_WATER_QUALITY_HOLD.md",
+      "records": [
+        "docs/aw_m04cq_li_chromium_water_quality_hold.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04cq_li_chromium_water_quality_hold.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03CG",
+      "program": "AW-G03",
+      "document": "docs/AW_G03CG_LI_BUILDING_PRELIMINARY_LCOW_SCOPE.md",
+      "records": [
+        "docs/aw_g03cg_li_building_preliminary_lcow_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03cg_li_building_preliminary_lcow_scope.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -15611,6 +15671,121 @@
         "actual_paid_LCOW",
         "accepted"
       ]
+    },
+    {
+      "path": "docs/aw_m01dd_li_building_simulated_yield_boundary.json",
+      "blob": "0da51cf776c874a31f20fa339e6413dc2d558f35",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_experiment_desorption_C",
+        "reported_simulation_desorption_C",
+        "reported_simulated_yields_kg_m2_day",
+        "reported_component_RMS_error_max_pct",
+        "conditional_high_low_ratio",
+        "actual_80C_field_output",
+        "actual_full_machine_validation",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_m02df_li_auxiliary_energy_denominator.json",
+      "blob": "20c3ed6557b16810723e9947e4daa6e9de8c4125",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_aux_kWh_m3",
+        "reported_simulated_yield",
+        "conditional_aux_80_to_50",
+        "conditional_aux_60_vs_70_reduction",
+        "conditional_yield_60_vs_70_reduction",
+        "conditional_80_aux_kWh_L",
+        "actual_collector_thermal_energy",
+        "actual_paired_net_SEC",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_m03dj_li_module_cycle_count_scope.json",
+      "blob": "3b7c551ea7a3b56b07f88016806162f8ebacce94",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_module_count",
+        "reported_horizon_h",
+        "reported_complete_cycles_per_module",
+        "reported_comparison_cycles_per_day",
+        "conditional_cycles_per_module_day",
+        "conditional_system_events_per_day",
+        "reported_high_count_partial_cycles",
+        "actual_complete_cycle_convention",
+        "actual_adsorbent_mass_per_cycle",
+        "actual_collected_output",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_m04cq_li_chromium_water_quality_hold.json",
+      "blob": "a1eafc389125a41c08933f60b8196be740953f4e",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_material",
+        "reported_proposed_roof_area_m2",
+        "reported_projected_daily_kg",
+        "source_future_chromium_containment",
+        "actual_chromium_concentration",
+        "actual_species_speciation",
+        "actual_microbiology",
+        "actual_local_potability",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_g03cg_li_building_preliminary_lcow_scope.json",
+      "blob": "1ece7cf2478a33efb7be2d42e95c0823aec34fe0",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_lifespan_assumed_years",
+        "reported_PVT_area_m2",
+        "reported_capacity_factor",
+        "reported_model_LCOW_USD_m3",
+        "conditional_USD_L",
+        "reported_projected_roof_area_m2",
+        "reported_high_yield_kg_m2_day",
+        "conditional_scaled_kg_day",
+        "conditional_capacity_factor_day_equivalents",
+        "actual_installed_capex",
+        "actual_life",
+        "actual_usable_LCOW",
+        "accepted"
+      ]
     }
   ],
   "snapshot_blob_index": {
@@ -17137,6 +17312,21 @@
     "scripts/aw_m04cp_khalifa_retention_leachage_scope.test.mjs": "3f5d5f6f4efdc81a40e5fb5196175c6514247dae",
     "docs/AW_G03CF_KHALIFA_CONCEPTUAL_LCA_BOUNDARY.md": "efcb1d5ff47ce2e6b73afc023434db7a9f750180",
     "docs/aw_g03cf_khalifa_conceptual_lca_boundary.json": "5a08280486275ac5a8e5e48ecc30e56428acd31d",
-    "scripts/aw_g03cf_khalifa_conceptual_lca_boundary.test.mjs": "29b52fa07cb98c0f4e4eaf07b225cf1d08bbfbd6"
+    "scripts/aw_g03cf_khalifa_conceptual_lca_boundary.test.mjs": "29b52fa07cb98c0f4e4eaf07b225cf1d08bbfbd6",
+    "docs/AW_M01DD_LI_BUILDING_SIMULATED_YIELD_BOUNDARY.md": "c045b15682045c5151f0835fd5e0e8d5fdef8653",
+    "docs/aw_m01dd_li_building_simulated_yield_boundary.json": "0da51cf776c874a31f20fa339e6413dc2d558f35",
+    "scripts/aw_m01dd_li_building_simulated_yield_boundary.test.mjs": "f732d17864c9cd9618769bba55e8f377e57f7b33",
+    "docs/AW_M02DF_LI_AUXILIARY_ENERGY_DENOMINATOR.md": "d028a08ed0bd3b1dfc4c00ee97f7366b8d786fac",
+    "docs/aw_m02df_li_auxiliary_energy_denominator.json": "20c3ed6557b16810723e9947e4daa6e9de8c4125",
+    "scripts/aw_m02df_li_auxiliary_energy_denominator.test.mjs": "cd9f1aec78a7df2513c4afbc43233dd8e0502cad",
+    "docs/AW_M03DJ_LI_MODULE_CYCLE_COUNT_SCOPE.md": "86552134522253bd8bc7d4fc63c3fa599c12a364",
+    "docs/aw_m03dj_li_module_cycle_count_scope.json": "3b7c551ea7a3b56b07f88016806162f8ebacce94",
+    "scripts/aw_m03dj_li_module_cycle_count_scope.test.mjs": "02a2c64d5dcc3f3c1b3a708f45414ebbcf8c2ebf",
+    "docs/AW_M04CQ_LI_CHROMIUM_WATER_QUALITY_HOLD.md": "98f27ef96e6099f3bd0ff6f01aa908a75bade5c7",
+    "docs/aw_m04cq_li_chromium_water_quality_hold.json": "a1eafc389125a41c08933f60b8196be740953f4e",
+    "scripts/aw_m04cq_li_chromium_water_quality_hold.test.mjs": "019920ad25ea2d958cda37dc880040af3987bdc4",
+    "docs/AW_G03CG_LI_BUILDING_PRELIMINARY_LCOW_SCOPE.md": "7e61663283f7ae89490b45e578b39f1bfd22fc49",
+    "docs/aw_g03cg_li_building_preliminary_lcow_scope.json": "1ece7cf2478a33efb7be2d42e95c0823aec34fe0",
+    "scripts/aw_g03cg_li_building_preliminary_lcow_scope.test.mjs": "2d4af94308c46367ef446de9ecfce71782ce28c6"
   }
 }
