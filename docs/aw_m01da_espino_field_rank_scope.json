@@ -1,0 +1,43 @@
+{
+  "id": "AW-M01DA",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Rafael Espino, Aaron Llanos, Mario Aylas, Harold Castro, Franz Carrasco & Mauricio Matos (2026)",
+  "source": "https://doi.org/10.48084/etasr.20234",
+  "rights": "Primary CC BY 4.0 PDF, original arithmetic, no raw trial records.",
+  "access": "2026-12-30 ICT",
+  "reported_n": [
+    16,
+    16,
+    15
+  ],
+  "reported_C_min_mL_h": [
+    7.5,
+    5,
+    6.7
+  ],
+  "reported_TEC_max_mL_h": [
+    3.5,
+    2.8,
+    4.7
+  ],
+  "reported_U_water": [
+    256,
+    256,
+    225
+  ],
+  "reported_U_SEC": [
+    0,
+    0,
+    0
+  ],
+  "conditional_minimum_group_gaps_mL_h": [
+    4,
+    2.2,
+    2
+  ],
+  "actual_individual_pairs": null,
+  "actual_other_climate": null,
+  "actual_qualified_output": null,
+  "accepted": null
+}

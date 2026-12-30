@@ -1,0 +1,51 @@
+{
+  "id": "AW-M02DB",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Rafael Espino, Aaron Llanos, Mario Aylas, Harold Castro, Franz Carrasco & Mauricio Matos (2026)",
+  "source": "https://doi.org/10.48084/etasr.20234",
+  "rights": "Primary CC BY 4.0 PDF, source facts and arithmetic only.",
+  "access": "2026-12-30 ICT",
+  "reported_n": [
+    16,
+    16,
+    15
+  ],
+  "reported_nominal_hours": [
+    12,
+    4,
+    3
+  ],
+  "reported_C_mean_mL_h": [
+    11.6,
+    11.9,
+    15.6
+  ],
+  "reported_TEC_mean_mL_h": [
+    2.1,
+    2,
+    2.7
+  ],
+  "reported_C_SEC": [
+    6.38,
+    4.85,
+    3.3
+  ],
+  "reported_TEC_SEC": [
+    23.74,
+    24.54,
+    19.83
+  ],
+  "conditional_nominal_total_h": 301,
+  "conditional_C_nominal_mL": 3690.7999999999997,
+  "conditional_TEC_nominal_mL": 652.7,
+  "conditional_sec_ratio": [
+    3.7210031347962382,
+    5.0597938144329895,
+    6.009090909090909
+  ],
+  "actual_total_volume": null,
+  "actual_pooled_SEC": null,
+  "actual_accepted_output": null,
+  "accepted": null
+}

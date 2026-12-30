@@ -1,0 +1,27 @@
+{
+  "id": "AW-M03DG",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Ning An, Wenxuan Zhang, Hengtong Liu, Yuzhao Cui, Zhining Wang, Jieshan Qiu & Qian Li (2026)",
+  "source": "https://doi.org/10.1016/j.watres.2026.126293",
+  "rights": "Primary publisher abstract/section preview; exact raw data and license not retrieved.",
+  "access": "2026-12-30 ICT",
+  "reported_equilibrium_uptake_g_g": [
+    1.21,
+    4.53
+  ],
+  "reported_equilibrium_h": 10,
+  "reported_release_frac": 0.86,
+  "reported_release_min": 30,
+  "reported_sorbent_area_daily_L": 5.31,
+  "conditional_release_if_matched_g_g": [
+    1.0406,
+    3.8958000000000004
+  ],
+  "conditional_cycle_h": 10.5,
+  "conditional_nominal_cycles_day": 2.2857142857142856,
+  "actual_matched_uptake_release": null,
+  "actual_sorbent_loading_kg_m2": null,
+  "actual_qualified_output": null,
+  "accepted": null
+}

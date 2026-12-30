@@ -1,0 +1,28 @@
+{
+  "id": "AW-M04CN",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Thomas Merlet, Amira Doggaz, Yan Ulanowski, Stéphane Laporte, Mohamed Ali Abid & Bérengère Lebental (2026)",
+  "source": "https://doi.org/10.1016/j.hazadv.2026.101521",
+  "rights": "Primary publisher OA source; exact CC subtype not verified; original combinatorial arithmetic.",
+  "access": "2026-12-30 ICT",
+  "reported_pairs_n": [
+    4,
+    6
+  ],
+  "reported_spearman_rho": [
+    0.9,
+    0.83
+  ],
+  "reported_p_upper": 0.001,
+  "conditional_exact_no_tie_two_sided_min_p": [
+    0.08333333333333333,
+    0.002777777777777778
+  ],
+  "reported_organic_fraction_upper": 0.01,
+  "actual_original_test_method": null,
+  "actual_raw_pairs": null,
+  "actual_sensor_clearance": null,
+  "actual_potability": null,
+  "accepted": null
+}
