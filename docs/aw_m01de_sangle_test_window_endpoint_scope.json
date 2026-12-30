@@ -1,0 +1,34 @@
+{
+  "id": "AW-M01DE",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Pankaj Sangle, Kamalkishor Ambhore, Rushikesh Pawar, Unnati Nagargoje, Alemu Workie Kebede, Himadri Majumder (2026)",
+  "source": "https://doi.org/10.1007/s42452-026-08467-7",
+  "rights": "CC BY-NC-ND 4.0 version of record; citations, numerical facts and our independent calculations only, no article table, adapted text or figures imported.",
+  "access": "2026-12-30 ICT",
+  "reported_trial_minutes": 60,
+  "reported_const_RH_pct": 60,
+  "reported_temp_endpoints_C": [
+    25,
+    35
+  ],
+  "reported_temp_yield_endpoints_mL_h": [
+    10,
+    22
+  ],
+  "reported_const_temp_C": 30,
+  "reported_RH_endpoints_pct": [
+    40,
+    80
+  ],
+  "reported_RH_yield_endpoints_mL_h": [
+    8,
+    24
+  ],
+  "conditional_temp_ratio": 2.2,
+  "conditional_RH_ratio": 3,
+  "conditional_peak_24h_L": 0.576,
+  "actual_all_day_duration": null,
+  "actual_annual_usable_yield": null,
+  "accepted": null
+}

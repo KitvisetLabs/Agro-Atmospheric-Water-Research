@@ -1,0 +1,17 @@
+{
+  "id": "AW-M04CR",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Pankaj Sangle, Kamalkishor Ambhore, Rushikesh Pawar, Unnati Nagargoje, Alemu Workie Kebede, Himadri Majumder (2026)",
+  "source": "https://doi.org/10.1007/s42452-026-08467-7",
+  "rights": "CC BY-NC-ND 4.0 version of record; citations, numerical facts and our independent calculations only, no article table, adapted text or figures imported.",
+  "access": "2026-12-30 ICT",
+  "reported_TDS_upper_ppm": 150,
+  "reported_filtered_scope": true,
+  "actual_TDS_sample_rows": null,
+  "actual_microbial": null,
+  "actual_specific_ions": null,
+  "actual_organics": null,
+  "actual_drinking_clearance": null,
+  "accepted": null
+}

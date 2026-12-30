@@ -1,0 +1,24 @@
+{
+  "id": "AW-M03DK",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Cagri Kutlu, Mehmet Tahir Erdinc, Emmanuel Tapia-Brito (2026)",
+  "source": "https://doi.org/10.65582/aifsc.2026.015",
+  "rights": "Primary public CC BY 4.0 PDF p11; independent arithmetic and invented hourly controls; no apparatus reconstruction.",
+  "access": "2026-12-30 ICT",
+  "reported_cumulative_relative_discrepancy": -0.06,
+  "reported_scope": "test-specific cumulative, formal uncertainty not supported",
+  "synthetic_observed": [
+    1,
+    1
+  ],
+  "synthetic_model": [
+    0.2,
+    1.68
+  ],
+  "conditional_cumulative_ratio": 0.94,
+  "actual_hourly_error": null,
+  "actual_interval_coverage": null,
+  "actual_full_energy_closure": null,
+  "accepted": null
+}

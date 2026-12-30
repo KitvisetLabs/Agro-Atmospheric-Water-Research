@@ -1,0 +1,23 @@
+{
+  "id": "AW-G03CH",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Pankaj Sangle, Kamalkishor Ambhore, Rushikesh Pawar, Unnati Nagargoje, Alemu Workie Kebede, Himadri Majumder (2026)",
+  "source": "https://doi.org/10.1007/s42452-026-08467-7",
+  "rights": "CC BY-NC-ND 4.0 version of record; citations, numerical facts and our independent calculations only, no article table, adapted text or figures imported.",
+  "access": "2026-12-30 ICT",
+  "reported_peak_mL_h": 24,
+  "reported_estimated_L_kWh": 0.38,
+  "reported_battery_V": 12,
+  "reported_battery_Ah": 8,
+  "conditional_sec_kWh_L": 2.6315789473684212,
+  "conditional_paired_peak_W": 63.1578947368421,
+  "conditional_nameplate_Wh": 96,
+  "conditional_ideal_duration_h": 1.52,
+  "cost_table_currency": "INR",
+  "actual_cost_table_values": null,
+  "actual_matched_power": null,
+  "actual_battery_usable_Wh": null,
+  "actual_paid_LCOW": null,
+  "accepted": null
+}

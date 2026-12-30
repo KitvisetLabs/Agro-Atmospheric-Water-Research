@@ -1,0 +1,33 @@
+{
+  "id": "AW-M02DG",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Pankaj Sangle, Kamalkishor Ambhore, Rushikesh Pawar, Unnati Nagargoje, Alemu Workie Kebede, Himadri Majumder (2026)",
+  "source": "https://doi.org/10.1007/s42452-026-08467-7",
+  "rights": "CC BY-NC-ND 4.0 version of record; citations, numerical facts and our independent calculations only, no article table, adapted text or figures imported.",
+  "access": "2026-12-30 ICT",
+  "reported_T_C": 30,
+  "reported_RH_pct": [
+    40,
+    80
+  ],
+  "reported_aggregate_cooling_delta_C": [
+    10,
+    12
+  ],
+  "reported_low_RH_yield_mL_h": 8,
+  "magnus_a": 17.27,
+  "magnus_b": 237.7,
+  "conditional_Dew_C": [
+    14.906017647682631,
+    26.16040500259631
+  ],
+  "conditional_cold_surface_C": [
+    18,
+    20
+  ],
+  "actual_matched_low_RH_surface": null,
+  "actual_exhaust_condition": null,
+  "actual_source_resolution": null,
+  "accepted": null
+}
