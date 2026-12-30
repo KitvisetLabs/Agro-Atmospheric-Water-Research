@@ -922,3 +922,13 @@ Use [CITATION.cff](CITATION.cff) for the owner-led original research repository 
 - [AW-M04BW: First flush nitrate and steady-state samples from different fog events](docs/AW_M04BW_SCHUNK_FIRST_FLUSH_EVENT_SCOPE.md) — First flush nitrate and steady-state samples from different fog events.
 
 - [AW-G03BM: Dual mesh quantity multipliers vs total installed cost](docs/AW_G03BM_SCHUNK_DUAL_MESH_FULL_COST_SENSITIVITY.md) — Dual mesh quantity multipliers vs total installed cost.
+
+- [AW-M01CK: Mesh position model selection does not establish universal position independence](docs/AW_M01CK_SCHUNK_POSITION_MODEL_SELECTION_SCOPE.md) — Mesh position model selection does not establish universal position independence.
+
+- [AW-M02CL: Water inventory range versus half-release time range](docs/AW_M02CL_PARK_PREHUMIDITY_RELEASE_TIME_SCOPE.md) — Water inventory range versus half-release time range.
+
+- [AW-M03CQ: Zeolite membrane electric prototype: sorbent versus system mass](docs/AW_M03CQ_BAI_EMM8_SORBENT_MASS_DENOMINATOR.md) — Zeolite membrane electric prototype: sorbent versus system mass.
+
+- [AW-M04BX: Aluminum source narrative and tabular guideline mismatch](docs/AW_M04BX_SCHUNK_ALUMINUM_SOURCE_SCOPE.md) — Aluminum source narrative and tabular guideline mismatch.
+
+- [AW-G03BN: Donated analytical testing is not zero lifecycle cost](docs/AW_G03BN_SCHUNK_DONATED_TEST_COST_SCOPE.md) — Donated analytical testing is not zero lifecycle cost.

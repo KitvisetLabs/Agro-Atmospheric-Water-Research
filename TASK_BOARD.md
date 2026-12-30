@@ -905,3 +905,13 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M04BW IN_PROGRESS: [First flush nitrate and steady-state samples from different fog events](docs/AW_M04BW_SCHUNK_FIRST_FLUSH_EVENT_SCOPE.md); Qualified event-paired organic/inorganic/microbiological sampling and independent intended-use acceptance.
 
 - AW-G03BM IN_PROGRESS: [Dual mesh quantity multipliers vs total installed cost](docs/AW_G03BM_SCHUNK_DUAL_MESH_FULL_COST_SENSITIVITY.md); Obtain paid cost breakdown, matched service and quality-accepted water without assuming donated inputs.
+
+- AW-M01CK IN_PROGRESS: [Mesh position model selection does not establish universal position independence](docs/AW_M01CK_SCHUNK_POSITION_MODEL_SELECTION_SCOPE.md); Matched site/mesh replication with independent position effects and accepted yield.
+
+- AW-M02CL IN_PROGRESS: [Water inventory range versus half-release time range](docs/AW_M02CL_PARK_PREHUMIDITY_RELEASE_TIME_SCOPE.md); Paired inventory, elapsed-cycle time, metered auxiliary energy and liquid collection.
+
+- AW-M03CQ IN_PROGRESS: [Zeolite membrane electric prototype: sorbent versus system mass](docs/AW_M03CQ_BAI_EMM8_SORBENT_MASS_DENOMINATOR.md); Retrieve primary figure5 source data, exact sorbent/composite/system mass, duty and actual metered energy.
+
+- AW-M04BX IN_PROGRESS: [Aluminum source narrative and tabular guideline mismatch](docs/AW_M04BX_SCHUNK_ALUMINUM_SOURCE_SCOPE.md); Retrieve precise applicable intended-use standard and qualified event-paired sampling.
+
+- AW-G03BN IN_PROGRESS: [Donated analytical testing is not zero lifecycle cost](docs/AW_G03BN_SCHUNK_DONATED_TEST_COST_SCOPE.md); Obtain paid testing quote and actual intended-use qualifying yield, independent economic and cash accounting.

@@ -1,0 +1,32 @@
+{
+  "id": "AW-M04BX",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "IN_PROGRESS",
+  "authors": "Christian Schunk, Peter Trautwein, Herbert Hruschka, Ernst Frost, Leslie Dodson, Aissa Derhem, Jamila Bargach & Annette Menzel (2018)",
+  "source": "https://doi.org/10.4209/aaqr.2016.12.0528",
+  "rights": "Primary AAQR PDF https://aaqr.org/articles/aaqr-16-12-fog-0528.pdf, publisher copyright, reuse terms unverified; selected facts and independent arithmetic. pp243,246. Table3 p251.",
+  "access": "2026-12-30 ICT",
+  "first_Al_mg_L": [
+    0.035,
+    0.11,
+    0.28,
+    0.11,
+    0.094,
+    0.29
+  ],
+  "steady_Al_mg_L": [
+    0.013,
+    0.022,
+    0.037,
+    0.029,
+    0.011,
+    0.037
+  ],
+  "table_guideline": null,
+  "first_max": 0.29,
+  "steady_max": 0.037,
+  "conditional_max_ratio": 7.837837837837838,
+  "paired_events": false,
+  "actual_regulatory_status": null,
+  "accepted": null
+}

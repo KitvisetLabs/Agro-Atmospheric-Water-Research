@@ -1,0 +1,25 @@
+{
+  "id": "AW-M03CQ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "IN_PROGRESS",
+  "authors": "Zhaoyuan Bai, Ziteng An, Han Han, Dingyu Wang, Jiaxing Xu & Tingxian Li (2026)",
+  "source": "https://doi.org/10.1038/s44221-026-00649-2",
+  "rights": "Nature Water publisher-indexed abstract https://www.nature.com/articles/s44221-026-00649-2; full article/supplement inaccessible in this pass, reuse terms not verified.",
+  "access": "2026-12-30 ICT",
+  "reported_electric_productivity_g_g_day": 13.79,
+  "reported_denominator": "sorbent",
+  "synthetic_sorbent_mass_fractions": [
+    0.25,
+    0.5,
+    0.75
+  ],
+  "conditional_system_productivity_g_g_day": [
+    3.4475,
+    6.895,
+    10.3425
+  ],
+  "actual_fraction": null,
+  "actual_electric_SEC": null,
+  "actual_solar_productivity": null,
+  "accepted": null
+}

@@ -1313,3 +1313,18 @@ R55 overlap note: AW-M02CI in R54 repeated the forced/natural comparator arithme
 
 ## 2026-12-30 — AW-G03BM Dual mesh quantity multipliers vs total installed cost
 - [Dual mesh quantity multipliers vs total installed cost](docs/AW_G03BM_SCHUNK_DUAL_MESH_FULL_COST_SENSITIVITY.md): Christian Schunk, Peter Trautwein, Herbert Hruschka, Ernst Frost, Leslie Dodson, Aissa Derhem, Jamila Bargach & Annette Menzel (2018); source and original conditional arithmetic, actual acceptance unknown. Dedicated test.
+
+## 2026-12-30 — AW-M01CK Mesh position model selection does not establish universal position independence
+- [Mesh position model selection does not establish universal position independence](docs/AW_M01CK_SCHUNK_POSITION_MODEL_SELECTION_SCOPE.md): Christian Schunk, Peter Trautwein, Herbert Hruschka, Ernst Frost, Leslie Dodson, Aissa Derhem, Jamila Bargach & Annette Menzel (2018); source and original conditional arithmetic, no actual accepted water. Dedicated test.
+
+## 2026-12-30 — AW-M02CL Water inventory range versus half-release time range
+- [Water inventory range versus half-release time range](docs/AW_M02CL_PARK_PREHUMIDITY_RELEASE_TIME_SCOPE.md): Tae Hui Park, In Beom Heo, Jin Man Kim et al. (2026); source and original conditional arithmetic, no actual accepted water. Dedicated test.
+
+## 2026-12-30 — AW-M03CQ Zeolite membrane electric prototype: sorbent versus system mass
+- [Zeolite membrane electric prototype: sorbent versus system mass](docs/AW_M03CQ_BAI_EMM8_SORBENT_MASS_DENOMINATOR.md): Zhaoyuan Bai, Ziteng An, Han Han, Dingyu Wang, Jiaxing Xu & Tingxian Li (2026); source and original conditional arithmetic, no actual accepted water. Dedicated test.
+
+## 2026-12-30 — AW-M04BX Aluminum source narrative and tabular guideline mismatch
+- [Aluminum source narrative and tabular guideline mismatch](docs/AW_M04BX_SCHUNK_ALUMINUM_SOURCE_SCOPE.md): Christian Schunk, Peter Trautwein, Herbert Hruschka, Ernst Frost, Leslie Dodson, Aissa Derhem, Jamila Bargach & Annette Menzel (2018); source and original conditional arithmetic, no actual accepted water. Dedicated test.
+
+## 2026-12-30 — AW-G03BN Donated analytical testing is not zero lifecycle cost
+- [Donated analytical testing is not zero lifecycle cost](docs/AW_G03BN_SCHUNK_DONATED_TEST_COST_SCOPE.md): Christian Schunk, Peter Trautwein, Herbert Hruschka, Ernst Frost, Leslie Dodson, Aissa Derhem, Jamila Bargach & Annette Menzel (2018); source and original conditional arithmetic, no actual accepted water. Dedicated test.

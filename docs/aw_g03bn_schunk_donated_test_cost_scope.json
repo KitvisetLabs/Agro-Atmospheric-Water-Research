@@ -1,0 +1,25 @@
+{
+  "id": "AW-G03BN",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "IN_PROGRESS",
+  "authors": "Christian Schunk, Peter Trautwein, Herbert Hruschka, Ernst Frost, Leslie Dodson, Aissa Derhem, Jamila Bargach & Annette Menzel (2018)",
+  "source": "https://doi.org/10.4209/aaqr.2016.12.0528",
+  "rights": "Primary AAQR PDF https://aaqr.org/articles/aaqr-16-12-fog-0528.pdf, publisher copyright, reuse terms unverified; selected facts and independent arithmetic. pp243,246. Acknowledgments pp251–252.",
+  "access": "2026-12-30 ICT",
+  "reported_analysis_free_to_researchers": true,
+  "actual_paid_market_cost": null,
+  "synthetic_service_cost": 100,
+  "synthetic_accept_L": 1000,
+  "synthetic_testing_costs": [
+    0,
+    25,
+    50
+  ],
+  "conditional_cost_per_L": [
+    0.1,
+    0.125,
+    0.15
+  ],
+  "actual_accepted_LCOW": null,
+  "accepted": null
+}

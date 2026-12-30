@@ -1,0 +1,31 @@
+{
+  "id": "AW-M02CL",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "IN_PROGRESS",
+  "authors": "Tae Hui Park, In Beom Heo, Jin Man Kim et al. (2026)",
+  "source": "https://doi.org/10.1016/j.polymertesting.2026.109367",
+  "rights": "CC BY4 publisher §3.3 [article](https://www.sciencedirect.com/science/article/pii/S0142941826002849), Fig S10/Table S5 referenced, individual rows not retrieved.",
+  "access": "2026-12-30 ICT",
+  "pre_RH": [
+    30,
+    50,
+    70,
+    90
+  ],
+  "inventory_g_g_range": [
+    0.63,
+    2.5
+  ],
+  "half_release_minutes_range": [
+    33.8,
+    39.5
+  ],
+  "residual_pct_range": [
+    4,
+    12
+  ],
+  "inventory_range_ratio": 3.9682539682539684,
+  "time_range_ratio": 1.168639053254438,
+  "actual_condensate": null,
+  "accepted": null
+}

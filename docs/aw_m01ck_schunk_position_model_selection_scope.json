@@ -1,0 +1,35 @@
+{
+  "id": "AW-M01CK",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "IN_PROGRESS",
+  "authors": "Christian Schunk, Peter Trautwein, Herbert Hruschka, Ernst Frost, Leslie Dodson, Aissa Derhem, Jamila Bargach & Annette Menzel (2018)",
+  "source": "https://doi.org/10.4209/aaqr.2016.12.0528",
+  "rights": "Primary AAQR PDF https://aaqr.org/articles/aaqr-16-12-fog-0528.pdf, publisher copyright, reuse terms unverified; selected facts and independent arithmetic. pp243,246. §3.2 p247.",
+  "access": "2026-12-30 ICT",
+  "event_AIC": [
+    -771.05,
+    -795.25
+  ],
+  "event_BIC": [
+    -662.48,
+    -705.48
+  ],
+  "day_AIC": [
+    -367.16,
+    -391.37
+  ],
+  "day_BIC": [
+    -264.79,
+    -306.7
+  ],
+  "conditional_delta_AIC": [
+    24.2,
+    24.21
+  ],
+  "conditional_delta_BIC": [
+    43,
+    41.91
+  ],
+  "actual_universal_independence": null,
+  "accepted": null
+}
