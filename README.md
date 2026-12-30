@@ -1057,3 +1057,5 @@ Navigation R68 source snapshot `370bd966b8ce87bce3a44befef7e46fe8d0096a6`: 469 p
 - [AW-G03BZ: ALORAINI DISPATCH ACCOUNTING COMPARATOR SCOPE](docs/AW_G03BZ_ALORAINI_DISPATCH_ACCOUNTING_COMPARATOR_SCOPE.md) — Saleh A. Aloraini (2026) [source](https://doi.org/10.1016/j.dwt.2026.101957); Independently compare equal accounting and source time horizon; code/data rights separate, measured usable liters and paid cost required.
 
 Five source-scope packets; accepted water/LCOW remains null.
+
+Navigation R69 source snapshot `3e35d943cfeeb1d8bfb9e3f5ec3bc65bcaff2faf`: 474 packets, 476 record paths and 1,431 pinned files. [Machine navigation](docs/AW_RESEARCH_NAVIGATION_2026-12-29.json).

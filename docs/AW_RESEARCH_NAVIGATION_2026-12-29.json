@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "370bd966b8ce87bce3a44befef7e46fe8d0096a6",
-  "coverage": "469 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "3e35d943cfeeb1d8bfb9e3f5ec3bc65bcaff2faf",
+  "coverage": "474 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -5642,6 +5642,66 @@
       ],
       "scripts": [
         "scripts/aw_g03by_six_day_contiguous_startup_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01CW",
+      "program": "AW-M01",
+      "document": "docs/AW_M01CW_ALKHAWLANI_HYBRID_WATER_INPUT_SCOPE.md",
+      "records": [
+        "docs/aw_m01cw_alkhawlani_hybrid_water_input_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01cw_alkhawlani_hybrid_water_input_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02CX",
+      "program": "AW-M02",
+      "document": "docs/AW_M02CX_ALORAINI_MODELED_HOUR_COVERAGE_SCOPE.md",
+      "records": [
+        "docs/aw_m02cx_aloraini_modeled_hour_coverage_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02cx_aloraini_modeled_hour_coverage_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03DC",
+      "program": "AW-M03",
+      "document": "docs/AW_M03DC_SADEK_SILICA_GEL_ENERGY_DENOMINATOR.md",
+      "records": [
+        "docs/aw_m03dc_sadek_silica_gel_energy_denominator.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03dc_sadek_silica_gel_energy_denominator.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04CJ",
+      "program": "AW-M04",
+      "document": "docs/AW_M04CJ_HOSEINZADEH_CONDENSATE_OVERLAP_SCOPE.md",
+      "records": [
+        "docs/aw_m04cj_hoseinzadeh_condensate_overlap_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04cj_hoseinzadeh_condensate_overlap_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03BZ",
+      "program": "AW-G03",
+      "document": "docs/AW_G03BZ_ALORAINI_DISPATCH_ACCOUNTING_COMPARATOR_SCOPE.md",
+      "records": [
+        "docs/aw_g03bz_aloraini_dispatch_accounting_comparator_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03bz_aloraini_dispatch_accounting_comparator_scope.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -14283,6 +14343,132 @@
         "actual_accepted_LCOW",
         "accepted"
       ]
+    },
+    {
+      "path": "docs/aw_m01cw_alkhawlani_hybrid_water_input_scope.json",
+      "blob": "09100e30ae14495e68b232a4c43b1c229adb085c",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_field_area_m2",
+        "reported_output_L_day",
+        "reported_dispersion_L_day",
+        "conditional_area_output_L_m2_day",
+        "conditional_area_dispersion",
+        "actual_air_only_fraction",
+        "actual_external_water_input",
+        "actual_qualified_water",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_m02cx_aloraini_modeled_hour_coverage_scope.json",
+      "blob": "6b04f679035717cb9d95ae1da0e42ef64e249895",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_model_year",
+        "reported_model_hours",
+        "reported_positive_hours",
+        "reported_zero_hours",
+        "reported_episodes",
+        "reported_dew_at_or_below_floor",
+        "calendar_leap_year_hours",
+        "conditional_hour_gap",
+        "conditional_dew_floor_share",
+        "actual_missing_hours_definition",
+        "actual_operating_hours",
+        "actual_qualified_yield",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_m03dc_sadek_silica_gel_energy_denominator.json",
+      "blob": "72f6dffa8470c908dbf079e2e82b3d8e306d2562",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_productivity_kg_water_per_kg_silica_day",
+        "reported_SEC_kWh_kg_water",
+        "reported_thermal_efficiency",
+        "conditional_energy_kWh_per_kg_silica_day",
+        "actual_sorbent_mass",
+        "actual_energy_boundary",
+        "actual_qualified_yield",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_m04cj_hoseinzadeh_condensate_overlap_scope.json",
+      "blob": "0bf045b566e37f583230840e01c5fa27f2597ccb",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_mean_mL_unit_day",
+        "reported_acidic_fraction",
+        "reported_microbial_fraction",
+        "conditional_union_bounds",
+        "conditional_overlap_bounds",
+        "actual_same_sample_basis",
+        "actual_joint_count",
+        "actual_potability",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_g03bz_aloraini_dispatch_accounting_comparator_scope.json",
+      "blob": "4550ed987b7bc7ffce3d4aaeb8142efdd0dc0105",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_solar_only_L",
+        "reported_naive_L",
+        "reported_ranked_L",
+        "reported_unconstrained_L",
+        "reported_example_naive_eq9",
+        "reported_example_same_allocation_eq11",
+        "reported_example_exact_ranked",
+        "conditional_annual_ratio",
+        "conditional_example_accounting_gap",
+        "conditional_example_ranking_gap",
+        "code_repo",
+        "code_commit",
+        "code_citation_blob",
+        "code_readme_blob",
+        "repo_license_api",
+        "readme_declared_code_license",
+        "citation_declared_code_license",
+        "standalone_license_file_present",
+        "actual_common_accounting_annual_delta",
+        "actual_paid_cost",
+        "actual_accepted_LCOW",
+        "accepted"
+      ]
     }
   ],
   "snapshot_blob_index": {
@@ -15701,6 +15887,21 @@
     "scripts/aw_m04ci_kaplan_nondetect_numeric_scope.test.mjs": "17d6f28dd59ae66ad3220707de15dd8e231e023b",
     "docs/AW_G03BY_SIX_DAY_CONTIGUOUS_STARTUP_SCOPE.md": "af672dd0b8430cecc52273748fdd78c84bdbea11",
     "docs/aw_g03by_six_day_contiguous_startup_scope.json": "673464ec2ea574191256eafe4d2628994d9b91b5",
-    "scripts/aw_g03by_six_day_contiguous_startup_scope.test.mjs": "2cdc44851db8cd877144d85de87c6732376ac435"
+    "scripts/aw_g03by_six_day_contiguous_startup_scope.test.mjs": "2cdc44851db8cd877144d85de87c6732376ac435",
+    "docs/AW_M01CW_ALKHAWLANI_HYBRID_WATER_INPUT_SCOPE.md": "a52c5912b2d33544dcd2060bd9974b1766e884f1",
+    "docs/aw_m01cw_alkhawlani_hybrid_water_input_scope.json": "09100e30ae14495e68b232a4c43b1c229adb085c",
+    "scripts/aw_m01cw_alkhawlani_hybrid_water_input_scope.test.mjs": "28b628d2e19bc5df95b2a4b210599211f5e8886e",
+    "docs/AW_M02CX_ALORAINI_MODELED_HOUR_COVERAGE_SCOPE.md": "4afe67553c2632fd95ef17d26fc184e00751145b",
+    "docs/aw_m02cx_aloraini_modeled_hour_coverage_scope.json": "6b04f679035717cb9d95ae1da0e42ef64e249895",
+    "scripts/aw_m02cx_aloraini_modeled_hour_coverage_scope.test.mjs": "878f07304ecce8fe7d4ab01b74e36cfa1c81456a",
+    "docs/AW_M03DC_SADEK_SILICA_GEL_ENERGY_DENOMINATOR.md": "f42f92836573ef795302fba075b3126138eaf80e",
+    "docs/aw_m03dc_sadek_silica_gel_energy_denominator.json": "72f6dffa8470c908dbf079e2e82b3d8e306d2562",
+    "scripts/aw_m03dc_sadek_silica_gel_energy_denominator.test.mjs": "17da703a57db8dddf47ab061a6deef622b021517",
+    "docs/AW_M04CJ_HOSEINZADEH_CONDENSATE_OVERLAP_SCOPE.md": "c4a32880a6c5fa51eb6ba4335021b1eb331e957c",
+    "docs/aw_m04cj_hoseinzadeh_condensate_overlap_scope.json": "0bf045b566e37f583230840e01c5fa27f2597ccb",
+    "scripts/aw_m04cj_hoseinzadeh_condensate_overlap_scope.test.mjs": "d6497ffa29f78676ea415efe07b1f49a8f66d7d4",
+    "docs/AW_G03BZ_ALORAINI_DISPATCH_ACCOUNTING_COMPARATOR_SCOPE.md": "08c6e7a0e41e022ecbd7bd13ce52e18b18c9dd38",
+    "docs/aw_g03bz_aloraini_dispatch_accounting_comparator_scope.json": "4550ed987b7bc7ffce3d4aaeb8142efdd0dc0105",
+    "scripts/aw_g03bz_aloraini_dispatch_accounting_comparator_scope.test.mjs": "133f790522edbba66c68ebb18c08d58d0bc2e3da"
   }
 }
