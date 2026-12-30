@@ -1373,3 +1373,18 @@ R55 overlap note: AW-M02CI in R54 repeated the forced/natural comparator arithme
 
 ## 2026-12-30 — AW-G03BQ Standalone measured power and projected off-grid system boundary
 - [Standalone measured power and projected off-grid system boundary](docs/AW_G03BQ_KIA_STANDALONE_OFFGRID_COST_BOUNDARY.md): Seyedmahmood Kia, Ali Jahangiri & Mohammad Ameri (2026); source facts and arithmetic, accepted water unknown. Dedicated test.
+
+## 2026-12-30 — AW-M01CO Outdoor gravimetric uptake and equilibrium laboratory basis
+- [Outdoor gravimetric uptake and equilibrium laboratory basis](docs/AW_M01CO_ZHENG_FIELD_UPTAKE_SCOPE.md): Jian Zheng, Zhe Qiang & Anthony Griffin (2026); source facts and independent arithmetic; no actual accepted water. Dedicated test.
+
+## 2026-12-30 — AW-M02CP Photothermal release versus integral collected-water energy
+- [Photothermal release versus integral collected-water energy](docs/AW_M02CP_ZHENG_DESORPTION_ENERGY_SCOPE.md): Jian Zheng, Zhe Qiang & Anthony Griffin (2026); source facts and independent arithmetic; no actual accepted water. Dedicated test.
+
+## 2026-12-30 — AW-M03CU Sub-equilibrium cycle test is not lifetime or equilibrium retention
+- [Sub-equilibrium cycle test is not lifetime or equilibrium retention](docs/AW_M03CU_ZHENG_CYCLE_EQUILIBRIUM_DURATION_SCOPE.md): Jian Zheng, Zhe Qiang & Anthony Griffin (2026); source facts and independent arithmetic; no actual accepted water. Dedicated test.
+
+## 2026-12-30 — AW-M04CB Fog isotope sample coverage changes with available volume
+- [Fog isotope sample coverage changes with available volume](docs/AW_M04CB_NAPOLITANO_ISOTOPE_VOLUME_MISSINGNESS.md): Denise C. Napolitano, Dani Khoury, Alexandra J. Boris, Andrea L. Clements, Jeffrey L. Collett Jr. & Pierre Herckes (2026); source facts and independent arithmetic; no actual accepted water. Dedicated test.
+
+## 2026-12-30 — AW-G03BR Low-cost waste feedstock cannot certify lowest cost per accepted litre
+- [Low-cost waste feedstock cannot certify lowest cost per accepted litre](docs/AW_G03BR_ZHENG_WASTE_FEEDSTOCK_FULL_COST_BOUNDARY.md): Jian Zheng, Zhe Qiang & Anthony Griffin (2026); source facts and independent arithmetic; no actual accepted water. Dedicated test.

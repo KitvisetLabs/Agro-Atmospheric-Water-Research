@@ -962,3 +962,13 @@ Use [CITATION.cff](CITATION.cff) for the owner-led original research repository 
 - [AW-M04CA: Filtered fog element concentration changes with water-versus-air basis](docs/AW_M04CA_NAPOLITANO_DISSOLVED_ELEMENT_DENOMINATOR.md) — Filtered fog element concentration changes with water-versus-air basis.
 
 - [AW-G03BQ: Standalone measured power and projected off-grid system boundary](docs/AW_G03BQ_KIA_STANDALONE_OFFGRID_COST_BOUNDARY.md) — Standalone measured power and projected off-grid system boundary.
+
+- [AW-M01CO: Outdoor gravimetric uptake and equilibrium laboratory basis](docs/AW_M01CO_ZHENG_FIELD_UPTAKE_SCOPE.md) — Outdoor gravimetric uptake and equilibrium laboratory basis.
+
+- [AW-M02CP: Photothermal release versus integral collected-water energy](docs/AW_M02CP_ZHENG_DESORPTION_ENERGY_SCOPE.md) — Photothermal release versus integral collected-water energy.
+
+- [AW-M03CU: Sub-equilibrium cycle test is not lifetime or equilibrium retention](docs/AW_M03CU_ZHENG_CYCLE_EQUILIBRIUM_DURATION_SCOPE.md) — Sub-equilibrium cycle test is not lifetime or equilibrium retention.
+
+- [AW-M04CB: Fog isotope sample coverage changes with available volume](docs/AW_M04CB_NAPOLITANO_ISOTOPE_VOLUME_MISSINGNESS.md) — Fog isotope sample coverage changes with available volume.
+
+- [AW-G03BR: Low-cost waste feedstock cannot certify lowest cost per accepted litre](docs/AW_G03BR_ZHENG_WASTE_FEEDSTOCK_FULL_COST_BOUNDARY.md) — Low-cost waste feedstock cannot certify lowest cost per accepted litre.

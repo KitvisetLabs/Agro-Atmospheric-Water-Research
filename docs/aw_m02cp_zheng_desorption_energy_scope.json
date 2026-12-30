@@ -1,0 +1,18 @@
+{
+  "id": "AW-M02CP",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "IN_PROGRESS",
+  "authors": "Jian Zheng, Zhe Qiang & Anthony Griffin (2026)",
+  "source": "https://doi.org/10.1557/s43578-026-02008-z",
+  "rights": "Primary Springer text https://link.springer.com/article/10.1557/s43578-026-02008-z, publisher reuse terms unverified; factual scope and arithmetic only, no chemical fabrication instructions.",
+  "access": "2026-12-30 ICT",
+  "reported_reference_flux_W_m2": 400,
+  "reported_release_time_min": 20,
+  "reported_release_fraction_lower_bound": 0.9,
+  "reported_dark_observation_min": 30,
+  "conditional_constant_incident_Wh_m2": 133.33333333333334,
+  "actual_integrated_energy": null,
+  "actual_collection_efficiency": null,
+  "actual_SEC": null,
+  "accepted": null
+}

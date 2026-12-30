@@ -945,3 +945,13 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M04CA IN_PROGRESS: [Filtered fog element concentration changes with water-versus-air basis](docs/AW_M04CA_NAPOLITANO_DISSOLVED_ELEMENT_DENOMINATOR.md); Retrieve full analytical matrix, censor bounds, paired time observations and qualified intended-use assessment.
 
 - AW-G03BQ IN_PROGRESS: [Standalone measured power and projected off-grid system boundary](docs/AW_G03BQ_KIA_STANDALONE_OFFGRID_COST_BOUNDARY.md); Independent matched field volume, wall/battery input, lifecycle paid costs and accepted water; no installation advice.
+
+- AW-M01CO IN_PROGRESS: [Outdoor gravimetric uptake and equilibrium laboratory basis](docs/AW_M01CO_ZHENG_FIELD_UPTAKE_SCOPE.md); Obtain matched exposure and actual condensate mass/quality without extrapolating equilibrium.
+
+- AW-M02CP IN_PROGRESS: [Photothermal release versus integral collected-water energy](docs/AW_M02CP_ZHENG_DESORPTION_ENERGY_SCOPE.md); Retrieve exact paired irradiance/time and collected output with integrated energy and uncertainty.
+
+- AW-M03CU IN_PROGRESS: [Sub-equilibrium cycle test is not lifetime or equilibrium retention](docs/AW_M03CU_ZHENG_CYCLE_EQUILIBRIUM_DURATION_SCOPE.md); Separate practical cyclic capacity, equilibrium capacity, mass retention and independent full-duration durability.
+
+- AW-M04CB IN_PROGRESS: [Fog isotope sample coverage changes with available volume](docs/AW_M04CB_NAPOLITANO_ISOTOPE_VOLUME_MISSINGNESS.md); Retrieve exact sample volumes, analytical detection and missingness, independent intended-use testing.
+
+- AW-G03BR IN_PROGRESS: [Low-cost waste feedstock cannot certify lowest cost per accepted litre](docs/AW_G03BR_ZHENG_WASTE_FEEDSTOCK_FULL_COST_BOUNDARY.md); Independent paid feedstock, processing, safe disposal and service/accepted output lifecycle evidence.

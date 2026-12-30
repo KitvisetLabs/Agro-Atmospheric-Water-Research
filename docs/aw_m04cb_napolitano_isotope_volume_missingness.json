@@ -1,0 +1,20 @@
+{
+  "id": "AW-M04CB",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "IN_PROGRESS",
+  "authors": "Denise C. Napolitano, Dani Khoury, Alexandra J. Boris, Andrea L. Clements, Jeffrey L. Collett Jr. & Pierre Herckes (2026)",
+  "source": "https://doi.org/10.1016/j.atmosenv.2026.122209",
+  "rights": "Publisher indexed primary abstract and section snippets https://www.sciencedirect.com/science/article/pii/S1352231026004395; full text access unresolved, rights unknown, selected facts only.",
+  "access": "2026-12-30 ICT",
+  "events": 4,
+  "collected_samples": 19,
+  "measured_carbon_isotope": 17,
+  "event3_collected": 5,
+  "event3_measured": 3,
+  "conditional_overall_coverage": 0.8947368421052632,
+  "conditional_event3_coverage": 0.6,
+  "actual_missing_isotope_values": null,
+  "actual_bias": null,
+  "actual_potability": null,
+  "accepted": null
+}

@@ -1,0 +1,18 @@
+{
+  "id": "AW-M03CU",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "IN_PROGRESS",
+  "authors": "Jian Zheng, Zhe Qiang & Anthony Griffin (2026)",
+  "source": "https://doi.org/10.1557/s43578-026-02008-z",
+  "rights": "Primary Springer text https://link.springer.com/article/10.1557/s43578-026-02008-z, publisher reuse terms unverified; factual scope and arithmetic only, no chemical fabrication instructions.",
+  "access": "2026-12-30 ICT",
+  "reported_cycles": 45,
+  "reported_sorption_min": 60,
+  "reported_equilibrium_time_lower_h": 5,
+  "conditional_nominal_sorption_hours": 45,
+  "conditional_ratio_upper_bound": 0.2,
+  "actual_total_cycle_hours": null,
+  "actual_full_equilibrium_retention": null,
+  "actual_field_lifetime": null,
+  "accepted": null
+}

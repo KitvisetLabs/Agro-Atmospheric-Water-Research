@@ -1,0 +1,18 @@
+{
+  "id": "AW-M01CO",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "IN_PROGRESS",
+  "authors": "Jian Zheng, Zhe Qiang & Anthony Griffin (2026)",
+  "source": "https://doi.org/10.1557/s43578-026-02008-z",
+  "rights": "Primary Springer text https://link.springer.com/article/10.1557/s43578-026-02008-z, publisher reuse terms unverified; factual scope and arithmetic only, no chemical fabrication instructions.",
+  "access": "2026-12-30 ICT",
+  "field_duration_h": 36,
+  "reported_field_peak_uptake_g_g": 0.38,
+  "reported_near_field_RH_pct": 80,
+  "reported_lab_uptake_g_g": 0.58,
+  "reported_lab_RH_pct": 78,
+  "conditional_ratio": 0.6551724137931035,
+  "actual_matched_conditions": false,
+  "actual_collected_mass": null,
+  "accepted": null
+}

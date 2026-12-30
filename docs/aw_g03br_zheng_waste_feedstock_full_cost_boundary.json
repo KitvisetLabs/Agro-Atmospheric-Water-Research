@@ -1,0 +1,20 @@
+{
+  "id": "AW-G03BR",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "IN_PROGRESS",
+  "authors": "Jian Zheng, Zhe Qiang & Anthony Griffin (2026)",
+  "source": "https://doi.org/10.1557/s43578-026-02008-z",
+  "rights": "Primary Springer text https://link.springer.com/article/10.1557/s43578-026-02008-z, publisher reuse terms unverified; factual scope and arithmetic only, no chemical fabrication instructions.",
+  "access": "2026-12-30 ICT",
+  "source_processing_input_not_optimized": true,
+  "synthetic_old_feedstock_cost": 20,
+  "synthetic_old_other_cost": 80,
+  "synthetic_new_feedstock_cost": 0,
+  "synthetic_new_other_cost": 80,
+  "conditional_cost_ratio": 0.8,
+  "conditional_accepted_yield_tie": 0.8,
+  "actual_paid_feedstock": null,
+  "actual_processing_cost": null,
+  "actual_accepted_LCOW": null,
+  "accepted": null
+}
