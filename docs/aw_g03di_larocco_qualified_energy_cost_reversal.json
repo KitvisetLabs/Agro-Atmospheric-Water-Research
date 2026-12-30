@@ -1,0 +1,18 @@
+{
+  "id": "AW-G03DI",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "John LaRocco, Qudsia Tahmina, John Simonis, Vidhaath Vedati (30 Sep 2024)",
+  "source": "https://doi.org/10.3390/technologies12100178",
+  "rights": "Publisher open access; linked Multi-Volt/Flood public repository shows MIT license at root; dataset folder not accessible in browser, no data/code imported or artifact license inferred.",
+  "access": "2026-12-31 ICT",
+  "desiccant_ml_wh": 0.1567,
+  "niti_ml_wh": 0.18,
+  "conditional_desiccant_kwh_l": 6.381620931716656,
+  "conditional_niti_kwh_l": 5.555555555555555,
+  "synthetic_niti_q": 0.8,
+  "synthetic_niti_kwh_qualified_l": 6.944444444444444,
+  "actual_paid_tariff": null,
+  "actual_lcow": null,
+  "accepted": null
+}

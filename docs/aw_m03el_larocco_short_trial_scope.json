@@ -1,0 +1,19 @@
+{
+  "id": "AW-M03EL",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "John LaRocco, Qudsia Tahmina, John Simonis, Vidhaath Vedati (30 Sep 2024)",
+  "source": "https://doi.org/10.3390/technologies12100178",
+  "rights": "Publisher open access; linked Multi-Volt/Flood public repository shows MIT license at root; dataset folder not accessible in browser, no data/code imported or artifact license inferred.",
+  "access": "2026-12-31 ICT",
+  "rh_pct_reported": 99.9,
+  "trial_h": 0.5,
+  "trials_per_device": 3,
+  "conditional_observed_trial_hours": 1.5,
+  "source_repo": "https://github.com/Multi-Volt/Flood",
+  "source_repo_root_license_label": "MIT",
+  "source_data_folder": "https://github.com/Multi-Volt/Flood/tree/main/FLOOD-Data",
+  "source_data_retrieved": false,
+  "actual_fatigue_lifetime": null,
+  "accepted": null
+}

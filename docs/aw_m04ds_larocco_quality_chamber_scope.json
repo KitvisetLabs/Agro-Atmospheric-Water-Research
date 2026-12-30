@@ -1,0 +1,16 @@
+{
+  "id": "AW-M04DS",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "John LaRocco, Qudsia Tahmina, John Simonis, Vidhaath Vedati (30 Sep 2024)",
+  "source": "https://doi.org/10.3390/technologies12100178",
+  "rights": "Publisher open access; linked Multi-Volt/Flood public repository shows MIT license at root; dataset folder not accessible in browser, no data/code imported or artifact license inferred.",
+  "access": "2026-12-31 ICT",
+  "wheel_collected_ml": 15.67,
+  "niti_collected_ml": 9,
+  "humidifier_source_reported": true,
+  "actual_water_quality_assay": null,
+  "actual_qualified_water": null,
+  "actual_potability": null,
+  "accepted": null
+}
