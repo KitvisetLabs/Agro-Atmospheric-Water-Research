@@ -1113,3 +1113,18 @@ Ning An, Wenxuan Zhang, Hengtong Liu, Yuzhao Cui, Zhining Wang, Jieshan Qiu & Qi
 
 ## AW-G03BC sources
 Abdulaziz S. Alzahrani & Ahmed M. Abdelbaki (2025 online, 2026 issue), [primary source](https://doi.org/10.1007/s43995-025-00250-w), accessed 2026-12-30. Springer OA full article, exact license subtype unverified; facts/independent arithmetic only.
+
+## AW-M01CA sources
+Ali Shakersoureh, Seyed Abolfazl Mirdehghan, Majid Safarjohari & Hooshang Nosraty (2026), [primary source](https://doi.org/10.1016/j.rineng.2026.112707), accessed 2026-12-30. Elsevier OA full article; exact CC subtype unverified; selected facts and original arithmetic only.
+
+## AW-M02CB sources
+Seyedmahmood Kia, Ali Jahangiri & Mohammad Ameri (2026), [primary source](https://doi.org/10.1016/j.rineng.2026.110960), accessed 2026-12-30. Elsevier OA indexed primary abstract; exact CC subtype unverified; facts and original arithmetic only.
+
+## AW-M03CG sources
+Fei Xiao, Zixin Cheng, Xiaonan Wang, Wenfang Wang, Junming Zhou & Kai Zhang (2026), [primary source](https://doi.org/10.1016/j.energy.2026.140730), accessed 2026-12-30. Publisher primary preview and abstract/section snippets, rights unverified; facts and original arithmetic only.
+
+## AW-M04BN sources
+Lan Wang, Boran Xu, Die Jia, Qingping Yang, Lingyi Zhao, Qiangqiang Sun & Shaobing Zhou (2026), [primary source](https://doi.org/10.1002/adfm.77228), accessed 2026-12-30. Wiley primary abstract; full assay tables and license not verified; factual summary/independent arithmetic only.
+
+## AW-G03BD sources
+Ali Shakersoureh, Seyed Abolfazl Mirdehghan, Majid Safarjohari & Hooshang Nosraty (2026), [primary source](https://doi.org/10.1016/j.rineng.2026.112707), accessed 2026-12-30. Elsevier OA full article; exact CC subtype unverified; selected facts and original arithmetic only.

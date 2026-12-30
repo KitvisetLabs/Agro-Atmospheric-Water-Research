@@ -42,7 +42,7 @@ Initial design context: Na Pho / Buri Ram and wider Northeast Thailand. Record a
 Every material claim must carry a label and a source/dataset reference.
 
 ## Repository map
-- [Machine-readable research handoff index](docs/AW_RESEARCH_NAVIGATION_2026-12-29.json) — 359 README-linked research packets, exact JSON/script navigation and snapshot blob-byte checks; validate with `node scripts/validate_aw_research_navigation.mjs`. Source, derived and synthetic records remain separate; local usable-water quality and lifecycle cost unresolved.
+- [Machine-readable research handoff index](docs/AW_RESEARCH_NAVIGATION_2026-12-29.json) — 364 README-linked research packets (navigation snapshot to be refreshed), exact JSON/script navigation and snapshot blob-byte checks; validate with `node scripts/validate_aw_research_navigation.mjs`. Source, derived and synthetic records remain separate; local usable-water quality and lifecycle cost unresolved.
 - [TASK_BOARD.md](TASK_BOARD.md) — parallel lanes and milestones.
 - [WORKLOG.md](WORKLOG.md) — dated decisions, results and blockers.
 - [CONTRIBUTING.md](CONTRIBUTING.md) — contribution and evidence standards.
@@ -822,3 +822,13 @@ Use [CITATION.cff](CITATION.cff) for the owner-led original research repository 
 - [AW-M04BM: Hydrogel water quality and power density evidence boundaries](docs/AW_M04BM_PADCL_QUALITY_AND_POWER_SCOPE.md) — Hydrogel water quality and power density evidence boundaries.
 
 - [AW-G03BC: Fog estimated cost denominator and sensitivity to uptime](docs/AW_G03BC_AL_BAHA_COST_FOG_DUTY_SCOPE.md) — Fog estimated cost denominator and sensitivity to uptime.
+
+- [AW-M01CA: Braided fog collector frame versus projected-area rank](docs/AW_M01CA_BRAID_FRAME_COVER_RANK_SCOPE.md) — Braided fog collector frame versus projected-area rank.
+
+- [AW-M02CB: Conical TEC peak yield and input power boundary](docs/AW_M02CB_KIA_CONICAL_TEC_POWER_SCOPE.md) — Conical TEC peak yield and input power boundary.
+
+- [AW-M03CG: Modeled radiative cooling relative gain versus absolute water](docs/AW_M03CG_XIAO_RADIATIVE_GAIN_ABSOLUTE_SCOPE.md) — Modeled radiative cooling relative gain versus absolute water.
+
+- [AW-M04BN: Purification removal versus residual and drinking safety](docs/AW_M04BN_FENTON_INHIBITION_REMOVAL_SCOPE.md) — Purification removal versus residual and drinking safety.
+
+- [AW-G03BD: Braided collector conditional cost crossover with acceptance](docs/AW_G03BD_BRAID_ACCEPTED_LIFECYCLE_CROSSOVER.md) — Braided collector conditional cost crossover with acceptance.

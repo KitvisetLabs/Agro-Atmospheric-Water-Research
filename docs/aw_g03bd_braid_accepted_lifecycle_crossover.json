@@ -1,0 +1,26 @@
+{
+  "id": "AW-G03BD",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "IN_PROGRESS_SOURCE_AND_DERIVED",
+  "authors": "Ali Shakersoureh, Seyed Abolfazl Mirdehghan, Majid Safarjohari & Hooshang Nosraty (2026)",
+  "source": "https://doi.org/10.1016/j.rineng.2026.112707",
+  "rights": "Elsevier OA full article; exact CC subtype unverified; selected facts and original arithmetic only.",
+  "access": "2026-12-30",
+  "braid_ml_30min": 36.4,
+  "raschel_ml_30min": 27,
+  "synthetic_braid_acceptance": [
+    1,
+    0.8
+  ],
+  "synthetic_raschel_acceptance": 1,
+  "synthetic_cost_ratio": 1.2,
+  "derived": {
+    "max_cost_ratio_equal_acceptance": 1.348148148148148,
+    "max_cost_ratio_braid_80pct": 1.0785185185185187,
+    "synthetic_cost_per_accepted_ratio_equal": 0.8901098901098901,
+    "synthetic_cost_per_accepted_ratio_80": 1.1126373626373625
+  },
+  "actual_paid_cost": null,
+  "actual_LCOW": null,
+  "accepted": null
+}

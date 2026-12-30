@@ -1,0 +1,29 @@
+{
+  "id": "AW-M04BN",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "IN_PROGRESS_SOURCE_AND_DERIVED",
+  "authors": "Lan Wang, Boran Xu, Die Jia, Qingping Yang, Lingyi Zhao, Qiangqiang Sun & Shaobing Zhou (2026)",
+  "source": "https://doi.org/10.1002/adfm.77228",
+  "rights": "Wiley primary abstract; full assay tables and license not verified; factual summary/independent arithmetic only.",
+  "access": "2026-12-30",
+  "reported_organic_removal_approx_pct": 99,
+  "reported_bacterial_inhibition_lower_pct": 99.99,
+  "reported_external_input": "no light or electricity for collection/purification claim",
+  "synthetic_initial_organic_mg_L": [
+    1,
+    100
+  ],
+  "derived": {
+    "conditional_organic_residual_mg_L": [
+      0.01,
+      1
+    ],
+    "conditional_organic_reduction_log10": 2,
+    "conditional_bacterial_log10_if_count_defined": 4
+  },
+  "actual_contaminants": null,
+  "actual_viable_count": null,
+  "actual_byproducts": null,
+  "actual_material_consumption": null,
+  "accepted": null
+}

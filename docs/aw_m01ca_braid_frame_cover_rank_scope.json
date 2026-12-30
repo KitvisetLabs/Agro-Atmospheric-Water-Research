@@ -1,0 +1,41 @@
+{
+  "id": "AW-M01CA",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "IN_PROGRESS_SOURCE_AND_DERIVED",
+  "authors": "Ali Shakersoureh, Seyed Abolfazl Mirdehghan, Majid Safarjohari & Hooshang Nosraty (2026)",
+  "source": "https://doi.org/10.1016/j.rineng.2026.112707",
+  "rights": "Elsevier OA full article; exact CC subtype unverified; selected facts and original arithmetic only.",
+  "access": "2026-12-30",
+  "minutes": 30,
+  "best_frame": {
+    "id": "B6–70",
+    "volume_ml": 36.4,
+    "first_s": 619,
+    "frame_flux": 1.456,
+    "cover": 0.48,
+    "cover_flux": 3.033
+  },
+  "raschel": {
+    "volume_ml": 27,
+    "first_s": 745
+  },
+  "best_cover": {
+    "id": "B5–70",
+    "volume_ml": 30.5,
+    "cover": 0.39,
+    "cover_flux": 3.128
+  },
+  "same_cover_comparator": {
+    "id": "2B6–50",
+    "cover": 0.48,
+    "frame_flux": 0.844
+  },
+  "derived": {
+    "volume_gain": 0.3481481481481481,
+    "first_time_reduction": 0.16912751677852345,
+    "frame_area_m2": 0.05,
+    "same_cover_flux_ratio": 1.7251184834123223
+  },
+  "actual_field_yield": null,
+  "accepted": null
+}

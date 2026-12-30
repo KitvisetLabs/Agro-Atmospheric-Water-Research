@@ -1161,3 +1161,18 @@
 
 ## 2026-12-30 — AW-G03BC Fog estimated cost denominator and sensitivity to uptime
 - [Fog estimated cost denominator and sensitivity to uptime](docs/AW_G03BC_AL_BAHA_COST_FOG_DUTY_SCOPE.md): Abdulaziz S. Alzahrani & Ahmed M. Abdelbaki (2025 online, 2026 issue). Conditional source arithmetic only; accepted output unknown. Reproduce with dedicated test.
+
+## 2026-12-30 — AW-M01CA Braided fog collector frame versus projected-area rank
+- [Braided fog collector frame versus projected-area rank](docs/AW_M01CA_BRAID_FRAME_COVER_RANK_SCOPE.md): Ali Shakersoureh, Seyed Abolfazl Mirdehghan, Majid Safarjohari & Hooshang Nosraty (2026); original conditional calculations, accepted water unknown. Reproduce dedicated test.
+
+## 2026-12-30 — AW-M02CB Conical TEC peak yield and input power boundary
+- [Conical TEC peak yield and input power boundary](docs/AW_M02CB_KIA_CONICAL_TEC_POWER_SCOPE.md): Seyedmahmood Kia, Ali Jahangiri & Mohammad Ameri (2026); original conditional calculations, accepted water unknown. Reproduce dedicated test.
+
+## 2026-12-30 — AW-M03CG Modeled radiative cooling relative gain versus absolute water
+- [Modeled radiative cooling relative gain versus absolute water](docs/AW_M03CG_XIAO_RADIATIVE_GAIN_ABSOLUTE_SCOPE.md): Fei Xiao, Zixin Cheng, Xiaonan Wang, Wenfang Wang, Junming Zhou & Kai Zhang (2026); original conditional calculations, accepted water unknown. Reproduce dedicated test.
+
+## 2026-12-30 — AW-M04BN Purification removal versus residual and drinking safety
+- [Purification removal versus residual and drinking safety](docs/AW_M04BN_FENTON_INHIBITION_REMOVAL_SCOPE.md): Lan Wang, Boran Xu, Die Jia, Qingping Yang, Lingyi Zhao, Qiangqiang Sun & Shaobing Zhou (2026); original conditional calculations, accepted water unknown. Reproduce dedicated test.
+
+## 2026-12-30 — AW-G03BD Braided collector conditional cost crossover with acceptance
+- [Braided collector conditional cost crossover with acceptance](docs/AW_G03BD_BRAID_ACCEPTED_LIFECYCLE_CROSSOVER.md): Ali Shakersoureh, Seyed Abolfazl Mirdehghan, Majid Safarjohari & Hooshang Nosraty (2026); original conditional calculations, accepted water unknown. Reproduce dedicated test.

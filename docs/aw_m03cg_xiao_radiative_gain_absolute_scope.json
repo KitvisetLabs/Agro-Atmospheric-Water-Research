@@ -1,0 +1,39 @@
+{
+  "id": "AW-M03CG",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "IN_PROGRESS_SOURCE_AND_DERIVED",
+  "authors": "Fei Xiao, Zixin Cheng, Xiaonan Wang, Wenfang Wang, Junming Zhou & Kai Zhang (2026)",
+  "source": "https://doi.org/10.1016/j.energy.2026.140730",
+  "rights": "Publisher primary preview and abstract/section snippets, rights unverified; facts and original arithmetic only.",
+  "access": "2026-12-30",
+  "annual_gain_pct": [
+    79.3,
+    166
+  ],
+  "night_window_hours": 14,
+  "modeled_temp_below_ambient_K": [
+    6,
+    8
+  ],
+  "modeled_temp_below_baseline_K": [
+    3,
+    4
+  ],
+  "synthetic_baseline_L": [
+    100,
+    50
+  ],
+  "derived": {
+    "gain_multiplier": [
+      1.793,
+      2.66
+    ],
+    "synthetic_enhanced_L": [
+      179.3,
+      133
+    ]
+  },
+  "actual_annual_yield": null,
+  "actual_energy": null,
+  "accepted": null
+}

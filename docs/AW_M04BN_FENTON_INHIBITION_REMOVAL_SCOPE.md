@@ -1,0 +1,7 @@
+# AW-M04BN — Purification removal versus residual and drinking safety
+
+Research owner: Kanutsanan Pongpanna. IN_PROGRESS. Lan Wang, Boran Xu, Die Jia, Qingping Yang, Lingyi Zhao, Qiangqiang Sun & Shaobing Zhou (2026), [primary source](https://doi.org/10.1002/adfm.77228), accessed 2026-12-30. Wiley primary abstract; full assay tables and license not verified; factual summary/independent arithmetic only.
+
+Publisher abstract reports near99% organic removal and >99.99% bacterial inhibition, not same measurement endpoints. At exactly99% in arithmetic, hypothetical starting1 versus100 mg/L leaves0.01 versus1 mg/L; not source contaminant observations. 4-log count reduction requires direct viable count denominator; inhibition is not automatically that, and >99.99% is lower bound not proof zero organisms. No full analyte, residual/byproduct, leaching, storage or material-replacement data retrieved. No external-light/electricity claim does not negate chemical-material consumption or lifecycle cost. No fabrication, dosing or potable recommendation.
+
+Conditional inquiry, counterexample and non-harm, not doctrine as physical proof; [AW-M04A](AW_M04A_ABHIDHAMMA_EVIDENCE_GATE_2026-12-29.md). Input `docs/aw_m04bn_fenton_inhibition_removal_scope.json`. Reproduce `node --test scripts/aw_m04bn_fenton_inhibition_removal_scope.test.mjs`. Original arithmetic not field validation. Next: Obtain original analytical controls and full residuals/material balance with qualified water safety review, not human use.

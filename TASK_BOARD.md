@@ -805,3 +805,13 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M04BM IN_PROGRESS: [Hydrogel water quality and power density evidence boundaries](docs/AW_M04BM_PADCL_QUALITY_AND_POWER_SCOPE.md); Obtain full water-quality table with controls, actual liquid/energy logs, intended-use crop and water safety review.
 
 - AW-G03BC IN_PROGRESS: [Fog estimated cost denominator and sensitivity to uptime](docs/AW_G03BC_AL_BAHA_COST_FOG_DUTY_SCOPE.md); Verify original cost sheet, lifetime/repair/quality and actual duty; compare farmer paid delivered water.
+
+- AW-M01CA IN_PROGRESS: [Braided fog collector frame versus projected-area rank](docs/AW_M01CA_BRAID_FRAME_COVER_RANK_SCOPE.md); Field-test matched frame and material area, actual liquid, durability, wind and paid cost; no performance guarantee.
+
+- AW-M02CB IN_PROGRESS: [Conical TEC peak yield and input power boundary](docs/AW_M02CB_KIA_CONICAL_TEC_POWER_SCOPE.md); Obtain measured synchronized output, fan/TEC/system power and environmental duty; compare accepted water, not peak rates.
+
+- AW-M03CG IN_PROGRESS: [Modeled radiative cooling relative gain versus absolute water](docs/AW_M03CG_XIAO_RADIATIVE_GAIN_ABSOLUTE_SCOPE.md); Extract paired model absolute output and validation uncertainty; meter actual water/thermal energy, durability and costs.
+
+- AW-M04BN IN_PROGRESS: [Purification removal versus residual and drinking safety](docs/AW_M04BN_FENTON_INHIBITION_REMOVAL_SCOPE.md); Obtain original analytical controls and full residuals/material balance with qualified water safety review, not human use.
+
+- AW-G03BD IN_PROGRESS: [Braided collector conditional cost crossover with acceptance](docs/AW_G03BD_BRAID_ACCEPTED_LIFECYCLE_CROSSOVER.md); Measure field life, paid material/maintenance/treatment and intended-use accepted water; compare no-free-input farmer economics.

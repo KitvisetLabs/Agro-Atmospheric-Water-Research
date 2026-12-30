@@ -1,0 +1,28 @@
+{
+  "id": "AW-M02CB",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "IN_PROGRESS_SOURCE_AND_DERIVED",
+  "authors": "Seyedmahmood Kia, Ali Jahangiri & Mohammad Ameri (2026)",
+  "source": "https://doi.org/10.1016/j.rineng.2026.110960",
+  "rights": "Elsevier OA indexed primary abstract; exact CC subtype unverified; facts and original arithmetic only.",
+  "access": "2026-12-30",
+  "highlight_power_upper_W": 50,
+  "abstract_measured_W": 50.6,
+  "reported_day_kWh": 1.215,
+  "peak_large_ml_h": 19,
+  "peak_small_ml_h": 16,
+  "peak_RH_pct": 93,
+  "peak_temp_C": 32,
+  "reported_yield_L_kWh": 0.375,
+  "derived": {
+    "conditional_peak_gain": 0.1875,
+    "conditional_24h_large_L": 0.45599999999999996,
+    "conditional_24h_small_L": 0.384,
+    "conditional_day_kWh": 1.2144,
+    "conditional_large_L_kWh": 0.37549407114624506,
+    "conditional_small_L_kWh": 0.31620553359683795
+  },
+  "actual_calendar_day_L": null,
+  "actual_total_paid_power": null,
+  "accepted": null
+}
