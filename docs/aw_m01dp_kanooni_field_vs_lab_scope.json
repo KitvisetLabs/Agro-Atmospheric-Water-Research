@@ -15,7 +15,17 @@
   "p": 0.873,
   "field_type": 1,
   "lab_peak_type": 2,
-  "field_observations": 81,
+  "field_observations": 225,
   "actual_farm_yield": null,
-  "accepted": null
+  "accepted": null,
+  "fog_days": 81,
+  "fog_only_days": 34,
+  "rain_coincident_fog_days": 47,
+  "fog_only_share": 0.41975308641975306,
+  "brush_sd": 4.56,
+  "raschel_sd": 3.75,
+  "brush_daily_mean": 3.9,
+  "raschel_daily_mean": 3.57,
+  "brush_cv": 1.169230769230769,
+  "raschel_cv": 1.050420168067227
 }

@@ -14,5 +14,8 @@
   "conditional_plate_cost_ratio": 9.151092809629395,
   "conditional_required_lifetime_multiple": 9.151092809629395,
   "actual_lcow": null,
-  "accepted": null
+  "accepted": null,
+  "hypothetical_qualified_fraction_brush": 0.5,
+  "hypothetical_qualified_fraction_raschel": 1,
+  "conditional_qualified_cost_ratio": 18.30218561925879
 }
