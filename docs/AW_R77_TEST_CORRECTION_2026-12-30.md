@@ -1,0 +1,2 @@
+# R77 test reference correction
+Research-owner: Kanutsanan Pongpanna. Actual initial [CI 52752641558](https://github.com/KitvisetLabs/Agro-Atmospheric-Water-Research/actions/runs/52752641558) 1516 tests /1515 pass/1 fail, because assertion referenced nonexistent field `conditional_aux_80_kWh_L` rather than recorded `conditional_80_aux_kWh_L`. Correct only field reference; same expected 6.36/1000 kWh/L, no changed data, tolerance or evidence acceptance. Re-run CI and pin corrected script in navigation.
