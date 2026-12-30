@@ -1,0 +1,18 @@
+{
+  "id": "AW-M02EM",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "V. Campos, C. A. Tanaka, D. G. Marques, N. P. A. Granado (2025 article-in-press; 2026 final volume 9 article 2)",
+  "source": "https://doi.org/10.1038/s41545-025-00534-7",
+  "article_in_press": "https://www.nature.com/articles/s41545-025-00534-7_reference.pdf#page=1",
+  "rights": "Article-in-press PDF p1 CC BY4.0 (https://creativecommons.org/licenses/by/4.0/), four author names direct verified; final page indexed open access, direct final page not retrieved. Factual values and independent arithmetic only; no procedures/figures copied.",
+  "access": "2026-12-31 ICT",
+  "adsorption_h": 12,
+  "desorption_h": 6,
+  "reported_pv_panels": 4,
+  "reported_each_w": 580,
+  "nominal_total_w": 2320,
+  "unassigned_day_h": 6,
+  "actual_matched_energy_kwh": null,
+  "accepted": null
+}

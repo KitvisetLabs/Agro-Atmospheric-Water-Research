@@ -1,0 +1,17 @@
+{
+  "id": "AW-M04DX",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "V. Campos, C. A. Tanaka, D. G. Marques, N. P. A. Granado (2025 article-in-press; 2026 final volume 9 article 2)",
+  "source": "https://doi.org/10.1038/s41545-025-00534-7",
+  "article_in_press": "https://www.nature.com/articles/s41545-025-00534-7_reference.pdf#page=1",
+  "rights": "Article-in-press PDF p1 CC BY4.0 (https://creativecommons.org/licenses/by/4.0/), four author names direct verified; final page indexed open access, direct final page not retrieved. Factual values and independent arithmetic only; no procedures/figures copied.",
+  "access": "2026-12-31 ICT",
+  "reported_nh3_mg_l": 0.09,
+  "conditional_as_n_mg_l": 0.07411764705882352,
+  "reported_conductivity_upper_us_cm": 2,
+  "reported_organics_below_detection": true,
+  "full_detection_limits": null,
+  "actual_local_potable": null,
+  "accepted": null
+}
