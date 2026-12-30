@@ -1,0 +1,28 @@
+{
+  "id": "AW-M02CH",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "IN_PROGRESS",
+  "authors": "Cagri Kutlu, Mehmet Tahir Erdinc & Emmanuel Tapia-Brito (2026)",
+  "source": "https://doi.org/10.65582/aifsc.2026.015",
+  "rights": "Primary CC BY4.0 PDF Table1 https://caravelpress.com/journals/aifsc/articles/2026.015/aifsc.2026.015.pdf#page=5; independent arithmetic.",
+  "access": "2026-12-30 ICT",
+  "hours": [
+    36,
+    24,
+    24
+  ],
+  "water_L": [
+    11.9,
+    7,
+    4.5
+  ],
+  "kWh": [
+    10.44,
+    7.2,
+    7.2
+  ],
+  "pooled_SEC": 1.0615384615384615,
+  "arithmetic_SEC": 1.1686274509803922,
+  "annual_SEC": null,
+  "accepted": null
+}

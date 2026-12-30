@@ -1,0 +1,16 @@
+{
+  "id": "AW-M01CG",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "IN_PROGRESS",
+  "authors": "Hamid Reza Ghorbani, Mohammad Reza Afghari, Aliyar Javadi, Junfei Ou & Seyed Farshid Chini (2026)",
+  "source": "https://doi.org/10.1016/j.surfin.2026.110187",
+  "rights": "Publisher indexed abstract https://www.sciencedirect.com/science/article/pii/S2468023026017645; full paywalled, rights not verified. Facts and independent ratios only.",
+  "access": "2026-12-30 ICT",
+  "same_geometry_gain": 0.23,
+  "combined_gain": 0.35,
+  "onset_relative_reduction": 0.16,
+  "relative_increment": 1.0975609756097562,
+  "baseline_efficiency": null,
+  "natural_field": null,
+  "accepted": null
+}

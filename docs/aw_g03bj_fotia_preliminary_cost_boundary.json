@@ -1,0 +1,20 @@
+{
+  "id": "AW-G03BJ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "IN_PROGRESS",
+  "authors": "Antonio Fotia, Roberto Di Pietro, Roberta De Salvo, Davide La Rosa, Vincenza Brancato, Elpida Piperopoulos & Valeria Palomba (2026)",
+  "source": "https://doi.org/10.3390/en19184302",
+  "rights": "Primary MDPI https://www.mdpi.com/1996-1073/19/18/4302 §6.3 Table4; open access; source facts and original arithmetic.",
+  "access": "2026-12-30 ICT",
+  "reported_OPEX_EUR": 700,
+  "reported_OPEX_EUR_gross_L": 0.005,
+  "implied_gross_L": 140000,
+  "reported_CAPEX_EUR": 28000,
+  "sorbent_share": 0.16,
+  "implied_sorbent_EUR": 4480,
+  "conditional_accept_fraction": 0.5,
+  "conditional_OPEX_EUR_accepted_L": 0.01,
+  "actual_heat_cost": null,
+  "actual_LCOW": null,
+  "accepted": null
+}

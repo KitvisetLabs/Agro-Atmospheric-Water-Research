@@ -882,3 +882,13 @@ Use [CITATION.cff](CITATION.cff) for the owner-led original research repository 
 - [AW-M04BS: Lithium reported measurement relative to two nonregulatory screens](docs/AW_M04BS_XU_LITHIUM_SCREENING_REFERENCE_SCOPE.md) — Lithium reported measurement relative to two nonregulatory screens.
 
 - [AW-G03BI: Modeled yuan-per-volume reciprocal and seasonal cost boundary](docs/AW_G03BI_XU_MICROCHANNEL_RECIPROCAL_COST_SEASON_SCOPE.md) — Modeled yuan-per-volume reciprocal and seasonal cost boundary.
+
+- [AW-M01CG: Harp fog collection incremental and combined efficiency](docs/AW_M01CG_GHORBANI_NESTED_EFFICIENCY_BASELINE.md) — Harp fog collection incremental and combined efficiency.
+
+- [AW-M02CH: Measured compressor AWG three-window energy ratio](docs/AW_M02CH_KUTLU_POOLED_SEC_WEIGHTING.md) — Measured compressor AWG three-window energy ratio.
+
+- [AW-M03CM: MOF characteristic time is not adsorption completion](docs/AW_M03CM_FOTIA_CHARACTERISTIC_TIME_ENDPOINT.md) — MOF characteristic time is not adsorption completion.
+
+- [AW-M04BT: Membrane saturation leakage distinct from sampled condensate](docs/AW_M04BT_ZHONG_SATURATION_LEAKAGE_GATE.md) — Membrane saturation leakage distinct from sampled condensate.
+
+- [AW-G03BJ: Preliminary MOF system cost excludes heat and lifecycle](docs/AW_G03BJ_FOTIA_PRELIMINARY_COST_BOUNDARY.md) — Preliminary MOF system cost excludes heat and lifecycle.

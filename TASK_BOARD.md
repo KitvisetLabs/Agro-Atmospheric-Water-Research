@@ -865,3 +865,13 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M04BS IN_PROGRESS: [Lithium reported measurement relative to two nonregulatory screens](docs/AW_M04BS_XU_LITHIUM_SCREENING_REFERENCE_SCOPE.md); Recover source analytical and sample scope, current jurisdiction and qualified water assessment.
 
 - AW-G03BI IN_PROGRESS: [Modeled yuan-per-volume reciprocal and seasonal cost boundary](docs/AW_G03BI_XU_MICROCHANNEL_RECIPROCAL_COST_SEASON_SCOPE.md); Get exact capital/energy/winter seasonal assumptions and qualified accepted water, compare agricultural baseline.
+
+- AW-M01CG IN_PROGRESS: [Harp fog collection incremental and combined efficiency](docs/AW_M01CG_GHORBANI_NESTED_EFFICIENCY_BASELINE.md); Obtain actual matched efficiency and fog source/field drainage.
+
+- AW-M02CH IN_PROGRESS: [Measured compressor AWG three-window energy ratio](docs/AW_M02CH_KUTLU_POOLED_SEC_WEIGHTING.md); Independent representative duty distribution and accepted volume.
+
+- AW-M03CM IN_PROGRESS: [MOF characteristic time is not adsorption completion](docs/AW_M03CM_FOTIA_CHARACTERISTIC_TIME_ENDPOINT.md); Measure actual two legs, transition time and collected usable liquid.
+
+- AW-M04BT IN_PROGRESS: [Membrane saturation leakage distinct from sampled condensate](docs/AW_M04BT_ZHONG_SATURATION_LEAKAGE_GATE.md); Seek sample-matched stress chemistry, containment and qualified acceptance.
+
+- AW-G03BJ IN_PROGRESS: [Preliminary MOF system cost excludes heat and lifecycle](docs/AW_G03BJ_FOTIA_PRELIMINARY_COST_BOUNDARY.md); Obtain cost period, heat and cooling paid inputs, actual accepted liters and lifecycle funding.

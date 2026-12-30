@@ -1251,3 +1251,18 @@
 
 ## 2026-12-30 — AW-G03BI Modeled yuan-per-volume reciprocal and seasonal cost boundary
 - [Modeled yuan-per-volume reciprocal and seasonal cost boundary](docs/AW_G03BI_XU_MICROCHANNEL_RECIPROCAL_COST_SEASON_SCOPE.md): Mengjie Xu, Qianqian Jin, Yeben Gong, Yahui Sun, Wei Wu & Chong Zhai (2026); source and original conditional arithmetic, actual acceptance unknown. Dedicated test.
+
+## 2026-12-30 — AW-M01CG Harp fog collection incremental and combined efficiency
+- [Harp fog collection incremental and combined efficiency](docs/AW_M01CG_GHORBANI_NESTED_EFFICIENCY_BASELINE.md): Hamid Reza Ghorbani, Mohammad Reza Afghari, Aliyar Javadi, Junfei Ou & Seyed Farshid Chini (2026); source and original conditional arithmetic, actual acceptance unknown. Dedicated test.
+
+## 2026-12-30 — AW-M02CH Measured compressor AWG three-window energy ratio
+- [Measured compressor AWG three-window energy ratio](docs/AW_M02CH_KUTLU_POOLED_SEC_WEIGHTING.md): Cagri Kutlu, Mehmet Tahir Erdinc & Emmanuel Tapia-Brito (2026); source and original conditional arithmetic, actual acceptance unknown. Dedicated test.
+
+## 2026-12-30 — AW-M03CM MOF characteristic time is not adsorption completion
+- [MOF characteristic time is not adsorption completion](docs/AW_M03CM_FOTIA_CHARACTERISTIC_TIME_ENDPOINT.md): Antonio Fotia, Roberto Di Pietro, Roberta De Salvo, Davide La Rosa, Vincenza Brancato, Elpida Piperopoulos & Valeria Palomba (2026); source and original conditional arithmetic, actual acceptance unknown. Dedicated test.
+
+## 2026-12-30 — AW-M04BT Membrane saturation leakage distinct from sampled condensate
+- [Membrane saturation leakage distinct from sampled condensate](docs/AW_M04BT_ZHONG_SATURATION_LEAKAGE_GATE.md): Fu-Yao Zhong, Chao-Yang Guo, Zai-Dong Shao, Lu-Bing Zhong, George Zheng Chen, Yaoyao Zheng, John L Zhou, Yu-Ming Zheng & Jun He (2026); source and original conditional arithmetic, actual acceptance unknown. Dedicated test.
+
+## 2026-12-30 — AW-G03BJ Preliminary MOF system cost excludes heat and lifecycle
+- [Preliminary MOF system cost excludes heat and lifecycle](docs/AW_G03BJ_FOTIA_PRELIMINARY_COST_BOUNDARY.md): Antonio Fotia, Roberto Di Pietro, Roberta De Salvo, Davide La Rosa, Vincenza Brancato, Elpida Piperopoulos & Valeria Palomba (2026); source and original conditional arithmetic, actual acceptance unknown. Dedicated test.

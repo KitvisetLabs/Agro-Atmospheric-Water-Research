@@ -1,0 +1,23 @@
+{
+  "id": "AW-M03CM",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "IN_PROGRESS",
+  "authors": "Antonio Fotia, Roberto Di Pietro, Roberta De Salvo, Davide La Rosa, Vincenza Brancato, Elpida Piperopoulos & Valeria Palomba (2026)",
+  "source": "https://doi.org/10.3390/en19184302",
+  "rights": "Primary MDPI https://www.mdpi.com/1996-1073/19/18/4302, Eq4 and §5.2, open access; facts and independent arithmetic.",
+  "access": "2026-12-30 ICT",
+  "tau_min": [
+    11,
+    22
+  ],
+  "fraction_at_tau": 0.6321205588285577,
+  "time_factor_reported": 1.6,
+  "exact_time_factor_80": 1.6094379124341003,
+  "fraction_at_1_6": 0.7981034820053446,
+  "equal_two_leg_min": [
+    35.2,
+    70.4
+  ],
+  "actual_cycle_liquid": null,
+  "accepted": null
+}
