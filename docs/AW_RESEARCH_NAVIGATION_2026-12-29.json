@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "8cd7bd7df83118b3decdacf5fce4c2f0e0c19fb3",
-  "coverage": "560 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "c9ceb32d336dc9fe86fb58feb0433cc27b2d90de",
+  "coverage": "565 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -6734,6 +6734,66 @@
       ],
       "scripts": [
         "scripts/aw_g03cq_xu_field_energy_material_cost_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01DO",
+      "program": "AW-M01",
+      "document": "docs/AW_M01DO_KARIMI_FULL_HALF_RANK_SCOPE.md",
+      "records": [
+        "docs/aw_m01do_karimi_full_half_rank_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01do_karimi_full_half_rank_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02DQ",
+      "program": "AW-M02",
+      "document": "docs/AW_M02DQ_KARIMI_FLUX_DENOMINATOR_SCOPE.md",
+      "records": [
+        "docs/aw_m02dq_karimi_flux_denominator_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02dq_karimi_flux_denominator_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03DU",
+      "program": "AW-M03",
+      "document": "docs/AW_M03DU_KARIMI_ONSET_DRAINAGE_SCOPE.md",
+      "records": [
+        "docs/aw_m03du_karimi_onset_drainage_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03du_karimi_onset_drainage_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04DB",
+      "program": "AW-M04",
+      "document": "docs/AW_M04DB_KARIMI_CAPILLARY_AND_QUALITY_SCOPE.md",
+      "records": [
+        "docs/aw_m04db_karimi_capillary_and_quality_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04db_karimi_capillary_and_quality_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03CR",
+      "program": "AW-G03",
+      "document": "docs/AW_G03CR_KARIMI_MASS_THICKNESS_COST_SCOPE.md",
+      "records": [
+        "docs/aw_g03cr_karimi_mass_thickness_cost_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03cr_karimi_mass_thickness_cost_scope.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -17542,6 +17602,120 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01do_karimi_full_half_rank_scope.json",
+      "blob": "c5e6054f56c4b4acfa36c1a8cce5e55447776023",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "full_30048",
+        "full_50096",
+        "full_ref",
+        "half_30048",
+        "half_50096",
+        "half_ref",
+        "full_relative_gain",
+        "half_relative_gain",
+        "actual_field_rank",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02dq_karimi_flux_denominator_scope.json",
+      "blob": "1cd4e7ed6668063accf643d4a2fab3299f8c4202",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "full_rate_mg_cm2_min",
+        "half_rate_mg_cm2_min",
+        "full_LWF_g_m2_s",
+        "half_LWF_g_m2_s",
+        "conditional_full_efficiency",
+        "conditional_half_efficiency",
+        "actual_incident_profile",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03du_karimi_onset_drainage_scope.json",
+      "blob": "f143619c594371819b6ec013819531ea5d29530e",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "full_onset_s",
+        "half_onset_s",
+        "conditional_onset_ratio",
+        "full_drainage_pct",
+        "half_drainage_pct",
+        "conditional_drainage_delta_pp",
+        "actual_event_duration_distribution",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04db_karimi_capillary_and_quality_scope.json",
+      "blob": "c3204d0ab3e84693c33c2f5a9d03843942813fed",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_dynamic_angle_range",
+        "reported_full_onset_r2",
+        "reported_half_onset_r2",
+        "conditional_r2_difference",
+        "actual_fiber_leachate",
+        "actual_microbiology",
+        "actual_potability",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03cr_karimi_mass_thickness_cost_scope.json",
+      "blob": "cfc147214857ffe8c15c8cc28e23592c16861a14",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_harp_thickness_mm",
+        "reported_reference_thickness_mm",
+        "harp_areal_mass_range",
+        "ref_areal_mass",
+        "conditional_thickness_ratio",
+        "conditional_mass_ratio_range",
+        "actual_installed_cost",
+        "actual_service_life",
+        "actual_lcow",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -19233,6 +19407,21 @@
     "scripts/aw_m04da_xu_lithium_and_water_safety_scope.test.mjs": "391203e8024fcafe16bb87884d051975fdbf3aff",
     "docs/AW_G03CQ_XU_FIELD_ENERGY_MATERIAL_COST_SCOPE.md": "afa0e5aaebdc948c4e99e81425469cca70a14417",
     "docs/aw_g03cq_xu_field_energy_material_cost_scope.json": "f192f24a5e045e8cf355c090a65adebdb6fa6468",
-    "scripts/aw_g03cq_xu_field_energy_material_cost_scope.test.mjs": "ca2b3b97804d41b1c6e1f302896cb795bee6e563"
+    "scripts/aw_g03cq_xu_field_energy_material_cost_scope.test.mjs": "ca2b3b97804d41b1c6e1f302896cb795bee6e563",
+    "docs/AW_M01DO_KARIMI_FULL_HALF_RANK_SCOPE.md": "9ce16b33384407828061ba4b611cf61cd7f5895f",
+    "docs/aw_m01do_karimi_full_half_rank_scope.json": "c5e6054f56c4b4acfa36c1a8cce5e55447776023",
+    "scripts/aw_m01do_karimi_full_half_rank_scope.test.mjs": "776c6d75f70058ba358eb545941b8541b21d9a08",
+    "docs/AW_M02DQ_KARIMI_FLUX_DENOMINATOR_SCOPE.md": "6910113bd0347db2c38d1d125e6943c89757d193",
+    "docs/aw_m02dq_karimi_flux_denominator_scope.json": "1cd4e7ed6668063accf643d4a2fab3299f8c4202",
+    "scripts/aw_m02dq_karimi_flux_denominator_scope.test.mjs": "6fb9b4c99795e207cd3a46c7562221df273ed95f",
+    "docs/AW_M03DU_KARIMI_ONSET_DRAINAGE_SCOPE.md": "8865147dbfc08f07f80889a253afda7999bc9f24",
+    "docs/aw_m03du_karimi_onset_drainage_scope.json": "f143619c594371819b6ec013819531ea5d29530e",
+    "scripts/aw_m03du_karimi_onset_drainage_scope.test.mjs": "543ed975abb8f5249f410980c5418379837b415e",
+    "docs/AW_M04DB_KARIMI_CAPILLARY_AND_QUALITY_SCOPE.md": "99077831570633ad7917eff2553073ec895198c1",
+    "docs/aw_m04db_karimi_capillary_and_quality_scope.json": "c3204d0ab3e84693c33c2f5a9d03843942813fed",
+    "scripts/aw_m04db_karimi_capillary_and_quality_scope.test.mjs": "06f7af54b3b8373300f3dbf89da9100bd09dc746",
+    "docs/AW_G03CR_KARIMI_MASS_THICKNESS_COST_SCOPE.md": "c163fc9860c0c8f6389ea0791b0056bd8dde9815",
+    "docs/aw_g03cr_karimi_mass_thickness_cost_scope.json": "cfc147214857ffe8c15c8cc28e23592c16861a14",
+    "scripts/aw_g03cr_karimi_mass_thickness_cost_scope.test.mjs": "9cc4708e813c5d95b9b319b92cc8f33d54bd595a"
   }
 }
