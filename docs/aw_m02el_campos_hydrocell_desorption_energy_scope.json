@@ -1,0 +1,16 @@
+{
+  "id": "AW-M02EL",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "V. Campos, C. A. Tanaka, D. G. Marques, N. P. A. Granado (2025 online; 2026 volume 9, article 2)",
+  "source": "https://doi.org/10.1038/s41545-025-00534-7",
+  "rights": "Publisher indexed open-access primary text; exact license page inaccessible, factual values and original arithmetic only, no figures/procedures copied.",
+  "access": "2026-12-31 ICT",
+  "mean_desorption_sec_kwh_l": 0.99,
+  "reported_sec_spread": 0.27,
+  "mean_yield_l_day": 5.6,
+  "conditional_product_kwh": 5.544,
+  "reported_grid_zero_intervals": true,
+  "actual_whole_cycle_kwh": null,
+  "accepted": null
+}

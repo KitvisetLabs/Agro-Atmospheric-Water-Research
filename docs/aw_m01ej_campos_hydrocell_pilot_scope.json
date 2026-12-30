@@ -1,0 +1,24 @@
+{
+  "id": "AW-M01EJ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "V. Campos, C. A. Tanaka, D. G. Marques, N. P. A. Granado (2025 online; 2026 volume 9, article 2)",
+  "source": "https://doi.org/10.1038/s41545-025-00534-7",
+  "rights": "Publisher indexed open-access primary text; exact license page inaccessible, factual values and original arithmetic only, no figures/procedures copied.",
+  "access": "2026-12-31 ICT",
+  "measurement_days": 79,
+  "humidity_range_pct": [
+    69.5,
+    90.3
+  ],
+  "mean_yield_l_day": 5.6,
+  "reported_spread_l": 1,
+  "lab_uptake_g_g": [
+    0.64,
+    0.82
+  ],
+  "lab_exposure_h": 42,
+  "conditional_79_day_product_l": 442.4,
+  "actual_cumulative_l": null,
+  "accepted": null
+}

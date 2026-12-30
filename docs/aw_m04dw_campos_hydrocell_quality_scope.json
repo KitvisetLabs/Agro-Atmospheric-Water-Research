@@ -1,0 +1,14 @@
+{
+  "id": "AW-M04DW",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "V. Campos, C. A. Tanaka, D. G. Marques, N. P. A. Granado (2025 online; 2026 volume 9, article 2)",
+  "source": "https://doi.org/10.1038/s41545-025-00534-7",
+  "rights": "Publisher indexed open-access primary text; exact license page inaccessible, factual values and original arithmetic only, no figures/procedures copied.",
+  "access": "2026-12-31 ICT",
+  "reported_conductivity_upper_us_cm": 2,
+  "reported_ion_panel_claim": true,
+  "full_panel_retrieved": false,
+  "actual_local_potable": null,
+  "accepted": null
+}
