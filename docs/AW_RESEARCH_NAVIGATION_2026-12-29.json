@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "2e7f2b10f1133e14b234c179aa38052cb2e00659",
+  "snapshot_commit": "a1a8884e51ec6c5961fd190154ce9e3f433d8018",
   "coverage": "510 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
@@ -17318,7 +17318,7 @@
     "scripts/aw_m01dd_li_building_simulated_yield_boundary.test.mjs": "f732d17864c9cd9618769bba55e8f377e57f7b33",
     "docs/AW_M02DF_LI_AUXILIARY_ENERGY_DENOMINATOR.md": "d028a08ed0bd3b1dfc4c00ee97f7366b8d786fac",
     "docs/aw_m02df_li_auxiliary_energy_denominator.json": "20c3ed6557b16810723e9947e4daa6e9de8c4125",
-    "scripts/aw_m02df_li_auxiliary_energy_denominator.test.mjs": "cd9f1aec78a7df2513c4afbc43233dd8e0502cad",
+    "scripts/aw_m02df_li_auxiliary_energy_denominator.test.mjs": "e82cebef00723eb680fee351b6115cfdb0403bc3",
     "docs/AW_M03DJ_LI_MODULE_CYCLE_COUNT_SCOPE.md": "86552134522253bd8bc7d4fc63c3fa599c12a364",
     "docs/aw_m03dj_li_module_cycle_count_scope.json": "3b7c551ea7a3b56b07f88016806162f8ebacce94",
     "scripts/aw_m03dj_li_module_cycle_count_scope.test.mjs": "02a2c64d5dcc3f3c1b3a708f45414ebbcf8c2ebf",
