@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "6166494c5cfe573b529e535f8485624b5c9523f3",
-  "coverage": "680 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "e04d11f97af31a1e0f5c235d97aa0d97c1d74bd2",
+  "coverage": "685 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -8174,6 +8174,66 @@
       ],
       "scripts": [
         "scripts/aw_g03do_khalifa_aerogel_desertfog_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01EM",
+      "program": "AW-M01",
+      "document": "docs/AW_M01EM_KHALIFA_AEROGEL_MATRIX_SCOPE.md",
+      "records": [
+        "docs/aw_m01em_khalifa_aerogel_matrix_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01em_khalifa_aerogel_matrix_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02EO",
+      "program": "AW-M02",
+      "document": "docs/AW_M02EO_KHALIFA_AEROGEL_CAPTION_ENERGY_SCOPE.md",
+      "records": [
+        "docs/aw_m02eo_khalifa_aerogel_caption_energy_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02eo_khalifa_aerogel_caption_energy_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03ES",
+      "program": "AW-M03",
+      "document": "docs/AW_M03ES_KHALIFA_AEROGEL_ROUNDING_SS_BOUND.md",
+      "records": [
+        "docs/aw_m03es_khalifa_aerogel_rounding_ss_bound.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03es_khalifa_aerogel_rounding_ss_bound.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04DZ",
+      "program": "AW-M04",
+      "document": "docs/AW_M04DZ_KHALIFA_AEROGEL_CYCLE_ROUNDING_SCOPE.md",
+      "records": [
+        "docs/aw_m04dz_khalifa_aerogel_cycle_rounding_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04dz_khalifa_aerogel_cycle_rounding_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03DP",
+      "program": "AW-G03",
+      "document": "docs/AW_G03DP_KHALIFA_AEROGEL_PAIRED_RECOVERY_COST_SCOPE.md",
+      "records": [
+        "docs/aw_g03dp_khalifa_aerogel_paired_recovery_cost_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03dp_khalifa_aerogel_paired_recovery_cost_scope.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -21698,6 +21758,113 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01em_khalifa_aerogel_matrix_scope.json",
+      "blob": "9af4ec2148fb12f3c652543396e1990c054bd363",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "table5",
+        "table9_60rh",
+        "nonoverlap_at_60_70",
+        "actual_matched_matrix",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02eo_khalifa_aerogel_caption_energy_scope.json",
+      "blob": "b287d6966ce2c2230c096ff1da23a6303e37b4ba",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "caption_predicted_peak_c",
+        "reported_observed_peak_c",
+        "reported_70_lkg",
+        "reported_80_lkg",
+        "conditional_yield_ratio",
+        "actual_energy_optimum",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03es_khalifa_aerogel_rounding_ss_bound.json",
+      "blob": "1627288f46d0a536fa8e9078f714b8eabe58a581",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "scale",
+        "means_scaled",
+        "halfsteps_scaled",
+        "vertices",
+        "maximum_numerator",
+        "denominator",
+        "conditional_max_between_ss",
+        "printed_between_ss",
+        "actual_replicates",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04dz_khalifa_aerogel_cycle_rounding_scope.json",
+      "blob": "51d4a879d1b4802f4d87f93b815335ebfb6cd417",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "table10_init",
+        "table10_cycles_2_3",
+        "printed_pct",
+        "conditional_min_pct",
+        "conditional_max_pct",
+        "raw_sd_confirmed",
+        "actual_salt_chemistry",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03dp_khalifa_aerogel_paired_recovery_cost_scope.json",
+      "blob": "30401e50bd60f195481bfbc73414e15c1f13d60f",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "synthetic_adsorbed",
+        "synthetic_collected",
+        "mean_individual_ratio",
+        "conditional_pooled_ratio",
+        "actual_efficiency",
+        "actual_lcow",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -23749,6 +23916,21 @@
     "scripts/aw_m04dy_khalifa_aerogel_salt_retention_scope.test.mjs": "3d141ed700f6875031cb61982ebc8cb09d8a413d",
     "docs/AW_G03DO_KHALIFA_AEROGEL_DESERTFOG_SCOPE.md": "41c7cf443ada818a78ebdc2e9931dee47966ef64",
     "docs/aw_g03do_khalifa_aerogel_desertfog_scope.json": "4a010c740e2ddd30a5203e7f18d84a688dec2aeb",
-    "scripts/aw_g03do_khalifa_aerogel_desertfog_scope.test.mjs": "8a9b6ed6f79f5431d0f520a641597d80b48ad861"
+    "scripts/aw_g03do_khalifa_aerogel_desertfog_scope.test.mjs": "8a9b6ed6f79f5431d0f520a641597d80b48ad861",
+    "docs/AW_M01EM_KHALIFA_AEROGEL_MATRIX_SCOPE.md": "3cdc12d75eefdf9a65935c6ef95596c2fea7ddd9",
+    "docs/aw_m01em_khalifa_aerogel_matrix_scope.json": "9af4ec2148fb12f3c652543396e1990c054bd363",
+    "scripts/aw_m01em_khalifa_aerogel_matrix_scope.test.mjs": "51d6a426a560237f3b7e3d49b7debbac1e6c5154",
+    "docs/AW_M02EO_KHALIFA_AEROGEL_CAPTION_ENERGY_SCOPE.md": "216a452c2910cf562c29daa457c68839bc1c4ce0",
+    "docs/aw_m02eo_khalifa_aerogel_caption_energy_scope.json": "b287d6966ce2c2230c096ff1da23a6303e37b4ba",
+    "scripts/aw_m02eo_khalifa_aerogel_caption_energy_scope.test.mjs": "6e4712819cae2aec179787a8403757519a413479",
+    "docs/AW_M03ES_KHALIFA_AEROGEL_ROUNDING_SS_BOUND.md": "5d6ca4505597781c5bbb15bda34b7a258e463805",
+    "docs/aw_m03es_khalifa_aerogel_rounding_ss_bound.json": "1627288f46d0a536fa8e9078f714b8eabe58a581",
+    "scripts/aw_m03es_khalifa_aerogel_rounding_ss_bound.test.mjs": "1fdcd83386505a2691d87e13614199265c7db04b",
+    "docs/AW_M04DZ_KHALIFA_AEROGEL_CYCLE_ROUNDING_SCOPE.md": "3d01f785f2fcde4849e3cd3223145f5aaea68487",
+    "docs/aw_m04dz_khalifa_aerogel_cycle_rounding_scope.json": "51d4a879d1b4802f4d87f93b815335ebfb6cd417",
+    "scripts/aw_m04dz_khalifa_aerogel_cycle_rounding_scope.test.mjs": "012a59e1e4a4230919869d59ee5a02bf82b2e0fa",
+    "docs/AW_G03DP_KHALIFA_AEROGEL_PAIRED_RECOVERY_COST_SCOPE.md": "b5ac57b210c8ee14b9a6fa39e9b2533cc41b4a89",
+    "docs/aw_g03dp_khalifa_aerogel_paired_recovery_cost_scope.json": "30401e50bd60f195481bfbc73414e15c1f13d60f",
+    "scripts/aw_g03dp_khalifa_aerogel_paired_recovery_cost_scope.test.mjs": "8fa9d0b82d9b2c60e35051f0554bc14cbec90658"
   }
 }
