@@ -1,0 +1,22 @@
+{
+  "id": "AW-M02DC",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Antonio Fotia, Roberto Di Pietro, Roberta De Salvo, Davide La Rosa, Vincenza Brancato, Elpida Piperopoulos & Valeria Palomba (2026)",
+  "source": "https://doi.org/10.3390/en19184302",
+  "rights": "Primary CC BY article, original arithmetic, no raw device data.",
+  "access": "2026-12-30 ICT",
+  "reported_table2_30_70_kg_kg_hour": 0.13,
+  "reported_table3_30_70_kg_kg_hour": 0.26,
+  "conditional_literal_ratio": 2,
+  "reported_thermal_SEC_kWh_L": [
+    2.3,
+    3.9
+  ],
+  "reported_test_sorbent_kg_abstract": 0.13,
+  "reported_test_sorbent_kg_conclusion_approx": 0.1,
+  "actual_same_cycle_scope": null,
+  "actual_condensate": null,
+  "actual_auxiliary_energy": null,
+  "accepted": null
+}

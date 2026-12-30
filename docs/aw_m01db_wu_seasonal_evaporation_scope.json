@@ -1,0 +1,28 @@
+{
+  "id": "AW-M01DB",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Zhixi Wu, Honglin Tao, Xueping Zhang, Zhenlin Li, Wei Wang, Hongxiang Chen, Yuanchao Li & Yang Zhou (2026)",
+  "source": "https://doi.org/10.1016/j.desal.2026.120771",
+  "rights": "Publisher primary preview, terms and raw measurements not retrieved; original arithmetic.",
+  "access": "2026-12-30 ICT",
+  "reported_one_sun_evap_kg_m2_h": 1.564,
+  "reported_one_sun_efficiency": 0.982,
+  "reported_outdoor_winter_evap_kg_m2_h": 0.93,
+  "reported_outdoor_winter_efficiency": 0.583,
+  "reported_outdoor_T_C": [
+    7,
+    17
+  ],
+  "reported_outdoor_RH_pct": [
+    10,
+    50
+  ],
+  "reported_cycle_count": 7,
+  "conditional_rate_ratio": 0.5946291560102301,
+  "conditional_efficiency_ratio": 0.5936863543788187,
+  "actual_air_only_input": null,
+  "actual_recovered_liquid": null,
+  "actual_field_lifetime": null,
+  "accepted": null
+}

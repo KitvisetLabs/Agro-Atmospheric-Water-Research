@@ -1,0 +1,29 @@
+{
+  "id": "AW-M04CO",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Garrett E. Stanley (2025 master's thesis)",
+  "source": "https://scholar.afit.edu/etd/8265/",
+  "rights": "Institutional thesis public distribution stated, factual abstract only; exact sample rows not retrieved.",
+  "access": "2026-12-30 ICT",
+  "reported_culturable_CFU_mL": [
+    200,
+    2300
+  ],
+  "reported_chemical_samples_n": 15,
+  "reported_visually_distinct_phenotypes": 3,
+  "conditional_max_min_ratio": 11.5,
+  "reported_chemical_averages_mg_L": {
+    "Ba": 0.16,
+    "Mg": 0.08,
+    "Ca": 0.33,
+    "Na": 0.15,
+    "K": 0.96
+  },
+  "actual_microbiological_sample_count": null,
+  "actual_pair_mapping": null,
+  "actual_taxonomic_identity": null,
+  "actual_regulatory_clearance": null,
+  "actual_potability": null,
+  "accepted": null
+}

@@ -1,0 +1,32 @@
+{
+  "id": "AW-G03CE",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Antonio Fotia, Roberto Di Pietro, Roberta De Salvo, Davide La Rosa, Vincenza Brancato, Elpida Piperopoulos & Valeria Palomba (2026)",
+  "source": "https://doi.org/10.3390/en19184302",
+  "rights": "Primary article Table4; original arithmetic, no vendor outreach/quotes; CC BY.",
+  "access": "2026-12-30 ICT",
+  "reported_capex_components_EUR": [
+    4500,
+    400,
+    4400,
+    9000,
+    7000,
+    180,
+    1600
+  ],
+  "reported_approx_capex_EUR": 28000,
+  "conditional_item_sum_EUR": 27080,
+  "conditional_approx_minus_sum_EUR": 920,
+  "reported_structure_rule_fraction": 0.2,
+  "reported_pipe_EUR": 180,
+  "reported_HEX_EUR": 9000,
+  "reported_structure_EUR": 1600,
+  "conditional_structure_rule_EUR": 1836,
+  "conditional_structure_residual_EUR": 236,
+  "conditional_sorbent_share_of_item_sum": 0.16617429837518463,
+  "actual_quoted_period_and_scope": null,
+  "actual_installed_cost": null,
+  "actual_usable_LCOW": null,
+  "accepted": null
+}
