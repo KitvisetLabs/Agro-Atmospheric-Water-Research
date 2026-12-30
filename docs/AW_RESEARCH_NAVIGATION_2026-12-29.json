@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "aa297d34f725b4f718005f43c227bd87a177bbd2",
-  "coverage": "705 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "a689a503e7450868a37ca9facb12bd10b5df432f",
+  "coverage": "710 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -8474,6 +8474,66 @@
       ],
       "scripts": [
         "scripts/aw_g03dt_xu_field_cycle_denominator_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01ER",
+      "program": "AW-M01",
+      "document": "docs/AW_M01ER_TAO_COPPER_FOAM_MASS_SCOPE.md",
+      "records": [
+        "docs/aw_m01er_tao_copper_foam_mass_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01er_tao_copper_foam_mass_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02ET",
+      "program": "AW-M02",
+      "document": "docs/AW_M02ET_TAO_COPPER_FOAM_ENERGY_SCOPE.md",
+      "records": [
+        "docs/aw_m02et_tao_copper_foam_energy_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02et_tao_copper_foam_energy_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03EX",
+      "program": "AW-M03",
+      "document": "docs/AW_M03EX_TAO_COPPER_FOAM_WEATHER_SCOPE.md",
+      "records": [
+        "docs/aw_m03ex_tao_copper_foam_weather_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03ex_tao_copper_foam_weather_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04EE",
+      "program": "AW-M04",
+      "document": "docs/AW_M04EE_TAO_COPPER_FOAM_QUALITY_SCOPE.md",
+      "records": [
+        "docs/aw_m04ee_tao_copper_foam_quality_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04ee_tao_copper_foam_quality_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03DU",
+      "program": "AW-G03",
+      "document": "docs/AW_G03DU_TAO_COPPER_FOAM_COST_SCOPE.md",
+      "records": [
+        "docs/aw_g03du_tao_copper_foam_cost_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03du_tao_copper_foam_cost_scope.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -22548,6 +22608,117 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01er_tao_copper_foam_mass_scope.json",
+      "blob": "e5d2f366908c06609781ab3482923019cbfe861e",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "primary_abstract",
+        "rights",
+        "access",
+        "reported_l_kg_day",
+        "synthetic_loading_kg",
+        "conditional_day_l",
+        "actual_loading_kg",
+        "actual_day_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02et_tao_copper_foam_energy_scope.json",
+      "blob": "b2b04333f69f8c3e9d85e0f443e9e031433d6ef9",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "primary_abstract",
+        "rights",
+        "access",
+        "reported_sec_kwh_l",
+        "reported_l_kg_day",
+        "conditional_product_kwh_kg_day",
+        "conditional_l_kwh",
+        "actual_whole_system_boundary",
+        "actual_total_energy",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03ex_tao_copper_foam_weather_scope.json",
+      "blob": "c8676e0c27d77587830004cda6244fe6183db7ef",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "primary_abstract",
+        "rights",
+        "access",
+        "temperature_c",
+        "rh_pct",
+        "temperature_span_c",
+        "rh_span_pp",
+        "synthetic_pair_count",
+        "actual_joint_extremes",
+        "actual_climate_transfer",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04ee_tao_copper_foam_quality_scope.json",
+      "blob": "399328a04642ff6ff7df663360bf53e93d082bb1",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "primary_abstract",
+        "rights",
+        "access",
+        "copper_foam_reported",
+        "reported_water_yield_l_kg_day",
+        "measured_copper_mg_l",
+        "measured_organic_panel",
+        "microbial_quality",
+        "qualified_yield",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03du_tao_copper_foam_cost_scope.json",
+      "blob": "8c2980e7e50587b5352cb4d25c94f6f25097ed46",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "primary_abstract",
+        "rights",
+        "access",
+        "reported_sec_kwh_l",
+        "synthetic_tariff_usd_kwh",
+        "conditional_energy_only_usd_l",
+        "synthetic_qualified_fraction",
+        "conditional_energy_per_qualified_l",
+        "actual_paid_lcow",
+        "actual_qualified_fraction",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -24674,6 +24845,21 @@
     "scripts/aw_m04ed_xu_quality_sample_scope.test.mjs": "d33d76ccca239e098479e055bb8706d254259477",
     "docs/AW_G03DT_XU_FIELD_CYCLE_DENOMINATOR_SCOPE.md": "5d271deabc6aa752530411363aca816d913cb5e4",
     "docs/aw_g03dt_xu_field_cycle_denominator_scope.json": "aab1f70f414c4db2cccd9fbbc5ed2130c2b79890",
-    "scripts/aw_g03dt_xu_field_cycle_denominator_scope.test.mjs": "43bc60d7adbe10d76e25ce2852e63895f7a265db"
+    "scripts/aw_g03dt_xu_field_cycle_denominator_scope.test.mjs": "43bc60d7adbe10d76e25ce2852e63895f7a265db",
+    "docs/AW_M01ER_TAO_COPPER_FOAM_MASS_SCOPE.md": "fffc5909984936c0df3d96a5aa35551be571a6ea",
+    "docs/aw_m01er_tao_copper_foam_mass_scope.json": "e5d2f366908c06609781ab3482923019cbfe861e",
+    "scripts/aw_m01er_tao_copper_foam_mass_scope.test.mjs": "91e0337a2f5567b938928e9dc9858047bb975167",
+    "docs/AW_M02ET_TAO_COPPER_FOAM_ENERGY_SCOPE.md": "e3a3e771c0c936151f8c5fb5a07142d5f7028b88",
+    "docs/aw_m02et_tao_copper_foam_energy_scope.json": "b2b04333f69f8c3e9d85e0f443e9e031433d6ef9",
+    "scripts/aw_m02et_tao_copper_foam_energy_scope.test.mjs": "9c9a6ed8f8c96e04cec843ece9a7314177a8952b",
+    "docs/AW_M03EX_TAO_COPPER_FOAM_WEATHER_SCOPE.md": "d529d0ed837c0aef9de72d6a01439bdfa91c9e42",
+    "docs/aw_m03ex_tao_copper_foam_weather_scope.json": "c8676e0c27d77587830004cda6244fe6183db7ef",
+    "scripts/aw_m03ex_tao_copper_foam_weather_scope.test.mjs": "d1975e7ec7e4c90c5bca354f5cfbbde773f3e13a",
+    "docs/AW_M04EE_TAO_COPPER_FOAM_QUALITY_SCOPE.md": "9d39cb26578de012a01502c74256c0cf0e768f36",
+    "docs/aw_m04ee_tao_copper_foam_quality_scope.json": "399328a04642ff6ff7df663360bf53e93d082bb1",
+    "scripts/aw_m04ee_tao_copper_foam_quality_scope.test.mjs": "5340e558da4ee82cea7ef4b6c6cffd43455ffecb",
+    "docs/AW_G03DU_TAO_COPPER_FOAM_COST_SCOPE.md": "cacb13c83e5d3bc81d20852698719cbaa3c849a2",
+    "docs/aw_g03du_tao_copper_foam_cost_scope.json": "8c2980e7e50587b5352cb4d25c94f6f25097ed46",
+    "scripts/aw_g03du_tao_copper_foam_cost_scope.test.mjs": "48c4c929982dcfccd97c6b475213e053477216fd"
   }
 }
