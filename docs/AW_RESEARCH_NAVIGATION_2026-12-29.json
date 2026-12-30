@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "8620ba6edcb6b0fb5989918867f821635d88490e",
-  "coverage": "580 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "0892798f2d510cfdc6b8813f797d1c28d0e67c2e",
+  "coverage": "585 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -6974,6 +6974,66 @@
       ],
       "scripts": [
         "scripts/aw_g03cu_ghiasi_haze_conversion_cost_sensitivity.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01DS",
+      "program": "AW-M01",
+      "document": "docs/AW_M01DS_JIANG_ACFF_DAILY_SCOPE.md",
+      "records": [
+        "docs/aw_m01ds_jiang_acff_daily_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01ds_jiang_acff_daily_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02DU",
+      "program": "AW-M02",
+      "document": "docs/AW_M02DU_JIANG_SEC_RECIPROCAL_SCOPE.md",
+      "records": [
+        "docs/aw_m02du_jiang_sec_reciprocal_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02du_jiang_sec_reciprocal_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03DY",
+      "program": "AW-M03",
+      "document": "docs/AW_M03DY_JIANG_ACFF_CYCLE_TIME_ENERGY_SCOPE.md",
+      "records": [
+        "docs/aw_m03dy_jiang_acff_cycle_time_energy_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03dy_jiang_acff_cycle_time_energy_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04DF",
+      "program": "AW-M04",
+      "document": "docs/AW_M04DF_JIANG_PV_FIELD_QUALITY_BOUNDARY.md",
+      "records": [
+        "docs/aw_m04df_jiang_pv_field_quality_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04df_jiang_pv_field_quality_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03CV",
+      "program": "AW-G03",
+      "document": "docs/AW_G03CV_JIANG_ENERGY_PAYBACK_LIFECYCLE_SCOPE.md",
+      "records": [
+        "docs/aw_g03cv_jiang_energy_payback_lifecycle_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03cv_jiang_energy_payback_lifecycle_scope.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -18257,6 +18317,117 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01ds_jiang_acff_daily_scope.json",
+      "blob": "5161deb2693f9c8e7ce1132e7c8293c94ffb1766",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "test_dwp",
+        "kunming_dwp",
+        "ratio",
+        "days_field",
+        "actual_annual",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02du_jiang_sec_reciprocal_scope.json",
+      "blob": "983e16f727ec568c624f1f593fc2e123efe1b994",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "test_sec",
+        "kunming_sec",
+        "conditional_test_yield",
+        "conditional_kunming_yield",
+        "sec_ratio",
+        "actual_full_system_energy",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03dy_jiang_acff_cycle_time_energy_scope.json",
+      "blob": "a211fe24d19691b5253ce0c4604a370f278f0ea1",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "cycles",
+        "ads_hours_each",
+        "conditional_ads_hours",
+        "conditional_remaining_hours",
+        "test_dwp",
+        "test_sec",
+        "kunming_dwp",
+        "kunming_sec",
+        "test_conditional_energy",
+        "kunming_conditional_energy",
+        "actual_paired_energy",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04df_jiang_pv_field_quality_boundary.json",
+      "blob": "45003c7ff7c6f49ff3be0e07bd9ffb3440a002c0",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "field_days",
+        "pv_efficiency_reported_gt",
+        "actual_microbiology",
+        "actual_chemical_panel",
+        "actual_net_qualified",
+        "potable",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03cv_jiang_energy_payback_lifecycle_scope.json",
+      "blob": "be70c6dcb81474b39282dc361873f13f1ce9ab71",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "energy_payback_years",
+        "reported_lifecycle_co2_ton",
+        "actual_service_life",
+        "actual_capex",
+        "actual_opex",
+        "actual_lcow",
+        "synthetic_life_short",
+        "synthetic_life_long",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -20008,6 +20179,21 @@
     "scripts/aw_m04de_ghiasi_site_quality_scope.test.mjs": "e669873883980ca3f9568e8279b5f53f72924bc1",
     "docs/AW_G03CU_GHIASI_HAZE_CONVERSION_COST_SENSITIVITY.md": "da7fb85fd6e633d7ab853049e94ebc33d413fdef",
     "docs/aw_g03cu_ghiasi_haze_conversion_cost_sensitivity.json": "de6047f050299d91a60a75c8e52fb23833ef1b4a",
-    "scripts/aw_g03cu_ghiasi_haze_conversion_cost_sensitivity.test.mjs": "f3cbbaba63169b8b837d9e98cfe9dd23296d858c"
+    "scripts/aw_g03cu_ghiasi_haze_conversion_cost_sensitivity.test.mjs": "f3cbbaba63169b8b837d9e98cfe9dd23296d858c",
+    "docs/AW_M01DS_JIANG_ACFF_DAILY_SCOPE.md": "4cec3106bccb43c5a327374611e796c2c9d37924",
+    "docs/aw_m01ds_jiang_acff_daily_scope.json": "5161deb2693f9c8e7ce1132e7c8293c94ffb1766",
+    "scripts/aw_m01ds_jiang_acff_daily_scope.test.mjs": "4bb38c90178e9f2d6adae04d77d5e936e43df64d",
+    "docs/AW_M02DU_JIANG_SEC_RECIPROCAL_SCOPE.md": "c61d27be22255779e660cd8f50a2b397eb568056",
+    "docs/aw_m02du_jiang_sec_reciprocal_scope.json": "983e16f727ec568c624f1f593fc2e123efe1b994",
+    "scripts/aw_m02du_jiang_sec_reciprocal_scope.test.mjs": "f2a351697d7b9df37ea1114aad65229e1749acdd",
+    "docs/AW_M03DY_JIANG_ACFF_CYCLE_TIME_ENERGY_SCOPE.md": "99492daeb59e45c46e7b27ba116bad300bb77716",
+    "docs/aw_m03dy_jiang_acff_cycle_time_energy_scope.json": "a211fe24d19691b5253ce0c4604a370f278f0ea1",
+    "scripts/aw_m03dy_jiang_acff_cycle_time_energy_scope.test.mjs": "0bfd9d719db78159f2b1a22588076d1707031efc",
+    "docs/AW_M04DF_JIANG_PV_FIELD_QUALITY_BOUNDARY.md": "cfef424c5b783e6c9de1d14a4ea2d7b3c6835e23",
+    "docs/aw_m04df_jiang_pv_field_quality_boundary.json": "45003c7ff7c6f49ff3be0e07bd9ffb3440a002c0",
+    "scripts/aw_m04df_jiang_pv_field_quality_boundary.test.mjs": "ef07365ba233197e092407d52162e6dbd2b78495",
+    "docs/AW_G03CV_JIANG_ENERGY_PAYBACK_LIFECYCLE_SCOPE.md": "5ab317c38c16394521c2cedfc60557ec670ad2a7",
+    "docs/aw_g03cv_jiang_energy_payback_lifecycle_scope.json": "be70c6dcb81474b39282dc361873f13f1ce9ab71",
+    "scripts/aw_g03cv_jiang_energy_payback_lifecycle_scope.test.mjs": "956015c7836d37d38bd61844ea1ffae931fc8236"
   }
 }
