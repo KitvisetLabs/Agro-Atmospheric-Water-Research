@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "15a4823a4dccccb3ac0bc75ef819506b7ff701a9",
-  "coverage": "635 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "716ab5f11bd1c6fb659624c4826cfe4f36327820",
+  "coverage": "640 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -7634,6 +7634,66 @@
       ],
       "scripts": [
         "scripts/aw_g03df_lin_fog_conditional_cost_reversal.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01ED",
+      "program": "AW-M01",
+      "document": "docs/AW_M01ED_RAFAT_COATING_UPTAKE_SCOPE.md",
+      "records": [
+        "docs/aw_m01ed_rafat_coating_uptake_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01ed_rafat_coating_uptake_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02EF",
+      "program": "AW-M02",
+      "document": "docs/AW_M02EF_RAFAT_REGENERATION_ENERGY_SCOPE.md",
+      "records": [
+        "docs/aw_m02ef_rafat_regeneration_energy_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02ef_rafat_regeneration_energy_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03EJ",
+      "program": "AW-M03",
+      "document": "docs/AW_M03EJ_RAFAT_MASS_WINDOW_SCOPE.md",
+      "records": [
+        "docs/aw_m03ej_rafat_mass_window_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03ej_rafat_mass_window_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04DQ",
+      "program": "AW-M04",
+      "document": "docs/AW_M04DQ_RAFAT_QUALITY_COBALT_SCOPE.md",
+      "records": [
+        "docs/aw_m04dq_rafat_quality_cobalt_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04dq_rafat_quality_cobalt_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03DG",
+      "program": "AW-G03",
+      "document": "docs/AW_G03DG_RAFAT_CONDITIONAL_SYSTEM_COST_SCOPE.md",
+      "records": [
+        "docs/aw_g03dg_rafat_conditional_system_cost_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03dg_rafat_conditional_system_cost_scope.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -20197,6 +20257,114 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01ed_rafat_coating_uptake_scope.json",
+      "blob": "0ec5b94f9fd71c9fa8a323eeecd4ad0000318658",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "abstract_coated_gg",
+        "abstract_bead_gg",
+        "conditional_ratio",
+        "body_coated_gg",
+        "body_commercial_gg",
+        "matched_cycle_denominator",
+        "actual_collected_water",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02ef_rafat_regeneration_energy_scope.json",
+      "blob": "affddf5bd9db2fd32c80699ace74eb7a5af64079",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "bead_adsorption_reported_h",
+        "bead_desorption_max_h",
+        "conditional_cycle_bound_h",
+        "synthetic_cycle_rate_per_day",
+        "actual_energy_kwh",
+        "actual_sec",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03ej_rafat_mass_window_scope.json",
+      "blob": "994af8897ea37cee3ed6f9e8eb905f5812687725",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "bead_loaded_g",
+        "powder_loaded_g",
+        "reported_powder_reduction_fraction",
+        "conditional_powder_uptake_fraction",
+        "conditional_powder_total_vs_bead",
+        "coated_loaded_range_first",
+        "coated_loaded_range_later",
+        "actual_durability_yield",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04dq_rafat_quality_cobalt_scope.json",
+      "blob": "c3b0f5fc3b44df16fc9cd3a46732a613572a7ef6",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "blue_silica_manufacturer_indicator_pct",
+        "actual_material_leachate",
+        "actual_water_quality_assay",
+        "actual_potability",
+        "actual_irrigation_qualification",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03dg_rafat_conditional_system_cost_scope.json",
+      "blob": "d928d7772c52a331556f567fdb972940a021b62b",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "material_abstract_ratio",
+        "synthetic_recovery_coated",
+        "synthetic_recovery_bead",
+        "synthetic_coated_usable",
+        "synthetic_bead_usable",
+        "actual_paid_cost",
+        "actual_lcow",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -22113,6 +22281,21 @@
     "scripts/aw_m04dp_lin_fog_quality_aging_scope.test.mjs": "83393bb94576306945c14a0d9fafd1286c6ee929",
     "docs/AW_G03DF_LIN_FOG_CONDITIONAL_COST_REVERSAL.md": "b2a2ad75bc09acc0844d6fb649593aa278fb4def",
     "docs/aw_g03df_lin_fog_conditional_cost_reversal.json": "ec14ee59ffb78e09929621cbb113a294368d469f",
-    "scripts/aw_g03df_lin_fog_conditional_cost_reversal.test.mjs": "222fdd3698c93a21d66a3aafd6f3d09fafcfb58d"
+    "scripts/aw_g03df_lin_fog_conditional_cost_reversal.test.mjs": "222fdd3698c93a21d66a3aafd6f3d09fafcfb58d",
+    "docs/AW_M01ED_RAFAT_COATING_UPTAKE_SCOPE.md": "309d3e622cbe565ecccbf722309093b0cca6ee5d",
+    "docs/aw_m01ed_rafat_coating_uptake_scope.json": "0ec5b94f9fd71c9fa8a323eeecd4ad0000318658",
+    "scripts/aw_m01ed_rafat_coating_uptake_scope.test.mjs": "b12956d10118f2c7dc84e597362e7e8e03da9699",
+    "docs/AW_M02EF_RAFAT_REGENERATION_ENERGY_SCOPE.md": "d461e1d3a31c0d63fb7853c621460ac48d16012e",
+    "docs/aw_m02ef_rafat_regeneration_energy_scope.json": "affddf5bd9db2fd32c80699ace74eb7a5af64079",
+    "scripts/aw_m02ef_rafat_regeneration_energy_scope.test.mjs": "f2f37928bedef73736fbfb1cf275e917b4e60c02",
+    "docs/AW_M03EJ_RAFAT_MASS_WINDOW_SCOPE.md": "33c7fa59a82821a6a333bd7cc0d777b59ed621e9",
+    "docs/aw_m03ej_rafat_mass_window_scope.json": "994af8897ea37cee3ed6f9e8eb905f5812687725",
+    "scripts/aw_m03ej_rafat_mass_window_scope.test.mjs": "46ab8356e7719738f977f8649bda97a55347aff8",
+    "docs/AW_M04DQ_RAFAT_QUALITY_COBALT_SCOPE.md": "37adc7ac854a9cd9894755bae94bf35502636a05",
+    "docs/aw_m04dq_rafat_quality_cobalt_scope.json": "c3b0f5fc3b44df16fc9cd3a46732a613572a7ef6",
+    "scripts/aw_m04dq_rafat_quality_cobalt_scope.test.mjs": "f214924edcb5e6a204584de52c828af31373daff",
+    "docs/AW_G03DG_RAFAT_CONDITIONAL_SYSTEM_COST_SCOPE.md": "21c37a008c85e916411e88a30eb13e9c32d9d28d",
+    "docs/aw_g03dg_rafat_conditional_system_cost_scope.json": "d928d7772c52a331556f567fdb972940a021b62b",
+    "scripts/aw_g03dg_rafat_conditional_system_cost_scope.test.mjs": "1c5742bd86279445cc70adb30d7d3e478761bd15"
   }
 }
