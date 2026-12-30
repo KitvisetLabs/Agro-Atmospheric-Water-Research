@@ -1,0 +1,30 @@
+{
+  "id": "AW-M03EW",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Wan-Chuan Xu, Rui Jin, Wei-Wei Fang et al. (16 Dec 2026, article in press; 21 author names on PDF p1)",
+  "source": "https://doi.org/10.1038/s41467-026-79345-4",
+  "article_in_press": "https://www.nature.com/articles/s41467-026-79345-4.pdf#page=1",
+  "rights": "PDF CC BY-NC-ND4.0 https://creativecommons.org/licenses/by-nc-nd/4.0/; only factual bibliographic/numerical values and independent original arithmetic, no source expression, adapted figures, methods, code or patent implementation copied. Patent disclosure CN119633779B; not open source.",
+  "access": "Prior R115 PDF reading 2026-12-31 ICT; fresh reopen R116 failed, no supplementary inspected.",
+  "sample_g": 2.21,
+  "water_g": [
+    19.84,
+    40.61,
+    60.89
+  ],
+  "conditional_g_g": [
+    8.97737556561086,
+    18.375565610859727,
+    27.552036199095024
+  ],
+  "reported_l_kg_day": [
+    8.97,
+    18.37,
+    27.55
+  ],
+  "indoor_g": 44.6,
+  "conditional_indoor_g_g": 20.18099547511312,
+  "field_transfer": null,
+  "accepted": null
+}
