@@ -1,0 +1,28 @@
+{
+  "id": "AW-M01DD",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Wenluo Li, Chuting Lai, Zhen Zhu, Feng Zheng, Niansi Li, Jie Ji, Bendong Yu (2026)",
+  "source": "https://doi.org/10.3390/buildings16173477",
+  "rights": "Open-access primary journal; reported numerical facts and original arithmetic only, no raw model or measurements copied.",
+  "access": "2026-12-30 ICT",
+  "reported_experiment_desorption_C": [
+    50,
+    70
+  ],
+  "reported_simulation_desorption_C": [
+    50,
+    80
+  ],
+  "reported_simulated_yields_kg_m2_day": [
+    1.29,
+    1.453,
+    1.653,
+    1.989
+  ],
+  "reported_component_RMS_error_max_pct": 8.5,
+  "conditional_high_low_ratio": 1.541860465116279,
+  "actual_80C_field_output": null,
+  "actual_full_machine_validation": null,
+  "accepted": null
+}

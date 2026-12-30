@@ -1,0 +1,28 @@
+{
+  "id": "AW-G03CG",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Wenluo Li, Chuting Lai, Zhen Zhu, Feng Zheng, Niansi Li, Jie Ji, Bendong Yu (2026)",
+  "source": "https://doi.org/10.3390/buildings16173477",
+  "rights": "Open-access primary journal; reported numerical facts and original arithmetic only, no raw model or measurements copied.",
+  "access": "2026-12-30 ICT",
+  "reported_lifespan_assumed_years": 10,
+  "reported_PVT_area_m2": 1,
+  "reported_capacity_factor": 0.2,
+  "reported_model_LCOW_USD_m3": [
+    1.85,
+    3.2
+  ],
+  "conditional_USD_L": [
+    0.00185,
+    0.0032
+  ],
+  "reported_projected_roof_area_m2": 20,
+  "reported_high_yield_kg_m2_day": 1.989,
+  "conditional_scaled_kg_day": 39.78,
+  "conditional_capacity_factor_day_equivalents": 73,
+  "actual_installed_capex": null,
+  "actual_life": null,
+  "actual_usable_LCOW": null,
+  "accepted": null
+}

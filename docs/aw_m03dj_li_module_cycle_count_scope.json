@@ -1,0 +1,32 @@
+{
+  "id": "AW-M03DJ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Wenluo Li, Chuting Lai, Zhen Zhu, Feng Zheng, Niansi Li, Jie Ji, Bendong Yu (2026)",
+  "source": "https://doi.org/10.3390/buildings16173477",
+  "rights": "Open-access primary journal; reported numerical facts and original arithmetic only, no raw model or measurements copied.",
+  "access": "2026-12-30 ICT",
+  "reported_module_count": 2,
+  "reported_horizon_h": 48,
+  "reported_complete_cycles_per_module": [
+    8,
+    9
+  ],
+  "reported_comparison_cycles_per_day": [
+    8,
+    9
+  ],
+  "conditional_cycles_per_module_day": [
+    4,
+    4.5
+  ],
+  "conditional_system_events_per_day": [
+    8,
+    9
+  ],
+  "reported_high_count_partial_cycles": 20,
+  "actual_complete_cycle_convention": null,
+  "actual_adsorbent_mass_per_cycle": null,
+  "actual_collected_output": null,
+  "accepted": null
+}

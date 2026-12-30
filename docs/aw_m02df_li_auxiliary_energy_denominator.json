@@ -1,0 +1,28 @@
+{
+  "id": "AW-M02DF",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Wenluo Li, Chuting Lai, Zhen Zhu, Feng Zheng, Niansi Li, Jie Ji, Bendong Yu (2026)",
+  "source": "https://doi.org/10.3390/buildings16173477",
+  "rights": "Open-access primary journal; reported numerical facts and original arithmetic only, no raw model or measurements copied.",
+  "access": "2026-12-30 ICT",
+  "reported_aux_kWh_m3": [
+    0.38,
+    1.71,
+    4.04,
+    6.36
+  ],
+  "reported_simulated_yield": [
+    1.29,
+    1.453,
+    1.653,
+    1.989
+  ],
+  "conditional_aux_80_to_50": 16.736842105263158,
+  "conditional_aux_60_vs_70_reduction": 0.5767326732673268,
+  "conditional_yield_60_vs_70_reduction": 0.1209921355111917,
+  "conditional_80_aux_kWh_L": 0.00636,
+  "actual_collector_thermal_energy": null,
+  "actual_paired_net_SEC": null,
+  "accepted": null
+}

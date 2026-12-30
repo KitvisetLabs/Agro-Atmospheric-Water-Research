@@ -1,0 +1,21 @@
+{
+  "id": "AW-M04CQ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Wenluo Li, Chuting Lai, Zhen Zhu, Feng Zheng, Niansi Li, Jie Ji, Bendong Yu (2026)",
+  "source": "https://doi.org/10.3390/buildings16173477",
+  "rights": "Open-access primary journal; reported numerical facts and original arithmetic only, no raw model or measurements copied.",
+  "access": "2026-12-30 ICT",
+  "reported_material": "MIL-101(Cr)",
+  "reported_proposed_roof_area_m2": 20,
+  "reported_projected_daily_kg": [
+    35,
+    40
+  ],
+  "source_future_chromium_containment": true,
+  "actual_chromium_concentration": null,
+  "actual_species_speciation": null,
+  "actual_microbiology": null,
+  "actual_local_potability": null,
+  "accepted": null
+}
