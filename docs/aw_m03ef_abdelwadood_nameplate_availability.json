@@ -1,0 +1,37 @@
+{
+  "id": "AW-M03EF",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Samar Abdelwadood, Essa Ansari, Farah Chloe Kaddah, Rajasree Renjan, Ieva Sapkaite, Ludovic F. Dumée and Samuel Mao (publisher visible 2026-12-30; issue dated 2027-02-01)",
+  "source": "https://doi.org/10.1016/j.desal.2026.120949",
+  "rights": "Publisher open-access Creative Commons label, exact license variant not resolved; selected factual numbers and new arithmetic only; no data/figures/code reused. Underlying data on request, not fetched.",
+  "access": "2026-12-30 ICT",
+  "nominal_l_day": 5000,
+  "reported_coastal_lh": [
+    75,
+    100
+  ],
+  "reported_desert_lh": [
+    70,
+    125
+  ],
+  "conditional_coastal_day": [
+    1800,
+    2400
+  ],
+  "conditional_desert_day": [
+    1680,
+    3000
+  ],
+  "synthetic_availability": [
+    1,
+    0.5
+  ],
+  "conditional_desert_peak_days": [
+    3000,
+    1500
+  ],
+  "actual_duty_fraction": null,
+  "actual_year_yield": null,
+  "accepted": null
+}

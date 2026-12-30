@@ -1,0 +1,18 @@
+{
+  "id": "AW-M01DZ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Samar Abdelwadood, Essa Ansari, Farah Chloe Kaddah, Rajasree Renjan, Ieva Sapkaite, Ludovic F. Dumée and Samuel Mao (publisher visible 2026-12-30; issue dated 2027-02-01)",
+  "source": "https://doi.org/10.1016/j.desal.2026.120949",
+  "rights": "Publisher open-access Creative Commons label, exact license variant not resolved; selected factual numbers and new arithmetic only; no data/figures/code reused. Underlying data on request, not fetched.",
+  "access": "2026-12-30 ICT",
+  "approx_entries": 26000,
+  "approx_confident_estimates": 21500,
+  "approx_fallback_estimates": 4000,
+  "conditional_estimates_sum": 25500,
+  "conditional_confident_share": 0.8431372549019608,
+  "conditional_share_against_entries": 0.8269230769230769,
+  "conditional_numeric_residual": 500,
+  "actual_measured_fraction": null,
+  "accepted": null
+}

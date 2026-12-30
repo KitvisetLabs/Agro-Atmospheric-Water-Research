@@ -1,0 +1,17 @@
+{
+  "id": "AW-M04DM",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Samar Abdelwadood, Essa Ansari, Farah Chloe Kaddah, Rajasree Renjan, Ieva Sapkaite, Ludovic F. Dumée and Samuel Mao (publisher visible 2026-12-30; issue dated 2027-02-01)",
+  "source": "https://doi.org/10.1016/j.desal.2026.120949",
+  "rights": "Publisher open-access Creative Commons label, exact license variant not resolved; selected factual numbers and new arithmetic only; no data/figures/code reused. Underlying data on request, not fetched.",
+  "access": "2026-12-30 ICT",
+  "gross_separate_instrumentation": false,
+  "net_product_metric_reported": true,
+  "paired_pre_post_sampling_reported": true,
+  "water_quality_channel_imputation": true,
+  "actual_potability_panel_rows_retrieved": false,
+  "accepted_qualified_volume": null,
+  "site_quality": null,
+  "accepted": null
+}

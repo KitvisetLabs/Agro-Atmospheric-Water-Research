@@ -1,0 +1,18 @@
+{
+  "id": "AW-M02EB",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Samar Abdelwadood, Essa Ansari, Farah Chloe Kaddah, Rajasree Renjan, Ieva Sapkaite, Ludovic F. Dumée and Samuel Mao (publisher visible 2026-12-30; issue dated 2027-02-01)",
+  "source": "https://doi.org/10.1016/j.desal.2026.120949",
+  "rights": "Publisher open-access Creative Commons label, exact license variant not resolved; selected factual numbers and new arithmetic only; no data/figures/code reused. Underlying data on request, not fetched.",
+  "access": "2026-12-30 ICT",
+  "coastal_avg_lh": 80,
+  "desert_avg_lh": 95,
+  "reported_avg_kw_both": 55,
+  "conditional_coastal_sec": 0.6875,
+  "conditional_desert_sec": 0.5789473684210527,
+  "actual_aggregate_sec": null,
+  "whole_skid_scope_reported": true,
+  "raw_paired_series_retrieved": false,
+  "accepted": null
+}
