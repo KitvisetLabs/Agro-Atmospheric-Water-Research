@@ -825,3 +825,13 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M04BO IN_PROGRESS: [Untreated condensate acidification and unmeasured microbial scope](docs/AW_M04BO_MERLET_DIESEL_STRESS_ENDPOINT_SCOPE.md); Use existing public analytical evidence and qualified water testing review; actual treatment/acceptance, uncertainty and repeated samples required.
 
 - AW-G03BE IN_PROGRESS: [Reported gross bottle comparison versus accepted water cost](docs/AW_G03BE_BAKRI_COST_VOLUME_COMPARATOR_SCOPE.md); Get metered tariff, cost numerator/time and actual use-quality denominator; compare farmer alternatives, not bottled retail alone.
+
+- AW-M01CC IN_PROGRESS: [Passive slippery dew device actual volume and area-time scope](docs/AW_M01CC_HUANG_SLIPPERY_DEW_AREA_TIME_SCOPE.md); Verify final version and geometry, matched direct collection/time under realistic field nights and quality.
+
+- AW-M02CD IN_PROGRESS: [Dew first-drop sliding time versus collected volume](docs/AW_M02CD_PARRA_DEW_SLIDE_VS_TOTAL_SCOPE.md); Obtain synchronized paired onset and rate raw data, repeat passive field test and actual drainage/quality.
+
+- AW-M03CI IN_PROGRESS: [Radiative film 24h net water versus active collection window](docs/AW_M03CI_CHENG_OPEN_AIR_NET_DAY_SCOPE.md); Equal matched calendar/net drainage, active hours and material lifetime; avoid generalizing three days.
+
+- AW-M04BP IN_PROGRESS: [Untreated water bacterial range and barium guidance scope](docs/AW_M04BP_STANLEY_THESIS_GUIDANCE_DENOMINATOR.md); Check source exact guidance/context, sample-level data and methods, independent qualified water quality evaluation.
+
+- AW-G03BF IN_PROGRESS: [Operator indicative fog cost and paid labor sensitivity](docs/AW_G03BF_FOGQUEST_PAID_LABOR_COST_SCOPE.md); Use actual paid labor, repair, storage/treatment and metered usable output under farmer autonomy, no subsidy assumption.

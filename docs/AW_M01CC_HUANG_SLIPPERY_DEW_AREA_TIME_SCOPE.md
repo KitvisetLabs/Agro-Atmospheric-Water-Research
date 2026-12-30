@@ -1,0 +1,7 @@
+# AW-M01CC — Passive slippery dew device actual volume and area-time scope
+
+Research owner: Kanutsanan Pongpanna. IN_PROGRESS. Xin Huang, Shuwang Wu, Jyotirmoy Mandal, Aryan Zaveri, Pengju Shi, Ximin He & Aaswath P. Raman (2026), [primary source](https://doi.org/10.1038/s43246-026-01318-3), accessed 2026-12-30. Nature article-in-press primary PDF https://www.nature.com/articles/s43246-026-01318-3_reference.pdf#page=2 CC BY4.0, version unedited; facts and original arithmetic only.
+
+Huang et al. article-in-press Fig3 outdoor 0.5 mL/0.02m² in six hours at62–74% RH ≈25 g/m² or4.167 g/m²/h at density≈1. Distinct 95% RH headline45 g/m²/h gives unmatched ratio10.8, not same-site scaling. Apparatus collects from vertical both sides; mirror/ground footprint and long-term reproducibility not established. Non-slippery surfaces retained droplets and needed manual wiping for condensation measurement; visible condensation not equal collected water. No day/yield guarantee or usable water assumption.
+
+Conditional inquiry, counterexample and non-harm, not doctrine as physical proof; [AW-M04A](AW_M04A_ABHIDHAMMA_EVIDENCE_GATE_2026-12-29.md). Input `docs/aw_m01cc_huang_slippery_dew_area_time_scope.json`. Reproduce `node --test scripts/aw_m01cc_huang_slippery_dew_area_time_scope.test.mjs`. Original math not field validation. Next: Verify final version and geometry, matched direct collection/time under realistic field nights and quality.

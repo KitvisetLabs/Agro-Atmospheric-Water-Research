@@ -1,0 +1,27 @@
+{
+  "id": "AW-M01CC",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "IN_PROGRESS_SOURCE_AND_DERIVED",
+  "authors": "Xin Huang, Shuwang Wu, Jyotirmoy Mandal, Aryan Zaveri, Pengju Shi, Ximin He & Aaswath P. Raman (2026)",
+  "source": "https://doi.org/10.1038/s43246-026-01318-3",
+  "rights": "Nature article-in-press primary PDF https://www.nature.com/articles/s43246-026-01318-3_reference.pdf#page=2 CC BY4.0, version unedited; facts and original arithmetic only.",
+  "access": "2026-12-30",
+  "version": "article in press",
+  "outdoor_volume_ml": 0.5,
+  "outdoor_surface_m2": 0.02,
+  "outdoor_hours": 6,
+  "outdoor_RH_range": [
+    62,
+    74
+  ],
+  "reported_outdoor_g_m2": 25,
+  "other_95RH_g_m2_h": 45,
+  "derived": {
+    "conditional_outdoor_L_m2": 0.025,
+    "conditional_average_g_m2_h": 4.166666666666667,
+    "unmatched_rate_ratio": 10.799999999999999
+  },
+  "actual_field_daily_L_m2": null,
+  "actual_quality": null,
+  "accepted": null
+}

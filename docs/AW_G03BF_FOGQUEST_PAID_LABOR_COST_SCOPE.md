@@ -1,0 +1,7 @@
+# AW-G03BF — Operator indicative fog cost and paid labor sensitivity
+
+Research owner: Kanutsanan Pongpanna. IN_PROGRESS. FogQuest (organization), official FAQ, undated, [primary source](https://www.fogquest.org/f-a-q), accessed 2026-12-30. Primary organization's public experience estimates, all rights reserved; facts and original arithmetic only, not peer-reviewed matched cost ledger.
+
+FogQuest official FAQ operator estimates 40m² typical200L/day, possible10yr and indicative1000–1500USD with site/access/donated labor differences. Not actual cost ledger or recent quote; 5 L/m²/day indicative. If 200 daily over ten years with all accepted, conditional capital-only .00137–.00205 USD/L. Hypothetical paid labor500 extra atop1500 and half accepted yields .00548 USD/accepted L before maintenance, distribution, storage and treatment. Do not assume free labor, actual safety or transfer yield across climates. Village 2000 L/day $15000 approximate separate scope; no economy-of-scale inference.
+
+Conditional inquiry, counterexample and non-harm, not doctrine as physical proof; [AW-M04A](AW_M04A_ABHIDHAMMA_EVIDENCE_GATE_2026-12-29.md). Input `docs/aw_g03bf_fogquest_paid_labor_cost_scope.json`. Reproduce `node --test scripts/aw_g03bf_fogquest_paid_labor_cost_scope.test.mjs`. Original math not field validation. Next: Use actual paid labor, repair, storage/treatment and metered usable output under farmer autonomy, no subsidy assumption.

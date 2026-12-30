@@ -1,0 +1,28 @@
+{
+  "id": "AW-M04BP",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "IN_PROGRESS_SOURCE_AND_DERIVED",
+  "authors": "Garrett E. Stanley (2025), Air Force Institute of Technology MSc thesis",
+  "source": "https://scholar.afit.edu/etd/8265/",
+  "rights": "AFIT official thesis abstract, public release distribution unlimited, reuse license not assumed; selected facts only. Comparator US EPA official NPDWR https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations accessed 2026-12-30.",
+  "access": "2026-12-30",
+  "source_type": "MSc thesis abstract",
+  "culturable_CFUmL_range": [
+    200,
+    2300
+  ],
+  "chemical_sample_n": 15,
+  "phenotypes": 3,
+  "reported_barium_mean_mg_L": 0.16,
+  "reported_abstract_claim": "all listed chemical means exceeded guidance",
+  "EPA_barium_MCL_mg_L": 2,
+  "epa_source": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations",
+  "derived": {
+    "range_factor": 11.5,
+    "barium_mean_to_EPA_MCL": 0.08
+  },
+  "actual_barium_max": null,
+  "actual_exceedance_count": null,
+  "actual_species_identification": null,
+  "accepted": null
+}

@@ -1191,3 +1191,18 @@
 
 ## 2026-12-30 — AW-G03BE Reported gross bottle comparison versus accepted water cost
 - [Reported gross bottle comparison versus accepted water cost](docs/AW_G03BE_BAKRI_COST_VOLUME_COMPARATOR_SCOPE.md): Jamiu Ayodeji Bakri, Ismaila Badmus, Ridwan Abiola Oyetunde & Arowolo Modupe (2026); conditional calculations, accepted water unknown. Dedicated test.
+
+## 2026-12-30 — AW-M01CC Passive slippery dew device actual volume and area-time scope
+- [Passive slippery dew device actual volume and area-time scope](docs/AW_M01CC_HUANG_SLIPPERY_DEW_AREA_TIME_SCOPE.md): Xin Huang, Shuwang Wu, Jyotirmoy Mandal, Aryan Zaveri, Pengju Shi, Ximin He & Aaswath P. Raman (2026); conditional original calculations, actual acceptance unknown. Dedicated test.
+
+## 2026-12-30 — AW-M02CD Dew first-drop sliding time versus collected volume
+- [Dew first-drop sliding time versus collected volume](docs/AW_M02CD_PARRA_DEW_SLIDE_VS_TOTAL_SCOPE.md): Sergio Parra-Vicente, Miguel Cabreizo-Vílchez, Miguel Ángel Rodríguez-Valverde & Francisco Javier Montes Ruiz-Cabello (2026); conditional original calculations, actual acceptance unknown. Dedicated test.
+
+## 2026-12-30 — AW-M03CI Radiative film 24h net water versus active collection window
+- [Radiative film 24h net water versus active collection window](docs/AW_M03CI_CHENG_OPEN_AIR_NET_DAY_SCOPE.md): Zhizhong Cheng, Yaerim Lee, A. Alperen Günay, Jiang Guo, Sivasankaran Harish & Junichiro Shiomi (2026); conditional original calculations, actual acceptance unknown. Dedicated test.
+
+## 2026-12-30 — AW-M04BP Untreated water bacterial range and barium guidance scope
+- [Untreated water bacterial range and barium guidance scope](docs/AW_M04BP_STANLEY_THESIS_GUIDANCE_DENOMINATOR.md): Garrett E. Stanley (2025), Air Force Institute of Technology MSc thesis; conditional original calculations, actual acceptance unknown. Dedicated test.
+
+## 2026-12-30 — AW-G03BF Operator indicative fog cost and paid labor sensitivity
+- [Operator indicative fog cost and paid labor sensitivity](docs/AW_G03BF_FOGQUEST_PAID_LABOR_COST_SCOPE.md): FogQuest (organization), official FAQ, undated; conditional original calculations, actual acceptance unknown. Dedicated test.

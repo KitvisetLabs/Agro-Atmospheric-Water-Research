@@ -1,0 +1,27 @@
+{
+  "id": "AW-M03CI",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "IN_PROGRESS_SOURCE_AND_DERIVED",
+  "authors": "Zhizhong Cheng, Yaerim Lee, A. Alperen Günay, Jiang Guo, Sivasankaran Harish & Junichiro Shiomi (2026)",
+  "source": "https://doi.org/10.1016/j.xcrp.2026.103203",
+  "rights": "Elsevier OA full primary Results/Fig4 text, exact CC subtype unverified; facts/independent math only.",
+  "access": "2026-12-30",
+  "observed_days": 3,
+  "reported_example_calendar_h": 24,
+  "observed_night_h": 4,
+  "observed_day_growth_h": 3,
+  "reported_net_g_m2_day": 358,
+  "reported_active_g_m2_h_above": 51,
+  "reported_gain_vs_flat_pct": 161,
+  "reported_gain_vs_Al_pct": 486,
+  "derived": {
+    "conditional_window_h": 7,
+    "calendar_avg_g_m2_h": 14.916666666666666,
+    "conditional_active_g_m2_h": 51.142857142857146,
+    "conditional_flat_g_m2": 137.1647509578544,
+    "conditional_Al_g_m2": 61.09215017064846
+  },
+  "actual_gross_before_evaporation": null,
+  "actual_annual_yield": null,
+  "accepted": null
+}

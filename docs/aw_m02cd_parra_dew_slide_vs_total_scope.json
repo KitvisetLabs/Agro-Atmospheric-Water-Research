@@ -1,0 +1,38 @@
+{
+  "id": "AW-M02CD",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "IN_PROGRESS_SOURCE_AND_DERIVED",
+  "authors": "Sergio Parra-Vicente, Miguel Cabreizo-Vílchez, Miguel Ángel Rodríguez-Valverde & Francisco Javier Montes Ruiz-Cabello (2026)",
+  "source": "https://doi.org/10.1016/j.jcis.2026.140673",
+  "rights": "Elsevier OA full primary Tables3/4, exact CC subtype unverified; selected facts and original arithmetic only.",
+  "access": "2026-12-30",
+  "experiment_h": 4,
+  "replicates_at_least": 4,
+  "REF": {
+    "slide_min": 52.2,
+    "collected_L_m2": 0.418,
+    "reported_spread": 0.043
+  },
+  "Dupont": {
+    "slide_min": 46,
+    "collected_L_m2": 0.274,
+    "reported_spread": 0.072
+  },
+  "Plasma": {
+    "collected_L_m2": 0.49,
+    "reported_spread": 0.058
+  },
+  "Shydrophilic": {
+    "reported_collected": null,
+    "censor": "no mass above gauge detection"
+  },
+  "collection_detection_g": 0.05,
+  "derived": {
+    "REF_average_L_m2_h": 0.1045,
+    "Dupont_average_L_m2_h": 0.0685,
+    "conditional_slide_difference_min": 6.200000000000003,
+    "conditional_volume_ratio": 1.5255474452554743
+  },
+  "actual_matched_field_yield": null,
+  "accepted": null
+}

@@ -1,0 +1,36 @@
+{
+  "id": "AW-G03BF",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "IN_PROGRESS_SOURCE_AND_DERIVED",
+  "authors": "FogQuest (organization), official FAQ, undated",
+  "source": "https://www.fogquest.org/f-a-q",
+  "rights": "Primary organization's public experience estimates, all rights reserved; facts and original arithmetic only, not peer-reviewed matched cost ledger.",
+  "access": "2026-12-30",
+  "reported_area_m2": 40,
+  "reported_typical_L_day": 200,
+  "reported_capex_USD": [
+    1000,
+    1500
+  ],
+  "reported_possible_life_y": 10,
+  "reported_village_L_day": 2000,
+  "reported_village_USD": 15000,
+  "source_labor": "cost depends on donated labor and site/access",
+  "synthetic_added_paid_labor_USD": 500,
+  "synthetic_acceptance": [
+    1,
+    0.5
+  ],
+  "derived": {
+    "typical_L_m2_day": 5,
+    "conditional_capital_only_USD_L": [
+      0.0013698630136986301,
+      0.002054794520547945
+    ],
+    "conditional_upper_plus_paid_labor_half_accept_USD_L": 0.005479452054794521
+  },
+  "actual_paid_cost": null,
+  "actual_accepted_lifetime_L": null,
+  "actual_LCOW": null,
+  "accepted": null
+}

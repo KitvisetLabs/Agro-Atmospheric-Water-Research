@@ -1143,3 +1143,18 @@ Thomas Merlet, Amira Doggaz, Yan Ulanowski, Stéphane Laporte, Mohamed Ali Abid 
 
 ## AW-G03BE sources
 Jamiu Ayodeji Bakri, Ismaila Badmus, Ridwan Abiola Oyetunde & Arowolo Modupe (2026), [primary source](https://doi.org/10.24018/ejenergy.2026.6.3.7189), accessed 2026-12-30. Original PDF https://eu-opensci.org/index.php/ejenergy/article/download/7189/14607#page=1 CC BY-NC-SA 4.0; no article text/figures reproduced; facts and original arithmetic only, no relicensing.
+
+## AW-M01CC sources
+Xin Huang, Shuwang Wu, Jyotirmoy Mandal, Aryan Zaveri, Pengju Shi, Ximin He & Aaswath P. Raman (2026), [primary source](https://doi.org/10.1038/s43246-026-01318-3), accessed 2026-12-30. Nature article-in-press primary PDF https://www.nature.com/articles/s43246-026-01318-3_reference.pdf#page=2 CC BY4.0, version unedited; facts and original arithmetic only.
+
+## AW-M02CD sources
+Sergio Parra-Vicente, Miguel Cabreizo-Vílchez, Miguel Ángel Rodríguez-Valverde & Francisco Javier Montes Ruiz-Cabello (2026), [primary source](https://doi.org/10.1016/j.jcis.2026.140673), accessed 2026-12-30. Elsevier OA full primary Tables3/4, exact CC subtype unverified; selected facts and original arithmetic only.
+
+## AW-M03CI sources
+Zhizhong Cheng, Yaerim Lee, A. Alperen Günay, Jiang Guo, Sivasankaran Harish & Junichiro Shiomi (2026), [primary source](https://doi.org/10.1016/j.xcrp.2026.103203), accessed 2026-12-30. Elsevier OA full primary Results/Fig4 text, exact CC subtype unverified; facts/independent math only.
+
+## AW-M04BP sources
+Garrett E. Stanley (2025), Air Force Institute of Technology MSc thesis, [primary source](https://scholar.afit.edu/etd/8265/), accessed 2026-12-30. AFIT official thesis abstract, public release distribution unlimited, reuse license not assumed; selected facts only. Comparator US EPA official NPDWR https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations accessed 2026-12-30.
+
+## AW-G03BF sources
+FogQuest (organization), official FAQ, undated, [primary source](https://www.fogquest.org/f-a-q), accessed 2026-12-30. Primary organization's public experience estimates, all rights reserved; facts and original arithmetic only, not peer-reviewed matched cost ledger.

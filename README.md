@@ -42,7 +42,7 @@ Initial design context: Na Pho / Buri Ram and wider Northeast Thailand. Record a
 Every material claim must carry a label and a source/dataset reference.
 
 ## Repository map
-- [Machine-readable research handoff index](docs/AW_RESEARCH_NAVIGATION_2026-12-29.json) — 369 README-linked research packets, exact JSON/script navigation and snapshot blob-byte checks; validate with `node scripts/validate_aw_research_navigation.mjs`. Source, derived and synthetic records remain separate; local usable-water quality and lifecycle cost unresolved.
+- [Machine-readable research handoff index](docs/AW_RESEARCH_NAVIGATION_2026-12-29.json) — 374 README-linked research packets (navigation snapshot to be refreshed), exact JSON/script navigation and snapshot blob-byte checks; validate with `node scripts/validate_aw_research_navigation.mjs`. Source, derived and synthetic records remain separate; local usable-water quality and lifecycle cost unresolved.
 - [TASK_BOARD.md](TASK_BOARD.md) — parallel lanes and milestones.
 - [WORKLOG.md](WORKLOG.md) — dated decisions, results and blockers.
 - [CONTRIBUTING.md](CONTRIBUTING.md) — contribution and evidence standards.
@@ -842,3 +842,13 @@ Use [CITATION.cff](CITATION.cff) for the owner-led original research repository 
 - [AW-M04BO: Untreated condensate acidification and unmeasured microbial scope](docs/AW_M04BO_MERLET_DIESEL_STRESS_ENDPOINT_SCOPE.md) — Untreated condensate acidification and unmeasured microbial scope.
 
 - [AW-G03BE: Reported gross bottle comparison versus accepted water cost](docs/AW_G03BE_BAKRI_COST_VOLUME_COMPARATOR_SCOPE.md) — Reported gross bottle comparison versus accepted water cost.
+
+- [AW-M01CC: Passive slippery dew device actual volume and area-time scope](docs/AW_M01CC_HUANG_SLIPPERY_DEW_AREA_TIME_SCOPE.md) — Passive slippery dew device actual volume and area-time scope.
+
+- [AW-M02CD: Dew first-drop sliding time versus collected volume](docs/AW_M02CD_PARRA_DEW_SLIDE_VS_TOTAL_SCOPE.md) — Dew first-drop sliding time versus collected volume.
+
+- [AW-M03CI: Radiative film 24h net water versus active collection window](docs/AW_M03CI_CHENG_OPEN_AIR_NET_DAY_SCOPE.md) — Radiative film 24h net water versus active collection window.
+
+- [AW-M04BP: Untreated water bacterial range and barium guidance scope](docs/AW_M04BP_STANLEY_THESIS_GUIDANCE_DENOMINATOR.md) — Untreated water bacterial range and barium guidance scope.
+
+- [AW-G03BF: Operator indicative fog cost and paid labor sensitivity](docs/AW_G03BF_FOGQUEST_PAID_LABOR_COST_SCOPE.md) — Operator indicative fog cost and paid labor sensitivity.

@@ -1,0 +1,7 @@
+# AW-M03CI — Radiative film 24h net water versus active collection window
+
+Research owner: Kanutsanan Pongpanna. IN_PROGRESS. Zhizhong Cheng, Yaerim Lee, A. Alperen Günay, Jiang Guo, Sivasankaran Harish & Junichiro Shiomi (2026), [primary source](https://doi.org/10.1016/j.xcrp.2026.103203), accessed 2026-12-30. Elsevier OA full primary Results/Fig4 text, exact CC subtype unverified; facts/independent math only.
+
+Cheng et al. Fig4 three outdoor days; example 2am–2am calendar24h, four night hours + three daytime hours growth/drainage then collection stopped at9am. Net after24h358 g/m² on flat area; 14.92 calendar rate vs conditional active-window51.14, consistent with >51 only under matching numerator/time. No continuous liquid flow simply because device cooling operates throughout day. Reported percent gains161% vs flat,486% vs aluminum imply conditional comparator137.16 and61.09 g/m² if paired, not measured raw. Evaporation possible; gross unknown. Actual product safety and area footprint unknown.
+
+Conditional inquiry, counterexample and non-harm, not doctrine as physical proof; [AW-M04A](AW_M04A_ABHIDHAMMA_EVIDENCE_GATE_2026-12-29.md). Input `docs/aw_m03ci_cheng_open_air_net_day_scope.json`. Reproduce `node --test scripts/aw_m03ci_cheng_open_air_net_day_scope.test.mjs`. Original math not field validation. Next: Equal matched calendar/net drainage, active hours and material lifetime; avoid generalizing three days.
