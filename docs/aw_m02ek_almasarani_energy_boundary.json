@@ -1,0 +1,15 @@
+{
+  "id": "AW-M02EK",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Ahmed Almasarani, Imtiaz K. Ahmad, Mohamed F. El-Amin, Tayeb Brahimi (2022)",
+  "source": "https://doi.org/10.3390/en15186834",
+  "rights": "Publisher CC BY 4.0; independent arithmetic and factual source values only, no figures or procedures copied.",
+  "access": "2026-12-31 ICT",
+  "empirical_absorption_mae_pct": 1.9,
+  "empirical_desorption_mae_pct": 3.56,
+  "pde_absorption_mae_pct": 3.13,
+  "pde_desorption_mae_pct": 7.32,
+  "whole_device_kwh": null,
+  "accepted": null
+}

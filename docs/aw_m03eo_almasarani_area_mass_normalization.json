@@ -1,0 +1,28 @@
+{
+  "id": "AW-M03EO",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Ahmed Almasarani, Imtiaz K. Ahmad, Mohamed F. El-Amin, Tayeb Brahimi (2022)",
+  "source": "https://doi.org/10.3390/en15186834",
+  "rights": "Publisher CC BY 4.0; independent arithmetic and factual source values only, no figures or procedures copied.",
+  "access": "2026-12-31 ICT",
+  "salt_g": 1800,
+  "simulated_ml": [
+    2160,
+    630
+  ],
+  "areas_m2": [
+    3,
+    1
+  ],
+  "conditional_ml_m2": [
+    720,
+    630
+  ],
+  "conditional_ml_kg": [
+    1200,
+    350
+  ],
+  "actual_scaleup": null,
+  "accepted": null
+}

@@ -1,0 +1,14 @@
+{
+  "id": "AW-M01EI",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Ahmed Almasarani, Imtiaz K. Ahmad, Mohamed F. El-Amin, Tayeb Brahimi (2022)",
+  "source": "https://doi.org/10.3390/en15186834",
+  "rights": "Publisher CC BY 4.0; independent arithmetic and factual source values only, no figures or procedures copied.",
+  "access": "2026-12-31 ICT",
+  "simulated_kg_salt_m2": 1,
+  "simulated_desorbed_ml_day": 370,
+  "assumed_condensation_fraction": 1,
+  "actual_collected_ml": null,
+  "accepted": null
+}

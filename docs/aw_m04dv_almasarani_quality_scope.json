@@ -1,0 +1,15 @@
+{
+  "id": "AW-M04DV",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Ahmed Almasarani, Imtiaz K. Ahmad, Mohamed F. El-Amin, Tayeb Brahimi (2022)",
+  "source": "https://doi.org/10.3390/en15186834",
+  "rights": "Publisher CC BY 4.0; independent arithmetic and factual source values only, no figures or procedures copied.",
+  "access": "2026-12-31 ICT",
+  "reported_measurement_uncertainty_pct": 3.5,
+  "experimental_system": "open sorption/desorption",
+  "measured_condensate_chemistry": null,
+  "microbiology": null,
+  "potable": null,
+  "accepted": null
+}
