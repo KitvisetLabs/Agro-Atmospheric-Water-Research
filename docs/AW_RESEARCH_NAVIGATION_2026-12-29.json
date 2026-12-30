@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "4265347370cbe37d60cfe0af979b86f1616e3a60",
-  "coverage": "344 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "f52dfabca1745341e7dfca086baa5faa513536c9",
+  "coverage": "349 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -4142,6 +4142,66 @@
       ],
       "scripts": [
         "scripts/aw_g03az_vcr_schedule_fixed_cost_crossover.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01BX",
+      "program": "AW-M01",
+      "document": "docs/AW_M01BX_COLOMBIA_DAILY_RECORD_COUNT_MISMATCH.md",
+      "records": [
+        "docs/aw_m01bx_colombia_daily_record_count_mismatch.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01bx_colombia_daily_record_count_mismatch.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02BY",
+      "program": "AW-M02",
+      "document": "docs/AW_M02BY_VCR_RAW_NORMALIZED_OPTIMUM_SCOPE.md",
+      "records": [
+        "docs/aw_m02by_vcr_raw_normalized_optimum_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02by_vcr_raw_normalized_optimum_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03CD",
+      "program": "AW-M03",
+      "document": "docs/AW_M03CD_SALT_LOCKING_AREA_ENERGY_BOUNDARY.md",
+      "records": [
+        "docs/aw_m03cd_salt_locking_area_energy_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03cd_salt_locking_area_energy_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04BK",
+      "program": "AW-M04",
+      "document": "docs/AW_M04BK_CHOACHI_MISSING_CHLORIDE_FLAG.md",
+      "records": [
+        "docs/aw_m04bk_choachi_missing_chloride_flag.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04bk_choachi_missing_chloride_flag.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03BA",
+      "program": "AW-G03",
+      "document": "docs/AW_G03BA_SOLAR_GRID_ANNUAL_COST_DECIMAL.md",
+      "records": [
+        "docs/aw_g03ba_solar_grid_annual_cost_decimal.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03ba_solar_grid_annual_cost_decimal.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -9924,6 +9984,133 @@
         "actual_LCOW"
       ],
       "declared_status": "IN_PROGRESS_SOURCE_AND_DERIVED"
+    },
+    {
+      "path": "docs/aw_m01bx_colombia_daily_record_count_mismatch.json",
+      "blob": "668b3e9f5637a36f543489b9749103bd98ced0d0",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "source",
+        "authors",
+        "access",
+        "rights",
+        "stated_days",
+        "listed_days",
+        "area_m2",
+        "reported_daily_L",
+        "reported_sd_L",
+        "blocks",
+        "derived",
+        "actual_missing_day",
+        "actual_accepted"
+      ],
+      "declared_status": "IN_PROGRESS_SOURCE_AND_DERIVED"
+    },
+    {
+      "path": "docs/aw_m02by_vcr_raw_normalized_optimum_scope.json",
+      "blob": "776bcf2c50313f94193e419e2c8983a7fd7bc27f",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "source",
+        "authors",
+        "access",
+        "rights",
+        "near_ref_rows",
+        "raw_max_ml_h",
+        "raw_max_on_min",
+        "near_ref_max_on_min",
+        "derived",
+        "matched_condition_effect",
+        "actual_annual_output",
+        "accepted"
+      ],
+      "declared_status": "IN_PROGRESS_SOURCE_AND_DERIVED"
+    },
+    {
+      "path": "docs/aw_m03cd_salt_locking_area_energy_boundary.json",
+      "blob": "1b9c5125a524a5aa0b6bb171536b7ddd04cab2bb",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "source",
+        "authors",
+        "access",
+        "rights",
+        "lab_uptake_g_g",
+        "lab_RH_pct",
+        "peak_desorb_kg_m2_h",
+        "lab_irradiance_kW_m2",
+        "field_collected_g_g",
+        "field_T_C",
+        "field_irradiance_upper_kW_m2",
+        "synthetic_latent_MJ_kg",
+        "derived",
+        "actual_paired_recovery",
+        "actual_energy_balance",
+        "accepted"
+      ],
+      "declared_status": "IN_PROGRESS_SOURCE_AND_DERIVED"
+    },
+    {
+      "path": "docs/aw_m04bk_choachi_missing_chloride_flag.json",
+      "blob": "6521c12c7b22bba6d51bf92c46d3f2cb477ab94a",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "source",
+        "authors",
+        "access",
+        "rights",
+        "fog_pH",
+        "pH_range",
+        "fog_phosphate_mg_L",
+        "historical_phosphate_threshold",
+        "fog_chloride_mg_L",
+        "spring_iron_mg_L",
+        "iron_threshold_mg_L",
+        "source_iron_flag",
+        "fog_turbidity_NTU",
+        "other_turbidity_NTU",
+        "historical_turbidity_threshold",
+        "derived",
+        "accepted"
+      ],
+      "declared_status": "IN_PROGRESS_SOURCE_AND_DERIVED"
+    },
+    {
+      "path": "docs/aw_g03ba_solar_grid_annual_cost_decimal.json",
+      "blob": "aad8a6a084b00b9647c3c6dab0392591c1fdc692",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "source",
+        "authors",
+        "access",
+        "rights",
+        "capex_USD",
+        "i",
+        "n",
+        "salvage_fraction",
+        "maintenance_fraction",
+        "reported_CRf",
+        "reported_FAC",
+        "reported_salvage",
+        "reported_CPL",
+        "modeled_annual_L",
+        "max_hourly_L",
+        "derived",
+        "actual_paid_cost",
+        "actual_annual_L",
+        "accepted"
+      ],
+      "declared_status": "IN_PROGRESS_SOURCE_AND_DERIVED"
     }
   ],
   "snapshot_blob_index": {
@@ -10967,6 +11154,21 @@
     "scripts/aw_m04bj_quality_review_missingness_scope.test.mjs": "5ba4425e68b0a48d0eef883de9466184d1c92bb3",
     "docs/AW_G03AZ_VCR_SCHEDULE_FIXED_COST_CROSSOVER.md": "bd886c00b87513b9b359eeff0893a09a12025361",
     "docs/aw_g03az_vcr_schedule_fixed_cost_crossover.json": "13cbbcdd756d6615257def8b6fd9890ec89fe331",
-    "scripts/aw_g03az_vcr_schedule_fixed_cost_crossover.test.mjs": "32edbe3c550e9fd730ef30ab82d64014dff41255"
+    "scripts/aw_g03az_vcr_schedule_fixed_cost_crossover.test.mjs": "32edbe3c550e9fd730ef30ab82d64014dff41255",
+    "docs/AW_M01BX_COLOMBIA_DAILY_RECORD_COUNT_MISMATCH.md": "8cf56d0e9dbde2e2c47f8b22fe3c681f5ba05ee3",
+    "docs/aw_m01bx_colombia_daily_record_count_mismatch.json": "668b3e9f5637a36f543489b9749103bd98ced0d0",
+    "scripts/aw_m01bx_colombia_daily_record_count_mismatch.test.mjs": "4c989d83da159aa06053cb17a8f977470729b7cc",
+    "docs/AW_M02BY_VCR_RAW_NORMALIZED_OPTIMUM_SCOPE.md": "c4805c9fb7dba34f1361ffd00ae5d9bd72f6b41d",
+    "docs/aw_m02by_vcr_raw_normalized_optimum_scope.json": "776bcf2c50313f94193e419e2c8983a7fd7bc27f",
+    "scripts/aw_m02by_vcr_raw_normalized_optimum_scope.test.mjs": "1ae4d1bfe7a32e1664d1c3c7fe9d6837a780bbeb",
+    "docs/AW_M03CD_SALT_LOCKING_AREA_ENERGY_BOUNDARY.md": "5777a72101785d60969fa0075bb8a753ec502441",
+    "docs/aw_m03cd_salt_locking_area_energy_boundary.json": "1b9c5125a524a5aa0b6bb171536b7ddd04cab2bb",
+    "scripts/aw_m03cd_salt_locking_area_energy_boundary.test.mjs": "c53bc0244f6b126457876e07ef5deba160b9464b",
+    "docs/AW_M04BK_CHOACHI_MISSING_CHLORIDE_FLAG.md": "f776bcd228e29bde11b91d1d338f2dd04400d97a",
+    "docs/aw_m04bk_choachi_missing_chloride_flag.json": "6521c12c7b22bba6d51bf92c46d3f2cb477ab94a",
+    "scripts/aw_m04bk_choachi_missing_chloride_flag.test.mjs": "66ef8b7c0dd00305c4f6e9367781e06e967f48f9",
+    "docs/AW_G03BA_SOLAR_GRID_ANNUAL_COST_DECIMAL.md": "2912cc83a35f8f9c94afb187377fbd4f6239f12c",
+    "docs/aw_g03ba_solar_grid_annual_cost_decimal.json": "aad8a6a084b00b9647c3c6dab0392591c1fdc692",
+    "scripts/aw_g03ba_solar_grid_annual_cost_decimal.test.mjs": "0a8245a273934ad772a41b428ce78f04d60bf05f"
   }
 }
