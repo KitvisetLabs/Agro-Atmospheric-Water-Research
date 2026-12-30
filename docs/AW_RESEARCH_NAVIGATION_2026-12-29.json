@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "9280a48891853702080d9951204e8436bfd4b6d2",
-  "coverage": "359 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "be25aaff6ada4b82b4077050c9c64b6384306f99",
+  "coverage": "364 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -4322,6 +4322,66 @@
       ],
       "scripts": [
         "scripts/aw_g03bc_al_baha_cost_fog_duty_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01CA",
+      "program": "AW-M01",
+      "document": "docs/AW_M01CA_BRAID_FRAME_COVER_RANK_SCOPE.md",
+      "records": [
+        "docs/aw_m01ca_braid_frame_cover_rank_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01ca_braid_frame_cover_rank_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02CB",
+      "program": "AW-M02",
+      "document": "docs/AW_M02CB_KIA_CONICAL_TEC_POWER_SCOPE.md",
+      "records": [
+        "docs/aw_m02cb_kia_conical_tec_power_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02cb_kia_conical_tec_power_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03CG",
+      "program": "AW-M03",
+      "document": "docs/AW_M03CG_XIAO_RADIATIVE_GAIN_ABSOLUTE_SCOPE.md",
+      "records": [
+        "docs/aw_m03cg_xiao_radiative_gain_absolute_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03cg_xiao_radiative_gain_absolute_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04BN",
+      "program": "AW-M04",
+      "document": "docs/AW_M04BN_FENTON_INHIBITION_REMOVAL_SCOPE.md",
+      "records": [
+        "docs/aw_m04bn_fenton_inhibition_removal_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04bn_fenton_inhibition_removal_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03BD",
+      "program": "AW-G03",
+      "document": "docs/AW_G03BD_BRAID_ACCEPTED_LIFECYCLE_CROSSOVER.md",
+      "records": [
+        "docs/aw_g03bd_braid_accepted_lifecycle_crossover.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03bd_braid_accepted_lifecycle_crossover.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -10480,6 +10540,119 @@
         "actual_LCOW",
         "accepted"
       ]
+    },
+    {
+      "path": "docs/aw_m01ca_braid_frame_cover_rank_scope.json",
+      "blob": "9112a5f73b4e18cb21444a4383444ff24883827f",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "minutes",
+        "best_frame",
+        "raschel",
+        "best_cover",
+        "same_cover_comparator",
+        "derived",
+        "actual_field_yield",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_m02cb_kia_conical_tec_power_scope.json",
+      "blob": "6e07e09d9a50a2313bb2c1619538ff5b8355a83b",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "highlight_power_upper_W",
+        "abstract_measured_W",
+        "reported_day_kWh",
+        "peak_large_ml_h",
+        "peak_small_ml_h",
+        "peak_RH_pct",
+        "peak_temp_C",
+        "reported_yield_L_kWh",
+        "derived",
+        "actual_calendar_day_L",
+        "actual_total_paid_power",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_m03cg_xiao_radiative_gain_absolute_scope.json",
+      "blob": "ef130395de2ca60d4940e4a29531dd397c339a3b",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "annual_gain_pct",
+        "night_window_hours",
+        "modeled_temp_below_ambient_K",
+        "modeled_temp_below_baseline_K",
+        "synthetic_baseline_L",
+        "derived",
+        "actual_annual_yield",
+        "actual_energy",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_m04bn_fenton_inhibition_removal_scope.json",
+      "blob": "cf8e1b4915fa0f33a5311e920759c9507cf9a7dd",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_organic_removal_approx_pct",
+        "reported_bacterial_inhibition_lower_pct",
+        "reported_external_input",
+        "synthetic_initial_organic_mg_L",
+        "derived",
+        "actual_contaminants",
+        "actual_viable_count",
+        "actual_byproducts",
+        "actual_material_consumption",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_g03bd_braid_accepted_lifecycle_crossover.json",
+      "blob": "6288155e181e304db0aecb308482ade3bd0104b4",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "braid_ml_30min",
+        "raschel_ml_30min",
+        "synthetic_braid_acceptance",
+        "synthetic_raschel_acceptance",
+        "synthetic_cost_ratio",
+        "derived",
+        "actual_paid_cost",
+        "actual_LCOW",
+        "accepted"
+      ]
     }
   ],
   "snapshot_blob_index": {
@@ -11568,6 +11741,21 @@
     "scripts/aw_m04bm_padcl_quality_and_power_scope.test.mjs": "b24f72fdb8a66ebd099590c4415c2cb7412229fe",
     "docs/AW_G03BC_AL_BAHA_COST_FOG_DUTY_SCOPE.md": "5d0e1929f9c6d69da21f0ad063056d2a23a8acd9",
     "docs/aw_g03bc_al_baha_cost_fog_duty_scope.json": "b31ad92b3df11aed714aafab8d6bdca5731804b1",
-    "scripts/aw_g03bc_al_baha_cost_fog_duty_scope.test.mjs": "6e2ec2c4af42b0d71e2eac1ce42317816820e95f"
+    "scripts/aw_g03bc_al_baha_cost_fog_duty_scope.test.mjs": "6e2ec2c4af42b0d71e2eac1ce42317816820e95f",
+    "docs/AW_M01CA_BRAID_FRAME_COVER_RANK_SCOPE.md": "cc577a1ef1eea2b33e3cd35c607cf1faa49ffcff",
+    "docs/aw_m01ca_braid_frame_cover_rank_scope.json": "9112a5f73b4e18cb21444a4383444ff24883827f",
+    "scripts/aw_m01ca_braid_frame_cover_rank_scope.test.mjs": "5a36d13afe9c582a4bfaa0eab19abda2ede9ca72",
+    "docs/AW_M02CB_KIA_CONICAL_TEC_POWER_SCOPE.md": "40956e357b9229b9ad0d811b1ec29270653a8368",
+    "docs/aw_m02cb_kia_conical_tec_power_scope.json": "6e07e09d9a50a2313bb2c1619538ff5b8355a83b",
+    "scripts/aw_m02cb_kia_conical_tec_power_scope.test.mjs": "0673e5b2691e0b328cec61ca8f2e1331fd51c60b",
+    "docs/AW_M03CG_XIAO_RADIATIVE_GAIN_ABSOLUTE_SCOPE.md": "4839a748aa7f2dc5227c0dc340e53e1367d42d26",
+    "docs/aw_m03cg_xiao_radiative_gain_absolute_scope.json": "ef130395de2ca60d4940e4a29531dd397c339a3b",
+    "scripts/aw_m03cg_xiao_radiative_gain_absolute_scope.test.mjs": "05982d87a18ac38bcf3bd2497be69a4d304f8010",
+    "docs/AW_M04BN_FENTON_INHIBITION_REMOVAL_SCOPE.md": "b017ffd34bc42b5b1b1840483e4245b4e97fddcc",
+    "docs/aw_m04bn_fenton_inhibition_removal_scope.json": "cf8e1b4915fa0f33a5311e920759c9507cf9a7dd",
+    "scripts/aw_m04bn_fenton_inhibition_removal_scope.test.mjs": "a274f808e2b2b61ea8d170db0d03fea6ea36e4fa",
+    "docs/AW_G03BD_BRAID_ACCEPTED_LIFECYCLE_CROSSOVER.md": "119714ed04bdbcb34bf8352ece06468b1a00b559",
+    "docs/aw_g03bd_braid_accepted_lifecycle_crossover.json": "6288155e181e304db0aecb308482ade3bd0104b4",
+    "scripts/aw_g03bd_braid_accepted_lifecycle_crossover.test.mjs": "ba15cd515d2b5ea1ac530bddd21b8808e05697a7"
   }
 }
