@@ -1,0 +1,23 @@
+{
+  "id": "AW-M04EH",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Muhd Hazwan Hisyam Bin Abu Hassan, Ali Riahi, Mohd Remy Rozainy Mohd Arif Zainol, Nor Azazi Zakaria, Azman Mat Jusoh, Mohd Fazly Yusof, Syafiq Shaharuddin (2023, IOP EES 1238 012013)",
+  "source": "https://doi.org/10.1088/1755-1315/1238/1/012013",
+  "primary_article_copy": "https://www.researchgate.net/publication/374128345_Daily_fresh_water_production_from_Malaysia%27s_urban_atmosphere_using_6_thermoelectric_cooling_units",
+  "rights": "Publisher-indexed abstract; author publication copy indexed full text includes CC BY3.0 notice https://creativecommons.org/licenses/by/3.0/. Publisher PDF direct reopen inaccessible; selected reported facts and original arithmetic only, no graphs/text/device instructions or raw data copied.",
+  "access": "2026-12-31 ICT",
+  "quality_date": "2020-02-26",
+  "max_yield_date": "2020-02-27",
+  "reported_ph": 7.58,
+  "reported_tss_mg_l": 1.7,
+  "reported_ammonia_n_mg_l": 0.43,
+  "reported_nitrate_mg_l": 0.26,
+  "reported_cod_mg_l": 0,
+  "reported_turbidity_ntu": 0.43,
+  "cod_detection_limit": null,
+  "max_day_quality": null,
+  "microbiological_panel": null,
+  "qualified_output": null,
+  "accepted": null
+}

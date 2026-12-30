@@ -1,0 +1,23 @@
+{
+  "id": "AW-M02EW",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Muhd Hazwan Hisyam Bin Abu Hassan, Ali Riahi, Mohd Remy Rozainy Mohd Arif Zainol, Nor Azazi Zakaria, Azman Mat Jusoh, Mohd Fazly Yusof, Syafiq Shaharuddin (2023, IOP EES 1238 012013)",
+  "source": "https://doi.org/10.1088/1755-1315/1238/1/012013",
+  "primary_article_copy": "https://www.researchgate.net/publication/374128345_Daily_fresh_water_production_from_Malaysia%27s_urban_atmosphere_using_6_thermoelectric_cooling_units",
+  "rights": "Publisher-indexed abstract; author publication copy indexed full text includes CC BY3.0 notice https://creativecommons.org/licenses/by/3.0/. Publisher PDF direct reopen inaccessible; selected reported facts and original arithmetic only, no graphs/text/device instructions or raw data copied.",
+  "access": "2026-12-31 ICT",
+  "tec_max_w": 60,
+  "tec_count": 6,
+  "cooling_fan_max_w": 1.44,
+  "cooling_fan_count": 6,
+  "ventilation_fan_max_w": 55,
+  "conditional_component_sum_w": 423.64,
+  "nominal_tec_voltage": 12,
+  "nominal_tec_current_a": 5.8,
+  "conditional_voltage_current_w": 69.6,
+  "reported_max_12h_l": 0.3558,
+  "conditional_rating_sec_kwh_l": 14.288026981450253,
+  "actual_metered_sec": null,
+  "accepted": null
+}

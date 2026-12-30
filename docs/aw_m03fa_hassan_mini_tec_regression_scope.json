@@ -1,0 +1,21 @@
+{
+  "id": "AW-M03FA",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Muhd Hazwan Hisyam Bin Abu Hassan, Ali Riahi, Mohd Remy Rozainy Mohd Arif Zainol, Nor Azazi Zakaria, Azman Mat Jusoh, Mohd Fazly Yusof, Syafiq Shaharuddin (2023, IOP EES 1238 012013)",
+  "source": "https://doi.org/10.1088/1755-1315/1238/1/012013",
+  "primary_article_copy": "https://www.researchgate.net/publication/374128345_Daily_fresh_water_production_from_Malaysia%27s_urban_atmosphere_using_6_thermoelectric_cooling_units",
+  "rights": "Publisher-indexed abstract; author publication copy indexed full text includes CC BY3.0 notice https://creativecommons.org/licenses/by/3.0/. Publisher PDF direct reopen inaccessible; selected reported facts and original arithmetic only, no graphs/text/device instructions or raw data copied.",
+  "access": "2026-12-31 ICT",
+  "printed_slope": 1.3136,
+  "printed_intercept": 16.936,
+  "printed_r2": 0.8901,
+  "reported_low_rh": 46,
+  "reported_high_rh": 75,
+  "reported_low_ml_h": 20.6,
+  "reported_high_ml_h": 42.7,
+  "conditional_inverse_at_low": 22.12545676004872,
+  "conditional_inverse_at_high": 44.20219244823386,
+  "actual_yield_regression": null,
+  "accepted": null
+}
