@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "75a66860aa2e1aa22f0b674053e08de3fb1594c6",
-  "coverage": "399 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "8d8b0fc2f5d3efc06f77093c2274bdb0bb4a54d0",
+  "coverage": "404 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -4802,6 +4802,66 @@
       ],
       "scripts": [
         "scripts/aw_g03bk_fotia_capex_heat_scope_sensitivity.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01CI",
+      "program": "AW-M01",
+      "document": "docs/AW_M01CI_MONTECINOS_THRESHOLD_NOT_SUFFICIENT.md",
+      "records": [
+        "docs/aw_m01ci_montecinos_threshold_not_sufficient.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01ci_montecinos_threshold_not_sufficient.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02CJ",
+      "program": "AW-M02",
+      "document": "docs/AW_M02CJ_PARK_IRRADIANCE_RELEASE_RATIO.md",
+      "records": [
+        "docs/aw_m02cj_park_irradiance_release_ratio.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02cj_park_irradiance_release_ratio.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03CO",
+      "program": "AW-M03",
+      "document": "docs/AW_M03CO_PARK_RETENTION_LABEL_DISCREPANCY.md",
+      "records": [
+        "docs/aw_m03co_park_retention_label_discrepancy.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03co_park_retention_label_discrepancy.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04BV",
+      "program": "AW-M04",
+      "document": "docs/AW_M04BV_PARK_LITHIUM_NONREGULATORY_SCREEN_SCOPE.md",
+      "records": [
+        "docs/aw_m04bv_park_lithium_nonregulatory_screen_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04bv_park_lithium_nonregulatory_screen_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03BL",
+      "program": "AW-G03",
+      "document": "docs/AW_G03BL_FERNANDEZ_MESH_MATERIAL_COST_SCOPE.md",
+      "records": [
+        "docs/aw_g03bl_fernandez_mesh_material_cost_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03bl_fernandez_mesh_material_cost_scope.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -11876,6 +11936,113 @@
         "actual_LCOW",
         "accepted"
       ]
+    },
+    {
+      "path": "docs/aw_m01ci_montecinos_threshold_not_sufficient.json",
+      "blob": "43fea80cf58e9129cfee6cf98b9e83c9554f113e",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "documented_conditions",
+        "long_zero_counterexamples",
+        "sufficient",
+        "actual_local_yield",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_m02cj_park_irradiance_release_ratio.json",
+      "blob": "68ef22b8566f7690bab290f32661eccf42a866c3",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "irradiance_kW_m2",
+        "hours",
+        "release_fraction",
+        "conditional_incident_kWh_m2",
+        "relative_fraction_per_incident",
+        "actual_initial_paired_inventory",
+        "actual_collected",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_m03co_park_retention_label_discrepancy.json",
+      "blob": "c880908bbb2c4a83c184fe072da84728162b0201",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "cycles",
+        "abstract_Li_retained_pct",
+        "body_uptake_retained_pct",
+        "body_release_ratio_retained_pct",
+        "body_Li_retained_pct",
+        "body_Ti_retained_pct",
+        "Li_label_difference_pp",
+        "independently_verified_Li_retention",
+        "actual_lifetime",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_m04bv_park_lithium_nonregulatory_screen_scope.json",
+      "blob": "571c96bfff0a9016326a2d4ef98a51cb764e9f23",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "sample_Li_mg_L",
+        "derived_ug_L",
+        "EPA_HRL_ug_L",
+        "USGS_water_only_ug_L",
+        "screen_ratios_EPA",
+        "screen_ratios_USGS",
+        "actual_total_exposure",
+        "regulatory_MCL",
+        "actual_potability",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_g03bl_fernandez_mesh_material_cost_scope.json",
+      "blob": "a0612ac59a2f69a4ff4ce69432a31fa5f45199c8",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_FogHa_to_Raschel_material_cost_ratio",
+        "Raschel_to_FogHa_high_wind_yield",
+        "conditional_FogHa_to_Raschel_yield",
+        "conditional_equal_life_material_cost_per_gross_ratio",
+        "conditional_life_multiple_needed",
+        "actual_paid_installation",
+        "actual_lifetime",
+        "actual_LCOW",
+        "accepted"
+      ]
     }
   ],
   "snapshot_blob_index": {
@@ -13084,6 +13251,21 @@
     "scripts/aw_m04bu_sanchez_unmatched_microbial_cause_scope.test.mjs": "cc6f4236df705467c8dbe04608a729582da0f403",
     "docs/AW_G03BK_FOTIA_CAPEX_HEAT_SCOPE_SENSITIVITY.md": "74e893f11dbf7fe43a8ccc75a8611eebf0332222",
     "docs/aw_g03bk_fotia_capex_heat_scope_sensitivity.json": "b1af064dfe4d6788e7b3b829216fc4693f77beb9",
-    "scripts/aw_g03bk_fotia_capex_heat_scope_sensitivity.test.mjs": "61628312ae201b7166e13f426c8217d8fd89e394"
+    "scripts/aw_g03bk_fotia_capex_heat_scope_sensitivity.test.mjs": "61628312ae201b7166e13f426c8217d8fd89e394",
+    "docs/AW_M01CI_MONTECINOS_THRESHOLD_NOT_SUFFICIENT.md": "9131eabfb2f7d3c3410f65298f62b0b48a5c6e99",
+    "docs/aw_m01ci_montecinos_threshold_not_sufficient.json": "43fea80cf58e9129cfee6cf98b9e83c9554f113e",
+    "scripts/aw_m01ci_montecinos_threshold_not_sufficient.test.mjs": "e42ce60ea1c25bd6ee8ca1c22bf61a3c8a231de6",
+    "docs/AW_M02CJ_PARK_IRRADIANCE_RELEASE_RATIO.md": "cd33744246d83eeff5d9834066d2f360c07f3930",
+    "docs/aw_m02cj_park_irradiance_release_ratio.json": "68ef22b8566f7690bab290f32661eccf42a866c3",
+    "scripts/aw_m02cj_park_irradiance_release_ratio.test.mjs": "4e006043ef38da70fe947c7a29608b63106c3574",
+    "docs/AW_M03CO_PARK_RETENTION_LABEL_DISCREPANCY.md": "88bbd93521ac94f167d714fa20b24c716cd7ce63",
+    "docs/aw_m03co_park_retention_label_discrepancy.json": "c880908bbb2c4a83c184fe072da84728162b0201",
+    "scripts/aw_m03co_park_retention_label_discrepancy.test.mjs": "12e2863ec311e05096a9ef07a3c3fda8a7dee84c",
+    "docs/AW_M04BV_PARK_LITHIUM_NONREGULATORY_SCREEN_SCOPE.md": "5ef5f3ac3892e3200dd50aa6eb3abfb6914a6ff4",
+    "docs/aw_m04bv_park_lithium_nonregulatory_screen_scope.json": "571c96bfff0a9016326a2d4ef98a51cb764e9f23",
+    "scripts/aw_m04bv_park_lithium_nonregulatory_screen_scope.test.mjs": "7381528a50d04997ebf82e1c82d37636d9bda2d1",
+    "docs/AW_G03BL_FERNANDEZ_MESH_MATERIAL_COST_SCOPE.md": "a82222d9aec73b566dce0ef7c930f9e43a04b797",
+    "docs/aw_g03bl_fernandez_mesh_material_cost_scope.json": "a0612ac59a2f69a4ff4ce69432a31fa5f45199c8",
+    "scripts/aw_g03bl_fernandez_mesh_material_cost_scope.test.mjs": "a4e644a887d005f99ba79fe6b4207a49235d23ba"
   }
 }
