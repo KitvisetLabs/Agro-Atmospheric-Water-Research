@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "843756eae0d4b25d3e5cc16e4d9a762520dfd2a4",
+  "snapshot_commit": "9297cb7f80a416b6457dad78d08ae33e5e9f37d1",
   "coverage": "384 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
@@ -12523,7 +12523,7 @@
     "scripts/aw_m02cf_kharseh_control_projection_scope.test.mjs": "49f4346000c606b6fea5ade54120936debf48d66",
     "docs/AW_M03CK_ZHONG_OUTDOOR_INDEPENDENT_DEMONSTRATION.md": "09ba18021c21506b5fa5906604947650ee0b2d62",
     "docs/aw_m03ck_zhong_outdoor_independent_demonstration.json": "61dab42253b82343550b44613bb51d97ffeae3a4",
-    "scripts/aw_m03ck_zhong_outdoor_independent_demonstration.test.mjs": "7330b5856677f57c0b748c67f94e77934bb0c2ce",
+    "scripts/aw_m03ck_zhong_outdoor_independent_demonstration.test.mjs": "a52183554153b61acdab291f8c4b67732d2412b8",
     "docs/AW_M04BR_ZHENG_SCREENING_LEAD_CENSOR_BOUNDARY.md": "db4fdbf4fdfb23352348e309dfaf8298080cecfa",
     "docs/aw_m04br_zheng_screening_lead_censor_boundary.json": "343e99a27c47e04a6df5a8542a65bd3c89a3436b",
     "scripts/aw_m04br_zheng_screening_lead_censor_boundary.test.mjs": "ac60bf0f89e9c39ff0bb450e8e8478855766dc1b",
