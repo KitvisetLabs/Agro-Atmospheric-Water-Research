@@ -1024,3 +1024,5 @@ Navigation R65 source snapshot `0208bd14fbbd13165c1b930eb1fde648734a5a0f`: 454 p
 - [AW-G03BW: JOINT HOURS STARTUP DENOMINATOR SCOPE](docs/AW_G03BW_JOINT_HOURS_STARTUP_DENOMINATOR_SCOPE.md) — Open-Meteo/Copernicus ERA5; NASA Langley Research Center POWER Project, Hourly API v2.10.6 (accessed 2026-12-30 ICT) [source](https://open-meteo.com/en/docs/historical-weather-api?models=era5); Pre-register matched interval rules and missing data, compare real measured energy/water and lifetime cost only.
 
 Five source-scope packets. Actual public data only machine input proxy; accepted water/LCOW remains null.
+
+Navigation R66 source snapshot `d3b62ec3c2072faa4a3b7f7badbfbbad30544320`: 459 packets, 461 record paths and 1,386 pinned files. [Machine navigation](docs/AW_RESEARCH_NAVIGATION_2026-12-29.json).

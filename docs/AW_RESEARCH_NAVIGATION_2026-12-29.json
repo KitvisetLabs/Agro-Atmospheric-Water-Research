@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "0208bd14fbbd13165c1b930eb1fde648734a5a0f",
-  "coverage": "454 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "d3b62ec3c2072faa4a3b7f7badbfbbad30544320",
+  "coverage": "459 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -5462,6 +5462,66 @@
       ],
       "scripts": [
         "scripts/aw_g03bv_guan_batch_cost_denominator_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01CT",
+      "program": "AW-M01",
+      "document": "docs/AW_M01CT_PARRA_DURATION_ONSET_RATE_SCOPE.md",
+      "records": [
+        "docs/aw_m01ct_parra_duration_onset_rate_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01ct_parra_duration_onset_rate_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02CU",
+      "program": "AW-M02",
+      "document": "docs/AW_M02CU_PUBLIC_GRID_JOINT_MACHINE_WINDOW_SCOPE.md",
+      "records": [
+        "docs/aw_m02cu_public_grid_joint_machine_window_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02cu_public_grid_joint_machine_window_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03CZ",
+      "program": "AW-M03",
+      "document": "docs/AW_M03CZ_ZHONG_DROPLET_LIQUID_RATE_SCOPE.md",
+      "records": [
+        "docs/aw_m03cz_zhong_droplet_liquid_rate_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03cz_zhong_droplet_liquid_rate_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04CG",
+      "program": "AW-M04",
+      "document": "docs/AW_M04CG_ABADAM_PH_LOG_MEDIAN_SCOPE.md",
+      "records": [
+        "docs/aw_m04cg_abadam_ph_log_median_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04cg_abadam_ph_log_median_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03BW",
+      "program": "AW-G03",
+      "document": "docs/AW_G03BW_JOINT_HOURS_STARTUP_DENOMINATOR_SCOPE.md",
+      "records": [
+        "docs/aw_g03bw_joint_hours_startup_denominator_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03bw_joint_hours_startup_denominator_scope.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -13760,6 +13820,120 @@
         "actual_accepted_LCOW",
         "accepted"
       ]
+    },
+    {
+      "path": "docs/aw_m01ct_parra_duration_onset_rate_scope.json",
+      "blob": "9471fdf8d26a0d746f6640857fbf459dee97dc0a",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_experiment_h",
+        "toy_onset_h",
+        "toy_rate",
+        "toy_collected_3h",
+        "toy_collected_8h",
+        "actual_time_resolved_field_yield",
+        "actual_surface_ranking",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_m02cu_public_grid_joint_machine_window_scope.json",
+      "blob": "1387028796a0e5cf47e980e5c56e54e1c47e29dd",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "date_UTC",
+        "public_coarse_proxy",
+        "query",
+        "raw_sha256",
+        "era5",
+        "power",
+        "toy_thresholds",
+        "stats",
+        "actual_machine_dispatch",
+        "actual_yield",
+        "actual_same_hour_physical_window",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_m03cz_zhong_droplet_liquid_rate_scope.json",
+      "blob": "9b54c0cf4315bb2b746c65aa79087024f09d0621",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_collapse_s",
+        "reported_apparent_uL_s",
+        "conditional_rate_ratio",
+        "conditional_volume_products_uL",
+        "actual_droplet_volume_measured",
+        "actual_vapor_uptake_rate",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_m04cg_abadam_ph_log_median_scope.json",
+      "blob": "6aa6a243cd675a6e318c0b89c8a11cc37f7a8eed",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "n",
+        "pH_medians",
+        "conditional_difference",
+        "conditional_activity_ratio",
+        "actual_paired_median_ratio",
+        "actual_buffering",
+        "actual_potability",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_g03bw_joint_hours_startup_denominator_scope.json",
+      "blob": "d3f206b7ee4f5d245a9510ae544de56b282c46d5",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "toy_solar",
+        "toy_dew_A",
+        "toy_dew_B",
+        "toy_dew_threshold",
+        "toy_solar_threshold",
+        "toy_joint",
+        "toy_expected_independent_count",
+        "toy_startup_hour",
+        "toy_post_startup",
+        "actual_label_joint_counts",
+        "actual_machine_operating_hours",
+        "actual_qualified_volume",
+        "actual_accepted_LCOW",
+        "accepted"
+      ]
     }
   ],
   "snapshot_blob_index": {
@@ -15133,6 +15307,21 @@
     "scripts/aw_m04cf_abadam_storage_median_scope.test.mjs": "82e2d53718bd0eb0f9f2cdaec7ece9b58e1a2bb6",
     "docs/AW_G03BV_GUAN_BATCH_COST_DENOMINATOR_SCOPE.md": "c37a56395ac3a719a84b6b13fa45e848f89052ee",
     "docs/aw_g03bv_guan_batch_cost_denominator_scope.json": "36b090caebdb99f7b1c9fd0482e4fb7c2fde8a85",
-    "scripts/aw_g03bv_guan_batch_cost_denominator_scope.test.mjs": "0f430e3094a9ef2b9fecb95ae61580104856afc2"
+    "scripts/aw_g03bv_guan_batch_cost_denominator_scope.test.mjs": "0f430e3094a9ef2b9fecb95ae61580104856afc2",
+    "docs/AW_M01CT_PARRA_DURATION_ONSET_RATE_SCOPE.md": "aae25cf95524b4222e70aa72b07bebfa8c194b25",
+    "docs/aw_m01ct_parra_duration_onset_rate_scope.json": "9471fdf8d26a0d746f6640857fbf459dee97dc0a",
+    "scripts/aw_m01ct_parra_duration_onset_rate_scope.test.mjs": "0684c5d0993f9dca0b070433924a7e51834eec3d",
+    "docs/AW_M02CU_PUBLIC_GRID_JOINT_MACHINE_WINDOW_SCOPE.md": "021d337e668fe4eb8a57c06d99c7ce5e7ea724b7",
+    "docs/aw_m02cu_public_grid_joint_machine_window_scope.json": "1387028796a0e5cf47e980e5c56e54e1c47e29dd",
+    "scripts/aw_m02cu_public_grid_joint_machine_window_scope.test.mjs": "d7e5e8d2f6a4ca74c3fa49ae9aaa08484c92b710",
+    "docs/AW_M03CZ_ZHONG_DROPLET_LIQUID_RATE_SCOPE.md": "7f4db8d2dffdeacdbb837ed0a7722f1aabfd9278",
+    "docs/aw_m03cz_zhong_droplet_liquid_rate_scope.json": "9b54c0cf4315bb2b746c65aa79087024f09d0621",
+    "scripts/aw_m03cz_zhong_droplet_liquid_rate_scope.test.mjs": "d6f3df38bc15cef5f7a2b64f067606f7dab30176",
+    "docs/AW_M04CG_ABADAM_PH_LOG_MEDIAN_SCOPE.md": "de19a225af74005b06c709c0eef47457f18169e9",
+    "docs/aw_m04cg_abadam_ph_log_median_scope.json": "6aa6a243cd675a6e318c0b89c8a11cc37f7a8eed",
+    "scripts/aw_m04cg_abadam_ph_log_median_scope.test.mjs": "6e1a98947b893b4f05a85cc4826d9181681ddbef",
+    "docs/AW_G03BW_JOINT_HOURS_STARTUP_DENOMINATOR_SCOPE.md": "ac3228a08db5def20e5d444684297cc84925f994",
+    "docs/aw_g03bw_joint_hours_startup_denominator_scope.json": "d3f206b7ee4f5d245a9510ae544de56b282c46d5",
+    "scripts/aw_g03bw_joint_hours_startup_denominator_scope.test.mjs": "9ca53bcce6632c7f9e4bf48464308e6561ad4cc3"
   }
 }
