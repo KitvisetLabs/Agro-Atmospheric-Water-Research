@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "c9ceb32d336dc9fe86fb58feb0433cc27b2d90de",
-  "coverage": "565 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "b8233e1131c5d9b10400b7a008aade3f2565ff04",
+  "coverage": "570 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -6794,6 +6794,66 @@
       ],
       "scripts": [
         "scripts/aw_g03cr_karimi_mass_thickness_cost_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01DP",
+      "program": "AW-M01",
+      "document": "docs/AW_M01DP_KANOONI_FIELD_VS_LAB_SCOPE.md",
+      "records": [
+        "docs/aw_m01dp_kanooni_field_vs_lab_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01dp_kanooni_field_vs_lab_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02DR",
+      "program": "AW-M02",
+      "document": "docs/AW_M02DR_KANOONI_FOG_EFFICIENCY_DENOMINATOR.md",
+      "records": [
+        "docs/aw_m02dr_kanooni_fog_efficiency_denominator.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02dr_kanooni_fog_efficiency_denominator.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03DV",
+      "program": "AW-M03",
+      "document": "docs/AW_M03DV_KANOONI_DRAINAGE_VARIATION_SCOPE.md",
+      "records": [
+        "docs/aw_m03dv_kanooni_drainage_variation_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03dv_kanooni_drainage_variation_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04DC",
+      "program": "AW-M04",
+      "document": "docs/AW_M04DC_KANOONI_WATER_QUALITY_BOUNDARY.md",
+      "records": [
+        "docs/aw_m04dc_kanooni_water_quality_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04dc_kanooni_water_quality_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03CS",
+      "program": "AW-G03",
+      "document": "docs/AW_G03CS_KANOONI_PLATE_ONLY_LIFETIME_TRADEOFF.md",
+      "records": [
+        "docs/aw_g03cs_kanooni_plate_only_lifetime_tradeoff.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03cs_kanooni_plate_only_lifetime_tradeoff.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -17716,6 +17776,136 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01dp_kanooni_field_vs_lab_scope.json",
+      "blob": "937d8d1b73663a47d1fdcd1dbecfd6d6aa236d6f",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "pdf",
+        "rights",
+        "access",
+        "brush_field_total",
+        "raschel_field_total",
+        "al_field_total",
+        "brush_relative",
+        "al_relative",
+        "p",
+        "field_type",
+        "lab_peak_type",
+        "field_observations",
+        "actual_farm_yield",
+        "accepted",
+        "fog_days",
+        "fog_only_days",
+        "rain_coincident_fog_days",
+        "fog_only_share",
+        "brush_sd",
+        "raschel_sd",
+        "brush_daily_mean",
+        "raschel_daily_mean",
+        "brush_cv",
+        "raschel_cv"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02dr_kanooni_fog_efficiency_denominator.json",
+      "blob": "b47efbc839651e06fd328f983c2fdce8481d5479",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "pdf",
+        "rights",
+        "access",
+        "brush_table_eff",
+        "raschel_table_eff",
+        "brush_peak_approx",
+        "raschel_peak",
+        "speed",
+        "table_ratio",
+        "prose_ratio_direction_conflict",
+        "accepted_efficiency",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03dv_kanooni_drainage_variation_scope.json",
+      "blob": "6f9bde3f93a0c2d305b02ef9200a3c2938485467",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "pdf",
+        "rights",
+        "access",
+        "brush_fluctuation_g_min",
+        "harp_fluctuation_g_min",
+        "fluctuation_ratio",
+        "raschel_max",
+        "raschel_min",
+        "raschel_drop_pp",
+        "actual_rate_ratio",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04dc_kanooni_water_quality_boundary.json",
+      "blob": "b06c4cf53cfb6486a3ffb0a50f76792c41dd9815",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "pdf",
+        "rights",
+        "access",
+        "source_chemical_coating_discussion",
+        "source_raw_data_request_only",
+        "quality_panel_retrieved",
+        "potable_approval",
+        "net_qualified_water",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03cs_kanooni_plate_only_lifetime_tradeoff.json",
+      "blob": "438cad13ad490d9b9daebd3cfeaa79788ca7f541",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "pdf",
+        "rights",
+        "access",
+        "brush_plate_million_rial_m2",
+        "raschel_plate_million_rial_m2",
+        "brush_field_total",
+        "raschel_field_total",
+        "conditional_plate_cost_ratio",
+        "conditional_required_lifetime_multiple",
+        "actual_lcow",
+        "accepted",
+        "hypothetical_qualified_fraction_brush",
+        "hypothetical_qualified_fraction_raschel",
+        "conditional_qualified_cost_ratio"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -19422,6 +19612,21 @@
     "scripts/aw_m04db_karimi_capillary_and_quality_scope.test.mjs": "06f7af54b3b8373300f3dbf89da9100bd09dc746",
     "docs/AW_G03CR_KARIMI_MASS_THICKNESS_COST_SCOPE.md": "c163fc9860c0c8f6389ea0791b0056bd8dde9815",
     "docs/aw_g03cr_karimi_mass_thickness_cost_scope.json": "cfc147214857ffe8c15c8cc28e23592c16861a14",
-    "scripts/aw_g03cr_karimi_mass_thickness_cost_scope.test.mjs": "9cc4708e813c5d95b9b319b92cc8f33d54bd595a"
+    "scripts/aw_g03cr_karimi_mass_thickness_cost_scope.test.mjs": "9cc4708e813c5d95b9b319b92cc8f33d54bd595a",
+    "docs/AW_M01DP_KANOONI_FIELD_VS_LAB_SCOPE.md": "4f4b66f35f82fad43e86330b5ffc0b6cec8e1c85",
+    "docs/aw_m01dp_kanooni_field_vs_lab_scope.json": "937d8d1b73663a47d1fdcd1dbecfd6d6aa236d6f",
+    "scripts/aw_m01dp_kanooni_field_vs_lab_scope.test.mjs": "34438de95ea1712860cb9bc61fc706dc9dd9cf67",
+    "docs/AW_M02DR_KANOONI_FOG_EFFICIENCY_DENOMINATOR.md": "976f5d29fceed06ddfa48b21db61d9dde24cc53f",
+    "docs/aw_m02dr_kanooni_fog_efficiency_denominator.json": "b47efbc839651e06fd328f983c2fdce8481d5479",
+    "scripts/aw_m02dr_kanooni_fog_efficiency_denominator.test.mjs": "47096594df645d747b4e5d94d7f62ed9b848c0b0",
+    "docs/AW_M03DV_KANOONI_DRAINAGE_VARIATION_SCOPE.md": "e94d5904f564fe766fdc3c36eb543f8e6b0c983f",
+    "docs/aw_m03dv_kanooni_drainage_variation_scope.json": "6f9bde3f93a0c2d305b02ef9200a3c2938485467",
+    "scripts/aw_m03dv_kanooni_drainage_variation_scope.test.mjs": "6298fb5ecd1cbabe909a4ed2c57a42bd2c7faedc",
+    "docs/AW_M04DC_KANOONI_WATER_QUALITY_BOUNDARY.md": "19a2f606cbf2dc195a5d93304d017116d6d6f10c",
+    "docs/aw_m04dc_kanooni_water_quality_boundary.json": "b06c4cf53cfb6486a3ffb0a50f76792c41dd9815",
+    "scripts/aw_m04dc_kanooni_water_quality_boundary.test.mjs": "4cd8efcab4d059da2f0df4008d9ed4b4231f7a9f",
+    "docs/AW_G03CS_KANOONI_PLATE_ONLY_LIFETIME_TRADEOFF.md": "9c77b8b68c39e2dd27566af041aae51dd26103b6",
+    "docs/aw_g03cs_kanooni_plate_only_lifetime_tradeoff.json": "438cad13ad490d9b9daebd3cfeaa79788ca7f541",
+    "scripts/aw_g03cs_kanooni_plate_only_lifetime_tradeoff.test.mjs": "ab379a7a42f99098708d61593b961909bc7f838f"
   }
 }
