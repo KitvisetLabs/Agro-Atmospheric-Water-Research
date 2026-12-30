@@ -1,0 +1,25 @@
+{
+  "id": "AW-G03CY",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Jae Soon Kim, Sung Min Jung, Woo Young Kim, Hyeong-Seok Lee, Dong Joo Kim, You Kyung Chung, Eun Hye Kim, Seung Won Han and Han Na Chu (2026-11-03)",
+  "source": "https://doi.org/10.3390/su182111185",
+  "rights": "CC BY published paper; numerical facts and new arithmetic only. Raw observations on request; not retrieved.",
+  "access": "2026-12-30 ICT",
+  "reported_sec": 23.27,
+  "synthetic_tariff_per_kwh": 1,
+  "synthetic_qualified_fraction": [
+    1,
+    0.5,
+    0
+  ],
+  "conditional_electric_cost": [
+    23.27,
+    46.54,
+    null
+  ],
+  "actual_incremental_dehumidification_cost": null,
+  "actual_demand_fraction": null,
+  "actual_lcow": null,
+  "accepted": null
+}

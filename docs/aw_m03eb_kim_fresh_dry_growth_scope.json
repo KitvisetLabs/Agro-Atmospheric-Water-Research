@@ -1,0 +1,26 @@
+{
+  "id": "AW-M03EB",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Jae Soon Kim, Sung Min Jung, Woo Young Kim, Hyeong-Seok Lee, Dong Joo Kim, You Kyung Chung, Eun Hye Kim, Seung Won Han and Han Na Chu (2026-11-03)",
+  "source": "https://doi.org/10.3390/su182111185",
+  "rights": "CC BY published paper; numerical facts and new arithmetic only. Raw observations on request; not retrieved.",
+  "access": "2026-12-30 ICT",
+  "humata_fresh_delta": 23.07,
+  "humata_dry_delta": 2.380000000000001,
+  "hedera_fresh_delta": 2.8000000000000007,
+  "hedera_dry_delta": -0.10999999999999988,
+  "root_fresh_holm": [
+    0.027,
+    0.014
+  ],
+  "root_dry_holm": [
+    1,
+    1
+  ],
+  "hedera_root_n_per_arm": 8,
+  "nominal_n_per_arm": 10,
+  "irrigation_volume_per_pot": null,
+  "equivalence": null,
+  "accepted": null
+}

@@ -1,0 +1,26 @@
+{
+  "id": "AW-M02DX",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Jae Soon Kim, Sung Min Jung, Woo Young Kim, Hyeong-Seok Lee, Dong Joo Kim, You Kyung Chung, Eun Hye Kim, Seung Won Han and Han Na Chu (2026-11-03)",
+  "source": "https://doi.org/10.3390/su182111185",
+  "rights": "CC BY published paper; numerical facts and new arithmetic only. Raw observations on request; not retrieved.",
+  "access": "2026-12-30 ICT",
+  "normalized_ml": [
+    28.8,
+    24.83,
+    27.57
+  ],
+  "normalized_kwh": [
+    0.637,
+    0.631,
+    0.622
+  ],
+  "day1_ml": 33.09,
+  "day1_kwh": null,
+  "printed_pooled_sec": 23.27,
+  "ratio_normalized": 23.275862068965516,
+  "naive_day1_denominator": 16.536879867004988,
+  "energy_2019": null,
+  "accepted": null
+}

@@ -1,0 +1,21 @@
+{
+  "id": "AW-M04DI",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Jae Soon Kim, Sung Min Jung, Woo Young Kim, Hyeong-Seok Lee, Dong Joo Kim, You Kyung Chung, Eun Hye Kim, Seung Won Han and Han Na Chu (2026-11-03)",
+  "source": "https://doi.org/10.3390/su182111185",
+  "rights": "CC BY published paper; numerical facts and new arithmetic only. Raw observations on request; not retrieved.",
+  "access": "2026-12-30 ICT",
+  "n_collected": 3,
+  "n_toc_k_retained": 2,
+  "ec_condensate": 0.02,
+  "ec_tap": 0.12,
+  "toc_retained_mean": 4.61,
+  "toc_excluded_value": null,
+  "k_retained_nd": true,
+  "all_sample_k_zero": null,
+  "microbiology_2019": null,
+  "microbiology_separate_2018": true,
+  "qualified_irrigation_volume": null,
+  "accepted": null
+}

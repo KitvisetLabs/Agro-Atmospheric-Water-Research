@@ -1,0 +1,18 @@
+{
+  "id": "AW-M01DV",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Jae Soon Kim, Sung Min Jung, Woo Young Kim, Hyeong-Seok Lee, Dong Joo Kim, You Kyung Chung, Eun Hye Kim, Seung Won Han and Han Na Chu (2026-11-03)",
+  "source": "https://doi.org/10.3390/su182111185",
+  "rights": "CC BY published paper; numerical facts and new arithmetic only. Raw observations on request; not retrieved.",
+  "access": "2026-12-30 ICT",
+  "mean_ml": 35.38,
+  "n": 66,
+  "total_l": 2.335,
+  "days_inclusive": 155,
+  "rounded_product_l": 2.3350800000000005,
+  "observed_fraction": 0.4258064516129032,
+  "all_day_extrapolation_l": 5.4839,
+  "actual_full_period_l": null,
+  "accepted": null
+}
