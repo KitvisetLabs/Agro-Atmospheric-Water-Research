@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "4351bab3c14ae5df3e9b8a97fcc929d97ae34fa5",
-  "coverage": "429 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "c50bbdfbf70fe92c1873ea314d69bec3a9bdc51e",
+  "coverage": "434 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -5162,6 +5162,66 @@
       ],
       "scripts": [
         "scripts/aw_g03bq_kia_standalone_offgrid_cost_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01CO",
+      "program": "AW-M01",
+      "document": "docs/AW_M01CO_ZHENG_FIELD_UPTAKE_SCOPE.md",
+      "records": [
+        "docs/aw_m01co_zheng_field_uptake_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01co_zheng_field_uptake_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02CP",
+      "program": "AW-M02",
+      "document": "docs/AW_M02CP_ZHENG_DESORPTION_ENERGY_SCOPE.md",
+      "records": [
+        "docs/aw_m02cp_zheng_desorption_energy_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02cp_zheng_desorption_energy_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03CU",
+      "program": "AW-M03",
+      "document": "docs/AW_M03CU_ZHENG_CYCLE_EQUILIBRIUM_DURATION_SCOPE.md",
+      "records": [
+        "docs/aw_m03cu_zheng_cycle_equilibrium_duration_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03cu_zheng_cycle_equilibrium_duration_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04CB",
+      "program": "AW-M04",
+      "document": "docs/AW_M04CB_NAPOLITANO_ISOTOPE_VOLUME_MISSINGNESS.md",
+      "records": [
+        "docs/aw_m04cb_napolitano_isotope_volume_missingness.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04cb_napolitano_isotope_volume_missingness.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03BR",
+      "program": "AW-G03",
+      "document": "docs/AW_G03BR_ZHENG_WASTE_FEEDSTOCK_FULL_COST_BOUNDARY.md",
+      "records": [
+        "docs/aw_g03br_zheng_waste_feedstock_full_cost_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03br_zheng_waste_feedstock_full_cost_boundary.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -12891,6 +12951,120 @@
         "actual_accepted_LCOW",
         "accepted"
       ]
+    },
+    {
+      "path": "docs/aw_m01co_zheng_field_uptake_scope.json",
+      "blob": "e3ec07cdbe87f82c1a4af11581dc5debd09f3a43",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "field_duration_h",
+        "reported_field_peak_uptake_g_g",
+        "reported_near_field_RH_pct",
+        "reported_lab_uptake_g_g",
+        "reported_lab_RH_pct",
+        "conditional_ratio",
+        "actual_matched_conditions",
+        "actual_collected_mass",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_m02cp_zheng_desorption_energy_scope.json",
+      "blob": "04640d183d6fd06096b6114605f27b4478e6fee3",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_reference_flux_W_m2",
+        "reported_release_time_min",
+        "reported_release_fraction_lower_bound",
+        "reported_dark_observation_min",
+        "conditional_constant_incident_Wh_m2",
+        "actual_integrated_energy",
+        "actual_collection_efficiency",
+        "actual_SEC",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_m03cu_zheng_cycle_equilibrium_duration_scope.json",
+      "blob": "6b0fa86007748fc6be5d5811cb4aef68545b4d4e",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_cycles",
+        "reported_sorption_min",
+        "reported_equilibrium_time_lower_h",
+        "conditional_nominal_sorption_hours",
+        "conditional_ratio_upper_bound",
+        "actual_total_cycle_hours",
+        "actual_full_equilibrium_retention",
+        "actual_field_lifetime",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_m04cb_napolitano_isotope_volume_missingness.json",
+      "blob": "6976b6ae55138d6b2a51430a4862f37cab7e8cec",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "events",
+        "collected_samples",
+        "measured_carbon_isotope",
+        "event3_collected",
+        "event3_measured",
+        "conditional_overall_coverage",
+        "conditional_event3_coverage",
+        "actual_missing_isotope_values",
+        "actual_bias",
+        "actual_potability",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_g03br_zheng_waste_feedstock_full_cost_boundary.json",
+      "blob": "c06efa670ccc4c826abf36bfd45e0ebe03472fa7",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "source_processing_input_not_optimized",
+        "synthetic_old_feedstock_cost",
+        "synthetic_old_other_cost",
+        "synthetic_new_feedstock_cost",
+        "synthetic_new_other_cost",
+        "conditional_cost_ratio",
+        "conditional_accepted_yield_tie",
+        "actual_paid_feedstock",
+        "actual_processing_cost",
+        "actual_accepted_LCOW",
+        "accepted"
+      ]
     }
   ],
   "snapshot_blob_index": {
@@ -14189,6 +14363,21 @@
     "scripts/aw_m04ca_napolitano_dissolved_element_denominator.test.mjs": "1ab7f18dfb3aa9fa520ed00eef2ac8ab3bb17b26",
     "docs/AW_G03BQ_KIA_STANDALONE_OFFGRID_COST_BOUNDARY.md": "1a9a802f9338a02526c7e185c773eb544ac9d46f",
     "docs/aw_g03bq_kia_standalone_offgrid_cost_boundary.json": "e9dd6453315d6cc9451448deb5c11031f563efc6",
-    "scripts/aw_g03bq_kia_standalone_offgrid_cost_boundary.test.mjs": "101e67310518cba6eee81b658ce0bce35c222a4f"
+    "scripts/aw_g03bq_kia_standalone_offgrid_cost_boundary.test.mjs": "101e67310518cba6eee81b658ce0bce35c222a4f",
+    "docs/AW_M01CO_ZHENG_FIELD_UPTAKE_SCOPE.md": "3a99ab7fc8706c89bb6cf88c5309b7529ed9639f",
+    "docs/aw_m01co_zheng_field_uptake_scope.json": "e3ec07cdbe87f82c1a4af11581dc5debd09f3a43",
+    "scripts/aw_m01co_zheng_field_uptake_scope.test.mjs": "060b291972650b1a874fa9117af76f7c81c656d8",
+    "docs/AW_M02CP_ZHENG_DESORPTION_ENERGY_SCOPE.md": "5387da3d8e65edcaf8a95379b2bf9e591fc9cd99",
+    "docs/aw_m02cp_zheng_desorption_energy_scope.json": "04640d183d6fd06096b6114605f27b4478e6fee3",
+    "scripts/aw_m02cp_zheng_desorption_energy_scope.test.mjs": "3bb4cf117ed6197284e081bcd3c15a594dbcd189",
+    "docs/AW_M03CU_ZHENG_CYCLE_EQUILIBRIUM_DURATION_SCOPE.md": "41355e9542556b635e722315467aa7788a128186",
+    "docs/aw_m03cu_zheng_cycle_equilibrium_duration_scope.json": "6b0fa86007748fc6be5d5811cb4aef68545b4d4e",
+    "scripts/aw_m03cu_zheng_cycle_equilibrium_duration_scope.test.mjs": "ef739f16dfef6d3542500bb3b83f4f20905fcee1",
+    "docs/AW_M04CB_NAPOLITANO_ISOTOPE_VOLUME_MISSINGNESS.md": "6f684b73dc3537f43b32f3091c2a9252af285c09",
+    "docs/aw_m04cb_napolitano_isotope_volume_missingness.json": "6976b6ae55138d6b2a51430a4862f37cab7e8cec",
+    "scripts/aw_m04cb_napolitano_isotope_volume_missingness.test.mjs": "4558a5c4cffc65da711117fc415cfb76e5d13a18",
+    "docs/AW_G03BR_ZHENG_WASTE_FEEDSTOCK_FULL_COST_BOUNDARY.md": "455757b9a97c0ce00ddf351b1c1d4b729dbc01e3",
+    "docs/aw_g03br_zheng_waste_feedstock_full_cost_boundary.json": "c06efa670ccc4c826abf36bfd45e0ebe03472fa7",
+    "scripts/aw_g03br_zheng_waste_feedstock_full_cost_boundary.test.mjs": "dbd309ec0d538bb24c29938f618707ca23c29089"
   }
 }
