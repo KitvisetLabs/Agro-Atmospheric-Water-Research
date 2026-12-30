@@ -1,0 +1,16 @@
+{
+  "round": "R120",
+  "owner": "Kanutsanan Pongpanna",
+  "source_commit": "3d483de4e5b14f5308a4df40cc59de44310d0ef4",
+  "workflow_run": 52832694631,
+  "job_id": 163546142981,
+  "actual": [
+    "2026-12-30T20:22:47.0248067Z ℹ tests 2161",
+    "2026-12-30T20:22:47.0249058Z ℹ pass 2161",
+    "2026-12-30T20:22:47.0249457Z ℹ fail 0"
+  ],
+  "tests": 2161,
+  "pass": 2161,
+  "fail": 0,
+  "scope": "Host source gates, not experiments or scientific validation."
+}
