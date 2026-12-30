@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "d3b62ec3c2072faa4a3b7f7badbfbbad30544320",
-  "coverage": "459 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "9796f213e4ec30dba8dab3e913058f9b06bcc0db",
+  "coverage": "464 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -5522,6 +5522,66 @@
       ],
       "scripts": [
         "scripts/aw_g03bw_joint_hours_startup_denominator_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01CU",
+      "program": "AW-M01",
+      "document": "docs/AW_M01CU_KORD_DEW_EVENT_DENOMINATOR_SCOPE.md",
+      "records": [
+        "docs/aw_m01cu_kord_dew_event_denominator_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01cu_kord_dew_event_denominator_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02CV",
+      "program": "AW-M02",
+      "document": "docs/AW_M02CV_SIX_DAY_MACHINE_THRESHOLD_SWEEP.md",
+      "records": [
+        "docs/aw_m02cv_six_day_machine_threshold_sweep.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02cv_six_day_machine_threshold_sweep.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03DA",
+      "program": "AW-M03",
+      "document": "docs/AW_M03DA_LU_OUTDOOR_MASS_DENOMINATOR_SCOPE.md",
+      "records": [
+        "docs/aw_m03da_lu_outdoor_mass_denominator_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03da_lu_outdoor_mass_denominator_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04CH",
+      "program": "AW-M04",
+      "document": "docs/AW_M04CH_KAPLAN_EQUAL_ALIQUOT_CONCENTRATION_SCOPE.md",
+      "records": [
+        "docs/aw_m04ch_kaplan_equal_aliquot_concentration_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04ch_kaplan_equal_aliquot_concentration_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03BX",
+      "program": "AW-G03",
+      "document": "docs/AW_G03BX_SIX_DAY_RAW_WINDOW_COST_SENSITIVITY.md",
+      "records": [
+        "docs/aw_g03bx_six_day_raw_window_cost_sensitivity.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03bx_six_day_raw_window_cost_sensitivity.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -13934,6 +13994,119 @@
         "actual_accepted_LCOW",
         "accepted"
       ]
+    },
+    {
+      "path": "docs/aw_m01cu_kord_dew_event_denominator_scope.json",
+      "blob": "82c2b1dd377a3885cf2f2bd08161dbcde17a8332",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "observed_dew_days",
+        "era5_simulated_days",
+        "local_simulated_days",
+        "conditional_era_excess",
+        "conditional_local_excess",
+        "conditional_era_count_ratio",
+        "conditional_local_count_ratio",
+        "actual_joint_event_count",
+        "actual_daily_harvest_match",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_m02cv_six_day_machine_threshold_sweep.json",
+      "blob": "b885ea63f52e6023b7de192ea3490bb88e56aa72",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "query_plan",
+        "records",
+        "sweep",
+        "april_readback",
+        "actual_physical_time_match",
+        "actual_machine_operating_hours",
+        "actual_accepted_yield",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_m03da_lu_outdoor_mass_denominator_scope.json",
+      "blob": "d68dc501cead5d8b87e3afadbeb41a074e75d829",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_lab_RH_range",
+        "reported_lab_uptake_range",
+        "reported_lab_released_fraction",
+        "reported_outdoor_uptake_g_g",
+        "reported_outdoor_collected_g",
+        "conditional_min_dry_mass_g",
+        "actual_dry_mass_g",
+        "actual_same_sample_mass_balance",
+        "actual_recovery",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_m04ch_kaplan_equal_aliquot_concentration_scope.json",
+      "blob": "312f71b15edfbbb66e32d003387e6a1262c51244",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_aliquot_ml",
+        "reported_LiCl_1butanol_ug_L",
+        "reported_CaCl2_1butanol_ug_L",
+        "conditional_Li_mean",
+        "conditional_Ca_mean",
+        "conditional_Li_two_aliquot_mass_ug",
+        "conditional_Ca_two_aliquot_mass_ug",
+        "actual_full_output_concentration",
+        "actual_paired_recovery",
+        "actual_potability",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_g03bx_six_day_raw_window_cost_sensitivity.json",
+      "blob": "8260ec6a897bf8a723bc8ebde0ce2020a8af0743",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "observed_label_slots_each",
+        "observed_joint_labels",
+        "toy_same_cost",
+        "conditional_raw_window_cost_ratio",
+        "conditional_model_B_to_A_window_share",
+        "actual_paid_cost",
+        "actual_machine_operating_hours",
+        "actual_accepted_LCOW",
+        "accepted"
+      ]
     }
   ],
   "snapshot_blob_index": {
@@ -15322,6 +15495,21 @@
     "scripts/aw_m04cg_abadam_ph_log_median_scope.test.mjs": "6e1a98947b893b4f05a85cc4826d9181681ddbef",
     "docs/AW_G03BW_JOINT_HOURS_STARTUP_DENOMINATOR_SCOPE.md": "ac3228a08db5def20e5d444684297cc84925f994",
     "docs/aw_g03bw_joint_hours_startup_denominator_scope.json": "d3f206b7ee4f5d245a9510ae544de56b282c46d5",
-    "scripts/aw_g03bw_joint_hours_startup_denominator_scope.test.mjs": "9ca53bcce6632c7f9e4bf48464308e6561ad4cc3"
+    "scripts/aw_g03bw_joint_hours_startup_denominator_scope.test.mjs": "9ca53bcce6632c7f9e4bf48464308e6561ad4cc3",
+    "docs/AW_M01CU_KORD_DEW_EVENT_DENOMINATOR_SCOPE.md": "361c66b3e3bded468b7743c0b13da045bd1d54f3",
+    "docs/aw_m01cu_kord_dew_event_denominator_scope.json": "82c2b1dd377a3885cf2f2bd08161dbcde17a8332",
+    "scripts/aw_m01cu_kord_dew_event_denominator_scope.test.mjs": "ab7863e116533aafd85089ae4f0b3168ce3d0e8b",
+    "docs/AW_M02CV_SIX_DAY_MACHINE_THRESHOLD_SWEEP.md": "6e59dd4ff9101a8307c34a7e1e8b120923f06fc3",
+    "docs/aw_m02cv_six_day_machine_threshold_sweep.json": "b885ea63f52e6023b7de192ea3490bb88e56aa72",
+    "scripts/aw_m02cv_six_day_machine_threshold_sweep.test.mjs": "e89877ebbcb10efb34e106c9ccd7aa906b364fa7",
+    "docs/AW_M03DA_LU_OUTDOOR_MASS_DENOMINATOR_SCOPE.md": "e4287fc2062bff5c13d4f549dbd5bdc02758197e",
+    "docs/aw_m03da_lu_outdoor_mass_denominator_scope.json": "d68dc501cead5d8b87e3afadbeb41a074e75d829",
+    "scripts/aw_m03da_lu_outdoor_mass_denominator_scope.test.mjs": "756be6c10ef15d6fb56139752ce843cd33a877af",
+    "docs/AW_M04CH_KAPLAN_EQUAL_ALIQUOT_CONCENTRATION_SCOPE.md": "597062d238dffe4c6f55ca09091554327cc53cb1",
+    "docs/aw_m04ch_kaplan_equal_aliquot_concentration_scope.json": "312f71b15edfbbb66e32d003387e6a1262c51244",
+    "scripts/aw_m04ch_kaplan_equal_aliquot_concentration_scope.test.mjs": "a2799173152a368c092a25b02fb1126c922ecd16",
+    "docs/AW_G03BX_SIX_DAY_RAW_WINDOW_COST_SENSITIVITY.md": "d4eb1a257e51a0ead5acc8638c14ee3784b49913",
+    "docs/aw_g03bx_six_day_raw_window_cost_sensitivity.json": "8260ec6a897bf8a723bc8ebde0ce2020a8af0743",
+    "scripts/aw_g03bx_six_day_raw_window_cost_sensitivity.test.mjs": "79334237413f139be32b442c302b7080692b2f29"
   }
 }

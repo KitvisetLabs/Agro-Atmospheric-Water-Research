@@ -1035,3 +1035,5 @@ Navigation R66 source snapshot `d3b62ec3c2072faa4a3b7f7badbfbbad30544320`: 459 p
 - [AW-G03BX: SIX DAY RAW WINDOW COST SENSITIVITY](docs/AW_G03BX_SIX_DAY_RAW_WINDOW_COST_SENSITIVITY.md) — Open-Meteo/Copernicus ERA5; NASA Langley POWER Project Hourly API v2.10.6 (accessed 2026-12-30 ICT) [source](https://open-meteo.com/en/docs/historical-weather-api?models=era5); Only use actual measured energy, accepted water and paid lifetime costs for LCOW comparison.
 
 Five source-scope packets, actual public machine input threshold sweep, no accepted water/LCOW.
+
+Navigation R67 source snapshot `9796f213e4ec30dba8dab3e913058f9b06bcc0db`: 464 packets, 466 record paths and 1,401 pinned files. [Machine navigation](docs/AW_RESEARCH_NAVIGATION_2026-12-29.json).
