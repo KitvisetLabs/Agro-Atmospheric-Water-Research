@@ -1,0 +1,20 @@
+{
+  "id": "AW-M04CT",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Xinyao Ji, He Shan, Jiazuo Zhou et al. (2026)",
+  "source": "https://doi.org/10.1038/s41467-026-72723-y",
+  "rights": "CC BY-NC-ND 4.0 primary publication; citations, factual numerical observations and independent arithmetic only; no article text, tables or methods copied.",
+  "access": "2026-12-30 ICT",
+  "reported_site": "Harbin historical one-day outdoor",
+  "reported_water_yield_L_kg_day": 1.72,
+  "reported_ion_chromatography": true,
+  "reported_ICP_MS": true,
+  "reported_WHO_comparison": true,
+  "actual_supplement_rows": null,
+  "actual_lithium_value": null,
+  "actual_microbiological_panel": null,
+  "actual_sampling_replicates": null,
+  "actual_qualified_potability": null,
+  "accepted": null
+}

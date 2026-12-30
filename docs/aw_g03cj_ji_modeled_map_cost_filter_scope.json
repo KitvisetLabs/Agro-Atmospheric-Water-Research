@@ -1,0 +1,28 @@
+{
+  "id": "AW-G03CJ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Xinyao Ji, He Shan, Jiazuo Zhou et al. (2026)",
+  "source": "https://doi.org/10.1038/s41467-026-72723-y",
+  "rights": "CC BY-NC-ND 4.0 primary publication; citations, factual numerical observations and independent arithmetic only; no article text, tables or methods copied.",
+  "access": "2026-12-30 ICT",
+  "reported_modeled_humid_USD_L": [
+    0.14,
+    0.22
+  ],
+  "reported_arid_exceed_USD_L": 0.72,
+  "reported_map_excluded_conditions": [
+    "insufficient radiation",
+    "seasonal freezing"
+  ],
+  "conditional_lower_arid_to_humid_high": 3.2727272727272725,
+  "conditional_synthetic_valid_cells": [
+    1,
+    2
+  ],
+  "conditional_synthetic_excluded": null,
+  "actual_valid_coverage": null,
+  "actual_paid_LCOW": null,
+  "actual_local_usable_water": null,
+  "accepted": null
+}

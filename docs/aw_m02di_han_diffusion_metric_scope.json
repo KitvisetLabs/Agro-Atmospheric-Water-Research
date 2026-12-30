@@ -1,0 +1,36 @@
+{
+  "id": "AW-M02DI",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Ruiheng Han, Xianzhang Wu, Yuan Zhu, Weiqing Yang, Jianshan Chen, Yan Qing, Peng Xiao, Tao Chen (2026)",
+  "source": "https://doi.org/10.1038/s41467-026-71259-5",
+  "rights": "CC BY-NC-ND 4.0 primary publication; citations, factual numerical observations and independent arithmetic only; no article text, tables or methods copied.",
+  "access": "2026-12-30 ICT",
+  "reported_MD_heterogeneous": 204.03,
+  "reported_MD_homogeneous": 181.16,
+  "reported_Fick_RH_pct": [
+    30,
+    60,
+    90
+  ],
+  "reported_Fick_hetero_coeff_scaled": [
+    1.02,
+    0.78,
+    0.79
+  ],
+  "reported_Fick_homo_coeff_scaled": [
+    0.5,
+    0.52,
+    0.54
+  ],
+  "conditional_MD_ratio": 1.1262419960256127,
+  "conditional_Fick_ratios": [
+    2.04,
+    1.5,
+    1.462962962962963
+  ],
+  "actual_same_metric": false,
+  "actual_system_net_SEC": null,
+  "actual_field_output_transfer": null,
+  "accepted": null
+}

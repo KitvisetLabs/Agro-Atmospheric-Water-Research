@@ -1,0 +1,24 @@
+{
+  "id": "AW-M01DG",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Xinyao Ji, He Shan, Jiazuo Zhou et al. (2026)",
+  "source": "https://doi.org/10.1038/s41467-026-72723-y",
+  "rights": "CC BY-NC-ND 4.0 primary publication; citations, factual numerical observations and independent arithmetic only; no article text, tables or methods copied.",
+  "access": "2026-12-30 ICT",
+  "reported_start": "2025-12-06T00:00",
+  "reported_end": "2025-12-09T17:00",
+  "reported_daily_kg_basis_L": [
+    1.37,
+    0.96,
+    1.07,
+    1.18
+  ],
+  "conditional_sum": 4.58,
+  "conditional_calendar_mean": 1.145,
+  "conditional_elapsed_h": 89,
+  "conditional_elapsed_equiv_day": 1.2350561797752808,
+  "actual_day_bin_durations": null,
+  "actual_representative_annual_output": null,
+  "accepted": null
+}

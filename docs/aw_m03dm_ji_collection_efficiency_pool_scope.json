@@ -1,0 +1,33 @@
+{
+  "id": "AW-M03DM",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Xinyao Ji, He Shan, Jiazuo Zhou et al. (2026)",
+  "source": "https://doi.org/10.1038/s41467-026-72723-y",
+  "rights": "CC BY-NC-ND 4.0 primary publication; citations, factual numerical observations and independent arithmetic only; no article text, tables or methods copied.",
+  "access": "2026-12-30 ICT",
+  "reported_yields": [
+    1.37,
+    0.96,
+    1.07,
+    1.18
+  ],
+  "reported_collection_fractions": [
+    0.7784,
+    0.7059,
+    0.8106,
+    0.7815
+  ],
+  "reported_first_overnight_uptake": 1.82,
+  "conditional_inferred_release": [
+    1.760020554984584,
+    1.3599660008499788,
+    1.3200098692326672,
+    1.509916826615483
+  ],
+  "conditional_pooled_fraction": 0.7697591219005951,
+  "conditional_unweighted_mean": 0.7691,
+  "actual_paired_release_mass": null,
+  "actual_scope_first_overnight": null,
+  "accepted": null
+}
