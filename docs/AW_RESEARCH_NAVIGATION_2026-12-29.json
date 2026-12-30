@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "546326741f5bb6f82e36592e72edd7027e03b111",
-  "coverage": "575 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "8620ba6edcb6b0fb5989918867f821635d88490e",
+  "coverage": "580 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -6914,6 +6914,66 @@
       ],
       "scripts": [
         "scripts/aw_g03ct_li_fog_validation_cost_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01DR",
+      "program": "AW-M01",
+      "document": "docs/AW_M01DR_GHIASI_FOG_DAY_MODEL_DENOMINATOR.md",
+      "records": [
+        "docs/aw_m01dr_ghiasi_fog_day_model_denominator.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01dr_ghiasi_fog_day_model_denominator.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02DT",
+      "program": "AW-M02",
+      "document": "docs/AW_M02DT_GHIASI_PREREQUISITE_SCOPE.md",
+      "records": [
+        "docs/aw_m02dt_ghiasi_prerequisite_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02dt_ghiasi_prerequisite_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03DX",
+      "program": "AW-M03",
+      "document": "docs/AW_M03DX_GHIASI_MONTHLY_MEAN_CONFLICT.md",
+      "records": [
+        "docs/aw_m03dx_ghiasi_monthly_mean_conflict.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03dx_ghiasi_monthly_mean_conflict.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04DE",
+      "program": "AW-M04",
+      "document": "docs/AW_M04DE_GHIASI_SITE_QUALITY_SCOPE.md",
+      "records": [
+        "docs/aw_m04de_ghiasi_site_quality_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04de_ghiasi_site_quality_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03CU",
+      "program": "AW-G03",
+      "document": "docs/AW_G03CU_GHIASI_HAZE_CONVERSION_COST_SENSITIVITY.md",
+      "records": [
+        "docs/aw_g03cu_ghiasi_haze_conversion_cost_sensitivity.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03cu_ghiasi_haze_conversion_cost_sensitivity.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -18086,6 +18146,117 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01dr_ghiasi_fog_day_model_denominator.json",
+      "blob": "1ed8d2ff54048817c76cd6101d07d6806ce4e613",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "kish_daily",
+        "kish_days",
+        "kish_normal",
+        "mas_daily",
+        "mas_days",
+        "mas_normal",
+        "actual",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02dt_ghiasi_prerequisite_scope.json",
+      "blob": "c2dd2a7218990cbf4452429db5db5c72b7e36166",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "kish_haze",
+        "kish_daily",
+        "kish_prereq",
+        "mas_haze",
+        "mas_daily",
+        "mas_prereq",
+        "chabahar_haze",
+        "chabahar_daily",
+        "chabahar_prereq",
+        "actual",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03dx_ghiasi_monthly_mean_conflict.json",
+      "blob": "ed5eb02be45cf91325cead4a281d6a7cb9881a9b",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "saudi",
+        "chabahar",
+        "printed",
+        "actual_weighted_mean",
+        "saudi_mean",
+        "chabahar_mean",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04de_ghiasi_site_quality_scope.json",
+      "blob": "7faec24238bb2b461b80e571edf833af0cfea27d",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "chabahar_model_normal",
+        "chabahar_external_june",
+        "masouleh_model_june",
+        "quality_panel",
+        "actual_site_output",
+        "potable",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03cu_ghiasi_haze_conversion_cost_sensitivity.json",
+      "blob": "de6047f050299d91a60a75c8e52fb23833ef1b4a",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "normal",
+        "prereq",
+        "conditional_total",
+        "synthetic_fraction",
+        "conditional_low",
+        "actual_energy",
+        "actual_lcow",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -19822,6 +19993,21 @@
     "scripts/aw_m04dd_li_fog_calibration_split_scope.test.mjs": "3e3bbe002c962c78685338d0c73a2c9febeeef0e",
     "docs/AW_G03CT_LI_FOG_VALIDATION_COST_BOUNDARY.md": "1935bff8f7681e4e20e11964281bfa1e39d1544f",
     "docs/aw_g03ct_li_fog_validation_cost_boundary.json": "fd98c51d993d807163052a2f02ea6304cbbf477b",
-    "scripts/aw_g03ct_li_fog_validation_cost_boundary.test.mjs": "ed7776a47408a7495f9f46149347a2fcc729eded"
+    "scripts/aw_g03ct_li_fog_validation_cost_boundary.test.mjs": "ed7776a47408a7495f9f46149347a2fcc729eded",
+    "docs/AW_M01DR_GHIASI_FOG_DAY_MODEL_DENOMINATOR.md": "d2d7879a5f5fb4e6d48549cb78487cd31b4d28e9",
+    "docs/aw_m01dr_ghiasi_fog_day_model_denominator.json": "1ed8d2ff54048817c76cd6101d07d6806ce4e613",
+    "scripts/aw_m01dr_ghiasi_fog_day_model_denominator.test.mjs": "ceb80e7ec38d38d6e8a97e9988fca534d160cfa8",
+    "docs/AW_M02DT_GHIASI_PREREQUISITE_SCOPE.md": "14cf23e118f6e5396300c658a8095783e12ceec6",
+    "docs/aw_m02dt_ghiasi_prerequisite_scope.json": "c2dd2a7218990cbf4452429db5db5c72b7e36166",
+    "scripts/aw_m02dt_ghiasi_prerequisite_scope.test.mjs": "408b6f211a6210b376fe8fa23071116bbddcab6d",
+    "docs/AW_M03DX_GHIASI_MONTHLY_MEAN_CONFLICT.md": "80cf2a2049c89867ddb83a096877542fd5b22969",
+    "docs/aw_m03dx_ghiasi_monthly_mean_conflict.json": "ed5eb02be45cf91325cead4a281d6a7cb9881a9b",
+    "scripts/aw_m03dx_ghiasi_monthly_mean_conflict.test.mjs": "5998fdcb91248f183993ce48145ae39334016848",
+    "docs/AW_M04DE_GHIASI_SITE_QUALITY_SCOPE.md": "ead34fbe7a85fc1950077ccdc0216ef21880e20a",
+    "docs/aw_m04de_ghiasi_site_quality_scope.json": "7faec24238bb2b461b80e571edf833af0cfea27d",
+    "scripts/aw_m04de_ghiasi_site_quality_scope.test.mjs": "e669873883980ca3f9568e8279b5f53f72924bc1",
+    "docs/AW_G03CU_GHIASI_HAZE_CONVERSION_COST_SENSITIVITY.md": "da7fb85fd6e633d7ab853049e94ebc33d413fdef",
+    "docs/aw_g03cu_ghiasi_haze_conversion_cost_sensitivity.json": "de6047f050299d91a60a75c8e52fb23833ef1b4a",
+    "scripts/aw_g03cu_ghiasi_haze_conversion_cost_sensitivity.test.mjs": "f3cbbaba63169b8b837d9e98cfe9dd23296d858c"
   }
 }
