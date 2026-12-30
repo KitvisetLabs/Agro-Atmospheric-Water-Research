@@ -942,3 +942,13 @@ Use [CITATION.cff](CITATION.cff) for the owner-led original research repository 
 - [AW-M04BY: Separate mesh and well uranium records do not establish safety](docs/AW_M04BY_SCHUNK_URANIUM_WELL_RANGE_SCOPE.md) — Separate mesh and well uranium records do not establish safety.
 
 - [AW-G03BO: Modeled process-specific energy reduction and omitted overhead sensitivity](docs/AW_G03BO_LUO_PROCESS_SEC_OVERHEAD_SENSITIVITY.md) — Modeled process-specific energy reduction and omitted overhead sensitivity.
+
+- [AW-M01CM: Hybrid radiative daily yield versus reported daily mean](docs/AW_M01CM_LIU_RADIATIVE_HYBRID_DAILY_ENDPOINT_SCOPE.md) — Hybrid radiative daily yield versus reported daily mean.
+
+- [AW-M02CN: Radiant heat utilization change is not whole-machine energy efficiency](docs/AW_M02CN_GUO_RADIANT_UTILIZATION_RELATIVE_SCOPE.md) — Radiant heat utilization change is not whole-machine energy efficiency.
+
+- [AW-M03CS: Chamber hourly rates versus seasonal reported daily field output](docs/AW_M03CS_GUO_HOURLY_FIELD_TRANSFER_SCOPE.md) — Chamber hourly rates versus seasonal reported daily field output.
+
+- [AW-M04BZ: Collected condensate explicitly not characterized for water quality](docs/AW_M04BZ_LUO_UNTESTED_CONDENSATE_ANALYTE_SCOPE.md) — Collected condensate explicitly not characterized for water quality.
+
+- [AW-G03BP: Seasonal raw yield ratio and conditional accepted-water cost tie](docs/AW_G03BP_GUO_SEASONAL_COST_TIE_SCOPE.md) — Seasonal raw yield ratio and conditional accepted-water cost tie.

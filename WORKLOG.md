@@ -1343,3 +1343,18 @@ R55 overlap note: AW-M02CI in R54 repeated the forced/natural comparator arithme
 
 ## 2026-12-30 — AW-G03BO Modeled process-specific energy reduction and omitted overhead sensitivity
 - [Modeled process-specific energy reduction and omitted overhead sensitivity](docs/AW_G03BO_LUO_PROCESS_SEC_OVERHEAD_SENSITIVITY.md): Zecheng Luo, Tao Li, Chunbo Zhou, Jie Wu, Jiwu Wu & Yijian He (2026); original arithmetic and source scope; actual accepted water unknown. Dedicated test.
+
+## 2026-12-30 — AW-M01CM Hybrid radiative daily yield versus reported daily mean
+- [Hybrid radiative daily yield versus reported daily mean](docs/AW_M01CM_LIU_RADIATIVE_HYBRID_DAILY_ENDPOINT_SCOPE.md): Yurui Liu, Jiepin Wang, Qing Li & Meijie Chen (2026); original arithmetic/source scope; actual accepted water unknown. Dedicated test.
+
+## 2026-12-30 — AW-M02CN Radiant heat utilization change is not whole-machine energy efficiency
+- [Radiant heat utilization change is not whole-machine energy efficiency](docs/AW_M02CN_GUO_RADIANT_UTILIZATION_RELATIVE_SCOPE.md): Leyang Guo, Jingsong Feng, Shengda Xu, Yanpeng Cui, Junjie Zhang, Yang Yang, Zichuang Wang, Ming Yang & Daolun Feng (2026); original arithmetic/source scope; actual accepted water unknown. Dedicated test.
+
+## 2026-12-30 — AW-M03CS Chamber hourly rates versus seasonal reported daily field output
+- [Chamber hourly rates versus seasonal reported daily field output](docs/AW_M03CS_GUO_HOURLY_FIELD_TRANSFER_SCOPE.md): Leyang Guo, Jingsong Feng, Shengda Xu, Yanpeng Cui, Junjie Zhang, Yang Yang, Zichuang Wang, Ming Yang & Daolun Feng (2026); original arithmetic/source scope; actual accepted water unknown. Dedicated test.
+
+## 2026-12-30 — AW-M04BZ Collected condensate explicitly not characterized for water quality
+- [Collected condensate explicitly not characterized for water quality](docs/AW_M04BZ_LUO_UNTESTED_CONDENSATE_ANALYTE_SCOPE.md): Zecheng Luo, Tao Li, Chunbo Zhou, Jie Wu, Jiwu Wu & Yijian He (2026); original arithmetic/source scope; actual accepted water unknown. Dedicated test.
+
+## 2026-12-30 — AW-G03BP Seasonal raw yield ratio and conditional accepted-water cost tie
+- [Seasonal raw yield ratio and conditional accepted-water cost tie](docs/AW_G03BP_GUO_SEASONAL_COST_TIE_SCOPE.md): Leyang Guo, Jingsong Feng, Shengda Xu, Yanpeng Cui, Junjie Zhang, Yang Yang, Zichuang Wang, Ming Yang & Daolun Feng (2026); original arithmetic/source scope; actual accepted water unknown. Dedicated test.

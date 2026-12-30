@@ -1,0 +1,16 @@
+{
+  "id": "AW-M01CM",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "IN_PROGRESS",
+  "authors": "Yurui Liu, Jiepin Wang, Qing Li & Meijie Chen (2026)",
+  "source": "https://doi.org/10.1016/j.jcis.2026.141171",
+  "rights": "Primary author abstract at https://pubmed.ncbi.nlm.nih.gov/42480321/ and publisher-indexed text https://www.sciencedirect.com/science/article/pii/S0021979726013482; full article access unresolved, rights not verified, facts only.",
+  "access": "2026-12-30 ICT",
+  "reported_outdoor_daily_kg_m2": 2.12,
+  "reported_average_daily_kg_m2": 1.74,
+  "conditional_ratio": 0.820754716981132,
+  "actual_number_days": null,
+  "actual_dew_share": null,
+  "actual_sorption_share": null,
+  "accepted": null
+}

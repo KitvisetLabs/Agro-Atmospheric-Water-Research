@@ -925,3 +925,13 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M04BY IN_PROGRESS: [Separate mesh and well uranium records do not establish safety](docs/AW_M04BY_SCHUNK_URANIUM_WELL_RANGE_SCOPE.md); Qualified independent intended-use assessment and repeated event-paired samples; no water-use recommendation.
 
 - AW-G03BO IN_PROGRESS: [Modeled process-specific energy reduction and omitted overhead sensitivity](docs/AW_G03BO_LUO_PROCESS_SEC_OVERHEAD_SENSITIVITY.md); Meter total auxiliary/regeneration energy and paid lifecycle costs per qualified litre.
+
+- AW-M01CM IN_PROGRESS: [Hybrid radiative daily yield versus reported daily mean](docs/AW_M01CM_LIU_RADIATIVE_HYBRID_DAILY_ENDPOINT_SCOPE.md); Retrieve full sampling days, area basis and independently collected water for each pathway.
+
+- AW-M02CN IN_PROGRESS: [Radiant heat utilization change is not whole-machine energy efficiency](docs/AW_M02CN_GUO_RADIANT_UTILIZATION_RELATIVE_SCOPE.md); Obtain matched full heat/water/condensate and auxiliary energy, duty and validated quality.
+
+- AW-M03CS IN_PROGRESS: [Chamber hourly rates versus seasonal reported daily field output](docs/AW_M03CS_GUO_HOURLY_FIELD_TRANSFER_SCOPE.md); Access exact full field denominators and observed daily time-series before any scaling.
+
+- AW-M04BZ IN_PROGRESS: [Collected condensate explicitly not characterized for water quality](docs/AW_M04BZ_LUO_UNTESTED_CONDENSATE_ANALYTE_SCOPE.md); Qualified independent intended-use assessment and real contaminant/time stability measurements; no claim of drinking water.
+
+- AW-G03BP IN_PROGRESS: [Seasonal raw yield ratio and conditional accepted-water cost tie](docs/AW_G03BP_GUO_SEASONAL_COST_TIE_SCOPE.md); Paid seasonal cost, matched service duration, actual accepted litres and storage losses.

@@ -1,0 +1,25 @@
+{
+  "id": "AW-M04BZ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "IN_PROGRESS",
+  "authors": "Zecheng Luo, Tao Li, Chunbo Zhou, Jie Wu, Jiwu Wu & Yijian He (2026)",
+  "source": "https://doi.org/10.1016/j.rineng.2026.112912",
+  "rights": "Publisher open-access article https://www.sciencedirect.com/science/article/pii/S2590123026039253, Creative Commons label; exact subtype not confirmed; factual excerpts and original arithmetic only. §5 conclusions explicitly states omitted analyses; no laboratory or treatment instructions.",
+  "access": "2026-12-30 ICT",
+  "reported_liquid_collection": true,
+  "reported_unmeasured_classes": [
+    "microbiological",
+    "ionic",
+    "trace-metal",
+    "organic contaminants"
+  ],
+  "actual_independent_results": [
+    null,
+    null,
+    null,
+    null
+  ],
+  "actual_potability": null,
+  "actual_intended_use_clearance": null,
+  "accepted": null
+}
