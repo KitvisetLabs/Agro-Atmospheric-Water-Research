@@ -1281,3 +1281,20 @@
 
 ## 2026-12-30 — AW-G03BK Estimated MOF capital recovery under hypothetical duration
 - [Estimated MOF capital recovery under hypothetical duration](docs/AW_G03BK_FOTIA_CAPEX_HEAT_SCOPE_SENSITIVITY.md): Antonio Fotia, Roberto Di Pietro, Roberta De Salvo, Davide La Rosa, Vincenza Brancato, Elpida Piperopoulos & Valeria Palomba (2026); source and original conditional arithmetic, actual acceptance unknown. Dedicated test.
+
+## 2026-12-30 — AW-M01CI Natural fog threshold conditions do not ensure gutter water
+- [Natural fog threshold conditions do not ensure gutter water](docs/AW_M01CI_MONTECINOS_THRESHOLD_NOT_SUFFICIENT.md): Sonia Montecinos, Danilo Carvajal, Pilar Cereceda & Miguel Concha (2018); source and original conditional arithmetic, actual acceptance unknown. Dedicated test.
+
+## 2026-12-30 — AW-M02CJ Solar irradiance and released fraction are not usable output
+- [Solar irradiance and released fraction are not usable output](docs/AW_M02CJ_PARK_IRRADIANCE_RELEASE_RATIO.md): Tae Hui Park, In Beom Heo, Jin Man Kim et al. (2026); source and original conditional arithmetic, actual acceptance unknown. Dedicated test.
+
+## 2026-12-30 — AW-M03CO Hydrogel abstract lithium retention and detailed assay differ
+- [Hydrogel abstract lithium retention and detailed assay differ](docs/AW_M03CO_PARK_RETENTION_LABEL_DISCREPANCY.md): Tae Hui Park, In Beom Heo, Jin Man Kim et al. (2026); source and original conditional arithmetic, actual acceptance unknown. Dedicated test.
+
+## 2026-12-30 — AW-M04BV Analyte values and nonregulatory lithium screening references
+- [Analyte values and nonregulatory lithium screening references](docs/AW_M04BV_PARK_LITHIUM_NONREGULATORY_SCREEN_SCOPE.md): Tae Hui Park, In Beom Heo, Jin Man Kim et al. (2026); US EPA; USGS; source and original conditional arithmetic, actual acceptance unknown. Dedicated test.
+
+## 2026-12-30 — AW-G03BL Historical fog mesh expense versus condition-specific yield
+- [Historical fog mesh expense versus condition-specific yield](docs/AW_G03BL_FERNANDEZ_MESH_MATERIAL_COST_SCOPE.md): Daniel M. Fernandez, Alicia Torregrosa, Peter S. Weiss-Penzias et al. (2018); source and original conditional arithmetic, actual acceptance unknown. Dedicated test.
+
+R55 overlap note: AW-M02CI in R54 repeated the forced/natural comparator arithmetic already present in AW-M02AQ; treat it as a source-scope revisit, not independent new evidence. Preserve both, use prior energy crossover for next source check.

@@ -1,0 +1,33 @@
+{
+  "id": "AW-M02CJ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "IN_PROGRESS",
+  "authors": "Tae Hui Park, In Beom Heo, Jin Man Kim et al. (2026)",
+  "source": "https://doi.org/10.1016/j.polymertesting.2026.109367",
+  "rights": "Primary CC BY4.0 PDF https://www.sciencedirect.com/science/article/pii/S0142941826002849/pdf, source measurements and independent arithmetic only. Fig4f §3.3 p7.",
+  "access": "2026-12-30 ICT",
+  "irradiance_kW_m2": [
+    0.5,
+    1,
+    1.2
+  ],
+  "hours": 1.5,
+  "release_fraction": [
+    0.461,
+    0.884,
+    0.971
+  ],
+  "conditional_incident_kWh_m2": [
+    0.75,
+    1.5,
+    1.8
+  ],
+  "relative_fraction_per_incident": [
+    0.6146666666666667,
+    0.5893333333333334,
+    0.5394444444444444
+  ],
+  "actual_initial_paired_inventory": null,
+  "actual_collected": null,
+  "accepted": null
+}

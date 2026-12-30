@@ -902,3 +902,13 @@ Use [CITATION.cff](CITATION.cff) for the owner-led original research repository 
 - [AW-M04BU: Mineralization prototype surrogate matrix and microbial observation](docs/AW_M04BU_SANCHEZ_UNMATCHED_MICROBIAL_CAUSE_SCOPE.md) — Mineralization prototype surrogate matrix and microbial observation.
 
 - [AW-G03BK: Estimated MOF capital recovery under hypothetical duration](docs/AW_G03BK_FOTIA_CAPEX_HEAT_SCOPE_SENSITIVITY.md) — Estimated MOF capital recovery under hypothetical duration.
+
+- [AW-M01CI: Natural fog threshold conditions do not ensure gutter water](docs/AW_M01CI_MONTECINOS_THRESHOLD_NOT_SUFFICIENT.md) — Natural fog threshold conditions do not ensure gutter water.
+
+- [AW-M02CJ: Solar irradiance and released fraction are not usable output](docs/AW_M02CJ_PARK_IRRADIANCE_RELEASE_RATIO.md) — Solar irradiance and released fraction are not usable output.
+
+- [AW-M03CO: Hydrogel abstract lithium retention and detailed assay differ](docs/AW_M03CO_PARK_RETENTION_LABEL_DISCREPANCY.md) — Hydrogel abstract lithium retention and detailed assay differ.
+
+- [AW-M04BV: Analyte values and nonregulatory lithium screening references](docs/AW_M04BV_PARK_LITHIUM_NONREGULATORY_SCREEN_SCOPE.md) — Analyte values and nonregulatory lithium screening references.
+
+- [AW-G03BL: Historical fog mesh expense versus condition-specific yield](docs/AW_G03BL_FERNANDEZ_MESH_MATERIAL_COST_SCOPE.md) — Historical fog mesh expense versus condition-specific yield.

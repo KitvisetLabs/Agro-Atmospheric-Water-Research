@@ -1,0 +1,31 @@
+{
+  "id": "AW-M04BV",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "IN_PROGRESS",
+  "authors": "Tae Hui Park, In Beom Heo, Jin Man Kim et al. (2026); US EPA; USGS",
+  "source": "https://doi.org/10.1016/j.polymertesting.2026.109367",
+  "rights": "Primary CC BY4.0 PDF https://www.sciencedirect.com/science/article/pii/S0142941826002849/pdf, source measurements and independent arithmetic only. §3.4 TableS9 cited; [EPA UCMR5 lithium fact sheet](https://www.epa.gov/system/files/documents/2023-11/ucmr5-technical-fact-sheet-lithium-in-drinking-water.pdf#page=2), [USGS](https://www.usgs.gov/news/lithium-us-groundwater).",
+  "access": "2026-12-30 ICT",
+  "sample_Li_mg_L": [
+    0.242,
+    0.137
+  ],
+  "derived_ug_L": [
+    242,
+    137
+  ],
+  "EPA_HRL_ug_L": 10,
+  "USGS_water_only_ug_L": 60,
+  "screen_ratios_EPA": [
+    24.2,
+    13.7
+  ],
+  "screen_ratios_USGS": [
+    4.033333333333333,
+    2.283333333333333
+  ],
+  "actual_total_exposure": null,
+  "regulatory_MCL": null,
+  "actual_potability": null,
+  "accepted": null
+}

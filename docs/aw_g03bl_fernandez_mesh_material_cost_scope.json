@@ -1,0 +1,27 @@
+{
+  "id": "AW-G03BL",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "IN_PROGRESS",
+  "authors": "Daniel M. Fernandez, Alicia Torregrosa, Peter S. Weiss-Penzias et al. (2018)",
+  "source": "https://doi.org/10.4209/aaqr.2017.01.0040",
+  "rights": "Primary paper pp281–282 and abstract https://aaqr.org/articles/aaqr-17-01-fog-0040.pdf#page=12; rights unverified, citation and original arithmetic.",
+  "access": "2026-12-30 ICT",
+  "reported_FogHa_to_Raschel_material_cost_ratio": [
+    10,
+    15
+  ],
+  "Raschel_to_FogHa_high_wind_yield": 0.55,
+  "conditional_FogHa_to_Raschel_yield": 1.8181818181818181,
+  "conditional_equal_life_material_cost_per_gross_ratio": [
+    5.5,
+    8.25
+  ],
+  "conditional_life_multiple_needed": [
+    5.5,
+    8.25
+  ],
+  "actual_paid_installation": null,
+  "actual_lifetime": null,
+  "actual_LCOW": null,
+  "accepted": null
+}

@@ -885,3 +885,13 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M04BU IN_PROGRESS: [Mineralization prototype surrogate matrix and microbial observation](docs/AW_M04BU_SANCHEZ_UNMATCHED_MICROBIAL_CAUSE_SCOPE.md); Qualified independent matched source and water-quality assessment; no potable recommendation.
 
 - AW-G03BK IN_PROGRESS: [Estimated MOF capital recovery under hypothetical duration](docs/AW_G03BK_FOTIA_CAPEX_HEAT_SCOPE_SENSITIVITY.md); Recover actual accounting period, heat/cooling price boundary, discount/service life and acceptance.
+
+- AW-M01CI IN_PROGRESS: [Natural fog threshold conditions do not ensure gutter water](docs/AW_M01CI_MONTECINOS_THRESHOLD_NOT_SUFFICIENT.md); Obtain paired event collection and storage/droplet context, not extrapolate to new site.
+
+- AW-M02CJ IN_PROGRESS: [Solar irradiance and released fraction are not usable output](docs/AW_M02CJ_PARK_IRRADIANCE_RELEASE_RATIO.md); Obtain paired initial water mass, incident/absorbed energy and actual condensate.
+
+- AW-M03CO IN_PROGRESS: [Hydrogel abstract lithium retention and detailed assay differ](docs/AW_M03CO_PARK_RETENTION_LABEL_DISCREPANCY.md); Retrieve source supplement and raw assay denominator; no lifetime extrapolation.
+
+- AW-M04BV IN_PROGRESS: [Analyte values and nonregulatory lithium screening references](docs/AW_M04BV_PARK_LITHIUM_NONREGULATORY_SCREEN_SCOPE.md); Qualified intended-use risk assessment and paired water sample volumes; no potable recommendation.
+
+- AW-G03BL IN_PROGRESS: [Historical fog mesh expense versus condition-specific yield](docs/AW_G03BL_FERNANDEZ_MESH_MATERIAL_COST_SCOPE.md); Matched installed lifecycle, paid maintenance and qualified water in local intended use.

@@ -1,0 +1,19 @@
+{
+  "id": "AW-M03CO",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "IN_PROGRESS",
+  "authors": "Tae Hui Park, In Beom Heo, Jin Man Kim et al. (2026)",
+  "source": "https://doi.org/10.1016/j.polymertesting.2026.109367",
+  "rights": "Primary CC BY4.0 PDF https://www.sciencedirect.com/science/article/pii/S0142941826002849/pdf, source measurements and independent arithmetic only. Abstract p1, §3.4 p8 and TableS6 cited.",
+  "access": "2026-12-30 ICT",
+  "cycles": 20,
+  "abstract_Li_retained_pct": 98.8,
+  "body_uptake_retained_pct": 98.8,
+  "body_release_ratio_retained_pct": 96.7,
+  "body_Li_retained_pct": 97.5,
+  "body_Ti_retained_pct": 100.3,
+  "Li_label_difference_pp": 1.3,
+  "independently_verified_Li_retention": null,
+  "actual_lifetime": null,
+  "accepted": null
+}
