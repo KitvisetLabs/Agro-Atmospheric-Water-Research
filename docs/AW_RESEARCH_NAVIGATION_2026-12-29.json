@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "a689a503e7450868a37ca9facb12bd10b5df432f",
-  "coverage": "710 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "b5c36f69830a94d3a622afd9b6d71ea7bb959c12",
+  "coverage": "715 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -8534,6 +8534,66 @@
       ],
       "scripts": [
         "scripts/aw_g03du_tao_copper_foam_cost_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01ES",
+      "program": "AW-M01",
+      "document": "docs/AW_M01ES_AJIWIGUNA_DIMENSION_WINDOW_SCOPE.md",
+      "records": [
+        "docs/aw_m01es_ajiwiguna_dimension_window_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01es_ajiwiguna_dimension_window_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02EU",
+      "program": "AW-M02",
+      "document": "docs/AW_M02EU_AJIWIGUNA_MEAN_RATIO_SCOPE.md",
+      "records": [
+        "docs/aw_m02eu_ajiwiguna_mean_ratio_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02eu_ajiwiguna_mean_ratio_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03EY",
+      "program": "AW-M03",
+      "document": "docs/AW_M03EY_AJIWIGUNA_REGRESSION_SCOPE.md",
+      "records": [
+        "docs/aw_m03ey_ajiwiguna_regression_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03ey_ajiwiguna_regression_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04EF",
+      "program": "AW-M04",
+      "document": "docs/AW_M04EF_AJIWIGUNA_WATER_QUALIFICATION_SCOPE.md",
+      "records": [
+        "docs/aw_m04ef_ajiwiguna_water_qualification_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04ef_ajiwiguna_water_qualification_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03DV",
+      "program": "AW-G03",
+      "document": "docs/AW_G03DV_AJIWIGUNA_CROSS_SOURCE_ENERGY_SCOPE.md",
+      "records": [
+        "docs/aw_g03dv_ajiwiguna_cross_source_energy_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03dv_ajiwiguna_cross_source_energy_scope.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -22719,6 +22779,127 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01es_ajiwiguna_dimension_window_scope.json",
+      "blob": "1ea50d948bcef3311734e56b16d307e65071ca00",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "primary_pdf",
+        "rights",
+        "access",
+        "prior_source_same_study",
+        "abstract_cm",
+        "figure_labels_cm",
+        "conditional_box_cm3",
+        "conditional_volume_ratio",
+        "actual_active_surface",
+        "actual_device_volume",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02eu_ajiwiguna_mean_ratio_scope.json",
+      "blob": "bae3a64f6ee28a24e7a23caed26b5ad949e91adc",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "primary_pdf",
+        "rights",
+        "access",
+        "prior_source_same_study",
+        "reported_average_sec_kwh_m3",
+        "reported_sec_kwh_l",
+        "synthetic_run_energy_kwh",
+        "synthetic_run_water_l",
+        "synthetic_mean_of_ratios",
+        "synthetic_ratio_of_sums",
+        "actual_pooled_sec",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03ey_ajiwiguna_regression_scope.json",
+      "blob": "0724e5cca47ccf84ff4d2a9f0e86a4274ba612fb",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "primary_pdf",
+        "rights",
+        "access",
+        "prior_source_same_study",
+        "intercept",
+        "temperature_coef",
+        "rh_pp_coef",
+        "surface_coef",
+        "synthetic_a",
+        "synthetic_b",
+        "conditional_a",
+        "conditional_b",
+        "observed_lower_ml_h",
+        "actual_generalized_prediction",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04ef_ajiwiguna_water_qualification_scope.json",
+      "blob": "790fec4f2a47a7e411633d77d0da3fcf64ff2bde",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "primary_pdf",
+        "rights",
+        "access",
+        "prior_source_same_study",
+        "reported_run_hours",
+        "reported_min_repeats",
+        "conditional_min_run_hours",
+        "reported_condensate_rate_ml_h",
+        "microbiological_panel",
+        "chemical_panel",
+        "qualified_yield",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03dv_ajiwiguna_cross_source_energy_scope.json",
+      "blob": "3e70c48f91a60327fbf78d54341448bbf5f8e07b",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "primary_pdf",
+        "rights",
+        "access",
+        "prior_source_same_study",
+        "reported_sec_kwh_l",
+        "synthetic_tariff_usd_kwh",
+        "conditional_electricity_usd_l",
+        "synthetic_accepted_fraction",
+        "conditional_cost_per_accepted_l",
+        "actual_lcow",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -24860,6 +25041,21 @@
     "scripts/aw_m04ee_tao_copper_foam_quality_scope.test.mjs": "5340e558da4ee82cea7ef4b6c6cffd43455ffecb",
     "docs/AW_G03DU_TAO_COPPER_FOAM_COST_SCOPE.md": "cacb13c83e5d3bc81d20852698719cbaa3c849a2",
     "docs/aw_g03du_tao_copper_foam_cost_scope.json": "8c2980e7e50587b5352cb4d25c94f6f25097ed46",
-    "scripts/aw_g03du_tao_copper_foam_cost_scope.test.mjs": "48c4c929982dcfccd97c6b475213e053477216fd"
+    "scripts/aw_g03du_tao_copper_foam_cost_scope.test.mjs": "48c4c929982dcfccd97c6b475213e053477216fd",
+    "docs/AW_M01ES_AJIWIGUNA_DIMENSION_WINDOW_SCOPE.md": "1718b5f3912187212145ceb5eab064d50e6b633e",
+    "docs/aw_m01es_ajiwiguna_dimension_window_scope.json": "1ea50d948bcef3311734e56b16d307e65071ca00",
+    "scripts/aw_m01es_ajiwiguna_dimension_window_scope.test.mjs": "3bb65f0c99cfa7c258d872f27b8669dc5a512627",
+    "docs/AW_M02EU_AJIWIGUNA_MEAN_RATIO_SCOPE.md": "671786d6987981668bbe9d86682c3ecbbcaa4816",
+    "docs/aw_m02eu_ajiwiguna_mean_ratio_scope.json": "bae3a64f6ee28a24e7a23caed26b5ad949e91adc",
+    "scripts/aw_m02eu_ajiwiguna_mean_ratio_scope.test.mjs": "9ab0bacdafb439a8a70f14dde929ad5e2187daf9",
+    "docs/AW_M03EY_AJIWIGUNA_REGRESSION_SCOPE.md": "b88aecbfe80ceeb0b8e9879eea3e6f4d2907b900",
+    "docs/aw_m03ey_ajiwiguna_regression_scope.json": "0724e5cca47ccf84ff4d2a9f0e86a4274ba612fb",
+    "scripts/aw_m03ey_ajiwiguna_regression_scope.test.mjs": "cb7e151a258af425e06fb06624867717842d83b1",
+    "docs/AW_M04EF_AJIWIGUNA_WATER_QUALIFICATION_SCOPE.md": "39c8f5fb53ee0dcd20b037606f299a5c715f89a7",
+    "docs/aw_m04ef_ajiwiguna_water_qualification_scope.json": "790fec4f2a47a7e411633d77d0da3fcf64ff2bde",
+    "scripts/aw_m04ef_ajiwiguna_water_qualification_scope.test.mjs": "9b6fda3c8268002b91d5e5857eb0d0baed6a83e7",
+    "docs/AW_G03DV_AJIWIGUNA_CROSS_SOURCE_ENERGY_SCOPE.md": "4dfbbfddaeae1b73e8c8a417d0a05b27e4b4084c",
+    "docs/aw_g03dv_ajiwiguna_cross_source_energy_scope.json": "3e70c48f91a60327fbf78d54341448bbf5f8e07b",
+    "scripts/aw_g03dv_ajiwiguna_cross_source_energy_scope.test.mjs": "c2255af6abd77f4827ab3b424af4eb4e3e4740de"
   }
 }
