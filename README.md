@@ -1048,3 +1048,12 @@ Navigation R67 source snapshot `9796f213e4ec30dba8dab3e913058f9b06bcc0db`: 464 p
 Five source-scope packets; public input reused, accepted water/LCOW remains null.
 
 Navigation R68 source snapshot `370bd966b8ce87bce3a44befef7e46fe8d0096a6`: 469 packets, 471 record paths and 1,416 pinned files. [Machine navigation](docs/AW_RESEARCH_NAVIGATION_2026-12-29.json).
+
+## R69 water-machine evidence gates (2026-12-30 ICT)
+- [AW-M01CW: ALKHAWLANI HYBRID WATER INPUT SCOPE](docs/AW_M01CW_ALKHAWLANI_HYBRID_WATER_INPUT_SCOPE.md) — Q. Alkhawlani, Salah Sabeeh, Sameer Algburi, Majed Alsubih, Saiful Islam & Feryal Ibrahim Jabbar (2026) [source](https://doi.org/10.1016/j.seppur.2025.135964); Retrieve paired field water input/output and uncertainty definition; compare air-only denominator.
+- [AW-M02CX: ALORAINI MODELED HOUR COVERAGE SCOPE](docs/AW_M02CX_ALORAINI_MODELED_HOUR_COVERAGE_SCOPE.md) — Saleh A. Aloraini (2026) [source](https://doi.org/10.1016/j.dwt.2026.101957); Retrieve exact source time labels and coverage convention; compare measured machine hours and actual recovered water.
+- [AW-M03DC: SADEK SILICA GEL ENERGY DENOMINATOR](docs/AW_M03DC_SADEK_SILICA_GEL_ENERGY_DENOMINATOR.md) — S. Sadek, Chunfeng Li, Saber Ahmed & Shuai Deng (2026) [source](https://doi.org/10.1016/j.applthermaleng.2025.128933); Retrieve actual metered heating/free-water boundary and same-cycle dry mass.
+- [AW-M04CJ: HOSEINZADEH CONDENSATE OVERLAP SCOPE](docs/AW_M04CJ_HOSEINZADEH_CONDENSATE_OVERLAP_SCOPE.md) — Edris Hoseinzadeh, Aida Zendeh-Nam & Ahmad Parchekani (2026) [source](https://doi.org/10.1016/j.dwt.2026.101712); Retrieve actual matched sampling counts, microbial species and independent quality, no direct use recommendation.
+- [AW-G03BZ: ALORAINI DISPATCH ACCOUNTING COMPARATOR SCOPE](docs/AW_G03BZ_ALORAINI_DISPATCH_ACCOUNTING_COMPARATOR_SCOPE.md) — Saleh A. Aloraini (2026) [source](https://doi.org/10.1016/j.dwt.2026.101957); Independently compare equal accounting and source time horizon; code/data rights separate, measured usable liters and paid cost required.
+
+Five source-scope packets; accepted water/LCOW remains null.

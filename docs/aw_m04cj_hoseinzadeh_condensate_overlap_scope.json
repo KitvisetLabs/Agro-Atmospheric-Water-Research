@@ -1,0 +1,24 @@
+{
+  "id": "AW-M04CJ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Edris Hoseinzadeh, Aida Zendeh-Nam & Ahmad Parchekani (2026)",
+  "source": "https://doi.org/10.1016/j.dwt.2026.101712",
+  "rights": "Publisher open access abstract, exact CC subtype/raw samples unavailable; factual paraphrase.",
+  "access": "2026-12-30 ICT",
+  "reported_mean_mL_unit_day": 322.5,
+  "reported_acidic_fraction": 0.5,
+  "reported_microbial_fraction": 0.4,
+  "conditional_union_bounds": [
+    0.5,
+    0.9
+  ],
+  "conditional_overlap_bounds": [
+    0,
+    0.4
+  ],
+  "actual_same_sample_basis": null,
+  "actual_joint_count": null,
+  "actual_potability": null,
+  "accepted": null
+}

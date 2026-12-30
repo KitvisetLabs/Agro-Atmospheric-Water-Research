@@ -1,0 +1,18 @@
+{
+  "id": "AW-M01CW",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Q. Alkhawlani, Salah Sabeeh, Sameer Algburi, Majed Alsubih, Saiful Islam & Feryal Ibrahim Jabbar (2026)",
+  "source": "https://doi.org/10.1016/j.seppur.2025.135964",
+  "rights": "Primary published abstract, factual scope and arithmetic, raw methods and exact rights not retrieved.",
+  "access": "2026-12-30 ICT",
+  "reported_field_area_m2": 0.25,
+  "reported_output_L_day": 2.7,
+  "reported_dispersion_L_day": 0.3,
+  "conditional_area_output_L_m2_day": 10.8,
+  "conditional_area_dispersion": 1.2,
+  "actual_air_only_fraction": null,
+  "actual_external_water_input": null,
+  "actual_qualified_water": null,
+  "accepted": null
+}

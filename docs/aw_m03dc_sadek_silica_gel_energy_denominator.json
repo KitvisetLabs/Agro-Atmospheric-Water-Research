@@ -1,0 +1,17 @@
+{
+  "id": "AW-M03DC",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "S. Sadek, Chunfeng Li, Saber Ahmed & Shuai Deng (2026)",
+  "source": "https://doi.org/10.1016/j.applthermaleng.2025.128933",
+  "rights": "Primary published abstract, factual scope and arithmetic, raw methods and exact rights not retrieved.",
+  "access": "2026-12-30 ICT",
+  "reported_productivity_kg_water_per_kg_silica_day": 1.14,
+  "reported_SEC_kWh_kg_water": 1.71,
+  "reported_thermal_efficiency": 0.37,
+  "conditional_energy_kWh_per_kg_silica_day": 1.9493999999999998,
+  "actual_sorbent_mass": null,
+  "actual_energy_boundary": null,
+  "actual_qualified_yield": null,
+  "accepted": null
+}

@@ -1,0 +1,22 @@
+{
+  "id": "AW-M02CX",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Saleh A. Aloraini (2026)",
+  "source": "https://doi.org/10.1016/j.dwt.2026.101957",
+  "rights": "Primary accepted pre-proof and author public code metadata, code README/CITATION declare MIT, archive data rights separate; exact reuse and raw data not imported.",
+  "access": "2026-12-30 ICT",
+  "reported_model_year": 2024,
+  "reported_model_hours": 8761,
+  "reported_positive_hours": 8512,
+  "reported_zero_hours": 249,
+  "reported_episodes": 58,
+  "reported_dew_at_or_below_floor": 243,
+  "calendar_leap_year_hours": 8784,
+  "conditional_hour_gap": 23,
+  "conditional_dew_floor_share": 0.9759036144578314,
+  "actual_missing_hours_definition": null,
+  "actual_operating_hours": null,
+  "actual_qualified_yield": null,
+  "accepted": null
+}
