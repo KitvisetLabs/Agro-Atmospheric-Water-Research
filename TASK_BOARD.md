@@ -775,3 +775,13 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M04BJ IN_PROGRESS: [Quality literature denominator and missing turbidity evidence](docs/AW_M04BJ_QUALITY_REVIEW_MISSINGNESS_SCOPE.md); Use study-level untreated/treated, method, sample, detection and volume fields for future machine comparisons; obtain underlying primary papers.
 
 - AW-G03AZ IN_PROGRESS: [Modeled schedule electricity savings versus fixed cost crossover](docs/AW_G03AZ_VCR_SCHEDULE_FIXED_COST_CROSSOVER.md); Meter both actual schedules across seasons, verify same end-use service/quality, and use documented paid costs.
+
+- AW-M01BX IN_PROGRESS: [San Antonio field day-count and sample moments](docs/AW_M01BX_COLOMBIA_DAILY_RECORD_COUNT_MISMATCH.md); Obtain actual missing day/denominator, rain partition, lower-tail support, quality and paid cost.
+
+- AW-M02BY IN_PROGRESS: [Raw versus normalized compressor-cycle optimum](docs/AW_M02BY_VCR_RAW_NORMALIZED_OPTIMUM_SCOPE.md); Paired repeated runs at same inlet and measured full power, failure and storage quality before cost ranking.
+
+- AW-M03CD IN_PROGRESS: [Salt-locking gel peak desorption versus field collected mass](docs/AW_M03CD_SALT_LOCKING_AREA_ENERGY_BOUNDARY.md); Read exact area/peak duration and condensate power; verify paired liquid recovery, salt assay and usable quality.
+
+- AW-M04BK IN_PROGRESS: [Choachí quality table coverage and flag inconsistency](docs/AW_M04BK_CHOACHI_MISSING_CHLORIDE_FLAG.md); Check laboratory certificates and original flags, required intended-use panels and actual delivered volumes before gating.
+
+- AW-G03BA IN_PROGRESS: [Published annual cost decimal and maximum-hour assumption](docs/AW_G03BA_SOLAR_GRID_ANNUAL_COST_DECIMAL.md); Resolve factor-ten and component cash-flow/discount timing with exact source; measure year-round paid costs and accepted volumes.

@@ -1116,3 +1116,18 @@
 
 ## 2026-12-30 — AW-G03AZ Modeled schedule electricity savings versus fixed cost crossover
 - [Modeled schedule electricity savings versus fixed cost crossover](docs/AW_G03AZ_VCR_SCHEDULE_FIXED_COST_CROSSOVER.md): Ashour et al. Reproduce with dedicated test; actual accepted output remains unknown.
+
+## 2026-12-30 — AW-M01BX San Antonio field day-count and sample moments
+- [San Antonio field day-count and sample moments](docs/AW_M01BX_COLOMBIA_DAILY_RECORD_COUNT_MISMATCH.md): Primary Table 1 lists March19–May9 inclusive (52 dates, split 17+17+18); text says 53 consecutive days. Reproduce with dedicated test; actual accepted output remains unknown.
+
+## 2026-12-30 — AW-M02BY Raw versus normalized compressor-cycle optimum
+- [Raw versus normalized compressor-cycle optimum](docs/AW_M02BY_VCR_RAW_NORMALIZED_OPTIMUM_SCOPE.md): Heydari et al. Reproduce with dedicated test; actual accepted output remains unknown.
+
+## 2026-12-30 — AW-M03CD Salt-locking gel peak desorption versus field collected mass
+- [Salt-locking gel peak desorption versus field collected mass](docs/AW_M03CD_SALT_LOCKING_AREA_ENERGY_BOUNDARY.md): Wang et al. Reproduce with dedicated test; actual accepted output remains unknown.
+
+## 2026-12-30 — AW-M04BK Choachí quality table coverage and flag inconsistency
+- [Choachí quality table coverage and flag inconsistency](docs/AW_M04BK_CHOACHI_MISSING_CHLORIDE_FLAG.md): Baquero Palacios et al. Reproduce with dedicated test; actual accepted output remains unknown.
+
+## 2026-12-30 — AW-G03BA Published annual cost decimal and maximum-hour assumption
+- [Published annual cost decimal and maximum-hour assumption](docs/AW_G03BA_SOLAR_GRID_ANNUAL_COST_DECIMAL.md): Heydari et al. Reproduce with dedicated test; actual accepted output remains unknown.

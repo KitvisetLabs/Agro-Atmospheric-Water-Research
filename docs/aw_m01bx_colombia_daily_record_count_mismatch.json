@@ -1,0 +1,44 @@
+{
+  "id": "AW-M01BX",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "IN_PROGRESS_SOURCE_AND_DERIVED",
+  "source": "https://revistas.unal.edu.co/index.php/revsaludpublica/article/download/38154/44545#page=5",
+  "authors": "César A. García-Ubaque, Martha L. Vaca-Bohórquez & Juan C. García-Ubaque (2013)",
+  "access": "2026-12-30",
+  "rights": "Primary PDF printed370–371, Tables 1–2. Original block aggregate and arithmetic; raw table not redistributed, rights unverified.",
+  "stated_days": 53,
+  "listed_days": 52,
+  "area_m2": 6,
+  "reported_daily_L": 43.26,
+  "reported_sd_L": 5.775,
+  "blocks": [
+    {
+      "n": 17,
+      "sum": 652,
+      "sum2": 25287
+    },
+    {
+      "n": 17,
+      "sum": 724.5,
+      "sum2": 31231.75
+    },
+    {
+      "n": 18,
+      "sum": 873,
+      "sum2": 42494.5
+    }
+  ],
+  "derived": {
+    "sum_L": 2249.5,
+    "mean_L": 43.25961538461539,
+    "sample_sd_L": 5.774767956135515,
+    "implied_yield_L_m2_d": 7.209935897435898,
+    "calendar_days": 52,
+    "unobserved_day_implied_if_53_mean": 43.279999999999745,
+    "mean_area_for_100": 13.869625520110958,
+    "author_area_for_100": 18.44,
+    "implied_conservative_yield": 5.422993492407809
+  },
+  "actual_missing_day": null,
+  "actual_accepted": null
+}

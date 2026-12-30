@@ -1,0 +1,7 @@
+# AW-M02BY — Raw versus normalized compressor-cycle optimum
+
+Research owner: Kanutsanan Pongpanna. IN_PROGRESS. Ali Heydari, Masoud Goharimanesh, Hossein Sahabi & Hassan Feizi (2026), [primary source](https://doi.org/10.1016/j.egyr.2026.109889), accessed 2026-12-30. Publisher indexed full-article excerpts §6, Tables 3–7; Creative Commons label subtype unverified; independent calculations and citation only.
+
+Heydari et al. raw maximum192mL/h at 20-minute compressor interval comes from high-humidity conditions, whereas near nominal dew point their closest raw observations peak89mL/h at35min, 3.6°C dew point; 40min at3.5°C yielded71.1. The 20min observations at two different states differ 4.8×. Near35 vs40 gains25.18% but not randomized, exactly matched conditions. Under a purely synthetic shared linear local response, 17.9mL/h difference over0.1°C would be explained by a coefficient179mL/h/°C; this is a sensitivity threshold, not actual response or operating recommendation. Their normalization is comparative, not mechanistic. No sustained annual, net accepted or advice.
+
+Conditional mathematical comparison and measurement boundaries; no religious or metaphysical substitute for empirical evidence. Input `docs/aw_m02by_vcr_raw_normalized_optimum_scope.json`. Reproduce `node --test scripts/aw_m02by_vcr_raw_normalized_optimum_scope.test.mjs`. Tests validate arithmetic, not field performance. Next: Paired repeated runs at same inlet and measured full power, failure and storage quality before cost ranking.

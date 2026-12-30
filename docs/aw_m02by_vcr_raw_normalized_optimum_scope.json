@@ -1,0 +1,42 @@
+{
+  "id": "AW-M02BY",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "IN_PROGRESS_SOURCE_AND_DERIVED",
+  "source": "https://doi.org/10.1016/j.egyr.2026.109889",
+  "authors": "Ali Heydari, Masoud Goharimanesh, Hossein Sahabi & Hassan Feizi (2026)",
+  "access": "2026-12-30",
+  "rights": "Publisher indexed full-article excerpts §6, Tables 3–7; Creative Commons label subtype unverified; independent calculations and citation only.",
+  "near_ref_rows": [
+    {
+      "on_min": 20,
+      "dp_C": 2.7,
+      "yield_ml_h": 40
+    },
+    {
+      "on_min": 30,
+      "dp_C": 3.4,
+      "yield_ml_h": 74.2
+    },
+    {
+      "on_min": 35,
+      "dp_C": 3.6,
+      "yield_ml_h": 89
+    },
+    {
+      "on_min": 40,
+      "dp_C": 3.5,
+      "yield_ml_h": 71.1
+    }
+  ],
+  "raw_max_ml_h": 192,
+  "raw_max_on_min": 20,
+  "near_ref_max_on_min": 35,
+  "derived": {
+    "raw_vs_near_20_ratio": 4.8,
+    "near35_vs40_gain_pct": 25.175808720112535,
+    "synthetic_local_slope_threshold": 179.00000000000006
+  },
+  "matched_condition_effect": null,
+  "actual_annual_output": null,
+  "accepted": null
+}

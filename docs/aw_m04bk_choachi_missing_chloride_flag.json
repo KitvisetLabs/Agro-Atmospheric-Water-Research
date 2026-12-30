@@ -1,0 +1,30 @@
+{
+  "id": "AW-M04BK",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "IN_PROGRESS_SOURCE_AND_DERIVED",
+  "source": "https://revistas.uniminuto.edu/index.php/Inventum/en/article/download/1693/1592/4280#page=7",
+  "authors": "Sandra Viviana Baquero Palacios, Angie Lorena Delvasto Reyes & Sandra Milena Mejía Hoy (2018)",
+  "access": "2026-12-30",
+  "rights": "Primary Inventum 13(25) pp53–60, DOI https://doi.org/10.26620/uniminuto.inventum.13.25.2018.53-60, printed59 Table2; institutional rights retained, facts only.",
+  "fog_pH": 6.6,
+  "pH_range": [
+    6.5,
+    9
+  ],
+  "fog_phosphate_mg_L": 0.5,
+  "historical_phosphate_threshold": 0.5,
+  "fog_chloride_mg_L": null,
+  "spring_iron_mg_L": 0.23,
+  "iron_threshold_mg_L": 0.3,
+  "source_iron_flag": "fail",
+  "fog_turbidity_NTU": 0.01,
+  "other_turbidity_NTU": 23.04,
+  "historical_turbidity_threshold": 2,
+  "derived": {
+    "fog_pH_margin": 0.1,
+    "fog_phosphate_margin": 0,
+    "spring_turbidity_multiple": 11.52,
+    "spring_iron_numeric_pass": true
+  },
+  "accepted": null
+}

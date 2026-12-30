@@ -1,0 +1,56 @@
+{
+  "id": "AW-G03BA",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "IN_PROGRESS_SOURCE_AND_DERIVED",
+  "source": "https://doi.org/10.1016/j.egyr.2026.109889",
+  "authors": "Ali Heydari, Masoud Goharimanesh, Hossein Sahabi & Hassan Feizi (2026)",
+  "access": "2026-12-30",
+  "rights": "Publisher indexed full-article excerpts §6, Tables 3–7; Creative Commons label subtype unverified; independent calculations and citation only.",
+  "capex_USD": [
+    2112,
+    3202
+  ],
+  "i": 0.23,
+  "n": 10,
+  "salvage_fraction": 0.2,
+  "maintenance_fraction": 0.1,
+  "reported_CRf": 0.263,
+  "reported_FAC": [
+    55.54,
+    84.23
+  ],
+  "reported_salvage": [
+    42.24,
+    64.04
+  ],
+  "reported_CPL": [
+    0.0355,
+    0.0538
+  ],
+  "modeled_annual_L": 1682,
+  "max_hourly_L": 0.192,
+  "derived": {
+    "crf": 0.26320845943792587,
+    "sff": 0.033208459437925844,
+    "cost_rows": [
+      {
+        "P": 2112,
+        "FAC": 555.8962663328995,
+        "salvage": 422.40000000000003,
+        "UAC": 597.4586396996095,
+        "CPL": 0.3552072768725384
+      },
+      {
+        "P": 3202,
+        "FAC": 842.7934871202386,
+        "salvage": 640.4000000000001,
+        "UAC": 905.8061384082149,
+        "CPL": 0.5385292142736117
+      }
+    ],
+    "continuous_max_L": 1681.92
+  },
+  "actual_paid_cost": null,
+  "actual_annual_L": null,
+  "accepted": null
+}

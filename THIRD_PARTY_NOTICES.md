@@ -1068,3 +1068,18 @@ Katarzyna Wartalska, Anna Jurga, Martyna Grzegorzek & Bartosz Kaźmierczak (2026
 
 ## AW-G03AZ sources
 Ali M. Ashour, Basim Sachet Atiyah, Osama Abd Al-Munaf Ibrahim, Moafaq K.S. Al-Ghezi, Hasan Qahtan Hussein, Saif Ali Kadhim, Farhan Lafta Rashid & Abdallah Bouabidi (publisher issue February 2027; preview accessed 30 Dec 2026), [primary source](https://doi.org/10.1016/j.desal.2026.121075), accessed 2026-12-30. Publisher preview and abstract, issue dated 2027; rights unverified. Citation and independent calculations only.
+
+## AW-M01BX sources
+César A. García-Ubaque, Martha L. Vaca-Bohórquez & Juan C. García-Ubaque (2013), [primary source](https://revistas.unal.edu.co/index.php/revsaludpublica/article/download/38154/44545#page=5), accessed 2026-12-30. Primary PDF printed370–371, Tables 1–2. Original block aggregate and arithmetic; raw table not redistributed, rights unverified.
+
+## AW-M02BY sources
+Ali Heydari, Masoud Goharimanesh, Hossein Sahabi & Hassan Feizi (2026), [primary source](https://doi.org/10.1016/j.egyr.2026.109889), accessed 2026-12-30. Publisher indexed full-article excerpts §6, Tables 3–7; Creative Commons label subtype unverified; independent calculations and citation only.
+
+## AW-M03CD sources
+Xiangbing Wang, Hui Peng, Luhua Wang et al. (2026), [primary source](https://doi.org/10.1002/adma.74757), accessed 2026-12-30. Wiley primary abstract (published 21 Aug 2026), exact grant unverified; facts and independent arithmetic only.
+
+## AW-M04BK sources
+Sandra Viviana Baquero Palacios, Angie Lorena Delvasto Reyes & Sandra Milena Mejía Hoy (2018), [primary source](https://revistas.uniminuto.edu/index.php/Inventum/en/article/download/1693/1592/4280#page=7), accessed 2026-12-30. Primary Inventum 13(25) pp53–60, DOI https://doi.org/10.26620/uniminuto.inventum.13.25.2018.53-60, printed59 Table2; institutional rights retained, facts only.
+
+## AW-G03BA sources
+Ali Heydari, Masoud Goharimanesh, Hossein Sahabi & Hassan Feizi (2026), [primary source](https://doi.org/10.1016/j.egyr.2026.109889), accessed 2026-12-30. Publisher indexed full-article excerpts §6, Tables 3–7; Creative Commons label subtype unverified; independent calculations and citation only.

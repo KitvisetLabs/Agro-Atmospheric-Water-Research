@@ -1,0 +1,7 @@
+# AW-M03CD — Salt-locking gel peak desorption versus field collected mass
+
+Research owner: Kanutsanan Pongpanna. IN_PROGRESS. Xiangbing Wang, Hui Peng, Luhua Wang et al. (2026), [primary source](https://doi.org/10.1002/adma.74757), accessed 2026-12-30. Wiley primary abstract (published 21 Aug 2026), exact grant unverified; facts and independent arithmetic only.
+
+Wang et al. report lab uptake0.91–4.32 g/g across30–90%RH, outdoor collected0.78 g/g with active condensation at average4.3°C and <0.5 sun. Division gives 18.06–85.71% only if identical batch/uptake denominator, which is not established; actual recovery remains unknown. Peak reported desorption flux3.1 kg/m²/h under one sun, with illustrative latent heat2.45 MJ/kg, corresponds to2.11kW thermal/m² if same area and steady vaporization. This exceeds nominal one-sun incident1kW/m² under those assumptions, so peak duration, area basis, stored heat, auxiliary input and physical state are required; not an accusation of impossible device or complete energy balance. Active field condensation power not reported in abstract.
+
+Conditional mathematical comparison and measurement boundaries; no religious or metaphysical substitute for empirical evidence. Input `docs/aw_m03cd_salt_locking_area_energy_boundary.json`. Reproduce `node --test scripts/aw_m03cd_salt_locking_area_energy_boundary.test.mjs`. Tests validate arithmetic, not field performance. Next: Read exact area/peak duration and condensate power; verify paired liquid recovery, salt assay and usable quality.

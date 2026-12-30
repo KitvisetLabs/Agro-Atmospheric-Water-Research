@@ -1,0 +1,7 @@
+# AW-M01BX — San Antonio field day-count and sample moments
+
+Research owner: Kanutsanan Pongpanna. IN_PROGRESS. César A. García-Ubaque, Martha L. Vaca-Bohórquez & Juan C. García-Ubaque (2013), [primary source](https://revistas.unal.edu.co/index.php/revsaludpublica/article/download/38154/44545#page=5), accessed 2026-12-30. Primary PDF printed370–371, Tables 1–2. Original block aggregate and arithmetic; raw table not redistributed, rights unverified.
+
+Primary Table 1 lists March19–May9 inclusive (52 dates, split 17+17+18); text says 53 consecutive days. Summarizing the rows into block counts/sums/squared sums gives 2,249.5 L, mean43.259615, sample SD5.774768, matching Table2 rounded mean43.26 and SD5.775 across 52 entries. Do not fabricate an unlisted day; 53×43.26 minus listed total would be43.28 L if stated rounded mean covered53, but it is not observed. Gross 7.21 L/m²/day reflects effective multi-face fabric area, not site footprint. For historical 100L/day target, naive mean area 13.87m² vs authors'18.44m² implies5.423L/m²/day; guarantee method not fully stated. No acceptance or transfer from historical pH exception.
+
+Conditional mathematical comparison and measurement boundaries; no religious or metaphysical substitute for empirical evidence. Input `docs/aw_m01bx_colombia_daily_record_count_mismatch.json`. Reproduce `node --test scripts/aw_m01bx_colombia_daily_record_count_mismatch.test.mjs`. Tests validate arithmetic, not field performance. Next: Obtain actual missing day/denominator, rain partition, lower-tail support, quality and paid cost.
