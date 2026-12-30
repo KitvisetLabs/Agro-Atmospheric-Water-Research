@@ -1,0 +1,25 @@
+{
+  "id": "AW-M02BZ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "IN_PROGRESS_SOURCE_AND_DERIVED",
+  "source": "https://doi.org/10.1002/jtse.70013",
+  "authors": "Shubham Shrivastava, Gokul Chandrasekaran, Mona Rafat et al. (2026)",
+  "access": "2026-12-30",
+  "rights": "Wiley/ASME primary abstract, exact license subtype unverified; numerical facts and independent calculations only.",
+  "desiccant_g": 120,
+  "captured_moisture_g": 20,
+  "recovered_liquid_ml": 4.5,
+  "peak_bed_C": 65,
+  "reported_efficiency_improvement_pct": 8,
+  "synthetic_density_g_ml": 1,
+  "derived": {
+    "captured_g_g": 0.16666666666666666,
+    "recovered_g_g": 0.0375,
+    "conditional_recovery": 0.225,
+    "unreconciled_moisture_g": 15.5
+  },
+  "actual_retained_g": null,
+  "actual_leak_g": null,
+  "actual_total_energy": null,
+  "accepted": null
+}

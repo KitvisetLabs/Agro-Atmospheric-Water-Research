@@ -1083,3 +1083,18 @@ Sandra Viviana Baquero Palacios, Angie Lorena Delvasto Reyes & Sandra Milena Mej
 
 ## AW-G03BA sources
 Ali Heydari, Masoud Goharimanesh, Hossein Sahabi & Hassan Feizi (2026), [primary source](https://doi.org/10.1016/j.egyr.2026.109889), accessed 2026-12-30. Publisher indexed full-article excerpts §6, Tables 3–7; Creative Commons label subtype unverified; independent calculations and citation only.
+
+## AW-M01BY sources
+María J. Estrela, José A. Valiente, David Corell & Millán M. Millán (2008), [primary source](https://doi.org/10.1016/j.atmosres.2007.11.013), accessed 2026-12-30. Publisher preview and author-uploaded primary article Table1/§4.1 https://www.researchgate.net/publication/252403264_Fog_collection_in_the_Western_Mediterranean_Basin_Valencia_region_Spain; facts/independent arithmetic only, rights unverified.
+
+## AW-M02BZ sources
+Shubham Shrivastava, Gokul Chandrasekaran, Mona Rafat et al. (2026), [primary source](https://doi.org/10.1002/jtse.70013), accessed 2026-12-30. Wiley/ASME primary abstract, exact license subtype unverified; numerical facts and independent calculations only.
+
+## AW-M03CE sources
+Pan Huang, Weiyan Zhu, Yuanyuan Wang, Hanxiao Zhang, Ying Hu, Siyuan Yang, Wenshuai Yang & Hongbo Zeng (2026), [primary source](https://doi.org/10.1002/adfm.76872), accessed 2026-12-30. Wiley primary §2.4/Figure5 experimental text, open article rights subtype unverified; independent factual calculations only.
+
+## AW-M04BL sources
+Talaat A. Salem, Mohie El Din M. Omar, H.A.A. El Gammal et al. (2017), [primary source](https://doi.org/10.1016/j.jafrearsci.2017.08.012), accessed 2026-12-30. Publisher abstract, sampling/results/conclusion excerpts; full analytical tables not accessible, rights unverified; facts only.
+
+## AW-G03BB sources
+M. Webber, A. Aliyu, S.-H. Jin, M.M. Sadiq, B. Sohani & A. Elseragy (2024 online, 2025 issue), [primary source](https://doi.org/10.1007/s13762-024-05720-7), accessed 2026-12-30. Springer CC BY 4.0 article, primary for own comparative method; secondary source for field data; original arithmetic only, not actual source prices.

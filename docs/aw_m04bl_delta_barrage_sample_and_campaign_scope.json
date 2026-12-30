@@ -1,0 +1,37 @@
+{
+  "id": "AW-M04BL",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "IN_PROGRESS_SOURCE_AND_DERIVED",
+  "source": "https://doi.org/10.1016/j.jafrearsci.2017.08.012",
+  "authors": "Talaat A. Salem, Mohie El Din M. Omar, H.A.A. El Gammal et al. (2017)",
+  "access": "2026-12-30",
+  "rights": "Publisher abstract, sampling/results/conclusion excerpts; full analytical tables not accessible, rights unverified; facts only.",
+  "pilot_area_m2": 3.6,
+  "installation_period": "Nov 2014–Feb 2015",
+  "quality_sampling_period": "Nov 2015–Feb 2016",
+  "fog_samples": 10,
+  "rain_samples": 5,
+  "conclusion_mentions_samples": 10,
+  "fog_pH_range": [
+    7.2,
+    7.95
+  ],
+  "rain_pH_range": [
+    7.44,
+    8.04
+  ],
+  "fog_mean_pH": 7.64,
+  "TDS_reported_upper_mg_L": 700,
+  "sodium_pct_upper": 60,
+  "derived": {
+    "results_total_samples": 15,
+    "conclusion_difference": 5,
+    "pH_overlap": [
+      7.44,
+      7.95
+    ]
+  },
+  "actual_volume_weighted_quality": null,
+  "actual_paired_yield_quality": null,
+  "accepted": null
+}

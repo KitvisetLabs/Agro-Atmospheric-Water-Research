@@ -1,0 +1,30 @@
+{
+  "id": "AW-G03BB",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "IN_PROGRESS_SOURCE_AND_DERIVED",
+  "source": "https://doi.org/10.1007/s13762-024-05720-7",
+  "authors": "M. Webber, A. Aliyu, S.-H. Jin, M.M. Sadiq, B. Sohani & A. Elseragy (2024 online, 2025 issue)",
+  "access": "2026-12-30",
+  "rights": "Springer CC BY 4.0 article, primary for own comparative method; secondary source for field data; original arithmetic only, not actual source prices.",
+  "review_default_capex_USD": 30000,
+  "review_default_dew_USD": 150,
+  "review_method": "some installation cost divided by one day volume",
+  "synthetic_daily_L": 1000,
+  "synthetic_years": 10,
+  "synthetic_paid_capex_USD": 30000,
+  "synthetic_accepted_fraction": 0.8,
+  "synthetic_availability": [
+    1,
+    0.5
+  ],
+  "derived": {
+    "capital_capacity_index": 30,
+    "synthetic_capital_only_USD_per_accepted_L": [
+      0.010273972602739725,
+      0.02054794520547945
+    ]
+  },
+  "actual_paid_capex": null,
+  "actual_accepted": null,
+  "actual_LCOW": null
+}

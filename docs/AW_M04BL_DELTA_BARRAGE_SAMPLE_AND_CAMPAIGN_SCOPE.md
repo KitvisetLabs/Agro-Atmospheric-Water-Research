@@ -1,0 +1,7 @@
+# AW-M04BL — Egypt fog/rain sample count and separate campaign
+
+Research owner: Kanutsanan Pongpanna. IN_PROGRESS. Talaat A. Salem, Mohie El Din M. Omar, H.A.A. El Gammal et al. (2017), [primary source](https://doi.org/10.1016/j.jafrearsci.2017.08.012), accessed 2026-12-30. Publisher abstract, sampling/results/conclusion excerpts; full analytical tables not accessible, rights unverified; facts only.
+
+Salem et al. §Sampling describes installed 3.6m² pilot in winter2014–15; §Results gives ten fog and five rain analyses in winter2015–16. Conclusion mentions ten water samples, possibly fog-only shorthand; preserve scope distinction, not conclude data omitted. Fog pH7.20–7.95 and rain7.44–8.04 overlap7.44–7.95; TDS<700mg/L and sodium<60% reported, but selected heavy metal caveats and field conditions remain. Sample counts or broad salinity categories do not identify intended-use accepted liters, especially across different campaign years. No claim of potable water, agricultural prescription or current legal threshold.
+
+Conditional mathematical comparisons and empirical measurement boundaries; no doctrine as physical proof. Input `docs/aw_m04bl_delta_barrage_sample_and_campaign_scope.json`. Reproduce `node --test scripts/aw_m04bl_delta_barrage_sample_and_campaign_scope.test.mjs`. Tests validate arithmetic, not field performance. Next: Obtain original samples/table, date and water origin paired with flow, current intended-use criteria and all relevant contaminant assays.

@@ -1,0 +1,28 @@
+{
+  "id": "AW-M01BY",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "IN_PROGRESS_SOURCE_AND_DERIVED",
+  "source": "https://doi.org/10.1016/j.atmosres.2007.11.013",
+  "authors": "María J. Estrela, José A. Valiente, David Corell & Millán M. Millán (2008)",
+  "access": "2026-12-30",
+  "rights": "Publisher preview and author-uploaded primary article Table1/§4.1 https://www.researchgate.net/publication/252403264_Fog_collection_in_the_Western_Mediterranean_Basin_Valencia_region_Spain; facts/independent arithmetic only, rights unverified.",
+  "site": "Mt. Peñaroya",
+  "year": 2004,
+  "season_fog_L_m2_d": {
+    "autumn": 2.2,
+    "winter": null,
+    "spring": 3.8,
+    "summer": 2.5
+  },
+  "published_annual_label": 2.9,
+  "published_annual_reduction_error": 0.4,
+  "derived": {
+    "equal_three_season_avg": 2.8333333333333335,
+    "synthetic_equal_season_annual_if_zero": 2.175,
+    "synthetic_equal_season_annual_if_same": 2.9,
+    "synthetic_equal_season_annual_if_seven": 3.925
+  },
+  "actual_winter_yield": null,
+  "actual_calendar_annual": null,
+  "accepted": null
+}

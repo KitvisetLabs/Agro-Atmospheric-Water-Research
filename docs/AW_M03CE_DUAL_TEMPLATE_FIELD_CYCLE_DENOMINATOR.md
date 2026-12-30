@@ -1,0 +1,7 @@
+# AW-M03CE — Hierarchical hydrogel initial-cycle share and field time
+
+Research owner: Kanutsanan Pongpanna. IN_PROGRESS. Pan Huang, Weiyan Zhu, Yuanyuan Wang, Hanxiao Zhang, Ying Hu, Siyuan Yang, Wenshuai Yang & Hongbo Zeng (2026), [primary source](https://doi.org/10.1002/adfm.76872), accessed 2026-12-30. Wiley primary §2.4/Figure5 experimental text, open article rights subtype unverified; independent factual calculations only.
+
+Huang et al. field test Sep29 19:00 to Sep30 18:00 elapsed23h =12h initial sorption+3h release+four 2h cycles. Initial release1.75g/g out of 2.47 uptake at night; initial share of accumulated2.26 is77.43%, later four aggregate0.51, average0.1275g/g. This is a balance of reported release/production, not necessarily drained liquid at every step; dome film and fan/power unknown. Linear 24h normalization2.358g/g assumes constant output, not supported by initial dominance. Fog-mode uptake36.72g/g in250min uses a humidifier fed tap water and a different salt-free material; not atmospheric net new water production. No potable claim from selected ion checks.
+
+Conditional mathematical comparisons and empirical measurement boundaries; no doctrine as physical proof. Input `docs/aw_m03ce_dual_template_field_cycle_denominator.json`. Reproduce `node --test scripts/aw_m03ce_dual_template_field_cycle_denominator.test.mjs`. Tests validate arithmetic, not field performance. Next: Obtain same-day liquid drainage metering, fan power, storage and acceptance; do not rank artificial fog as raw atmospheric yield.

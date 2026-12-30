@@ -802,3 +802,13 @@ Use [CITATION.cff](CITATION.cff) for the owner-led original research repository 
 - [AW-M04BK: Choachí quality table coverage and flag inconsistency](docs/AW_M04BK_CHOACHI_MISSING_CHLORIDE_FLAG.md) — Choachí quality table coverage and flag inconsistency.
 
 - [AW-G03BA: Published annual cost decimal and maximum-hour assumption](docs/AW_G03BA_SOLAR_GRID_ANNUAL_COST_DECIMAL.md) — Published annual cost decimal and maximum-hour assumption.
+
+- [AW-M01BY: Valencia corrected fog yield with winter coverage gap](docs/AW_M01BY_VALENCIA_MISSING_WINTER_SCOPE.md) — Valencia corrected fog yield with winter coverage gap.
+
+- [AW-M02BZ: TEC desiccant captured moisture versus recovered liquid](docs/AW_M02BZ_TEC_DESICCANT_MOISTURE_RECOVERY.md) — TEC desiccant captured moisture versus recovered liquid.
+
+- [AW-M03CE: Hierarchical hydrogel initial-cycle share and field time](docs/AW_M03CE_DUAL_TEMPLATE_FIELD_CYCLE_DENOMINATOR.md) — Hierarchical hydrogel initial-cycle share and field time.
+
+- [AW-M04BL: Egypt fog/rain sample count and separate campaign](docs/AW_M04BL_DELTA_BARRAGE_SAMPLE_AND_CAMPAIGN_SCOPE.md) — Egypt fog/rain sample count and separate campaign.
+
+- [AW-G03BB: Installed-capacity index versus lifetime accepted cost](docs/AW_G03BB_TE_REVIEW_CAPACITY_COST_UNIT.md) — Installed-capacity index versus lifetime accepted cost.

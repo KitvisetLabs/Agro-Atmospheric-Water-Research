@@ -1,0 +1,7 @@
+# AW-M01BY — Valencia corrected fog yield with winter coverage gap
+
+Research owner: Kanutsanan Pongpanna. IN_PROGRESS. María J. Estrela, José A. Valiente, David Corell & Millán M. Millán (2008), [primary source](https://doi.org/10.1016/j.atmosres.2007.11.013), accessed 2026-12-30. Publisher preview and author-uploaded primary article Table1/§4.1 https://www.researchgate.net/publication/252403264_Fog_collection_in_the_Western_Mediterranean_Basin_Valencia_region_Spain; facts/independent arithmetic only, rights unverified.
+
+Estrela et al. Table1 prints Peñaroya fog-water rate2.9 L/m²/day, reduction-technique uncertainty±0.4, while winter is unavailable due to collector outage. Observed season rates2.2,3.8,2.5 average2.833 in an equal-season sketch (real weights not equal). Using 2.9 available-period mean and ideal 3/4-year coverage, zero winter gives2.175, equal winter2.9, hypothetical winter7 gives3.925; no actual missing-season value is identified. The ±0.4 refers to rain-contribution adjustment, not missing winter or interannual uncertainty. Other sites' annual rates and device geometry cannot be treated as local field annual output.
+
+Conditional mathematical comparisons and empirical measurement boundaries; no doctrine as physical proof. Input `docs/aw_m01by_valencia_missing_winter_scope.json`. Reproduce `node --test scripts/aw_m01by_valencia_missing_winter_scope.test.mjs`. Tests validate arithmetic, not field performance. Next: Obtain actual operative hours and winter conditions; no annualized guarantee without metered coverage and quality.

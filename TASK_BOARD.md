@@ -785,3 +785,13 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M04BK IN_PROGRESS: [Choachí quality table coverage and flag inconsistency](docs/AW_M04BK_CHOACHI_MISSING_CHLORIDE_FLAG.md); Check laboratory certificates and original flags, required intended-use panels and actual delivered volumes before gating.
 
 - AW-G03BA IN_PROGRESS: [Published annual cost decimal and maximum-hour assumption](docs/AW_G03BA_SOLAR_GRID_ANNUAL_COST_DECIMAL.md); Resolve factor-ten and component cash-flow/discount timing with exact source; measure year-round paid costs and accepted volumes.
+
+- AW-M01BY IN_PROGRESS: [Valencia corrected fog yield with winter coverage gap](docs/AW_M01BY_VALENCIA_MISSING_WINTER_SCOPE.md); Obtain actual operative hours and winter conditions; no annualized guarantee without metered coverage and quality.
+
+- AW-M02BZ IN_PROGRESS: [TEC desiccant captured moisture versus recovered liquid](docs/AW_M02BZ_TEC_DESICCANT_MOISTURE_RECOVERY.md); Obtain full matched cycle mass/energy balance and repeated delivered quality before comparing TEC to passive or compressor.
+
+- AW-M03CE IN_PROGRESS: [Hierarchical hydrogel initial-cycle share and field time](docs/AW_M03CE_DUAL_TEMPLATE_FIELD_CYCLE_DENOMINATOR.md); Obtain same-day liquid drainage metering, fan power, storage and acceptance; do not rank artificial fog as raw atmospheric yield.
+
+- AW-M04BL IN_PROGRESS: [Egypt fog/rain sample count and separate campaign](docs/AW_M04BL_DELTA_BARRAGE_SAMPLE_AND_CAMPAIGN_SCOPE.md); Obtain original samples/table, date and water origin paired with flow, current intended-use criteria and all relevant contaminant assays.
+
+- AW-G03BB IN_PROGRESS: [Installed-capacity index versus lifetime accepted cost](docs/AW_G03BB_TE_REVIEW_CAPACITY_COST_UNIT.md); Trace each reviewed row back to primary cashflow/time basis, accept water quality, obtain source actual costs and compare matched lifecycle.
