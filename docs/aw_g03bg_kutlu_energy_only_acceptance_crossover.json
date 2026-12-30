@@ -1,0 +1,27 @@
+{
+  "id": "AW-G03BG",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "IN_PROGRESS_SOURCE_AND_DERIVED",
+  "authors": "Cagri Kutlu, Mehmet Tahir Erdinc & Emmanuel Tapia-Brito (2026)",
+  "source": "https://doi.org/10.65582/aifsc.2026.015",
+  "rights": "Primary CC BY4.0 PDF https://caravelpress.com/journals/aifsc/articles/2026.015/aifsc.2026.015.pdf#page=5 Table1 and p297; facts and original calculations only.",
+  "access": "2026-12-30",
+  "outdoor_24h": [
+    7,
+    7.2
+  ],
+  "indoor_24h": [
+    4.5,
+    7.2
+  ],
+  "illustrative_USD_kwh": 0.2,
+  "derived_gross_outdoor_USD_L": 0.20571428571428574,
+  "derived_gross_indoor_USD_L": 0.32000000000000006,
+  "hypothetical_outdoor_accept": 0.5,
+  "hypothetical_indoor_accept": 1,
+  "derived_outdoor_accepted_USD_L": 0.4114285714285715,
+  "crossover_acceptance_ratio": 0.6428571428571429,
+  "actual_accepted": null,
+  "actual_LCOW": null,
+  "accepted": null
+}

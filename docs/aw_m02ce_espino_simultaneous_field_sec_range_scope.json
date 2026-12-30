@@ -1,0 +1,45 @@
+{
+  "id": "AW-M02CE",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "IN_PROGRESS_SOURCE_AND_DERIVED",
+  "authors": "Rafael Espino, Aaron Llanos, Mario Aylas, Harold Castro, Franz Carrasco & Mauricio Matos (2026)",
+  "source": "https://doi.org/10.48084/etasr.20234",
+  "rights": "Primary abstract https://etasr.com/index.php/ETASR/article/view/20234; precise reuse licence not checked; facts and original arithmetic only.",
+  "access": "2026-12-30",
+  "series_hours": [
+    12,
+    4,
+    3
+  ],
+  "series_n": [
+    16,
+    16,
+    15
+  ],
+  "compression_ml_h": [
+    11.6,
+    15.6
+  ],
+  "tec_ml_h": [
+    2.1,
+    2.7
+  ],
+  "compression_kwh_l": [
+    3.3,
+    6.38
+  ],
+  "tec_kwh_l": [
+    19.83,
+    24.54
+  ],
+  "derived_yield_ratio_bounds": [
+    4.296296296296296,
+    7.428571428571428
+  ],
+  "derived_SEC_ratio_bounds": [
+    3.1081504702194356,
+    7.4363636363636365
+  ],
+  "actual_paired_power": null,
+  "accepted": null
+}

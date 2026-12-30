@@ -1,0 +1,23 @@
+{
+  "id": "AW-M04BQ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "IN_PROGRESS_SOURCE_AND_DERIVED",
+  "authors": "Fu-Yao Zhong, Chao-Yang Guo, Zai-Dong Shao, Lu-Bing Zhong, George Zheng Chen, Yaoyao Zheng, John L. Zhou, Yu-Ming Zheng & Jun He (2026)",
+  "source": "https://doi.org/10.1002/advs.78196",
+  "rights": "Primary publisher full text https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78196 section on quality; open access, exact license not verified; facts only.",
+  "access": "2026-12-30",
+  "device_L_m2_8h": 3.47,
+  "device_temp_C": 25,
+  "device_RH_pct": 90,
+  "derived_L_m2_h": 0.43375,
+  "verified_domains": [
+    "selected inorganic elements by ICP-OES"
+  ],
+  "not_assessed": [
+    "microbial challenge or sterility",
+    "all relevant anions",
+    "organic contaminants"
+  ],
+  "actual_concentrations": null,
+  "accepted": null
+}

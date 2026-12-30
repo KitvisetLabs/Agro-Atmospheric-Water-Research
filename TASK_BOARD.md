@@ -835,3 +835,13 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M04BP IN_PROGRESS: [Untreated water bacterial range and barium guidance scope](docs/AW_M04BP_STANLEY_THESIS_GUIDANCE_DENOMINATOR.md); Check source exact guidance/context, sample-level data and methods, independent qualified water quality evaluation.
 
 - AW-G03BF IN_PROGRESS: [Operator indicative fog cost and paid labor sensitivity](docs/AW_G03BF_FOGQUEST_PAID_LABOR_COST_SCOPE.md); Use actual paid labor, repair, storage/treatment and metered usable output under farmer autonomy, no subsidy assumption.
+
+- AW-M01CD IN_PROGRESS: [Community fog mesh paired precipitation sensitivity](docs/AW_M01CD_CEPEDA_PAIRED_FOG_DRY_MONTH_SCOPE.md); Matched site exposures, mesh life/cost and collected event source/quality.
+
+- AW-M02CE IN_PROGRESS: [Simultaneous active field prototype yield and SEC range](docs/AW_M02CE_ESPINO_SIMULTANEOUS_FIELD_SEC_RANGE_SCOPE.md); Obtain original Table raw paired energy/volume and quality, calibrate sensors; no extrapolation.
+
+- AW-M03CJ IN_PROGRESS: [Aerogel actual cumulative water versus normalized rate](docs/AW_M03CJ_YANG_AEROGEL_OUTDOOR_AREA_TIME_SCOPE.md); Read full paper and LCA boundaries, measure collection time/device footprint and leakage.
+
+- AW-M04BQ IN_PROGRESS: [Inorganic elemental test and untested quality domains](docs/AW_M04BQ_ZHONG_ICP_QUALITY_SCOPE.md); Check Figure S19 actual sample-level values, qualified testing across intended-use domains and downstream storage.
+
+- AW-G03BG IN_PROGRESS: [Measured VCR energy-only cost and acceptance reversal](docs/AW_G03BG_KUTLU_ENERGY_ONLY_ACCEPTANCE_CROSSOVER.md); Obtain actual full paid numerator and qualified accepted water denominator; compare agricultural alternatives.

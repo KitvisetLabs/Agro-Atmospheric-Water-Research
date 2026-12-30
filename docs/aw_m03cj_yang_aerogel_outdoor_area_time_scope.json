@@ -1,0 +1,19 @@
+{
+  "id": "AW-M03CJ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "IN_PROGRESS_SOURCE_AND_DERIVED",
+  "authors": "Hongbin Yang, Wei Li, Liyu Zhu, Yinjiao Tang, Xiaomin Li, Xinmeng An, Ting Xu, Lin Dai, Chuanling Si & Kai Zhang (2026)",
+  "source": "https://doi.org/10.1002/anie-26-25078",
+  "rights": "Ahead-of-print author abstract https://pubmed.ncbi.nlm.nih.gov/43164852/; precise reuse licence not established, facts and original arithmetic only.",
+  "access": "2026-12-30",
+  "total_g": 61.66,
+  "consecutive_days": 13,
+  "reported_g_device_m2_h": 21.37,
+  "material_g_g_at_45RH": 1,
+  "cycles": 50,
+  "derived_calendar_g_day": 4.743076923076923,
+  "conditional_area_if_calendar_m2": 0.009247927240440108,
+  "actual_device_area_m2": null,
+  "actual_active_hours": null,
+  "accepted": null
+}

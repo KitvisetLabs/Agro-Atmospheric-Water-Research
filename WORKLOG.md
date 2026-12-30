@@ -1206,3 +1206,18 @@
 
 ## 2026-12-30 — AW-G03BF Operator indicative fog cost and paid labor sensitivity
 - [Operator indicative fog cost and paid labor sensitivity](docs/AW_G03BF_FOGQUEST_PAID_LABOR_COST_SCOPE.md): FogQuest (organization), official FAQ, undated; conditional original calculations, actual acceptance unknown. Dedicated test.
+
+## 2026-12-30 — AW-M01CD Community fog mesh paired precipitation sensitivity
+- [Community fog mesh paired precipitation sensitivity](docs/AW_M01CD_CEPEDA_PAIRED_FOG_DRY_MONTH_SCOPE.md): Marilyn Cepeda-Velastegui & Nicolás Schneider (2026); source and original conditional arithmetic, actual acceptance unknown. Dedicated test.
+
+## 2026-12-30 — AW-M02CE Simultaneous active field prototype yield and SEC range
+- [Simultaneous active field prototype yield and SEC range](docs/AW_M02CE_ESPINO_SIMULTANEOUS_FIELD_SEC_RANGE_SCOPE.md): Rafael Espino, Aaron Llanos, Mario Aylas, Harold Castro, Franz Carrasco & Mauricio Matos (2026); source and original conditional arithmetic, actual acceptance unknown. Dedicated test.
+
+## 2026-12-30 — AW-M03CJ Aerogel actual cumulative water versus normalized rate
+- [Aerogel actual cumulative water versus normalized rate](docs/AW_M03CJ_YANG_AEROGEL_OUTDOOR_AREA_TIME_SCOPE.md): Hongbin Yang, Wei Li, Liyu Zhu, Yinjiao Tang, Xiaomin Li, Xinmeng An, Ting Xu, Lin Dai, Chuanling Si & Kai Zhang (2026); source and original conditional arithmetic, actual acceptance unknown. Dedicated test.
+
+## 2026-12-30 — AW-M04BQ Inorganic elemental test and untested quality domains
+- [Inorganic elemental test and untested quality domains](docs/AW_M04BQ_ZHONG_ICP_QUALITY_SCOPE.md): Fu-Yao Zhong, Chao-Yang Guo, Zai-Dong Shao, Lu-Bing Zhong, George Zheng Chen, Yaoyao Zheng, John L. Zhou, Yu-Ming Zheng & Jun He (2026); source and original conditional arithmetic, actual acceptance unknown. Dedicated test.
+
+## 2026-12-30 — AW-G03BG Measured VCR energy-only cost and acceptance reversal
+- [Measured VCR energy-only cost and acceptance reversal](docs/AW_G03BG_KUTLU_ENERGY_ONLY_ACCEPTANCE_CROSSOVER.md): Cagri Kutlu, Mehmet Tahir Erdinc & Emmanuel Tapia-Brito (2026); source and original conditional arithmetic, actual acceptance unknown. Dedicated test.

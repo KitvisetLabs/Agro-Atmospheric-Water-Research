@@ -852,3 +852,13 @@ Use [CITATION.cff](CITATION.cff) for the owner-led original research repository 
 - [AW-M04BP: Untreated water bacterial range and barium guidance scope](docs/AW_M04BP_STANLEY_THESIS_GUIDANCE_DENOMINATOR.md) — Untreated water bacterial range and barium guidance scope.
 
 - [AW-G03BF: Operator indicative fog cost and paid labor sensitivity](docs/AW_G03BF_FOGQUEST_PAID_LABOR_COST_SCOPE.md) — Operator indicative fog cost and paid labor sensitivity.
+
+- [AW-M01CD: Community fog mesh paired precipitation sensitivity](docs/AW_M01CD_CEPEDA_PAIRED_FOG_DRY_MONTH_SCOPE.md) — Community fog mesh paired precipitation sensitivity.
+
+- [AW-M02CE: Simultaneous active field prototype yield and SEC range](docs/AW_M02CE_ESPINO_SIMULTANEOUS_FIELD_SEC_RANGE_SCOPE.md) — Simultaneous active field prototype yield and SEC range.
+
+- [AW-M03CJ: Aerogel actual cumulative water versus normalized rate](docs/AW_M03CJ_YANG_AEROGEL_OUTDOOR_AREA_TIME_SCOPE.md) — Aerogel actual cumulative water versus normalized rate.
+
+- [AW-M04BQ: Inorganic elemental test and untested quality domains](docs/AW_M04BQ_ZHONG_ICP_QUALITY_SCOPE.md) — Inorganic elemental test and untested quality domains.
+
+- [AW-G03BG: Measured VCR energy-only cost and acceptance reversal](docs/AW_G03BG_KUTLU_ENERGY_ONLY_ACCEPTANCE_CROSSOVER.md) — Measured VCR energy-only cost and acceptance reversal.
