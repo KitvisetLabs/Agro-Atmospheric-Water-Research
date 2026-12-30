@@ -1,0 +1,20 @@
+{
+  "id": "AW-M02DN",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Xin Huang, Shuwang Wu, Jyotirmoy Mandal, Aryan Zaveri, Pengju Shi, Ximin He, Aaswath P. Raman (2026)",
+  "source": "https://doi.org/10.1038/s43246-026-01318-3",
+  "rights": "CC BY 4.0 article-in-press per prior verified source; factual values and independent arithmetic only; no article prose, figures, methods or hazardous fabrication instructions.",
+  "access": "2026-12-30 ICT",
+  "static_src_hydro": 65,
+  "static_src_phobic": 95,
+  "static_non_slip_hydro": 70,
+  "static_non_slip_phobic": 105,
+  "hyst_src_hydro": 2.1,
+  "hyst_src_phobic": 2.5,
+  "hyst_non_slip_hydro": 43.1,
+  "hyst_non_slip_phobic": 7.4,
+  "conditional_hydro_hyst_ratio": 20.523809523809522,
+  "actual_yield_from_hyst": null,
+  "accepted": null
+}

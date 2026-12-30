@@ -1,0 +1,23 @@
+{
+  "id": "AW-G03CO",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Xin Huang, Shuwang Wu, Jyotirmoy Mandal, Aryan Zaveri, Pengju Shi, Ximin He, Aaswath P. Raman (2026)",
+  "source": "https://doi.org/10.1038/s43246-026-01318-3",
+  "rights": "CC BY 4.0 article-in-press per prior verified source; factual values and independent arithmetic only; no article prose, figures, methods or hazardous fabrication instructions.",
+  "access": "2026-12-30 ICT",
+  "reported_partial_g_m2_night": 120,
+  "synthetic_active_to_footprint": [
+    1,
+    0.5
+  ],
+  "synthetic_footprint_g_m2_night": [
+    120,
+    60
+  ],
+  "synthetic_same_cost_ratio": 2,
+  "actual_mirror_ground_footprint": null,
+  "actual_annual_qualified_water": null,
+  "actual_lcow": null,
+  "accepted": null
+}

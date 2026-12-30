@@ -1,0 +1,6 @@
+# AW-G03CO — HUANG FOOTPRINT COST DENOMINATOR
+Research-owner: Kanutsanan Pongpanna · 2026-12-30 ICT. Xin Huang, Shuwang Wu, Jyotirmoy Mandal, Aryan Zaveri, Pengju Shi, Ximin He, Aaswath P. Raman (2026), [primary publication](https://doi.org/10.1038/s43246-026-01318-3), [article-in-press PDF](https://www.nature.com/articles/s43246-026-01318-3_reference.pdf). CC BY 4.0 article-in-press per prior verified source; factual values and independent arithmetic only; no article prose, figures, methods or hazardous fabrication instructions.
+
+Fig4 120g/m²/night uses surface area; Fig3 apparatus vertical with two mirrors, actual ground footprint and installed/lifetime costs unverified. Synthetic active-area/footprint ratios1 or0.5 imply120/60g per footprint m² at identical surface yield; same area-based cost over double footprint yield cost ratio2 if all else matched. Not actual cost, site yield or area estimate.
+
+Machine-first next: paired ambient collection, qualified water, full energy/cost/lifetime. [Owner public POI context](KC_MAP_PIN_CONTEXT_2026-12-30.md) is not experiment site. [Record](aw_g03co_huang_footprint_cost_denominator.json) / [offline test](../scripts/aw_g03co_huang_footprint_cost_denominator.test.mjs).

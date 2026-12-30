@@ -1,0 +1,16 @@
+{
+  "id": "AW-M04CY",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Xin Huang, Shuwang Wu, Jyotirmoy Mandal, Aryan Zaveri, Pengju Shi, Ximin He, Aaswath P. Raman (2026)",
+  "source": "https://doi.org/10.1038/s43246-026-01318-3",
+  "rights": "CC BY 4.0 article-in-press per prior verified source; factual values and independent arithmetic only; no article prose, figures, methods or hazardous fabrication instructions.",
+  "access": "2026-12-30 ICT",
+  "reported_two_sided_collection": true,
+  "reported_oil_infused_surface": true,
+  "actual_lubricant_mass_loss": null,
+  "actual_water_organic_contaminants": null,
+  "actual_microbial_panel": null,
+  "actual_potability": null,
+  "accepted": null
+}
