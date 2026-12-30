@@ -1,0 +1,20 @@
+{
+  "id": "AW-G03CP",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Junda Wu, Chunxiang Li, Jiangdong Dai, Yan Yan et al. (2025)",
+  "source": "https://doi.org/10.1038/s41467-025-65169-1",
+  "rights": "Open-access primary publication; exact redistribution rights not independently verified this pass, facts and original arithmetic only. No copied procedures, tables or hazardous methods.",
+  "access": "2026-12-30 ICT",
+  "reported_cost_yuan": 3.88,
+  "reported_active_cm2": 0.646,
+  "reported_wcr_mg_cm2_h": 61588,
+  "reported_cost_label": 0.006,
+  "conditional_volume_L_h": 0.039785848,
+  "conditional_cost_per_L_h": 97.52211389336229,
+  "conditional_material_per_m2": 60061.91950464396,
+  "actual_installed_capex": null,
+  "actual_lifetime_usable_L": null,
+  "actual_lcow": null,
+  "accepted": null
+}

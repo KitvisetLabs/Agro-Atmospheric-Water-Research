@@ -1,0 +1,17 @@
+{
+  "id": "AW-M01DM",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Junda Wu, Chunxiang Li, Jiangdong Dai, Yan Yan et al. (2025)",
+  "source": "https://doi.org/10.1038/s41467-025-65169-1",
+  "rights": "Open-access primary publication; exact redistribution rights not independently verified this pass, facts and original arithmetic only. No copied procedures, tables or hazardous methods.",
+  "access": "2026-12-30 ICT",
+  "reported_min_mass_g": 660,
+  "reported_duration_min": 500,
+  "reported_generator_ml_h": 1500,
+  "conditional_min_avg_ml_h": 79.19999999999999,
+  "conditional_min_generator_fraction": 0.0528,
+  "actual_incident_fog_mass": null,
+  "actual_field_yield": null,
+  "accepted": null
+}

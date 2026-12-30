@@ -1,0 +1,6 @@
+# AW-G03CP — WU SMALL AREA COST DIMENSION SCOPE
+Research-owner: Kanutsanan Pongpanna · 2026-12-30 ICT. Junda Wu, Chunxiang Li, Jiangdong Dai, Yan Yan et al. (2025), [primary publication](https://doi.org/10.1038/s41467-025-65169-1), [publisher](https://www.nature.com/articles/s41467-025-65169-1). Open-access primary publication; exact redistribution rights not independently verified this pass, facts and original arithmetic only. No copied procedures, tables or hazardous methods.
+
+Source supplemental cost claim≈.006yuan per liter per square meter per hour; sample cost3.88yuan area.646cm² and rate61588mg/(cm² h) yield .039785848L/h conditional same specimen. Cost divided by hourly nominal capacity ≈97.52yuan per L/h, not cost per liter. Area linear material proxy ~60062yuan/m², not scale cost. Unknown lifetime, usable water, operation, generator and treatment costs; no actual LCOW/cheapest claim.
+
+Machine-first next: paired ambient collection, qualified water, full energy/cost/lifetime. [Owner public POI context](KC_MAP_PIN_CONTEXT_2026-12-30.md) is not experiment site. [Record](aw_g03cp_wu_small_area_cost_dimension_scope.json) / [offline test](../scripts/aw_g03cp_wu_small_area_cost_dimension_scope.test.mjs).

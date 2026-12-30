@@ -1,0 +1,16 @@
+{
+  "id": "AW-M04CZ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Junda Wu, Chunxiang Li, Jiangdong Dai, Yan Yan et al. (2025)",
+  "source": "https://doi.org/10.1038/s41467-025-65169-1",
+  "rights": "Open-access primary publication; exact redistribution rights not independently verified this pass, facts and original arithmetic only. No copied procedures, tables or hazardous methods.",
+  "access": "2026-12-30 ICT",
+  "reported_dye_test": "Rhodamine B under UV",
+  "reported_uvvis_screen": true,
+  "actual_degradation_products": null,
+  "actual_microbiology": null,
+  "actual_lubricant_leachate": null,
+  "actual_potability": null,
+  "accepted": null
+}

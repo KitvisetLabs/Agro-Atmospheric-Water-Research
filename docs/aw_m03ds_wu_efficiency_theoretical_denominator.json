@@ -1,0 +1,17 @@
+{
+  "id": "AW-M03DS",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Junda Wu, Chunxiang Li, Jiangdong Dai, Yan Yan et al. (2025)",
+  "source": "https://doi.org/10.1038/s41467-025-65169-1",
+  "rights": "Open-access primary publication; exact redistribution rights not independently verified this pass, facts and original arithmetic only. No copied procedures, tables or hazardous methods.",
+  "access": "2026-12-30 ICT",
+  "reported_wcr": 5081.25,
+  "reported_eta_pct": 47.89,
+  "conditional_theoretical_wcr": 10610.252662351222,
+  "reported_high_wcr": 61588,
+  "reported_high_flow": 1500,
+  "actual_high_flow_eta": null,
+  "actual_field_capacity": null,
+  "accepted": null
+}

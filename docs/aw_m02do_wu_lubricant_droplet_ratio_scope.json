@@ -1,0 +1,18 @@
+{
+  "id": "AW-M02DO",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Junda Wu, Chunxiang Li, Jiangdong Dai, Yan Yan et al. (2025)",
+  "source": "https://doi.org/10.1038/s41467-025-65169-1",
+  "rights": "Open-access primary publication; exact redistribution rights not independently verified this pass, facts and original arithmetic only. No copied procedures, tables or hazardous methods.",
+  "access": "2026-12-30 ICT",
+  "reported_retention_gain_pct": 45.7,
+  "reported_collection_gain_pct": 33.2,
+  "diameter_under_mm": 1.116,
+  "diameter_air_mm": 0.642,
+  "conditional_diameter_ratio": 1.738317757009346,
+  "conditional_sphere_volume_ratio": 5.2527592908983625,
+  "actual_droplet_volume_ratio": null,
+  "actual_causal_relation": null,
+  "accepted": null
+}
