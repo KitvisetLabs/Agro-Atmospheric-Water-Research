@@ -1,0 +1,7 @@
+# AW-M01BW — Colombia fog-only dry-day versus all-day denominator
+
+Research owner: Kanutsanan Pongpanna. IN_PROGRESS. José M. Molina & Concepción M. Escobar (2008), [primary source](https://www.fogquest.org/wp-content/uploads/2012/12/2008_Molina_Fog-Collection-in-Colombia.pdf#page=7), accessed 2026-12-30. Primary Die Erde 139 pp127–140, Table 2 and Figure 3 discussion pp132–134; numerical facts only, reuse rights unverified.
+
+Molina and Escobar report SFC10 June mixed all-days mean 5.3 L/m²/day versus 5.0 on days without rain. Their approximate 0.3 difference ×30 = 9 L/m², compared with gauge 11.2 mm. But dry-day fog conditional mean does not identify fog on rainy days. Taking 13% rainy days solely as a synthetic illustration (source reports average for February, March and June together), rainy-day mixed mean would be 7.3077 L/m²/day. Any partition between rainy-day fog and rainfall with that same mixed value preserves both stated means; e.g. rainy-day fog 5 gives rain 2.3077, rainy-day fog 7 gives rain 0.3077. Their approximate 80.36% gauge ratio is contingent, not actual source separation. No transfer to Thai sites.
+
+Conditional math and empirical measurement scope; religious/philosophical concepts are not physical evidence. Input `docs/aw_m01bw_colombia_dry_day_rain_decomposition.json`. Reproduce `node --test scripts/aw_m01bw_colombia_dry_day_rain_decomposition.test.mjs`. Tests validate the derived logic, not new field performance. Next: Obtain event-level rain/fog separation, matched volumes, quality and actual lifetime cost.

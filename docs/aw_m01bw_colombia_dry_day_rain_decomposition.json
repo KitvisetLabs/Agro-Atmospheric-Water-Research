@@ -1,0 +1,25 @@
+{
+  "id": "AW-M01BW",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "IN_PROGRESS_SOURCE_AND_DERIVED",
+  "source": "https://www.fogquest.org/wp-content/uploads/2012/12/2008_Molina_Fog-Collection-in-Colombia.pdf#page=7",
+  "authors": "José M. Molina & Concepción M. Escobar (2008)",
+  "access": "2026-12-30",
+  "rights": "Primary Die Erde 139 pp127–140, Table 2 and Figure 3 discussion pp132–134; numerical facts only, reuse rights unverified.",
+  "mixed_june_L_m2_d": 5.3,
+  "dry_day_june_L_m2_d": 5,
+  "rainy_days_pct_three_month_average": 13,
+  "month_days": 30,
+  "author_rain_L_m2": 9,
+  "author_rain_gauge_mm": 11.2,
+  "synthetic_rain_day_fraction": 0.13,
+  "derived": {
+    "naive_difference": 0.3,
+    "synthetic_rain_day_mixed": 7.307692307692308,
+    "author_gauge_ratio": 0.8035714285714286,
+    "synthetic_rain_component_if_equal_fog": 2.3076923076923075
+  },
+  "actual_june_rain_day_fraction": null,
+  "actual_rain_only_L": null,
+  "accepted": null
+}

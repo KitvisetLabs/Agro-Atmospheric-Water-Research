@@ -765,3 +765,13 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M04BI IN_PROGRESS: [Fog event clusters are not quality-approved volume](docs/AW_M04BI_ATACAMA_FOG_EVENT_WEIGHT_SCOPE.md); Obtain event-level measured volumes, laboratory data and intended-use decision criteria; no assumption dilute equals safe.
 
 - AW-G03AY IN_PROGRESS: [Recirculating TEC electricity-only accepted litre floor](docs/AW_G03AY_TEC_ACCEPTED_ELECTRICITY_FLOOR.md); Meter actual accepted delivery, electricity, reject handling, capital and age; obtain farmer-paid tariff and quality matched comparator.
+
+- AW-M01BW IN_PROGRESS: [Colombia fog-only dry-day versus all-day denominator](docs/AW_M01BW_COLOMBIA_DRY_DAY_RAIN_DECOMPOSITION.md); Obtain event-level rain/fog separation, matched volumes, quality and actual lifetime cost.
+
+- AW-M02BX IN_PROGRESS: [Surrogate one-day consistency versus model-year validation](docs/AW_M02BX_VCR_SURROGATE_DAY_VS_YEAR.md); Obtain held-out multi-season measured total device power, hourly and daily volume, treatment and water acceptance.
+
+- AW-M03CC IN_PROGRESS: [Liquid eutectic sorbent net working capacity gate](docs/AW_M03CC_DEEP_EUTECTIC_WORKING_CAPACITY.md); Obtain paired variant cycle times, metered heat/electricity, collected liquid and measured chemical/microbial quality.
+
+- AW-M04BJ IN_PROGRESS: [Quality literature denominator and missing turbidity evidence](docs/AW_M04BJ_QUALITY_REVIEW_MISSINGNESS_SCOPE.md); Use study-level untreated/treated, method, sample, detection and volume fields for future machine comparisons; obtain underlying primary papers.
+
+- AW-G03AZ IN_PROGRESS: [Modeled schedule electricity savings versus fixed cost crossover](docs/AW_G03AZ_VCR_SCHEDULE_FIXED_COST_CROSSOVER.md); Meter both actual schedules across seasons, verify same end-use service/quality, and use documented paid costs.

@@ -1,0 +1,7 @@
+# AW-M03CC — Liquid eutectic sorbent net working capacity gate
+
+Research owner: Kanutsanan Pongpanna. IN_PROGRESS. Meles Zenawi Gebrekidan, Nozomi Ueyama, Arisa Fukatsu, Kenji Okada & Masahide Takahashi (2026), [primary source](https://doi.org/10.1021/acsomega.6c03094), accessed 2026-12-30. Author abstract (PMID 42756738), primary ACS full-text snippets, CC BY-NC-ND 4.0 on primary PDF; factual independent arithmetic only.
+
+Gebrekidan et al. report ChCl-based methylurea/xylitol formulations uptake 0.21 g/g, with 61–65% release at 45°C. Conditional working capacity 0.1281–0.1365 g/g versus 0.048 g/g for the reported PPG–PEG mixture (96% release ×0.05 uptake). Despite a lower desorption fraction, the conditional capacity is 2.67–2.84×; exact matched variant and duration must be confirmed from full methods. This is released moisture, not guaranteed collected liquid or energy gain. FTIR found no detectable solvent peaks, which is method-limited and not complete water safety. Do not treat low regeneration temperature or detection as a full cost or zero-leaching proof.
+
+Conditional math and empirical measurement scope; religious/philosophical concepts are not physical evidence. Input `docs/aw_m03cc_deep_eutectic_working_capacity.json`. Reproduce `node --test scripts/aw_m03cc_deep_eutectic_working_capacity.test.mjs`. Tests validate the derived logic, not new field performance. Next: Obtain paired variant cycle times, metered heat/electricity, collected liquid and measured chemical/microbial quality.

@@ -1053,3 +1053,18 @@ Constanza Vargas, Fernando D. Alfaro, Diego Rivera, Nathalie Verbrugghe, María 
 
 ## AW-G03AY sources
 Mohammad Hoseinzade, Alimohammad Shirazadifar, Seyed Mehdi Nassiri, Mohammad Eslami & Mohammad Amin Nematollahi (2026), [primary source](https://doi.org/10.1016/j.rineng.2026.111846), accessed 2026-12-30. Publisher abstract and conclusion; original conditional cost model only, no source prices or local quote.
+
+## AW-M01BW sources
+José M. Molina & Concepción M. Escobar (2008), [primary source](https://www.fogquest.org/wp-content/uploads/2012/12/2008_Molina_Fog-Collection-in-Colombia.pdf#page=7), accessed 2026-12-30. Primary Die Erde 139 pp127–140, Table 2 and Figure 3 discussion pp132–134; numerical facts only, reuse rights unverified.
+
+## AW-M02BX sources
+Ali M. Ashour, Basim Sachet Atiyah, Osama Abd Al-Munaf Ibrahim, Moafaq K.S. Al-Ghezi, Hasan Qahtan Hussein, Saif Ali Kadhim, Farhan Lafta Rashid & Abdallah Bouabidi (publisher issue February 2027; preview accessed 30 Dec 2026), [primary source](https://doi.org/10.1016/j.desal.2026.121075), accessed 2026-12-30. Publisher preview and abstract, issue dated 2027; rights unverified. Citation and independent calculations only.
+
+## AW-M03CC sources
+Meles Zenawi Gebrekidan, Nozomi Ueyama, Arisa Fukatsu, Kenji Okada & Masahide Takahashi (2026), [primary source](https://doi.org/10.1021/acsomega.6c03094), accessed 2026-12-30. Author abstract (PMID 42756738), primary ACS full-text snippets, CC BY-NC-ND 4.0 on primary PDF; factual independent arithmetic only.
+
+## AW-M04BJ sources
+Katarzyna Wartalska, Anna Jurga, Martyna Grzegorzek & Bartosz Kaźmierczak (2026), [primary source](https://doi.org/10.1007/s11269-026-04935-2), accessed 2026-12-30. Open access publisher article, primary for its own systematic-review selection and analysis (not primary device measurements); subtype unverified; source facts only.
+
+## AW-G03AZ sources
+Ali M. Ashour, Basim Sachet Atiyah, Osama Abd Al-Munaf Ibrahim, Moafaq K.S. Al-Ghezi, Hasan Qahtan Hussein, Saif Ali Kadhim, Farhan Lafta Rashid & Abdallah Bouabidi (publisher issue February 2027; preview accessed 30 Dec 2026), [primary source](https://doi.org/10.1016/j.desal.2026.121075), accessed 2026-12-30. Publisher preview and abstract, issue dated 2027; rights unverified. Citation and independent calculations only.

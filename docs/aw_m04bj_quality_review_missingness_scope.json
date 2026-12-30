@@ -1,0 +1,27 @@
+{
+  "id": "AW-M04BJ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "IN_PROGRESS_SOURCE_AND_DERIVED",
+  "source": "https://doi.org/10.1007/s11269-026-04935-2",
+  "authors": "Katarzyna Wartalska, Anna Jurga, Martyna Grzegorzek & Bartosz Kaźmierczak (2026)",
+  "access": "2026-12-30",
+  "rights": "Open access publisher article, primary for its own systematic-review selection and analysis (not primary device measurements); subtype unverified; source facts only.",
+  "bibliometric_studies": 332,
+  "quality_studies": 32,
+  "numeric_quality_studies": 25,
+  "untreated_studies": 17,
+  "untreated_units": 23,
+  "turbidity_units": 9,
+  "turbidity_exceed": 6,
+  "derived": {
+    "quality_share": 0.0963855421686747,
+    "numeric_of_quality": 0.78125,
+    "observed_turbidity_rate": 0.6666666666666666,
+    "unknown_units": 14,
+    "logical_min": 0.2608695652173913,
+    "logical_max": 0.8695652173913043
+  },
+  "actual_device_prevalence": null,
+  "actual_litre_weighted_exceedance": null,
+  "accepted": null
+}

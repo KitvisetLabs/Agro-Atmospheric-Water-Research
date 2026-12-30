@@ -1,0 +1,31 @@
+{
+  "id": "AW-M03CC",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "IN_PROGRESS_SOURCE_AND_DERIVED",
+  "source": "https://doi.org/10.1021/acsomega.6c03094",
+  "authors": "Meles Zenawi Gebrekidan, Nozomi Ueyama, Arisa Fukatsu, Kenji Okada & Masahide Takahashi (2026)",
+  "access": "2026-12-30",
+  "rights": "Author abstract (PMID 42756738), primary ACS full-text snippets, CC BY-NC-ND 4.0 on primary PDF; factual independent arithmetic only.",
+  "uptake_g_g": 0.21,
+  "RH_pct": 40,
+  "T_C": 25,
+  "release_temp_C": 45,
+  "release_fraction_range": [
+    0.61,
+    0.65
+  ],
+  "PEG_uptake": 0.05,
+  "PEG_release_fraction": 0.96,
+  "derived": {
+    "working_capacity": [
+      0.1281,
+      0.1365
+    ],
+    "PEG_working_capacity": 0.048,
+    "ratio_min": 2.6687499999999997,
+    "ratio_max": 2.84375
+  },
+  "actual_liquid_collection_g_g": null,
+  "actual_cycle_energy": null,
+  "accepted": null
+}

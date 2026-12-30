@@ -782,3 +782,13 @@ Use [CITATION.cff](CITATION.cff) for the owner-led original research repository 
 - [AW-M04BI: Fog event clusters are not quality-approved volume](docs/AW_M04BI_ATACAMA_FOG_EVENT_WEIGHT_SCOPE.md) — Fog event clusters are not quality-approved volume.
 
 - [AW-G03AY: Recirculating TEC electricity-only accepted litre floor](docs/AW_G03AY_TEC_ACCEPTED_ELECTRICITY_FLOOR.md) — Recirculating TEC electricity-only accepted litre floor.
+
+- [AW-M01BW: Colombia fog-only dry-day versus all-day denominator](docs/AW_M01BW_COLOMBIA_DRY_DAY_RAIN_DECOMPOSITION.md) — Colombia fog-only dry-day versus all-day denominator.
+
+- [AW-M02BX: Surrogate one-day consistency versus model-year validation](docs/AW_M02BX_VCR_SURROGATE_DAY_VS_YEAR.md) — Surrogate one-day consistency versus model-year validation.
+
+- [AW-M03CC: Liquid eutectic sorbent net working capacity gate](docs/AW_M03CC_DEEP_EUTECTIC_WORKING_CAPACITY.md) — Liquid eutectic sorbent net working capacity gate.
+
+- [AW-M04BJ: Quality literature denominator and missing turbidity evidence](docs/AW_M04BJ_QUALITY_REVIEW_MISSINGNESS_SCOPE.md) — Quality literature denominator and missing turbidity evidence.
+
+- [AW-G03AZ: Modeled schedule electricity savings versus fixed cost crossover](docs/AW_G03AZ_VCR_SCHEDULE_FIXED_COST_CROSSOVER.md) — Modeled schedule electricity savings versus fixed cost crossover.

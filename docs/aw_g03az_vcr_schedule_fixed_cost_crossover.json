@@ -1,0 +1,26 @@
+{
+  "id": "AW-G03AZ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "IN_PROGRESS_SOURCE_AND_DERIVED",
+  "source": "https://doi.org/10.1016/j.desal.2026.121075",
+  "authors": "Ali M. Ashour, Basim Sachet Atiyah, Osama Abd Al-Munaf Ibrahim, Moafaq K.S. Al-Ghezi, Hasan Qahtan Hussein, Saif Ali Kadhim, Farhan Lafta Rashid & Abdallah Bouabidi (publisher issue February 2027; preview accessed 30 Dec 2026)",
+  "access": "2026-12-30",
+  "rights": "Publisher preview and abstract, issue dated 2027; rights unverified. Citation and independent calculations only.",
+  "annual_base_L": 1040.3,
+  "annual_base_kWh": 2899.56,
+  "modeled_retained_fraction": 0.9339,
+  "modeled_scheduled_SEC": 1.94,
+  "modeled_runtime_fraction": 0.65,
+  "synthetic_tariff_THB_kWh": 4,
+  "derived": {
+    "schedule_L": 971.5361699999999,
+    "schedule_kWh": 1884.7801697999996,
+    "energy_save_kWh": 1014.7798302000003,
+    "base_SEC": 2.7872344516005,
+    "equal_annual_fixed_cost_crossover_THB": 49810.52430862328
+  },
+  "actual_annual_q": null,
+  "actual_equal_fixed_cost": null,
+  "actual_tariff": null,
+  "actual_LCOW": null
+}

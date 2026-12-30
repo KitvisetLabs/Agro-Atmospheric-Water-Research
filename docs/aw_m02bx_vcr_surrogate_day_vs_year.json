@@ -1,0 +1,25 @@
+{
+  "id": "AW-M02BX",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "IN_PROGRESS_SOURCE_AND_DERIVED",
+  "source": "https://doi.org/10.1016/j.desal.2026.121075",
+  "authors": "Ali M. Ashour, Basim Sachet Atiyah, Osama Abd Al-Munaf Ibrahim, Moafaq K.S. Al-Ghezi, Hasan Qahtan Hussein, Saif Ali Kadhim, Farhan Lafta Rashid & Abdallah Bouabidi (publisher issue February 2027; preview accessed 30 Dec 2026)",
+  "access": "2026-12-30",
+  "rights": "Publisher preview and abstract, issue dated 2027; rights unverified. Citation and independent calculations only.",
+  "day_measured_L": 2.4,
+  "EES_overprediction_pct": 7.28,
+  "surrogate_overprediction_pct": 0.53,
+  "ANN_RMSE_ml_h": 1.724,
+  "poly_RMSE_ml_h": 4.233,
+  "annual_sim_L": 1040.3,
+  "annual_sim_E_kWh": 2899.56,
+  "derived": {
+    "EES_day_L": 2.5747199999999997,
+    "surrogate_day_L": 2.41272,
+    "day_abs_error_reduction_fraction": 0.9271978021978022,
+    "annual_SEC": 2.7872344516005
+  },
+  "actual_annual_L": null,
+  "actual_annual_kWh": null,
+  "accepted": null
+}

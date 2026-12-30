@@ -1101,3 +1101,18 @@
 
 ## 2026-12-30 — AW-G03AY Recirculating TEC electricity-only accepted litre floor
 - [Recirculating TEC electricity-only accepted litre floor](docs/AW_G03AY_TEC_ACCEPTED_ELECTRICITY_FLOOR.md): Hoseinzade et al.'s 5.95 kWh/L gross SEC is an experimental comparator, not farm-ready cost. Reproduce with dedicated test; unknown accepted output held.
+
+## 2026-12-30 — AW-M01BW Colombia fog-only dry-day versus all-day denominator
+- [Colombia fog-only dry-day versus all-day denominator](docs/AW_M01BW_COLOMBIA_DRY_DAY_RAIN_DECOMPOSITION.md): Molina and Escobar report SFC10 June mixed all-days mean 5.3 L/m²/day versus 5.0 on days without rain. Reproduce with dedicated test; actual accepted output remains unknown.
+
+## 2026-12-30 — AW-M02BX Surrogate one-day consistency versus model-year validation
+- [Surrogate one-day consistency versus model-year validation](docs/AW_M02BX_VCR_SURROGATE_DAY_VS_YEAR.md): Ashour et al. Reproduce with dedicated test; actual accepted output remains unknown.
+
+## 2026-12-30 — AW-M03CC Liquid eutectic sorbent net working capacity gate
+- [Liquid eutectic sorbent net working capacity gate](docs/AW_M03CC_DEEP_EUTECTIC_WORKING_CAPACITY.md): Gebrekidan et al. Reproduce with dedicated test; actual accepted output remains unknown.
+
+## 2026-12-30 — AW-M04BJ Quality literature denominator and missing turbidity evidence
+- [Quality literature denominator and missing turbidity evidence](docs/AW_M04BJ_QUALITY_REVIEW_MISSINGNESS_SCOPE.md): Wartalska et al. Reproduce with dedicated test; actual accepted output remains unknown.
+
+## 2026-12-30 — AW-G03AZ Modeled schedule electricity savings versus fixed cost crossover
+- [Modeled schedule electricity savings versus fixed cost crossover](docs/AW_G03AZ_VCR_SCHEDULE_FIXED_COST_CROSSOVER.md): Ashour et al. Reproduce with dedicated test; actual accepted output remains unknown.
