@@ -755,3 +755,13 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-G03AX IN_PROGRESS: [Heat recovery cycle energy versus accepted delivery](docs/AW_G03AX_HEAT_RECOVERY_ACCEPTED_BREAK_EVEN.md); measure accepted output in both 4h desorption runs, ancillary energy and cost.
 
 - AW-FOUNDATIONS IN_PROGRESS: [Owner research continuity](RESEARCH_CONTINUITY.md), advance all program lanes; compare official model evidence and analytical baselines.
+
+- AW-M01BV IN_PROGRESS: [Fiber morphology and projected-area denominator](docs/AW_M01BV_FOG_FIBER_GEOMETRY_CONFOUND.md); Obtain equal exposed area, input fog mass, drained mass and repetition; test same geometry before and after surface treatment.
+
+- AW-M02BW IN_PROGRESS: [TEC recovery optimum versus yield optimum](docs/AW_M02BW_TEC_RECIRCULATION_RECOVERY_SCOPE.md); Read exact full table and meter boundary, matched control at each setting, treatment and lifetime price.
+
+- AW-M03CB IN_PROGRESS: [December aerogel field area-hour identifiability](docs/AW_M03CB_CELLULOSE_AEROGEL_AREA_HOURS.md); Read apparatus area and actual time basis, collection/lithium assay, power and water acceptance, exact LCA functional unit.
+
+- AW-M04BI IN_PROGRESS: [Fog event clusters are not quality-approved volume](docs/AW_M04BI_ATACAMA_FOG_EVENT_WEIGHT_SCOPE.md); Obtain event-level measured volumes, laboratory data and intended-use decision criteria; no assumption dilute equals safe.
+
+- AW-G03AY IN_PROGRESS: [Recirculating TEC electricity-only accepted litre floor](docs/AW_G03AY_TEC_ACCEPTED_ELECTRICITY_FLOOR.md); Meter actual accepted delivery, electricity, reject handling, capital and age; obtain farmer-paid tariff and quality matched comparator.

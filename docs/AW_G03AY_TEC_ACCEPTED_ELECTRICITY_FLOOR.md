@@ -1,0 +1,7 @@
+# AW-G03AY — Recirculating TEC electricity-only accepted litre floor
+
+Research owner: Kanutsanan Pongpanna. IN_PROGRESS. Mohammad Hoseinzade, Alimohammad Shirazadifar, Seyed Mehdi Nassiri, Mohammad Eslami & Mohammad Amin Nematollahi (2026), [primary source](https://doi.org/10.1016/j.rineng.2026.111846), accessed 2026-12-30. Publisher abstract and conclusion; original conditional cost model only, no source prices or local quote.
+
+Hoseinzade et al.'s 5.95 kWh/L gross SEC is an experimental comparator, not farm-ready cost. For hypothetical paid 4 THB/kWh (not a current tariff quotation), electricity-only marginal floor is 23.8 THB/gross L, 29.75 at 80% accepted, 47.6 at 50%; zero accepted output gives no finite cost. This excludes all CAPEX, monitoring/treatment, storage, transport, maintenance and variable operating hours. Benefit from higher recovery does not by itself lower paid accepted cost. Compare matched conditions and quality, not the separate maximum recovery point. No tariff or market recommendation.
+
+Mathematical conditional comparisons and physical/chemical measurement boundaries apply; religious and other disciplines are not treated as empirical evidence. Input `docs/aw_g03ay_tec_accepted_electricity_floor.json`. Reproduce `node --test scripts/aw_g03ay_tec_accepted_electricity_floor.test.mjs`. Tests validate arithmetic, not field performance. Next: Meter actual accepted delivery, electricity, reject handling, capital and age; obtain farmer-paid tariff and quality matched comparator.

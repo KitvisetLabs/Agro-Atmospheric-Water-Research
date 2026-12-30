@@ -1,0 +1,28 @@
+{
+  "id": "AW-G03AY",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "IN_PROGRESS_SOURCE_AND_DERIVED",
+  "source": "https://doi.org/10.1016/j.rineng.2026.111846",
+  "authors": "Mohammad Hoseinzade, Alimohammad Shirazadifar, Seyed Mehdi Nassiri, Mohammad Eslami & Mohammad Amin Nematollahi (2026)",
+  "access": "2026-12-30",
+  "rights": "Publisher abstract and conclusion; original conditional cost model only, no source prices or local quote.",
+  "gross_SEC_kWh_L": 5.95,
+  "synthetic_tariff_THB_kWh": 4,
+  "synthetic_accepted_fractions": [
+    1,
+    0.8,
+    0.5,
+    0
+  ],
+  "derived": {
+    "electricity_floor_THB_L": [
+      23.8,
+      29.75,
+      47.6,
+      null
+    ]
+  },
+  "actual_tariff": null,
+  "actual_accepted_fraction": null,
+  "actual_LCOW": null
+}

@@ -1038,3 +1038,18 @@ Zabalketa, ICO, WaterFoundation & Munich Re Foundation, [2024 primary report](ht
 
 ## AW-G03AX sources
 Weng, Wang, Pan & Ge (2024), [publisher abstract](https://doi.org/10.1016/j.enconman.2024.119085); numerical facts, independent calculation, no article redistribution.
+
+## AW-M01BV sources
+Musaddaq Azeem, Nesrine Amor, Michal Petru, Jakub Wiener & Muhammad Tayyab Noman (2025), [primary source](https://doi.org/10.1016/j.chaos.2025.116625), accessed 2026-12-30. Publisher abstract and method/figure snippets; redistribution rights unverified; original arithmetic only.
+
+## AW-M02BW sources
+Mohammad Hoseinzade, Alimohammad Shirazadifar, Seyed Mehdi Nassiri, Mohammad Eslami & Mohammad Amin Nematollahi (2026), [primary source](https://doi.org/10.1016/j.rineng.2026.111846), accessed 2026-12-30. Publisher abstract and conclusion snippets; Creative Commons indicated, subtype not independently confirmed; factual use only.
+
+## AW-M03CB sources
+Hongbin Yang, Wei Li, Liyu Zhu, Yinjiao Tang, Xiaomin Li, Xinmeng An, Ting Xu, Lin Dai, Chuanling Si & Kai Zhang (2026), [primary source](https://doi.org/10.1002/anie-26-25078), accessed 2026-12-30. Author abstract, publisher PDF preview and PubMed 43164852; full reuse rights unverified, no source text/figures imported.
+
+## AW-M04BI sources
+Constanza Vargas, Fernando D. Alfaro, Diego Rivera, Nathalie Verbrugghe, María del Pilar Fernández Murillo, Pablo Osses & Camilo del Rio (2026 preprint), [primary source](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7232994), accessed 2026-12-30. Author SSRN preprint PDF abstract; no peer review established; no source text/table reused.
+
+## AW-G03AY sources
+Mohammad Hoseinzade, Alimohammad Shirazadifar, Seyed Mehdi Nassiri, Mohammad Eslami & Mohammad Amin Nematollahi (2026), [primary source](https://doi.org/10.1016/j.rineng.2026.111846), accessed 2026-12-30. Publisher abstract and conclusion; original conditional cost model only, no source prices or local quote.

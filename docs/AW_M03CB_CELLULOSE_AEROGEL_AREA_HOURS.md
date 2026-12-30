@@ -1,0 +1,7 @@
+# AW-M03CB — December aerogel field area-hour identifiability
+
+Research owner: Kanutsanan Pongpanna. IN_PROGRESS. Hongbin Yang, Wei Li, Liyu Zhu, Yinjiao Tang, Xiaomin Li, Xinmeng An, Ting Xu, Lin Dai, Chuanling Si & Kai Zhang (2026), [primary source](https://doi.org/10.1002/anie-26-25078), accessed 2026-12-30. Author abstract, publisher PDF preview and PubMed 43164852; full reuse rights unverified, no source text/figures imported.
+
+Yang et al. published online 10 Dec 2026, reporting 61.66 g collected during 13 consecutive outdoor days, normalized 21.37 g/m²/h. Observed calendar average is 4.743 g per device per day; implied area×hours is 2.885 m²·h if the numerator and flux are paired. If 312 calendar hours, implied area 0.009247 m²; if eight hours/day, 0.027742 m². Neither scenario identifies the actual device area or active collection hours. Separate 1.0 g/g at 45% RH and stable uptake after 50 cycles are material tests, not year-round collected output or zero leaching. Seed irrigation and LCA mentioned but details unavailable; no local agronomic or potable claim.
+
+Mathematical conditional comparisons and physical/chemical measurement boundaries apply; religious and other disciplines are not treated as empirical evidence. Input `docs/aw_m03cb_cellulose_aerogel_area_hours.json`. Reproduce `node --test scripts/aw_m03cb_cellulose_aerogel_area_hours.test.mjs`. Tests validate arithmetic, not field performance. Next: Read apparatus area and actual time basis, collection/lithium assay, power and water acceptance, exact LCA functional unit.

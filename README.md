@@ -772,3 +772,13 @@ Use [CITATION.cff](CITATION.cff) for the owner-led original research repository 
 
 ## Owner research continuity (30 Dec 2026)
 - [Cross-disciplinary directions and model intake](RESEARCH_CONTINUITY.md) — machine-first water research, source and license gates, reproducible handoff.
+
+- [AW-M01BV: Fiber morphology and projected-area denominator](docs/AW_M01BV_FOG_FIBER_GEOMETRY_CONFOUND.md) — Fiber morphology and projected-area denominator.
+
+- [AW-M02BW: TEC recovery optimum versus yield optimum](docs/AW_M02BW_TEC_RECIRCULATION_RECOVERY_SCOPE.md) — TEC recovery optimum versus yield optimum.
+
+- [AW-M03CB: December aerogel field area-hour identifiability](docs/AW_M03CB_CELLULOSE_AEROGEL_AREA_HOURS.md) — December aerogel field area-hour identifiability.
+
+- [AW-M04BI: Fog event clusters are not quality-approved volume](docs/AW_M04BI_ATACAMA_FOG_EVENT_WEIGHT_SCOPE.md) — Fog event clusters are not quality-approved volume.
+
+- [AW-G03AY: Recirculating TEC electricity-only accepted litre floor](docs/AW_G03AY_TEC_ACCEPTED_ELECTRICITY_FLOOR.md) — Recirculating TEC electricity-only accepted litre floor.

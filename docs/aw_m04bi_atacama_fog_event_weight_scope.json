@@ -1,0 +1,31 @@
+{
+  "id": "AW-M04BI",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "IN_PROGRESS_SOURCE_AND_DERIVED",
+  "source": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7232994",
+  "authors": "Constanza Vargas, Fernando D. Alfaro, Diego Rivera, Nathalie Verbrugghe, María del Pilar Fernández Murillo, Pablo Osses & Camilo del Rio (2026 preprint)",
+  "access": "2026-12-30",
+  "rights": "Author SSRN preprint PDF abstract; no peer review established; no source text/table reused.",
+  "event_count": 28,
+  "cluster_counts": {
+    "dilute": 19,
+    "enriched": 6,
+    "buffered": 3
+  },
+  "parameters": [
+    "alkalinity",
+    "hardness",
+    "pH",
+    "phosphate",
+    "ammonium",
+    "nitrite",
+    "nitrate"
+  ],
+  "derived": {
+    "dilute_event_fraction": 0.6785714285714286,
+    "synthetic_dilute_volume_fraction_low": 0.1743119266055046,
+    "synthetic_dilute_volume_fraction_high": 0.9547738693467337
+  },
+  "actual_volume_fraction": null,
+  "accepted": null
+}

@@ -1,0 +1,21 @@
+{
+  "id": "AW-M01BV",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "IN_PROGRESS_SOURCE_AND_DERIVED",
+  "source": "https://doi.org/10.1016/j.chaos.2025.116625",
+  "authors": "Musaddaq Azeem, Nesrine Amor, Michal Petru, Jakub Wiener & Muhammad Tayyab Noman (2025)",
+  "access": "2026-12-30",
+  "rights": "Publisher abstract and method/figure snippets; redistribution rights unverified; original arithmetic only.",
+  "diameter_um": {
+    "mono": 150,
+    "spun": 200,
+    "multi": 220
+  },
+  "derived": {
+    "spun_over_mono": 1.3333333333333333,
+    "multi_over_mono": 1.4666666666666666
+  },
+  "field_yield": null,
+  "matched_projected_area_yield": null,
+  "accepted": null
+}

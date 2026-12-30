@@ -1,0 +1,25 @@
+{
+  "id": "AW-M02BW",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "IN_PROGRESS_SOURCE_AND_DERIVED",
+  "source": "https://doi.org/10.1016/j.rineng.2026.111846",
+  "authors": "Mohammad Hoseinzade, Alimohammad Shirazadifar, Seyed Mehdi Nassiri, Mohammad Eslami & Mohammad Amin Nematollahi (2026)",
+  "access": "2026-12-30",
+  "rights": "Publisher abstract and conclusion snippets; Creative Commons indicated, subtype not independently confirmed; factual use only.",
+  "T_C": 30,
+  "RH_pct": 80,
+  "max_yield_ml_h": 15,
+  "max_yield_gate_pct": 75,
+  "max_yield_V": 12,
+  "recovery_at_max_yield_pct": 21.96,
+  "max_recovery_pct": 28.9,
+  "max_recovery_gate_pct": 25,
+  "SEC_kWh_L": 5.95,
+  "derived": {
+    "inlet_water_equiv_ml_h": 68.30601092896175,
+    "power_W": 89.25,
+    "recovery_delta_pp": 6.939999999999998
+  },
+  "accepted": null,
+  "actual_long_run": null
+}

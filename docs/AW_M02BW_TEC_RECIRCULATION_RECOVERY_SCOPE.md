@@ -1,0 +1,7 @@
+# AW-M02BW — TEC recovery optimum versus yield optimum
+
+Research owner: Kanutsanan Pongpanna. IN_PROGRESS. Mohammad Hoseinzade, Alimohammad Shirazadifar, Seyed Mehdi Nassiri, Mohammad Eslami & Mohammad Amin Nematollahi (2026), [primary source](https://doi.org/10.1016/j.rineng.2026.111846), accessed 2026-12-30. Publisher abstract and conclusion snippets; Creative Commons indicated, subtype not independently confirmed; factual use only.
+
+Hoseinzade et al. distinguish 15 mL/h at 12 V and 75% gate from 28.9% maximum recovery at 25% gate. At the maximum-yield point recovery is 21.96% and reported SEC 5.95 kWh/L; if SEC is paired with this point as the abstract suggests, implied electric power is 89.25 W and incoming water equivalent 68.306 mL/h. Combining maximum yield with the maximum recovery at another gate gives a false implied inlet flow. Authors' conclusion reports no significant increase in total yield or SWY/SEC relative to control, despite recovery improvement. This is controlled gross condensate, not sustained or accepted delivery.
+
+Mathematical conditional comparisons and physical/chemical measurement boundaries apply; religious and other disciplines are not treated as empirical evidence. Input `docs/aw_m02bw_tec_recirculation_recovery_scope.json`. Reproduce `node --test scripts/aw_m02bw_tec_recirculation_recovery_scope.test.mjs`. Tests validate arithmetic, not field performance. Next: Read exact full table and meter boundary, matched control at each setting, treatment and lifetime price.

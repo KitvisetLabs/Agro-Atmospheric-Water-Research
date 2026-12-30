@@ -1086,3 +1086,18 @@
 
 ## 2026-12-30 — Owner cross-disciplinary research foundation
 - [Research continuity](RESEARCH_CONTINUITY.md): all disciplines mapped to water mechanism, net usable yield, actual cost and farm rights. Candidate model intake only, no model execution or claim of potable water.
+
+## 2026-12-30 — AW-M01BV Fiber morphology and projected-area denominator
+- [Fiber morphology and projected-area denominator](docs/AW_M01BV_FOG_FIBER_GEOMETRY_CONFOUND.md): Azeem et al. Reproduce with dedicated test; unknown accepted output held.
+
+## 2026-12-30 — AW-M02BW TEC recovery optimum versus yield optimum
+- [TEC recovery optimum versus yield optimum](docs/AW_M02BW_TEC_RECIRCULATION_RECOVERY_SCOPE.md): Hoseinzade et al. Reproduce with dedicated test; unknown accepted output held.
+
+## 2026-12-30 — AW-M03CB December aerogel field area-hour identifiability
+- [December aerogel field area-hour identifiability](docs/AW_M03CB_CELLULOSE_AEROGEL_AREA_HOURS.md): Yang et al. Reproduce with dedicated test; unknown accepted output held.
+
+## 2026-12-30 — AW-M04BI Fog event clusters are not quality-approved volume
+- [Fog event clusters are not quality-approved volume](docs/AW_M04BI_ATACAMA_FOG_EVENT_WEIGHT_SCOPE.md): Vargas et al. Reproduce with dedicated test; unknown accepted output held.
+
+## 2026-12-30 — AW-G03AY Recirculating TEC electricity-only accepted litre floor
+- [Recirculating TEC electricity-only accepted litre floor](docs/AW_G03AY_TEC_ACCEPTED_ELECTRICITY_FLOOR.md): Hoseinzade et al.'s 5.95 kWh/L gross SEC is an experimental comparator, not farm-ready cost. Reproduce with dedicated test; unknown accepted output held.
