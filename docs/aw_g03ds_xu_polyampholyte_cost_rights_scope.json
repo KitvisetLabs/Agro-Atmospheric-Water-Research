@@ -1,0 +1,19 @@
+{
+  "id": "AW-G03DS",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Wan-Chuan Xu, Rui Jin, Wei-Wei Fang et al. (16 Dec 2026, article in press; 21 author names on PDF p1)",
+  "source": "https://doi.org/10.1038/s41467-026-79345-4",
+  "article_in_press": "https://www.nature.com/articles/s41467-026-79345-4.pdf#page=1",
+  "rights": "PDF CC BY-NC-ND4.0 https://creativecommons.org/licenses/by-nc-nd/4.0/; only factual bibliographic/numerical values and independent original arithmetic, no source expression, adapted figures, methods, code or patent implementation copied. Patent disclosure CN119633779B; not open source.",
+  "access": "2026-12-31 ICT",
+  "reported_sorbent_usd_kg": 3.46,
+  "approx_loading_kg": 0.11,
+  "conditional_sorbent_only_usd": 0.3806,
+  "reported_sec_kwh_l": 6.43,
+  "synthetic_tariff_usd_kwh": 0.1,
+  "conditional_energy_only_usd_l": 0.643,
+  "patent_declared": "CN119633779B",
+  "actual_paid_lcow": null,
+  "accepted": null
+}

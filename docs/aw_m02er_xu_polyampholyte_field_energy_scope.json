@@ -1,0 +1,17 @@
+{
+  "id": "AW-M02ER",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Wan-Chuan Xu, Rui Jin, Wei-Wei Fang et al. (16 Dec 2026, article in press; 21 author names on PDF p1)",
+  "source": "https://doi.org/10.1038/s41467-026-79345-4",
+  "article_in_press": "https://www.nature.com/articles/s41467-026-79345-4.pdf#page=1",
+  "rights": "PDF CC BY-NC-ND4.0 https://creativecommons.org/licenses/by-nc-nd/4.0/; only factual bibliographic/numerical values and independent original arithmetic, no source expression, adapted figures, methods, code or patent implementation copied. Patent disclosure CN119633779B; not open source.",
+  "access": "2026-12-31 ICT",
+  "field_collected_l": 1.162,
+  "reported_energy_kwh_l": 6.43,
+  "conditional_day_energy_kwh": 7.471659999999999,
+  "reported_volume_yield_l_m3_day": 4.98,
+  "conditional_device_volume_m3": 0.2333333333333333,
+  "actual_energy_submeter_rows": null,
+  "accepted": null
+}
