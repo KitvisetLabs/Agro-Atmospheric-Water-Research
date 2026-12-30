@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "3a2060970348d560937510df1c1182a9f48877c5",
-  "coverage": "369 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "95deb84b167e432f929e25f29969189472ef82af",
+  "coverage": "374 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -4442,6 +4442,66 @@
       ],
       "scripts": [
         "scripts/aw_g03be_bakri_cost_volume_comparator_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01CC",
+      "program": "AW-M01",
+      "document": "docs/AW_M01CC_HUANG_SLIPPERY_DEW_AREA_TIME_SCOPE.md",
+      "records": [
+        "docs/aw_m01cc_huang_slippery_dew_area_time_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01cc_huang_slippery_dew_area_time_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02CD",
+      "program": "AW-M02",
+      "document": "docs/AW_M02CD_PARRA_DEW_SLIDE_VS_TOTAL_SCOPE.md",
+      "records": [
+        "docs/aw_m02cd_parra_dew_slide_vs_total_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02cd_parra_dew_slide_vs_total_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03CI",
+      "program": "AW-M03",
+      "document": "docs/AW_M03CI_CHENG_OPEN_AIR_NET_DAY_SCOPE.md",
+      "records": [
+        "docs/aw_m03ci_cheng_open_air_net_day_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03ci_cheng_open_air_net_day_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04BP",
+      "program": "AW-M04",
+      "document": "docs/AW_M04BP_STANLEY_THESIS_GUIDANCE_DENOMINATOR.md",
+      "records": [
+        "docs/aw_m04bp_stanley_thesis_guidance_denominator.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04bp_stanley_thesis_guidance_denominator.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03BF",
+      "program": "AW-G03",
+      "document": "docs/AW_G03BF_FOGQUEST_PAID_LABOR_COST_SCOPE.md",
+      "records": [
+        "docs/aw_g03bf_fogquest_paid_labor_cost_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03bf_fogquest_paid_labor_cost_scope.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -10834,6 +10894,131 @@
         "actual_LCOW",
         "accepted"
       ]
+    },
+    {
+      "path": "docs/aw_m01cc_huang_slippery_dew_area_time_scope.json",
+      "blob": "0ee11eb34903e303331a32e07c5c380bf80a3ecd",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "version",
+        "outdoor_volume_ml",
+        "outdoor_surface_m2",
+        "outdoor_hours",
+        "outdoor_RH_range",
+        "reported_outdoor_g_m2",
+        "other_95RH_g_m2_h",
+        "derived",
+        "actual_field_daily_L_m2",
+        "actual_quality",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_m02cd_parra_dew_slide_vs_total_scope.json",
+      "blob": "278fc6f1b35832c886e75d497ba39d422c52fdaa",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "experiment_h",
+        "replicates_at_least",
+        "REF",
+        "Dupont",
+        "Plasma",
+        "Shydrophilic",
+        "collection_detection_g",
+        "derived",
+        "actual_matched_field_yield",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_m03ci_cheng_open_air_net_day_scope.json",
+      "blob": "ed36aa4dcd67134688b6a553f1e6ae43dc5fe972",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "observed_days",
+        "reported_example_calendar_h",
+        "observed_night_h",
+        "observed_day_growth_h",
+        "reported_net_g_m2_day",
+        "reported_active_g_m2_h_above",
+        "reported_gain_vs_flat_pct",
+        "reported_gain_vs_Al_pct",
+        "derived",
+        "actual_gross_before_evaporation",
+        "actual_annual_yield",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_m04bp_stanley_thesis_guidance_denominator.json",
+      "blob": "aee31d673e9c49eb2e8b27d7fcf61f30ebfa67f4",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "source_type",
+        "culturable_CFUmL_range",
+        "chemical_sample_n",
+        "phenotypes",
+        "reported_barium_mean_mg_L",
+        "reported_abstract_claim",
+        "EPA_barium_MCL_mg_L",
+        "epa_source",
+        "derived",
+        "actual_barium_max",
+        "actual_exceedance_count",
+        "actual_species_identification",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_g03bf_fogquest_paid_labor_cost_scope.json",
+      "blob": "4e50ee78682c340f476bf7376ad90ffed7cbefb8",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_area_m2",
+        "reported_typical_L_day",
+        "reported_capex_USD",
+        "reported_possible_life_y",
+        "reported_village_L_day",
+        "reported_village_USD",
+        "source_labor",
+        "synthetic_added_paid_labor_USD",
+        "synthetic_acceptance",
+        "derived",
+        "actual_paid_cost",
+        "actual_accepted_lifetime_L",
+        "actual_LCOW",
+        "accepted"
+      ]
     }
   ],
   "snapshot_blob_index": {
@@ -11952,6 +12137,21 @@
     "scripts/aw_m04bo_merlet_diesel_stress_endpoint_scope.test.mjs": "bb36a9113327735a0e988fbb9f86e4af5e13ee00",
     "docs/AW_G03BE_BAKRI_COST_VOLUME_COMPARATOR_SCOPE.md": "c66aaf56b87cbaf8c06e091d19272861ecaf98cf",
     "docs/aw_g03be_bakri_cost_volume_comparator_scope.json": "802d1bf74438821157dfaaf7d5447b3df7191ab1",
-    "scripts/aw_g03be_bakri_cost_volume_comparator_scope.test.mjs": "18bdbc819d92d33a2e510a70874885fd6f51f7d5"
+    "scripts/aw_g03be_bakri_cost_volume_comparator_scope.test.mjs": "18bdbc819d92d33a2e510a70874885fd6f51f7d5",
+    "docs/AW_M01CC_HUANG_SLIPPERY_DEW_AREA_TIME_SCOPE.md": "34acea56e3bdb868ed890b9d6aa249716aaefbcc",
+    "docs/aw_m01cc_huang_slippery_dew_area_time_scope.json": "0ee11eb34903e303331a32e07c5c380bf80a3ecd",
+    "scripts/aw_m01cc_huang_slippery_dew_area_time_scope.test.mjs": "b22a414f9a88b6e23019fb1c80c2a4886d6b13b9",
+    "docs/AW_M02CD_PARRA_DEW_SLIDE_VS_TOTAL_SCOPE.md": "bd3667ed14af15fbb6bab3b0c967f53160ccf3c0",
+    "docs/aw_m02cd_parra_dew_slide_vs_total_scope.json": "278fc6f1b35832c886e75d497ba39d422c52fdaa",
+    "scripts/aw_m02cd_parra_dew_slide_vs_total_scope.test.mjs": "cd313386a94d843746168bb4d775d858bcb98a87",
+    "docs/AW_M03CI_CHENG_OPEN_AIR_NET_DAY_SCOPE.md": "d5fae119286cb683662391b7c1c3411499983687",
+    "docs/aw_m03ci_cheng_open_air_net_day_scope.json": "ed36aa4dcd67134688b6a553f1e6ae43dc5fe972",
+    "scripts/aw_m03ci_cheng_open_air_net_day_scope.test.mjs": "5f45d10d860b421469aca074286f040f4004568f",
+    "docs/AW_M04BP_STANLEY_THESIS_GUIDANCE_DENOMINATOR.md": "d86767f3c1133b51be9588691449df0d90b2f09e",
+    "docs/aw_m04bp_stanley_thesis_guidance_denominator.json": "aee31d673e9c49eb2e8b27d7fcf61f30ebfa67f4",
+    "scripts/aw_m04bp_stanley_thesis_guidance_denominator.test.mjs": "5975e312474f01b583ad9d329e4945a4c1341377",
+    "docs/AW_G03BF_FOGQUEST_PAID_LABOR_COST_SCOPE.md": "adabde1f9b8e246d8d364f1b948e0fbc84aafb3a",
+    "docs/aw_g03bf_fogquest_paid_labor_cost_scope.json": "4e50ee78682c340f476bf7376ad90ffed7cbefb8",
+    "scripts/aw_g03bf_fogquest_paid_labor_cost_scope.test.mjs": "df593d46e721fa8298dc5056adc687f5aebb4fac"
   }
 }
