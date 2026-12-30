@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "bc6b54f9e766fd1751c36e2666602df2b8c8792c",
-  "coverage": "695 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "113b9dfeaecf5d31e4cd01120c4ccd5a5ca79602",
+  "coverage": "700 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -8354,6 +8354,66 @@
       ],
       "scripts": [
         "scripts/aw_g03dr_savchenko_fog_data_access_hold.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01EP",
+      "program": "AW-M01",
+      "document": "docs/AW_M01EP_XU_POLYAMPHOLYTE_THEORY_FIELD_SCOPE.md",
+      "records": [
+        "docs/aw_m01ep_xu_polyampholyte_theory_field_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01ep_xu_polyampholyte_theory_field_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02ER",
+      "program": "AW-M02",
+      "document": "docs/AW_M02ER_XU_POLYAMPHOLYTE_FIELD_ENERGY_SCOPE.md",
+      "records": [
+        "docs/aw_m02er_xu_polyampholyte_field_energy_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02er_xu_polyampholyte_field_energy_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03EV",
+      "program": "AW-M03",
+      "document": "docs/AW_M03EV_XU_POLYAMPHOLYTE_RH_VERSION_SCOPE.md",
+      "records": [
+        "docs/aw_m03ev_xu_polyampholyte_rh_version_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03ev_xu_polyampholyte_rh_version_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04EC",
+      "program": "AW-M04",
+      "document": "docs/AW_M04EC_XU_POLYAMPHOLYTE_LITHIUM_QUALITY_SCOPE.md",
+      "records": [
+        "docs/aw_m04ec_xu_polyampholyte_lithium_quality_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04ec_xu_polyampholyte_lithium_quality_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03DS",
+      "program": "AW-G03",
+      "document": "docs/AW_G03DS_XU_POLYAMPHOLYTE_COST_RIGHTS_SCOPE.md",
+      "records": [
+        "docs/aw_g03ds_xu_polyampholyte_cost_rights_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03ds_xu_polyampholyte_cost_rights_scope.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -22201,6 +22261,122 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01ep_xu_polyampholyte_theory_field_scope.json",
+      "blob": "5a6290e5b172aaaf819bb7764c6163729636730f",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "article_in_press",
+        "rights",
+        "access",
+        "rh_pct",
+        "theory_l_kg_day",
+        "gram_test_l_kg_day",
+        "field_l_day",
+        "field_l_kg_day",
+        "approx_field_sorbent_kg",
+        "conditional_field_theory_ratio",
+        "actual_same_condition_recovery",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02er_xu_polyampholyte_field_energy_scope.json",
+      "blob": "c592ff984d0e4745796b3205306a0c57a23c2ea7",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "article_in_press",
+        "rights",
+        "access",
+        "field_collected_l",
+        "reported_energy_kwh_l",
+        "conditional_day_energy_kwh",
+        "reported_volume_yield_l_m3_day",
+        "conditional_device_volume_m3",
+        "actual_energy_submeter_rows",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03ev_xu_polyampholyte_rh_version_scope.json",
+      "blob": "1d9d1fc2be43391a09a091fe8e99529bea698538",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "article_in_press",
+        "rights",
+        "access",
+        "aip_abstract_rh_pct",
+        "publisher_index_rh_pct",
+        "pdf_body_rh_pct",
+        "field_temp_c",
+        "conditional_label_gap_pp",
+        "theory_30rh_cycles",
+        "conditional_minutes_per_cycle",
+        "actual_raw_weather",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04ec_xu_polyampholyte_lithium_quality_scope.json",
+      "blob": "69895481960f0aed66ea73cd51e14a59453e8981",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "article_in_press",
+        "rights",
+        "access",
+        "reported_li_ppm",
+        "author_referenced_screening_ppm",
+        "conditional_ratio",
+        "reported_test_scope",
+        "actual_field_full_panel",
+        "actual_local_potability",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03ds_xu_polyampholyte_cost_rights_scope.json",
+      "blob": "11bb9a9c3aa7e1a729f546a7aeb9a28d48c84f7e",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "article_in_press",
+        "rights",
+        "access",
+        "reported_sorbent_usd_kg",
+        "approx_loading_kg",
+        "conditional_sorbent_only_usd",
+        "reported_sec_kwh_l",
+        "synthetic_tariff_usd_kwh",
+        "conditional_energy_only_usd_l",
+        "patent_declared",
+        "actual_paid_lcow",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -24297,6 +24473,21 @@
     "scripts/aw_m04eb_savchenko_fog_nd_and_surface_scope.test.mjs": "9e4ab19b7a25ecd30753ccdaf7674be6fdb6bb89",
     "docs/AW_G03DR_SAVCHENKO_FOG_DATA_ACCESS_HOLD.md": "0aaccecca48422fafa0ce92dc018fc408035961d",
     "docs/aw_g03dr_savchenko_fog_data_access_hold.json": "c1a5540d3f4dc80fa1e30f89d9b12af66fb28b5f",
-    "scripts/aw_g03dr_savchenko_fog_data_access_hold.test.mjs": "db55b444942b4feed63042d42d4efadd56eedaeb"
+    "scripts/aw_g03dr_savchenko_fog_data_access_hold.test.mjs": "db55b444942b4feed63042d42d4efadd56eedaeb",
+    "docs/AW_M01EP_XU_POLYAMPHOLYTE_THEORY_FIELD_SCOPE.md": "bcc7032ac900e4341eb3786ed2264868da7e0554",
+    "docs/aw_m01ep_xu_polyampholyte_theory_field_scope.json": "5a6290e5b172aaaf819bb7764c6163729636730f",
+    "scripts/aw_m01ep_xu_polyampholyte_theory_field_scope.test.mjs": "09ef8e9e126f94ee6687faeef136172002f388a1",
+    "docs/AW_M02ER_XU_POLYAMPHOLYTE_FIELD_ENERGY_SCOPE.md": "633c7bddbfd7e31382b5e2f5f382b89bb428f7d9",
+    "docs/aw_m02er_xu_polyampholyte_field_energy_scope.json": "c592ff984d0e4745796b3205306a0c57a23c2ea7",
+    "scripts/aw_m02er_xu_polyampholyte_field_energy_scope.test.mjs": "371d395cd1f8a250e94cb480d31bf3df092483e2",
+    "docs/AW_M03EV_XU_POLYAMPHOLYTE_RH_VERSION_SCOPE.md": "a2f1cd35737cc2dc00d816e61eaafa0d0aa01005",
+    "docs/aw_m03ev_xu_polyampholyte_rh_version_scope.json": "1d9d1fc2be43391a09a091fe8e99529bea698538",
+    "scripts/aw_m03ev_xu_polyampholyte_rh_version_scope.test.mjs": "d0f8ddf78ea6b6b23c2da99e8bb6d47101a07db6",
+    "docs/AW_M04EC_XU_POLYAMPHOLYTE_LITHIUM_QUALITY_SCOPE.md": "4a7eaa38ec9b4b0b4a9d07fbe485b176cddcef9d",
+    "docs/aw_m04ec_xu_polyampholyte_lithium_quality_scope.json": "69895481960f0aed66ea73cd51e14a59453e8981",
+    "scripts/aw_m04ec_xu_polyampholyte_lithium_quality_scope.test.mjs": "93b9111aa2c0edab4b0c15523ac400f0aafc082d",
+    "docs/AW_G03DS_XU_POLYAMPHOLYTE_COST_RIGHTS_SCOPE.md": "097e8b2b217ea78816bc7b8438acc34ef65f28c6",
+    "docs/aw_g03ds_xu_polyampholyte_cost_rights_scope.json": "11bb9a9c3aa7e1a729f546a7aeb9a28d48c84f7e",
+    "scripts/aw_g03ds_xu_polyampholyte_cost_rights_scope.test.mjs": "0fd163389cf8e1c7332ec6cd6fa07ff68a7a78a6"
   }
 }
