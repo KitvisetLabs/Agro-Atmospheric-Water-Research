@@ -1,0 +1,26 @@
+{
+  "id": "AW-M03CK",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "IN_PROGRESS_SOURCE_AND_DERIVED",
+  "authors": "Fu-Yao Zhong, Chao-Yang Guo, Zai-Dong Shao, Lu-Bing Zhong, George Zheng Chen, Yaoyao Zheng, John L. Zhou, Yu-Ming Zheng & Jun He (2026)",
+  "source": "https://doi.org/10.1002/advs.78196",
+  "rights": "Primary published https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78196 Fig6 and S18, open access, exact terms not checked; facts and original calculation only.",
+  "access": "2026-12-30",
+  "outdoor_oct2025_L_m2_reported_day": 1.62,
+  "outdoor_oct_hours": 9,
+  "outdoor_oct_RH_pct": [
+    60,
+    65
+  ],
+  "outdoor_aug2026_L_m2_reported_day": 1.964,
+  "outdoor_aug_RH_pct": [
+    63,
+    73
+  ],
+  "lab_8h_L_m2": 3.47,
+  "derived_unmatched_outdoor_ratio": 1.2123456790123457,
+  "derived_oct_event_window_L_m2_h": 0.18000000000000002,
+  "actual_aug_window_hours": null,
+  "actual_pooled_replicate_mean": null,
+  "accepted": null
+}

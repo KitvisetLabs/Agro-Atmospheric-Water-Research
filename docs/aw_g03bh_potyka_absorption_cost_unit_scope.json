@@ -1,0 +1,27 @@
+{
+  "id": "AW-G03BH",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "IN_PROGRESS_SOURCE_AND_DERIVED",
+  "authors": "Julius Potyka, Antoine Dalibard & Günter E.M. Tovar (2026)",
+  "source": "https://doi.org/10.1016/j.jwpe.2026.110045",
+  "rights": "Primary publisher abstract https://www.sciencedirect.com/science/article/pii/S2214714426006033, open access, exact terms not verified; facts only.",
+  "access": "2026-12-30",
+  "model_water_m3_year_range": [
+    185,
+    2300
+  ],
+  "model_cost_USD_m3_range": [
+    19.14,
+    147.54
+  ],
+  "derived_cost_USD_L_range": [
+    0.01914,
+    0.14754
+  ],
+  "reported_HDH_mean_SEC_reduction_fraction": 0.157,
+  "reported_HDH_mean_cost_reduction_fraction": 0.164,
+  "hypothetical_same_cost_acceptance_ratio": 0.836,
+  "actual_site_pair": null,
+  "actual_accepted_LCOW": null,
+  "accepted": null
+}

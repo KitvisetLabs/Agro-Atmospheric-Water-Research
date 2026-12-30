@@ -845,3 +845,13 @@ See [owner scope](docs/OWNER_SCOPE_MACHINE_FIRST.md). Maintain all eight lanes, 
 - AW-M04BQ IN_PROGRESS: [Inorganic elemental test and untested quality domains](docs/AW_M04BQ_ZHONG_ICP_QUALITY_SCOPE.md); Check Figure S19 actual sample-level values, qualified testing across intended-use domains and downstream storage.
 
 - AW-G03BG IN_PROGRESS: [Measured VCR energy-only cost and acceptance reversal](docs/AW_G03BG_KUTLU_ENERGY_ONLY_ACCEPTANCE_CROSSOVER.md); Obtain actual full paid numerator and qualified accepted water denominator; compare agricultural alternatives.
+
+- AW-M01CE IN_PROGRESS: [Community fog installed area and upper annual output versus expected expansion](docs/AW_M01CE_FAO_FOG_INSTALLED_AREA_OUTPUT_BOUNDARY.md); Clarify commissioning date and overlap, paid lifecycle inputs, measured seasonal net deliveries.
+
+- AW-M02CF IN_PROGRESS: [Field-derived simulation energy and productivity denominator](docs/AW_M02CF_KHARSEH_CONTROL_PROJECTION_SCOPE.md); Obtain direct source trial energy/output and operational comparison under same observed boundary.
+
+- AW-M03CK IN_PROGRESS: [Three-bed sorbent independent outdoor demonstration yield scopes](docs/AW_M03CK_ZHONG_OUTDOOR_INDEPENDENT_DEMONSTRATION.md); Equivalent test windows, exposure logs and direct usable collections before ranking technology.
+
+- AW-M04BR IN_PROGRESS: [Prototype condensate screening upper detection bound versus guideline](docs/AW_M04BR_ZHENG_SCREENING_LEAD_CENSOR_BOUNDARY.md); Retrieve analytical limits and qualified independent sample-level chemistry/microbiology; no potability inference.
+
+- AW-G03BH IN_PROGRESS: [Modeled absorption-desorption cost and accepted water break-even](docs/AW_G03BH_POTYKA_ABSORPTION_COST_UNIT_SCOPE.md); Recover full scenario table cost numerator/distribution, compare matched climate and quality-accepted volume.

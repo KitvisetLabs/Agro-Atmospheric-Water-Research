@@ -1,0 +1,19 @@
+{
+  "id": "AW-M01CE",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "IN_PROGRESS_SOURCE_AND_DERIVED",
+  "authors": "Food and Agriculture Organization (FAO), FAO-GEF project operator (2026)",
+  "source": "https://www.fao.org/newsroom/story/capturing-fog-to-make-water/en",
+  "rights": "Official operator story 15 June 2026, selected facts only, reuse terms not evaluated.",
+  "access": "2026-12-30",
+  "catchers": 34,
+  "total_current_area_m2": 306,
+  "reported_up_to_L_year": 650000,
+  "additional_area_m2": 90,
+  "expected_over_L_year": 200000,
+  "derived_current_upper_L_m2_calendar_day": 5.819679469961501,
+  "derived_expansion_expected_floor_L_m2_calendar_day": 6.0882800608828,
+  "actual_additional_output": null,
+  "actual_monthly_output": null,
+  "accepted": null
+}

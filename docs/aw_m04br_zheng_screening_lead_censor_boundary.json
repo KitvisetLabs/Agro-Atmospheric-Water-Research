@@ -1,0 +1,21 @@
+{
+  "id": "AW-M04BR",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "IN_PROGRESS_SOURCE_AND_DERIVED",
+  "authors": "J. Zheng, Z. Qiang & A. Griffin (2026); WHO (2022/2026)",
+  "source": "https://doi.org/10.1557/s43578-026-02008-z",
+  "rights": "Primary paper Fig6 and text https://link.springer.com/article/10.1557/s43578-026-02008-z; source facts only. WHO comparator https://cdn.who.int/media/docs/default-source/wash-documents/water-safety-and-quality/chemical-fact-sheets-2022/lead-fact-sheet-2022.pdf#page=2 and https://cdn.who.int/media/docs/default-source/wash-documents/water-safety-and-quality/dwq-guidelines-4/gdwq_4ed_with_third-addenda_chemical-aspects.pdf#page=37; citation only.",
+  "access": "2026-12-30",
+  "reported_lead_less_than_ppb": 15,
+  "conditional_water_density_kg_l": 1,
+  "WHO_provisional_lead_ug_l": 10,
+  "derived_upper_comparator_ratio": 1.5,
+  "hypothetical_below_bound_ug_l": [
+    5,
+    12
+  ],
+  "bacterial_result": "screening non-detection, method limit not verified",
+  "actual_lead_ug_l": null,
+  "actual_guideline_compliance": null,
+  "accepted": null
+}

@@ -1,0 +1,18 @@
+{
+  "id": "AW-M02CF",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "IN_PROGRESS_SOURCE_AND_DERIVED",
+  "authors": "Mohamad Kharseh, Basit Khan & Basem Yousef (2026)",
+  "source": "https://doi.org/10.1016/j.jwpe.2026.110907",
+  "rights": "Primary indexed abstract https://www.sciencedirect.com/science/article/pii/S2214714426014650; exact direct full text unavailable; author university publication https://aurak.ac.ae/faculty/dr-basem-yousef corroborates title DOI. Facts only.",
+  "access": "2026-12-30",
+  "field_days": 17,
+  "extended_runs": 9,
+  "simulated_productivity_change_fraction": 0.14,
+  "simulated_energy_change_fraction": -0.5,
+  "derived_conditional_SEC_ratio": 0.4385964912280702,
+  "derived_conditional_SEC_reduction_fraction": 0.5614035087719298,
+  "actual_controlled_energy": null,
+  "actual_controlled_yield": null,
+  "accepted": null
+}

@@ -1221,3 +1221,18 @@
 
 ## 2026-12-30 — AW-G03BG Measured VCR energy-only cost and acceptance reversal
 - [Measured VCR energy-only cost and acceptance reversal](docs/AW_G03BG_KUTLU_ENERGY_ONLY_ACCEPTANCE_CROSSOVER.md): Cagri Kutlu, Mehmet Tahir Erdinc & Emmanuel Tapia-Brito (2026); source and original conditional arithmetic, actual acceptance unknown. Dedicated test.
+
+## 2026-12-30 — AW-M01CE Community fog installed area and upper annual output versus expected expansion
+- [Community fog installed area and upper annual output versus expected expansion](docs/AW_M01CE_FAO_FOG_INSTALLED_AREA_OUTPUT_BOUNDARY.md): Food and Agriculture Organization (FAO), FAO-GEF project operator (2026); source and original conditional arithmetic, actual acceptance unknown. Dedicated test.
+
+## 2026-12-30 — AW-M02CF Field-derived simulation energy and productivity denominator
+- [Field-derived simulation energy and productivity denominator](docs/AW_M02CF_KHARSEH_CONTROL_PROJECTION_SCOPE.md): Mohamad Kharseh, Basit Khan & Basem Yousef (2026); source and original conditional arithmetic, actual acceptance unknown. Dedicated test.
+
+## 2026-12-30 — AW-M03CK Three-bed sorbent independent outdoor demonstration yield scopes
+- [Three-bed sorbent independent outdoor demonstration yield scopes](docs/AW_M03CK_ZHONG_OUTDOOR_INDEPENDENT_DEMONSTRATION.md): Fu-Yao Zhong, Chao-Yang Guo, Zai-Dong Shao, Lu-Bing Zhong, George Zheng Chen, Yaoyao Zheng, John L. Zhou, Yu-Ming Zheng & Jun He (2026); source and original conditional arithmetic, actual acceptance unknown. Dedicated test.
+
+## 2026-12-30 — AW-M04BR Prototype condensate screening upper detection bound versus guideline
+- [Prototype condensate screening upper detection bound versus guideline](docs/AW_M04BR_ZHENG_SCREENING_LEAD_CENSOR_BOUNDARY.md): J. Zheng, Z. Qiang & A. Griffin (2026); WHO (2022/2026); source and original conditional arithmetic, actual acceptance unknown. Dedicated test.
+
+## 2026-12-30 — AW-G03BH Modeled absorption-desorption cost and accepted water break-even
+- [Modeled absorption-desorption cost and accepted water break-even](docs/AW_G03BH_POTYKA_ABSORPTION_COST_UNIT_SCOPE.md): Julius Potyka, Antoine Dalibard & Günter E.M. Tovar (2026); source and original conditional arithmetic, actual acceptance unknown. Dedicated test.

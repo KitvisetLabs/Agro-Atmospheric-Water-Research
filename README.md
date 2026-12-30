@@ -862,3 +862,13 @@ Use [CITATION.cff](CITATION.cff) for the owner-led original research repository 
 - [AW-M04BQ: Inorganic elemental test and untested quality domains](docs/AW_M04BQ_ZHONG_ICP_QUALITY_SCOPE.md) — Inorganic elemental test and untested quality domains.
 
 - [AW-G03BG: Measured VCR energy-only cost and acceptance reversal](docs/AW_G03BG_KUTLU_ENERGY_ONLY_ACCEPTANCE_CROSSOVER.md) — Measured VCR energy-only cost and acceptance reversal.
+
+- [AW-M01CE: Community fog installed area and upper annual output versus expected expansion](docs/AW_M01CE_FAO_FOG_INSTALLED_AREA_OUTPUT_BOUNDARY.md) — Community fog installed area and upper annual output versus expected expansion.
+
+- [AW-M02CF: Field-derived simulation energy and productivity denominator](docs/AW_M02CF_KHARSEH_CONTROL_PROJECTION_SCOPE.md) — Field-derived simulation energy and productivity denominator.
+
+- [AW-M03CK: Three-bed sorbent independent outdoor demonstration yield scopes](docs/AW_M03CK_ZHONG_OUTDOOR_INDEPENDENT_DEMONSTRATION.md) — Three-bed sorbent independent outdoor demonstration yield scopes.
+
+- [AW-M04BR: Prototype condensate screening upper detection bound versus guideline](docs/AW_M04BR_ZHENG_SCREENING_LEAD_CENSOR_BOUNDARY.md) — Prototype condensate screening upper detection bound versus guideline.
+
+- [AW-G03BH: Modeled absorption-desorption cost and accepted water break-even](docs/AW_G03BH_POTYKA_ABSORPTION_COST_UNIT_SCOPE.md) — Modeled absorption-desorption cost and accepted water break-even.
