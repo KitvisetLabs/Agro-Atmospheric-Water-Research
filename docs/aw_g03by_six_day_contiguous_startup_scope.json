@@ -1,0 +1,300 @@
+{
+  "id": "AW-G03BY",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Open-Meteo/Copernicus ERA5 and NASA Langley POWER Hourly v2.10.6 (accessed 2026-12-30 ICT)",
+  "source": "https://open-meteo.com/en/docs/historical-weather-api?models=era5",
+  "rights": "Previously retrieved selected public factual arrays, Open-Meteo CC BY4.0 credit Copernicus/ERA5 and Open-Meteo; NASA POWER version/date attribution, not raw redistribution.",
+  "access": "2026-12-30 ICT",
+  "source_packet": "https://github.com/KitvisetLabs/Agro-Atmospheric-Water-Research/blob/bd30f66f68b95cec1f019c190b8d9badd5ee45b4/docs/aw_m02cv_six_day_machine_threshold_sweep.json",
+  "per_day": [
+    {
+      "day": "2025-01-15",
+      "source": "era5",
+      "label": {
+        "valid": 24,
+        "joint": 0,
+        "runs": [],
+        "long": 0,
+        "post1": 0,
+        "post2": 0
+      },
+      "shifted": {
+        "valid": 23,
+        "joint": 0,
+        "runs": [],
+        "long": 0,
+        "post1": 0,
+        "post2": 0
+      }
+    },
+    {
+      "day": "2025-01-15",
+      "source": "power",
+      "label": {
+        "valid": 24,
+        "joint": 0,
+        "runs": [],
+        "long": 0,
+        "post1": 0,
+        "post2": 0
+      },
+      "shifted": {
+        "valid": 23,
+        "joint": 0,
+        "runs": [],
+        "long": 0,
+        "post1": 0,
+        "post2": 0
+      }
+    },
+    {
+      "day": "2025-02-15",
+      "source": "era5",
+      "label": {
+        "valid": 24,
+        "joint": 0,
+        "runs": [],
+        "long": 0,
+        "post1": 0,
+        "post2": 0
+      },
+      "shifted": {
+        "valid": 23,
+        "joint": 0,
+        "runs": [],
+        "long": 0,
+        "post1": 0,
+        "post2": 0
+      }
+    },
+    {
+      "day": "2025-02-15",
+      "source": "power",
+      "label": {
+        "valid": 24,
+        "joint": 0,
+        "runs": [],
+        "long": 0,
+        "post1": 0,
+        "post2": 0
+      },
+      "shifted": {
+        "valid": 23,
+        "joint": 0,
+        "runs": [],
+        "long": 0,
+        "post1": 0,
+        "post2": 0
+      }
+    },
+    {
+      "day": "2025-04-15",
+      "source": "era5",
+      "label": {
+        "valid": 24,
+        "joint": 7,
+        "runs": [
+          1,
+          6
+        ],
+        "long": 6,
+        "post1": 5,
+        "post2": 4
+      },
+      "shifted": {
+        "valid": 23,
+        "joint": 6,
+        "runs": [
+          1,
+          5
+        ],
+        "long": 5,
+        "post1": 4,
+        "post2": 3
+      }
+    },
+    {
+      "day": "2025-04-15",
+      "source": "power",
+      "label": {
+        "valid": 24,
+        "joint": 0,
+        "runs": [],
+        "long": 0,
+        "post1": 0,
+        "post2": 0
+      },
+      "shifted": {
+        "valid": 23,
+        "joint": 0,
+        "runs": [],
+        "long": 0,
+        "post1": 0,
+        "post2": 0
+      }
+    },
+    {
+      "day": "2025-05-15",
+      "source": "era5",
+      "label": {
+        "valid": 24,
+        "joint": 8,
+        "runs": [
+          8
+        ],
+        "long": 8,
+        "post1": 7,
+        "post2": 6
+      },
+      "shifted": {
+        "valid": 23,
+        "joint": 8,
+        "runs": [
+          8
+        ],
+        "long": 8,
+        "post1": 7,
+        "post2": 6
+      }
+    },
+    {
+      "day": "2025-05-15",
+      "source": "power",
+      "label": {
+        "valid": 24,
+        "joint": 8,
+        "runs": [
+          8
+        ],
+        "long": 8,
+        "post1": 7,
+        "post2": 6
+      },
+      "shifted": {
+        "valid": 23,
+        "joint": 8,
+        "runs": [
+          8
+        ],
+        "long": 8,
+        "post1": 7,
+        "post2": 6
+      }
+    },
+    {
+      "day": "2025-08-15",
+      "source": "era5",
+      "label": {
+        "valid": 24,
+        "joint": 7,
+        "runs": [
+          7
+        ],
+        "long": 7,
+        "post1": 6,
+        "post2": 5
+      },
+      "shifted": {
+        "valid": 23,
+        "joint": 7,
+        "runs": [
+          7
+        ],
+        "long": 7,
+        "post1": 6,
+        "post2": 5
+      }
+    },
+    {
+      "day": "2025-08-15",
+      "source": "power",
+      "label": {
+        "valid": 24,
+        "joint": 7,
+        "runs": [
+          7
+        ],
+        "long": 7,
+        "post1": 6,
+        "post2": 5
+      },
+      "shifted": {
+        "valid": 23,
+        "joint": 7,
+        "runs": [
+          7
+        ],
+        "long": 7,
+        "post1": 6,
+        "post2": 5
+      }
+    },
+    {
+      "day": "2025-09-15",
+      "source": "era5",
+      "label": {
+        "valid": 24,
+        "joint": 8,
+        "runs": [
+          8
+        ],
+        "long": 8,
+        "post1": 7,
+        "post2": 6
+      },
+      "shifted": {
+        "valid": 23,
+        "joint": 8,
+        "runs": [
+          8
+        ],
+        "long": 8,
+        "post1": 7,
+        "post2": 6
+      }
+    },
+    {
+      "day": "2025-09-15",
+      "source": "power",
+      "label": {
+        "valid": 24,
+        "joint": 6,
+        "runs": [
+          6
+        ],
+        "long": 6,
+        "post1": 5,
+        "post2": 4
+      },
+      "shifted": {
+        "valid": 23,
+        "joint": 6,
+        "runs": [
+          6
+        ],
+        "long": 6,
+        "post1": 5,
+        "post2": 4
+      }
+    }
+  ],
+  "aggregate": {
+    "era5": {
+      "joint": 30,
+      "post1": 25,
+      "post2": 21
+    },
+    "power": {
+      "joint": 21,
+      "post1": 18,
+      "post2": 15
+    }
+  },
+  "toy_equal_cost_ratio_post1": 1.3888888888888888,
+  "toy_equal_cost_ratio_post2": 1.4,
+  "actual_startup_duration": null,
+  "actual_machine_operation": null,
+  "actual_accepted_LCOW": null,
+  "accepted": null
+}

@@ -1,0 +1,35 @@
+{
+  "id": "AW-M01CV",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Soroush Moradi Zavie Kord et al. (2026)",
+  "source": "https://doi.org/10.3390/atmos17070643",
+  "rights": "Open access primary facts, exact reuse and raw data rights not independently verified.",
+  "access": "2026-12-30 ICT",
+  "field_count": 43,
+  "simulated_counts": [
+    69,
+    56
+  ],
+  "conditional_min_model_only": [
+    26,
+    13
+  ],
+  "synthetic_overlap_if_all_observed": [
+    43,
+    43
+  ],
+  "synthetic_overlap_if_some_missing": [
+    30,
+    30
+  ],
+  "conditional_sim_only_overlap30": [
+    39,
+    26
+  ],
+  "conditional_obs_only_overlap30": 13,
+  "actual_event_overlap": null,
+  "actual_paired_false_positives": null,
+  "actual_field_yield": null,
+  "accepted": null
+}

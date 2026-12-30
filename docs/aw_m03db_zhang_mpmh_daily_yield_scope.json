@@ -1,0 +1,20 @@
+{
+  "id": "AW-M03DB",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Shuai Zhang, Dan Zhou, Jingru Fu, Dan Li, Maochun Yang, Yue Feng & Teng Ben (2026)",
+  "source": "https://doi.org/10.1002/anie.5095501",
+  "rights": "Primary indexed abstract; full source data/reuse rights unavailable.",
+  "access": "2026-12-30 ICT",
+  "reported_uptake_g_g": 0.83,
+  "reported_fraction": 0.96,
+  "reported_lab_daily_yield_g_g": 14.5,
+  "reported_outdoor_daily_yield_g_g": 9.7,
+  "reported_comparator_multiple": 2.4,
+  "conditional_outdoor_lab_ratio": 0.6689655172413793,
+  "conditional_comparator_g_g": 4.041666666666667,
+  "actual_same_conditions": null,
+  "actual_comparator_direct": null,
+  "actual_qualified_yield": null,
+  "accepted": null
+}

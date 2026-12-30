@@ -1,0 +1,20 @@
+{
+  "id": "AW-M04CI",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Aviv Kaplan, Igal Gozlan & Dror Avisar (2025)",
+  "source": "https://doi.org/10.1021/acsestwater.5c00836",
+  "rights": "CC BY4.0 source; facts, paraphrase and original arithmetic.",
+  "access": "2026-12-30 ICT",
+  "reported_most_detection_limit_ug_L": 5,
+  "reported_alcohol_detection_limit_ug_L": 50,
+  "reported_LiCl_dichloromethane_first_ug_L": 3,
+  "reported_LiCl_dichloromethane_second": "n.d.",
+  "reported_CaCl2_first_ug_L": 10,
+  "reported_CaCl2_second": "n.d.",
+  "conditional_Li_reported_below_generic": true,
+  "actual_compound_specific_limit": null,
+  "actual_nondetect_concentration": null,
+  "actual_potability": null,
+  "accepted": null
+}

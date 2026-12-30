@@ -1037,3 +1037,12 @@ Navigation R66 source snapshot `d3b62ec3c2072faa4a3b7f7badbfbbad30544320`: 459 p
 Five source-scope packets, actual public machine input threshold sweep, no accepted water/LCOW.
 
 Navigation R67 source snapshot `9796f213e4ec30dba8dab3e913058f9b06bcc0db`: 464 packets, 466 record paths and 1,401 pinned files. [Machine navigation](docs/AW_RESEARCH_NAVIGATION_2026-12-29.json).
+
+## R68 water-machine evidence gates (2026-12-30 ICT)
+- [AW-M01CV: KORD EVENT OVERLAP LOWER BOUND SCOPE](docs/AW_M01CV_KORD_EVENT_OVERLAP_LOWER_BOUND_SCOPE.md) — Soroush Moradi Zavie Kord et al. (2026) [source](https://doi.org/10.3390/atmos17070643); Obtain independent daily source observations, same collector/time scope and actual intersection.
+- [AW-M02CW: SIX DAY TIMESTAMP SHIFT SCOPE](docs/AW_M02CW_SIX_DAY_TIMESTAMP_SHIFT_SCOPE.md) — Open-Meteo/Copernicus ERA5 and NASA Langley POWER Hourly v2.10.6 (accessed 2026-12-30 ICT) [source](https://open-meteo.com/en/docs/historical-weather-api?models=era5); Get provider interval semantics and adjacent-day padding, matched metered operation. Keep seasonal sampling limits.
+- [AW-M03DB: ZHANG MPMH DAILY YIELD SCOPE](docs/AW_M03DB_ZHANG_MPMH_DAILY_YIELD_SCOPE.md) — Shuai Zhang, Dan Zhou, Jingru Fu, Dan Li, Maochun Yang, Yue Feng & Teng Ben (2026) [source](https://doi.org/10.1002/anie.5095501); Retrieve full primary methods, measurement denominator and independently collected water.
+- [AW-M04CI: KAPLAN NONDETECT NUMERIC SCOPE](docs/AW_M04CI_KAPLAN_NONDETECT_NUMERIC_SCOPE.md) — Aviv Kaplan, Igal Gozlan & Dror Avisar (2025) [source](https://doi.org/10.1021/acsestwater.5c00836); Read exact compound detection/calibration and paired concentration plus microbial/other safety.
+- [AW-G03BY: SIX DAY CONTIGUOUS STARTUP SCOPE](docs/AW_G03BY_SIX_DAY_CONTIGUOUS_STARTUP_SCOPE.md) — Open-Meteo/Copernicus ERA5 and NASA Langley POWER Hourly v2.10.6 (accessed 2026-12-30 ICT) [source](https://open-meteo.com/en/docs/historical-weather-api?models=era5); Measure actual startup delays, duty, energy, qualified water and actual cost; no sizing advice.
+
+Five source-scope packets; public input reused, accepted water/LCOW remains null.
