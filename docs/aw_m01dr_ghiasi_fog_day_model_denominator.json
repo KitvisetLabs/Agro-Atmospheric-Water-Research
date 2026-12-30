@@ -1,0 +1,17 @@
+{
+  "id": "AW-M01DR",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Behzad Ghiasi, Zohreh Hashemi Aslani and Tarkan Alisoltani (2025)",
+  "source": "https://doi.org/10.1038/s41598-025-03919-3",
+  "rights": "CC BY 4.0 article, third-party caveat; selected factual values and original arithmetic only, raw source data request-only.",
+  "access": "2026-12-30 ICT",
+  "kish_daily": 10.4,
+  "kish_days": 23,
+  "kish_normal": 239.2,
+  "mas_daily": 3.8,
+  "mas_days": 177,
+  "mas_normal": 672.6,
+  "actual": null,
+  "accepted": null
+}

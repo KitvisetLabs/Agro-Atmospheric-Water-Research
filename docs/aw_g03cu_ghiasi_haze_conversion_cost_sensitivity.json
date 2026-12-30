@@ -1,0 +1,17 @@
+{
+  "id": "AW-G03CU",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Behzad Ghiasi, Zohreh Hashemi Aslani and Tarkan Alisoltani (2025)",
+  "source": "https://doi.org/10.1038/s41598-025-03919-3",
+  "rights": "CC BY 4.0 article, third-party caveat; selected factual values and original arithmetic only, raw source data request-only.",
+  "access": "2026-12-30 ICT",
+  "normal": 239.2,
+  "prereq": 3421.6,
+  "conditional_total": 3660.8,
+  "synthetic_fraction": 0.1,
+  "conditional_low": 581.36,
+  "actual_energy": null,
+  "actual_lcow": null,
+  "accepted": null
+}

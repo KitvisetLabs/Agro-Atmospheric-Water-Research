@@ -1,0 +1,16 @@
+{
+  "id": "AW-M04DE",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Behzad Ghiasi, Zohreh Hashemi Aslani and Tarkan Alisoltani (2025)",
+  "source": "https://doi.org/10.1038/s41598-025-03919-3",
+  "rights": "CC BY 4.0 article, third-party caveat; selected factual values and original arithmetic only, raw source data request-only.",
+  "access": "2026-12-30 ICT",
+  "chabahar_model_normal": 0,
+  "chabahar_external_june": 9.7,
+  "masouleh_model_june": 5.3,
+  "quality_panel": null,
+  "actual_site_output": null,
+  "potable": null,
+  "accepted": null
+}
