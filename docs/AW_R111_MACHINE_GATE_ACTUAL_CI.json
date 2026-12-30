@@ -9,5 +9,11 @@
     "2026-12-30T18:53:27.8972786Z ℹ pass 2026",
     "2026-12-30T18:53:27.8972976Z ℹ fail 0"
   ],
-  "scope": "source gate arithmetic; not scientific validation"
+  "scope": "source gate arithmetic; not scientific validation",
+  "locator_correction": {
+    "source_commit": "6166494c5cfe573b529e535f8485624b5c9523f3",
+    "path": "docs/AW_M04DY_KHALIFA_AEROGEL_SALT_RETENTION_SCOPE.md",
+    "blob": "1eef55e8a472c216d978beed102b779c28de1576",
+    "scope": "Table10 is cycle data, Table9 matrix context; original arithmetic unchanged and actual CI source unchanged"
+  }
 }

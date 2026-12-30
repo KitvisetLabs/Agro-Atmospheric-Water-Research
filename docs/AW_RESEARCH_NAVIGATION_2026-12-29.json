@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "61dbfee040083f47f26f3c984f05317e06db9bdf",
+  "snapshot_commit": "6166494c5cfe573b529e535f8485624b5c9523f3",
   "coverage": "680 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
@@ -23744,7 +23744,7 @@
     "docs/AW_M03ER_KHALIFA_AEROGEL_ANOVA_CONSISTENCY_SCOPE.md": "3c963e6c634a9a1fc6c8526ae31a502b287286e6",
     "docs/aw_m03er_khalifa_aerogel_anova_consistency_scope.json": "09df54d8ceddf41097fc15c94136a6cba155615d",
     "scripts/aw_m03er_khalifa_aerogel_anova_consistency_scope.test.mjs": "6df2f8326746e7bf62776248a0b8a6d73c946b10",
-    "docs/AW_M04DY_KHALIFA_AEROGEL_SALT_RETENTION_SCOPE.md": "205d1c9b9f8585ab4de99f805df300411902e90c",
+    "docs/AW_M04DY_KHALIFA_AEROGEL_SALT_RETENTION_SCOPE.md": "1eef55e8a472c216d978beed102b779c28de1576",
     "docs/aw_m04dy_khalifa_aerogel_salt_retention_scope.json": "a29079e5ae40ffaa26781a050270c27440dd397f",
     "scripts/aw_m04dy_khalifa_aerogel_salt_retention_scope.test.mjs": "3d141ed700f6875031cb61982ebc8cb09d8a413d",
     "docs/AW_G03DO_KHALIFA_AEROGEL_DESERTFOG_SCOPE.md": "41c7cf443ada818a78ebdc2e9931dee47966ef64",
