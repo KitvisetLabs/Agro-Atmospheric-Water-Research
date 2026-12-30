@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "1894f854bf677537d54968bcd24adf626ec689d6",
-  "coverage": "675 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "61dbfee040083f47f26f3c984f05317e06db9bdf",
+  "coverage": "680 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -8114,6 +8114,66 @@
       ],
       "scripts": [
         "scripts/aw_g03dn_campos_hydrocell_scaling_cost_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01EL",
+      "program": "AW-M01",
+      "document": "docs/AW_M01EL_KHALIFA_AEROGEL_TWO_BATCH_SCOPE.md",
+      "records": [
+        "docs/aw_m01el_khalifa_aerogel_two_batch_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01el_khalifa_aerogel_two_batch_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02EN",
+      "program": "AW-M02",
+      "document": "docs/AW_M02EN_KHALIFA_AEROGEL_TEMPERATURE_ENERGY_SCOPE.md",
+      "records": [
+        "docs/aw_m02en_khalifa_aerogel_temperature_energy_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02en_khalifa_aerogel_temperature_energy_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03ER",
+      "program": "AW-M03",
+      "document": "docs/AW_M03ER_KHALIFA_AEROGEL_ANOVA_CONSISTENCY_SCOPE.md",
+      "records": [
+        "docs/aw_m03er_khalifa_aerogel_anova_consistency_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03er_khalifa_aerogel_anova_consistency_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04DY",
+      "program": "AW-M04",
+      "document": "docs/AW_M04DY_KHALIFA_AEROGEL_SALT_RETENTION_SCOPE.md",
+      "records": [
+        "docs/aw_m04dy_khalifa_aerogel_salt_retention_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04dy_khalifa_aerogel_salt_retention_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03DO",
+      "program": "AW-G03",
+      "document": "docs/AW_G03DO_KHALIFA_AEROGEL_DESERTFOG_SCOPE.md",
+      "records": [
+        "docs/aw_g03do_khalifa_aerogel_desertfog_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03do_khalifa_aerogel_desertfog_scope.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -21527,6 +21587,117 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01el_khalifa_aerogel_two_batch_scope.json",
+      "blob": "0e769994c382f8c81cd7c974ba4cee715bfef2a3",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "rh_pct",
+        "reported_equilibrium_g_g",
+        "batch_count",
+        "reported_cycle_l_kg",
+        "assumed_capacity_l_kg",
+        "conditional_recovery_ratio",
+        "actual_paired_recovery",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02en_khalifa_aerogel_temperature_energy_scope.json",
+      "blob": "656d4b0c488a76a898624f79d1e4cdc0cce62ea0",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "rh_pct",
+        "temperature_c",
+        "reported_yield_l_kg",
+        "ratio_80_over_70",
+        "actual_whole_device_sec",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03er_khalifa_aerogel_anova_consistency_scope.json",
+      "blob": "09df54d8ceddf41097fc15c94136a6cba155615d",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "rh_means",
+        "rh_sd",
+        "temp_means",
+        "temp_sd",
+        "n_per_group",
+        "reported_rh_between_ss",
+        "reported_temp_between_ss",
+        "conditional_temp_between_ss",
+        "conditional_temp_f",
+        "reported_temp_f",
+        "actual_replication",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04dy_khalifa_aerogel_salt_retention_scope.json",
+      "blob": "a29079e5ae40ffaa26781a050270c27440dd397f",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "initial_uptake",
+        "cycle50_uptake",
+        "conditional_retention_pct",
+        "reported_retention_pct",
+        "provisional_constant_sd",
+        "gravimetric_specimens",
+        "actual_chemical_salt_retention",
+        "actual_potability",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03do_khalifa_aerogel_desertfog_scope.json",
+      "blob": "4a010c740e2ddd30a5203e7f18d84a688dec2aeb",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_cycle_l_kg",
+        "synthetic_valid_fraction",
+        "conditional_qualified_l_kg",
+        "actual_solar_ai_iot_validated",
+        "actual_lcow",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -23563,6 +23734,21 @@
     "scripts/aw_m04dx_campos_hydrocell_pdf_quality_scope.test.mjs": "03eb77e1122f382c63a7c01226fe56c77800401a",
     "docs/AW_G03DN_CAMPOS_HYDROCELL_SCALING_COST_SCOPE.md": "9b89cbf4f355c8fda0afd5501a41b3f13ab428da",
     "docs/aw_g03dn_campos_hydrocell_scaling_cost_scope.json": "3b2f762c6deb3a36b11941e7628e130d9014555a",
-    "scripts/aw_g03dn_campos_hydrocell_scaling_cost_scope.test.mjs": "420c2962785eae8d7084d5368d8d0501ba0ffe68"
+    "scripts/aw_g03dn_campos_hydrocell_scaling_cost_scope.test.mjs": "420c2962785eae8d7084d5368d8d0501ba0ffe68",
+    "docs/AW_M01EL_KHALIFA_AEROGEL_TWO_BATCH_SCOPE.md": "ca475d3773076d89821c5a7a4a8fac565842760d",
+    "docs/aw_m01el_khalifa_aerogel_two_batch_scope.json": "0e769994c382f8c81cd7c974ba4cee715bfef2a3",
+    "scripts/aw_m01el_khalifa_aerogel_two_batch_scope.test.mjs": "30a3e2e66874bda75fcaa5b8aee510a85267f388",
+    "docs/AW_M02EN_KHALIFA_AEROGEL_TEMPERATURE_ENERGY_SCOPE.md": "a5d8f76098284442e8ea280afbf32502145e8ccc",
+    "docs/aw_m02en_khalifa_aerogel_temperature_energy_scope.json": "656d4b0c488a76a898624f79d1e4cdc0cce62ea0",
+    "scripts/aw_m02en_khalifa_aerogel_temperature_energy_scope.test.mjs": "d23aa85052352b1d44ebbca4f74125ca007bcfc2",
+    "docs/AW_M03ER_KHALIFA_AEROGEL_ANOVA_CONSISTENCY_SCOPE.md": "3c963e6c634a9a1fc6c8526ae31a502b287286e6",
+    "docs/aw_m03er_khalifa_aerogel_anova_consistency_scope.json": "09df54d8ceddf41097fc15c94136a6cba155615d",
+    "scripts/aw_m03er_khalifa_aerogel_anova_consistency_scope.test.mjs": "6df2f8326746e7bf62776248a0b8a6d73c946b10",
+    "docs/AW_M04DY_KHALIFA_AEROGEL_SALT_RETENTION_SCOPE.md": "205d1c9b9f8585ab4de99f805df300411902e90c",
+    "docs/aw_m04dy_khalifa_aerogel_salt_retention_scope.json": "a29079e5ae40ffaa26781a050270c27440dd397f",
+    "scripts/aw_m04dy_khalifa_aerogel_salt_retention_scope.test.mjs": "3d141ed700f6875031cb61982ebc8cb09d8a413d",
+    "docs/AW_G03DO_KHALIFA_AEROGEL_DESERTFOG_SCOPE.md": "41c7cf443ada818a78ebdc2e9931dee47966ef64",
+    "docs/aw_g03do_khalifa_aerogel_desertfog_scope.json": "4a010c740e2ddd30a5203e7f18d84a688dec2aeb",
+    "scripts/aw_g03do_khalifa_aerogel_desertfog_scope.test.mjs": "8a9b6ed6f79f5431d0f520a641597d80b48ad861"
   }
 }
