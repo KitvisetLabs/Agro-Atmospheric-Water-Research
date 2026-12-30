@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "503537e726c4e98a08314d99529b933f9662ef7a",
-  "coverage": "625 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "71e7cb490c0b84b48c1080c5a015a46196a0c199",
+  "coverage": "630 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -7514,6 +7514,66 @@
       ],
       "scripts": [
         "scripts/aw_g03dd_kutlu_cost_qualified_reversal.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01EB",
+      "program": "AW-M01",
+      "document": "docs/AW_M01EB_LI_MOF_COMPONENT_SYSTEM_SCOPE.md",
+      "records": [
+        "docs/aw_m01eb_li_mof_component_system_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01eb_li_mof_component_system_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02ED",
+      "program": "AW-M02",
+      "document": "docs/AW_M02ED_LI_MOF_AUXILIARY_BOUNDARY.md",
+      "records": [
+        "docs/aw_m02ed_li_mof_auxiliary_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02ed_li_mof_auxiliary_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03EH",
+      "program": "AW-M03",
+      "document": "docs/AW_M03EH_LI_MOF_CYCLE_DENOMINATOR.md",
+      "records": [
+        "docs/aw_m03eh_li_mof_cycle_denominator.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03eh_li_mof_cycle_denominator.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04DO",
+      "program": "AW-M04",
+      "document": "docs/AW_M04DO_LI_MOF_CHROMIUM_QUALITY_SCOPE.md",
+      "records": [
+        "docs/aw_m04do_li_mof_chromium_quality_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04do_li_mof_chromium_quality_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03DE",
+      "program": "AW-G03",
+      "document": "docs/AW_G03DE_LI_MOF_COST_ASSUMPTION_SCOPE.md",
+      "records": [
+        "docs/aw_g03de_li_mof_cost_assumption_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03de_li_mof_cost_assumption_scope.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -19857,6 +19917,114 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01eb_li_mof_component_system_scope.json",
+      "blob": "e1f616217a95338f475ea663c27bac40a906dffd",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "experimental_component",
+        "experimental_max_temperature_c",
+        "model_max_temperature_c",
+        "model_productivity",
+        "conditional_ratio",
+        "actual_integrated_yield",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02ed_li_mof_auxiliary_boundary.json",
+      "blob": "3f1a81e2593b3a24fe8d853549d66a5749871cb8",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "model_electric_aux_kwh_m3",
+        "conditional_kwh_l",
+        "conditional_reduction_60_vs70",
+        "conditional_yield_loss",
+        "actual_whole_system_sec",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03eh_li_mof_cycle_denominator.json",
+      "blob": "1cecb9e66521d4a9517e0021eeca33989b92e527",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "body_cycles_per_module_48h",
+        "table1_cycle_label_per_day",
+        "conditional_per_module_per_day",
+        "conditional_both_modules_per_day",
+        "actual_field_cycles",
+        "actual_yield_kg_per_day",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04do_li_mof_chromium_quality_scope.json",
+      "blob": "383ac34563da546a7cd4443b1f491a3bbf1fc2e6",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "model_roof_area",
+        "reported_projected_kg_day",
+        "conditional_linear_kg_day",
+        "author_cr_contamination_concern",
+        "actual_quality_assay",
+        "actual_potability",
+        "actual_irrigation_qualification",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03de_li_mof_cost_assumption_scope.json",
+      "blob": "dc387cbb8e2fa6efa845f0c4e52a306ce8837b4c",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "preliminary_lcow_usd_m3",
+        "conditional_usd_l",
+        "assumed_life_years",
+        "assumed_capacity_factor",
+        "synthetic_qualified_fraction",
+        "conditional_qualified_cost_usd_l",
+        "actual_capex",
+        "actual_paid_opex",
+        "actual_lcow",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -21743,6 +21911,21 @@
     "scripts/aw_m04dn_kutlu_collected_quality_scope.test.mjs": "a8539e0acb392f230e5a29b6240ca5d24822447e",
     "docs/AW_G03DD_KUTLU_COST_QUALIFIED_REVERSAL.md": "c4045abf9de61efd2e76b20b96e2cf158c8d7911",
     "docs/aw_g03dd_kutlu_cost_qualified_reversal.json": "23f08d5fef61ddcb29ececbf0a1d24b1155393fd",
-    "scripts/aw_g03dd_kutlu_cost_qualified_reversal.test.mjs": "88cfd4417b769f17d781047308896f92726ee2c5"
+    "scripts/aw_g03dd_kutlu_cost_qualified_reversal.test.mjs": "88cfd4417b769f17d781047308896f92726ee2c5",
+    "docs/AW_M01EB_LI_MOF_COMPONENT_SYSTEM_SCOPE.md": "13bb969a177d7e7b31eb45a6b17a779ea3dfe84d",
+    "docs/aw_m01eb_li_mof_component_system_scope.json": "e1f616217a95338f475ea663c27bac40a906dffd",
+    "scripts/aw_m01eb_li_mof_component_system_scope.test.mjs": "21dfe0ddcd91eb2c19f943f361e5c11c30c72a92",
+    "docs/AW_M02ED_LI_MOF_AUXILIARY_BOUNDARY.md": "5bf09b782ec34443df233e5e37d64f0d014a386d",
+    "docs/aw_m02ed_li_mof_auxiliary_boundary.json": "3f1a81e2593b3a24fe8d853549d66a5749871cb8",
+    "scripts/aw_m02ed_li_mof_auxiliary_boundary.test.mjs": "33afa315389095105bfac6b736b100eebcf7d437",
+    "docs/AW_M03EH_LI_MOF_CYCLE_DENOMINATOR.md": "95fce05b2380d5eb9429ce88edb68a300918b403",
+    "docs/aw_m03eh_li_mof_cycle_denominator.json": "1cecb9e66521d4a9517e0021eeca33989b92e527",
+    "scripts/aw_m03eh_li_mof_cycle_denominator.test.mjs": "42a20b61b1ee1cc9f9ccf58dee3eff99b32af3ec",
+    "docs/AW_M04DO_LI_MOF_CHROMIUM_QUALITY_SCOPE.md": "4621503ac1e54164b3d0ee55e6e6a52ec95e8702",
+    "docs/aw_m04do_li_mof_chromium_quality_scope.json": "383ac34563da546a7cd4443b1f491a3bbf1fc2e6",
+    "scripts/aw_m04do_li_mof_chromium_quality_scope.test.mjs": "6451be74c2505b7841864a43c42a24810cfd8813",
+    "docs/AW_G03DE_LI_MOF_COST_ASSUMPTION_SCOPE.md": "b1979715459e46e76905634a2ff1803f413ff2d4",
+    "docs/aw_g03de_li_mof_cost_assumption_scope.json": "dc387cbb8e2fa6efa845f0c4e52a306ce8837b4c",
+    "scripts/aw_g03de_li_mof_cost_assumption_scope.test.mjs": "7fc807112a1ceb96fa6d01c6c24791d6f39d7204"
   }
 }
