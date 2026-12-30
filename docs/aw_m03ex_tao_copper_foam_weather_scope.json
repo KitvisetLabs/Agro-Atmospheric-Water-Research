@@ -1,0 +1,24 @@
+{
+  "id": "AW-M03EX",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Yingle Tao, Qilei Liu, Ting Wang, Junxin Shi, Wei Zhou, Haiqing Li (online 8 Sep 2026; issue 23 Sep 2026)",
+  "source": "https://doi.org/10.1021/acsami.6c14519",
+  "primary_abstract": "https://pubmed.ncbi.nlm.nih.gov/42709910/",
+  "rights": "ACS publisher indexed abstract marks purchase and © ACS; article/full supplementary license not established. PubMed author abstract directly reopened. Facts and original arithmetic only; no source text, figures, implementation or data files copied.",
+  "access": "2026-12-31 ICT",
+  "temperature_c": [
+    13.1,
+    20.3
+  ],
+  "rh_pct": [
+    25.4,
+    81.6
+  ],
+  "temperature_span_c": 7.2,
+  "rh_span_pp": 56.2,
+  "synthetic_pair_count": 4,
+  "actual_joint_extremes": null,
+  "actual_climate_transfer": null,
+  "accepted": null
+}
