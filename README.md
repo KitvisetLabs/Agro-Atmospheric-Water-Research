@@ -1013,3 +1013,5 @@ Navigation R64 source snapshot `883ad9b41b6606f49a25ef6ccf9cdda4dfbcc50f`: 449 p
 - [AW-G03BV: GUAN BATCH COST DENOMINATOR SCOPE](docs/AW_G03BV_GUAN_BATCH_COST_DENOMINATOR_SCOPE.md) — Weixin Guan, Yaxuan Zhao, He Shan, Yan Zhe Wong, Chuxin Lei, Debapriyo Roy, Yuyang Wang, Xiaomeng Liu, Ghim Wei Ho, Keith P. Johnston & Guihua Yu (2026) [source](https://doi.org/10.1038/s44221-026-00645-6); Get matched labor, energy, component cost, service life, qualified water and actual operation.
 
 Five source-scope packets; accepted water/LCOW remains null.
+
+Navigation R65 source snapshot `0208bd14fbbd13165c1b930eb1fde648734a5a0f`: 454 packets, 456 record paths and 1,371 pinned files. [Machine navigation](docs/AW_RESEARCH_NAVIGATION_2026-12-29.json).

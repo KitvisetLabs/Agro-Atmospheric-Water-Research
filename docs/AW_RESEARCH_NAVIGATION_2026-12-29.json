@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "883ad9b41b6606f49a25ef6ccf9cdda4dfbcc50f",
-  "coverage": "449 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "0208bd14fbbd13165c1b930eb1fde648734a5a0f",
+  "coverage": "454 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -5402,6 +5402,66 @@
       ],
       "scripts": [
         "scripts/aw_g03bu_heydari_cost_row_internal_closure_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01CS",
+      "program": "AW-M01",
+      "document": "docs/AW_M01CS_GUAN_MODULE_AREAL_DENOMINATOR_SCOPE.md",
+      "records": [
+        "docs/aw_m01cs_guan_module_areal_denominator_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01cs_guan_module_areal_denominator_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02CT",
+      "program": "AW-M02",
+      "document": "docs/AW_M02CT_ZHONG_KINETIC_TIMECONSTANT_SCOPE.md",
+      "records": [
+        "docs/aw_m02ct_zhong_kinetic_timeconstant_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02ct_zhong_kinetic_timeconstant_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03CY",
+      "program": "AW-M03",
+      "document": "docs/AW_M03CY_ZHONG_STATIC_ENRICHMENT_VS_DYNAMIC_SCOPE.md",
+      "records": [
+        "docs/aw_m03cy_zhong_static_enrichment_vs_dynamic_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03cy_zhong_static_enrichment_vs_dynamic_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04CF",
+      "program": "AW-M04",
+      "document": "docs/AW_M04CF_ABADAM_STORAGE_MEDIAN_SCOPE.md",
+      "records": [
+        "docs/aw_m04cf_abadam_storage_median_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04cf_abadam_storage_median_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03BV",
+      "program": "AW-G03",
+      "document": "docs/AW_G03BV_GUAN_BATCH_COST_DENOMINATOR_SCOPE.md",
+      "records": [
+        "docs/aw_g03bv_guan_batch_cost_denominator_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03bv_guan_batch_cost_denominator_scope.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -13582,6 +13642,124 @@
         "actual_accepted_LCOW",
         "accepted"
       ]
+    },
+    {
+      "path": "docs/aw_m01cs_guan_module_areal_denominator_scope.json",
+      "blob": "ede78455590a1f247b083ae3d249aefd4e09c5a1",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "austin_dual_L",
+        "austin_areal_L_m2_d",
+        "desert_areal_L_m2_d",
+        "austin_RH_pct",
+        "desert_RH_pct",
+        "cloudy_L_per_module",
+        "conditional_austin_area_m2",
+        "conditional_equal_module_L",
+        "actual_area_basis",
+        "actual_module_equal_output",
+        "actual_comparable_cloudy_period",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_m02ct_zhong_kinetic_timeconstant_scope.json",
+      "blob": "bd1b4f6755b06cf7c5a1d8c78778c346e6b89666",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_initial_rates",
+        "reported_time85_min",
+        "reported_fit_time_constant_min",
+        "reported_equilibrium_approx_g_g",
+        "conditional_initial_ratio",
+        "conditional_time85_ratio",
+        "conditional_fit_time_ratio",
+        "actual_collected_rate_ratio",
+        "actual_energy_ratio",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_m03cy_zhong_static_enrichment_vs_dynamic_scope.json",
+      "blob": "2b5635a225cd9ae56ff41425f836ee9571d03628",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_Cl_C_ratios",
+        "conditional_surface_enrichment",
+        "reported_deliquescence_rate",
+        "reported_saline_uptake_rate",
+        "conditional_distinct_rate_ratio",
+        "actual_temporal_migration",
+        "actual_integrated_rate_decomposition",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_m04cf_abadam_storage_median_scope.json",
+      "blob": "da7f51c100e8f56643bd3751925a46a5529d33fb",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_metals_n",
+        "reported_other_n",
+        "reported_dissolved_med_before_ppb",
+        "reported_dissolved_med_week_ppb",
+        "conditional_median_reduction_fraction",
+        "reported_pH_median",
+        "reported_turbidity_median",
+        "actual_paired_median_change",
+        "actual_removed_mass",
+        "actual_microbiology",
+        "actual_potability",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_g03bv_guan_batch_cost_denominator_scope.json",
+      "blob": "36b090caebdb99f7b1c9fd0482e4fb7c2fde8a85",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_austin_yield",
+        "reported_desert_yield",
+        "reported_austin_batches",
+        "reported_desert_batches",
+        "conditional_cost_ratio_at_equal_raw_L_cost",
+        "synthetic_equal_daily_cost_ratio",
+        "conditional_desert_raw_cost_ratio",
+        "actual_paid_cost",
+        "actual_matched_qualified_volume",
+        "actual_accepted_LCOW",
+        "accepted"
+      ]
     }
   ],
   "snapshot_blob_index": {
@@ -14940,6 +15118,21 @@
     "scripts/aw_m04ce_russell_range_endpoint_unpaired_scope.test.mjs": "b2c179a938af25b74ac905c967871606e236aa5a",
     "docs/AW_G03BU_HEYDARI_COST_ROW_INTERNAL_CLOSURE_SCOPE.md": "22077928dd500d8274af3525577d28f4ed0e2e3c",
     "docs/aw_g03bu_heydari_cost_row_internal_closure_scope.json": "2f2cd94f2e35a83db9b381719ba5dd9a7d9d261d",
-    "scripts/aw_g03bu_heydari_cost_row_internal_closure_scope.test.mjs": "55c3e285e13ed1a198d0750abddb71d2dc7c564c"
+    "scripts/aw_g03bu_heydari_cost_row_internal_closure_scope.test.mjs": "55c3e285e13ed1a198d0750abddb71d2dc7c564c",
+    "docs/AW_M01CS_GUAN_MODULE_AREAL_DENOMINATOR_SCOPE.md": "13358d97d97df8ae18c343bd58420ee8193992a8",
+    "docs/aw_m01cs_guan_module_areal_denominator_scope.json": "ede78455590a1f247b083ae3d249aefd4e09c5a1",
+    "scripts/aw_m01cs_guan_module_areal_denominator_scope.test.mjs": "6a5008e9bd2c5437daf3e9ad1af944577e2aa778",
+    "docs/AW_M02CT_ZHONG_KINETIC_TIMECONSTANT_SCOPE.md": "b5c96bf791dec20ad0700861fbb010dc4a0eee55",
+    "docs/aw_m02ct_zhong_kinetic_timeconstant_scope.json": "bd1b4f6755b06cf7c5a1d8c78778c346e6b89666",
+    "scripts/aw_m02ct_zhong_kinetic_timeconstant_scope.test.mjs": "6eae30d1b1fd640f112167447c3516366f82a22f",
+    "docs/AW_M03CY_ZHONG_STATIC_ENRICHMENT_VS_DYNAMIC_SCOPE.md": "61f5125ebac3709574f6551883ef0dfde55aee44",
+    "docs/aw_m03cy_zhong_static_enrichment_vs_dynamic_scope.json": "2b5635a225cd9ae56ff41425f836ee9571d03628",
+    "scripts/aw_m03cy_zhong_static_enrichment_vs_dynamic_scope.test.mjs": "fa3738f6764b6351be3d95fcecd5004a05b2d648",
+    "docs/AW_M04CF_ABADAM_STORAGE_MEDIAN_SCOPE.md": "e2250ff289b5953d55764e11db7e6cb636a8d889",
+    "docs/aw_m04cf_abadam_storage_median_scope.json": "da7f51c100e8f56643bd3751925a46a5529d33fb",
+    "scripts/aw_m04cf_abadam_storage_median_scope.test.mjs": "82e2d53718bd0eb0f9f2cdaec7ece9b58e1a2bb6",
+    "docs/AW_G03BV_GUAN_BATCH_COST_DENOMINATOR_SCOPE.md": "c37a56395ac3a719a84b6b13fa45e848f89052ee",
+    "docs/aw_g03bv_guan_batch_cost_denominator_scope.json": "36b090caebdb99f7b1c9fd0482e4fb7c2fde8a85",
+    "scripts/aw_g03bv_guan_batch_cost_denominator_scope.test.mjs": "0f430e3094a9ef2b9fecb95ae61580104856afc2"
   }
 }
