@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "95deb84b167e432f929e25f29969189472ef82af",
-  "coverage": "374 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "918866579958867046c113e513aaf26ed6d87f53",
+  "coverage": "379 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -4502,6 +4502,66 @@
       ],
       "scripts": [
         "scripts/aw_g03bf_fogquest_paid_labor_cost_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01CD",
+      "program": "AW-M01",
+      "document": "docs/AW_M01CD_CEPEDA_PAIRED_FOG_DRY_MONTH_SCOPE.md",
+      "records": [
+        "docs/aw_m01cd_cepeda_paired_fog_dry_month_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01cd_cepeda_paired_fog_dry_month_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02CE",
+      "program": "AW-M02",
+      "document": "docs/AW_M02CE_ESPINO_SIMULTANEOUS_FIELD_SEC_RANGE_SCOPE.md",
+      "records": [
+        "docs/aw_m02ce_espino_simultaneous_field_sec_range_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02ce_espino_simultaneous_field_sec_range_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03CJ",
+      "program": "AW-M03",
+      "document": "docs/AW_M03CJ_YANG_AEROGEL_OUTDOOR_AREA_TIME_SCOPE.md",
+      "records": [
+        "docs/aw_m03cj_yang_aerogel_outdoor_area_time_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03cj_yang_aerogel_outdoor_area_time_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04BQ",
+      "program": "AW-M04",
+      "document": "docs/AW_M04BQ_ZHONG_ICP_QUALITY_SCOPE.md",
+      "records": [
+        "docs/aw_m04bq_zhong_icp_quality_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04bq_zhong_icp_quality_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03BG",
+      "program": "AW-G03",
+      "document": "docs/AW_G03BG_KUTLU_ENERGY_ONLY_ACCEPTANCE_CROSSOVER.md",
+      "records": [
+        "docs/aw_g03bg_kutlu_energy_only_acceptance_crossover.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03bg_kutlu_energy_only_acceptance_crossover.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -11019,6 +11079,120 @@
         "actual_LCOW",
         "accepted"
       ]
+    },
+    {
+      "path": "docs/aw_m01cd_cepeda_paired_fog_dry_month_scope.json",
+      "blob": "e189f67cebb3744ebe6852b0794b9c8d52ad2f7f",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "all",
+        "with_precip",
+        "exclude_gt20mm",
+        "dry_le5mm",
+        "derived_all_gain_pct",
+        "derived_dry_gain_pct",
+        "monthly_weighting",
+        "accepted",
+        "actual_local_output"
+      ]
+    },
+    {
+      "path": "docs/aw_m02ce_espino_simultaneous_field_sec_range_scope.json",
+      "blob": "62c699c5f415bb8f13f34a3b81829990fa1b3998",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "series_hours",
+        "series_n",
+        "compression_ml_h",
+        "tec_ml_h",
+        "compression_kwh_l",
+        "tec_kwh_l",
+        "derived_yield_ratio_bounds",
+        "derived_SEC_ratio_bounds",
+        "actual_paired_power",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_m03cj_yang_aerogel_outdoor_area_time_scope.json",
+      "blob": "3e3276294f13f789feafe2dc12aac5564cb7b170",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "total_g",
+        "consecutive_days",
+        "reported_g_device_m2_h",
+        "material_g_g_at_45RH",
+        "cycles",
+        "derived_calendar_g_day",
+        "conditional_area_if_calendar_m2",
+        "actual_device_area_m2",
+        "actual_active_hours",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_m04bq_zhong_icp_quality_scope.json",
+      "blob": "c9890e07e71ecb961c1ee129aeb88fdff450d898",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "device_L_m2_8h",
+        "device_temp_C",
+        "device_RH_pct",
+        "derived_L_m2_h",
+        "verified_domains",
+        "not_assessed",
+        "actual_concentrations",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_g03bg_kutlu_energy_only_acceptance_crossover.json",
+      "blob": "52b492ba844bdecfa7023286e4b1717aab31e9a8",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "outdoor_24h",
+        "indoor_24h",
+        "illustrative_USD_kwh",
+        "derived_gross_outdoor_USD_L",
+        "derived_gross_indoor_USD_L",
+        "hypothetical_outdoor_accept",
+        "hypothetical_indoor_accept",
+        "derived_outdoor_accepted_USD_L",
+        "crossover_acceptance_ratio",
+        "actual_accepted",
+        "actual_LCOW",
+        "accepted"
+      ]
     }
   ],
   "snapshot_blob_index": {
@@ -12152,6 +12326,21 @@
     "scripts/aw_m04bp_stanley_thesis_guidance_denominator.test.mjs": "5975e312474f01b583ad9d329e4945a4c1341377",
     "docs/AW_G03BF_FOGQUEST_PAID_LABOR_COST_SCOPE.md": "adabde1f9b8e246d8d364f1b948e0fbc84aafb3a",
     "docs/aw_g03bf_fogquest_paid_labor_cost_scope.json": "4e50ee78682c340f476bf7376ad90ffed7cbefb8",
-    "scripts/aw_g03bf_fogquest_paid_labor_cost_scope.test.mjs": "df593d46e721fa8298dc5056adc687f5aebb4fac"
+    "scripts/aw_g03bf_fogquest_paid_labor_cost_scope.test.mjs": "df593d46e721fa8298dc5056adc687f5aebb4fac",
+    "docs/AW_M01CD_CEPEDA_PAIRED_FOG_DRY_MONTH_SCOPE.md": "98cb2b764a43e0f45c3b7f693227f5fb8e32911a",
+    "docs/aw_m01cd_cepeda_paired_fog_dry_month_scope.json": "e189f67cebb3744ebe6852b0794b9c8d52ad2f7f",
+    "scripts/aw_m01cd_cepeda_paired_fog_dry_month_scope.test.mjs": "5bb058716a85b08d7b2d7a61d63e45673516f271",
+    "docs/AW_M02CE_ESPINO_SIMULTANEOUS_FIELD_SEC_RANGE_SCOPE.md": "ceffdcc900cc93950d1a1403bac1cba90a05a8f3",
+    "docs/aw_m02ce_espino_simultaneous_field_sec_range_scope.json": "62c699c5f415bb8f13f34a3b81829990fa1b3998",
+    "scripts/aw_m02ce_espino_simultaneous_field_sec_range_scope.test.mjs": "ca0382b538dc9608038550ce280930214f2a060d",
+    "docs/AW_M03CJ_YANG_AEROGEL_OUTDOOR_AREA_TIME_SCOPE.md": "dd8af07dbbae963ead4bd537ba90c2a61ee4a2ba",
+    "docs/aw_m03cj_yang_aerogel_outdoor_area_time_scope.json": "3e3276294f13f789feafe2dc12aac5564cb7b170",
+    "scripts/aw_m03cj_yang_aerogel_outdoor_area_time_scope.test.mjs": "ddd9517fdc7c4caaf2a18bcc0e0d58ff297a6f95",
+    "docs/AW_M04BQ_ZHONG_ICP_QUALITY_SCOPE.md": "d1e560731c4ce594b959a389767cfb334b2aed85",
+    "docs/aw_m04bq_zhong_icp_quality_scope.json": "c9890e07e71ecb961c1ee129aeb88fdff450d898",
+    "scripts/aw_m04bq_zhong_icp_quality_scope.test.mjs": "58e4db7cd8d75feb8be5ec3cd9a13ed4748ad692",
+    "docs/AW_G03BG_KUTLU_ENERGY_ONLY_ACCEPTANCE_CROSSOVER.md": "c23b6ed543cd0c8a7549ffe4e377851932933b68",
+    "docs/aw_g03bg_kutlu_energy_only_acceptance_crossover.json": "52b492ba844bdecfa7023286e4b1717aab31e9a8",
+    "scripts/aw_g03bg_kutlu_energy_only_acceptance_crossover.test.mjs": "b351131ec5164fc28162fa0252de8e7761a0e25f"
   }
 }
