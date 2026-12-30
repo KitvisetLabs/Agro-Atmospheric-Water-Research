@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "63ae35ed3010ad2e06e45756984a60d5be7d5903",
-  "coverage": "339 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "4265347370cbe37d60cfe0af979b86f1616e3a60",
+  "coverage": "344 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -4082,6 +4082,66 @@
       ],
       "scripts": [
         "scripts/aw_g03ay_tec_accepted_electricity_floor.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01BW",
+      "program": "AW-M01",
+      "document": "docs/AW_M01BW_COLOMBIA_DRY_DAY_RAIN_DECOMPOSITION.md",
+      "records": [
+        "docs/aw_m01bw_colombia_dry_day_rain_decomposition.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01bw_colombia_dry_day_rain_decomposition.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02BX",
+      "program": "AW-M02",
+      "document": "docs/AW_M02BX_VCR_SURROGATE_DAY_VS_YEAR.md",
+      "records": [
+        "docs/aw_m02bx_vcr_surrogate_day_vs_year.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02bx_vcr_surrogate_day_vs_year.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03CC",
+      "program": "AW-M03",
+      "document": "docs/AW_M03CC_DEEP_EUTECTIC_WORKING_CAPACITY.md",
+      "records": [
+        "docs/aw_m03cc_deep_eutectic_working_capacity.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03cc_deep_eutectic_working_capacity.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04BJ",
+      "program": "AW-M04",
+      "document": "docs/AW_M04BJ_QUALITY_REVIEW_MISSINGNESS_SCOPE.md",
+      "records": [
+        "docs/aw_m04bj_quality_review_missingness_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04bj_quality_review_missingness_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03AZ",
+      "program": "AW-G03",
+      "document": "docs/AW_G03AZ_VCR_SCHEDULE_FIXED_COST_CROSSOVER.md",
+      "records": [
+        "docs/aw_g03az_vcr_schedule_fixed_cost_crossover.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03az_vcr_schedule_fixed_cost_crossover.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -9739,6 +9799,131 @@
         "actual_LCOW"
       ],
       "declared_status": "IN_PROGRESS_SOURCE_AND_DERIVED"
+    },
+    {
+      "path": "docs/aw_m01bw_colombia_dry_day_rain_decomposition.json",
+      "blob": "57a975c46e7c727e0f448a44ce4a4e9b1eaea4d1",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "source",
+        "authors",
+        "access",
+        "rights",
+        "mixed_june_L_m2_d",
+        "dry_day_june_L_m2_d",
+        "rainy_days_pct_three_month_average",
+        "month_days",
+        "author_rain_L_m2",
+        "author_rain_gauge_mm",
+        "synthetic_rain_day_fraction",
+        "derived",
+        "actual_june_rain_day_fraction",
+        "actual_rain_only_L",
+        "accepted"
+      ],
+      "declared_status": "IN_PROGRESS_SOURCE_AND_DERIVED"
+    },
+    {
+      "path": "docs/aw_m02bx_vcr_surrogate_day_vs_year.json",
+      "blob": "78303a55ccb49d0142025149e7e82d8599106c7b",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "source",
+        "authors",
+        "access",
+        "rights",
+        "day_measured_L",
+        "EES_overprediction_pct",
+        "surrogate_overprediction_pct",
+        "ANN_RMSE_ml_h",
+        "poly_RMSE_ml_h",
+        "annual_sim_L",
+        "annual_sim_E_kWh",
+        "derived",
+        "actual_annual_L",
+        "actual_annual_kWh",
+        "accepted"
+      ],
+      "declared_status": "IN_PROGRESS_SOURCE_AND_DERIVED"
+    },
+    {
+      "path": "docs/aw_m03cc_deep_eutectic_working_capacity.json",
+      "blob": "d8b103bb4b80560d484741e12c52b09594d8df8c",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "source",
+        "authors",
+        "access",
+        "rights",
+        "uptake_g_g",
+        "RH_pct",
+        "T_C",
+        "release_temp_C",
+        "release_fraction_range",
+        "PEG_uptake",
+        "PEG_release_fraction",
+        "derived",
+        "actual_liquid_collection_g_g",
+        "actual_cycle_energy",
+        "accepted"
+      ],
+      "declared_status": "IN_PROGRESS_SOURCE_AND_DERIVED"
+    },
+    {
+      "path": "docs/aw_m04bj_quality_review_missingness_scope.json",
+      "blob": "31f003ad114d45f5e550a8d4f500c678c03feed3",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "source",
+        "authors",
+        "access",
+        "rights",
+        "bibliometric_studies",
+        "quality_studies",
+        "numeric_quality_studies",
+        "untreated_studies",
+        "untreated_units",
+        "turbidity_units",
+        "turbidity_exceed",
+        "derived",
+        "actual_device_prevalence",
+        "actual_litre_weighted_exceedance",
+        "accepted"
+      ],
+      "declared_status": "IN_PROGRESS_SOURCE_AND_DERIVED"
+    },
+    {
+      "path": "docs/aw_g03az_vcr_schedule_fixed_cost_crossover.json",
+      "blob": "13cbbcdd756d6615257def8b6fd9890ec89fe331",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "source",
+        "authors",
+        "access",
+        "rights",
+        "annual_base_L",
+        "annual_base_kWh",
+        "modeled_retained_fraction",
+        "modeled_scheduled_SEC",
+        "modeled_runtime_fraction",
+        "synthetic_tariff_THB_kWh",
+        "derived",
+        "actual_annual_q",
+        "actual_equal_fixed_cost",
+        "actual_tariff",
+        "actual_LCOW"
+      ],
+      "declared_status": "IN_PROGRESS_SOURCE_AND_DERIVED"
     }
   ],
   "snapshot_blob_index": {
@@ -10767,6 +10952,21 @@
     "scripts/aw_m04bi_atacama_fog_event_weight_scope.test.mjs": "60576050cfb2688263aa79f3212fff7b0f1737b4",
     "docs/AW_G03AY_TEC_ACCEPTED_ELECTRICITY_FLOOR.md": "43b70b9a8d31b167e1536b6d4751437258ada3d6",
     "docs/aw_g03ay_tec_accepted_electricity_floor.json": "3975cfb762d69da7e5c9eecb26a9fa3e995f10f3",
-    "scripts/aw_g03ay_tec_accepted_electricity_floor.test.mjs": "cfa67ca1245decf85a667eaaa0f6aaef5b78c9f7"
+    "scripts/aw_g03ay_tec_accepted_electricity_floor.test.mjs": "cfa67ca1245decf85a667eaaa0f6aaef5b78c9f7",
+    "docs/AW_M01BW_COLOMBIA_DRY_DAY_RAIN_DECOMPOSITION.md": "26f6cf5ad37032e96d4e4fde131a66a267c803bc",
+    "docs/aw_m01bw_colombia_dry_day_rain_decomposition.json": "57a975c46e7c727e0f448a44ce4a4e9b1eaea4d1",
+    "scripts/aw_m01bw_colombia_dry_day_rain_decomposition.test.mjs": "7da0e1a5f007434e99565fbcecf57dc72e9f8687",
+    "docs/AW_M02BX_VCR_SURROGATE_DAY_VS_YEAR.md": "c26e955a23b9d0a2519c2585c5e723d8659cc5c7",
+    "docs/aw_m02bx_vcr_surrogate_day_vs_year.json": "78303a55ccb49d0142025149e7e82d8599106c7b",
+    "scripts/aw_m02bx_vcr_surrogate_day_vs_year.test.mjs": "dcab5fcc1f7179e110a115256905b8443014072a",
+    "docs/AW_M03CC_DEEP_EUTECTIC_WORKING_CAPACITY.md": "94e2f84a05eeb320d3869eeabce624d5bf4dd72b",
+    "docs/aw_m03cc_deep_eutectic_working_capacity.json": "d8b103bb4b80560d484741e12c52b09594d8df8c",
+    "scripts/aw_m03cc_deep_eutectic_working_capacity.test.mjs": "0118fa20457234394a9f5f198d2159d2dfbaa8f9",
+    "docs/AW_M04BJ_QUALITY_REVIEW_MISSINGNESS_SCOPE.md": "0a87fb42c709428ff1dc97802c47f2dea4e15aae",
+    "docs/aw_m04bj_quality_review_missingness_scope.json": "31f003ad114d45f5e550a8d4f500c678c03feed3",
+    "scripts/aw_m04bj_quality_review_missingness_scope.test.mjs": "5ba4425e68b0a48d0eef883de9466184d1c92bb3",
+    "docs/AW_G03AZ_VCR_SCHEDULE_FIXED_COST_CROSSOVER.md": "bd886c00b87513b9b359eeff0893a09a12025361",
+    "docs/aw_g03az_vcr_schedule_fixed_cost_crossover.json": "13cbbcdd756d6615257def8b6fd9890ec89fe331",
+    "scripts/aw_g03az_vcr_schedule_fixed_cost_crossover.test.mjs": "32edbe3c550e9fd730ef30ab82d64014dff41255"
   }
 }
