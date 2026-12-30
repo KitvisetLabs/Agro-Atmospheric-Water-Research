@@ -1,0 +1,19 @@
+{
+  "id": "AW-M02EV",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Yilin Huo, Eric Hu, Jay Wang (17 Jan 2026, Energies 19(2), 468)",
+  "source": "https://doi.org/10.3390/en19020468",
+  "primary_article": "https://www.mdpi.com/1996-1073/19/2/468",
+  "rights": "Primary article CC BY4.0 https://creativecommons.org/licenses/by/4.0/; selected source facts and original arithmetic, no copied diagram, source code or device construction instructions.",
+  "access": "2026-12-31 ICT",
+  "modeled_compressor_kw": 3,
+  "modeled_fan_kw": 1.5,
+  "modeled_total_water_kg_h": 54.6,
+  "reported_compressor_kwh_m3": 54.94,
+  "reported_with_fan_kwh_m3": 82.41,
+  "conditional_compressor_kwh_m3": 54.94505494505494,
+  "conditional_with_fan_kwh_m3": 82.41758241758241,
+  "actual_wall_energy": null,
+  "accepted": null
+}

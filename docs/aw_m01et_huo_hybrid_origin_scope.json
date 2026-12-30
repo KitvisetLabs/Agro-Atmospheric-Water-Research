@@ -1,0 +1,20 @@
+{
+  "id": "AW-M01ET",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Yilin Huo, Eric Hu, Jay Wang (17 Jan 2026, Energies 19(2), 468)",
+  "source": "https://doi.org/10.3390/en19020468",
+  "primary_article": "https://www.mdpi.com/1996-1073/19/2/468",
+  "rights": "Primary article CC BY4.0 https://creativecommons.org/licenses/by/4.0/; selected source facts and original arithmetic, no copied diagram, source code or device construction instructions.",
+  "access": "2026-12-31 ICT",
+  "modeled_total_kg_h": 54.6,
+  "modeled_components_kg_h": [
+    4.54,
+    50.06
+  ],
+  "modeled_saline_evaporation_kg_h": 25.62,
+  "conditional_net_air_balance_kg_h": 28.98,
+  "conditional_net_air_fraction": 0.5307692307692308,
+  "actual_atmospheric_water": null,
+  "accepted": null
+}

@@ -1,0 +1,17 @@
+{
+  "id": "AW-M04EG",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Yilin Huo, Eric Hu, Jay Wang (17 Jan 2026, Energies 19(2), 468)",
+  "source": "https://doi.org/10.3390/en19020468",
+  "primary_article": "https://www.mdpi.com/1996-1073/19/2/468",
+  "rights": "Primary article CC BY4.0 https://creativecommons.org/licenses/by/4.0/; selected source facts and original arithmetic, no copied diagram, source code or device construction instructions.",
+  "access": "2026-12-31 ICT",
+  "abstract_model_validation_wording": true,
+  "section_3_experimental_validation": false,
+  "actual_molecular_source_tracer": null,
+  "actual_brine_quality": null,
+  "actual_product_quality": null,
+  "qualified_atmospheric_water": null,
+  "accepted": null
+}

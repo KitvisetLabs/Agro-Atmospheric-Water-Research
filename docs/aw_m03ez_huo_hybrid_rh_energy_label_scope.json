@@ -1,0 +1,30 @@
+{
+  "id": "AW-M03EZ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Yilin Huo, Eric Hu, Jay Wang (17 Jan 2026, Energies 19(2), 468)",
+  "source": "https://doi.org/10.3390/en19020468",
+  "primary_article": "https://www.mdpi.com/1996-1073/19/2/468",
+  "rights": "Primary article CC BY4.0 https://creativecommons.org/licenses/by/4.0/; selected source facts and original arithmetic, no copied diagram, source code or device construction instructions.",
+  "access": "2026-12-31 ICT",
+  "rh_pct": [
+    25,
+    55
+  ],
+  "modeled_total_kg_h": [
+    51.5,
+    57.8
+  ],
+  "printed_sec_kwh_m3": [
+    87.3,
+    77.8
+  ],
+  "conditional_implied_kw": [
+    4.49595,
+    4.496839999999999
+  ],
+  "reference_compressor_kw": 3,
+  "reference_with_fan_kw": 4.5,
+  "actual_matched_energy_boundary": null,
+  "accepted": null
+}
