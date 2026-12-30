@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "8d8b0fc2f5d3efc06f77093c2274bdb0bb4a54d0",
-  "coverage": "404 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "fc790bcd7d200b293bc542e53e0c5ee1637a3cbe",
+  "coverage": "409 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -4862,6 +4862,66 @@
       ],
       "scripts": [
         "scripts/aw_g03bl_fernandez_mesh_material_cost_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01CJ",
+      "program": "AW-M01",
+      "document": "docs/AW_M01CJ_SCHUNK_FOG_RAIN_EVENT_DENOMINATOR.md",
+      "records": [
+        "docs/aw_m01cj_schunk_fog_rain_event_denominator.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01cj_schunk_fog_rain_event_denominator.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02CK",
+      "program": "AW-M02",
+      "document": "docs/AW_M02CK_PARK_INCIDENT_ABSORBED_ENERGY_SCOPE.md",
+      "records": [
+        "docs/aw_m02ck_park_incident_absorbed_energy_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02ck_park_incident_absorbed_energy_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03CP",
+      "program": "AW-M03",
+      "document": "docs/AW_M03CP_PARK_SEPARATE_HIGH_RH_SERIES_SCOPE.md",
+      "records": [
+        "docs/aw_m03cp_park_separate_high_rh_series_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03cp_park_separate_high_rh_series_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04BW",
+      "program": "AW-M04",
+      "document": "docs/AW_M04BW_SCHUNK_FIRST_FLUSH_EVENT_SCOPE.md",
+      "records": [
+        "docs/aw_m04bw_schunk_first_flush_event_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04bw_schunk_first_flush_event_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03BM",
+      "program": "AW-G03",
+      "document": "docs/AW_G03BM_SCHUNK_DUAL_MESH_FULL_COST_SENSITIVITY.md",
+      "records": [
+        "docs/aw_g03bm_schunk_dual_mesh_full_cost_sensitivity.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03bm_schunk_dual_mesh_full_cost_sensitivity.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -12043,6 +12103,117 @@
         "actual_LCOW",
         "accepted"
       ]
+    },
+    {
+      "path": "docs/aw_m01cj_schunk_fog_rain_event_denominator.json",
+      "blob": "3e5518ebd2436076c7cb13c85e8c39603cea60fa",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "events",
+        "reported_likely_rain_fraction",
+        "conditional_weighted_event_fraction",
+        "observed_fog_days",
+        "observed_days",
+        "day_fraction",
+        "actual_rain_volume_fraction",
+        "actual_fog_only_water",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_m02ck_park_incident_absorbed_energy_scope.json",
+      "blob": "9a1918151a9cf65fc810fa72f85cd10206b7c2bb",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "incident_eff_pct",
+        "absorbed_eff_pct",
+        "conditional_absorptance",
+        "plateau_loss_pct",
+        "desorbed_mass_g",
+        "actual_collected_in_test",
+        "actual_full_system_SEC",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_m03cp_park_separate_high_rh_series_scope.json",
+      "blob": "1f02ed6a34bd64dc0f04bcd6b89907bde52367b4",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "baseline_cycles",
+        "baseline_nominal_hours",
+        "separate_high_RH_cycles",
+        "separate_nominal_hours",
+        "high_RH_uptake_g_g",
+        "release_pct_range",
+        "post_series_Li_mg_kg",
+        "actual_independent_combined_cycles",
+        "actual_Li_loss_percent",
+        "actual_lifetime",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_m04bw_schunk_first_flush_event_scope.json",
+      "blob": "9367c4a99f3d9a16f1c0f6a019d276535c4cb299",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "first_flush_nitrate_mg_L",
+        "steady_nitrate_mg_L",
+        "historical_comparison_mg_L",
+        "first_exceed_count",
+        "steady_exceed_count",
+        "same_event",
+        "actual_accepted",
+        "actual_potability",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_g03bm_schunk_dual_mesh_full_cost_sensitivity.json",
+      "blob": "085f0f649f8b61f4dd6500d09eb3f420b5c9b630",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_mesh_quantity_multiplier",
+        "reported_grid_quantity_multiplier",
+        "synthetic_baseline_fractions",
+        "conditional_cost_ratio",
+        "conditional_yield_ratio_for_tie",
+        "actual_grid_cost",
+        "actual_maintenance_cost",
+        "actual_accepted_LCOW",
+        "accepted"
+      ]
     }
   ],
   "snapshot_blob_index": {
@@ -13266,6 +13437,21 @@
     "scripts/aw_m04bv_park_lithium_nonregulatory_screen_scope.test.mjs": "7381528a50d04997ebf82e1c82d37636d9bda2d1",
     "docs/AW_G03BL_FERNANDEZ_MESH_MATERIAL_COST_SCOPE.md": "a82222d9aec73b566dce0ef7c930f9e43a04b797",
     "docs/aw_g03bl_fernandez_mesh_material_cost_scope.json": "a0612ac59a2f69a4ff4ce69432a31fa5f45199c8",
-    "scripts/aw_g03bl_fernandez_mesh_material_cost_scope.test.mjs": "a4e644a887d005f99ba79fe6b4207a49235d23ba"
+    "scripts/aw_g03bl_fernandez_mesh_material_cost_scope.test.mjs": "a4e644a887d005f99ba79fe6b4207a49235d23ba",
+    "docs/AW_M01CJ_SCHUNK_FOG_RAIN_EVENT_DENOMINATOR.md": "14b1a1ea70a22bf67a71cdbacd53a164e7fa20d9",
+    "docs/aw_m01cj_schunk_fog_rain_event_denominator.json": "3e5518ebd2436076c7cb13c85e8c39603cea60fa",
+    "scripts/aw_m01cj_schunk_fog_rain_event_denominator.test.mjs": "b499b061c984c2e9a2bb84bc8ece5d0743001f6b",
+    "docs/AW_M02CK_PARK_INCIDENT_ABSORBED_ENERGY_SCOPE.md": "007c0cd23e0546a1a905ea997177ad97ecdd3905",
+    "docs/aw_m02ck_park_incident_absorbed_energy_scope.json": "9a1918151a9cf65fc810fa72f85cd10206b7c2bb",
+    "scripts/aw_m02ck_park_incident_absorbed_energy_scope.test.mjs": "de6033c9a95d9e384d90ed97ff3fb0d024f60023",
+    "docs/AW_M03CP_PARK_SEPARATE_HIGH_RH_SERIES_SCOPE.md": "a054ce55f16d676d2e7edf3766f3bfab69c539e8",
+    "docs/aw_m03cp_park_separate_high_rh_series_scope.json": "1f02ed6a34bd64dc0f04bcd6b89907bde52367b4",
+    "scripts/aw_m03cp_park_separate_high_rh_series_scope.test.mjs": "2b7c6da08f4d45cc664a5a800de758262a58e9d8",
+    "docs/AW_M04BW_SCHUNK_FIRST_FLUSH_EVENT_SCOPE.md": "3e423bb9d31ecbef7b92e0186bfdf1952ca37976",
+    "docs/aw_m04bw_schunk_first_flush_event_scope.json": "9367c4a99f3d9a16f1c0f6a019d276535c4cb299",
+    "scripts/aw_m04bw_schunk_first_flush_event_scope.test.mjs": "e3fc7aa0fc82c71cd6c9f0c673773413bb256a57",
+    "docs/AW_G03BM_SCHUNK_DUAL_MESH_FULL_COST_SENSITIVITY.md": "ecb53730dfe94e0bdaa6ea9b50bfb699d0d49204",
+    "docs/aw_g03bm_schunk_dual_mesh_full_cost_sensitivity.json": "085f0f649f8b61f4dd6500d09eb3f420b5c9b630",
+    "scripts/aw_g03bm_schunk_dual_mesh_full_cost_sensitivity.test.mjs": "0098cb35c4c63a876200b4c24df931e292975711"
   }
 }
