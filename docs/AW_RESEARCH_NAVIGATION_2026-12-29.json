@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "918866579958867046c113e513aaf26ed6d87f53",
-  "coverage": "379 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "843756eae0d4b25d3e5cc16e4d9a762520dfd2a4",
+  "coverage": "384 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -4562,6 +4562,66 @@
       ],
       "scripts": [
         "scripts/aw_g03bg_kutlu_energy_only_acceptance_crossover.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01CE",
+      "program": "AW-M01",
+      "document": "docs/AW_M01CE_FAO_FOG_INSTALLED_AREA_OUTPUT_BOUNDARY.md",
+      "records": [
+        "docs/aw_m01ce_fao_fog_installed_area_output_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01ce_fao_fog_installed_area_output_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02CF",
+      "program": "AW-M02",
+      "document": "docs/AW_M02CF_KHARSEH_CONTROL_PROJECTION_SCOPE.md",
+      "records": [
+        "docs/aw_m02cf_kharseh_control_projection_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02cf_kharseh_control_projection_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03CK",
+      "program": "AW-M03",
+      "document": "docs/AW_M03CK_ZHONG_OUTDOOR_INDEPENDENT_DEMONSTRATION.md",
+      "records": [
+        "docs/aw_m03ck_zhong_outdoor_independent_demonstration.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03ck_zhong_outdoor_independent_demonstration.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04BR",
+      "program": "AW-M04",
+      "document": "docs/AW_M04BR_ZHENG_SCREENING_LEAD_CENSOR_BOUNDARY.md",
+      "records": [
+        "docs/aw_m04br_zheng_screening_lead_censor_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04br_zheng_screening_lead_censor_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03BH",
+      "program": "AW-G03",
+      "document": "docs/AW_G03BH_POTYKA_ABSORPTION_COST_UNIT_SCOPE.md",
+      "records": [
+        "docs/aw_g03bh_potyka_absorption_cost_unit_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03bh_potyka_absorption_cost_unit_scope.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -11193,6 +11253,119 @@
         "actual_LCOW",
         "accepted"
       ]
+    },
+    {
+      "path": "docs/aw_m01ce_fao_fog_installed_area_output_boundary.json",
+      "blob": "916507d394ac2c5adf35655c2c1f35ced0e12328",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "catchers",
+        "total_current_area_m2",
+        "reported_up_to_L_year",
+        "additional_area_m2",
+        "expected_over_L_year",
+        "derived_current_upper_L_m2_calendar_day",
+        "derived_expansion_expected_floor_L_m2_calendar_day",
+        "actual_additional_output",
+        "actual_monthly_output",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_m02cf_kharseh_control_projection_scope.json",
+      "blob": "d9717757f6949cdc7dd175e4601cee224a1ff0ba",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "field_days",
+        "extended_runs",
+        "simulated_productivity_change_fraction",
+        "simulated_energy_change_fraction",
+        "derived_conditional_SEC_ratio",
+        "derived_conditional_SEC_reduction_fraction",
+        "actual_controlled_energy",
+        "actual_controlled_yield",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_m03ck_zhong_outdoor_independent_demonstration.json",
+      "blob": "61dab42253b82343550b44613bb51d97ffeae3a4",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "outdoor_oct2025_L_m2_reported_day",
+        "outdoor_oct_hours",
+        "outdoor_oct_RH_pct",
+        "outdoor_aug2026_L_m2_reported_day",
+        "outdoor_aug_RH_pct",
+        "lab_8h_L_m2",
+        "derived_unmatched_outdoor_ratio",
+        "derived_oct_event_window_L_m2_h",
+        "actual_aug_window_hours",
+        "actual_pooled_replicate_mean",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_m04br_zheng_screening_lead_censor_boundary.json",
+      "blob": "343e99a27c47e04a6df5a8542a65bd3c89a3436b",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_lead_less_than_ppb",
+        "conditional_water_density_kg_l",
+        "WHO_provisional_lead_ug_l",
+        "derived_upper_comparator_ratio",
+        "hypothetical_below_bound_ug_l",
+        "bacterial_result",
+        "actual_lead_ug_l",
+        "actual_guideline_compliance",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_g03bh_potyka_absorption_cost_unit_scope.json",
+      "blob": "e0b8259f9f602f3cffcb03c8cee54a0b2eba1849",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "model_water_m3_year_range",
+        "model_cost_USD_m3_range",
+        "derived_cost_USD_L_range",
+        "reported_HDH_mean_SEC_reduction_fraction",
+        "reported_HDH_mean_cost_reduction_fraction",
+        "hypothetical_same_cost_acceptance_ratio",
+        "actual_site_pair",
+        "actual_accepted_LCOW",
+        "accepted"
+      ]
     }
   ],
   "snapshot_blob_index": {
@@ -12341,6 +12514,21 @@
     "scripts/aw_m04bq_zhong_icp_quality_scope.test.mjs": "58e4db7cd8d75feb8be5ec3cd9a13ed4748ad692",
     "docs/AW_G03BG_KUTLU_ENERGY_ONLY_ACCEPTANCE_CROSSOVER.md": "c23b6ed543cd0c8a7549ffe4e377851932933b68",
     "docs/aw_g03bg_kutlu_energy_only_acceptance_crossover.json": "52b492ba844bdecfa7023286e4b1717aab31e9a8",
-    "scripts/aw_g03bg_kutlu_energy_only_acceptance_crossover.test.mjs": "b351131ec5164fc28162fa0252de8e7761a0e25f"
+    "scripts/aw_g03bg_kutlu_energy_only_acceptance_crossover.test.mjs": "b351131ec5164fc28162fa0252de8e7761a0e25f",
+    "docs/AW_M01CE_FAO_FOG_INSTALLED_AREA_OUTPUT_BOUNDARY.md": "f9e2c2364b79f8dba065eb6022171ed06ec12548",
+    "docs/aw_m01ce_fao_fog_installed_area_output_boundary.json": "916507d394ac2c5adf35655c2c1f35ced0e12328",
+    "scripts/aw_m01ce_fao_fog_installed_area_output_boundary.test.mjs": "af89974e623a9c31a3a8693581b03eecf9a1e9ec",
+    "docs/AW_M02CF_KHARSEH_CONTROL_PROJECTION_SCOPE.md": "0880d9326ea86be2d07bdee3ba061fdfd0d5de96",
+    "docs/aw_m02cf_kharseh_control_projection_scope.json": "d9717757f6949cdc7dd175e4601cee224a1ff0ba",
+    "scripts/aw_m02cf_kharseh_control_projection_scope.test.mjs": "49f4346000c606b6fea5ade54120936debf48d66",
+    "docs/AW_M03CK_ZHONG_OUTDOOR_INDEPENDENT_DEMONSTRATION.md": "09ba18021c21506b5fa5906604947650ee0b2d62",
+    "docs/aw_m03ck_zhong_outdoor_independent_demonstration.json": "61dab42253b82343550b44613bb51d97ffeae3a4",
+    "scripts/aw_m03ck_zhong_outdoor_independent_demonstration.test.mjs": "7330b5856677f57c0b748c67f94e77934bb0c2ce",
+    "docs/AW_M04BR_ZHENG_SCREENING_LEAD_CENSOR_BOUNDARY.md": "db4fdbf4fdfb23352348e309dfaf8298080cecfa",
+    "docs/aw_m04br_zheng_screening_lead_censor_boundary.json": "343e99a27c47e04a6df5a8542a65bd3c89a3436b",
+    "scripts/aw_m04br_zheng_screening_lead_censor_boundary.test.mjs": "ac60bf0f89e9c39ff0bb450e8e8478855766dc1b",
+    "docs/AW_G03BH_POTYKA_ABSORPTION_COST_UNIT_SCOPE.md": "f1e6c673f6bc96bf9eca670722da62ad980c4919",
+    "docs/aw_g03bh_potyka_absorption_cost_unit_scope.json": "e0b8259f9f602f3cffcb03c8cee54a0b2eba1849",
+    "scripts/aw_g03bh_potyka_absorption_cost_unit_scope.test.mjs": "1519838838481ca8fa6497ce39cf58830d110eb7"
   }
 }
