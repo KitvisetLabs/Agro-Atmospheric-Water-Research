@@ -1,0 +1,28 @@
+{
+  "id": "AW-G03DE",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Wenluo Li, Chuting Lai, Zhen Zhu, Feng Zheng, Niansi Li, Jie Ji, Bendong Yu (2026)",
+  "source": "https://doi.org/10.3390/buildings16173477",
+  "rights": "Publisher CC BY; factual results and independently computed arithmetic only; article and supplement listed, supplement not retrieved.",
+  "access": "2026-12-31 ICT",
+  "preliminary_lcow_usd_m3": [
+    1.85,
+    3.2
+  ],
+  "conditional_usd_l": [
+    0.00185,
+    0.0032
+  ],
+  "assumed_life_years": 10,
+  "assumed_capacity_factor": 0.2,
+  "synthetic_qualified_fraction": 0.5,
+  "conditional_qualified_cost_usd_l": [
+    0.0037,
+    0.0064
+  ],
+  "actual_capex": null,
+  "actual_paid_opex": null,
+  "actual_lcow": null,
+  "accepted": null
+}

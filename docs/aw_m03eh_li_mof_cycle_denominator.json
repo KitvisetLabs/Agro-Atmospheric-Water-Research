@@ -1,0 +1,28 @@
+{
+  "id": "AW-M03EH",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Wenluo Li, Chuting Lai, Zhen Zhu, Feng Zheng, Niansi Li, Jie Ji, Bendong Yu (2026)",
+  "source": "https://doi.org/10.3390/buildings16173477",
+  "rights": "Publisher CC BY; factual results and independently computed arithmetic only; article and supplement listed, supplement not retrieved.",
+  "access": "2026-12-31 ICT",
+  "body_cycles_per_module_48h": [
+    8,
+    9
+  ],
+  "table1_cycle_label_per_day": [
+    8,
+    9
+  ],
+  "conditional_per_module_per_day": [
+    4,
+    4.5
+  ],
+  "conditional_both_modules_per_day": [
+    8,
+    9
+  ],
+  "actual_field_cycles": null,
+  "actual_yield_kg_per_day": null,
+  "accepted": null
+}

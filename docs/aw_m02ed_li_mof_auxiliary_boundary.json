@@ -1,0 +1,25 @@
+{
+  "id": "AW-M02ED",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Wenluo Li, Chuting Lai, Zhen Zhu, Feng Zheng, Niansi Li, Jie Ji, Bendong Yu (2026)",
+  "source": "https://doi.org/10.3390/buildings16173477",
+  "rights": "Publisher CC BY; factual results and independently computed arithmetic only; article and supplement listed, supplement not retrieved.",
+  "access": "2026-12-31 ICT",
+  "model_electric_aux_kwh_m3": [
+    0.38,
+    1.71,
+    4.04,
+    6.36
+  ],
+  "conditional_kwh_l": [
+    0.00038,
+    0.00171,
+    0.00404,
+    0.00636
+  ],
+  "conditional_reduction_60_vs70": 0.5767326732673268,
+  "conditional_yield_loss": 0.19999999999999996,
+  "actual_whole_system_sec": null,
+  "accepted": null
+}

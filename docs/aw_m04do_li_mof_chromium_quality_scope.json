@@ -1,0 +1,23 @@
+{
+  "id": "AW-M04DO",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Wenluo Li, Chuting Lai, Zhen Zhu, Feng Zheng, Niansi Li, Jie Ji, Bendong Yu (2026)",
+  "source": "https://doi.org/10.3390/buildings16173477",
+  "rights": "Publisher CC BY; factual results and independently computed arithmetic only; article and supplement listed, supplement not retrieved.",
+  "access": "2026-12-31 ICT",
+  "model_roof_area": 20,
+  "reported_projected_kg_day": [
+    35,
+    40
+  ],
+  "conditional_linear_kg_day": [
+    33.06,
+    39.78
+  ],
+  "author_cr_contamination_concern": true,
+  "actual_quality_assay": null,
+  "actual_potability": null,
+  "actual_irrigation_qualification": null,
+  "accepted": null
+}

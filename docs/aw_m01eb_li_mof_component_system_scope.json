@@ -1,0 +1,21 @@
+{
+  "id": "AW-M01EB",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Wenluo Li, Chuting Lai, Zhen Zhu, Feng Zheng, Niansi Li, Jie Ji, Bendong Yu (2026)",
+  "source": "https://doi.org/10.3390/buildings16173477",
+  "rights": "Publisher CC BY; factual results and independently computed arithmetic only; article and supplement listed, supplement not retrieved.",
+  "access": "2026-12-31 ICT",
+  "experimental_component": true,
+  "experimental_max_temperature_c": 70,
+  "model_max_temperature_c": 80,
+  "model_productivity": [
+    1.29,
+    1.453,
+    1.653,
+    1.989
+  ],
+  "conditional_ratio": 1.541860465116279,
+  "actual_integrated_yield": null,
+  "accepted": null
+}

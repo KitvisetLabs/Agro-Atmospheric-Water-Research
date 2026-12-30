@@ -1283,3 +1283,11 @@ R89 correction/extension: AW-M01M already audited this source; 225 observed days
 - [AW-M03EG KUTLU_VALIDATION_SCOPE](docs/AW_M03EG_KUTLU_VALIDATION_SCOPE.md) — §3.1 cumulative model result 6% lower; instantaneous condensation reconstructed, not directly measured; no formal uncertainty or heat-rate closure. Toy equal cumulative bias allows incompatible timing.
 - [AW-M04DN KUTLU_COLLECTED_QUALITY_SCOPE](docs/AW_M04DN_KUTLU_COLLECTED_QUALITY_SCOPE.md) — No independent water-quality data established from Table1 or declarations. Collected volume is not qualified irrigation or drinking water; half-volume is synthetic only.
 - [AW-G03DD KUTLU_COST_QUALIFIED_REVERSAL](docs/AW_G03DD_KUTLU_COST_QUALIFIED_REVERSAL.md) — §3.3 illustrative tariff, excludes equipment, maintenance, treatment, storage and distribution; using unrounded Table1 ratios. Synthetic qualification reverses outdoor/indoor energy-only ranking; no actual paid rates or LCOW.
+
+
+### R101 — Li et al. model/component boundary (2026-12-31 ICT)
+- [AW-M01EB LI_MOF_COMPONENT_SYSTEM_SCOPE](docs/AW_M01EB_LI_MOF_COMPONENT_SYSTEM_SCOPE.md) — §2.1 physical component not integrated system, 80°C simulation beyond tested 70°C; 1.989/1.29=1.542 not doubling. No system field yield.
+- [AW-M02ED LI_MOF_AUXILIARY_BOUNDARY](docs/AW_M02ED_LI_MOF_AUXILIARY_BOUNDARY.md) — §3.3.2 auxiliary electricity only, not total energy of PV/T heat, fans, pumps and water treatment; 1.71/4.04 gives 57.67% rather than approximate 50%. Yield difference .2 modeled.
+- [AW-M03EH LI_MOF_CYCLE_DENOMINATOR](docs/AW_M03EH_LI_MOF_CYCLE_DENOMINATOR.md) — §3.3 reports 8–9/module/48h; Table1 labels 8–9/day. Both modules per day could reconcile but table scope ambiguous. No independent actual cycle log.
+- [AW-M04DO LI_MOF_CHROMIUM_QUALITY_SCOPE](docs/AW_M04DO_LI_MOF_CHROMIUM_QUALITY_SCOPE.md) — §3.4 roof projection 35–40 kg/day not safety clearance; conditional 20×1.653–1.989 =33.06–39.78, scope not necessarily roof area. §4 authors identify chromium contamination risk; no actual field water-quality evidence or material handling advice.
+- [AW-G03DE LI_MOF_COST_ASSUMPTION_SCOPE](docs/AW_G03DE_LI_MOF_COST_ASSUMPTION_SCOPE.md) — §3.3.2 preliminary estimate assumes 10y lifetime, 1m² and 20% capacity; conditional half qualified doubles cost before treatment. No realized LCOW or actual paid costs.
