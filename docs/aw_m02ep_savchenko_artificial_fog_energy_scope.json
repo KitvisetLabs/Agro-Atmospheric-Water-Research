@@ -1,0 +1,16 @@
+{
+  "id": "AW-M02EP",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Mariia Savchenko, Hongru Tian, Thomas Beyna, Florian Zumbo, Jordy Queiros Campos, Guilhem Godeau (23 Oct 2026)",
+  "source": "https://doi.org/10.3390/biomimetics11110771",
+  "rights": "Publisher CC BY4.0 https://creativecommons.org/licenses/by/4.0/; factual values and original arithmetic only, no procedures or figures copied.",
+  "access": "2026-12-31 ICT",
+  "cycles": 5,
+  "cycle_h": 1,
+  "specimens_per_surface": 3,
+  "artificial_fog": true,
+  "actual_matched_whole_energy": null,
+  "actual_passive_field_sec": null,
+  "accepted": null
+}

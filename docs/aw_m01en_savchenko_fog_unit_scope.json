@@ -1,0 +1,16 @@
+{
+  "id": "AW-M01EN",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Mariia Savchenko, Hongru Tian, Thomas Beyna, Florian Zumbo, Jordy Queiros Campos, Guilhem Godeau (23 Oct 2026)",
+  "source": "https://doi.org/10.3390/biomimetics11110771",
+  "rights": "Publisher CC BY4.0 https://creativecommons.org/licenses/by/4.0/; factual values and original arithmetic only, no procedures or figures copied.",
+  "access": "2026-12-31 ICT",
+  "initial_c18_mg_cm2_h": 423.3,
+  "initial_raw_mg_cm2_h": 166.5,
+  "conditional_c18_kg_m2_h": 4.233,
+  "conditional_ratio": 2.5423423423423426,
+  "actual_incident_capture_fraction": null,
+  "actual_outdoor_yield": null,
+  "accepted": null
+}

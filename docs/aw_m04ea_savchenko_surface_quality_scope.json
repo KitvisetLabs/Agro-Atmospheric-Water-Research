@@ -1,0 +1,17 @@
+{
+  "id": "AW-M04EA",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Mariia Savchenko, Hongru Tian, Thomas Beyna, Florian Zumbo, Jordy Queiros Campos, Guilhem Godeau (23 Oct 2026)",
+  "source": "https://doi.org/10.3390/biomimetics11110771",
+  "rights": "Publisher CC BY4.0 https://creativecommons.org/licenses/by/4.0/; factual values and original arithmetic only, no procedures or figures copied.",
+  "access": "2026-12-31 ICT",
+  "c18_contact_first_deg": 156.7,
+  "c18_contact_fifth_deg": 147.8,
+  "conditional_difference_deg": -8.9,
+  "roughness_identical": false,
+  "chemical_cause_proven": false,
+  "actual_condensate_chemical_panel": null,
+  "actual_potability": null,
+  "accepted": null
+}

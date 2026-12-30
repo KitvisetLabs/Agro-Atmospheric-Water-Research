@@ -1,0 +1,32 @@
+{
+  "id": "AW-M03ET",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Mariia Savchenko, Hongru Tian, Thomas Beyna, Florian Zumbo, Jordy Queiros Campos, Guilhem Godeau (23 Oct 2026)",
+  "source": "https://doi.org/10.3390/biomimetics11110771",
+  "rights": "Publisher CC BY4.0 https://creativecommons.org/licenses/by/4.0/; factual values and original arithmetic only, no procedures or figures copied.",
+  "access": "2026-12-31 ICT",
+  "first": [
+    423.3,
+    335.8,
+    304,
+    166.5
+  ],
+  "fifth": [
+    262.7,
+    279.6,
+    265,
+    192.9
+  ],
+  "labels": [
+    "C18",
+    "C10",
+    "C14",
+    "Al"
+  ],
+  "c18_retention": 0.6206000472478147,
+  "c10_retention": 0.8326384752829066,
+  "c14_retention": 0.8717105263157895,
+  "actual_lifetime": null,
+  "accepted": null
+}

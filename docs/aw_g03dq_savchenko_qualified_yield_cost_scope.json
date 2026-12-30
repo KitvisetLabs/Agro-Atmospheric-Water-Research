@@ -1,0 +1,22 @@
+{
+  "id": "AW-G03DQ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Mariia Savchenko, Hongru Tian, Thomas Beyna, Florian Zumbo, Jordy Queiros Campos, Guilhem Godeau (23 Oct 2026)",
+  "source": "https://doi.org/10.3390/biomimetics11110771",
+  "rights": "Publisher CC BY4.0 https://creativecommons.org/licenses/by/4.0/; factual values and original arithmetic only, no procedures or figures copied.",
+  "access": "2026-12-31 ICT",
+  "c18_fifth_rate": 262.7,
+  "raw_fifth_rate": 192.9,
+  "conditional_ratio": 1.3618455158113012,
+  "synthetic_qualified_fraction": [
+    0.6,
+    1
+  ],
+  "synthetic_qualified_rate": [
+    157.62,
+    192.9
+  ],
+  "actual_paid_lcow": null,
+  "accepted": null
+}
