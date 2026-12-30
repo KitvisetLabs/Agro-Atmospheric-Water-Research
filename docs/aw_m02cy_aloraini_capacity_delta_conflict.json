@@ -1,0 +1,30 @@
+{
+  "id": "AW-M02CY",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Saleh A. Aloraini (2026)",
+  "source": "https://doi.org/10.1016/j.dwt.2026.101957",
+  "rights": "Publisher accepted pre-proof, factual paraphrase and original arithmetic; raw results not copied.",
+  "access": "2026-12-30 ICT",
+  "reported_usable_Wh": [
+    200,
+    400,
+    2400,
+    3200
+  ],
+  "reported_annual_L": [
+    126,
+    272.4,
+    830.9,
+    920.7
+  ],
+  "reported_ceiling_L": 922,
+  "conditional_first_delta_L": 146.4,
+  "conditional_last_delta_L": 89.80000000000007,
+  "conditional_ceiling_gap_L": 1.2999999999999545,
+  "source_text_last_delta_under_L": 10,
+  "source_conflict": true,
+  "actual_storage_sizing": null,
+  "actual_paid_LCOW": null,
+  "accepted": null
+}

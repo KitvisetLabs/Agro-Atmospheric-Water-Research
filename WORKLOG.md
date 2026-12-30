@@ -1403,3 +1403,10 @@ R55 overlap note: AW-M02CI in R54 repeated the forced/natural comparator arithme
 
 ## 2026-12-30 — AW-G03BS Reported annual cost factors and totals require reconciliation
 - [Reported annual cost factors and totals require reconciliation](docs/AW_G03BS_HEYDARI_ANNUALIZATION_TABLE_DISCREPANCY.md): Ali Heydari, Masoud Goharimanesh, Hossein Sahabi & Hassan Feizi (2026); source and original arithmetic, no actual accepted water. Dedicated test.
+
+## 2026-12-30 R70 evidence, next actions
+- [AW-M01CX: li fog transfer scope](docs/AW_M01CX_LI_FOG_TRANSFER_SCOPE.md) — Dingchen Li, Enhao Wei, Chuan Li, Yong Yang, Menghan Xiao, Xiangen Zhao & Yaping Du (2026); [primary](https://doi.org/10.1038/s41545-026-00680-6); scope-only, accepted null.
+- [AW-M02CY: aloraini capacity delta conflict](docs/AW_M02CY_ALORAINI_CAPACITY_DELTA_CONFLICT.md) — Saleh A. Aloraini (2026); [primary](https://doi.org/10.1016/j.dwt.2026.101957); scope-only, accepted null.
+- [AW-M03DD: palomba sorbent annual scope conflict](docs/AW_M03DD_PALOMBA_SORBENT_ANNUAL_SCOPE_CONFLICT.md) — Valeria Palomba, Antonio Fotia, Roberta De Salvo, Mohamed Chairi, Vincenza Brancato & Andrea Frazzica (2026); [primary](https://doi.org/10.1016/j.jwpe.2026.110566); scope-only, accepted null.
+- [AW-M04CK: hoseinzadeh microbial joint scope](docs/AW_M04CK_HOSEINZADEH_MICROBIAL_JOINT_SCOPE.md) — Edris Hoseinzadeh, Aida Zendeh-Nam & Ahmad Parchekani (2026); [primary](https://doi.org/10.1016/j.dwt.2026.101712); scope-only, accepted null.
+- [AW-G03CA: aloraini fixed baseline scope](docs/AW_G03CA_ALORAINI_FIXED_BASELINE_SCOPE.md) — Saleh A. Aloraini (2026); [primary](https://doi.org/10.1016/j.dwt.2026.101957); scope-only, accepted null.

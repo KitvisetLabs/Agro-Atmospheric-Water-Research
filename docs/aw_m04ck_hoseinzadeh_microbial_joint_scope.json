@@ -1,0 +1,20 @@
+{
+  "id": "AW-M04CK",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Edris Hoseinzadeh, Aida Zendeh-Nam & Ahmad Parchekani (2026)",
+  "source": "https://doi.org/10.1016/j.dwt.2026.101712",
+  "rights": "Publisher OA article, factual paraphrase; no raw samples or treatment protocol replicated.",
+  "access": "2026-12-30 ICT",
+  "reported_HPC_fraction": 0.4,
+  "reported_coliform_fraction": 0.4,
+  "reported_joint_high_HPC_coliform_fraction": 0.3,
+  "conditional_union_fraction": 0.5,
+  "conditional_each_only_fraction": 0.10000000000000003,
+  "reported_acidity_abstract_approx": 0.5,
+  "reported_acidity_results_approx": 0.45,
+  "actual_common_sample_denominator": null,
+  "actual_disinfection_effectiveness": null,
+  "actual_potability": null,
+  "accepted": null
+}

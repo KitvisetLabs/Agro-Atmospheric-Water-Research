@@ -1,0 +1,28 @@
+{
+  "id": "AW-G03CA",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Saleh A. Aloraini (2026)",
+  "source": "https://doi.org/10.1016/j.dwt.2026.101957",
+  "rights": "Publisher accepted pre-proof, factual scope; no notebook executed or data copied.",
+  "access": "2026-12-30 ICT",
+  "reported_fixed_model_L": [
+    693.7,
+    778.3,
+    639.8,
+    517.9,
+    430.8
+  ],
+  "reported_dynamic_model_L": 922,
+  "conditional_gain_over_best_fixed": 0.18463317486830277,
+  "conditional_gain_over_nameplate_fixed": 1.1402042711234912,
+  "reported_usable_energy_kWh": 2.4,
+  "assumed_dod": 0.8,
+  "assumed_rte": 0.9,
+  "assumed_eol_capacity": 0.8,
+  "conditional_nominal_bol_kWh": 3.333333333333333,
+  "conditional_nominal_eol_kWh": 4.166666666666666,
+  "actual_machine_gain": null,
+  "actual_cost": null,
+  "accepted": null
+}

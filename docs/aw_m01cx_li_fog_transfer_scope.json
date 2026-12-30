@@ -1,0 +1,30 @@
+{
+  "id": "AW-M01CX",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Dingchen Li, Enhao Wei, Chuan Li, Yong Yang, Menghan Xiao, Xiangen Zhao & Yaping Du (2026)",
+  "source": "https://doi.org/10.1038/s41545-026-00680-6",
+  "rights": "Open-access early accepted article; exact reuse terms and raw dataset not ingested.",
+  "access": "2026-12-30 ICT",
+  "reported_curve_error_pp": [
+    1.98,
+    7.24
+  ],
+  "reported_study_error_pp": [
+    17.85,
+    52.95
+  ],
+  "conditional_range_gap_pp": 10.610000000000001,
+  "reported_calibration_n": 50,
+  "reported_curve_split_pp": [
+    3.7,
+    19.6
+  ],
+  "reported_record_split_pp": [
+    2.8,
+    4.6
+  ],
+  "actual_target_machine": null,
+  "actual_yield": null,
+  "accepted": null
+}
