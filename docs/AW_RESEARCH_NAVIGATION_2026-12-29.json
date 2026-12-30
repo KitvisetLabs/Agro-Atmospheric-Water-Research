@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "13a9a6beabab39524415db143a53d5eef61cd70b",
-  "coverage": "515 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "1d906f2446c70d4d3330d45136392829ed41e776",
+  "coverage": "520 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -6194,6 +6194,66 @@
       ],
       "scripts": [
         "scripts/aw_g03ch_sangle_nominal_battery_cost_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01DF",
+      "program": "AW-M01",
+      "document": "docs/AW_M01DF_ZHENG_PP_FIELD_UPTAKE_SCOPE.md",
+      "records": [
+        "docs/aw_m01df_zheng_pp_field_uptake_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01df_zheng_pp_field_uptake_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02DH",
+      "program": "AW-M02",
+      "document": "docs/AW_M02DH_ZHENG_PP_RADIANT_RELEASE_SCOPE.md",
+      "records": [
+        "docs/aw_m02dh_zheng_pp_radiant_release_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02dh_zheng_pp_radiant_release_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03DL",
+      "program": "AW-M03",
+      "document": "docs/AW_M03DL_ZHENG_PP_CAPACITY_SCOPE_CONFLICT.md",
+      "records": [
+        "docs/aw_m03dl_zheng_pp_capacity_scope_conflict.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03dl_zheng_pp_capacity_scope_conflict.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04CS",
+      "program": "AW-M04",
+      "document": "docs/AW_M04CS_ZHENG_PP_KIT_CENSORED_QUALITY.md",
+      "records": [
+        "docs/aw_m04cs_zheng_pp_kit_censored_quality.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04cs_zheng_pp_kit_censored_quality.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03CI",
+      "program": "AW-G03",
+      "document": "docs/AW_G03CI_ZHENG_PP_DRY_MASS_YIELD_DENOMINATOR.md",
+      "records": [
+        "docs/aw_g03ci_zheng_pp_dry_mass_yield_denominator.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03ci_zheng_pp_dry_mass_yield_denominator.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -15967,6 +16027,126 @@
         "actual_paid_LCOW",
         "accepted"
       ]
+    },
+    {
+      "path": "docs/aw_m01df_zheng_pp_field_uptake_scope.json",
+      "blob": "be511e563361bdb846fb5b6f63bbde4e5425260f",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_field_h",
+        "reported_overnight_hours",
+        "reported_field_max_g_g",
+        "reported_field_peak_RH_pct",
+        "reported_lab_equilibrium_g_g",
+        "reported_lab_RH_pct",
+        "conditional_cross_scope_ratio",
+        "conditional_endpoint_per_hour",
+        "actual_field_liquid_mass",
+        "actual_same_conditions",
+        "actual_accepted_output",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_m02dh_zheng_pp_radiant_release_scope.json",
+      "blob": "185eedbbd02c68f35f47fe7e0876c6984f8f499b",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_min_irradiance_W_m2",
+        "reported_release_minutes",
+        "reported_release_fraction_gt",
+        "reported_field_peak_W_m2",
+        "conditional_incident_kWh_m2",
+        "actual_illuminated_area",
+        "actual_absorbed_heat",
+        "actual_condensate",
+        "actual_net_SEC",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_m03dl_zheng_pp_capacity_scope_conflict.json",
+      "blob": "5d69f0e414b824856c4d192aec93080118d00672",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_57RH_kinetic_eq",
+        "reported_57RH_comparison",
+        "reported_100RH_static_24h",
+        "reported_100RH_equilibrium",
+        "conditional_57_gap",
+        "conditional_100_gap",
+        "reported_lab_cycles",
+        "reported_intro_working_loss_lt",
+        "reported_results_working_loss_lt",
+        "actual_equivalent_scope",
+        "actual_long_term_life",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_m04cs_zheng_pp_kit_censored_quality.json",
+      "blob": "8a44182ccc0aeed11ebb12f7814dce29b33f3cfa",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_bacteria_detected",
+        "reported_lead_upper_ppb",
+        "reported_copper_upper_ppm",
+        "reported_iron_upper_ppm",
+        "reported_total_nitrate_nitrite_upper_ppm",
+        "reported_total_hardness_upper_ppm",
+        "reported_total_chlorine_upper_ppm",
+        "conditional_lead_upper_mg_L",
+        "actual_bacterial_detection_limit",
+        "actual_replicate_samples",
+        "actual_organics",
+        "actual_potability",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_g03ci_zheng_pp_dry_mass_yield_denominator.json",
+      "blob": "37fdbcf4f2fbeb7069e81cd1810651b9ce9c60b4",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_dry_mass_yield",
+        "reported_lab_uptake_g_g",
+        "conditional_uptake_per_initial_dry_mass",
+        "conditional_initial_to_final_mass_ratio",
+        "actual_raw_accepted_feed_cost",
+        "actual_processing_resource_cost",
+        "actual_usable_LCOW",
+        "accepted"
+      ]
     }
   ],
   "snapshot_blob_index": {
@@ -17523,6 +17703,21 @@
     "scripts/aw_m04cr_sangle_tds_only_quality_scope.test.mjs": "64dd0dca1266e79d989ae88c4e98fb3dbaa166bd",
     "docs/AW_G03CH_SANGLE_NOMINAL_BATTERY_COST_SCOPE.md": "7f60d96bf73ed0cf77f2c81bb46e7d21a3a03c17",
     "docs/aw_g03ch_sangle_nominal_battery_cost_scope.json": "c1d73318bd4b51a5f0c992ed2593f03aeacb1035",
-    "scripts/aw_g03ch_sangle_nominal_battery_cost_scope.test.mjs": "7fb6a074ffa3da86e4350ff338434646a7db28a2"
+    "scripts/aw_g03ch_sangle_nominal_battery_cost_scope.test.mjs": "7fb6a074ffa3da86e4350ff338434646a7db28a2",
+    "docs/AW_M01DF_ZHENG_PP_FIELD_UPTAKE_SCOPE.md": "31367d39cbdc70835683c0efbdb8087bef42a50c",
+    "docs/aw_m01df_zheng_pp_field_uptake_scope.json": "be511e563361bdb846fb5b6f63bbde4e5425260f",
+    "scripts/aw_m01df_zheng_pp_field_uptake_scope.test.mjs": "8a4b50eca05338f0a6dba16efba3166ea65634d0",
+    "docs/AW_M02DH_ZHENG_PP_RADIANT_RELEASE_SCOPE.md": "696813fd6ed1383ec28639c34118a7dca3cd36f3",
+    "docs/aw_m02dh_zheng_pp_radiant_release_scope.json": "185eedbbd02c68f35f47fe7e0876c6984f8f499b",
+    "scripts/aw_m02dh_zheng_pp_radiant_release_scope.test.mjs": "ab4abb7d02613bf2fc3ffb9b6284eb1118bbd882",
+    "docs/AW_M03DL_ZHENG_PP_CAPACITY_SCOPE_CONFLICT.md": "78c123a9147e7f40026308e5c3a2d007ec7875c1",
+    "docs/aw_m03dl_zheng_pp_capacity_scope_conflict.json": "5d69f0e414b824856c4d192aec93080118d00672",
+    "scripts/aw_m03dl_zheng_pp_capacity_scope_conflict.test.mjs": "6a9405c1b6079f7a0b31345425f545a5d7ebb3e3",
+    "docs/AW_M04CS_ZHENG_PP_KIT_CENSORED_QUALITY.md": "6b427bde655105a35b066f5618d6fef628573d00",
+    "docs/aw_m04cs_zheng_pp_kit_censored_quality.json": "8a44182ccc0aeed11ebb12f7814dce29b33f3cfa",
+    "scripts/aw_m04cs_zheng_pp_kit_censored_quality.test.mjs": "b21693f03acd64bc6d5acecc8de28ee7630ac09b",
+    "docs/AW_G03CI_ZHENG_PP_DRY_MASS_YIELD_DENOMINATOR.md": "1d7826351a09fdf56269f2f513324be198cd9e85",
+    "docs/aw_g03ci_zheng_pp_dry_mass_yield_denominator.json": "37fdbcf4f2fbeb7069e81cd1810651b9ce9c60b4",
+    "scripts/aw_g03ci_zheng_pp_dry_mass_yield_denominator.test.mjs": "4fc9c2e77533c0a74a836d42dc700e2417b66189"
   }
 }
