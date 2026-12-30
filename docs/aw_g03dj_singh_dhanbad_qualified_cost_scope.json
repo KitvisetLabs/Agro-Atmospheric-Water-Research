@@ -1,0 +1,23 @@
+{
+  "id": "AW-G03DJ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Shweta Singh, Suresh Pandian Elumalai, Sasmita Chand, Prangya Ranjan Rout (online 4 Nov 2024, issue May 2025)",
+  "source": "https://doi.org/10.1080/09593330.2024.2422552",
+  "rights": "Publisher abstract and NLM indexed author abstract visible; full text unavailable; reuse rights unconfirmed, selected facts and new arithmetic only.",
+  "access": "2026-12-31 ICT",
+  "reported_mean_l_m2": 0.13,
+  "synthetic_qualified_fractions": [
+    1,
+    0.5
+  ],
+  "synthetic_cost_index": 1,
+  "conditional_indices": [
+    7.692307692307692,
+    15.384615384615383
+  ],
+  "actual_paid_cost": null,
+  "actual_lcow": null,
+  "actual_qualified_volume": null,
+  "accepted": null
+}

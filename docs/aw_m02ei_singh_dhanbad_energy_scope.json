@@ -1,0 +1,16 @@
+{
+  "id": "AW-M02EI",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Shweta Singh, Suresh Pandian Elumalai, Sasmita Chand, Prangya Ranjan Rout (online 4 Nov 2024, issue May 2025)",
+  "source": "https://doi.org/10.1080/09593330.2024.2422552",
+  "rights": "Publisher abstract and NLM indexed author abstract visible; full text unavailable; reuse rights unconfirmed, selected facts and new arithmetic only.",
+  "access": "2026-12-31 ICT",
+  "passive_cooling_reported": true,
+  "actual_energy_kwh": null,
+  "actual_collection_l": null,
+  "synthetic_energy_kwh": 0.01,
+  "synthetic_yield_l": 0.13,
+  "conditional_sec_kwh_l": 0.07692307692307693,
+  "accepted": null
+}

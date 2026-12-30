@@ -1,0 +1,22 @@
+{
+  "id": "AW-M04DT",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Shweta Singh, Suresh Pandian Elumalai, Sasmita Chand, Prangya Ranjan Rout (online 4 Nov 2024, issue May 2025)",
+  "source": "https://doi.org/10.1080/09593330.2024.2422552",
+  "rights": "Publisher abstract and NLM indexed author abstract visible; full text unavailable; reuse rights unconfirmed, selected facts and new arithmetic only.",
+  "access": "2026-12-31 ICT",
+  "reported_ph": [
+    7,
+    8.7
+  ],
+  "sulfate_meq_l": 0.55,
+  "nitrate_meq_l": 0.03,
+  "conditional_sulfate_mg_l": 26.416500000000003,
+  "conditional_nitrate_mg_l": 1.8599999999999999,
+  "dew_ionic_higher_than_rain_reported": true,
+  "actual_full_assay": null,
+  "actual_potability": null,
+  "actual_irrigation_qualification": null,
+  "accepted": null
+}

@@ -1,0 +1,22 @@
+{
+  "id": "AW-M03EM",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Shweta Singh, Suresh Pandian Elumalai, Sasmita Chand, Prangya Ranjan Rout (online 4 Nov 2024, issue May 2025)",
+  "source": "https://doi.org/10.1080/09593330.2024.2422552",
+  "rights": "Publisher abstract and NLM indexed author abstract visible; full text unavailable; reuse rights unconfirmed, selected facts and new arithmetic only.",
+  "access": "2026-12-31 ICT",
+  "dew_samples": 30,
+  "synthetic_observation_nights": [
+    30,
+    60
+  ],
+  "synthetic_equal_event_sum_l_m2": 3.9,
+  "conditional_mean_per_exposure": [
+    0.13,
+    0.065
+  ],
+  "actual_exposure_nights": null,
+  "actual_yield_distribution": null,
+  "accepted": null
+}
