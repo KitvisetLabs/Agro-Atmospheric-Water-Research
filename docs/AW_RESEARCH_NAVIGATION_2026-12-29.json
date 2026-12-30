@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "fa5d2b033f93f21f86ef7edf619f6ab56afd178e",
-  "coverage": "394 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "75a66860aa2e1aa22f0b674053e08de3fb1594c6",
+  "coverage": "399 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -4742,6 +4742,66 @@
       ],
       "scripts": [
         "scripts/aw_g03bj_fotia_preliminary_cost_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01CH",
+      "program": "AW-M01",
+      "document": "docs/AW_M01CH_MONTECINOS_PREWET_EVENT_BOUNDARY.md",
+      "records": [
+        "docs/aw_m01ch_montecinos_prewet_event_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01ch_montecinos_prewet_event_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02CI",
+      "program": "AW-M02",
+      "document": "docs/AW_M02CI_WEI_FORCED_NATURAL_SEASON_SCOPE.md",
+      "records": [
+        "docs/aw_m02ci_wei_forced_natural_season_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02ci_wei_forced_natural_season_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03CN",
+      "program": "AW-M03",
+      "document": "docs/AW_M03CN_WEI_UPTAKE_CYCLE_DURABILITY_SCOPE.md",
+      "records": [
+        "docs/aw_m03cn_wei_uptake_cycle_durability_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03cn_wei_uptake_cycle_durability_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04BU",
+      "program": "AW-M04",
+      "document": "docs/AW_M04BU_SANCHEZ_UNMATCHED_MICROBIAL_CAUSE_SCOPE.md",
+      "records": [
+        "docs/aw_m04bu_sanchez_unmatched_microbial_cause_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04bu_sanchez_unmatched_microbial_cause_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03BK",
+      "program": "AW-G03",
+      "document": "docs/AW_G03BK_FOTIA_CAPEX_HEAT_SCOPE_SENSITIVITY.md",
+      "records": [
+        "docs/aw_g03bk_fotia_capex_heat_scope_sensitivity.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03bk_fotia_capex_heat_scope_sensitivity.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -11702,6 +11762,120 @@
         "actual_LCOW",
         "accepted"
       ]
+    },
+    {
+      "path": "docs/aw_m01ch_montecinos_prewet_event_boundary.json",
+      "blob": "7b78c59c2db86795f888f5de07ee929c109a9da0",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "event_count",
+        "short_events",
+        "isolated_short_zero",
+        "preceded_short_positive",
+        "preceded_short_efficiency_pct",
+        "positive_short_unweighted_fraction",
+        "observed_max_efficiency_pct",
+        "actual_pooled_flux",
+        "actual_annual",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_m02ci_wei_forced_natural_season_scope.json",
+      "blob": "d465b6754f01ed6111fa2e3b64a438586ab70cc2",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_forced_L_m2_day",
+        "reported_relative_gain",
+        "conditional_natural_L_m2_day",
+        "reported_winter_L_m2_day",
+        "reported_winter_irradiance_W_m2",
+        "ratio_winter_to_indoor",
+        "actual_fan_Wh",
+        "actual_matched_field_comparator",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_m03cn_wei_uptake_cycle_durability_scope.json",
+      "blob": "5e3a8aec039a0a3a7d075245f5739e046f469c31",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "RH_pct",
+        "uptake_g_g",
+        "uptake_ratio",
+        "reported_near_equilibrium_h",
+        "reported_cycles",
+        "no_apparent_decay_reported",
+        "quantitative_capacity_retention",
+        "actual_lifetime",
+        "actual_collected_g_g",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_m04bu_sanchez_unmatched_microbial_cause_scope.json",
+      "blob": "68cc8d86e9455717ea8d513b15e5853218cf7f3e",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "lab_uses_supplied_distilled_humidity",
+        "selected_experimental_matrix",
+        "documented_visible_contamination",
+        "paired_heat_treated_microbiology_test",
+        "actual_microbiological_count",
+        "actual_cause",
+        "actual_potability",
+        "accepted"
+      ]
+    },
+    {
+      "path": "docs/aw_g03bk_fotia_capex_heat_scope_sensitivity.json",
+      "blob": "b1af064dfe4d6788e7b3b829216fc4693f77beb9",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "source_estimated_CAPEX_EUR",
+        "source_estimated_OPEX_EUR",
+        "conditional_gross_L_per_period",
+        "synthetic_period_count",
+        "synthetic_accepted_fraction",
+        "conditional_capital_per_gross_L",
+        "conditional_existing_cost_per_accepted_L",
+        "actual_paid_heat_cost",
+        "actual_discount_rate",
+        "actual_lifetime",
+        "actual_LCOW",
+        "accepted"
+      ]
     }
   ],
   "snapshot_blob_index": {
@@ -12895,6 +13069,21 @@
     "scripts/aw_m04bt_zhong_saturation_leakage_gate.test.mjs": "710603848719391f94e20ffc0c2f3c5c97e4ca3b",
     "docs/AW_G03BJ_FOTIA_PRELIMINARY_COST_BOUNDARY.md": "ef5873e22a38b9a9ca6833886eedd90f852b67ec",
     "docs/aw_g03bj_fotia_preliminary_cost_boundary.json": "e2ce6ef9be666656c25ff4c53dc3c3b055b8feba",
-    "scripts/aw_g03bj_fotia_preliminary_cost_boundary.test.mjs": "ced46c0e0a328049e5889cfc4f6ca5a286eaa90b"
+    "scripts/aw_g03bj_fotia_preliminary_cost_boundary.test.mjs": "ced46c0e0a328049e5889cfc4f6ca5a286eaa90b",
+    "docs/AW_M01CH_MONTECINOS_PREWET_EVENT_BOUNDARY.md": "3f8096f6531c2aa2f4a6b6c193a47de80d91e630",
+    "docs/aw_m01ch_montecinos_prewet_event_boundary.json": "7b78c59c2db86795f888f5de07ee929c109a9da0",
+    "scripts/aw_m01ch_montecinos_prewet_event_boundary.test.mjs": "ccbf9318e4028524c2bbbc1e420a4586ee313e51",
+    "docs/AW_M02CI_WEI_FORCED_NATURAL_SEASON_SCOPE.md": "3a855280b12ee2086ac99662cc0e53a5cad16564",
+    "docs/aw_m02ci_wei_forced_natural_season_scope.json": "d465b6754f01ed6111fa2e3b64a438586ab70cc2",
+    "scripts/aw_m02ci_wei_forced_natural_season_scope.test.mjs": "3930ed55ab8e2587692e6dd670ebb709c55df32c",
+    "docs/AW_M03CN_WEI_UPTAKE_CYCLE_DURABILITY_SCOPE.md": "28e6b8904da02eb00030114f428ca3f560357026",
+    "docs/aw_m03cn_wei_uptake_cycle_durability_scope.json": "5e3a8aec039a0a3a7d075245f5739e046f469c31",
+    "scripts/aw_m03cn_wei_uptake_cycle_durability_scope.test.mjs": "62a3620f5d3587f307f3d762fdd0c3793536d5d5",
+    "docs/AW_M04BU_SANCHEZ_UNMATCHED_MICROBIAL_CAUSE_SCOPE.md": "bde661d1df7b2e705a483ce6f892643bd96db5ee",
+    "docs/aw_m04bu_sanchez_unmatched_microbial_cause_scope.json": "68cc8d86e9455717ea8d513b15e5853218cf7f3e",
+    "scripts/aw_m04bu_sanchez_unmatched_microbial_cause_scope.test.mjs": "cc6f4236df705467c8dbe04608a729582da0f403",
+    "docs/AW_G03BK_FOTIA_CAPEX_HEAT_SCOPE_SENSITIVITY.md": "74e893f11dbf7fe43a8ccc75a8611eebf0332222",
+    "docs/aw_g03bk_fotia_capex_heat_scope_sensitivity.json": "b1af064dfe4d6788e7b3b829216fc4693f77beb9",
+    "scripts/aw_g03bk_fotia_capex_heat_scope_sensitivity.test.mjs": "61628312ae201b7166e13f426c8217d8fd89e394"
   }
 }
