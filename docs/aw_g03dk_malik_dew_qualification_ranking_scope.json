@@ -1,0 +1,24 @@
+{
+  "id": "AW-G03DK",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Tegwen Malik, David Gethin, Frederic Boy, Gareth Davies, Andrew Parker (2023)",
+  "source": "https://doi.org/10.3390/atmos14121736",
+  "rights": "Publisher CC BY 4.0; factual observed values and independent arithmetic only; no design procedures or figures copied.",
+  "access": "2026-12-31 ICT",
+  "field_harvested_l_m2": [
+    0.174,
+    0.164
+  ],
+  "synthetic_collection_fraction": [
+    0.46,
+    0.59
+  ],
+  "conditional_collected": [
+    0.08004,
+    0.09676
+  ],
+  "actual_paid_cost": null,
+  "actual_lcow": null,
+  "accepted": null
+}

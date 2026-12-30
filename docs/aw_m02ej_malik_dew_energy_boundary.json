@@ -1,0 +1,17 @@
+{
+  "id": "AW-M02EJ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Tegwen Malik, David Gethin, Frederic Boy, Gareth Davies, Andrew Parker (2023)",
+  "source": "https://doi.org/10.3390/atmos14121736",
+  "rights": "Publisher CC BY 4.0; factual observed values and independent arithmetic only; no design procedures or figures copied.",
+  "access": "2026-12-31 ICT",
+  "active_chamber_ice_pack": true,
+  "passive_outdoor_radiative": true,
+  "actual_ice_pack_recharge_kwh": null,
+  "actual_whole_system_energy": null,
+  "synthetic_kwh": 0.01,
+  "synthetic_output_l": 0.174,
+  "conditional_sec_kwh_l": 0.0574712643678161,
+  "accepted": null
+}

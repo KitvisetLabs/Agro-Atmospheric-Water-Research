@@ -1,0 +1,24 @@
+{
+  "id": "AW-M03EN",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Tegwen Malik, David Gethin, Frederic Boy, Gareth Davies, Andrew Parker (2023)",
+  "source": "https://doi.org/10.3390/atmos14121736",
+  "rights": "Publisher CC BY 4.0; factual observed values and independent arithmetic only; no design procedures or figures copied.",
+  "access": "2026-12-31 ICT",
+  "abstract_ratios": [
+    1.08,
+    1.08,
+    1.02
+  ],
+  "body_ratios_vs_perspex": [
+    1.081,
+    1.08,
+    1.054,
+    1.016
+  ],
+  "conditional_stem_round_two": 1.05,
+  "abstract_stem_reported": 1.02,
+  "actual_paired_raw_rows": null,
+  "accepted": null
+}

@@ -1,0 +1,24 @@
+{
+  "id": "AW-M01EH",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Tegwen Malik, David Gethin, Frederic Boy, Gareth Davies, Andrew Parker (2023)",
+  "source": "https://doi.org/10.3390/atmos14121736",
+  "rights": "Publisher CC BY 4.0; factual observed values and independent arithmetic only; no design procedures or figures copied.",
+  "access": "2026-12-31 ICT",
+  "dewy_nights": 10,
+  "years": [
+    2014,
+    2015
+  ],
+  "field_means_l_m2": [
+    0.174,
+    0.173,
+    0.171,
+    0.164
+  ],
+  "conditional_combined_flat_ratio": 1.0609756097560974,
+  "conditional_combined_spine_ratio": 1.0057803468208093,
+  "actual_annual_yield": null,
+  "accepted": null
+}

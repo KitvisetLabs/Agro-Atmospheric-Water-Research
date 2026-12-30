@@ -1,0 +1,39 @@
+{
+  "id": "AW-M04DU",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Tegwen Malik, David Gethin, Frederic Boy, Gareth Davies, Andrew Parker (2023)",
+  "source": "https://doi.org/10.3390/atmos14121736",
+  "rights": "Publisher CC BY 4.0; factual observed values and independent arithmetic only; no design procedures or figures copied.",
+  "access": "2026-12-31 ICT",
+  "table1_horizontal_collected_fractions": {
+    "flat": [
+      0.8183,
+      0.812
+    ],
+    "stem": [
+      0.7291,
+      0.8212
+    ],
+    "combined": [
+      0.6995,
+      0.7658
+    ],
+    "spine": [
+      0.7341,
+      0.7817
+    ],
+    "perspex": [
+      0.1192,
+      0.2167
+    ]
+  },
+  "reported_replica_runoff_range": [
+    0.46,
+    0.59
+  ],
+  "actual_matched_outdoor_runoff": null,
+  "actual_quality_assay": null,
+  "actual_potability": null,
+  "accepted": null
+}
