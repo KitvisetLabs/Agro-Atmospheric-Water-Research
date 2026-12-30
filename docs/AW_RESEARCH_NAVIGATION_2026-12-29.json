@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "ce91d87a933ac7421bc83865bf5e25f09c351ef8",
-  "coverage": "590 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "371a29ea8e81048f218ac6743992eb77588a17e5",
+  "coverage": "595 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -7094,6 +7094,66 @@
       ],
       "scripts": [
         "scripts/aw_g03cw_al_duais_two_day_cost_sensitivity.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01DU",
+      "program": "AW-M01",
+      "document": "docs/AW_M01DU_HE_TEC_HUMIDITY_GROSS_SCOPE.md",
+      "records": [
+        "docs/aw_m01du_he_tec_humidity_gross_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01du_he_tec_humidity_gross_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02DW",
+      "program": "AW-M02",
+      "document": "docs/AW_M02DW_HE_TEC_POWER_INPUT_BOUNDARY.md",
+      "records": [
+        "docs/aw_m02dw_he_tec_power_input_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02dw_he_tec_power_input_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03EA",
+      "program": "AW-M03",
+      "document": "docs/AW_M03EA_HE_TEC_STEADY_VS_BATCH_SCOPE.md",
+      "records": [
+        "docs/aw_m03ea_he_tec_steady_vs_batch_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03ea_he_tec_steady_vs_batch_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04DH",
+      "program": "AW-M04",
+      "document": "docs/AW_M04DH_HE_TEC_HUMIDIFIER_QUALITY_SCOPE.md",
+      "records": [
+        "docs/aw_m04dh_he_tec_humidifier_quality_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04dh_he_tec_humidifier_quality_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03CX",
+      "program": "AW-G03",
+      "document": "docs/AW_G03CX_HE_TEC_CONDITIONAL_COST_REVERSAL.md",
+      "records": [
+        "docs/aw_g03cx_he_tec_conditional_cost_reversal.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03cx_he_tec_conditional_cost_reversal.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -18603,6 +18663,125 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01du_he_tec_humidity_gross_scope.json",
+      "blob": "42cb82018d5357f369cfaaa72786944295556961",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "a60",
+        "b60",
+        "a90",
+        "b90",
+        "ratio60",
+        "ratio90",
+        "experiment_h",
+        "ambient_net",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02dw_he_tec_power_input_boundary.json",
+      "blob": "9f27484a9d543b6414ba4e86302fe4338499c0b3",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "reported_power_w",
+        "test_h",
+        "conditional_energy_kwh",
+        "a60_g",
+        "a90_g",
+        "conditional_sec60",
+        "conditional_sec90",
+        "actual_whole_system_sec",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03ea_he_tec_steady_vs_batch_scope.json",
+      "blob": "6a3d9c86d7402975067f3383589cf07cb2952a4b",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "steady_a_g_h",
+        "steady_b_g_h",
+        "a10h_g",
+        "b10h_g",
+        "naive_steady_a_10h",
+        "naive_steady_b_10h",
+        "conditional_a_overstatement",
+        "conditional_b_overstatement",
+        "actual_daily",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04dh_he_tec_humidifier_quality_scope.json",
+      "blob": "4945a085927472e8e53e3924fb65719bfa3a8e7e",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "mass_reading_precision_g",
+        "reported_humidity_accuracy_pct",
+        "humidified_chamber",
+        "source_water_balance",
+        "chemical_panel",
+        "microbial_panel",
+        "qualified_volume",
+        "potable",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03cx_he_tec_conditional_cost_reversal.json",
+      "blob": "aadfc56876322057af11ee4cf06a333355c00b95",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "rights",
+        "access",
+        "a60",
+        "b60",
+        "a90",
+        "b90",
+        "ratio60",
+        "ratio90",
+        "synthetic_a_qualified_fraction",
+        "synthetic_b_qualified_fraction",
+        "qualified_ratio60",
+        "qualified_ratio90",
+        "actual_lcow",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -20384,6 +20563,21 @@
     "scripts/aw_m04dg_al_duais_capture_quality_scope.test.mjs": "599e7e81adeae5199b1094e4d6142872729a26c3",
     "docs/AW_G03CW_AL_DUAIS_TWO_DAY_COST_SENSITIVITY.md": "1c7ddc4986e5f434986d8116fe5e749e10e4f99c",
     "docs/aw_g03cw_al_duais_two_day_cost_sensitivity.json": "62c213119b5a12e09fd8edfac299ee6de85e2278",
-    "scripts/aw_g03cw_al_duais_two_day_cost_sensitivity.test.mjs": "65fcd94e33d1de2c7f969c36027a344e16bba227"
+    "scripts/aw_g03cw_al_duais_two_day_cost_sensitivity.test.mjs": "65fcd94e33d1de2c7f969c36027a344e16bba227",
+    "docs/AW_M01DU_HE_TEC_HUMIDITY_GROSS_SCOPE.md": "fb0763bc57d900e8b7e9bc3dba48c716fb368157",
+    "docs/aw_m01du_he_tec_humidity_gross_scope.json": "42cb82018d5357f369cfaaa72786944295556961",
+    "scripts/aw_m01du_he_tec_humidity_gross_scope.test.mjs": "3fc4b996a345adbecb9c0635ab60360a12a17931",
+    "docs/AW_M02DW_HE_TEC_POWER_INPUT_BOUNDARY.md": "107a6f85b054d100a7cf4755261264cfd0438fbb",
+    "docs/aw_m02dw_he_tec_power_input_boundary.json": "9f27484a9d543b6414ba4e86302fe4338499c0b3",
+    "scripts/aw_m02dw_he_tec_power_input_boundary.test.mjs": "848e143f336a98b3789dd156833bc7dae79c1ec3",
+    "docs/AW_M03EA_HE_TEC_STEADY_VS_BATCH_SCOPE.md": "5b69d99b3f506a52b194029671f6bbc71e3be43d",
+    "docs/aw_m03ea_he_tec_steady_vs_batch_scope.json": "6a3d9c86d7402975067f3383589cf07cb2952a4b",
+    "scripts/aw_m03ea_he_tec_steady_vs_batch_scope.test.mjs": "61ca4a69d10a174d5126929227fbb246c8846650",
+    "docs/AW_M04DH_HE_TEC_HUMIDIFIER_QUALITY_SCOPE.md": "ae82fb391c9cc80cfba4134585e0c1b04bf3bc15",
+    "docs/aw_m04dh_he_tec_humidifier_quality_scope.json": "4945a085927472e8e53e3924fb65719bfa3a8e7e",
+    "scripts/aw_m04dh_he_tec_humidifier_quality_scope.test.mjs": "fff0c148e032ed9ecab970edea8c64c5d8898769",
+    "docs/AW_G03CX_HE_TEC_CONDITIONAL_COST_REVERSAL.md": "4b2956e33f0d86231704f65200c8b00d4ec05bac",
+    "docs/aw_g03cx_he_tec_conditional_cost_reversal.json": "aadfc56876322057af11ee4cf06a333355c00b95",
+    "scripts/aw_g03cx_he_tec_conditional_cost_reversal.test.mjs": "a8591db2ca0041636ecb26f321587593766b2c64"
   }
 }
