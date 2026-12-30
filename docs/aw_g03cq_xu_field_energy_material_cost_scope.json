@@ -1,0 +1,20 @@
+{
+  "id": "AW-G03CQ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "W. C. Xu, R. Jin, W. W. Fang et al. (2026)",
+  "source": "https://doi.org/10.1038/s41467-026-79345-4",
+  "rights": "Article in Press 16 Dec 2026, CC BY-NC-ND 4.0; numerical facts, citations and independent math only, no article prose, figures, methods or hazardous fabrication. Authors disclose granted patent CN119633779B; no implementation rights inferred.",
+  "access": "2026-12-30 ICT",
+  "reported_field_L": 1.162,
+  "reported_sec_kWh_L": 6.43,
+  "conditional_field_kWh": 7.471659999999999,
+  "reported_sorbent_cost_USD_kg": 3.46,
+  "sorbent_kg": 0.11,
+  "conditional_sorbent_cost_USD": 0.3806,
+  "actual_installed_capex": null,
+  "actual_opex": null,
+  "actual_lifetime_qualified_L": null,
+  "actual_lcow": null,
+  "accepted": null
+}

@@ -1,0 +1,23 @@
+{
+  "id": "AW-M01DN",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "W. C. Xu, R. Jin, W. W. Fang et al. (2026)",
+  "source": "https://doi.org/10.1038/s41467-026-79345-4",
+  "rights": "Article in Press 16 Dec 2026, CC BY-NC-ND 4.0; numerical facts, citations and independent math only, no article prose, figures, methods or hazardous fabrication. Authors disclose granted patent CN119633779B; no implementation rights inferred.",
+  "access": "2026-12-30 ICT",
+  "field_ml": 1162,
+  "field_sorbent_g": 110,
+  "field_body_specific": 10.56,
+  "conditional_field_specific": 10.563636363636363,
+  "indoor_ml": 44.6,
+  "indoor_sorbent_g": 2.21,
+  "conditional_indoor_specific": 20.18099547511312,
+  "field_RH_mean": 70.4,
+  "indoor_RH_range": [
+    18.7,
+    27
+  ],
+  "actual_matched_scale_effect": null,
+  "accepted": null
+}

@@ -1,0 +1,42 @@
+{
+  "id": "AW-M02DP",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "W. C. Xu, R. Jin, W. W. Fang et al. (2026)",
+  "source": "https://doi.org/10.1038/s41467-026-79345-4",
+  "rights": "Article in Press 16 Dec 2026, CC BY-NC-ND 4.0; numerical facts, citations and independent math only, no article prose, figures, methods or hazardous fabrication. Authors disclose granted patent CN119633779B; no implementation rights inferred.",
+  "access": "2026-12-30 ICT",
+  "rh": [
+    15,
+    20,
+    30,
+    60
+  ],
+  "ads_min": [
+    36,
+    30,
+    13,
+    16
+  ],
+  "des_min": [
+    16,
+    8,
+    10,
+    14
+  ],
+  "reported_cycles": [
+    27,
+    37,
+    61,
+    48
+  ],
+  "conditional_floor_cycles": [
+    27,
+    37,
+    62,
+    48
+  ],
+  "actual_unrounded_cycle_timing": null,
+  "actual_30rh_theoretical_output_Lkg": 33.3,
+  "accepted": null
+}

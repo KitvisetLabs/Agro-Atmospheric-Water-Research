@@ -1,0 +1,31 @@
+{
+  "id": "AW-M03DT",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "W. C. Xu, R. Jin, W. W. Fang et al. (2026)",
+  "source": "https://doi.org/10.1038/s41467-026-79345-4",
+  "rights": "Article in Press 16 Dec 2026, CC BY-NC-ND 4.0; numerical facts, citations and independent math only, no article prose, figures, methods or hazardous fabrication. Authors disclose granted patent CN119633779B; no implementation rights inferred.",
+  "access": "2026-12-30 ICT",
+  "single_collection_g": [
+    0.24,
+    0.41,
+    0.65
+  ],
+  "reported_cycle_counts": [
+    36,
+    48,
+    51
+  ],
+  "conditional_products_g": [
+    8.64,
+    19.68,
+    33.15
+  ],
+  "reported_24h_g": [
+    19.84,
+    40.61,
+    60.89
+  ],
+  "actual_matched_cycle_series": null,
+  "accepted": null
+}

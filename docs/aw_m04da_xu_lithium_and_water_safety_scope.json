@@ -1,0 +1,17 @@
+{
+  "id": "AW-M04DA",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "W. C. Xu, R. Jin, W. W. Fang et al. (2026)",
+  "source": "https://doi.org/10.1038/s41467-026-79345-4",
+  "rights": "Article in Press 16 Dec 2026, CC BY-NC-ND 4.0; numerical facts, citations and independent math only, no article prose, figures, methods or hazardous fabrication. Authors disclose granted patent CN119633779B; no implementation rights inferred.",
+  "access": "2026-12-30 ICT",
+  "reported_li_ppm": 0.016,
+  "author_cited_threshold_ppm": 0.06,
+  "conditional_ratio": 0.26666666666666666,
+  "actual_regulatory_acceptance": null,
+  "actual_microbiology": null,
+  "actual_full_analyte_table": null,
+  "actual_potability": null,
+  "accepted": null
+}
