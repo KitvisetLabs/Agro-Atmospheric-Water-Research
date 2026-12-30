@@ -1,0 +1,18 @@
+{
+  "id": "AW-M02DK",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Yi Liu, Guangzhao Qin, Xiong Zheng (2026)",
+  "source": "https://doi.org/10.1002/smll.74349",
+  "rights": "Published primary manuscript via PMC, rights for full redistribution not verified; factual observations and independent arithmetic only.",
+  "access": "2026-12-30 ICT",
+  "no_fog22": 0.355,
+  "no_fog40": 0.761,
+  "fog22": 3.583,
+  "fog40": 3.983,
+  "rh_increment_no_fog": 0.406,
+  "rh_increment_fog": 0.3999999999999999,
+  "interaction": -0.006000000000000116,
+  "actual_independent_moisture_split": null,
+  "accepted": null
+}

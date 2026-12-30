@@ -1,0 +1,20 @@
+{
+  "id": "AW-M03DO",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Yi Liu, Guangzhao Qin, Xiong Zheng (2026)",
+  "source": "https://doi.org/10.1002/smll.74349",
+  "rights": "Published primary manuscript via PMC, rights for full redistribution not verified; factual observations and independent arithmetic only.",
+  "access": "2026-12-30 ICT",
+  "reported_uptake": 3.58,
+  "evaporation_low": 2.8,
+  "evaporation_high": 3.2,
+  "residual_computed_low": 0.3799999999999999,
+  "residual_computed_high": 0.7800000000000002,
+  "reported_residual": [
+    0.4,
+    0.8
+  ],
+  "actual_collected_usable_water": null,
+  "accepted": null
+}

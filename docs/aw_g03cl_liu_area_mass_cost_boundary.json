@@ -1,0 +1,21 @@
+{
+  "id": "AW-G03CL",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Yi Liu, Guangzhao Qin, Xiong Zheng (2026)",
+  "source": "https://doi.org/10.1002/smll.74349",
+  "rights": "Published primary manuscript via PMC, rights for full redistribution not verified; factual observations and independent arithmetic only.",
+  "access": "2026-12-30 ICT",
+  "mesh_rate_kg_m2_h": 0.8306,
+  "interval_h": 8,
+  "conditional_mesh_supply": 6.6448,
+  "reported_pv_consumption": [
+    1.2,
+    1.4
+  ],
+  "conditional_min_ratio": 4.746285714285714,
+  "conditional_max_ratio": 5.537333333333334,
+  "actual_field_area_ratio": null,
+  "actual_lcow": null,
+  "accepted": null
+}

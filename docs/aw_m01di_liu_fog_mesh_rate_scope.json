@@ -1,0 +1,17 @@
+{
+  "id": "AW-M01DI",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Yi Liu, Guangzhao Qin, Xiong Zheng (2026)",
+  "source": "https://doi.org/10.1002/smll.74349",
+  "rights": "Published primary manuscript via PMC, rights for full redistribution not verified; factual observations and independent arithmetic only.",
+  "access": "2026-12-30 ICT",
+  "cu": 33.15,
+  "cuo": 40.31,
+  "pattern": 83.06,
+  "ratio_cu": 2.505580693815988,
+  "ratio_cuo": 2.0605308856363185,
+  "conditional_kg_m2_h": 0.8306,
+  "actual_field_yield": null,
+  "accepted": null
+}

@@ -1,0 +1,17 @@
+{
+  "id": "AW-M04CV",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Yi Liu, Guangzhao Qin, Xiong Zheng (2026)",
+  "source": "https://doi.org/10.1002/smll.74349",
+  "rights": "Published primary manuscript via PMC, rights for full redistribution not verified; factual observations and independent arithmetic only.",
+  "access": "2026-12-30 ICT",
+  "mesh_cycles": 10,
+  "hydrogel_cycles": 7,
+  "reported_hydrogel_uptake_pct": 21.5,
+  "field_days": 10,
+  "actual_analyte_detection_limit": null,
+  "actual_microbial_panel": null,
+  "actual_potability": null,
+  "accepted": null
+}
