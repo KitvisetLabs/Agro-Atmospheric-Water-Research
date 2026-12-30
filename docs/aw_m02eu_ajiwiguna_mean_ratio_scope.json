@@ -1,0 +1,25 @@
+{
+  "id": "AW-M02EU",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Tri Ayodha Ajiwiguna, Nurwulan Fitriyanti, Mukhammad Ramdlan Kirom, Khoirul Tri Aprililanto, Muh Fahri Bahtiar, Alfiah Zalfa Tsabitah, Vigo Raihan Siradj (2026, JPCS 3188 012024)",
+  "source": "https://doi.org/10.1088/1742-6596/3188/1/012024",
+  "primary_pdf": "https://iopscience.iop.org/article/10.1088/1742-6596/3188/1/012024/pdf#page=2",
+  "rights": "PDF p1 CC BY4.0 https://creativecommons.org/licenses/by/4.0/; selected facts and original calculations with attribution; no graph digitization, copied figures, construction instructions or raw measurement files.",
+  "access": "2026-12-31 ICT; PDF directly reopened",
+  "prior_source_same_study": "docs/AW_M02AC_INDONESIA_TEC_SEC_2026-12-29.md",
+  "reported_average_sec_kwh_m3": 10685.4,
+  "reported_sec_kwh_l": 10.6854,
+  "synthetic_run_energy_kwh": [
+    0.1,
+    0.1
+  ],
+  "synthetic_run_water_l": [
+    0.01,
+    0.02
+  ],
+  "synthetic_mean_of_ratios": 7.5,
+  "synthetic_ratio_of_sums": 6.666666666666667,
+  "actual_pooled_sec": null,
+  "accepted": null
+}

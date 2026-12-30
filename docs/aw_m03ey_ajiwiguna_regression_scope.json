@@ -1,0 +1,30 @@
+{
+  "id": "AW-M03EY",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Tri Ayodha Ajiwiguna, Nurwulan Fitriyanti, Mukhammad Ramdlan Kirom, Khoirul Tri Aprililanto, Muh Fahri Bahtiar, Alfiah Zalfa Tsabitah, Vigo Raihan Siradj (2026, JPCS 3188 012024)",
+  "source": "https://doi.org/10.1088/1742-6596/3188/1/012024",
+  "primary_pdf": "https://iopscience.iop.org/article/10.1088/1742-6596/3188/1/012024/pdf#page=2",
+  "rights": "PDF p1 CC BY4.0 https://creativecommons.org/licenses/by/4.0/; selected facts and original calculations with attribution; no graph digitization, copied figures, construction instructions or raw measurement files.",
+  "access": "2026-12-31 ICT; PDF directly reopened",
+  "prior_source_same_study": "docs/AW_M02AC_INDONESIA_TEC_SEC_2026-12-29.md",
+  "intercept": -21.24,
+  "temperature_coef": 0.34,
+  "rh_pp_coef": 0.3,
+  "surface_coef": -0.29,
+  "synthetic_a": [
+    25,
+    60,
+    5
+  ],
+  "synthetic_b": [
+    25,
+    30,
+    5
+  ],
+  "conditional_a": 3.81,
+  "conditional_b": -5.19,
+  "observed_lower_ml_h": 3.3,
+  "actual_generalized_prediction": null,
+  "accepted": null
+}

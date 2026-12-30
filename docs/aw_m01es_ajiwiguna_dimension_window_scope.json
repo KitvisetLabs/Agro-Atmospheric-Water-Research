@@ -1,0 +1,29 @@
+{
+  "id": "AW-M01ES",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Tri Ayodha Ajiwiguna, Nurwulan Fitriyanti, Mukhammad Ramdlan Kirom, Khoirul Tri Aprililanto, Muh Fahri Bahtiar, Alfiah Zalfa Tsabitah, Vigo Raihan Siradj (2026, JPCS 3188 012024)",
+  "source": "https://doi.org/10.1088/1742-6596/3188/1/012024",
+  "primary_pdf": "https://iopscience.iop.org/article/10.1088/1742-6596/3188/1/012024/pdf#page=2",
+  "rights": "PDF p1 CC BY4.0 https://creativecommons.org/licenses/by/4.0/; selected facts and original calculations with attribution; no graph digitization, copied figures, construction instructions or raw measurement files.",
+  "access": "2026-12-31 ICT; PDF directly reopened",
+  "prior_source_same_study": "docs/AW_M02AC_INDONESIA_TEC_SEC_2026-12-29.md",
+  "abstract_cm": [
+    28,
+    18,
+    20
+  ],
+  "figure_labels_cm": [
+    28,
+    17,
+    19
+  ],
+  "conditional_box_cm3": [
+    10080,
+    9044
+  ],
+  "conditional_volume_ratio": 1.1145510835913313,
+  "actual_active_surface": null,
+  "actual_device_volume": null,
+  "accepted": null
+}
