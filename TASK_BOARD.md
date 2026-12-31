@@ -1925,3 +1925,12 @@ Four original machine evidence packets and two additional agricultural service p
 - [AW-M04GY](docs/AW_M04GY_WATANABE_TATEYAMA_ION_LOAD_SCOPE.md) — original_machine; ERDKUNDE 65(3), pp233–245, text p237–238 and Table2 (2011); accepted null.
 - [AW-G03IE](docs/AW_G03IE_BUSS_RICE_WATER_YIELD_MATCH.md) — special_applied_agriculture; Journal of Environmental Management 397 (2026), abstract and Results preview; accepted null.
 - [AW-G03IF](docs/AW_G03IF_MINSON_PANGOLA_RAIN_PROTEIN_CONFOUND.md) — special_applied_agriculture; British Journal of Nutrition 21, pp587–588 (1967), abstract and Experimental; accepted null.
+
+### R190 — independent machine and applied agricultural source gates
+Four original machine evidence packets and two additional agricultural service packets, no duplication; each retains separate evidence and acceptance null. R163 correction and R179–R189 source contradictions remain historical and unresolved as documented.
+- [AW-M01HM](docs/AW_M01HM_ZHANG_EDM_COPPER_AREA_SCOPE.md) — original_machine; Journal of Environmental Chemical Engineering 14(1), 2026, abstract/materials preview; accepted null.
+- [AW-M02HO](docs/AW_M02HO_SHAH_CONDENSATE_PV_OPPORTUNITY.md) — original_machine; Sustainability 15(21) 15431 (2023), sections 2.1, 3.3, 4; accepted null.
+- [AW-M03HS](docs/AW_M03HS_FU_AEROGEL_KINETIC_UPTAKE.md) — original_machine; ACS Applied Materials & Interfaces (2024), author abstract indexed PubMed PMID38918074; accepted null.
+- [AW-M04GZ](docs/AW_M04GZ_UEHARA_CANOPY_CHEMISTRY_DISTINCT.md) — original_machine; Arctic Antarctic and Alpine Research 47(2), pp389–399 (2015), Table1/results; accepted null.
+- [AW-G03IG](docs/AW_G03IG_JANG_RICE_CROSS_TREATMENT_GUARD.md) — special_applied_agriculture; Agriculture Ecosystems & Environment 405 (2026), abstract; accepted null.
+- [AW-G03IH](docs/AW_G03IH_BRYAN_PANGOLA_RAINFED_FACTORIAL.md) — special_applied_agriculture; Australian Journal of Experimental Agriculture 5(19) pp433–441 (1965), CSIRO publisher preview; accepted null.

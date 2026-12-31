@@ -1,0 +1,27 @@
+{
+  "id": "AW-M03HS",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Changhui Fu; Danyan Zhan; Guangyi Tian; Anhui Yu; Li Yao; Zhiguang Guo",
+  "source": "https://doi.org/10.1021/acsami.4c05041",
+  "publisher": "ACS Applied Materials & Interfaces (2024), author abstract indexed PubMed PMID38918074",
+  "rights": "Factual paraphrase only; reuse license not established; no article text or figures reproduced.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "uptake_g_g": [
+    1,
+    1.9
+  ],
+  "uptake_h": [
+    2.5,
+    12
+  ],
+  "rh_pct": 90,
+  "desorb_temp_c": 80,
+  "desorb_h": 1,
+  "irradiance_w_m2": 1000,
+  "irradiance_h": 2,
+  "relative_evap_efficiency": 1.3,
+  "actual_collected_l": null,
+  "accepted": null
+}

@@ -1,0 +1,23 @@
+{
+  "id": "AW-G03IG",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Su-Heon Jang; Jae-In Lee; Chang-Gu Lee; Gil Won Kim; Jin-Kyung Hong; Seong-Jik Park",
+  "source": "https://doi.org/10.1016/j.agee.2026.110406",
+  "publisher": "Agriculture Ecosystems & Environment 405 (2026), abstract",
+  "rights": "Factual paraphrase only; reuse license not established; no article text or figures reproduced.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "year": [
+    2023,
+    2024
+  ],
+  "max_saving_treatment": "3W-MD+II",
+  "max_yield_treatment": "2W-MD+II",
+  "irrigation_reduction": 0.738,
+  "grain_increase": 0.168,
+  "methane_reduction": 0.746,
+  "matched_water_yield_ratio": null,
+  "actual_awg_increment": null,
+  "accepted": null
+}

@@ -1,0 +1,22 @@
+{
+  "id": "AW-M02HO",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Ali Hasan Shah; Abdulrahman Alraeesi; Ahmed Hassan; Mohammad Shakeel Laghari",
+  "source": "https://doi.org/10.3390/su152115431",
+  "publisher": "Sustainability 15(21) 15431 (2023), sections 2.1, 3.3, 4",
+  "rights": "CC BY 4.0 article; factual paraphrase; no article figures reproduced.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "source_measured_l_h": 2,
+  "model_peak_l_h": 2.24,
+  "model_daily_l": 30,
+  "setup_rating_kw": 2,
+  "discussion_rating_kw": 3.5,
+  "house_printed_rating_w": 18,
+  "house_l_day": 150,
+  "house_assumed_h": 15,
+  "pv_water_l_per_kw_2h": 20,
+  "actual_marginal_wall_kwh": null,
+  "accepted": null
+}

@@ -1,0 +1,33 @@
+{
+  "id": "AW-G03IH",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "W. W. Bryan; J. P. Sharpe",
+  "source": "https://doi.org/10.1071/EA9650433",
+  "publisher": "Australian Journal of Experimental Agriculture 5(19) pp433–441 (1965), CSIRO publisher preview",
+  "rights": "Factual paraphrase only; reuse license not established; no article text or figures reproduced.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "preview": "https://www.researchgate.net/publication/248888334_The_effect_of_urea_and_cutting_treatments_on_the_production_of_Pangola_grass_in_south-eastern_Queensland",
+  "nitrogen_lb_ac_year": [
+    100,
+    300,
+    500
+  ],
+  "cut_weeks": [
+    4,
+    8,
+    12
+  ],
+  "cut_height_in": [
+    2,
+    6
+  ],
+  "max_dm_lb_ac_year": 21000,
+  "max_n_lb_ac_year": 200,
+  "winter_dm_lb_ac_day": 1,
+  "summer_dm_lb_ac_day_lower": 100,
+  "irrigation_available": false,
+  "actual_awg_increment": null,
+  "accepted": null
+}

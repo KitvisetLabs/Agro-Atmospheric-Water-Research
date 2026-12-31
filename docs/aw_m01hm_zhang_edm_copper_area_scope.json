@@ -1,0 +1,21 @@
+{
+  "id": "AW-M01HM",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Ping Zhang; Changyin Lan; Weixu Yang; Yingjie Xiao",
+  "source": "https://doi.org/10.1016/j.jece.2025.120789",
+  "publisher": "Journal of Environmental Chemical Engineering 14(1), 2026, abstract/materials preview",
+  "rights": "Factual paraphrase only; reuse license not established; no article text or figures reproduced.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "flux_g_cm2_h": 5.7,
+  "coupon_mm": [
+    20,
+    20,
+    1.2
+  ],
+  "holes": 9,
+  "actual_area_cm2": null,
+  "qualified_water": null,
+  "accepted": null
+}

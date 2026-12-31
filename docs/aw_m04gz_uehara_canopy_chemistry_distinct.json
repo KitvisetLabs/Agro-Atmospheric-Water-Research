@@ -1,0 +1,24 @@
+{
+  "id": "AW-M04GZ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Yoshitoshi Uehara; Atsushi Kume; Masaaki Chiwa; Hideharu Honoki; Jing Zhang; Koichi Watanabe",
+  "source": "https://doi.org/10.1657/AAAR0013-126",
+  "publisher": "Arctic Antarctic and Alpine Research 47(2), pp389–399 (2015), Table1/results",
+  "rights": "Copyright Regents of University of Colorado; factual paraphrase only; no figures reproduced.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "pdf": "https://catalog.lib.kyushu-u.ac.jp/opac_download_md/1956688/1956688.pdf#page=2",
+  "fog_acidity_ueq_l": 67.9,
+  "rain_acidity_ueq_l": 30.1,
+  "rain_ph": 4.8,
+  "fog_ph": 4.6,
+  "throughfall_nitrate_below_limit": 61,
+  "throughfall_samples": 167,
+  "retained_n_kg_ha_month": [
+    0.4,
+    0.47
+  ],
+  "local_quality": null,
+  "accepted": null
+}
