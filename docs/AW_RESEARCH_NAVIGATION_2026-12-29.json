@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "2bd5142c9188079d34594a3d670bbdd7befdfe51",
-  "coverage": "999 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "afdbf6e8adf14cb7a52d4e1506ed99bbc8580f96",
+  "coverage": "1005 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -12127,6 +12127,84 @@
       ],
       "scripts": [
         "scripts/aw_g03gt_digit_grass_analogue_rainwater_mixture_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01GT",
+      "program": "AW-M01",
+      "document": "docs/AW_M01GT_FOG_AUXILIARY_WATER_NET_BALANCE.md",
+      "records": [
+        "docs/aw_m01gt_fog_auxiliary_water_net_balance.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01gt_fog_auxiliary_water_net_balance.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02GV",
+      "program": "AW-M02",
+      "document": "docs/AW_M02GV_CONDENSATE_EVAPORATED_VS_RETAINED_SERVICE.md",
+      "records": [
+        "docs/aw_m02gv_condensate_evaporated_vs_retained_service.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02gv_condensate_evaporated_vs_retained_service.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03GZ",
+      "program": "AW-M03",
+      "document": "docs/AW_M03GZ_DESICCANT_RELEASE_VS_CONDENSED_WATER.md",
+      "records": [
+        "docs/aw_m03gz_desiccant_release_vs_condensed_water.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03gz_desiccant_release_vs_condensed_water.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04GG",
+      "program": "AW-M04",
+      "document": "docs/AW_M04GG_FOG_DUPLICATE_SAMPLES_AND_PH_SCOPE.md",
+      "records": [
+        "docs/aw_m04gg_fog_duplicate_samples_and_ph_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04gg_fog_duplicate_samples_and_ph_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03GU",
+      "program": "AW-G03",
+      "document": "docs/AW_G03GU_RICE_SANDY_LOAM_WATER_YIELD_TRADEOFF.md",
+      "records": [
+        "docs/aw_g03gu_rice_sandy_loam_water_yield_tradeoff.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03gu_rice_sandy_loam_water_yield_tradeoff.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03GV",
+      "program": "AW-G03",
+      "document": "docs/AW_G03GV_PANGOLA_SEASONAL_FERTILIZER_SOURCE_CONFLICT.md",
+      "records": [
+        "docs/aw_g03gv_pangola_seasonal_fertilizer_source_conflict.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03gv_pangola_seasonal_fertilizer_source_conflict.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -33662,6 +33740,168 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01gt_fog_auxiliary_water_net_balance.json",
+      "blob": "42a278bc4b05bb144fccdcb45966eac280a3439e",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "source_auxiliary_water",
+        "synthetic_gross_l",
+        "synthetic_auxiliary_input_l",
+        "synthetic_inventory_change_l",
+        "synthetic_net_l",
+        "actual_net_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02gv_condensate_evaporated_vs_retained_service.json",
+      "blob": "b715765b790ad1f68a360960f24de760cb99b5b7",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "peak_cop_factor",
+        "average_comparison_cop_factor",
+        "comparison_initial_ratio_wording",
+        "synthetic_baseline_energy_kwh",
+        "conditional_peak_energy_saving",
+        "conditional_average_energy_saving",
+        "synthetic_collected_l",
+        "synthetic_pad_evap_l",
+        "synthetic_remaining_l",
+        "actual_retained_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03gz_desiccant_release_vs_condensed_water.json",
+      "blob": "8d7a079ae1c2522d95a1b53378556b9f09028fda",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "release_70c_fraction_gt",
+        "release_40c_fraction",
+        "synthetic_adsorbed_kg",
+        "synthetic_release_70c_kg_gt",
+        "synthetic_release_40c_kg",
+        "synthetic_condense_fraction",
+        "synthetic_condensed_40c_kg",
+        "internal_cooling_capacity_ratio",
+        "internal_cooling_rate_ratio",
+        "actual_condensed_kg",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04gg_fog_duplicate_samples_and_ph_scope.json",
+      "blob": "8fb2080ffd444b28f14ef35ffdcf6feaab16e55d",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "analyses",
+        "mountain_fog_samples",
+        "conditional_pairs",
+        "fog_share_analyses",
+        "roundtop_fog_pH",
+        "tremblant_fog_pH",
+        "roundtop_precip_pH",
+        "tremblant_precip_pH",
+        "roundtop_fog_precip_activity_proxy",
+        "tremblant_fog_precip_activity_proxy",
+        "actual_independent_events",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03gu_rice_sandy_loam_water_yield_tradeoff.json",
+      "blob": "698aea49d81f34c6f3f09d008b3de41181be5321",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "cf_m3_ha",
+        "awd20_m3_ha",
+        "awd30_m3_ha",
+        "cf_yield_t_ha",
+        "awd20_yield_t_ha",
+        "awd30_yield_t_ha",
+        "awd20_saving",
+        "awd30_saving",
+        "awd20_yield_change",
+        "awd30_yield_change",
+        "awd20_ratio_of_means_wp",
+        "awd30_ratio_of_means_wp",
+        "actual_AWG_supply",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03gv_pangola_seasonal_fertilizer_source_conflict.json",
+      "blob": "68c9a9cf7c2c72756fb696d3640e610d56c7e97e",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "urea_spanish_kg_ha",
+        "urea_english_kg_ha",
+        "urea_n_fraction",
+        "conditional_n_kg_ha",
+        "split_count",
+        "conditional_n_per_split_kg_ha",
+        "treatments",
+        "reps",
+        "conditional_per_grass_cells",
+        "actual_irrigation_m3",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -36670,7 +36910,25 @@
     "scripts/aw_g03gs_riceberry_water_productivity_table_scope.test.mjs": "b11cf903a6decb71547d1f4fa0fe55575905713a",
     "docs/aw_g03gt_digit_grass_analogue_rainwater_mixture_scope.json": "ae808d77d180a871f181bca672284c1067ef2bbf",
     "docs/AW_G03GT_DIGIT_GRASS_ANALOGUE_RAINWATER_MIXTURE_SCOPE.md": "5d109ed96db099257b759d6f7ea8f99d79b749e7",
-    "scripts/aw_g03gt_digit_grass_analogue_rainwater_mixture_scope.test.mjs": "52223e31b15df36b9e17d12bdd8faacd37bbb75d"
+    "scripts/aw_g03gt_digit_grass_analogue_rainwater_mixture_scope.test.mjs": "52223e31b15df36b9e17d12bdd8faacd37bbb75d",
+    "docs/aw_m01gt_fog_auxiliary_water_net_balance.json": "42a278bc4b05bb144fccdcb45966eac280a3439e",
+    "docs/AW_M01GT_FOG_AUXILIARY_WATER_NET_BALANCE.md": "4b33620f78b919d6dec2768c6cb12526353d95d1",
+    "scripts/aw_m01gt_fog_auxiliary_water_net_balance.test.mjs": "56396680435939fc206dcf9ee6b41866e19ee284",
+    "docs/aw_m02gv_condensate_evaporated_vs_retained_service.json": "b715765b790ad1f68a360960f24de760cb99b5b7",
+    "docs/AW_M02GV_CONDENSATE_EVAPORATED_VS_RETAINED_SERVICE.md": "e8354cf76624b0ec39c729437ded529735d105a9",
+    "scripts/aw_m02gv_condensate_evaporated_vs_retained_service.test.mjs": "a44ab49aecc51b4316da0cc9027b91537f50d4a2",
+    "docs/aw_m03gz_desiccant_release_vs_condensed_water.json": "8d7a079ae1c2522d95a1b53378556b9f09028fda",
+    "docs/AW_M03GZ_DESICCANT_RELEASE_VS_CONDENSED_WATER.md": "d9e54ea52cc1ed14b6049d1e839c54386addd95f",
+    "scripts/aw_m03gz_desiccant_release_vs_condensed_water.test.mjs": "291fea2d07dff15ac3f73eeaa6b3b948e11e5c88",
+    "docs/aw_m04gg_fog_duplicate_samples_and_ph_scope.json": "8fb2080ffd444b28f14ef35ffdcf6feaab16e55d",
+    "docs/AW_M04GG_FOG_DUPLICATE_SAMPLES_AND_PH_SCOPE.md": "a096e540869fa5a512160439ab38bb6b1754ee0a",
+    "scripts/aw_m04gg_fog_duplicate_samples_and_ph_scope.test.mjs": "62796a5922373bb531cee7eeee1695b7f89d7c4f",
+    "docs/aw_g03gu_rice_sandy_loam_water_yield_tradeoff.json": "698aea49d81f34c6f3f09d008b3de41181be5321",
+    "docs/AW_G03GU_RICE_SANDY_LOAM_WATER_YIELD_TRADEOFF.md": "05fce41c2916fa4b0912024ee6fc375eae8f5f57",
+    "scripts/aw_g03gu_rice_sandy_loam_water_yield_tradeoff.test.mjs": "762d8e90a9aec26b92c9ce8ba8937a67489be422",
+    "docs/aw_g03gv_pangola_seasonal_fertilizer_source_conflict.json": "68c9a9cf7c2c72756fb696d3640e610d56c7e97e",
+    "docs/AW_G03GV_PANGOLA_SEASONAL_FERTILIZER_SOURCE_CONFLICT.md": "bdd88cfc315a6cdee5ddd8e425de925577395dfc",
+    "scripts/aw_g03gv_pangola_seasonal_fertilizer_source_conflict.test.mjs": "0eb71ddc178435d23d6e8a96b21185afe4d3e074"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -36950,6 +37208,19 @@
     "special_applied_agriculture": [
       "AW-G03GS",
       "AW-G03GT"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r171": {
+    "original_machine": [
+      "AW-M01GT",
+      "AW-M02GV",
+      "AW-M03GZ",
+      "AW-M04GG"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03GU",
+      "AW-G03GV"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
