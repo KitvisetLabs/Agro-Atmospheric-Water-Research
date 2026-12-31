@@ -1795,3 +1795,5 @@ Four original machine evidence packets and two additional agricultural service p
 - [AW-M04FY](docs/AW_M04FY_SHANGHAI_FOG_ION_EQUIVALENT_BALANCE_SCOPE.md) — original_machine; Atmospheric Environment DOI10.1016/j.atmosenv.2011.04.036 indexed primary abstract; accepted null.
 - [AW-G03GE](docs/AW_G03GE_RICE_BIOCHAR_AWD_TOTAL_WATER_COST_BOUND.md) — special_applied_agriculture; Soil Science and Plant Nutrition66:235–246 DOI10.1080/00380768.2019.1706431 publisher-indexed primary excerpts Fig5 and methods; accepted null.
 - [AW-G03GF](docs/AW_G03GF_PANGOLA_CUT_HEIGHT_RAINFALL_CONFOUND.md) — special_applied_agriculture; Journal of Agriculture of University of Puerto Rico pp46–49, Table1 p47; accepted null.
+
+R163 correction: AW-M02GN Table2 printed p92 source row255.75 vs7×2.15×15=225.75L/day; reported 2150.85/47318.7 vs corrected 2120.85/46658.7 L. No additional independent source count; source values kept, acceptance null. See [corrected packet](docs/AW_M02GN_CONDENSATE_PRELIMINARY_COST_RESIDUAL.md).

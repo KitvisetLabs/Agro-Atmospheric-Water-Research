@@ -39,5 +39,34 @@
   "actual_paid_savings": null,
   "actual_eligible_l": null,
   "actual_lcow": null,
-  "accepted": null
+  "accepted": null,
+  "correction": {
+    "status": "source_arithmetic_correction",
+    "prior_source_commit": "2fbd13a935c20cc7e68624521f5586669967c0ca",
+    "prior_record_blob": "24eb6712c95396b93d56d7b7c9a9080f9ee1f81e",
+    "locator": "Table 2 printed p92 PDF page7 screenshot independently checked",
+    "printed_row_daily_l": [
+      1601.25,
+      255.75,
+      234,
+      59.85
+    ],
+    "independent_row_daily_l": [
+      1601.25,
+      225.75,
+      234,
+      59.85
+    ],
+    "printed_total_daily_l": 2150.85,
+    "recomputed_daily_l": 2120.85,
+    "printed_total_month_l": 47318.7,
+    "recomputed_month_l": 46658.7,
+    "printed_minus_recomputed_daily_l": 30,
+    "printed_minus_recomputed_month_l": 660,
+    "recomputed_counterfactual_day_saving_brl": 53.657505,
+    "recomputed_counterfactual_month_saving_brl": 1180.46511,
+    "recomputed_counterfactual_payback_months": 14.207196687075317,
+    "interpretation": "Legacy modeled_daily_l and modeled_month_l preserve the printed totals, and legacy conditional savings/payback use those printed totals. They are superseded for row-derived arithmetic by this correction. No observed delivery or LCOW.",
+    "accepted": null
+  }
 }
