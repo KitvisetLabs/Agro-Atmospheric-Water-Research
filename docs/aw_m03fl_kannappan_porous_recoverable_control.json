@@ -1,0 +1,33 @@
+{
+  "id": "AW-M03FL",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Maghalengam Kannappan, Vijesh Joshi",
+  "source": "https://doi.org/10.1016/j.rineng.2026.113878",
+  "publisher": "Results in Engineering 32 113878 (2026), sections3.5/4",
+  "rights": "Creative Commons, exact variant unverified; facts and original math only.",
+  "access": "2026-12-31 ICT",
+  "rates_g_h": [
+    1.167,
+    1.117,
+    0.443
+  ],
+  "spread_g_h": [
+    0.538,
+    0.359,
+    0.088
+  ],
+  "drops": [
+    0.0428449014567267,
+    0.620394173093402
+  ],
+  "power_W": 60,
+  "sec_kWh_L": 51.41388174807197,
+  "components_INR": [
+    350,
+    375
+  ],
+  "partial_INR": 725,
+  "causal_isolation": null,
+  "accepted": null
+}

@@ -1,0 +1,33 @@
+{
+  "id": "AW-M01FF",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Sulong, Ahmad, Halim, Rais, Saadon, Majid",
+  "source": "https://doi.org/10.47772/IJRISS.2026.100800844",
+  "publisher": "IJRISS 10(8) 12424–12429 (2026), publisher abstract",
+  "rights": "License not checked; factual attribution only.",
+  "access": "2026-12-31 ICT",
+  "window_h": 1,
+  "orientation_ml": [
+    55.4,
+    33
+  ],
+  "coolant_L_h": [
+    600,
+    1000
+  ],
+  "yield_ml": [
+    55,
+    94
+  ],
+  "night_day_ml": [
+    83,
+    76
+  ],
+  "orientation_gain": 0.6787878787878787,
+  "flow_gain": 0.709090909090909,
+  "night_gain": 0.09210526315789469,
+  "wall_energy": null,
+  "net_air_origin": null,
+  "accepted": null
+}

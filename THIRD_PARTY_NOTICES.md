@@ -1212,3 +1212,10 @@ All accessed 31 Dec 2026 ICT.
 - Henry Nasution, Nurul Hanim Aubaidellah, [International Journal of Innovation in Mechanical Engineering and Advanced Materials 6(2),101–106 (2024), publisher abstract](https://doi.org/10.22441/ijimeam.v6i2.23744); CC BY-SA4.0 publisher; selected facts and original calculations only.
 - L. Byam, F. A. Gumbs, [Agronomy Journal 67(3),365–369 (1975), indexed publisher abstract](https://doi.org/10.2134/agronj1975.00021962006700030021x); Copyright American Society of Agronomy; citation and selected facts/own calculations only.
 All accessed 31 Dec 2026 ICT.
+
+### R131 sources
+- Sulong, Ahmad, Halim, Rais, Saadon, Majid: https://doi.org/10.47772/IJRISS.2026.100800844, IJRISS 10(8) 12424–12429 (2026), publisher abstract. License not checked; factual attribution only.
+- Aniket V. Deshmukh, Rucha R. Kolhekar, Ankur S. Sakhare: https://doi.org/10.48165/bapas.2024.44.2.1, Library Progress International 44(3) (2024), abstract https://bpasjournals.com/library-science/index.php/journal/article/view/1791. License unverified; facts and citation only.
+- Maghalengam Kannappan, Vijesh Joshi: https://doi.org/10.1016/j.rineng.2026.113878, Results in Engineering 32 113878 (2026), sections3.5/4. Creative Commons, exact variant unverified; facts and original math only.
+- Lubna Siam, Issam A. Al-Khatib, Fathi Anayah, Shehdeh Jodeh, Ghadir Hanbali, Bayan Khalaf, Abdalhadi Deghles: https://doi.org/10.3390/w11081696, Water 11(8)1696 (2019), Tables2–4. CC BY4.0 https://creativecommons.org/licenses/by/4.0/; facts and original calculations.
+- C. Clermont-Dauphin, N. Suwannang, O. Grünberger, C. Hammecker, J.L. Maeght: https://doi.org/10.1016/j.fcr.2010.06.009, Field Crops Research 118(3)289–296 (2010), publisher indexed abstract and site snippet. Elsevier rights not verified; facts/citation only.

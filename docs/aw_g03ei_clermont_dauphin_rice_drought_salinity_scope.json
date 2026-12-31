@@ -1,0 +1,35 @@
+{
+  "id": "AW-G03EI",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "C. Clermont-Dauphin, N. Suwannang, O. Grünberger, C. Hammecker, J.L. Maeght",
+  "source": "https://doi.org/10.1016/j.fcr.2010.06.009",
+  "publisher": "Field Crops Research 118(3)289–296 (2010), publisher indexed abstract and site snippet",
+  "rights": "Elsevier rights not verified; facts/citation only.",
+  "access": "2026-12-31 ICT",
+  "field_counts": [
+    24,
+    16,
+    11
+  ],
+  "field_seasons": 51,
+  "years": [
+    2005,
+    2006,
+    2007
+  ],
+  "drought_loss": 0.87,
+  "salinity_loss": 0.2,
+  "remaining": [
+    0.13,
+    0.8
+  ],
+  "study_coordinates": [
+    16.316666666666666,
+    102.63333333333334
+  ],
+  "optimal_cultivar_max_fraction": 0.8,
+  "unique_fields": null,
+  "actual_water_L": null,
+  "accepted": null
+}

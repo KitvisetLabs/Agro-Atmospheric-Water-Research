@@ -1,0 +1,38 @@
+{
+  "id": "AW-M02FH",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Aniket V. Deshmukh, Rucha R. Kolhekar, Ankur S. Sakhare",
+  "source": "https://doi.org/10.48165/bapas.2024.44.2.1",
+  "publisher": "Library Progress International 44(3) (2024), abstract https://bpasjournals.com/library-science/index.php/journal/article/view/1791",
+  "rights": "License unverified; facts and citation only.",
+  "access": "2026-12-31 ICT",
+  "reported_L_day": [
+    17,
+    30
+  ],
+  "temperature_C": [
+    25,
+    30
+  ],
+  "humidity_pct": [
+    60,
+    80
+  ],
+  "air_m_s": [
+    9,
+    11
+  ],
+  "cooler_COP_gain_pct": [
+    26.67,
+    24.04
+  ],
+  "INR_L": 2.04,
+  "USD_L": 0.025,
+  "implied_fx": 81.6,
+  "gain": 0.7647058823529411,
+  "daily_INR": 61.2,
+  "whole_system_sec": null,
+  "qualified_L": null,
+  "accepted": null
+}

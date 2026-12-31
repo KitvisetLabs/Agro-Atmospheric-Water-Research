@@ -1864,3 +1864,10 @@ Next: matched source time, frost/retention balance, actual electrical and water 
 - [AW-G03EH](docs/AW_G03EH_BYAM_PANGOLA_SOIL_DEFICIT_BOUNDARY.md) — byam pangola soil deficit boundary; source-scope, acceptance held.
 
 Next: metered energy and collection, matched surface/footprint and quality, paired analytical sampling, crop-specific actual soil water balance. Five acceptance fields null.
+
+### R131 — sealed-chamber capture, cooler cost allocation, recoverable condensation, quality discrepancy and Thai rice stress
+- [AW-M01FF](docs/AW_M01FF_SULONG_SEALED_CHAMBER_WATER_SCOPE.md) — IJRISS 10(8) 12424–12429 (2026), publisher abstract; accepted null.
+- [AW-M02FH](docs/AW_M02FH_DESHMUKH_COOLER_COP_COST_SCOPE.md) — Library Progress International 44(3) (2024), abstract https://bpasjournals.com/library-science/index.php/journal/article/view/1791; accepted null.
+- [AW-M03FL](docs/AW_M03FL_KANNAPPAN_POROUS_RECOVERABLE_CONTROL.md) — Results in Engineering 32 113878 (2026), sections3.5/4; accepted null.
+- [AW-M04ES](docs/AW_M04ES_SIAM_CONDENSATE_TABLE_TEXT_CONFLICT.md) — Water 11(8)1696 (2019), Tables2–4; accepted null.
+- [AW-G03EI](docs/AW_G03EI_CLERMONT_DAUPHIN_RICE_DROUGHT_SALINITY_SCOPE.md) — Field Crops Research 118(3)289–296 (2010), publisher indexed abstract and site snippet; accepted null.

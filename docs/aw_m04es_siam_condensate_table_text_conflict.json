@@ -1,0 +1,47 @@
+{
+  "id": "AW-M04ES",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Lubna Siam, Issam A. Al-Khatib, Fathi Anayah, Shehdeh Jodeh, Ghadir Hanbali, Bayan Khalaf, Abdalhadi Deghles",
+  "source": "https://doi.org/10.3390/w11081696",
+  "publisher": "Water 11(8)1696 (2019), Tables2–4",
+  "rights": "CC BY4.0 https://creativecommons.org/licenses/by/4.0/; facts and original calculations.",
+  "access": "2026-12-31 ICT",
+  "sample_count": 65,
+  "metal_subset": 17,
+  "city_samples": [
+    32,
+    33
+  ],
+  "s6": [
+    1.81,
+    9.29,
+    11.5,
+    0.19
+  ],
+  "historical_irrigation": [
+    0.2,
+    5,
+    5,
+    0.1
+  ],
+  "ratios": [
+    9.049999999999999,
+    1.8579999999999999,
+    2.3,
+    1.9
+  ],
+  "mn_values": [
+    0.013,
+    0.013,
+    0.19,
+    0.034,
+    0.086,
+    0.021
+  ],
+  "mn_threshold": 0.01,
+  "mn_count": 6,
+  "mn_rate": 0.35294117647058826,
+  "qualified_lot": null,
+  "accepted": null
+}
