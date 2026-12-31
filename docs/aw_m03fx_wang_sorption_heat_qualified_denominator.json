@@ -1,0 +1,29 @@
+{
+  "id": "AW-M03FX",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "J.Y. Wang, R.Z. Wang, Y.D. Tu, L.W. Wang",
+  "source": "https://doi.org/10.1016/j.energy.2018.09.106",
+  "publisher": "Energy 165 A (2018), 387–395",
+  "rights": "Primary-source indexed abstract; full text and exact reuse license unverified; citation, facts, original arithmetic only.",
+  "access": "2026-12-31 ICT",
+  "gross_kg_day": 38.5,
+  "heat_MJ_kg": 7.2,
+  "conditional_MJ_day": 277.2,
+  "conditional_kWh_heat_day": 77,
+  "thermal_kWh_kg": 2,
+  "synthetic_eligible_fractions": [
+    1,
+    0.75,
+    0.5,
+    0
+  ],
+  "synthetic_heat_kWh_per_eligible_kg": [
+    2,
+    2.6666666666666665,
+    4,
+    null
+  ],
+  "actual_wall_kWh": null,
+  "accepted": null
+}

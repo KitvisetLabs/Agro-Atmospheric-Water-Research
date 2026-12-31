@@ -1,0 +1,30 @@
+{
+  "id": "AW-M04FE",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Xianmang Xu, Jianmin Chen, Chao Zhu, Jiarong Li, Xiao Sui, Lu Liu, Jianfeng Sun",
+  "source": "https://doi.org/10.1016/j.jes.2017.09.018",
+  "publisher": "Journal of Environmental Sciences 71 (2018), 2–12",
+  "rights": "Primary-source indexed abstract; full text and exact reuse license unverified; citation, facts, original arithmetic only.",
+  "access": "2026-12-31 ICT",
+  "sample_count": 15,
+  "pH_range": [
+    4.3,
+    7.05
+  ],
+  "EC_uS_cm": [
+    32.4,
+    436.3
+  ],
+  "metal_species": 16,
+  "metal_percent": [
+    34.6,
+    16.4,
+    19.3,
+    20.9
+  ],
+  "four_sum_pct": 91.2,
+  "remainder_pct": 8.8,
+  "actual_local_concentrations": null,
+  "accepted": null
+}

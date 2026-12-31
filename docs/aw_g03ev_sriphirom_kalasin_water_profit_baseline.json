@@ -1,0 +1,27 @@
+{
+  "id": "AW-G03EV",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Patikorn Sriphirom, Benjamas Rossopa",
+  "source": "https://doi.org/10.1016/j.agwat.2023.108586",
+  "publisher": "Agricultural Water Management 290 (2023), 108586",
+  "rights": "Publisher open access CC label; exact variant unverified; factual scoped extraction only.",
+  "access": "2026-12-31 ICT",
+  "site": "Kalasin, Thailand",
+  "seasons": [
+    2022,
+    2023
+  ],
+  "drying_cm": [
+    10,
+    15,
+    20
+  ],
+  "reported_average_irrigation_saving_pct": 16.8,
+  "reported_annual_GHG_reduction_AWD_pct": 48.2,
+  "reported_annual_GHG_reduction_biochar_pct": 8.01,
+  "synthetic_baseline_L": 100,
+  "synthetic_AWD_L": 83.2,
+  "actual_AWG_crop_L": null,
+  "accepted": null
+}

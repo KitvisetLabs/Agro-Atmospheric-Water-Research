@@ -1,0 +1,24 @@
+{
+  "id": "AW-M01FR",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Mahmoud Mosa, Farid Radwan, Hussein Al-Ghobari, Hesham Fouli, Abdulrahman Ali Alazba",
+  "source": "https://doi.org/10.1007/s12145-023-01195-1",
+  "publisher": "Earth Science Informatics 17 (2024), 617–631",
+  "rights": "Primary-source indexed abstract; full text and exact reuse license unverified; citation, facts, original arithmetic only.",
+  "access": "2026-12-31 ICT",
+  "wind_kmh": [
+    7,
+    9
+  ],
+  "wind_ms": [
+    1.9444444444444444,
+    2.5
+  ],
+  "model_MSE": 1.306,
+  "model_R": 0.9574,
+  "RMSE": 1.1428035701729322,
+  "R_squared_arithmetic": 0.9166147600000001,
+  "actual_fog_only_yield": null,
+  "accepted": null
+}

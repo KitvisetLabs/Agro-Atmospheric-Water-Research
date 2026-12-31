@@ -1,0 +1,17 @@
+{
+  "id": "AW-M02FT",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Dae Hyeok Kim, Jae Won Lee, Yong Tae Kang",
+  "source": "https://doi.org/10.1016/j.energy.2023.128335",
+  "publisher": "Energy 281 (2023), 128335",
+  "rights": "Primary-source indexed abstract; full text and exact reuse license unverified; citation, facts, original arithmetic only.",
+  "access": "2026-12-31 ICT",
+  "reported_COP_improvement_pct": 8.1,
+  "nominal_RH_pct": 50,
+  "operation_constraint_RH_pct": 90,
+  "conditional_equal_cooling_energy_ratio": 0.9250693802035153,
+  "conditional_saving_fraction": 0.07493061979648474,
+  "field_condensate_L": null,
+  "accepted": null
+}

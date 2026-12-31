@@ -1614,3 +1614,10 @@ Next: metered energy and collection, matched surface/footprint and quality, pair
 - [AW-M03FW](docs/AW_M03FW_SHOURIDEH_TEC_MARGINAL_OPERATING_MODE.md) — Thermal Science and Engineering Progress (2018), pp. 14–26; accepted null.
 - [AW-M04FD](docs/AW_M04FD_HO_STORAGE_MICROBIAL_CROP_ENDPOINT.md) — Water Reuse 15(2) (2025), 300–318; author-hosted article PDF p.307; accepted null.
 - [AW-G03EU](docs/AW_G03EU_RID_PHITSANULOK_IRRIGATION_RAIN_SCOPE.md) — Thai Royal Irrigation Department field report, Table 3 PDF p.6, 2015/16; accepted null.
+
+### R143 — Wind nonmonotonicity, AC runtime, thermal denominator, metal share and Kalasin baseline
+- [AW-M01FR](docs/AW_M01FR_MOSA_FOG_RAIN_WIND_NONMONOTONIC.md) — Earth Science Informatics 17 (2024), 617–631; accepted null.
+- [AW-M02FT](docs/AW_M02FT_KIM_AC_RUNTIME_CONDENSATE_COMPETITION.md) — Energy 281 (2023), 128335; accepted null.
+- [AW-M03FX](docs/AW_M03FX_WANG_SORPTION_HEAT_QUALIFIED_DENOMINATOR.md) — Energy 165 A (2018), 387–395; accepted null.
+- [AW-M04FE](docs/AW_M04FE_XU_YANGTZE_FOG_METAL_SHARE_NOT_CONCENTRATION.md) — Journal of Environmental Sciences 71 (2018), 2–12; accepted null.
+- [AW-G03EV](docs/AW_G03EV_SRIPHIROM_KALASIN_WATER_PROFIT_BASELINE.md) — Agricultural Water Management 290 (2023), 108586; accepted null.
