@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "2cb71bd7372ef0466e0bf3c7a99ed134233913f7",
-  "coverage": "730 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "71da99e64f51074a56000be77f765d382a5958ae",
+  "coverage": "735 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -8774,6 +8774,66 @@
       ],
       "scripts": [
         "scripts/aw_g03dy_pangola_rice_awg_demand_boundaries.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01EW",
+      "program": "AW-M01",
+      "document": "docs/AW_M01EW_TOMASZKIEWICZ_DEW_NIGHT_SCOPE.md",
+      "records": [
+        "docs/aw_m01ew_tomaszkiewicz_dew_night_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01ew_tomaszkiewicz_dew_night_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02EY",
+      "program": "AW-M02",
+      "document": "docs/AW_M02EY_TOMASZKIEWICZ_DEW_FILM_COST_SCOPE.md",
+      "records": [
+        "docs/aw_m02ey_tomaszkiewicz_dew_film_cost_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02ey_tomaszkiewicz_dew_film_cost_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03FC",
+      "program": "AW-M03",
+      "document": "docs/AW_M03FC_TOMASZKIEWICZ_DEW_WETTED_AREA_SCOPE.md",
+      "records": [
+        "docs/aw_m03fc_tomaszkiewicz_dew_wetted_area_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03fc_tomaszkiewicz_dew_wetted_area_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04EJ",
+      "program": "AW-M04",
+      "document": "docs/AW_M04EJ_TOMASZKIEWICZ_DEW_SOIL_ENDPOINT_SCOPE.md",
+      "records": [
+        "docs/aw_m04ej_tomaszkiewicz_dew_soil_endpoint_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04ej_tomaszkiewicz_dew_soil_endpoint_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03DZ",
+      "program": "AW-G03",
+      "document": "docs/AW_G03DZ_BAN_THUM_RICE_STAGE_DEW_SUPPLEMENT_SCOPE.md",
+      "records": [
+        "docs/aw_g03dz_ban_thum_rice_stage_dew_supplement_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03dz_ban_thum_rice_stage_dew_supplement_scope.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -23449,6 +23509,151 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01ew_tomaszkiewicz_dew_night_scope.json",
+      "blob": "d540fe6c5cf5243f2f2e8768df3ca362fd2379cd",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "pdf",
+        "rights",
+        "access",
+        "reported_abstract_night_fraction",
+        "reported_abstract_avg_L_m2",
+        "table3_periods_derived",
+        "conditional_combined_study_nights",
+        "conditional_combined_rain_nights",
+        "conditional_combined_dew_nights",
+        "conditional_combined_nonrain_nights",
+        "conditional_event_fraction_all",
+        "conditional_event_fraction_nonrain",
+        "conditional_combined_L_m2",
+        "conditional_event_mean_L_m2",
+        "conditional_nonrain_mean_L_m2",
+        "conditional_all_study_mean_L_m2",
+        "conditional_rounding_halfwidth_L_m2",
+        "actual_full_season_total",
+        "actual_local_yield",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02ey_tomaszkiewicz_dew_film_cost_scope.json",
+      "blob": "6ccdb5970503d644d53bf62cb39203576f2c8dcd",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "pdf",
+        "rights",
+        "access",
+        "reported_condenser_m2_per_annual_m3",
+        "reported_petb_USD_m2_approx",
+        "reported_petb_service_months_approx",
+        "conditional_gross_L_m2_year",
+        "conditional_yearly_flat_film_USD_m2",
+        "conditional_film_only_USD_raw_L",
+        "reported_LDPE_USD_m2_range",
+        "actual_ldpe_service_years",
+        "actual_whole_energy_kWh_L",
+        "actual_lcow",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03fc_tomaszkiewicz_dew_wetted_area_scope.json",
+      "blob": "b83456985ff9650c4c4a485a8bd274bd03e1ab45",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "pdf",
+        "rights",
+        "access",
+        "reported_mean_sample_L_m2",
+        "reported_condenser_area_m2",
+        "reported_emitter_diameter_m",
+        "source_equivalent_depth_mm",
+        "conditional_uniform_wetted_area_m2",
+        "conditional_uniform_depth_mm",
+        "conditional_depth_ratio",
+        "actual_root_retained_water",
+        "actual_local_pangola_or_rice_effect",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04ej_tomaszkiewicz_dew_soil_endpoint_scope.json",
+      "blob": "fe13542764aa4b034947f2d19b5b100c4d660054",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "pdf",
+        "rights",
+        "access",
+        "reported_shallow_depth_cm",
+        "reported_deep_depth_cm",
+        "reported_with_dew_above_wilting_pct",
+        "reported_without_dew_above_wilting_pct",
+        "conditional_difference_pp",
+        "reported_setup_vegetation",
+        "reported_shade_confound",
+        "reported_deep_effect_negligible",
+        "actual_plant_survival",
+        "actual_irrigation_qualified_L",
+        "actual_potability",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03dz_ban_thum_rice_stage_dew_supplement_scope.json",
+      "blob": "ff2b2506e5a936cd90839a4d8bc2f13ae3236845",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "pdf",
+        "rights",
+        "access",
+        "rice_source",
+        "rice_model_245_m3_rai_year",
+        "rice_model_585_m3_rai_year",
+        "conditional_matched_stage_difference_m3_rai_year",
+        "conditional_matched_stage_difference_pct",
+        "reported_text_pct_increase_range",
+        "table9_inclusive_label_overlap_dates",
+        "reported_moderate_target_kg_rai_approx",
+        "reported_drought_supplement_m3_rai_min",
+        "reported_high_target_kg_rai_over",
+        "reported_245_2048_peak_m3_rai",
+        "prior_Pangola_event_L_rai",
+        "illustrative_fraction",
+        "conditional_1pct_L_rai",
+        "conditional_dew_all_study_raw_L_m2_night",
+        "conditional_area_night_equivalents",
+        "actual_local_crop_deficit",
+        "actual_qualified_AWG_supply",
+        "actual_lcow",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -25650,6 +25855,21 @@
     "scripts/aw_m04ei_matzen_condensed_qualification_scope.test.mjs": "e104ab89ec0ce5f06fb71b42cae603b455ecf63b",
     "docs/AW_G03DY_PANGOLA_RICE_AWG_DEMAND_BOUNDARIES.md": "3c8840f7c4747a4a268ee6102599c8513a0a712a",
     "docs/aw_g03dy_pangola_rice_awg_demand_boundaries.json": "6d7ce91a445c3c79ada70ab8ceaf230b00dcfd01",
-    "scripts/aw_g03dy_pangola_rice_awg_demand_boundaries.test.mjs": "7b289c592af553bffb94fa982d384c46af2d0c72"
+    "scripts/aw_g03dy_pangola_rice_awg_demand_boundaries.test.mjs": "7b289c592af553bffb94fa982d384c46af2d0c72",
+    "docs/AW_M01EW_TOMASZKIEWICZ_DEW_NIGHT_SCOPE.md": "78ed54e533b6f61f331dcf7a1729a2ae9e6cec5f",
+    "docs/aw_m01ew_tomaszkiewicz_dew_night_scope.json": "d540fe6c5cf5243f2f2e8768df3ca362fd2379cd",
+    "scripts/aw_m01ew_tomaszkiewicz_dew_night_scope.test.mjs": "392d70036915bb946c6fedae2cc0d3552687b258",
+    "docs/AW_M02EY_TOMASZKIEWICZ_DEW_FILM_COST_SCOPE.md": "36231d9a1c5d408d0ff20d18beee2509f9fedd2e",
+    "docs/aw_m02ey_tomaszkiewicz_dew_film_cost_scope.json": "6ccdb5970503d644d53bf62cb39203576f2c8dcd",
+    "scripts/aw_m02ey_tomaszkiewicz_dew_film_cost_scope.test.mjs": "caba7c4f928a801d508e068777bb8d6337bb5f33",
+    "docs/AW_M03FC_TOMASZKIEWICZ_DEW_WETTED_AREA_SCOPE.md": "417a21109b34ca01c756776d41272fc35e752d7a",
+    "docs/aw_m03fc_tomaszkiewicz_dew_wetted_area_scope.json": "b83456985ff9650c4c4a485a8bd274bd03e1ab45",
+    "scripts/aw_m03fc_tomaszkiewicz_dew_wetted_area_scope.test.mjs": "c7dc63e3b738e0cbbd4e7cd4242c5e396b725a35",
+    "docs/AW_M04EJ_TOMASZKIEWICZ_DEW_SOIL_ENDPOINT_SCOPE.md": "1ee0c51bb52e38d8dfa537bcdcad2acf424901f8",
+    "docs/aw_m04ej_tomaszkiewicz_dew_soil_endpoint_scope.json": "fe13542764aa4b034947f2d19b5b100c4d660054",
+    "scripts/aw_m04ej_tomaszkiewicz_dew_soil_endpoint_scope.test.mjs": "b0a217e15f3d56bca2af9fb37a85758aa5b2d49b",
+    "docs/AW_G03DZ_BAN_THUM_RICE_STAGE_DEW_SUPPLEMENT_SCOPE.md": "e518d384768f35750b83b541c20f383f91633759",
+    "docs/aw_g03dz_ban_thum_rice_stage_dew_supplement_scope.json": "ff2b2506e5a936cd90839a4d8bc2f13ae3236845",
+    "scripts/aw_g03dz_ban_thum_rice_stage_dew_supplement_scope.test.mjs": "97f747132e3c1a8aab4937b062e149c7fecdee80"
   }
 }
