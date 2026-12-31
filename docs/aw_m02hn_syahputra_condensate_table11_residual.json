@@ -1,0 +1,29 @@
+{
+  "id": "AW-M02HN",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Benny Syahputra; Berkah Fajar Tamtomo Kiono; Sudarno",
+  "source": "https://doi.org/10.21660/2023.110.3691",
+  "publisher": "GEOMATE 25(110), p17 Table 11 and section 3.3.5 (2023)",
+  "rights": "Factual paraphrase only; reuse license not established; no article text or figures reproduced.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "pdf": "https://geomatejournal.com/geomate/article/download/3691/3249/7535#page=9",
+  "field_mean_l_h": 1.54,
+  "assumed_h": 10,
+  "printed_l_day": 15.45,
+  "h1": [
+    21654500,
+    18.59
+  ],
+  "h10": [
+    9510500,
+    16.75
+  ],
+  "municipal_m3_day": [
+    176.2,
+    157.62
+  ],
+  "actual_marginal_kwh": null,
+  "accepted": null
+}

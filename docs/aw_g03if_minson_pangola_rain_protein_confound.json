@@ -1,0 +1,34 @@
+{
+  "id": "AW-G03IF",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "D. J. Minson",
+  "source": "https://doi.org/10.1079/BJN19670062",
+  "publisher": "British Journal of Nutrition 21, pp587–588 (1967), abstract and Experimental",
+  "rights": "Factual paraphrase only; reuse license not established; no article text or figures reproduced.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "baseline_cp_pct": [
+    4.9,
+    3.7
+  ],
+  "fertilized_cp_pct": [
+    8.7,
+    7.2
+  ],
+  "late_application_days": [
+    14,
+    28
+  ],
+  "rain_inch": [
+    0.5,
+    0.68
+  ],
+  "rain_days": [
+    4,
+    5
+  ],
+  "actual_irrigation_mm": null,
+  "actual_awg_increment": null,
+  "accepted": null
+}

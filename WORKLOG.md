@@ -2358,3 +2358,12 @@ Four original machine evidence packets and two additional agricultural service p
 - [AW-M04GX](docs/AW_M04GX_SUN_CLOUD_RAIN_PH_VOLUME_WEIGHTING.md) — original_machine; JGR Atmospheres 115 D22303 (2010) doi:10.1029/2010JD014315; accepted null.
 - [AW-G03IC](docs/AW_G03IC_SHEKHAR_RICE_CROP_FIELD_WUE_DENOMINATORS.md) — special_applied_agriculture; Physics and Chemistry of the Earth 2026 104272 doi:10.1016/j.pce.2026.104272; accepted null.
 - [AW-G03ID](docs/AW_G03ID_SAICHUER_PANGOLA_DLD_BILINGUAL_YIELD_CONTROL.md) — special_applied_agriculture; Thai DLD research report 2561 reg57(1)-0214-028 printed182 Table2 and bilingual pp176–177; accepted null.
+
+### R189 — independent machine and applied agricultural source gates
+Four original machine evidence packets and two additional agricultural service packets, no duplication; each retains separate evidence and acceptance null. R163 correction and R179–R188 source contradictions remain historical and unresolved as documented.
+- [AW-M01HL](docs/AW_M01HL_PRADHAN_STAMPED_PDMS_FLUX.md) — original_machine; Desalination (2026), abstract; accepted null.
+- [AW-M02HN](docs/AW_M02HN_SYAHPUTRA_CONDENSATE_TABLE11_RESIDUAL.md) — original_machine; GEOMATE 25(110), p17 Table 11 and section 3.3.5 (2023); accepted null.
+- [AW-M03HR](docs/AW_M03HR_ELWADOOD_BAGY_CYCLE_RECOVERY.md) — original_machine; ACS Applied Materials & Interfaces 16 (2024), section 3.3 Figure 3; accepted null.
+- [AW-M04GY](docs/AW_M04GY_WATANABE_TATEYAMA_ION_LOAD_SCOPE.md) — original_machine; ERDKUNDE 65(3), pp233–245, text p237–238 and Table2 (2011); accepted null.
+- [AW-G03IE](docs/AW_G03IE_BUSS_RICE_WATER_YIELD_MATCH.md) — special_applied_agriculture; Journal of Environmental Management 397 (2026), abstract and Results preview; accepted null.
+- [AW-G03IF](docs/AW_G03IF_MINSON_PANGOLA_RAIN_PROTEIN_CONFOUND.md) — special_applied_agriculture; British Journal of Nutrition 21, pp587–588 (1967), abstract and Experimental; accepted null.

@@ -1,0 +1,18 @@
+{
+  "id": "AW-M01HL",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Reshab Pradhan; Harpreet Singh Grewal",
+  "source": "https://doi.org/10.1016/j.desal.2025.119535",
+  "publisher": "Desalination (2026), abstract",
+  "rights": "Factual paraphrase only; reuse license not established; no article text or figures reproduced.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "flux_kg_m2_h": 24,
+  "contact_angle_deg": 160,
+  "adhesion_micronewton": 2,
+  "synthetic_area_m2": 0.01,
+  "synthetic_hours": 1,
+  "qualified_l": null,
+  "accepted": null
+}

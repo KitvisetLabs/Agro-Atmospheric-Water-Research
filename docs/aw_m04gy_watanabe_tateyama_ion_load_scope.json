@@ -1,0 +1,30 @@
+{
+  "id": "AW-M04GY",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Koichi Watanabe et al.",
+  "source": "https://doi.org/10.3112/erdkunde.2011.03.02",
+  "publisher": "ERDKUNDE 65(3), pp233–245, text p237–238 and Table2 (2011)",
+  "rights": "Factual paraphrase only; reuse license not established; no article text or figures reproduced.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "pdf": "https://www.erdkunde.uni-bonn.de/article/download/2684/2673#page=5",
+  "summer_2004_mass_g_month": 6000,
+  "summer_2008_mass_g_month": 4000,
+  "ionic_concentration_ratio_2008_over_2004": 3,
+  "pH": [
+    4.5,
+    3.95
+  ],
+  "bijodaira_nitrate_ueq_l": [
+    31,
+    323
+  ],
+  "midagahara_nitrate_ueq_l": [
+    41,
+    619
+  ],
+  "nitrate_g_mol": 62,
+  "local_quality": null,
+  "accepted": null
+}

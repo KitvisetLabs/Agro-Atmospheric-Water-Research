@@ -1,0 +1,21 @@
+{
+  "id": "AW-M03HR",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Samar N. Abd Elwadood et al.",
+  "source": "https://doi.org/10.1021/acsami.4c02451",
+  "publisher": "ACS Applied Materials & Interfaces 16 (2024), section 3.3 Figure 3",
+  "rights": "CC BY 4.0 article; factual paraphrase only; data/figures not reproduced.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "fulltext": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11129109/",
+  "indoor_sorbed_g_g": 2.74,
+  "indoor_recovered_g_g": 2.03,
+  "outdoor_sorbed_g_g": 4.8,
+  "dry_g": 3,
+  "outdoor_water_g": 10.1,
+  "outdoor_printed_recovery": 0.67,
+  "equilibrium_max_g_g": 7.15,
+  "quality_accepted": null,
+  "accepted": null
+}

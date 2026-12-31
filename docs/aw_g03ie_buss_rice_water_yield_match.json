@@ -1,0 +1,21 @@
+{
+  "id": "AW-G03IE",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Gerson Lübke Buss et al.",
+  "source": "https://doi.org/10.1016/j.jenvman.2025.128273",
+  "publisher": "Journal of Environmental Management 397 (2026), abstract and Results preview",
+  "rights": "Factual paraphrase only; reuse license not established; no article text or figures reproduced.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "cf_yield_mg_ha": 8.5,
+  "ss_loss_mg_ha": 0.77,
+  "cf_water_m3": 4914,
+  "mean_reduction_m3": 1179,
+  "printed_mean_saving": 0.23,
+  "if_saving": 0.18,
+  "ss_saving": 0.3,
+  "volume_area_basis": null,
+  "actual_awg_increment": null,
+  "accepted": null
+}
