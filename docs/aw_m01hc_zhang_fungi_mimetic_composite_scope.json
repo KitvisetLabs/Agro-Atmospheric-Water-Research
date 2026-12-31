@@ -1,0 +1,24 @@
+{
+  "id": "AW-M01HC",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Yi Zhang, Chunhong Zhu, Jian Shi, Shigeru Yamanaka and Hideaki Morikawa (2022)",
+  "source": "https://doi.org/10.1021/acssuschemeng.2c01816",
+  "publisher": "ACS Sustainable Chemistry & Engineering 10:12529–12539, author abstract",
+  "rights": "Factual paraphrase only; reuse license not established; no article text or figures reproduced.",
+  "access": "2026-12-31 UTC; R180 ICT rollover",
+  "partition": "original_machine",
+  "rate_mg_cm2_h": 1018.6,
+  "temp_c": [
+    20,
+    24
+  ],
+  "rh_pct": [
+    60,
+    70
+  ],
+  "synthetic_area_cm2": 10,
+  "synthetic_g_h": 10.186,
+  "rate_kg_m2_h": 10.186,
+  "accepted": null
+}

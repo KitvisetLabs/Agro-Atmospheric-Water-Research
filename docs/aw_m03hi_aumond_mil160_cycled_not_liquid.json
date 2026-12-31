@@ -1,0 +1,36 @@
+{
+  "id": "AW-M03HI",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Aumond, Bonneau, Daniel, Perbet, Meunier and Farrusseng (2026)",
+  "source": "https://doi.org/10.1021/acsomega.5c11973",
+  "publisher": "ACS Omega 11:16294–16299, results and abstract",
+  "rights": "CC BY-NC-ND 4.0, not blanket open-source; factual quantities only, no text, figures or adapted article.",
+  "access": "2026-12-31 UTC; R180 ICT rollover",
+  "partition": "original_machine",
+  "materials": [
+    "FAM-Z02",
+    "MIL-160"
+  ],
+  "wet_mg_g": [
+    290,
+    350
+  ],
+  "remaining_mg_g": [
+    190,
+    180
+  ],
+  "cycled_mg_g": [
+    100,
+    170
+  ],
+  "relative_gain": 0.7,
+  "static_mil160_g_kg": 434,
+  "synthetic_mass_kg": 1,
+  "synthetic_capture_fraction": 0.5,
+  "synthetic_collected_kg": [
+    0.05,
+    0.085
+  ],
+  "accepted": null
+}

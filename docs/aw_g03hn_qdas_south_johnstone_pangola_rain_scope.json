@@ -1,0 +1,21 @@
+{
+  "id": "AW-G03HN",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Queensland Department of Agriculture and Stock (1960–61)",
+  "source": "https://era.dpi.qld.gov.au/id/eprint/10376/1/QDAS_Annual%20Report_1960-1961.pdf#page=15",
+  "publisher": "Annual report p15 PDF, South Johnstone Experiment Station source-indexed text",
+  "rights": "Factual paraphrase only; reuse license not established; no article text or figures reproduced.",
+  "access": "2026-12-31 UTC; R180 ICT rollover",
+  "partition": "special_applied_agriculture",
+  "annual_rainfall_under_in": 82,
+  "spring_3_month_rain_under_in": 11,
+  "conditional_rain_upper_mm": [
+    2082.8,
+    279.4
+  ],
+  "pangola_liveweight_gain_lb_ac_yr": 550,
+  "conditional_gain_kg_ha_yr": 616.4681359069509,
+  "other_site_guinea_centro_lb_ac_yr": 750,
+  "accepted": null
+}

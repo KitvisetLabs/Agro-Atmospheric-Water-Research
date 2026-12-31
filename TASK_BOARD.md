@@ -1835,3 +1835,12 @@ Four original machine evidence packets and two additional agricultural service p
 - [AW-M04GO](docs/AW_M04GO_CINI_CLOUD_QUALITY_SECTION_CONFLICT.md) — original_machine; Atmospheric Research 61:311–334; primary PDF https://files01.core.ac.uk/download/pdf/41128705.pdf#page=1; accepted null.
 - [AW-G03HK](docs/AW_G03HK_XU_RICE_WATER_BUDGET_SCOPE_CONFLICT.md) — special_applied_agriculture; Food and Energy Security 9:e206, Table 1 and Figure 2 caption; accepted null.
 - [AW-G03HL](docs/AW_G03HL_CHANG_PANGOLA_CLIMATE_REGRESSION_DF.md) — special_applied_agriculture; Journal of Taiwan Agricultural Research 51(1) p24 summary and p20 Table3 discussion; accepted null.
+
+### R180 — independent machine and applied agricultural source gates
+Four original machine evidence packets and two additional agricultural service packets, no duplication; each retains separate evidence and acceptance null. R163 correction and R179 source contradictions remain historical and unresolved as documented.
+- [AW-M01HC](docs/AW_M01HC_ZHANG_FUNGI_MIMETIC_COMPOSITE_SCOPE.md) — original_machine; ACS Sustainable Chemistry & Engineering 10:12529–12539, author abstract; accepted null.
+- [AW-M02HE](docs/AW_M02HE_SUMERU_TWO_CITY_CAPACITY_CONFOUND.md) — original_machine; IJATR 3:36–45, Figures 4–5, PDF https://ijatr.polban.ac.id/ijatr/article/download/76/43/; accepted null.
+- [AW-M03HI](docs/AW_M03HI_AUMOND_MIL160_CYCLED_NOT_LIQUID.md) — original_machine; ACS Omega 11:16294–16299, results and abstract; accepted null.
+- [AW-M04GP](docs/AW_M04GP_FISAK_EVENT_SAMPLE_SITE_MEANS.md) — original_machine; Atmospheric Research 64:75–87, publisher-indexed abstract and method; accepted null.
+- [AW-G03HM](docs/AW_G03HM_LIANG_RICE_WATER_PRODUCTIVITY_SERVICE_CONTROL.md) — special_applied_agriculture; Agricultural Water Management 163:319–331, author abstract; accepted null.
+- [AW-G03HN](docs/AW_G03HN_QDAS_SOUTH_JOHNSTONE_PANGOLA_RAIN_SCOPE.md) — special_applied_agriculture; Annual report p15 PDF, South Johnstone Experiment Station source-indexed text; accepted null.

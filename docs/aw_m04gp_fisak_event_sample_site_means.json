@@ -1,0 +1,36 @@
+{
+  "id": "AW-M04GP",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Fišák, Tesař, Řezáčová, Eliáš, Weignerová and Fottová (2002)",
+  "source": "https://doi.org/10.1016/S0169-8095(02)00081-9",
+  "publisher": "Atmospheric Research 64:75–87, publisher-indexed abstract and method",
+  "rights": "Factual paraphrase only; reuse license not established; no article text or figures reproduced.",
+  "access": "2026-12-31 UTC; R180 ICT rollover",
+  "partition": "original_machine",
+  "adequate_samples": 190,
+  "events": 111,
+  "min_sample_ml": 100,
+  "samples_per_event": 1.7117117117117118,
+  "ions": [
+    "NO3",
+    "SO4",
+    "NH4"
+  ],
+  "mountain_max_mean_mg_l": [
+    32.9,
+    32.5,
+    18.5
+  ],
+  "urban_max_mean_mg_l": [
+    99.6,
+    192.9,
+    52.7
+  ],
+  "ratios": [
+    3.027355623100304,
+    5.935384615384615,
+    2.848648648648649
+  ],
+  "accepted": null
+}

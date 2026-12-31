@@ -1,0 +1,44 @@
+{
+  "id": "AW-G03HM",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Liang, Zhong, Huang, Lampayan, Pan, Tian and Liu (2016)",
+  "source": "https://doi.org/10.1016/j.agwat.2015.10.015",
+  "publisher": "Agricultural Water Management 163:319–331, author abstract",
+  "rights": "Factual paraphrase only; reuse license not established; no article text or figures reproduced.",
+  "access": "2026-12-31 UTC; R180 ICT rollover",
+  "partition": "special_applied_agriculture",
+  "irrigation_savings_pct": [
+    19.4,
+    29.7
+  ],
+  "irrigation_productivity_gain_pct": [
+    [
+      31.7,
+      37.6
+    ],
+    [
+      48.4,
+      53.2
+    ]
+  ],
+  "conditional_input_fraction": [
+    0.806,
+    0.703
+  ],
+  "conditional_yield_proxy": [
+    [
+      1.061502,
+      1.109056
+    ],
+    [
+      1.043252,
+      1.076996
+    ]
+  ],
+  "methane_reduction_pct": [
+    30,
+    60
+  ],
+  "accepted": null
+}

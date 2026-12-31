@@ -1,0 +1,32 @@
+{
+  "id": "AW-M02HE",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Sumeru, Pramudantoro, Sunardi, Hafidzudin and Sukri (2022)",
+  "source": "https://doi.org/10.35313/ijatr.v3i1.76",
+  "publisher": "IJATR 3:36–45, Figures 4–5, PDF https://ijatr.polban.ac.id/ijatr/article/download/76/43/",
+  "rights": "CC BY-SA 4.0 journal article; factual paraphrase only, no reused article text/figure.",
+  "access": "2026-12-31 UTC; R180 ICT rollover",
+  "partition": "original_machine",
+  "city": [
+    "Bandung",
+    "Cirebon"
+  ],
+  "nominal_hp": [
+    0.5,
+    1
+  ],
+  "duration_h": 24,
+  "observed_total_l": [
+    18.5,
+    38
+  ],
+  "averages_l_h": [
+    0.7708333333333334,
+    1.5833333333333333
+  ],
+  "ratio": 2.054054054054054,
+  "author_approx_bandung_l_h": 0.75,
+  "conditional_total_residual_l": 0.5,
+  "accepted": null
+}
