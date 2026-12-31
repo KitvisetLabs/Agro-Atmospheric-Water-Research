@@ -1,0 +1,21 @@
+{
+  "id": "AW-M01GO",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Ghosh, Ray, Ganguly (2015)",
+  "source": "https://www.sciencedirect.com/science/article/abs/pii/S0360544215008063",
+  "publisher": "Energy89:1018–1028 DOI10.1016/j.energy.2015.06.050 primary abstract",
+  "rights": "Primary-source factual extraction only; exact reuse license unverified; no copied text or figures.",
+  "access": "2026-12-31 ICT",
+  "partition": "original_machine",
+  "reported_potential_recovery_fraction": 0.4,
+  "reported_potential_m3_h": 10.5,
+  "plant_rating_mw": 500,
+  "conditional_drift_m3_h": 26.25,
+  "conditional_unrecovered_m3_h": 15.75,
+  "plant_normalized_m3_mwh": 0.021,
+  "actual_fullscale_recovery": null,
+  "actual_aux_energy": null,
+  "actual_qualified_l": null,
+  "accepted": null
+}

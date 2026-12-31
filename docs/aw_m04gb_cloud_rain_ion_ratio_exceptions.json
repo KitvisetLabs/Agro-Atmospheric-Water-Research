@@ -1,0 +1,25 @@
+{
+  "id": "AW-M04GB",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Gawhane, Budhavant, Waghmare, Mukherjee, Pandithurai, Burrala (2024)",
+  "source": "https://link.springer.com/article/10.1007/s11356-024-34793-7",
+  "publisher": "Environmental Science and Pollution Research31:53304–53314 DOI10.1007/s11356-024-34793-7 primary abstract",
+  "rights": "Primary-source factual extraction only; exact reuse license unverified; no copied text or figures.",
+  "access": "2026-12-31 ICT",
+  "partition": "original_machine",
+  "site_alt_m": 1450,
+  "monsoon_years": [
+    2016,
+    2017
+  ],
+  "cloud_rain_total_ionic_ratio_approx": 3,
+  "cloud_rain_ammonium_ratio": 1,
+  "cloud_rain_bicarbonate_ratio": 0.6,
+  "cloud_weighted_ph": 6.1,
+  "rain_weighted_ph": 6.5,
+  "ph_proxy_ratio": 2.51188643150958,
+  "actual_complete_quality": null,
+  "actual_eligible_water": null,
+  "accepted": null
+}

@@ -2151,3 +2151,12 @@ Four original machine evidence packets and two additional agricultural service p
 - [AW-M04GA](docs/AW_M04GA_KOREA_FOG_PH_AGGREGATION_ION_MASS.md) — original_machine; Journal of Atmospheric Chemistry55:13–29 DOI10.1007/s10874-005-9004-8 primary abstract; accepted null.
 - [AW-G03GI](docs/AW_G03GI_RICE_AWD_SEEDLING_AGE_WATER_SERVICE.md) — special_applied_agriculture; Paddy and Water Environment13:215–227 DOI10.1007/s10333-014-0423-5 primary abstract; accepted null.
 - [AW-G03GJ](docs/AW_G03GJ_PANGOLA_SPLIT_NITROGEN_WATER_COMPARATOR_SCOPE.md) — special_applied_agriculture; Agriculture and Natural Resources33(3):303–309 primary abstract; accepted null.
+
+### R166 — independent machine and applied agricultural source gates
+Four original machine evidence packets and two additional agricultural service packets, no duplication; each retains separate evidence and acceptance null.
+- [AW-M01GO](docs/AW_M01GO_COOLING_TOWER_DRIFT_RECOVERY_DENOMINATOR.md) — original_machine; Energy89:1018–1028 DOI10.1016/j.energy.2015.06.050 primary abstract; accepted null.
+- [AW-M02GQ](docs/AW_M02GQ_CONDENSATE_GARANHUNS_MONTHLY_ROW_RESIDUAL.md) — original_machine; I CONIMAS III CONIDIS primary PDF Table1 and conclusion; accepted null.
+- [AW-M03GU](docs/AW_M03GU_SILICA_PACKED_BED_LENGTH_PARTICLE_SCOPE.md) — original_machine; International Journal of Heat and Mass Transfer37:1173–1179 DOI10.1016/0017-9310(94)90203-8 primary abstract; accepted null.
+- [AW-M04GB](docs/AW_M04GB_CLOUD_RAIN_ION_RATIO_EXCEPTIONS.md) — original_machine; Environmental Science and Pollution Research31:53304–53314 DOI10.1007/s11356-024-34793-7 primary abstract; accepted null.
+- [AW-G03GK](docs/AW_G03GK_RICE_IRRIGATION_ARSENIC_MATCHED_SERVICE.md) — special_applied_agriculture; Global Change Biology21:407–417 DOI10.1111/gcb.12701 Tables3–4 printed p413; accepted null.
+- [AW-G03GL](docs/AW_G03GL_PANGOLA_NITROGEN_CUT_CROSS_FACTOR_BASELINE.md) — special_applied_agriculture; Agriculture and Natural Resources33(1):21–32 primary abstract; accepted null.

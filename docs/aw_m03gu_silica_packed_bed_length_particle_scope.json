@@ -1,0 +1,33 @@
+{
+  "id": "AW-M03GU",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "San and Jiang (1994)",
+  "source": "https://www.sciencedirect.com/science/article/abs/pii/0017931094902038",
+  "publisher": "International Journal of Heat and Mass Transfer37:1173–1179 DOI10.1016/0017-9310(94)90203-8 primary abstract",
+  "rights": "Primary-source factual extraction only; exact reuse license unverified; no copied text or figures.",
+  "access": "2026-12-31 ICT",
+  "partition": "original_machine",
+  "particle_diameter_mm": 5,
+  "column_length_cm": [
+    9,
+    15,
+    24
+  ],
+  "regeneration_c": [
+    65,
+    75,
+    85
+  ],
+  "length_particle_ratio": [
+    18,
+    30,
+    48
+  ],
+  "synthetic_linear_pressure_pa_at_short": 50,
+  "synthetic_linear_pressure_pa_at_long": 133.33333333333334,
+  "actual_pressure_pa": null,
+  "actual_recovered_l": null,
+  "actual_lcow": null,
+  "accepted": null
+}

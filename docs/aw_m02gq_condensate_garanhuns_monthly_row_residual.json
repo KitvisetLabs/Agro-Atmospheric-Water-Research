@@ -1,0 +1,30 @@
+{
+  "id": "AW-M02GQ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Tenório, Maia, Silva (2019)",
+  "source": "https://www.editorarealize.com.br/editora/anais/conimas-e-conidis/2019/TRABALHO_EV133_MD1_SA39_ID1467_01112019134818.pdf",
+  "publisher": "I CONIMAS III CONIDIS primary PDF Table1 and conclusion",
+  "rights": "Primary-source factual extraction only; exact reuse license unverified; no copied text or figures.",
+  "access": "2026-12-31 ICT",
+  "partition": "original_machine",
+  "per_unit_mean_l_h": [
+    2.112,
+    0.686,
+    1.654,
+    1.84
+  ],
+  "row_sum_l_h": 6.292,
+  "abstract_mean_l_h": 1.573,
+  "days": 20,
+  "hours_day": 8,
+  "printed_month_l": 712.32,
+  "recomputed_all_units_l": 1006.72,
+  "printed_implied_hour_sum": 4.452,
+  "residual_l": 294.4,
+  "conditional_excluding_last_unit_l": 712.32,
+  "actual_month_l": null,
+  "actual_eligible_l": null,
+  "actual_lcow": null,
+  "accepted": null
+}

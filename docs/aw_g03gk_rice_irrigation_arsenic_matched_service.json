@@ -1,0 +1,44 @@
+{
+  "id": "AW-G03GK",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Linquist, Anders, Adviento-Borbe, Chaney, Nalley, da Rosa, van Kessel (2015)",
+  "source": "https://linquist.ucdavis.edu/sites/g/files/dgvnsk6581/files/inline-files/2015-Linquist-et-al-GCB-AWD-and-GHG-in-AR.pdf#page=7",
+  "publisher": "Global Change Biology21:407–417 DOI10.1111/gcb.12701 Tables3–4 printed p413",
+  "rights": "Primary-source factual extraction only; exact reuse license unverified; no copied text or figures.",
+  "access": "2026-12-31 ICT",
+  "partition": "special_applied_agriculture",
+  "irrigation_mean_m3_ha": [
+    7939,
+    6512,
+    5452,
+    4438
+  ],
+  "reduction": [
+    0.17974555989419327,
+    0.3132636352185414,
+    0.4409875299156065
+  ],
+  "grain_as_RS_ug_kg": [
+    343,
+    334,
+    165,
+    114
+  ],
+  "grain_as_RR_ug_kg": [
+    370,
+    433,
+    199,
+    149
+  ],
+  "early_awd_RS_as_change": -0.026239067055393583,
+  "early_awd_RR_as_change": 0.17027027027027028,
+  "early_awd_irrigation_saved_m3_ha": 1427,
+  "conditional_diesel_l_m3": 0.012,
+  "historical_usd_l": 0.83,
+  "conditional_saving_usd_ha": 14.21292,
+  "actual_awg_l": null,
+  "actual_crop_qualified_water": null,
+  "actual_lcow": null,
+  "accepted": null
+}

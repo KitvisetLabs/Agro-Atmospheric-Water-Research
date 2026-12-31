@@ -1,0 +1,37 @@
+{
+  "id": "AW-G03GL",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Tudsri, Pachanawan, Bumrung, Jengnay (1999)",
+  "source": "https://li01.tci-thaijo.org/index.php/anres/article/view/240426",
+  "publisher": "Agriculture and Natural Resources33(1):21–32 primary abstract",
+  "rights": "Publisher CC BY-NC-ND 4.0; factual abstraction and independent arithmetic.",
+  "access": "2026-12-31 ICT",
+  "partition": "special_applied_agriculture",
+  "replications": 3,
+  "n_levels_kg_rai": [
+    0,
+    25,
+    50,
+    75,
+    150
+  ],
+  "n_levels_kg_ha": [
+    0,
+    156.25,
+    312.5,
+    468.75,
+    937.5
+  ],
+  "cut_intervals_days": [
+    30,
+    45,
+    60
+  ],
+  "conditional_treatment_cells": 15,
+  "conditional_subplots": 45,
+  "actual_plot_n": null,
+  "actual_irrigation_l": null,
+  "actual_marginal_awg_l": null,
+  "accepted": null
+}
