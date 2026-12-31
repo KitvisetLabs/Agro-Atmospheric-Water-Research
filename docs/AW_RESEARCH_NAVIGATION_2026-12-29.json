@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "6b1c73c82eea4b0f2fe01c4ca80a7948e5597f64",
-  "coverage": "951 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "2fbd13a935c20cc7e68624521f5586669967c0ca",
+  "coverage": "957 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -11503,6 +11503,84 @@
       ],
       "scripts": [
         "scripts/aw_g03gd_pangola_eroded_soil_nonwater_confound.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01GL",
+      "program": "AW-M01",
+      "document": "docs/AW_M01GL_FOG_TUNNEL_INCLINATION_PROJECTION_SCOPE.md",
+      "records": [
+        "docs/aw_m01gl_fog_tunnel_inclination_projection_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01gl_fog_tunnel_inclination_projection_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02GN",
+      "program": "AW-M02",
+      "document": "docs/AW_M02GN_CONDENSATE_PRELIMINARY_COST_RESIDUAL.md",
+      "records": [
+        "docs/aw_m02gn_condensate_preliminary_cost_residual.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02gn_condensate_preliminary_cost_residual.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03GR",
+      "program": "AW-M03",
+      "document": "docs/AW_M03GR_SOLAR_REGENERATION_DIRECTION_REVERSAL.md",
+      "records": [
+        "docs/aw_m03gr_solar_regeneration_direction_reversal.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03gr_solar_regeneration_direction_reversal.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04FY",
+      "program": "AW-M04",
+      "document": "docs/AW_M04FY_SHANGHAI_FOG_ION_EQUIVALENT_BALANCE_SCOPE.md",
+      "records": [
+        "docs/aw_m04fy_shanghai_fog_ion_equivalent_balance_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04fy_shanghai_fog_ion_equivalent_balance_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03GE",
+      "program": "AW-G03",
+      "document": "docs/AW_G03GE_RICE_BIOCHAR_AWD_TOTAL_WATER_COST_BOUND.md",
+      "records": [
+        "docs/aw_g03ge_rice_biochar_awd_total_water_cost_bound.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03ge_rice_biochar_awd_total_water_cost_bound.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03GF",
+      "program": "AW-G03",
+      "document": "docs/AW_G03GF_PANGOLA_CUT_HEIGHT_RAINFALL_CONFOUND.md",
+      "records": [
+        "docs/aw_g03gf_pangola_cut_height_rainfall_confound.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03gf_pangola_cut_height_rainfall_confound.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -31723,6 +31801,176 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01gl_fog_tunnel_inclination_projection_scope.json",
+      "blob": "4fb4b733c5c46a625001b93df545e40b2a2e9ebd",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "inclination_deg_from_vertical",
+        "synthetic_plane_area_m2",
+        "synthetic_vertical_flow_projection_m2",
+        "synthetic_horizontal_flow_projection_m2",
+        "actual_drained_l",
+        "actual_efficiency",
+        "actual_lcow",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02gn_condensate_preliminary_cost_residual.json",
+      "blob": "24eb6712c95396b93d56d7b7c9a9080f9ee1f81e",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "counts",
+        "late_l_h",
+        "daily_hours",
+        "modeled_daily_l",
+        "model_days",
+        "modeled_month_l",
+        "capex_proposal_brl",
+        "reported_tariff_brl_m3",
+        "reported_day_saving_brl",
+        "reported_month_saving_brl",
+        "conditional_day_saving_brl",
+        "conditional_month_saving_brl",
+        "conditional_payback_months",
+        "actual_paid_savings",
+        "actual_eligible_l",
+        "actual_lcow",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03gr_solar_regeneration_direction_reversal.json",
+      "blob": "7ec835d5bb0cbcdfa8560482155c7d387e5e86df",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "aperture_m2",
+        "receiver_m2",
+        "high_air_kg_s",
+        "low_air_kg_s",
+        "threshold_w_m2",
+        "threshold_incident_w",
+        "high_kg_h",
+        "low_kg_h",
+        "high_regen_c",
+        "low_regen_c",
+        "actual_desorbed_liquid",
+        "actual_energy_in",
+        "actual_lcow",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04fy_shanghai_fog_ion_equivalent_balance_scope.json",
+      "blob": "d374f93e870f140213ffa0cf9a955c7d4120d43c",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "samples",
+        "ion_shares_percent",
+        "four_sum",
+        "remaining",
+        "selected_anions_share",
+        "selected_cations_share",
+        "selected_difference_pp",
+        "actual_full_charge_balance",
+        "actual_qualified_water",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03ge_rice_biochar_awd_total_water_cost_bound.json",
+      "blob": "a9ac045766b58644353bc3b844c715dfcdf1a7c8",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "total_water_reduction",
+        "water_per_grain_reductions",
+        "symbolic_total_baseline_m3",
+        "symbolic_total_reduced_m3",
+        "reported_pump_m3_h",
+        "reported_electricity_thb_h",
+        "conditional_thb_m3",
+        "actual_irrigation_reduction_m3",
+        "actual_awg_l",
+        "actual_lcow",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03gf_pangola_cut_height_rainfall_confound.json",
+      "blob": "b76f5e7ae18b152ab9922bd96a99c30853e083a1",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "crop",
+        "years",
+        "rain_in",
+        "rain_difference_mm",
+        "high_green_lb_acre_year",
+        "low_green_lb_acre_year",
+        "high_dry_lb_acre_year",
+        "low_dry_lb_acre_year",
+        "green_increase",
+        "dry_increase",
+        "actual_irrigated_l",
+        "actual_awg_delivery",
+        "actual_lcow",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -34587,7 +34835,25 @@
     "scripts/aw_g03gc_rice_awd_methane_service_not_water_volume.test.mjs": "278ae1059b320d0b3595884c46d0fc0a60c02160",
     "docs/aw_g03gd_pangola_eroded_soil_nonwater_confound.json": "69adf703eeeb136b2546eb78965fef70db3435ec",
     "docs/AW_G03GD_PANGOLA_ERODED_SOIL_NONWATER_CONFOUND.md": "5980be136f211877847cf99c3d6ecec2dfe94b7a",
-    "scripts/aw_g03gd_pangola_eroded_soil_nonwater_confound.test.mjs": "ccad598e5b211bf87b246973ad096171672db012"
+    "scripts/aw_g03gd_pangola_eroded_soil_nonwater_confound.test.mjs": "ccad598e5b211bf87b246973ad096171672db012",
+    "docs/aw_m01gl_fog_tunnel_inclination_projection_scope.json": "4fb4b733c5c46a625001b93df545e40b2a2e9ebd",
+    "docs/AW_M01GL_FOG_TUNNEL_INCLINATION_PROJECTION_SCOPE.md": "0930e35eaafa7f56115ef9900946c9f6fbfb8dc3",
+    "scripts/aw_m01gl_fog_tunnel_inclination_projection_scope.test.mjs": "970f13a10ab8f4f66fea7da2488bbe53e756a933",
+    "docs/aw_m02gn_condensate_preliminary_cost_residual.json": "24eb6712c95396b93d56d7b7c9a9080f9ee1f81e",
+    "docs/AW_M02GN_CONDENSATE_PRELIMINARY_COST_RESIDUAL.md": "74265402ba60d89613ab82aa7603b68036071c3d",
+    "scripts/aw_m02gn_condensate_preliminary_cost_residual.test.mjs": "d8e136686b9a8d7fd94624d4388e4c89dbf7a260",
+    "docs/aw_m03gr_solar_regeneration_direction_reversal.json": "7ec835d5bb0cbcdfa8560482155c7d387e5e86df",
+    "docs/AW_M03GR_SOLAR_REGENERATION_DIRECTION_REVERSAL.md": "25dfa8a4e1908a60e1f561db3c59262f05fbf900",
+    "scripts/aw_m03gr_solar_regeneration_direction_reversal.test.mjs": "85545296fa39bdb0b45f3f3817a764bbd2813146",
+    "docs/aw_m04fy_shanghai_fog_ion_equivalent_balance_scope.json": "d374f93e870f140213ffa0cf9a955c7d4120d43c",
+    "docs/AW_M04FY_SHANGHAI_FOG_ION_EQUIVALENT_BALANCE_SCOPE.md": "1c11d82d558951343c6ca0ff2875f03c6a764ad6",
+    "scripts/aw_m04fy_shanghai_fog_ion_equivalent_balance_scope.test.mjs": "913d16a95c88e3c8a0c249560eb7c15d491c3856",
+    "docs/aw_g03ge_rice_biochar_awd_total_water_cost_bound.json": "a9ac045766b58644353bc3b844c715dfcdf1a7c8",
+    "docs/AW_G03GE_RICE_BIOCHAR_AWD_TOTAL_WATER_COST_BOUND.md": "07c869f37f47ac3535a49f898151956d278a6db5",
+    "scripts/aw_g03ge_rice_biochar_awd_total_water_cost_bound.test.mjs": "e69aeb6ec693a06a05eae812975484fd884b6dbb",
+    "docs/aw_g03gf_pangola_cut_height_rainfall_confound.json": "b76f5e7ae18b152ab9922bd96a99c30853e083a1",
+    "docs/AW_G03GF_PANGOLA_CUT_HEIGHT_RAINFALL_CONFOUND.md": "be50f40232c7a50d2f90efda9adda4da86fe6f33",
+    "scripts/aw_g03gf_pangola_cut_height_rainfall_confound.test.mjs": "a6bb4dffb5f1ff370f6b3853467caabd6e7b44b1"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -34755,6 +35021,19 @@
     "special_applied_agriculture": [
       "AW-G03GC",
       "AW-G03GD"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r163": {
+    "original_machine": [
+      "AW-M01GL",
+      "AW-M02GN",
+      "AW-M03GR",
+      "AW-M04FY"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03GE",
+      "AW-G03GF"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
