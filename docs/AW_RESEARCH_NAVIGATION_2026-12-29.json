@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "e635dafa7810ef206905eb6489aa23d26d9857c8",
-  "coverage": "786 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "b9e73ab4e3edb8f2426778de703ef08073c4f386",
+  "coverage": "791 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -9446,6 +9446,66 @@
       ],
       "scripts": [
         "scripts/aw_g03ek_marginal_eligible_field_delivery.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01FH",
+      "program": "AW-M01",
+      "document": "docs/AW_M01FH_SUPARLAN_PARTITION_DAY_SCOPE.md",
+      "records": [
+        "docs/aw_m01fh_suparlan_partition_day_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01fh_suparlan_partition_day_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02FJ",
+      "program": "AW-M02",
+      "document": "docs/AW_M02FJ_SRIVASTAVA_REFLECTOR_COST_SCOPE.md",
+      "records": [
+        "docs/aw_m02fj_srivastava_reflector_cost_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02fj_srivastava_reflector_cost_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03FN",
+      "program": "AW-M03",
+      "document": "docs/AW_M03FN_JAFRI_HEATER_POWER_LABEL_SCOPE.md",
+      "records": [
+        "docs/aw_m03fn_jafri_heater_power_label_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03fn_jafri_heater_power_label_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04EU",
+      "program": "AW-M04",
+      "document": "docs/AW_M04EU_ALIPOUR_CITY_SCALE_AND_MICROBIAL_GATE.md",
+      "records": [
+        "docs/aw_m04eu_alipour_city_scale_and_microbial_gate.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04eu_alipour_city_scale_and_microbial_gate.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03EL",
+      "program": "AW-G03",
+      "document": "docs/AW_G03EL_BLUNT_PANGOLA_MOISTURE_RESPONSE.md",
+      "records": [
+        "docs/aw_g03el_blunt_pangola_moisture_response.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03el_blunt_pangola_moisture_response.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -25643,6 +25703,135 @@
         "accepted"
       ],
       "declared_status": "synthetic_scope"
+    },
+    {
+      "path": "docs/aw_m01fh_suparlan_partition_day_scope.json",
+      "blob": "e3c0d27f60922d0f3d4aad19fa7234643d5a1ef8",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "window_h",
+        "ml",
+        "temp_C_max",
+        "RH_pct",
+        "COP_reported",
+        "hourly_mean_ml",
+        "yield_gain",
+        "COP_ratio",
+        "actual_wall_kWh",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02fj_srivastava_reflector_cost_scope.json",
+      "blob": "8d0cc0320d9e0b9492b347b78dedbaa067168542",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "daily_peak_ml",
+        "regen_min",
+        "reflector_m2",
+        "conditional_regen_ml_h",
+        "conditional_reflector_ml_m2_day",
+        "reported_annual_cost_USD",
+        "annual_cost_denominator",
+        "actual_lcow",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03fn_jafri_heater_power_label_scope.json",
+      "blob": "8d5d4ec23f27beaac612b8309f3f5ff27c056828",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "heater_W",
+        "max_yield_heater_W_rounded",
+        "max_ml_h",
+        "reported_max_specific_ml_Wh",
+        "conditional_implied_system_W",
+        "conditional_heater_only_ml_Wh",
+        "reported_COP_best_heater_W",
+        "label_delta_W",
+        "paired_metric_verified",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04eu_alipour_city_scale_and_microbial_gate.json",
+      "blob": "accb0366b89ccd0284e773ff77274bd57b6bd081",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "method_clusters",
+        "table_clusters",
+        "reported_n",
+        "table_n",
+        "legionella_reported_pct",
+        "conditional_count",
+        "assumed_units",
+        "mean_L_unit_day",
+        "derived_m3_day",
+        "printed_m3_day",
+        "scale_ratios",
+        "qualified_water",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03el_blunt_pangola_moisture_response.json",
+      "blob": "3d3868eca347b2eadf1b1c3759c4c8f938b6e62f",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "dry_season_months",
+        "year1_irrigations",
+        "year1_available_moisture_mm",
+        "dry_yield_kg_ha",
+        "yield_gain",
+        "moisture_stock_difference_mm",
+        "conditional_stock_equivalent_L_rai",
+        "year1_dm_difference_kg_rai",
+        "year2_available_moisture_mm",
+        "year2_irrigations",
+        "actual_irrigation_L",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -28012,6 +28201,21 @@
     "scripts/aw_g03ej_perret_sam_chuk_supply_scale.test.mjs": "cb336f82480e1898663f66dc8b510d7dc0e3bd05",
     "docs/aw_g03ek_marginal_eligible_field_delivery.json": "944c06d053c3d0ef9fbc18b5403a4fff3b4fd376",
     "docs/AW_G03EK_MARGINAL_ELIGIBLE_FIELD_DELIVERY.md": "8d30e06a3633c1c50e89fd805622a9fa3f8e2080",
-    "scripts/aw_g03ek_marginal_eligible_field_delivery.test.mjs": "ed1d05174fd69f213b9b78bb1775d89db757e1b6"
+    "scripts/aw_g03ek_marginal_eligible_field_delivery.test.mjs": "ed1d05174fd69f213b9b78bb1775d89db757e1b6",
+    "docs/aw_m01fh_suparlan_partition_day_scope.json": "e3c0d27f60922d0f3d4aad19fa7234643d5a1ef8",
+    "docs/AW_M01FH_SUPARLAN_PARTITION_DAY_SCOPE.md": "50a781771a7bdc9b657ee8ab3dfea878f58d3b81",
+    "scripts/aw_m01fh_suparlan_partition_day_scope.test.mjs": "b7427ee0a2d5b2c185f5e17a57db0687b783106a",
+    "docs/aw_m02fj_srivastava_reflector_cost_scope.json": "8d0cc0320d9e0b9492b347b78dedbaa067168542",
+    "docs/AW_M02FJ_SRIVASTAVA_REFLECTOR_COST_SCOPE.md": "ac91c0f2d4ea8934c23ff6c72558f8866c8c4b1e",
+    "scripts/aw_m02fj_srivastava_reflector_cost_scope.test.mjs": "cadbf1aaa6a912cb77a0de750aae7da17da54731",
+    "docs/aw_m03fn_jafri_heater_power_label_scope.json": "8d5d4ec23f27beaac612b8309f3f5ff27c056828",
+    "docs/AW_M03FN_JAFRI_HEATER_POWER_LABEL_SCOPE.md": "dc6cca87477268443b7db631312718ec1133903a",
+    "scripts/aw_m03fn_jafri_heater_power_label_scope.test.mjs": "60d14496a2e0ede68545f9e055ef92aee1a34db8",
+    "docs/aw_m04eu_alipour_city_scale_and_microbial_gate.json": "accb0366b89ccd0284e773ff77274bd57b6bd081",
+    "docs/AW_M04EU_ALIPOUR_CITY_SCALE_AND_MICROBIAL_GATE.md": "e2a7acc44ddb3536f4dd141c73678b1cd847e8b2",
+    "scripts/aw_m04eu_alipour_city_scale_and_microbial_gate.test.mjs": "fb45854fa6078a0c9d52d91da931ea4ea355ab0d",
+    "docs/aw_g03el_blunt_pangola_moisture_response.json": "3d3868eca347b2eadf1b1c3759c4c8f938b6e62f",
+    "docs/AW_G03EL_BLUNT_PANGOLA_MOISTURE_RESPONSE.md": "a2ce2fb2d7029d1d743f7df51efb708ce4b496b8",
+    "scripts/aw_g03el_blunt_pangola_moisture_response.test.mjs": "809fe72104c806b78eb407b92fc299cb66e8e870"
   }
 }
