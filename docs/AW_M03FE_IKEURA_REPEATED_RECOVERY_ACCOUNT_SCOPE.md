@@ -1,0 +1,9 @@
+# AW-M03FE — IKEURA REPEATED RECOVERY ACCOUNT SCOPE
+
+Research-owner: Kanutsanan Pongpanna | 2026-12-31 ICT | Source-scope, conditional analysis, not site validation.
+
+**Source dependency:** Ikeura et al. [2026 study abstract](https://doi.org/10.1007/s10333-026-01087-2) measures greenhouse crop ET and condensate recovery, not net new external air water. A new negative control extends R123 source-origin separation: assume a hypothetical closed inventory of 100 L external initial water, each idealized pass vaporizes its available inventory and recovers fixed share r (0.3 or 0.2), all recovered fraction immediately re-enters next pass, no imported vapor/additional makeup. Gross capture sum through three passes is 100(r+r²+r³)=41.7 or24.8 L, but final available inventory is only 100r³=2.7 or0.8 L. Cumulative loss is 97.3 or99.2 L; do not sum gross capture as additional water. Separate steady toy with exactly100 L ET per window and complete re-use of retained raw fraction would require 70/80 L makeup, only under no other flows and full acceptance. None is source experiment, operating design or observed water saving. Next measure independent tank inventory, inflows, outputs, vapor exchange and repeated use; qualify actual crop water before ecological/economic claims.
+
+**Reproduce:** [machine-readable record](aw_m03fe_ikeura_repeated_recovery_account_scope.json), [test](../scripts/aw_m03fe_ikeura_repeated_recovery_account_scope.test.mjs); `node --test scripts/aw_m03fe_ikeura_repeated_recovery_account_scope.test.mjs`.
+
+**Handoff:** [machine-first scope](OWNER_SCOPE_MACHINE_FIRST.md), [every-cycle Pangola/rice directive](AWG_PANGOLA_RICE_EVERY_CYCLE_2026-12-31.md), [R123 separate crop and AW boundary](AW_G03EA_RD41_RICE_IRRIGATION_DENOMINATOR_FODDER_COMPARATOR.md). Use conditioning as research discipline rather than causal proof; retain negative and unresolved outcomes, no actual installation, operation or approval implied.

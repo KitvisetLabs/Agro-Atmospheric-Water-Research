@@ -1,0 +1,42 @@
+{
+  "id": "AW-M02FA",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Hiroshi Ikeura, Haruyuki Fujimaki, Masakazu Nakayama",
+  "source": "https://doi.org/10.1007/s10333-026-01087-2",
+  "publisher": "https://link.springer.com/article/10.1007/s10333-026-01087-2",
+  "rights": "Primary Springer subscription preview only; published 07 Aug 2026; exact reuse rights not verified. Citation and isolated factual statements with original arithmetic only, no full article, figures, tables or data redistribution.",
+  "access": "2026-12-31 ICT",
+  "reported_solar_fans": true,
+  "reported_ratio_cold_warm_approx": [
+    0.3,
+    0.2
+  ],
+  "synthetic_equal_ET_L": 10,
+  "synthetic_raw_L": [
+    3,
+    2
+  ],
+  "synthetic_equal_period_cost_THB": 6,
+  "synthetic_raw_cost_THB_L": [
+    2,
+    3
+  ],
+  "synthetic_accepted_fraction_cold_warm": [
+    0.5,
+    1
+  ],
+  "synthetic_accepted_L": [
+    1.5,
+    2
+  ],
+  "synthetic_qualified_cost_THB_L": [
+    4,
+    3
+  ],
+  "conditional_equal_raw_cost_warm_to_cold_cost_ratio": 0.6666666666666666,
+  "actual_fan_electrical_kWh": null,
+  "actual_qualified_output_L": null,
+  "actual_lcow": null,
+  "accepted": null
+}

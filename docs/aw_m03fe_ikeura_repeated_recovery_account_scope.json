@@ -1,0 +1,35 @@
+{
+  "id": "AW-M03FE",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Hiroshi Ikeura, Haruyuki Fujimaki, Masakazu Nakayama",
+  "source": "https://doi.org/10.1007/s10333-026-01087-2",
+  "publisher": "https://link.springer.com/article/10.1007/s10333-026-01087-2",
+  "rights": "Primary Springer subscription preview only; published 07 Aug 2026; exact reuse rights not verified. Citation and isolated factual statements with original arithmetic only, no full article, figures, tables or data redistribution.",
+  "access": "2026-12-31 ICT",
+  "reported_ratio_cold_warm_approx": [
+    0.3,
+    0.2
+  ],
+  "synthetic_initial_external_L": 100,
+  "synthetic_repeat_passes": 3,
+  "synthetic_gross_capture_over_3_passes": [
+    41.7,
+    24.800000000000004
+  ],
+  "synthetic_remaining_inventory_after_3": [
+    2.6999999999999997,
+    0.8
+  ],
+  "synthetic_unrecovered_over_3": [
+    97.3,
+    99.2
+  ],
+  "synthetic_external_makeup_ideal_steady_L_per_100_ET": [
+    70,
+    80
+  ],
+  "actual_reentry_or_makeup_reduction_L": null,
+  "actual_new_air_water_L": null,
+  "accepted": null
+}

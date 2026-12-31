@@ -1,0 +1,86 @@
+{
+  "id": "AW-G03EB",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Hiroshi Ikeura, Haruyuki Fujimaki, Masakazu Nakayama",
+  "source": "https://doi.org/10.1007/s10333-026-01087-2",
+  "publisher": "https://link.springer.com/article/10.1007/s10333-026-01087-2",
+  "rights": "Primary Springer subscription preview only; published 07 Aug 2026; exact reuse rights not verified. Citation and isolated factual statements with original arithmetic only, no full article, figures, tables or data redistribution.",
+  "access": "2026-12-31 ICT",
+  "rice_source": {
+    "authors": "Mitsuru Tsubo, Shu Fukai, Jayampathi Basnayake, To Phuc Tuong, Bas Bouman, Dome Harnpichitvitaya",
+    "source": "https://doi.org/10.1626/pps.10.232",
+    "pdf": "https://www.tandfonline.com/doi/pdf/10.1626/pps.10.232#page=8",
+    "edition": "Plant Production Science 10(2) 232–241 (2007), wet-season 2000, Table3 p238 and Eq2 p234; structured publisher PDF extraction; crosschecked ThaiScience article extraction",
+    "rights": "©2007 Crop Science Society of Japan, free access exact redistribution grant not located; selected facts and original arithmetic only"
+  },
+  "selected_rows_mm": [
+    {
+      "site": "Khon Kaen P1",
+      "R": 680,
+      "ET": 505,
+      "D": 111,
+      "L": 211,
+      "S": -147
+    },
+    {
+      "site": "Khon Kaen P2",
+      "R": 277,
+      "ET": 359,
+      "D": 31,
+      "L": 208,
+      "S": -321
+    },
+    {
+      "site": "Phimai A P1",
+      "R": 511,
+      "ET": 513,
+      "D": 21,
+      "L": -98,
+      "S": 75
+    },
+    {
+      "site": "Phimai A P2",
+      "R": 477,
+      "ET": 470,
+      "D": 19,
+      "L": -185,
+      "S": 173
+    }
+  ],
+  "conditional_R_minus_ET_mm": [
+    175,
+    -82,
+    -2,
+    7
+  ],
+  "conditional_D_plus_L_mm": [
+    322,
+    239,
+    -77,
+    -166
+  ],
+  "conditional_closure_mm": [
+    -147,
+    -321,
+    75,
+    173
+  ],
+  "conditional_storage_change_L_rai": [
+    -235200,
+    -513600,
+    120000,
+    276800
+  ],
+  "prior_pangola_pumped_event_L_rai": 64000,
+  "conditional_prior_pangola_equivalent_mm": 40,
+  "synthetic_unchanged_flow_delta_KhonKaen_mm": [
+    -107,
+    -281
+  ],
+  "actual_local_deficit": null,
+  "actual_marginal_crop_response": null,
+  "actual_qualified_awg_makeup_L": null,
+  "actual_lcow": null,
+  "accepted": null
+}

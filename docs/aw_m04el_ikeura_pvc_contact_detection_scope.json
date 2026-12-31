@@ -1,0 +1,30 @@
+{
+  "id": "AW-M04EL",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Hiroshi Ikeura, Haruyuki Fujimaki, Masakazu Nakayama",
+  "source": "https://doi.org/10.1007/s10333-026-01087-2",
+  "publisher": "https://link.springer.com/article/10.1007/s10333-026-01087-2",
+  "rights": "Primary Springer subscription preview only; published 07 Aug 2026; exact reuse rights not verified. Citation and isolated factual statements with original arithmetic only, no full article, figures, tables or data redistribution.",
+  "access": "2026-12-31 ICT",
+  "quality_comparator_source": {
+    "authors": "Muhammad Mansoor Shaikh, Awadh AlSuhaimi, Marlia Mohd Hanafiah, Solhe F. Alshahateet",
+    "source": "https://doi.org/10.5004/dwt.2019.23840",
+    "pdf": "https://www.deswater.com/DWT_articles/vol_149_papers/149_2019_105.pdf#page=6",
+    "edition": "Desalination and Water Treatment 149 (May 2019) pp105–116, Tables5/6 and text p111",
+    "rights": "Publisher PDF accessible; Creative Commons exact variant not verified; isolated facts and original comparisons only"
+  },
+  "reported_tap_samples": 58,
+  "reported_benzyl_chloride_detect_pct": 43,
+  "conditional_nearest_integer_count_candidates": [
+    25
+  ],
+  "reported_historical_tap_max_ug_L": 11.01,
+  "reported_paper_comparison_ug_L": 20,
+  "conditional_paper_reference_ratio": 0.5505,
+  "actual_tap_detect_count": null,
+  "actual_greenhouse_leachate_concentration": null,
+  "actual_irrigation_qualification": null,
+  "actual_potability": null,
+  "accepted": null
+}
