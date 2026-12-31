@@ -1,0 +1,20 @@
+{
+  "id": "AW-M03GH",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Ahmed M. Hamed (2000)",
+  "source": "https://www.sciencedirect.com/science/article/abs/pii/S0960148199000683",
+  "publisher": "Renewable Energy 19:625–635 DOI 10.1016/S0960-1481(99)00068-3; indexed publisher preview and author abstract https://ideas.repec.org/a/eee/renene/v19y2000i4p625-635.html",
+  "rights": "Primary-source factual extraction only; exact reuse license unverified; no copied text or figures.",
+  "access": "2026-12-31 ICT",
+  "partition": "original_machine",
+  "fixture_salt_kg": 1,
+  "fixture_strong_mass_fraction": 0.4,
+  "fixture_weak_mass_fraction": 0.25,
+  "fixture_absorbed_kg": 1.5,
+  "fixture_released_fraction": 0.8,
+  "fixture_collected_fraction": 0.75,
+  "fixture_collected_kg": 0.9,
+  "actual_cycle_yield": null,
+  "accepted": null
+}

@@ -1,0 +1,38 @@
+{
+  "id": "AW-G03FK",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Suzuki, Kamma, Sookgul, Chaichana and Pakoktom (2023)",
+  "source": "https://li01.tci-thaijo.org/index.php/anres/article/download/259717/176827/1015608#page=8",
+  "publisher": "Agriculture and Natural Resources 57:437–446 DOI 10.34044/j.anres.2023.57.3.09, Tables5–6 p444",
+  "rights": "CC BY-NC-ND 4.0 https://creativecommons.org/licenses/by-nc-nd/4.0/; factual arithmetic only.",
+  "access": "2026-12-31 ICT",
+  "partition": "special_applied_agriculture",
+  "irrigation_cost_USD_ha": [
+    57,
+    38,
+    38,
+    42
+  ],
+  "total_cost_USD_ha": [
+    1158,
+    1302,
+    1486,
+    1666
+  ],
+  "total_return_USD_ha": [
+    1449,
+    1805,
+    1968,
+    2097
+  ],
+  "reported_benefits_USD_ha": [
+    291,
+    504,
+    482,
+    431
+  ],
+  "actual_irrigation_water_L": null,
+  "actual_AWG_L": null,
+  "accepted": null
+}

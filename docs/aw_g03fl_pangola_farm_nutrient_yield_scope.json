@@ -1,0 +1,25 @@
+{
+  "id": "AW-G03FL",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Virunrat and Bhromsiri (2009)",
+  "source": "https://li01.tci-thaijo.org/index.php/joacmu/article/download/245832/168053/846409",
+  "publisher": "Journal of Agriculture 25(1):47–57, Tables2–4 pp51–54",
+  "rights": "Primary-source factual extraction only; exact reuse license unverified; no copied text or figures.",
+  "access": "2026-12-31 ICT",
+  "partition": "special_applied_agriculture",
+  "farms_by_district": [
+    7,
+    5
+  ],
+  "cut_count": 4,
+  "chaiprakarn_R_DM_kg_rai": 2827.5,
+  "chaiprakarn_ST_DM_kg_rai": 2290.6,
+  "chaiprakarn_R_nutrients_kg_rai": 81.8,
+  "chaiprakarn_ST_nutrients_kg_rai": 31.3,
+  "sankamphaeng_R_total_table3": 2413.3,
+  "sankamphaeng_R_total_table4": 2431.4,
+  "actual_crop_water_L": null,
+  "actual_marginal_AWG_L": null,
+  "accepted": null
+}

@@ -1,0 +1,22 @@
+{
+  "id": "AW-M01GB",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Fessehaye, Abdul-Wahab, Savage, Kohler, Gherezghiher and Hurni (2017)",
+  "source": "https://squ.elsevierpure.com/en/publications/assessment-of-fog-water-collection-on-the-eastern-escarpment-of-e/",
+  "publisher": "Water International 42(8):1022–1036 DOI 10.1080/02508060.2017.1393714, institutional author abstract",
+  "rights": "Primary-source factual extraction only; exact reuse license unverified; no copied text or figures.",
+  "access": "2026-12-31 ICT",
+  "partition": "original_machine",
+  "implementation_year": 2007,
+  "assessment_years": 5,
+  "site_count": 2,
+  "fixture_capex": 100,
+  "fixture_operating": 20,
+  "fixture_subsidy": 80,
+  "fixture_eligible_L": 20,
+  "fixture_resource_cost_per_L": 6,
+  "fixture_user_cost_per_L": 2,
+  "actual_lcow": null,
+  "accepted": null
+}

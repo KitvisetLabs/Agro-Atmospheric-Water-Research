@@ -2032,3 +2032,12 @@ Four original machine packets, two additional agricultural AWG packets; independ
 - [AW-M04FN](docs/AW_M04FN_FOG_ION_LOAD_CONCENTRATION.md) — original_machine; Atmospheric Research 164–165:328–338 DOI 10.1016/j.atmosres.2015.05.002, abstract; accepted null.
 - [AW-G03FI](docs/AW_G03FI_THAI_AWD_INTENTION_NOT_SERVICE.md) — special_applied_agriculture; Water 15:402 DOI 10.3390/w15030402, §§4.1–4.3 and data availability; accepted null.
 - [AW-G03FJ](docs/AW_G03FJ_THAI_PANGOLA_SPRINKLER_CLOCK.md) — special_applied_agriculture; Journal of Science Engineering and Technology 6(2):37–46; methods p39 and abstract p37, published 27 Oct 2026; accepted null.
+
+### R153 — independent machine and agricultural service evidence
+Four original machine research packets plus two additional agricultural AWG packets; no dual credit. All acceptance gates null, preserve historical corrections.
+- [AW-M01GB](docs/AW_M01GB_FOG_SUBSIDY_RESOURCE_COST.md) — original_machine; Water International 42(8):1022–1036 DOI 10.1080/02508060.2017.1393714, institutional author abstract; accepted null.
+- [AW-M02GD](docs/AW_M02GD_CONDENSATE_INTERVAL_SUM.md) — original_machine; IOSR-JMCE 18(3):13–19 DOI 10.9790/1684-1803021319, Table1 p15 and calculation; accepted null.
+- [AW-M03GH](docs/AW_M03GH_SALT_MASS_CONCENTRATION_BALANCE.md) — original_machine; Renewable Energy 19:625–635 DOI 10.1016/S0960-1481(99)00068-3; indexed publisher preview and author abstract https://ideas.repec.org/a/eee/renene/v19y2000i4p625-635.html; accepted null.
+- [AW-M04FO](docs/AW_M04FO_FOG_DEW_SULFATE_RATIO.md) — original_machine; Aerosol Air Quality Research 18:26–36 DOI 10.4209/aaqr.2017.01.0033, abstract and Table1; accepted null.
+- [AW-G03FK](docs/AW_G03FK_THAI_DRY_RICE_IRRIGATION_COST_SCOPE.md) — special_applied_agriculture; Agriculture and Natural Resources 57:437–446 DOI 10.34044/j.anres.2023.57.3.09, Tables5–6 p444; accepted null.
+- [AW-G03FL](docs/AW_G03FL_PANGOLA_FARM_NUTRIENT_YIELD_SCOPE.md) — special_applied_agriculture; Journal of Agriculture 25(1):47–57, Tables2–4 pp51–54; accepted null.

@@ -1,0 +1,25 @@
+{
+  "id": "AW-M04FO",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Supriya Nath and Sudesh Yadav (2018)",
+  "source": "https://aaqr.org/articles/aaqr-17-01-fog-0033.pdf#page=1",
+  "publisher": "Aerosol Air Quality Research 18:26–36 DOI 10.4209/aaqr.2017.01.0033, abstract and Table1",
+  "rights": "Primary-source factual extraction only; exact reuse license unverified; no copied text or figures.",
+  "access": "2026-12-31 ICT",
+  "partition": "original_machine",
+  "fog_sample_count": 24,
+  "dew_sample_count": 19,
+  "pH_mean": {
+    "dew": 6.26,
+    "fog_roof": 5.38,
+    "fog_ground": 5.96
+  },
+  "sulfate_nitrate_ratio": {
+    "fog": 2.2,
+    "dew": 4.18
+  },
+  "ratio_of_ratios": 1.9,
+  "qualified_batch": null,
+  "accepted": null
+}

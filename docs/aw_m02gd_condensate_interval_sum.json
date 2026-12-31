@@ -1,0 +1,33 @@
+{
+  "id": "AW-M02GD",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Abdullah and Mursalin (2021)",
+  "source": "https://www.iosrjournals.org/iosr-jmce/papers/vol18-issue3/Series-2/B1803021319.pdf#page=3",
+  "publisher": "IOSR-JMCE 18(3):13–19 DOI 10.9790/1684-1803021319, Table1 p15 and calculation",
+  "rights": "Primary-source factual extraction only; exact reuse license unverified; no copied text or figures.",
+  "access": "2026-12-31 ICT",
+  "partition": "original_machine",
+  "duration_per_interval_min": 20,
+  "measured_mL": [
+    1050,
+    710,
+    465,
+    430,
+    415,
+    415
+  ],
+  "theoretical_mL": [
+    1124,
+    756,
+    494,
+    446,
+    442,
+    440
+  ],
+  "measured_sum_mL": 3485,
+  "theoretical_sum_mL": 3702,
+  "reported_daily_L": 25,
+  "actual_daily_meter_L": null,
+  "accepted": null
+}
