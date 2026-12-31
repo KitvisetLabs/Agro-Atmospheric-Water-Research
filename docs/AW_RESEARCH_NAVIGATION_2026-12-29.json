@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "4e16d73464811cc58bfdbbf115bd66d81010460a",
-  "coverage": "891 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "7d2f3c17a007b16148e0f99e39fad996d3a9dbae",
+  "coverage": "897 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -10723,6 +10723,84 @@
       ],
       "scripts": [
         "scripts/aw_g03fj_thai_pangola_sprinkler_clock.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01GB",
+      "program": "AW-M01",
+      "document": "docs/AW_M01GB_FOG_SUBSIDY_RESOURCE_COST.md",
+      "records": [
+        "docs/aw_m01gb_fog_subsidy_resource_cost.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01gb_fog_subsidy_resource_cost.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02GD",
+      "program": "AW-M02",
+      "document": "docs/AW_M02GD_CONDENSATE_INTERVAL_SUM.md",
+      "records": [
+        "docs/aw_m02gd_condensate_interval_sum.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02gd_condensate_interval_sum.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03GH",
+      "program": "AW-M03",
+      "document": "docs/AW_M03GH_SALT_MASS_CONCENTRATION_BALANCE.md",
+      "records": [
+        "docs/aw_m03gh_salt_mass_concentration_balance.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03gh_salt_mass_concentration_balance.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04FO",
+      "program": "AW-M04",
+      "document": "docs/AW_M04FO_FOG_DEW_SULFATE_RATIO.md",
+      "records": [
+        "docs/aw_m04fo_fog_dew_sulfate_ratio.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04fo_fog_dew_sulfate_ratio.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03FK",
+      "program": "AW-G03",
+      "document": "docs/AW_G03FK_THAI_DRY_RICE_IRRIGATION_COST_SCOPE.md",
+      "records": [
+        "docs/aw_g03fk_thai_dry_rice_irrigation_cost_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03fk_thai_dry_rice_irrigation_cost_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03FL",
+      "program": "AW-G03",
+      "document": "docs/AW_G03FL_PANGOLA_FARM_NUTRIENT_YIELD_SCOPE.md",
+      "records": [
+        "docs/aw_g03fl_pangola_farm_nutrient_yield_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03fl_pangola_farm_nutrient_yield_scope.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -29510,6 +29588,155 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01gb_fog_subsidy_resource_cost.json",
+      "blob": "e729297ce8f2717f7840660a86b1038692930d06",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "implementation_year",
+        "assessment_years",
+        "site_count",
+        "fixture_capex",
+        "fixture_operating",
+        "fixture_subsidy",
+        "fixture_eligible_L",
+        "fixture_resource_cost_per_L",
+        "fixture_user_cost_per_L",
+        "actual_lcow",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02gd_condensate_interval_sum.json",
+      "blob": "8fbce6aed6bf874f3eef744162de4ac73c8ae0b9",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "duration_per_interval_min",
+        "measured_mL",
+        "theoretical_mL",
+        "measured_sum_mL",
+        "theoretical_sum_mL",
+        "reported_daily_L",
+        "actual_daily_meter_L",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03gh_salt_mass_concentration_balance.json",
+      "blob": "d79663397b83570f6be94d3408ba6c4a43282b04",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "fixture_salt_kg",
+        "fixture_strong_mass_fraction",
+        "fixture_weak_mass_fraction",
+        "fixture_absorbed_kg",
+        "fixture_released_fraction",
+        "fixture_collected_fraction",
+        "fixture_collected_kg",
+        "actual_cycle_yield",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04fo_fog_dew_sulfate_ratio.json",
+      "blob": "a543d51012ff4d737c1e6e54dde606bcac235fea",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "fog_sample_count",
+        "dew_sample_count",
+        "pH_mean",
+        "sulfate_nitrate_ratio",
+        "ratio_of_ratios",
+        "qualified_batch",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03fk_thai_dry_rice_irrigation_cost_scope.json",
+      "blob": "81fddd27dbf90bd18fd197e75411aac29e9a1263",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "irrigation_cost_USD_ha",
+        "total_cost_USD_ha",
+        "total_return_USD_ha",
+        "reported_benefits_USD_ha",
+        "actual_irrigation_water_L",
+        "actual_AWG_L",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03fl_pangola_farm_nutrient_yield_scope.json",
+      "blob": "a972c8c8386566f2ae052719231958b14e7f98d8",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "farms_by_district",
+        "cut_count",
+        "chaiprakarn_R_DM_kg_rai",
+        "chaiprakarn_ST_DM_kg_rai",
+        "chaiprakarn_R_nutrients_kg_rai",
+        "chaiprakarn_ST_nutrients_kg_rai",
+        "sankamphaeng_R_total_table3",
+        "sankamphaeng_R_total_table4",
+        "actual_crop_water_L",
+        "actual_marginal_AWG_L",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -32194,7 +32421,25 @@
     "scripts/aw_g03fi_thai_awd_intention_not_service.test.mjs": "cae4064f89f79f047230a4fccfed9943617f7464",
     "docs/aw_g03fj_thai_pangola_sprinkler_clock.json": "45cd3fc0481d03afcf53b5a21356e9a6b7a7dac3",
     "docs/AW_G03FJ_THAI_PANGOLA_SPRINKLER_CLOCK.md": "7e409f24ae18d1edbb4da9886b9617b0f50c331a",
-    "scripts/aw_g03fj_thai_pangola_sprinkler_clock.test.mjs": "b058f8c592b7a0d7f9853aaa102c5206e236f4a2"
+    "scripts/aw_g03fj_thai_pangola_sprinkler_clock.test.mjs": "b058f8c592b7a0d7f9853aaa102c5206e236f4a2",
+    "docs/aw_m01gb_fog_subsidy_resource_cost.json": "e729297ce8f2717f7840660a86b1038692930d06",
+    "docs/AW_M01GB_FOG_SUBSIDY_RESOURCE_COST.md": "0690b8ba9db0377b7e622b413b29c6560a45494e",
+    "scripts/aw_m01gb_fog_subsidy_resource_cost.test.mjs": "3de893cb38c2e50becd1dcb064bd87c1d1708728",
+    "docs/aw_m02gd_condensate_interval_sum.json": "8fbce6aed6bf874f3eef744162de4ac73c8ae0b9",
+    "docs/AW_M02GD_CONDENSATE_INTERVAL_SUM.md": "fcbd77f0d021f8d31b3a6c592fad1b3d684565fc",
+    "scripts/aw_m02gd_condensate_interval_sum.test.mjs": "0cac375bbf9bf17f450b420efc3e61668370681e",
+    "docs/aw_m03gh_salt_mass_concentration_balance.json": "d79663397b83570f6be94d3408ba6c4a43282b04",
+    "docs/AW_M03GH_SALT_MASS_CONCENTRATION_BALANCE.md": "f5c6d350025e10d4706ea27946a1cec3b4e31de0",
+    "scripts/aw_m03gh_salt_mass_concentration_balance.test.mjs": "727eff772e95f3d1f3ce61e1df7e18a5ed3e7151",
+    "docs/aw_m04fo_fog_dew_sulfate_ratio.json": "a543d51012ff4d737c1e6e54dde606bcac235fea",
+    "docs/AW_M04FO_FOG_DEW_SULFATE_RATIO.md": "8137036b3ba7020468410dc300cd4cb2252b0e69",
+    "scripts/aw_m04fo_fog_dew_sulfate_ratio.test.mjs": "df97fff13f3fd3f7450d7c42520c4856e41db451",
+    "docs/aw_g03fk_thai_dry_rice_irrigation_cost_scope.json": "81fddd27dbf90bd18fd197e75411aac29e9a1263",
+    "docs/AW_G03FK_THAI_DRY_RICE_IRRIGATION_COST_SCOPE.md": "9fd2d3c8c46f28191b1753d8ec61c345c706a4d6",
+    "scripts/aw_g03fk_thai_dry_rice_irrigation_cost_scope.test.mjs": "646f519be5a1c642d82c2236133089b4b4698147",
+    "docs/aw_g03fl_pangola_farm_nutrient_yield_scope.json": "a972c8c8386566f2ae052719231958b14e7f98d8",
+    "docs/AW_G03FL_PANGOLA_FARM_NUTRIENT_YIELD_SCOPE.md": "f6340a94092965dfbbcc5354e6f165ad6d156967",
+    "scripts/aw_g03fl_pangola_farm_nutrient_yield_scope.test.mjs": "e30c1b0762f361ae4b2336ade933bffb3adccd3c"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -32232,6 +32477,19 @@
     "special_applied_agriculture": [
       "AW-G03FI",
       "AW-G03FJ"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r153": {
+    "original_machine": [
+      "AW-M01GB",
+      "AW-M02GD",
+      "AW-M03GH",
+      "AW-M04FO"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03FK",
+      "AW-G03FL"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
