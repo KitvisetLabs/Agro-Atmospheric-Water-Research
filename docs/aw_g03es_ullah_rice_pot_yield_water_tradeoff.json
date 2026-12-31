@@ -1,0 +1,39 @@
+{
+  "id": "AW-G03ES",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Hayat Ullah, Abdulhamid Mohammadi, Avishek Datta",
+  "source": "https://onlinelibrary.wiley.com/doi/10.1111/aab.12463",
+  "publisher": "Annals of Applied Biology 173:302–312 (2018), DOI 10.1111/aab.12463, publisher abstract",
+  "rights": "Exact redistribution permission unverified; facts and original arithmetic only.",
+  "access": "2026-12-31 ICT",
+  "soil_threshold_kPa": [
+    0,
+    -5,
+    -15,
+    -30
+  ],
+  "DDS_grain_g_pot": [
+    74,
+    68
+  ],
+  "WDS_reduction": [
+    0.15,
+    0.15
+  ],
+  "TP_reduction": [
+    0.34,
+    0.28
+  ],
+  "highest_WP_other_relative_loss_range": [
+    0.17,
+    0.61
+  ],
+  "extreme_threshold_grain_loss_range": [
+    0.12,
+    0.19
+  ],
+  "local_crop_daily_water": null,
+  "local_marginal_service": null,
+  "accepted": null
+}

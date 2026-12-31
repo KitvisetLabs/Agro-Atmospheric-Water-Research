@@ -1,0 +1,20 @@
+{
+  "id": "AW-M03FU",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Bourhan Tashtoush, Anas Y. Alshoubaki",
+  "source": "https://www.sciencedirect.com/science/article/pii/S0048969723064318",
+  "publisher": "Science of the Total Environment 906:167804 (2024), DOI 10.1016/j.scitotenv.2023.167804, publisher abstract",
+  "rights": "Exact redistribution permission unverified; facts and original calculations only.",
+  "access": "2026-12-31 ICT",
+  "modeled_yield_L_day_coastal": 100,
+  "modeled_yield_L_day_desert": 45,
+  "modeled_kg_kWh": [
+    3.248,
+    2.689,
+    1.871
+  ],
+  "actual_wall_energy": null,
+  "actual_delivered_water": null,
+  "accepted": null
+}

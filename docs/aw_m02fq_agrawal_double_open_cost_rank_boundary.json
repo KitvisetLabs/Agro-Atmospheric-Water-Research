@@ -1,0 +1,17 @@
+{
+  "id": "AW-M02FQ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Anshu Agrawal, Amit Kumar, A. D. Parekh",
+  "source": "https://www.sciencedirect.com/science/article/pii/S0038092X23005868",
+  "publisher": "Solar Energy 263:111953 (2023), DOI 10.1016/j.solener.2023.111953, publisher primary abstract",
+  "rights": "Exact redistribution permission unverified; facts and original calculations only.",
+  "access": "2026-12-31 ICT",
+  "gross_L_day": 3.08,
+  "collector_m2": 5.07,
+  "estimated_USD_L": 0.12,
+  "prior_R139_nominal_USD_L": 0.21,
+  "prior_R139_gross_L_day": 2.13,
+  "qualified_local_cost": null,
+  "accepted": null
+}

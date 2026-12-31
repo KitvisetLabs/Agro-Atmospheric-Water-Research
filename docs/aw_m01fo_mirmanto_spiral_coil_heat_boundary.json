@@ -1,0 +1,18 @@
+{
+  "id": "AW-M01FO",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Mirmanto Mirmanto, Made Wirawan, M. Fikri Sunaryono",
+  "source": "https://www.pphmj.com/abstract/15146.htm",
+  "publisher": "JP Journal of Heat and Mass Transfer 36:59–69 (2023), DOI 10.17654/0973576323052, publisher indexed primary abstract",
+  "rights": "Publisher CC BY4.0 https://creativecommons.org/licenses/by/4.0/ ; factual arithmetic only.",
+  "access": "2026-12-31 ICT",
+  "highest_mean_water_kg": 0.516,
+  "window_h": 7,
+  "air_speed_m_s": 3,
+  "absorbed_heat_W": 115.42,
+  "reported_efficiency": 0.0984,
+  "actual_wall_SEC": null,
+  "actual_qualified_water": null,
+  "accepted": null
+}

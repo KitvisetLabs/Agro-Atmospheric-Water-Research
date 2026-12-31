@@ -1490,3 +1490,10 @@ Next: metered energy and collection, matched surface/footprint and quality, pair
 - [AW-M03FT](docs/AW_M03FT_ESFE_CONDENSATION_SURFACE_MODEL_BOUNDARY.md) — Case Studies in Thermal Engineering 28:101473 (2021), DOI 10.1016/j.csite.2021.101473, publisher abstract; accepted null.
 - [AW-M04FA](docs/AW_M04FA_INBAR_AEROSOL_MEDIAN_ION_SCOPE.md) — Science of the Total Environment 790:147940 (2021), DOI 10.1016/j.scitotenv.2021.147940, publisher abstract; accepted null.
 - [AW-G03ER](docs/AW_G03ER_MANEEPITAK_RICE_WATER_PRODUCTIVITY_AGGREGATION.md) — Agricultural Water Management 211:89–97 (2019), DOI 10.1016/j.agwat.2018.09.041, publisher abstract and primary snippets; accepted null.
+
+### R140 — Coil heat, cost rank by eligible fraction, simulated climates, composite chemistry and rice yield tradeoff
+- [AW-M01FO](docs/AW_M01FO_MIRMANTO_SPIRAL_COIL_HEAT_BOUNDARY.md) — JP Journal of Heat and Mass Transfer 36:59–69 (2023), DOI 10.17654/0973576323052, publisher indexed primary abstract; accepted null.
+- [AW-M02FQ](docs/AW_M02FQ_AGRAWAL_DOUBLE_OPEN_COST_RANK_BOUNDARY.md) — Solar Energy 263:111953 (2023), DOI 10.1016/j.solener.2023.111953, publisher primary abstract; accepted null.
+- [AW-M03FU](docs/AW_M03FU_TASHTOUSH_OFFGRID_CLIMATE_SIMULATION_SCOPE.md) — Science of the Total Environment 906:167804 (2024), DOI 10.1016/j.scitotenv.2023.167804, publisher abstract; accepted null.
+- [AW-M04FB](docs/AW_M04FB_MATARNEH_COMPOSITE_SAMPLE_QUALITY_BOUNDARY.md) — Case Studies in Chemical and Environmental Engineering 9:100585 (2024), DOI 10.1016/j.cscee.2023.100585, Tables2/6 and §3.1; accepted null.
+- [AW-G03ES](docs/AW_G03ES_ULLAH_RICE_POT_YIELD_WATER_TRADEOFF.md) — Annals of Applied Biology 173:302–312 (2018), DOI 10.1111/aab.12463, publisher abstract; accepted null.

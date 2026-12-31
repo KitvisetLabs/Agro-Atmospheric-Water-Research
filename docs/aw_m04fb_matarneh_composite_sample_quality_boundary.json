@@ -1,0 +1,33 @@
+{
+  "id": "AW-M04FB",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Sandra Matarneh, Lubna AlQaraleh, Tariq Alkhrissat, Mutasim Abdel-Jaber",
+  "source": "https://www.sciencedirect.com/science/article/pii/S2666016423002906",
+  "publisher": "Case Studies in Chemical and Environmental Engineering 9:100585 (2024), DOI 10.1016/j.cscee.2023.100585, Tables2/6 and §3.1",
+  "rights": "Publisher open access Creative Commons, subtype not checked; facts and arithmetic only.",
+  "access": "2026-12-31 ICT",
+  "unit_samples": 120,
+  "composite_count": 6,
+  "composite_volume_L": 20,
+  "BOD_mg_L": [
+    0.47,
+    0.57,
+    0.55,
+    0.54,
+    0.55,
+    0.54
+  ],
+  "source_JS_BOD_threshold": 5,
+  "source_FAO_BOD_threshold": 10,
+  "source_quantity_L_month": 2400,
+  "source_group_quantity_L_month": [
+    480,
+    650,
+    870,
+    400
+  ],
+  "microbiology_clearance": null,
+  "actual_qualified_water": null,
+  "accepted": null
+}
