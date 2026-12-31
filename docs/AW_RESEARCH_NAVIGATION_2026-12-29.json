@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "6ac186ff5b7cc8f8d8bf1839e93d413bb51ce417",
-  "coverage": "785 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "e635dafa7810ef206905eb6489aa23d26d9857c8",
+  "coverage": "786 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -9434,6 +9434,18 @@
       ],
       "scripts": [
         "scripts/aw_g03ej_perret_sam_chuk_supply_scale.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03EK",
+      "program": "AW-G03",
+      "document": "docs/AW_G03EK_MARGINAL_ELIGIBLE_FIELD_DELIVERY.md",
+      "records": [
+        "docs/aw_g03ek_marginal_eligible_field_delivery.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03ek_marginal_eligible_field_delivery.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -25600,6 +25612,37 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03ek_marginal_eligible_field_delivery.json",
+      "blob": "944c06d053c3d0ef9fbc18b5403a4fff3b4fd376",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "access",
+        "source",
+        "prior_commit",
+        "prior_path",
+        "prior_blob",
+        "demand_L",
+        "eligible_awg_L",
+        "initial_stock_L",
+        "cap_after_demand_L",
+        "energy_units",
+        "cases",
+        "actual_delivery_L",
+        "actual_quality",
+        "actual_lcow",
+        "avoided_cost",
+        "station_candidates",
+        "station_register",
+        "hourly_catalog",
+        "hourly_station_list_access",
+        "nasa_power",
+        "accepted"
+      ],
+      "declared_status": "synthetic_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -27966,6 +28009,9 @@
     "scripts/aw_m04et_seguela_low_ec_hpc_censor_gate.test.mjs": "32d7c5fb52dd46bec0b89d40191164b780675bd4",
     "docs/aw_g03ej_perret_sam_chuk_supply_scale.json": "8465756ce30808f97eb6f7f991dda8946f25f52e",
     "docs/AW_G03EJ_PERRET_SAM_CHUK_SUPPLY_SCALE.md": "f5120a9d24ef656aafbd36914dc4426ae9f91010",
-    "scripts/aw_g03ej_perret_sam_chuk_supply_scale.test.mjs": "cb336f82480e1898663f66dc8b510d7dc0e3bd05"
+    "scripts/aw_g03ej_perret_sam_chuk_supply_scale.test.mjs": "cb336f82480e1898663f66dc8b510d7dc0e3bd05",
+    "docs/aw_g03ek_marginal_eligible_field_delivery.json": "944c06d053c3d0ef9fbc18b5403a4fff3b4fd376",
+    "docs/AW_G03EK_MARGINAL_ELIGIBLE_FIELD_DELIVERY.md": "8d30e06a3633c1c50e89fd805622a9fa3f8e2080",
+    "scripts/aw_g03ek_marginal_eligible_field_delivery.test.mjs": "ed1d05174fd69f213b9b78bb1775d89db757e1b6"
   }
 }
