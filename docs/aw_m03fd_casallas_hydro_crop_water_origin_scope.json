@@ -1,0 +1,28 @@
+{
+  "id": "AW-M03FD",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Ingrid Casallas, Arturo Fajardo, Carlos-Ivan Paez-Rueda",
+  "source": "https://doi.org/10.1016/j.compag.2024.108666",
+  "publisher": "https://www.sciencedirect.com/science/article/pii/S0168169924000577",
+  "rights": "Primary publisher abstract and indexed section snippets, March 2024; exact reuse license not verified. Citation and isolated facts/original calculations only; no raw table/prose/diagram/code/source file redistribution.",
+  "access": "2026-12-31 ICT",
+  "reported_enclosed_crop_and_water_recycling": true,
+  "illustrative_same_gross_condensate_L": 0.8,
+  "synthetic_recovered_crop_water_L": [
+    0.7,
+    0
+  ],
+  "synthetic_external_origin_residual_L": [
+    0.1,
+    0.8
+  ],
+  "synthetic_net_origin_ratio": [
+    0.125,
+    1
+  ],
+  "actual_molecular_origin": null,
+  "actual_displaced_external_makeup_L": null,
+  "actual_local_qualified_water": null,
+  "accepted": null
+}

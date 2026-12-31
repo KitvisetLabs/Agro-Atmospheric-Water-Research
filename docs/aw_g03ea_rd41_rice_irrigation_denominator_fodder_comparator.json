@@ -1,0 +1,113 @@
+{
+  "id": "AW-G03EA",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Ingrid Casallas, Arturo Fajardo, Carlos-Ivan Paez-Rueda",
+  "source": "https://doi.org/10.1016/j.compag.2024.108666",
+  "publisher": "https://www.sciencedirect.com/science/article/pii/S0168169924000577",
+  "rights": "Primary publisher abstract and indexed section snippets, March 2024; exact reuse license not verified. Citation and isolated facts/original calculations only; no raw table/prose/diagram/code/source file redistribution.",
+  "access": "2026-12-31 ICT",
+  "rice_source": {
+    "authors": "Bittawat Wichaidist, Amornrat Intrman, Pawit Junhom, Songsak Puttrawutichai, Chawakorn Rewtragulpaibul, Chaisri Suksaroj",
+    "source": "https://doi.org/10.1016/j.indic.2025.100695",
+    "author_preproof": "https://www.researchgate.net/publication/391035219_The_Effect_of_Irrigation_Practices_on_Stress-Related_Physiological_Characteristics_Water_Productivity_and_Water_Footprint_in_Rice_Cultivation",
+    "edition": "Environmental and Sustainability Indicators 26 (June 2025), 100695; author-upload journal pre-proof Table3/Eqs1–2 text extraction, final primary indexed abstract",
+    "rights": "Author copy labelled CC BY-NC 4.0; final exact rights not independently reopened, factual citation and original arithmetic only"
+  },
+  "reported_preproof_table3_I_m3_ha": [
+    [
+      9455,
+      6630,
+      6862
+    ],
+    [
+      6840,
+      3159,
+      3207
+    ]
+  ],
+  "reported_preproof_table3_R_mm": [
+    142,
+    262.5
+  ],
+  "reported_final_abstract_water_m3_ha": [
+    [
+      9931,
+      7106,
+      7338
+    ],
+    [
+      9427,
+      5746,
+      5794
+    ]
+  ],
+  "conditional_I_plus_R_m3_ha": [
+    [
+      10875,
+      8050,
+      8282
+    ],
+    [
+      9465,
+      5784,
+      5832
+    ]
+  ],
+  "conditional_I_plus_R_minus_abstract_m3_ha": [
+    [
+      944,
+      944,
+      944
+    ],
+    [
+      38,
+      38,
+      38
+    ]
+  ],
+  "conditional_implied_R_mm": [
+    [
+      47.6,
+      47.6,
+      47.6
+    ],
+    [
+      258.7,
+      258.7,
+      258.7
+    ]
+  ],
+  "conditional_table_I_saving_pct": [
+    [
+      29.8783712321523,
+      27.424643046007404
+    ],
+    [
+      53.81578947368422,
+      53.1140350877193
+    ]
+  ],
+  "conditional_table_AWD_I_L_rai": [
+    1097920,
+    513120
+  ],
+  "prior_Pangola_pumped_event_L_rai": 64000,
+  "illustrative_share": 0.01,
+  "conditional_share_L_rai": [
+    640,
+    10979.2,
+    5131.2
+  ],
+  "conditional_fodder_best_168h_raw_L": 0.82824,
+  "conditional_cross_context_168h_equivalents": [
+    772.7228822563509,
+    13256.0610451077,
+    6195.305708490293
+  ],
+  "actual_rain_scope": null,
+  "actual_local_water_deficit": null,
+  "actual_qualified_AWG_supply": null,
+  "actual_lcow": null,
+  "accepted": null
+}

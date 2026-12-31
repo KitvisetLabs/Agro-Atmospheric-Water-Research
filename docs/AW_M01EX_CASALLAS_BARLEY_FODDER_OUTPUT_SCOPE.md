@@ -1,0 +1,9 @@
+# AW-M01EX — CASALLAS BARLEY FODDER OUTPUT SCOPE
+
+Research-owner: Kanutsanan Pongpanna | 2026-12-31 ICT | Source scope and conditional analysis, not site validation.
+
+**Primary source:** Casallas, Fajardo and Paez-Rueda [Computers and Electronics in Agriculture 218 (2024) 108666](https://doi.org/10.1016/j.compag.2024.108666), [publisher snippets](https://www.sciencedirect.com/science/article/pii/S0168169924000577): twenty tests across Bogotá and Pacho with hydroponic green barley under enclosed conditions. Abstract rates 3.01 mL/h (68.3% RH,19.6°C) and 4.93 (84.1%,19.5°C). Conditional 24h totals .07224/.11832 L; extending the endpoints to seven continuous days gives .50568/.82824 L, not observed sustained output. Source's assumed 1.5–3 L/kg fodder and 16–55% claim can be checked with opposite endpoint denominators: .50568/3=16.856%, .82824/1.5=55.216%. This is conditional arithmetic not matched per-kg irrigation or fresh/dry mass equivalence. No replicate allocation/cycle-duration data accessed from full article. Barley hydroponics is not Pangola grass in soil or Thai rice. Next obtain the source full methods and measured temporal data with actual external makeup demand and crop species.
+
+**Reproduce:** [machine-readable record](aw_m01ex_casallas_barley_fodder_output_scope.json), [test](../scripts/aw_m01ex_casallas_barley_fodder_output_scope.test.mjs); `node --test scripts/aw_m01ex_casallas_barley_fodder_output_scope.test.mjs`.
+
+**Handoff:** read [machine-first scope](OWNER_SCOPE_MACHINE_FIRST.md), [every-cycle Pangola/rice directive](AWG_PANGOLA_RICE_EVERY_CYCLE_2026-12-31.md) and [R122 crop comparator](AW_G03DZ_BAN_THUM_RICE_STAGE_DEW_SUPPLEMENT_SCOPE.md). Keep actual and conditional quantities distinct, using conditions as research discipline not causal proof. No actual implementation, safety or cost claim.

@@ -1,0 +1,22 @@
+{
+  "id": "AW-M04EK",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Ingrid Casallas, Arturo Fajardo, Carlos-Ivan Paez-Rueda",
+  "source": "https://doi.org/10.1016/j.compag.2024.108666",
+  "publisher": "https://www.sciencedirect.com/science/article/pii/S0168169924000577",
+  "rights": "Primary publisher abstract and indexed section snippets, March 2024; exact reuse license not verified. Citation and isolated facts/original calculations only; no raw table/prose/diagram/code/source file redistribution.",
+  "access": "2026-12-31 ICT",
+  "reported_test_count_total": 20,
+  "reported_sites_count": 2,
+  "illustrative_possible_nonzero_site_allocations": [
+    1,
+    19
+  ],
+  "conditional_equal_split_only": 10,
+  "actual_site_sample_counts": null,
+  "actual_end_use_water_quality_panel": null,
+  "actual_human_consumption_clearance": null,
+  "actual_pangola_rice_irrigation_clearance": null,
+  "accepted": null
+}

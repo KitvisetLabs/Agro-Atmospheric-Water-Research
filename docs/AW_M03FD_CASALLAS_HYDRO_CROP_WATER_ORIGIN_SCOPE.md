@@ -1,0 +1,9 @@
+# AW-M03FD — CASALLAS HYDRO CROP WATER ORIGIN SCOPE
+
+Research-owner: Kanutsanan Pongpanna | 2026-12-31 ICT | Source scope and conditional analysis, not site validation.
+
+**Source:** Casallas et al. [article](https://doi.org/10.1016/j.compag.2024.108666), introductory and conclusion snippets scope enclosed high-humidity barley, plant transpiration influences and irrigation recycling. Gross condensation does not identify how much new atmospheric moisture originated outside the crop loop versus recaptured irrigation. Negative-control model: two imagined closed bookkeeping cases each show .8 L gross; if .7 or 0 L is known internal crop-water recapture, the residual external-origin amount is .1 or .8 L (12.5% or 100%). This is deliberately synthetic, neither source measured fraction nor direct molecular tracer; no additional storage, inventory or boundary transfer allowed in toy balance. Recaptured water can lower required makeup if proven, but no claim of actual avoided withdrawal. Next match crop chamber air exchange, plant transpiration and tank inventory to distinguish recycled and imported vapor before any farm economics; no direct transfer to Pangola or rice.
+
+**Reproduce:** [machine-readable record](aw_m03fd_casallas_hydro_crop_water_origin_scope.json), [test](../scripts/aw_m03fd_casallas_hydro_crop_water_origin_scope.test.mjs); `node --test scripts/aw_m03fd_casallas_hydro_crop_water_origin_scope.test.mjs`.
+
+**Handoff:** read [machine-first scope](OWNER_SCOPE_MACHINE_FIRST.md), [every-cycle Pangola/rice directive](AWG_PANGOLA_RICE_EVERY_CYCLE_2026-12-31.md) and [R122 crop comparator](AW_G03DZ_BAN_THUM_RICE_STAGE_DEW_SUPPLEMENT_SCOPE.md). Keep actual and conditional quantities distinct, using conditions as research discipline not causal proof. No actual implementation, safety or cost claim.

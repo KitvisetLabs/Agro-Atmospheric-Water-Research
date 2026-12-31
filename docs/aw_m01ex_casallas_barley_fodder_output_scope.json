@@ -1,0 +1,51 @@
+{
+  "id": "AW-M01EX",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Ingrid Casallas, Arturo Fajardo, Carlos-Ivan Paez-Rueda",
+  "source": "https://doi.org/10.1016/j.compag.2024.108666",
+  "publisher": "https://www.sciencedirect.com/science/article/pii/S0168169924000577",
+  "rights": "Primary publisher abstract and indexed section snippets, March 2024; exact reuse license not verified. Citation and isolated facts/original calculations only; no raw table/prose/diagram/code/source file redistribution.",
+  "access": "2026-12-31 ICT",
+  "reported_test_count_total": 20,
+  "reported_sites": [
+    "Bogotá",
+    "Pacho"
+  ],
+  "reported_species": "Hordeum vulgare L. (hydroponic green barley fodder)",
+  "reported_mL_h": [
+    3.01,
+    4.93
+  ],
+  "reported_RH_pct": [
+    68.3,
+    84.1
+  ],
+  "reported_air_degC": [
+    19.6,
+    19.5
+  ],
+  "reported_assumed_water_L_kg": [
+    1.5,
+    3
+  ],
+  "reported_fraction_pct": [
+    16,
+    55
+  ],
+  "conditional_24h_L": [
+    0.07224,
+    0.11832
+  ],
+  "conditional_168h_L": [
+    0.5056799999999999,
+    0.82824
+  ],
+  "conditional_fraction_pct": [
+    16.855999999999995,
+    55.216
+  ],
+  "actual_measured_168h": null,
+  "actual_pangola_water_replacement": null,
+  "accepted": null
+}

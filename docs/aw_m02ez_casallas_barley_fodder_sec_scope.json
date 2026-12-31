@@ -1,0 +1,34 @@
+{
+  "id": "AW-M02EZ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Ingrid Casallas, Arturo Fajardo, Carlos-Ivan Paez-Rueda",
+  "source": "https://doi.org/10.1016/j.compag.2024.108666",
+  "publisher": "https://www.sciencedirect.com/science/article/pii/S0168169924000577",
+  "rights": "Primary publisher abstract and indexed section snippets, March 2024; exact reuse license not verified. Citation and isolated facts/original calculations only; no raw table/prose/diagram/code/source file redistribution.",
+  "access": "2026-12-31 ICT",
+  "reported_paired_mL_h": [
+    3.01,
+    4.93
+  ],
+  "reported_paired_power_W": [
+    34.7,
+    34.6
+  ],
+  "conditional_kWh_raw_L": [
+    11.52823920265781,
+    7.018255578093307
+  ],
+  "conditional_168h_electric_kWh": [
+    5.8296,
+    5.8128
+  ],
+  "illustrative_tariff_THB_kWh": 4,
+  "conditional_electricity_only_THB_raw_L": [
+    46.11295681063124,
+    28.07302231237323
+  ],
+  "actual_wall_energy": null,
+  "actual_lcow": null,
+  "accepted": null
+}

@@ -1,0 +1,8 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+const d=JSON.parse(fs.readFileSync(new URL('../docs/aw_g03ea_rd41_rice_irrigation_denominator_fodder_comparator.json',import.meta.url),'utf8'));
+const near=(a,b)=>assert.ok(Math.abs(a-b)<1e-7,`${a} != ${b}`);
+test('AW-G03EA source identity',()=>{assert.equal(d.id,'AW-G03EA');assert.equal(d.source,'https://doi.org/10.1016/j.compag.2024.108666');assert.equal(d.owner,'Kanutsanan Pongpanna');});
+test('AW-G03EA arithmetic and adverse',()=>{d.reported_preproof_table3_I_m3_ha.forEach((row,j)=>{row.forEach((v,i)=>{near(v+d.reported_preproof_table3_R_mm[j]*10,d.conditional_I_plus_R_m3_ha[j][i]);near(d.conditional_I_plus_R_m3_ha[j][i]-d.reported_final_abstract_water_m3_ha[j][i],d.conditional_I_plus_R_minus_abstract_m3_ha[j][i]);near((d.reported_final_abstract_water_m3_ha[j][i]-v)/10,d.conditional_implied_R_mm[j][i]);});near((1-row[1]/row[0])*100,d.conditional_table_I_saving_pct[j][0]);near((1-row[2]/row[0])*100,d.conditional_table_I_saving_pct[j][1]);near(row[2]*160,d.conditional_table_AWD_I_L_rai[j]);});near(d.prior_Pangola_pumped_event_L_rai*d.illustrative_share,d.conditional_share_L_rai[0]);d.conditional_table_AWD_I_L_rai.forEach((v,i)=>near(v*d.illustrative_share,d.conditional_share_L_rai[i+1]));d.conditional_share_L_rai.forEach((v,i)=>near(v/d.conditional_fodder_best_168h_raw_L,d.conditional_cross_context_168h_equivalents[i]));assert.equal(d.actual_local_water_deficit,null);assert.equal(d.actual_qualified_AWG_supply,null);assert.equal(d.actual_lcow,null);});
+test('AW-G03EA evidence hold',()=>{assert.equal(d.status,'source_scope');assert.equal(d.accepted,null);});
