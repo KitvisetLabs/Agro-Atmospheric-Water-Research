@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "7ead58ad2b001385b50108bbc5e74a2cf5815397",
-  "coverage": "831 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "e1e733ed943c86e59e23798003b8ce0129efc3ec",
+  "coverage": "836 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -9986,6 +9986,66 @@
       ],
       "scripts": [
         "scripts/aw_g03et_ullah_field_common_irrigation_baseline.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01FQ",
+      "program": "AW-M01",
+      "document": "docs/AW_M01FQ_FERNANDEZ_FOG_DRAINAGE_SELECTION.md",
+      "records": [
+        "docs/aw_m01fq_fernandez_fog_drainage_selection.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01fq_fernandez_fog_drainage_selection.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02FS",
+      "program": "AW-M02",
+      "document": "docs/AW_M02FS_DHAMODHARAN_CONDENSATE_COMPETING_USE.md",
+      "records": [
+        "docs/aw_m02fs_dhamodharan_condensate_competing_use.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02fs_dhamodharan_condensate_competing_use.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03FW",
+      "program": "AW-M03",
+      "document": "docs/AW_M03FW_SHOURIDEH_TEC_MARGINAL_OPERATING_MODE.md",
+      "records": [
+        "docs/aw_m03fw_shourideh_tec_marginal_operating_mode.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03fw_shourideh_tec_marginal_operating_mode.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04FD",
+      "program": "AW-M04",
+      "document": "docs/AW_M04FD_HO_STORAGE_MICROBIAL_CROP_ENDPOINT.md",
+      "records": [
+        "docs/aw_m04fd_ho_storage_microbial_crop_endpoint.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04fd_ho_storage_microbial_crop_endpoint.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03EU",
+      "program": "AW-G03",
+      "document": "docs/AW_G03EU_RID_PHITSANULOK_IRRIGATION_RAIN_SCOPE.md",
+      "records": [
+        "docs/aw_g03eu_rid_phitsanulok_irrigation_rain_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03eu_rid_phitsanulok_irrigation_rain_scope.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -27286,6 +27346,126 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01fq_fernandez_fog_drainage_selection.json",
+      "blob": "2cff768ecc19f00578853977897b8e0d16ca6e79",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "locator",
+        "all_events",
+        "eligible",
+        "over100",
+        "retained",
+        "mean_collector_pct",
+        "mesh_pct",
+        "all_efficiency_events",
+        "retained_fraction",
+        "conditional_r2_delta",
+        "local_field",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02fs_dhamodharan_condensate_competing_use.json",
+      "blob": "1d2f142c5acf979ee5350928de3e95bdc3c14802",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "gross_L_h",
+        "thermal_capacity_kW",
+        "temperature_C",
+        "reported_energy_saving_pct",
+        "reported_payback_years",
+        "thermal_ratio",
+        "actual_wall_kWh",
+        "actual_field",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03fw_shourideh_tec_marginal_operating_mode.json",
+      "blob": "5213abe4ba097c021aaf2f99cfde2565d6c99feb",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "actual_numeric_mode",
+        "synthetic",
+        "actual_LCOW",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04fd_ho_storage_microbial_crop_endpoint.json",
+      "blob": "b258bc587342e97a5f50c7588a208816e7e915d5",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "author_pdf",
+        "A",
+        "B",
+        "below_source_Ecoli_CFU_per_100mL",
+        "coliform_B",
+        "fails_A",
+        "fails_B",
+        "actual_AWG_assay",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03eu_rid_phitsanulok_irrigation_rain_scope.json",
+      "blob": "4220e5cdd230b49124b6b34be6b90c8cc610a16c",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "crop",
+        "CF",
+        "AWD_cont",
+        "AWD_twice",
+        "difference_mm",
+        "L_per_mm_rai",
+        "difference_L_rai",
+        "irrig_rel",
+        "total_rel",
+        "actual_Pangola_demand",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -29790,6 +29970,21 @@
     "scripts/aw_m04fc_fransisku_sri_lanka_sample_scope.test.mjs": "b71c2090f9223c446a8e8ddf563bb09882016cb9",
     "docs/aw_g03et_ullah_field_common_irrigation_baseline.json": "ba4a09d09dd05fe795b04c9dd7c183af9136e660",
     "docs/AW_G03ET_ULLAH_FIELD_COMMON_IRRIGATION_BASELINE.md": "ef513539277e1a160ce0448ef7e7a9a6f4810003",
-    "scripts/aw_g03et_ullah_field_common_irrigation_baseline.test.mjs": "e5dac21e179ddebf90f4f543de4c337d9019cf1a"
+    "scripts/aw_g03et_ullah_field_common_irrigation_baseline.test.mjs": "e5dac21e179ddebf90f4f543de4c337d9019cf1a",
+    "docs/aw_m01fq_fernandez_fog_drainage_selection.json": "2cff768ecc19f00578853977897b8e0d16ca6e79",
+    "docs/AW_M01FQ_FERNANDEZ_FOG_DRAINAGE_SELECTION.md": "73f50dfc0c00fbcbe066bf715f3af03a6c079b81",
+    "scripts/aw_m01fq_fernandez_fog_drainage_selection.test.mjs": "b24012586be0efca94fe1f67c8aba23268813dbb",
+    "docs/aw_m02fs_dhamodharan_condensate_competing_use.json": "1d2f142c5acf979ee5350928de3e95bdc3c14802",
+    "docs/AW_M02FS_DHAMODHARAN_CONDENSATE_COMPETING_USE.md": "59dc21e9b65339a28bda4c56f0dfff0a6a5c8ab4",
+    "scripts/aw_m02fs_dhamodharan_condensate_competing_use.test.mjs": "1b63df1de040390fc8bff6df894c673c48960ede",
+    "docs/aw_m03fw_shourideh_tec_marginal_operating_mode.json": "5213abe4ba097c021aaf2f99cfde2565d6c99feb",
+    "docs/AW_M03FW_SHOURIDEH_TEC_MARGINAL_OPERATING_MODE.md": "a7b28f0fd081a88b0176e88f6d6ef02c6daa239c",
+    "scripts/aw_m03fw_shourideh_tec_marginal_operating_mode.test.mjs": "986ee383a703143f9cacc247165e4289ced613d5",
+    "docs/aw_m04fd_ho_storage_microbial_crop_endpoint.json": "b258bc587342e97a5f50c7588a208816e7e915d5",
+    "docs/AW_M04FD_HO_STORAGE_MICROBIAL_CROP_ENDPOINT.md": "4870a4f8ff322d633b56affc15b137d6c00a290a",
+    "scripts/aw_m04fd_ho_storage_microbial_crop_endpoint.test.mjs": "c03707c34d2229c27ef36ea58179f628702ff759",
+    "docs/aw_g03eu_rid_phitsanulok_irrigation_rain_scope.json": "4220e5cdd230b49124b6b34be6b90c8cc610a16c",
+    "docs/AW_G03EU_RID_PHITSANULOK_IRRIGATION_RAIN_SCOPE.md": "d574841137731387de9ea328e8fc4ad312b035b4",
+    "scripts/aw_g03eu_rid_phitsanulok_irrigation_rain_scope.test.mjs": "a02523fa69ce42ec59493813ec2bddc2629b7772"
   }
 }
