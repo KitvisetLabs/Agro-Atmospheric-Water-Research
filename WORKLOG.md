@@ -2023,3 +2023,12 @@ Four original machine research packets and two additional agricultural AWG packe
 - [AW-M04FM](docs/AW_M04FM_FOG_THROUGHFALL_MEDIA.md) — original_machine; Water Air Soil Pollution 233:474 DOI 10.1007/s11270-022-05939-5; institutional primary abstract; accepted null.
 - [AW-G03FG](docs/AW_G03FG_THAI_WATERSHED_FOOTPRINT_SCOPE.md) — special_applied_agriculture; Sustainability 9:2283 DOI 10.3390/su9122283, §2.3 and §3.1; accepted null.
 - [AW-G03FH](docs/AW_G03FH_PANGOLA_GRAZING_RAIN_UNIT.md) — special_applied_agriculture; Journal of Agriculture of University of Puerto Rico pp179–185, Table 1 p181 and Table 2 p182; accepted null.
+
+### R152 — independent machine and agricultural service evidence
+Four original machine packets, two additional agricultural AWG packets; independent outputs and acceptance states, no dual credit. All accepted endpoints null.
+- [AW-M01GA](docs/AW_M01GA_PARAMO_MIXED_PRECIPITATION.md) — original_machine; Rev U.D.C.A 26(1):e1994, DOI 10.31910/rudca.v26.n1.2023.1994, bilingual abstract; accepted null.
+- [AW-M02GC](docs/AW_M02GC_CONDENSATE_REUSE_COMPETITION.md) — original_machine; Energy Reports DOI 10.1016/j.egyr.2021.01.037, abstract and highlights; accepted null.
+- [AW-M03GG](docs/AW_M03GG_TWIN_COLUMN_CYCLE_ACCOUNTING.md) — original_machine; Renewable Energy 29:1515–1535 DOI 10.1016/S0960-1481(03)00020-X, abstract; accepted null.
+- [AW-M04FN](docs/AW_M04FN_FOG_ION_LOAD_CONCENTRATION.md) — original_machine; Atmospheric Research 164–165:328–338 DOI 10.1016/j.atmosres.2015.05.002, abstract; accepted null.
+- [AW-G03FI](docs/AW_G03FI_THAI_AWD_INTENTION_NOT_SERVICE.md) — special_applied_agriculture; Water 15:402 DOI 10.3390/w15030402, §§4.1–4.3 and data availability; accepted null.
+- [AW-G03FJ](docs/AW_G03FJ_THAI_PANGOLA_SPRINKLER_CLOCK.md) — special_applied_agriculture; Journal of Science Engineering and Technology 6(2):37–46; methods p39 and abstract p37, published 27 Oct 2026; accepted null.

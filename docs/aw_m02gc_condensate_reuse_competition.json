@@ -1,0 +1,24 @@
+{
+  "id": "AW-M02GC",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Yang, Pei, Liu, Fan and Qin (2021)",
+  "source": "https://www.sciencedirect.com/science/article/pii/S235248472100038X",
+  "publisher": "Energy Reports DOI 10.1016/j.egyr.2021.01.037, abstract and highlights",
+  "rights": "CC BY-NC-ND 4.0 https://creativecommons.org/licenses/by-nc-nd/4.0/; factual arithmetic only.",
+  "access": "2026-12-31 ICT",
+  "partition": "original_machine",
+  "ambient_C": [
+    35,
+    43
+  ],
+  "cooling_capacity_gain": 0.081,
+  "power_change": -0.095,
+  "reported_EER_gain": 0.2,
+  "calculated_EER_gain": 0.19447513812154682,
+  "fixture_gross_L": 10,
+  "fixture_reused_L": 4,
+  "fixture_residual_L": 6,
+  "actual_water_balance_L": null,
+  "accepted": null
+}

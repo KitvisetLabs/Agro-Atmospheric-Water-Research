@@ -1,0 +1,19 @@
+{
+  "id": "AW-G03FI",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Suwanmaneepong et al. (2023)",
+  "source": "https://www.mdpi.com/2073-4441/15/3/402",
+  "publisher": "Water 15:402 DOI 10.3390/w15030402, §§4.1–4.3 and data availability",
+  "rights": "Open-access primary article; original factual calculations only, no copied tables.",
+  "access": "2026-12-31 ICT",
+  "partition": "special_applied_agriculture",
+  "GAP_farm_owners": 26,
+  "non_GAP_farm_owners": 30,
+  "total_farm_owners": 56,
+  "fixture_awg_eligible_L_if_measured": 4,
+  "actual_adopters": null,
+  "actual_metered_savings_L": null,
+  "actual_marginal_AWG_L": null,
+  "accepted": null
+}

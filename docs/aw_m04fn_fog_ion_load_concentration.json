@@ -1,0 +1,31 @@
+{
+  "id": "AW-M04FN",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Degefie et al. (2015)",
+  "source": "https://www.sciencedirect.com/science/article/abs/pii/S0169809515001350",
+  "publisher": "Atmospheric Research 164–165:328–338 DOI 10.1016/j.atmosres.2015.05.002, abstract",
+  "rights": "Primary-source factual extraction only; exact reuse license unverified; no copied text or figures.",
+  "access": "2026-12-31 ICT",
+  "partition": "original_machine",
+  "event_count": 2,
+  "pH": [
+    3.7,
+    6.2
+  ],
+  "dominant_ion_share_lower_bound": 0.85,
+  "fixture_ion_load_mg_air_m3": [
+    0.02,
+    0.02
+  ],
+  "fixture_liquid_L_air_m3": [
+    0.001,
+    0.002
+  ],
+  "fixture_concentration_mg_L": [
+    20,
+    10
+  ],
+  "accepted_water_quality": null,
+  "accepted": null
+}

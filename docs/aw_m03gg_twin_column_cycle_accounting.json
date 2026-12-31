@@ -1,0 +1,20 @@
+{
+  "id": "AW-M03GG",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Ahmed Sultan (2004)",
+  "source": "https://www.sciencedirect.com/science/article/abs/pii/S096014810300020X",
+  "publisher": "Renewable Energy 29:1515–1535 DOI 10.1016/S0960-1481(03)00020-X, abstract",
+  "rights": "Primary-source factual extraction only; exact reuse license unverified; no copied text or figures.",
+  "access": "2026-12-31 ICT",
+  "partition": "original_machine",
+  "reported_columns": 2,
+  "concept_window_h": 24,
+  "fixture_cycle_h": 6,
+  "fixture_phases_per_window": 4,
+  "fixture_kg_per_completed_column_cycle": 1,
+  "fixture_completed_cycles_per_column": 2,
+  "fixture_total_kg": 4,
+  "actual_collected_kg": null,
+  "accepted": null
+}

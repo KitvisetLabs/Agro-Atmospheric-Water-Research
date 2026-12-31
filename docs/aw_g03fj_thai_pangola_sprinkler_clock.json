@@ -1,0 +1,33 @@
+{
+  "id": "AW-G03FJ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Boonpok and Ganggan (2026)",
+  "source": "https://ph02.tci-thaijo.org/index.php/JSET/article/download/260381/174672/1056122#page=3",
+  "publisher": "Journal of Science Engineering and Technology 6(2):37–46; methods p39 and abstract p37, published 27 Oct 2026",
+  "rights": "CC BY-NC-ND 4.0 https://creativecommons.org/licenses/by-nc-nd/4.0/; factual arithmetic, no copied tables.",
+  "access": "2026-12-31 ICT",
+  "partition": "special_applied_agriculture",
+  "blocks": 4,
+  "treatments": 5,
+  "subplot_m2": 4,
+  "nominal_interval_d": 5,
+  "nominal_min_per_event": 30,
+  "harvest_days": [
+    60,
+    105
+  ],
+  "fixture_event_counts": [
+    12,
+    9
+  ],
+  "fixture_total_min": [
+    360,
+    270
+  ],
+  "first_dry_kg_subplot": 2.25,
+  "first_dry_kg_rai": 900,
+  "actual_irrigation_L": null,
+  "actual_marginal_AWG_L": null,
+  "accepted": null
+}

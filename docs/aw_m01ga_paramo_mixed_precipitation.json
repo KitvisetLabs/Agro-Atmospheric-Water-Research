@@ -1,0 +1,27 @@
+{
+  "id": "AW-M01GA",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Cortés-Pérez et al. (2023)",
+  "source": "https://revistas.udca.edu.co/index.php/ruadc/article/download/1994/2613/24581#page=1",
+  "publisher": "Rev U.D.C.A 26(1):e1994, DOI 10.31910/rudca.v26.n1.2023.1994, bilingual abstract",
+  "rights": "CC BY-NC 4.0 https://creativecommons.org/licenses/by-nc/4.0/; factual arithmetic, no copied figures.",
+  "access": "2026-12-31 ICT",
+  "partition": "original_machine",
+  "installed": 60,
+  "metered": 24,
+  "observation_days": 26,
+  "interval_h": 24,
+  "gross_range_L_m2_d": [
+    0.02,
+    4.4
+  ],
+  "estimated_fog_range_mm_d": [
+    0.02,
+    1.77
+  ],
+  "potential_meter_days": 624,
+  "actual_paired_count": null,
+  "actual_pure_fog_tank_L": null,
+  "accepted": null
+}
