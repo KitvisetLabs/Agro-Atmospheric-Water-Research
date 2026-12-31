@@ -1,0 +1,23 @@
+{
+  "id": "AW-M01FS",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "David V. Carrera-Villacrés, Iveth Carolina Robalino, Fabian F. Rodríguez, Washington R. Sandoval, Deysi L. Hidalgo, Theofilos Toulkeridis",
+  "source": "https://doi.org/10.13031/trans.12368",
+  "publisher": "Transactions of the ASABE 60(6) (2017), 1917–1923",
+  "rights": "Primary source accessible; exact reuse license unverified; citation, facts and new calculations only.",
+  "access": "2026-12-31 ICT",
+  "source_scope": "Galte, Ecuador, installations 2014–2015",
+  "altitude_above_m": 3500,
+  "annual_rain_mm": 600,
+  "annual_ET_mm": 615.74,
+  "reported_collector_L_m2_day": [
+    5,
+    20
+  ],
+  "reported_modelled_demand_share_pct": 5,
+  "synthetic_demand_L": 1000,
+  "synthetic_supply_L": 50,
+  "actual_qualified_crop_delivery": null,
+  "accepted": null
+}

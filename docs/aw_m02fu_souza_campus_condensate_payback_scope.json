@@ -1,0 +1,25 @@
+{
+  "id": "AW-M02FU",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Beatriz Pereira de Souza",
+  "source": "https://www.repositorio.ufal.br/bitstream/riufal/7547/1/An%C3%A1lise%20da%20viabilidade%20t%C3%A9cnica%20e%20econ%C3%B4mica%20do%20aproveitamento%20da%20%C3%A1gua%20proveniente%20dos%20drenos%20dos%20aparelhos%20de%20ar%20condicionado%20do%20campus%20do%20sert%C3%A3o%20da%20Universidade%20Federal%20de%20Alagoas.pdf#page=9",
+  "publisher": "Federal University of Alagoas civil engineering thesis, 2020, Tables 5–7 pp.40–41",
+  "rights": "Primary source accessible; exact reuse license unverified; citation, facts and new calculations only.",
+  "access": "2026-12-31 ICT",
+  "capital_BRL_2020": 6227.31,
+  "modelled_daily_m3": 1.44,
+  "days_month": 22,
+  "modelled_monthly_m3": 31.68,
+  "saving_BRL_month": 790.1,
+  "source_discounted_payback_months": 7.94,
+  "conditional_simple_payback": 7.881673205923301,
+  "conditional_avoided_BRL_m3": 24.940025252525253,
+  "source_saving_share_pct": 32.87,
+  "source_scenario_payback_endpoints": [
+    9.54,
+    6.34
+  ],
+  "actual_field_LCOW": null,
+  "accepted": null
+}

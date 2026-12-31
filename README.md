@@ -1621,3 +1621,10 @@ Next: metered energy and collection, matched surface/footprint and quality, pair
 - [AW-M03FX](docs/AW_M03FX_WANG_SORPTION_HEAT_QUALIFIED_DENOMINATOR.md) — Energy 165 A (2018), 387–395; accepted null.
 - [AW-M04FE](docs/AW_M04FE_XU_YANGTZE_FOG_METAL_SHARE_NOT_CONCENTRATION.md) — Journal of Environmental Sciences 71 (2018), 2–12; accepted null.
 - [AW-G03EV](docs/AW_G03EV_SRIPHIROM_KALASIN_WATER_PROFIT_BASELINE.md) — Agricultural Water Management 290 (2023), 108586; accepted null.
+
+### R144 — Field fog share, existing AC recovery economics, sorbent mass balance, fog ion loads and rice soil controls
+- [AW-M01FS](docs/AW_M01FS_CARRERA_GALTE_FIELD_CATCHMENT_SCOPE.md) — Transactions of the ASABE 60(6) (2017), 1917–1923; accepted null.
+- [AW-M02FU](docs/AW_M02FU_SOUZA_CAMPUS_CONDENSATE_PAYBACK_SCOPE.md) — Federal University of Alagoas civil engineering thesis, 2020, Tables 5–7 pp.40–41; accepted null.
+- [AW-M03FY](docs/AW_M03FY_SLEITI_CAPTURE_RELEASE_COLLECTION.md) — Separation and Purification Technology 257 (2021), 117921; Table 2 experiment 1 and conclusion; accepted null.
+- [AW-M04FF](docs/AW_M04FF_WANG_SEJILA_ION_LOAD_FOG_V_RAIN.md) — Environmental Pollution 253 (2019), 560–568; accepted null.
+- [AW-G03EW](docs/AW_G03EW_ISUWAN_RICE_SOIL_HETEROGENEOUS_DENOMINATOR.md) — Science, Engineering and Health Studies 16 (2022), 22030010; accepted null.

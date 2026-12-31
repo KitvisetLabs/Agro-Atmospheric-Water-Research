@@ -1,0 +1,40 @@
+{
+  "id": "AW-G03EW",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Auraiwan Isuwan, Thanawadee Promchan, Jeerasak Chobtang",
+  "source": "https://doi.org/10.14456/sehs.2022.55",
+  "publisher": "Science, Engineering and Health Studies 16 (2022), 22030010",
+  "rights": "CC BY-NC-ND 4.0 article label; not open-source; citation and independent factual arithmetic only.",
+  "access": "2026-12-31 ICT",
+  "rice": "Pathum Thani 1",
+  "soil": [
+    "Samut Prakan",
+    "Phetchaburi",
+    "Rangsit"
+  ],
+  "reported_saving_pct": [
+    20.44,
+    19.79,
+    18.96
+  ],
+  "reported_WUE_improve_pct": [
+    21.21,
+    18.15,
+    20.48
+  ],
+  "synthetic_equal_baseline_L": [
+    100,
+    100,
+    100
+  ],
+  "synthetic_AWD_L": [
+    79.56,
+    80.21,
+    81.04
+  ],
+  "conditional_equal_baseline_saving_pct": 19.73,
+  "actual_Pangola_or_AWG_L": null,
+  "accepted": null,
+  "publisher_url": "https://li01.tci-thaijo.org/index.php/sehs/article/view/255603"
+}
