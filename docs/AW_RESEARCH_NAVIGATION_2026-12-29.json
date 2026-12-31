@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "52c78fe0d339bc5a3186ad8da2362cca0824813a",
-  "coverage": "806 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "bef36d12acf7eca41cd14e5820ad567828c7735a",
+  "coverage": "811 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -9686,6 +9686,66 @@
       ],
       "scripts": [
         "scripts/aw_g03eo_ruensuk_rice_season_and_soil_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01FL",
+      "program": "AW-M01",
+      "document": "docs/AW_M01FL_KUMAR_SOLID_DESICCANT_MODEL_GAP.md",
+      "records": [
+        "docs/aw_m01fl_kumar_solid_desiccant_model_gap.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01fl_kumar_solid_desiccant_model_gap.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02FN",
+      "program": "AW-M02",
+      "document": "docs/AW_M02FN_BOLINA_CONDENSATE_AVOIDED_TARIFF_SCOPE.md",
+      "records": [
+        "docs/aw_m02fn_bolina_condensate_avoided_tariff_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02fn_bolina_condensate_avoided_tariff_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03FR",
+      "program": "AW-M03",
+      "document": "docs/AW_M03FR_LUQIYANA_SURFACE_RATIO_BOUNDARY.md",
+      "records": [
+        "docs/aw_m03fr_luqiyana_surface_ratio_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03fr_luqiyana_surface_ratio_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04EY",
+      "program": "AW-M04",
+      "document": "docs/AW_M04EY_INBAR_CHEMISTRY_DENOMINATOR_SCOPE.md",
+      "records": [
+        "docs/aw_m04ey_inbar_chemistry_denominator_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04ey_inbar_chemistry_denominator_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03EP",
+      "program": "AW-G03",
+      "document": "docs/AW_G03EP_CHIDTHAISONG_RICE_ACID_SULFATE_INPUT_BOUNDARY.md",
+      "records": [
+        "docs/aw_g03ep_chidthaisong_rice_acid_sulfate_input_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03ep_chidthaisong_rice_acid_sulfate_input_boundary.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -26350,7 +26410,7 @@
     },
     {
       "path": "docs/aw_m04ex_valentini_condensate_microbial_boundary.json",
-      "blob": "84099cb4c433ed381975b0a63bdaa6f27814b431",
+      "blob": "b79a7b4933c96bac255efa8119ef0683965c0604",
       "top_level_fields": [
         "id",
         "owner",
@@ -26391,6 +26451,128 @@
         "dry_qualitative_yield_gain_sites",
         "wet_water_comparison",
         "local_aw_increment",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01fl_kumar_solid_desiccant_model_gap.json",
+      "blob": "9ed99e86785402d77d681a799d200a44dda65bfd",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "experimental_ml_kg_day",
+        "modeled_silica_ml_kg_day",
+        "modeled_silica_to_molecular",
+        "modeled_silica_to_alumina",
+        "predicted_R2",
+        "adjusted_R2",
+        "local_harvest",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02fn_bolina_condensate_avoided_tariff_scope.json",
+      "blob": "0da2556832cf08f89b0bbee9c92bf73c026853eb",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "dry_proj_month_L",
+        "wet_proj_month_L",
+        "dry_proj_day_L",
+        "wet_proj_day_L",
+        "assumed_work_days",
+        "tariff_BRL_m3",
+        "source_savings_BRL",
+        "dry_row_L",
+        "wet_row_L",
+        "actual_marginal_displacement",
+        "actual_LCOW",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03fr_luqiyana_surface_ratio_boundary.json",
+      "blob": "8fdcf4a562e27f035ee5719e7ee226f34395792d",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "relative_harvest_gain",
+        "relative_upc_reduction",
+        "wettability_observation_weeks",
+        "absolute_wall_SEC",
+        "qualified_water",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04ey_inbar_chemistry_denominator_scope.json",
+      "blob": "69e1e79ff950f5c2f92fa689f3c2103bbd36c51e",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "total_samples",
+        "nickel_exceedances",
+        "nickel_above_LOQ",
+        "nickel_max_ug_L",
+        "SVOC_samples",
+        "benzo_ug_L",
+        "historic_IL_benzo_threshold_ug_L",
+        "pH_samples",
+        "pH_range",
+        "qualified_water",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03ep_chidthaisong_rice_acid_sulfate_input_boundary.json",
+      "blob": "a2a35ee63e8386d30e400242ef4a51fc741070fb",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "crop_count",
+        "dry_count",
+        "wet_count",
+        "AWD_total_water_reduction",
+        "AWDS_total_water_reduction",
+        "AWD_methane_reduction",
+        "synthetic_CF_total_L",
+        "local_irrigation_reduction",
+        "local_marginal_AWG_service",
         "accepted"
       ],
       "declared_status": "source_scope"
@@ -28818,11 +29000,26 @@
     "docs/aw_m03fq_al_farayedhi_cdd_chamber_boundary.json": "4cb82691e5c2f88fe75e3fcd3d1499f503ed3c0e",
     "docs/AW_M03FQ_AL_FARAYEDHI_CDD_CHAMBER_BOUNDARY.md": "cb173bdae1d19df408cac12de004fd47faf16566",
     "scripts/aw_m03fq_al_farayedhi_cdd_chamber_boundary.test.mjs": "cd6563e12f3a806b50476b76cd6774ecfa9c6257",
-    "docs/aw_m04ex_valentini_condensate_microbial_boundary.json": "84099cb4c433ed381975b0a63bdaa6f27814b431",
-    "docs/AW_M04EX_VALENTINI_CONDENSATE_MICROBIAL_BOUNDARY.md": "9b0cd10ac6cf1aaa570dbd11aee2846c9cb7eddf",
+    "docs/aw_m04ex_valentini_condensate_microbial_boundary.json": "b79a7b4933c96bac255efa8119ef0683965c0604",
+    "docs/AW_M04EX_VALENTINI_CONDENSATE_MICROBIAL_BOUNDARY.md": "5265b17edc278e4756223ff041f842ccdb9db768",
     "scripts/aw_m04ex_valentini_condensate_microbial_boundary.test.mjs": "05ab0801000c503c3e1280fe1316c48105c4311d",
     "docs/aw_g03eo_ruensuk_rice_season_and_soil_boundary.json": "08ff6690a3fd40a5e549a9a3d6a08a05d61648ca",
     "docs/AW_G03EO_RUENSUK_RICE_SEASON_AND_SOIL_BOUNDARY.md": "d346d2d4fc56f50e80d146b8eecdc917225472c3",
-    "scripts/aw_g03eo_ruensuk_rice_season_and_soil_boundary.test.mjs": "bacc5caea39133d59b17730c220f2d2cae349a32"
+    "scripts/aw_g03eo_ruensuk_rice_season_and_soil_boundary.test.mjs": "bacc5caea39133d59b17730c220f2d2cae349a32",
+    "docs/aw_m01fl_kumar_solid_desiccant_model_gap.json": "9ed99e86785402d77d681a799d200a44dda65bfd",
+    "docs/AW_M01FL_KUMAR_SOLID_DESICCANT_MODEL_GAP.md": "09c52d5f267aa5754a36317dad3e95332ba6a1ad",
+    "scripts/aw_m01fl_kumar_solid_desiccant_model_gap.test.mjs": "b83fe40d109b87782ee839dbee94d5540978deec",
+    "docs/aw_m02fn_bolina_condensate_avoided_tariff_scope.json": "0da2556832cf08f89b0bbee9c92bf73c026853eb",
+    "docs/AW_M02FN_BOLINA_CONDENSATE_AVOIDED_TARIFF_SCOPE.md": "a6b0497bb0d8c6dafe1200813e28b3b217e5851e",
+    "scripts/aw_m02fn_bolina_condensate_avoided_tariff_scope.test.mjs": "738f3e1138657a7929cda37c2f17bbf45378f166",
+    "docs/aw_m03fr_luqiyana_surface_ratio_boundary.json": "8fdcf4a562e27f035ee5719e7ee226f34395792d",
+    "docs/AW_M03FR_LUQIYANA_SURFACE_RATIO_BOUNDARY.md": "4e4a6affc9504a552f2a7f027cad11427a90b864",
+    "scripts/aw_m03fr_luqiyana_surface_ratio_boundary.test.mjs": "7d701f5168d7da9521613ec89f832b2efd7f56b6",
+    "docs/aw_m04ey_inbar_chemistry_denominator_scope.json": "69e1e79ff950f5c2f92fa689f3c2103bbd36c51e",
+    "docs/AW_M04EY_INBAR_CHEMISTRY_DENOMINATOR_SCOPE.md": "f359e536c21a25eb9fae9243d5c8c4e7fb5c63ae",
+    "scripts/aw_m04ey_inbar_chemistry_denominator_scope.test.mjs": "7582bff075dbba1225d8f04e441dbd629a307e00",
+    "docs/aw_g03ep_chidthaisong_rice_acid_sulfate_input_boundary.json": "a2a35ee63e8386d30e400242ef4a51fc741070fb",
+    "docs/AW_G03EP_CHIDTHAISONG_RICE_ACID_SULFATE_INPUT_BOUNDARY.md": "1b1875b2d5963113d115f2419cb4b7a3b051f482",
+    "scripts/aw_g03ep_chidthaisong_rice_acid_sulfate_input_boundary.test.mjs": "163d278a11452768be20d036d0d88780cb1f0138"
   }
 }
