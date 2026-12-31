@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "1e31cc637f178652ae08fc5700d91747a7e2297a",
-  "coverage": "861 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "bd9e0bf2825b13960432996f3ee4346fa443b7ca",
+  "coverage": "867 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -10346,6 +10346,78 @@
       ],
       "scripts": [
         "scripts/aw_g03ez_maelao_rice_blue_vs_total_water_footprint.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01FW",
+      "program": "AW-M01",
+      "document": "docs/AW_M01FW_ELSHENNAWY_ARTIFICIAL_FOG_MESH_SCOPE.md",
+      "records": [
+        "docs/aw_m01fw_elshennawy_artificial_fog_mesh_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01fw_elshennawy_artificial_fog_mesh_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02FY",
+      "program": "AW-M02",
+      "document": "docs/AW_M02FY_DHAMODHARAN_CONDENSATE_CAPACITY_SCOPE.md",
+      "records": [
+        "docs/aw_m02fy_dhamodharan_condensate_capacity_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02fy_dhamodharan_condensate_capacity_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03GC",
+      "program": "AW-M03",
+      "document": "docs/AW_M03GC_TALAAT_CONICAL_AREA_RANGE_SCOPE.md",
+      "records": [
+        "docs/aw_m03gc_talaat_conical_area_range_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03gc_talaat_conical_area_range_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04FJ",
+      "program": "AW-M04",
+      "document": "docs/AW_M04FJ_IGAWA_FOG_DEPOLLUTION_LOAD_NOT_DILUTION.md",
+      "records": [
+        "docs/aw_m04fj_igawa_fog_depollution_load_not_dilution.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04fj_igawa_fog_depollution_load_not_dilution.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03FA",
+      "program": "AW-G03",
+      "document": "docs/AW_G03FA_STUART_FORCED_AWD_BASELINE_CONFOUND.md",
+      "records": [
+        "docs/aw_g03fa_stuart_forced_awd_baseline_confound.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03fa_stuart_forced_awd_baseline_confound.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03FB",
+      "program": "AW-G03",
+      "document": "docs/AW_G03FB_DEUTSCHMANN_PANGOLA_REGROWTH_IRRIGATION_GAP.md",
+      "records": [
+        "docs/aw_g03fb_deutschmann_pangola_regrowth_irrigation_gap.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03fb_deutschmann_pangola_regrowth_irrigation_gap.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -28392,6 +28464,154 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01fw_elshennawy_artificial_fog_mesh_scope.json",
+      "blob": "f28716a63462f9ababb7c608017207e08c678af5",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "pdf",
+        "test_minutes",
+        "balance_sensitivity_g",
+        "shade_pct",
+        "collected_g",
+        "conditional_g_min",
+        "conditional_peak_vs_last",
+        "actual_atmospheric_supply",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02fy_dhamodharan_condensate_capacity_scope.json",
+      "blob": "a09d6325def13a0ef8d5e1e808dae6f791c37927",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "split_TR",
+        "split_L_h",
+        "packaged_TR",
+        "packaged_L_h",
+        "cold_storage_TR",
+        "cold_storage_L",
+        "cold_storage_time_scope",
+        "conditional_split_L_h_TR",
+        "conditional_pack_L_h_TR",
+        "reuse_stream_L_h",
+        "reported_energy_saving_USD_y",
+        "actual_field_LCOW",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03gc_talaat_conical_area_range_scope.json",
+      "blob": "9bbd0d76ec1487e3111b4e3ee3368e637bf864d9",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "primary_abstract_mirror",
+        "reported_kg_m2_day",
+        "conditional_high_low_ratio",
+        "synthetic_service_kg_m2_day",
+        "synthetic_served",
+        "synthetic_cost_per_eligible_kg",
+        "actual_aperture_area",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04fj_igawa_fog_depollution_load_not_dilution.json",
+      "blob": "cb18a88d60844afdc4afba5df12b776ba19cca8d",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "source_nitrogen_deposition_relation",
+        "synthetic_fog_L",
+        "synthetic_rain_L",
+        "synthetic_fog_mg_L",
+        "synthetic_rain_mg_L",
+        "synthetic_load_mg",
+        "actual_local_water_quality",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03fa_stuart_forced_awd_baseline_confound.json",
+      "blob": "3d6128d5d2720914e2dc4f012b49e322a5f3e9a3",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "seasons",
+        "large_scale_sites",
+        "large_scale_area_ha",
+        "reported_CROP_fertilizer_reduction_pct",
+        "reported_mean_net_income_gain_pct",
+        "reported_DS_net_gain_pct",
+        "forced_AWD_all_dry_treatments",
+        "synthetic_fp_income",
+        "synthetic_CROP_income",
+        "actual_isolated_AWD_water_L",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03fb_deutschmann_pangola_regrowth_irrigation_gap.json",
+      "blob": "86b6cba8687e2a993eb3ad60acec45f8a1251149",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "site",
+        "harvest_regrowth_days",
+        "reported_sprinkler_interval_days",
+        "synthetic_events_excluding_opening",
+        "synthetic_L_per_event",
+        "synthetic_total_L",
+        "actual_water_L_per_event",
+        "actual_Pangola_AWG_L",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -30986,6 +31206,24 @@
     "scripts/aw_m04fi_liang_taiwan_fog_acid_activity_scope.test.mjs": "72d479ba02f2f67cd49809ccee5fce1aacd14a16",
     "docs/aw_g03ez_maelao_rice_blue_vs_total_water_footprint.json": "40e2387d27ffefe349858210b379b259c4d9f21d",
     "docs/AW_G03EZ_MAELAO_RICE_BLUE_VS_TOTAL_WATER_FOOTPRINT.md": "dbf034aec58deb95a798d0f96ef95708f3587af2",
-    "scripts/aw_g03ez_maelao_rice_blue_vs_total_water_footprint.test.mjs": "a84ac57ac8a20e7fb7e756e3effaf2e9b0453d4f"
+    "scripts/aw_g03ez_maelao_rice_blue_vs_total_water_footprint.test.mjs": "a84ac57ac8a20e7fb7e756e3effaf2e9b0453d4f",
+    "docs/aw_m01fw_elshennawy_artificial_fog_mesh_scope.json": "f28716a63462f9ababb7c608017207e08c678af5",
+    "docs/AW_M01FW_ELSHENNAWY_ARTIFICIAL_FOG_MESH_SCOPE.md": "6851b08388d2581afd86db1dcea0362225a9f36c",
+    "scripts/aw_m01fw_elshennawy_artificial_fog_mesh_scope.test.mjs": "614e290c4a3adbca47dec700e15eb49bd81af1f9",
+    "docs/aw_m02fy_dhamodharan_condensate_capacity_scope.json": "a09d6325def13a0ef8d5e1e808dae6f791c37927",
+    "docs/AW_M02FY_DHAMODHARAN_CONDENSATE_CAPACITY_SCOPE.md": "56138fa0a307ee9a54cdd7400af4a03c6241aebc",
+    "scripts/aw_m02fy_dhamodharan_condensate_capacity_scope.test.mjs": "f5da3b7bc0f6dd0326035e2a36586615d77fd2ba",
+    "docs/aw_m03gc_talaat_conical_area_range_scope.json": "9bbd0d76ec1487e3111b4e3ee3368e637bf864d9",
+    "docs/AW_M03GC_TALAAT_CONICAL_AREA_RANGE_SCOPE.md": "e333c09529177dc2baccebd536d69776ed15f303",
+    "scripts/aw_m03gc_talaat_conical_area_range_scope.test.mjs": "35b2db2999ef32c46dfcffe1efc8b339b83be296",
+    "docs/aw_m04fj_igawa_fog_depollution_load_not_dilution.json": "cb18a88d60844afdc4afba5df12b776ba19cca8d",
+    "docs/AW_M04FJ_IGAWA_FOG_DEPOLLUTION_LOAD_NOT_DILUTION.md": "edf8ab0e9a35f5a90ffbab92ee6b54bdfee79160",
+    "scripts/aw_m04fj_igawa_fog_depollution_load_not_dilution.test.mjs": "6f08e5ef5f35d0aa216b3496eb2a7d4995d63bbb",
+    "docs/aw_g03fa_stuart_forced_awd_baseline_confound.json": "3d6128d5d2720914e2dc4f012b49e322a5f3e9a3",
+    "docs/AW_G03FA_STUART_FORCED_AWD_BASELINE_CONFOUND.md": "d8d7c8ced09ebd11c1389ae27909d74a986ec113",
+    "scripts/aw_g03fa_stuart_forced_awd_baseline_confound.test.mjs": "8c087cf46445c1dbb9931bcc6b4eba7f78d8086a",
+    "docs/aw_g03fb_deutschmann_pangola_regrowth_irrigation_gap.json": "86b6cba8687e2a993eb3ad60acec45f8a1251149",
+    "docs/AW_G03FB_DEUTSCHMANN_PANGOLA_REGROWTH_IRRIGATION_GAP.md": "848b5dc082de99bcf097c1ad0e1943fa116cf623",
+    "scripts/aw_g03fb_deutschmann_pangola_regrowth_irrigation_gap.test.mjs": "41580bc6d7e2b12ddd6e4b9d0714595986fda5c8"
   }
 }
