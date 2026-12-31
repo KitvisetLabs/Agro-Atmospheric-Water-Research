@@ -1642,3 +1642,10 @@ Next: metered energy and collection, matched surface/footprint and quality, pair
 - [AW-M03GA](docs/AW_M03GA_ESSA_SOLAR_STILL_MODIFIER_COMMON_BASELINE.md) — Sustainable Energy Technologies and Assessments 39 (2020), 100712; accepted null.
 - [AW-M04FH](docs/AW_M04FH_IGAWA_MIST_ION_ESTIMATION_NOT_BULK_ASSAY.md) — Atmospheric Environment 171 (2017), 230–236; accepted null.
 - [AW-G03EY](docs/AW_G03EY_PATTANI_RICE_YIELD_UNIT_WATER_HOLD.md) — Pattani Rice Research Center, Thai Rice Department, 2021 dry-season experiment abstract; accepted null.
+
+### R147 — Fog unit hold, actual vs theoretical condensate, measured foldable range, acidity and blue water footprint
+- [AW-M01FV](docs/AW_M01FV_OLIVIER_CAPE_COLUMBINE_UNIT_HOLD.md) — Water SA 28(4) (2002), 349–360, Table8 and pp357–358; accepted null.
+- [AW-M02FX](docs/AW_M02FX_MELO_HOSPITAL_RECOVERY_THEORETICAL_V_ACTUAL.md) — Fórum Ambiental da Alta Paulista 19(3) (2023), pp168–181, p173 and conclusion; accepted null.
+- [AW-M03GB](docs/AW_M03GB_FATHY_FOLDABLE_RANGE_SERVICE_COST.md) — Renewable Energy 162 (2020), 1462–1489; accepted null.
+- [AW-M04FI](docs/AW_M04FI_LIANG_TAIWAN_FOG_ACID_ACTIVITY_SCOPE.md) — Journal of Environmental Quality 38(2) (2009), 627–636; accepted null.
+- [AW-G03EZ](docs/AW_G03EZ_MAELAO_RICE_BLUE_VS_TOTAL_WATER_FOOTPRINT.md) — 11th THAICID National Symposium, Mae Lao Pathum Thani1 2019 dry season, Table2 printed p118; accepted null.

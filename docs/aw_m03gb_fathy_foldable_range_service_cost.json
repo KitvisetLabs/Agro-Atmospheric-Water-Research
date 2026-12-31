@@ -1,0 +1,31 @@
+{
+  "id": "AW-M03GB",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Mohamed H. Fathy, Mohamed M. Awad, El-Shafei B. Zeidan, Ahmed M. Hamed",
+  "source": "https://doi.org/10.1016/j.renene.2020.07.020",
+  "publisher": "Renewable Energy 162 (2020), 1462–1489",
+  "rights": "Primary-source factual extraction only; exact reuse license unverified; no copied text or figures.",
+  "access": "2026-12-31 ICT",
+  "measured_g_day": [
+    272,
+    750
+  ],
+  "conditional_high_low_ratio": 2.7573529411764706,
+  "synthetic_cost_units_day": 1,
+  "synthetic_cost_per_g": [
+    0.003676470588235294,
+    0.0013333333333333333
+  ],
+  "synthetic_demand_g": 500,
+  "synthetic_served_g": [
+    272,
+    500
+  ],
+  "synthetic_unserved_g": [
+    228,
+    0
+  ],
+  "actual_life_cost": null,
+  "accepted": null
+}

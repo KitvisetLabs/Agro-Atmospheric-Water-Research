@@ -1,0 +1,34 @@
+{
+  "id": "AW-G03EZ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "รพีพงศ์ ลาภทัศนกุล, พิทวัส วิชัยดิษฐ์, พีรยุทธ จันทรเพ็งงาม, ชัยศรี สุขสารโรจน์",
+  "source": "https://www.rid.go.th/Thaicid/_7_news/doc/05-Proceeding.pdf#page=120",
+  "publisher": "11th THAICID National Symposium, Mae Lao Pathum Thani1 2019 dry season, Table2 printed p118",
+  "rights": "Primary-source factual extraction only; exact reuse license unverified; no copied text or figures.",
+  "access": "2026-12-31 ICT",
+  "AWD": {
+    "yield_t_rai": 0.409,
+    "green": 29.99,
+    "blue": 1255.46,
+    "gray": 1001.65,
+    "total": 2287.1
+  },
+  "CF": {
+    "yield_t_rai": 0.382,
+    "green": 26.07,
+    "blue": 1212.68,
+    "gray": 1938.13,
+    "total": 3176.88
+  },
+  "abstract_green_AWD": 29.9,
+  "english_abstract_green_CF": 26.01,
+  "conditional_total_reduction_pct": 28.00798267482562,
+  "conditional_blue_increase_pct": 3.52772371936537,
+  "conditional_blue_m3_rai": [
+    513.4831399999999,
+    463.24376
+  ],
+  "actual_AWG_delivery": null,
+  "accepted": null
+}

@@ -1,0 +1,21 @@
+{
+  "id": "AW-M04FI",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Yang-Ling Liang, Teng-Chiu Lin, Jeen-Liang Hwong, Neng-Huei Lin, Chiao-Ping Wang",
+  "source": "https://doi.org/10.2134/jeq2007.0410",
+  "publisher": "Journal of Environmental Quality 38(2) (2009), 627–636",
+  "rights": "Primary-source factual extraction only; exact reuse license unverified; no copied text or figures.",
+  "access": "2026-12-31 ICT",
+  "primary_abstract_mirror": "https://pubmed.ncbi.nlm.nih.gov/19244483/",
+  "foggy_days": 320,
+  "fog_hours": 2415,
+  "reported_duration_pct": 28,
+  "median_pH_fog": 4.9,
+  "median_pH_rain": 5.5,
+  "conditional_H_activity_ratio": 3.9810717055349722,
+  "bulk_NH4_kgN_ha_year": 47,
+  "total_inorganic_N_kgN_ha_year": 125,
+  "actual_local_clearance": null,
+  "accepted": null
+}

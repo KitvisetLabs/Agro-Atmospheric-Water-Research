@@ -1,0 +1,23 @@
+{
+  "id": "AW-M01FV",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "J. Olivier",
+  "source": "https://doi.org/10.10520/EJC116050",
+  "publisher": "Water SA 28(4) (2002), 349–360, Table8 and pp357–358",
+  "rights": "Primary-source factual extraction only; exact reuse license unverified; no copied text or figures.",
+  "access": "2026-12-31 ICT",
+  "pdf": "https://the-eis.com/elibrary/sites/default/files/downloads/literature/Fog_water%20harvesting%20along%20the%20West%20Coast%20of%20South%20Africa.pdf#page=10",
+  "days": 274,
+  "wet_days": 82,
+  "fog_days": 74,
+  "gross_L": 692.3,
+  "fog_L": 634.7,
+  "rain_L": 57.6,
+  "conditional_fog_fraction": 0.916799075545284,
+  "conditional_L_per_day": 2.5266423357664234,
+  "reported_L_m2_day": 0.7,
+  "source_correction_factor": 2.25,
+  "actual_corrected_yield": null,
+  "accepted": null
+}
