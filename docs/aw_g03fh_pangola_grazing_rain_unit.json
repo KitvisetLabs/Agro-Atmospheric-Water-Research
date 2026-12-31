@@ -1,0 +1,26 @@
+{
+  "id": "AW-G03FH",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Caro-Costas, Vicente-Chandler and Abruña (1976)",
+  "source": "https://revistas.upr.edu/index.php/jaupr/article/download/10569/8895/10154#page=3",
+  "publisher": "Journal of Agriculture of University of Puerto Rico pp179–185, Table 1 p181 and Table 2 p182",
+  "rights": "Primary-source factual extraction only; exact reuse license unverified; no copied text or figures.",
+  "access": "2026-12-31 ICT",
+  "partition": "special_applied_agriculture",
+  "rain_total_in": [
+    53.4,
+    55.1
+  ],
+  "rain_total_cm_reported": [
+    135.6,
+    140
+  ],
+  "prose_mean_in": 54.2,
+  "prose_mean_cm": 122,
+  "conditional_mean_cm": 137.79500000000002,
+  "consumed_forage_kg_ha": 15329,
+  "TDN_kg_ha": 7836,
+  "actual_crop_irrigation_L": null,
+  "accepted": null
+}

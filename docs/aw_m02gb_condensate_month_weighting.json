@@ -1,0 +1,23 @@
+{
+  "id": "AW-M02GB",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Sisco, Monzer, Farajalla, Bashour and Saoud (2017)",
+  "source": "https://scholarworks.aub.edu.lb/server/api/core/bitstreams/fa96ddd3-02c0-41ae-b639-9c146558346b/content#page=3",
+  "publisher": "Building and Environment 117:127–134 DOI 10.1016/j.buildenv.2017.02.025, §2.4 and §3.4",
+  "rights": "Elsevier all rights reserved; factual extraction and independently derived arithmetic only.",
+  "access": "2026-12-31 ICT",
+  "partition": "original_machine",
+  "study_days": 53,
+  "overall_L_h": 0.82,
+  "month_rates_L_h": [
+    0.71,
+    0.73,
+    1.07
+  ],
+  "equal_weight_L_h": 0.8366666666666666,
+  "conditional_24h_L": 19.68,
+  "actual_cumulative_L": null,
+  "wall_kWh": null,
+  "accepted": null
+}

@@ -1,0 +1,20 @@
+{
+  "id": "AW-M04FM",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Abe, Oniwa, Okochi and Aikawa (2022)",
+  "source": "https://waseda.elsevierpure.com/en/publications/fog-water-throughfall-and-bulk-precipitation-chemistry-and-a-newl/",
+  "publisher": "Water Air Soil Pollution 233:474 DOI 10.1007/s11270-022-05939-5; institutional primary abstract",
+  "rights": "Primary-source factual extraction only; exact reuse license unverified; no copied text or figures.",
+  "access": "2026-12-31 ICT",
+  "partition": "original_machine",
+  "pH_by_medium": {
+    "fog": 5.28,
+    "throughfall": 5.97,
+    "bulk_precipitation": 5.73
+  },
+  "fog_to_throughfall_activity_ratio": 4.897788193684462,
+  "fog_to_bulk_activity_ratio": 2.8183829312644537,
+  "qualified_batch": null,
+  "accepted": null
+}

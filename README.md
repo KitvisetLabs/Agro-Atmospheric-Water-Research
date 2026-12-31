@@ -1678,3 +1678,12 @@ Four original machine research packets (M01–M04) and two special agricultural 
 - [AW-M04FL](docs/AW_M04FL_FOG_ACID_EQUIVALENT_SCOPE.md) — original_machine; Geochemical Journal 54:315–326, abstract; accepted null.
 - [AW-G03FE](docs/AW_G03FE_THAI_RICE_RAINY_COST_CLOCK.md) — special_applied_agriculture; Agriculture and Natural Resources 57:777–786, Tables 4–5 p783, DOI 10.34044/j.anres.2023.57.5.04; accepted null.
 - [AW-G03FF](docs/AW_G03FF_PANGOLA_K_YEAR_CONFOUNDER.md) — special_applied_agriculture; J Agric Univ Puerto Rico 72(1):81–90, methods and results pp82–85; accepted null.
+
+### R151 — independent machine and agricultural service evidence
+Four original machine research packets and two additional agricultural AWG packets, independent outputs, no dual credit per owner all-16 directive. Source-scope only; all accepted endpoints null.
+- [AW-M01FZ](docs/AW_M01FZ_CFD_AERODYNAMIC_NOT_TANK.md) — original_machine; Atmospheric Research 245:105123 DOI 10.1016/j.atmosres.2020.105123, abstract; accepted null.
+- [AW-M02GB](docs/AW_M02GB_CONDENSATE_MONTH_WEIGHTING.md) — original_machine; Building and Environment 117:127–134 DOI 10.1016/j.buildenv.2017.02.025, §2.4 and §3.4; accepted null.
+- [AW-M03GF](docs/AW_M03GF_PYRAMID_HOST_SOLUTION_RATIO.md) — original_machine; Renewable Energy 32:157–172 DOI 10.1016/j.renene.2006.01.015, abstract; accepted null.
+- [AW-M04FM](docs/AW_M04FM_FOG_THROUGHFALL_MEDIA.md) — original_machine; Water Air Soil Pollution 233:474 DOI 10.1007/s11270-022-05939-5; institutional primary abstract; accepted null.
+- [AW-G03FG](docs/AW_G03FG_THAI_WATERSHED_FOOTPRINT_SCOPE.md) — special_applied_agriculture; Sustainability 9:2283 DOI 10.3390/su9122283, §2.3 and §3.1; accepted null.
+- [AW-G03FH](docs/AW_G03FH_PANGOLA_GRAZING_RAIN_UNIT.md) — special_applied_agriculture; Journal of Agriculture of University of Puerto Rico pp179–185, Table 1 p181 and Table 2 p182; accepted null.

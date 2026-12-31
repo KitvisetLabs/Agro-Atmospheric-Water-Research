@@ -1,0 +1,21 @@
+{
+  "id": "AW-M03GF",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Kabeel (2007)",
+  "source": "https://www.sciencedirect.com/science/article/abs/pii/S0960148106000462",
+  "publisher": "Renewable Energy 32:157–172 DOI 10.1016/j.renene.2006.01.015, abstract",
+  "rights": "Primary-source factual extraction only; exact reuse license unverified; no copied text or figures.",
+  "access": "2026-12-31 ICT",
+  "partition": "original_machine",
+  "initial_solution_concentration": 0.3,
+  "host_solution_kg": [
+    9,
+    8
+  ],
+  "reported_productivity_L_day_m2": 2.5,
+  "reported_cloth_gain_fraction": 0.05,
+  "conditional_per_loaded_kg_ratio": 0.9333333333333333,
+  "actual_salt_loss": null,
+  "accepted": null
+}

@@ -1,0 +1,24 @@
+{
+  "id": "AW-M01FZ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Carvajal, Silva-Llanca, Larraguibel and González (2020)",
+  "source": "https://www.sciencedirect.com/science/article/abs/pii/S0169809520310590",
+  "publisher": "Atmospheric Research 245:105123 DOI 10.1016/j.atmosres.2020.105123, abstract",
+  "rights": "Primary-source factual extraction only; exact reuse license unverified; no copied text or figures.",
+  "access": "2026-12-31 ICT",
+  "partition": "original_machine",
+  "max_aerodynamic_fraction": 0.35,
+  "curvature_m": 1.1,
+  "mesh_ground_m": 2,
+  "wind_m_s": [
+    5,
+    7
+  ],
+  "fixture_upwind_L": 10,
+  "fixture_impaction": 0.8,
+  "fixture_drainage": 0.5,
+  "fixture_tank_L": 1.4,
+  "actual_tank_L": null,
+  "accepted": null
+}
