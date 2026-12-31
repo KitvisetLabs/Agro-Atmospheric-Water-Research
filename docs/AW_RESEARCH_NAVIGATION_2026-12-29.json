@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "6f159640f65b4ed678d93892a6be2acb02b204ca",
-  "coverage": "933 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "233f0faf7cd94bc98ed33187f1130ca4de377d0b",
+  "coverage": "939 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -11269,6 +11269,84 @@
       ],
       "scripts": [
         "scripts/aw_g03fx_pangola_irrigation_accounting_residual.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01GI",
+      "program": "AW-M01",
+      "document": "docs/AW_M01GI_FOG_SURFACE_AGEING_COST_BOUND.md",
+      "records": [
+        "docs/aw_m01gi_fog_surface_ageing_cost_bound.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01gi_fog_surface_ageing_cost_bound.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02GK",
+      "program": "AW-M02",
+      "document": "docs/AW_M02GK_CONDENSATE_HOURLY_SPREAD_NOT_DAILY.md",
+      "records": [
+        "docs/aw_m02gk_condensate_hourly_spread_not_daily.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02gk_condensate_hourly_spread_not_daily.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03GO",
+      "program": "AW-M03",
+      "document": "docs/AW_M03GO_FLUIDIZED_ENERGY_FACTOR_SCOPE.md",
+      "records": [
+        "docs/aw_m03go_fluidized_energy_factor_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03go_fluidized_energy_factor_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04FV",
+      "program": "AW-M04",
+      "document": "docs/AW_M04FV_DEPOSITED_FOG_ION_SHARE_LIMIT.md",
+      "records": [
+        "docs/aw_m04fv_deposited_fog_ion_share_limit.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04fv_deposited_fog_ion_share_limit.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03FY",
+      "program": "AW-G03",
+      "document": "docs/AW_G03FY_RICE_RESOURCE_SUBSIDY_DENOMINATOR.md",
+      "records": [
+        "docs/aw_g03fy_rice_resource_subsidy_denominator.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03fy_rice_resource_subsidy_denominator.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03FZ",
+      "program": "AW-G03",
+      "document": "docs/AW_G03FZ_PANGOLA_DEPTH_TARGET_NOT_METERED_IRRIGATION.md",
+      "records": [
+        "docs/aw_g03fz_pangola_depth_target_not_metered_irrigation.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03fz_pangola_depth_target_not_metered_irrigation.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -31014,6 +31092,137 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01gi_fog_surface_ageing_cost_bound.json",
+      "blob": "2291c8b7160e62efc683167f6cca0eed978c4ab5",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "peak_kg_m2_h",
+        "reported_efficiency_drop_fraction",
+        "age_days",
+        "synthetic_initial_qualified_fraction",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02gk_condensate_hourly_spread_not_daily.json",
+      "blob": "857a87ef2c51b55b1a766053e9b3c0cdd9c4a38a",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "mean_mL_per_hour",
+        "min_mL_per_hour",
+        "max_mL_per_hour",
+        "synthetic_hours",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03go_fluidized_energy_factor_scope.json",
+      "blob": "7153a6abb8abb89f72ef4cfa002d915d5cebaa60",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "reported_energy_factor_kg_kWh",
+        "reported_improvement_fraction",
+        "single_tube_pressure_drop_reduction_fraction",
+        "periodic_half_cycle_min",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04fv_deposited_fog_ion_share_limit.json",
+      "blob": "3f751ea759a9007a5a341e9428bb0cea0499c918",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "sampling_fog_days",
+        "campaign_calendar_days",
+        "pH",
+        "NH4_pct",
+        "sulfate_pct",
+        "nitrate_pct",
+        "correlation_sulfate_nitrate",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03fy_rice_resource_subsidy_denominator.json",
+      "blob": "0113dea713db6d526395a856f70d76d09f62a252",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "reported_CF_water_support_THB_rai",
+        "reference_yield_kg_rai",
+        "other_water_support_THB_rai",
+        "printed_water_support_THB_t",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03fz_pangola_depth_target_not_metered_irrigation.json",
+      "blob": "134e00e393f528c20fa035d7c08a64cb946e5ddc",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "plot_size_m",
+        "planting_rates",
+        "reps",
+        "water_depth_target_cm",
+        "dry_interval_weeks",
+        "rai_m2",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -33824,7 +34033,25 @@
     "scripts/aw_g03fw_rice_salinity_water_service_loss.test.mjs": "4af7ae0983c4f5ea74b178aef5ae0c797d07a35a",
     "docs/aw_g03fx_pangola_irrigation_accounting_residual.json": "8400c18bba4b505a8d858796738b6a3b30e20af0",
     "docs/AW_G03FX_PANGOLA_IRRIGATION_ACCOUNTING_RESIDUAL.md": "5492727aa40ac1216ede09306ce249dad2a13fbe",
-    "scripts/aw_g03fx_pangola_irrigation_accounting_residual.test.mjs": "b83f931e2d35980c7ab36f055b2b561c160dee6a"
+    "scripts/aw_g03fx_pangola_irrigation_accounting_residual.test.mjs": "b83f931e2d35980c7ab36f055b2b561c160dee6a",
+    "docs/aw_m01gi_fog_surface_ageing_cost_bound.json": "2291c8b7160e62efc683167f6cca0eed978c4ab5",
+    "docs/AW_M01GI_FOG_SURFACE_AGEING_COST_BOUND.md": "ad9e0cbf5ddb67be2e4e63636d1352c97cc6a4e3",
+    "scripts/aw_m01gi_fog_surface_ageing_cost_bound.test.mjs": "2919f49327ef947ecbb1759c67ea4d4a57f07592",
+    "docs/aw_m02gk_condensate_hourly_spread_not_daily.json": "857a87ef2c51b55b1a766053e9b3c0cdd9c4a38a",
+    "docs/AW_M02GK_CONDENSATE_HOURLY_SPREAD_NOT_DAILY.md": "115090edccd5c1e5f96eb65846da4bfeb9536642",
+    "scripts/aw_m02gk_condensate_hourly_spread_not_daily.test.mjs": "3b8c3b10bd9c3259c4cbfff5e381678213f56bca",
+    "docs/aw_m03go_fluidized_energy_factor_scope.json": "7153a6abb8abb89f72ef4cfa002d915d5cebaa60",
+    "docs/AW_M03GO_FLUIDIZED_ENERGY_FACTOR_SCOPE.md": "ce3ad7f8f5e4062b39081dd8cae9ddbedd0a3fd7",
+    "scripts/aw_m03go_fluidized_energy_factor_scope.test.mjs": "6d7fb87b0bc909835b3ec6c1a9a44791f47082ed",
+    "docs/aw_m04fv_deposited_fog_ion_share_limit.json": "3f751ea759a9007a5a341e9428bb0cea0499c918",
+    "docs/AW_M04FV_DEPOSITED_FOG_ION_SHARE_LIMIT.md": "169663508718c2ea7af1f2042a7779c44b59aec7",
+    "scripts/aw_m04fv_deposited_fog_ion_share_limit.test.mjs": "d67a43cb1bc57997962e7f0a81cd140752a6308a",
+    "docs/aw_g03fy_rice_resource_subsidy_denominator.json": "0113dea713db6d526395a856f70d76d09f62a252",
+    "docs/AW_G03FY_RICE_RESOURCE_SUBSIDY_DENOMINATOR.md": "3b3f60e5070a37c3c2e4f550f57cd3f7ebae1f70",
+    "scripts/aw_g03fy_rice_resource_subsidy_denominator.test.mjs": "b6e65dc3b431e7a6f9648ae48a47479bae1ed403",
+    "docs/aw_g03fz_pangola_depth_target_not_metered_irrigation.json": "134e00e393f528c20fa035d7c08a64cb946e5ddc",
+    "docs/AW_G03FZ_PANGOLA_DEPTH_TARGET_NOT_METERED_IRRIGATION.md": "50f00382346f76226e92b1530e3f32bc3094454e",
+    "scripts/aw_g03fz_pangola_depth_target_not_metered_irrigation.test.mjs": "591fd8e643c0cdb147e55573bf7f5167ccbccafd"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -33953,6 +34180,19 @@
     "special_applied_agriculture": [
       "AW-G03FW",
       "AW-G03FX"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r160": {
+    "original_machine": [
+      "AW-M01GI",
+      "AW-M02GK",
+      "AW-M03GO",
+      "AW-M04FV"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03FY",
+      "AW-G03FZ"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
