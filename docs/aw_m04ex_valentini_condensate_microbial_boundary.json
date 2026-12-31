@@ -1,0 +1,34 @@
+{
+  "id": "AW-M04EX",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Carla Maria Abido Valentini, Sandra Maria de Lima, Ricardo Augusto Moraes Zaque, Fernanda Silveira Carvalho de Souza, Priscila Machado Ferreira Albano, Gian Pietro Benevento",
+  "source": "https://periodicoscientificos.ufmt.br/ojs/index.php/biodiversidade/article/download/9401/6480/33437",
+  "publisher": "Biodiversidade 18(3) (2019), pp. 9, 13, 19–20; primary PDF Tables 5,11,12",
+  "rights": "Exact article redistribution terms unverified; facts and original calculations only.",
+  "access": "2026-12-31 ICT",
+  "reported_mean_L_h": 1.72,
+  "assumed_runtime_h_day": 12,
+  "reported_week_L": 103.2,
+  "reported_month_L": 2064,
+  "raw_2014_total_coliform_CFU_100mL": [
+    17,
+    196,
+    134,
+    "absent"
+  ],
+  "first_treated_total_coliform_CFU_100mL": [
+    "absent",
+    "absent",
+    70,
+    22
+  ],
+  "next_treated_total_coliform_CFU_100mL": [
+    "absent",
+    "absent",
+    "absent",
+    "absent"
+  ],
+  "qualified_delivery": null,
+  "accepted": null
+}

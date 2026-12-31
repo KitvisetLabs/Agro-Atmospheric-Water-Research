@@ -1,0 +1,20 @@
+{
+  "id": "AW-M02FM",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "S. Srivastava, A. Yadav",
+  "source": "https://link.springer.com/article/10.1007/s13201-018-0883-7",
+  "publisher": "Applied Water Science 9:3 (2019; online 2018), DOI 10.1007/s13201-018-0883-7, economic analysis section",
+  "rights": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ ; factual extraction and original calculations.",
+  "access": "2026-12-31 ICT",
+  "daily_L": 0.155,
+  "assumed_days": 365,
+  "annual_cost_INR": 1454.3,
+  "printed_annual_yield_L": 56.57,
+  "printed_INR_L": 25.7,
+  "capital_INR": 9300,
+  "rounded_CRF": 0.1468,
+  "printed_capital_annual_INR": 1365.4,
+  "actual_LCOW": null,
+  "accepted": null
+}

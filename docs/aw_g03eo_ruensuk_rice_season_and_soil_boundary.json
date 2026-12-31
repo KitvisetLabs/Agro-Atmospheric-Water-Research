@@ -1,0 +1,27 @@
+{
+  "id": "AW-G03EO",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Nittaya Ruensuk, Benjamas Rossopa, Chairat Channu, Kriskamol Paothong, Noppadol Prayoonsuk, Patcharaporn Rakchum, Chanate Malumpong",
+  "source": "https://li01.tci-thaijo.org/index.php/anres/article/download/249298/170422/1017002",
+  "publisher": "Agriculture and Natural Resources 55(1)119–130 (2021), DOI 10.34044/j.anres.2021.55.1.16, pp124,127,128",
+  "rights": "Publisher CC BY-NC-ND4.0 https://li01.tci-thaijo.org/index.php/anres/article/view/249298 ; facts and independent calculations only.",
+  "access": "2026-12-31 ICT",
+  "dry_AWD_total_m3_ha": [
+    5011,
+    6615
+  ],
+  "dry_Farmer_total_m3_ha": [
+    5177,
+    7900
+  ],
+  "wet_rain_m3_ha": [
+    4690,
+    12520
+  ],
+  "sites": 8,
+  "dry_qualitative_yield_gain_sites": 7,
+  "wet_water_comparison": null,
+  "local_aw_increment": null,
+  "accepted": null
+}

@@ -1564,3 +1564,10 @@ Next: metered energy and collection, matched surface/footprint and quality, pair
 - [AW-M03FP](docs/AW_M03FP_MUNOZ_GARCIA_TREE_DUTY_SCOPE.md) — Computers and Electronics in Agriculture (2013), institutional author paper PDF p7–8 https://oa.upm.es/21685/9/INVE_MEM_2013_145714_2.pdf; accepted null.
 - [AW-M04EW](docs/AW_M04EW_SCALIZE_CONDENSATE_HPC_SCOPE.md) — Open Engineering8 284–292 (2018), Methods and Results, UFG publisher copy; accepted null.
 - [AW-G03EN](docs/AW_G03EN_PUNYAWANSIRI_RICE_FOOTPRINT_BOUNDARY.md) — Interdisciplinary Research Review15(5)32–37 (2020), publisher abstract; accepted null.
+
+### R136 — Collection geometry, annual duty, chamber water boundary, microbial controls and rice season/soil
+- [AW-M01FK](docs/AW_M01FK_KUMAR_SAW_WOOD_AREA_SCOPE.md) — Desalination 367 (2015) 216–222, DOI 10.1016/j.desal.2015.04.009, publisher indexed primary text; accepted null.
+- [AW-M02FM](docs/AW_M02FM_SRIVASTAVA_SCHEFFLER_ANNUAL_DENOMINATOR.md) — Applied Water Science 9:3 (2019; online 2018), DOI 10.1007/s13201-018-0883-7, economic analysis section; accepted null.
+- [AW-M03FQ](docs/AW_M03FQ_AL_FARAYEDHI_CDD_CHAMBER_BOUNDARY.md) — Desalination 349 (2014) 60–67, DOI 10.1016/j.desal.2014.05.002, publisher primary snippets; accepted null.
+- [AW-M04EX](docs/AW_M04EX_VALENTINI_CONDENSATE_MICROBIAL_BOUNDARY.md) — Biodiversidade 18(3) (2019), pp. 9, 13, 19–20; primary PDF Tables 5,11,12; accepted null.
+- [AW-G03EO](docs/AW_G03EO_RUENSUK_RICE_SEASON_AND_SOIL_BOUNDARY.md) — Agriculture and Natural Resources 55(1)119–130 (2021), DOI 10.34044/j.anres.2021.55.1.16, pp124,127,128; accepted null.
