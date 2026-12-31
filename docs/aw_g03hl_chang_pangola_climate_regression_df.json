@@ -1,0 +1,29 @@
+{
+  "id": "AW-G03HL",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Chang, Yang, Hong, Shy, Hsu, Buu and King (2002)",
+  "source": "https://www.tari.gov.tw/scholars/100down/%E5%8F%B0%E8%BE%B2%E7%A0%94%E7%A9%B6/51-1/51-1-2.pdf#page=10",
+  "publisher": "Journal of Taiwan Agricultural Research 51(1) p24 summary and p20 Table3 discussion",
+  "rights": "Factual paraphrase only; reuse license not established; no article text or figures reproduced.",
+  "access": "2026-12-31 ICT",
+  "partition": "special_applied_agriculture",
+  "cuts": [
+    5,
+    6
+  ],
+  "predictors": 3,
+  "intercept": 1,
+  "site_dry_r2": 0.106,
+  "other_site_r2_above": 0.86,
+  "site_p_above": 0.05,
+  "pooled_fresh_r2": 0.854,
+  "pooled_p": 0.003,
+  "conditional_df": [
+    1,
+    2,
+    7
+  ],
+  "conditional_f": 13.648401826484017,
+  "accepted": null
+}

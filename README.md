@@ -1932,3 +1932,12 @@ Four original machine evidence packets and two additional agricultural service p
 - [AW-M04GN](docs/AW_M04GN_MENON_FOG_PH_STORAGE_MEASUREMENT_SCOPE.md) — original_machine; Journal of Applied Meteorology primary indexed text DOI 10.1175/1520-0450(2000)039<0887:CHACDS>2.0.CO;2; accepted null.
 - [AW-G03HI](docs/AW_G03HI_BRAR_RICE_PUDDLING_WATER_ECONOMIC_SCOPE.md) — special_applied_agriculture; Agricultural Water Management primary section snippets DOI 10.1016/j.agwat.2015.04.018, Table5 values quoted; accepted null.
 - [AW-G03HJ](docs/AW_G03HJ_CHEN_PANGOLA_POT_DAILY_WATER_FRESH_DRY_SCOPE.md) — special_applied_agriculture; TLRI primary R&D annual report p58 irrigation treatment and grass yield; accepted null.
+
+### R179 — independent machine and applied agricultural source gates
+Four original machine evidence packets and two additional agricultural service packets, no duplication; each retains separate evidence and acceptance null.
+- [AW-M01HB](docs/AW_M01HB_SHI_JANUS_PLA_LAYER_RATE.md) — original_machine; Carbohydrate Polymers 323:121369, publisher-indexed abstract; accepted null.
+- [AW-M02HD](docs/AW_M02HD_ANSARI_CONDENSATE_ALLOCATION_NOT_CAPTURE.md) — original_machine; Journal of Environmental Management 351:119917, author abstract indexed and DUT repository https://openscholar.dut.ac.za/items/998674ed-318c-4006-b3ec-1c22b19a8ea0/full; accepted null.
+- [AW-M03HH](docs/AW_M03HH_OSHIMA_FAM_Z02_ROTOR_SCOPE.md) — original_machine; Kagaku Kogaku Ronbunshu 32:518–523, J-STAGE indexed abstract; accepted null.
+- [AW-M04GO](docs/AW_M04GO_CINI_CLOUD_QUALITY_SECTION_CONFLICT.md) — original_machine; Atmospheric Research 61:311–334; primary PDF https://files01.core.ac.uk/download/pdf/41128705.pdf#page=1; accepted null.
+- [AW-G03HK](docs/AW_G03HK_XU_RICE_WATER_BUDGET_SCOPE_CONFLICT.md) — special_applied_agriculture; Food and Energy Security 9:e206, Table 1 and Figure 2 caption; accepted null.
+- [AW-G03HL](docs/AW_G03HL_CHANG_PANGOLA_CLIMATE_REGRESSION_DF.md) — special_applied_agriculture; Journal of Taiwan Agricultural Research 51(1) p24 summary and p20 Table3 discussion; accepted null.

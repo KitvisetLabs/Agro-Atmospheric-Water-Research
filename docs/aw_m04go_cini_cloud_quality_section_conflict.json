@@ -1,0 +1,37 @@
+{
+  "id": "AW-M04GO",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Cini, Prodi, Santachiara, Porcù, Bellandi, Stortini, Oppo, Udisti and Pantani (2002)",
+  "source": "https://doi.org/10.1016/S0169-8095(01)00139-9",
+  "publisher": "Atmospheric Research 61:311–334; primary PDF https://files01.core.ac.uk/download/pdf/41128705.pdf#page=1",
+  "rights": "Publisher all rights reserved; factual paraphrase only; no table or PDF reproduced.",
+  "access": "2026-12-31 ICT",
+  "partition": "original_machine",
+  "tic_ueq_l": [
+    640,
+    7476
+  ],
+  "ratio": 11.68125,
+  "abstract_ph": [
+    3.17,
+    6.22
+  ],
+  "conclusion_ph": [
+    3.21,
+    6.22
+  ],
+  "body_so4_no3_ueq_l": [
+    468,
+    301
+  ],
+  "conclusion_so4_no3_ueq_l": [
+    301,
+    468
+  ],
+  "hydrogen_activity_ratios": [
+    1122.018454301963,
+    1023.2929922807537
+  ],
+  "accepted": null
+}

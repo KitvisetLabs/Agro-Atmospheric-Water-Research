@@ -1,0 +1,18 @@
+{
+  "id": "AW-M01HB",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Shi, Liu, Chen, Tang, Yu and Fan (2024)",
+  "source": "https://doi.org/10.1016/j.carbpol.2023.121369",
+  "publisher": "Carbohydrate Polymers 323:121369, publisher-indexed abstract",
+  "rights": "Factual paraphrase only; reuse license not established; no article text or figures reproduced.",
+  "access": "2026-12-31 ICT",
+  "partition": "original_machine",
+  "rate_mg_cm2_h": 90.85,
+  "layers": 30,
+  "reported_increase_percent": 276,
+  "synthetic_area_cm2": 20,
+  "conditional_plain_rate": 24.16223404255319,
+  "synthetic_g_h": 1.817,
+  "accepted": null
+}

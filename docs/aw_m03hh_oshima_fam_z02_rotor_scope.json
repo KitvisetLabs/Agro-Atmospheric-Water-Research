@@ -1,0 +1,30 @@
+{
+  "id": "AW-M03HH",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Oshima, Yamazaki, Takewaki, Kakiuchi and Kodama (2006)",
+  "source": "https://doi.org/10.1252/kakoronbunshu.32.518",
+  "publisher": "Kagaku Kogaku Ronbunshu 32:518–523, J-STAGE indexed abstract",
+  "rights": "Factual paraphrase only; reuse license not established; no article text or figures reproduced.",
+  "access": "2026-12-31 ICT",
+  "partition": "original_machine",
+  "reported_increase_percent": [
+    11,
+    22
+  ],
+  "regen_c": [
+    50,
+    70
+  ],
+  "synthetic_baseline_kg": 1,
+  "synthetic_removed_kg": [
+    1.11,
+    1.22
+  ],
+  "synthetic_capture_fraction": 0.5,
+  "synthetic_collected_kg": [
+    0.555,
+    0.61
+  ],
+  "accepted": null
+}

@@ -1,0 +1,27 @@
+{
+  "id": "AW-G03HK",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Xu, Song, Wang, Xu, Chen, Xu, Zhang, Liu, Zhu, Rensing, Zhang and Yuan (2020)",
+  "source": "https://doi.org/10.1002/fes3.206",
+  "publisher": "Food and Energy Security 9:e206, Table 1 and Figure 2 caption",
+  "rights": "Factual paraphrase only; reuse license not established; no article text or figures reproduced.",
+  "access": "2026-12-31 ICT",
+  "partition": "special_applied_agriculture",
+  "cf_p45_grain_t_ha": 57.7,
+  "fawd15_p45_grain_t_ha": 60.8,
+  "cf_total_input_m3_ha": 56710,
+  "fawd15_total_input_m3_ha": 36850,
+  "reported_precip_m3_ha": 39370,
+  "n": 3,
+  "conditional_input_reduction": 0.3502027861047434,
+  "conditional_productivity_kg_m3": [
+    1.0174572385822607,
+    1.649932157394844
+  ],
+  "conditional_irr_residual_m3_ha": [
+    17340,
+    -2520
+  ],
+  "accepted": null
+}
