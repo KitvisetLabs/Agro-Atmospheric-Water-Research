@@ -1,0 +1,20 @@
+{
+  "id": "AW-M01GV",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Nguyen, Hoang, Hang and Guo (2024)",
+  "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11547937/",
+  "publisher": "Molecules primary full text DOI 10.3390/molecules29214978; §2.1–2.2, Figs.10–11",
+  "rights": "Factual paraphrase only; reuse license not established; no article text or figures reproduced.",
+  "access": "2026-12-31 ICT",
+  "partition": "original_machine",
+  "original_g_cm2_h": 0.25,
+  "single_g_cm2_h": 1.63,
+  "double_g_cm2_h": 2.09,
+  "source_approx_increase_pct": 27,
+  "computed_increase_pct": 28.22085889570552,
+  "area_cm2": 30,
+  "conditional_double_g_h": 62.7,
+  "actual_field": null,
+  "accepted": null
+}

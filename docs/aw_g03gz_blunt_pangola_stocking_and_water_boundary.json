@@ -1,0 +1,20 @@
+{
+  "id": "AW-G03GZ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "C. G. Blunt (1978)",
+  "source": "https://www.tropicalgrasslands.info/public/journals/4/Historic/Tropical%20Grasslands%20Journal%20archive/titles%20only/early%20vol%20pdfs/Vol%2012%20No%202/Vol%2012%20%5B2%5D%20Paper%203%20Blunt.pdf#page=3",
+  "publisher": "Tropical Grasslands primary archive pp90–93, independent 1973/74–1974/75 trial",
+  "rights": "Factual paraphrase only; reuse license not established; no article text or figures reproduced.",
+  "access": "2026-12-31 ICT",
+  "partition": "special_applied_agriculture",
+  "intercept_kg_steer_yr": 229,
+  "slope_kg_per_stocking_unit": 9.84,
+  "stocking_steers_ha": 11.5,
+  "conditional_steer_gain_kg_yr": 115.84,
+  "conditional_area_gain_kg_ha_yr": 1332.16,
+  "source_max_kg_ha_yr": 1330,
+  "net_evap_target_mm": 50,
+  "actual_irrigation_l": null,
+  "accepted": null
+}

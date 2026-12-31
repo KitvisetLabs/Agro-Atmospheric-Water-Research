@@ -1,0 +1,20 @@
+{
+  "id": "AW-M03HB",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Chai, Chen, Xie, Zhao and Dai (2022)",
+  "source": "https://www.sciencedirect.com/science/article/pii/S0360544222018813",
+  "publisher": "Energy primary indexed abstract/highlights DOI 10.1016/j.energy.2022.124983",
+  "rights": "Factual paraphrase only; reuse license not established; no article text or figures reproduced.",
+  "access": "2026-12-31 ICT",
+  "partition": "original_machine",
+  "moisture_kg_per_kwh": 1.12,
+  "conditional_kwh_per_kg": 0.8928571428571428,
+  "humidity_drop_g_per_kg_da": 10,
+  "synthetic_da_kg": 100,
+  "synthetic_water_removed_kg": 1,
+  "synthetic_condense_fraction": 0.5,
+  "synthetic_collected_kg": 0.5,
+  "actual_wall_kwh_per_l": null,
+  "accepted": null
+}

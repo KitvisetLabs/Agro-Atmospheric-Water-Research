@@ -1,0 +1,46 @@
+{
+  "id": "AW-G03GY",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Nguyen Van Chuong and Nguyen Anh Tu (2019 conference; 2018 trial)",
+  "source": "https://repositori.uin-alauddin.ac.id/23788/1/Proceeding%20Book%20of%20AASIC7-1.pdf#page=219",
+  "publisher": "AASIC7 primary conference paper Tables4–5 pp212–214",
+  "rights": "Factual paraphrase only; reuse license not established; no article text or figures reproduced.",
+  "access": "2026-12-31 ICT",
+  "partition": "special_applied_agriculture",
+  "source_grain_t_ha": [
+    8.1,
+    5.8,
+    6.8,
+    7.83
+  ],
+  "source_total_water_cm": [
+    118,
+    82.2,
+    87.2,
+    92.2
+  ],
+  "source_average_cm": [
+    117,
+    84.7,
+    89.7,
+    94.7
+  ],
+  "source_wue_kg_ha_cm": [
+    60.3,
+    69.9,
+    69.2,
+    68.9
+  ],
+  "recomputed_total_kg_ha_cm": [
+    68.64406779661017,
+    70.5596107055961,
+    77.98165137614679,
+    84.92407809110628
+  ],
+  "nt4_saving_total_pct": 21.864406779661017,
+  "source_abstract_application_cm": 4,
+  "source_methods_application_cm": 5,
+  "actual_matched_awg_l": null,
+  "accepted": null
+}

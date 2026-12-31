@@ -1772,3 +1772,12 @@ Four original machine evidence packets and two additional agricultural service p
 - [AW-M04GH](docs/AW_M04GH_ANDERSON_CLOUD_CONCENTRATION_LOADING.md) — original_machine; Atmospheric Environment primary abstract DOI 10.1016/S1352-2310(99)00193-4; accepted null.
 - [AW-G03GW](docs/AW_G03GW_BUENO_RICE_ADAPTATION_SCOPE.md) — special_applied_agriculture; Agricultural Water Management primary abstract DOI 10.1016/j.agwat.2010.08.015; accepted null.
 - [AW-G03GX](docs/AW_G03GX_JONES_PANGOLA_IRRIGATION_EXTRAPOLATION.md) — special_applied_agriculture; CSIRO Australian Journal of Experimental Agriculture primary abstract pp599–605; accepted null.
+
+### R173 — independent machine and applied agricultural source gates
+Four original machine evidence packets and two additional agricultural service packets, no duplication; each retains separate evidence and acceptance null.
+- [AW-M01GV](docs/AW_M01GV_NGUYEN_WAVE_BUMP_LAYER_DENOMINATOR.md) — original_machine; Molecules primary full text DOI 10.3390/molecules29214978; §2.1–2.2, Figs.10–11; accepted null.
+- [AW-M02GX](docs/AW_M02GX_KHAN_LATENT_CAPACITY_NOT_INPUT.md) — original_machine; Heriot-Watt author publication record/abstract IJERT 3(6) pp548–555; accepted null.
+- [AW-M03HB](docs/AW_M03HB_CHAI_SOLAR_DESICCANT_MOISTURE_SCOPE.md) — original_machine; Energy primary indexed abstract/highlights DOI 10.1016/j.energy.2022.124983; accepted null.
+- [AW-M04GI](docs/AW_M04GI_PLESSOW_CLOUD_LEAD_MEDIAN_SCOPE.md) — original_machine; Atmospheric Environment primary author PDF DOI 10.1016/S1352-2310(00)00134-5 Table1 pp370–371; accepted null.
+- [AW-G03GY](docs/AW_G03GY_CHUONG_RICE_WATER_PRODUCTIVITY_RESIDUAL.md) — special_applied_agriculture; AASIC7 primary conference paper Tables4–5 pp212–214; accepted null.
+- [AW-G03GZ](docs/AW_G03GZ_BLUNT_PANGOLA_STOCKING_AND_WATER_BOUNDARY.md) — special_applied_agriculture; Tropical Grasslands primary archive pp90–93, independent 1973/74–1974/75 trial; accepted null.

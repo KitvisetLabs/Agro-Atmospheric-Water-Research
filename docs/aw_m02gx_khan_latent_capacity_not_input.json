@@ -1,0 +1,19 @@
+{
+  "id": "AW-M02GX",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Khan, Wang and Al-Zubaidy (2014)",
+  "source": "https://researchportal.hw.ac.uk/en/publications/energy-recovery-through-the-condensate-of-air-conditioning-machin/",
+  "publisher": "Heriot-Watt author publication record/abstract IJERT 3(6) pp548–555",
+  "rights": "Institutional final version marked CC BY 4.0; factual paraphrase only.",
+  "access": "2026-12-31 ICT",
+  "partition": "original_machine",
+  "condensate_l_h": 368,
+  "rate_l_h_per_latent_kw": 1.5,
+  "conditional_latent_kw": 245.33333333333334,
+  "conditional_latent_kw_h_per_l": 0.6666666666666666,
+  "power_saving_pct": 18,
+  "cooling_saving_pct": 15,
+  "actual_electric_kwh_l": null,
+  "accepted": null
+}

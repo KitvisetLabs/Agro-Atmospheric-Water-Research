@@ -1,0 +1,26 @@
+{
+  "id": "AW-M04GI",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Plessow et al. (2001)",
+  "source": "https://www-docs.b-tu.de/ag-luftchemie-luftreinhaltung/public/pdf_rezPubli/BTU_LC_040.pdf#page=5",
+  "publisher": "Atmospheric Environment primary author PDF DOI 10.1016/S1352-2310(00)00134-5 Table1 pp370–371",
+  "rights": "Factual paraphrase only; reuse license not established; no article text or figures reproduced.",
+  "access": "2026-12-31 ICT",
+  "partition": "original_machine",
+  "pb_ug_l": [
+    1.97,
+    11,
+    84
+  ],
+  "pb_mg_l": [
+    0.00197,
+    0.011,
+    0.084
+  ],
+  "lwc_mg_m3_median": 548,
+  "pb_air_ng_m3_median": 6.51,
+  "conditional_product_ng_m3": 6.028,
+  "actual_paired_loading": null,
+  "accepted": null
+}
