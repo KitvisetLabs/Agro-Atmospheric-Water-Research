@@ -1,0 +1,19 @@
+{
+  "id": "AW-M01HF",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Bai, Chen, Chu, Zhang and Liu (2026)",
+  "source": "https://doi.org/10.1039/d6ra06775a",
+  "publisher": "RSC Advances 16:53307–53313, abstract, method and Fig7",
+  "rights": "CC BY 4.0 source article; factual paraphrase only.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "reported_peak_g_cm2_h": 4.3,
+  "reported_cycles": 20,
+  "projected_rate_kg_m2_h": 43,
+  "synthetic_projected_cm2": 10,
+  "conditional_peak_g_h": 43,
+  "humidifier_distance_cm": 10,
+  "fog_flow_cm_s_approx": 50,
+  "accepted": null
+}

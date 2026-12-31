@@ -1,0 +1,48 @@
+{
+  "id": "AW-G03HT",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Lucio Martínez and K.M. Sen (1970)",
+  "source": "https://static1.squarespace.com/static/5bb88ab5aadd347e10f9c704/t/5bcf0eb871c10b8fc62b8833/1540296387206/CFCS_1970_Vol.%2B8%2BSanto%2BDomingo%2C%2BDominican%2BRepublic.pdf#page=38",
+  "publisher": "Caribbean Food Crops Society 1970 vol8 p26 (PDF p38), distinct morphology study from prior grazing trial",
+  "rights": "Factual paraphrase only; reuse license not established; no article text or figures reproduced.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "ages_weeks": [
+    2,
+    20
+  ],
+  "dm_t_ha": [
+    0.4,
+    8.5
+  ],
+  "fresh_t_ha_es": [
+    1.6,
+    23.2
+  ],
+  "fresh_t_ha_en": [
+    1.6,
+    32.2
+  ],
+  "conditional_dm_fraction_at20": [
+    0.3663793103448276,
+    0.2639751552795031
+  ],
+  "reported_cp_pct": [
+    11.7,
+    3.9
+  ],
+  "reported_cp_production_t_ha": [
+    0.35,
+    0.46
+  ],
+  "conditional_cp_product_t_ha": [
+    0.0468,
+    0.3315
+  ],
+  "conditional_cp_residual_t_ha": [
+    0.3032,
+    0.1285
+  ],
+  "accepted": null
+}

@@ -1,0 +1,34 @@
+{
+  "id": "AW-M04GS",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Ge, Fan, Wang, Zhang, Wu, Shao and Zu (2022)",
+  "source": "https://doi.org/10.3389/fenvs.2022.1003669",
+  "publisher": "Frontiers in Environmental Science, four Donghai winter2020 events, Table1 and section3",
+  "rights": "CC BY article; factual paraphrase only.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "stage": [
+    "large",
+    "medium",
+    "small"
+  ],
+  "vwm_ph": [
+    7.08,
+    6.97,
+    6.5
+  ],
+  "reported_anion_cation_equiv_pct": [
+    97.8,
+    91.3,
+    77.1
+  ],
+  "conditional_missing_equiv_pct": [
+    2.2,
+    8.7,
+    22.9
+  ],
+  "conditional_h_small_to_large": 3.801893963205613,
+  "conditional_h_small_to_medium": 2.951209226666384,
+  "accepted": null
+}

@@ -1,0 +1,25 @@
+{
+  "id": "AW-M03HL",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Dehabadi, Fathieh, Wilson, Evitts and Simonson (2017)",
+  "source": "https://doi.org/10.1021/acssuschemeng.6b01296",
+  "publisher": "ACS Sustainable Chemistry & Engineering 5:221–231, primary abstract and Figs12–13 indexed excerpts",
+  "rights": "Factual paraphrase only; reuse license not established; no article text or figures reproduced.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "flow_l_min": [
+    10,
+    50
+  ],
+  "rpm": [
+    2,
+    20
+  ],
+  "reported_low_speed_reduction_pct": 15,
+  "reported_high_speed_diff_under_pct": 4,
+  "synthetic_low_flow_latent": 0.6,
+  "conditional_high_flow_latent": 0.51,
+  "conditional_moisture_transfer_ratio": 4.25,
+  "accepted": null
+}

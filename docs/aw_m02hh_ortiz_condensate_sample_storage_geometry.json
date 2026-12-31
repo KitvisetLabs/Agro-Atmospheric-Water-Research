@@ -1,0 +1,19 @@
+{
+  "id": "AW-M02HH",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Ortiz, Caldo, Souza, Calado and Nantes (2021)",
+  "source": "https://doi.org/10.34117/bjdv7n3-290",
+  "publisher": "Brazilian Journal of Development 7:25133–25142, primary abstract",
+  "rights": "Factual paraphrase only; reuse license not established; no article text or figures reproduced.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "sample_minutes": 30,
+  "author_nominal_pipe_mm": 100,
+  "approx_pipe_length_m": 1.5,
+  "conditional_inner_diameter_m": 0.1,
+  "conditional_cylinder_l": 11.780972450961725,
+  "synthetic_sample_l": 0.4,
+  "conditional_sample_rate_l_h": 0.8,
+  "accepted": null
+}

@@ -1,0 +1,44 @@
+{
+  "id": "AW-G03HS",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "ICAR–Indian Institute of Water Management (2024)",
+  "source": "https://iiwm.res.in/iiwmad/images/document/public-IIWM-AR-2024.pdf#page=52",
+  "publisher": "Annual Report 2024 p51 Table10, Mendhasal research farm kharif",
+  "rights": "Factual paraphrase only; reuse license not established; no article text or figures reproduced.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "treatments": [
+    "PTR-CF",
+    "PTR-AWD",
+    "SRI",
+    "DSR"
+  ],
+  "grain_kg_ha": [
+    5187.5,
+    4800,
+    6087.5,
+    4512.5
+  ],
+  "water_er_plus_ir_mm": [
+    1036.2,
+    976.2,
+    876.2,
+    786.2
+  ],
+  "derived_kg_m3": [
+    0.5006272920285659,
+    0.49170251997541486,
+    0.6947614699840219,
+    0.5739633680997202
+  ],
+  "printed_wp": [
+    0.5,
+    0.49,
+    0.7,
+    0.57
+  ],
+  "conditional_awd_water_reduction": 0.05790387955993059,
+  "conditional_awd_yield_reduction": 0.07469879518072287,
+  "accepted": null
+}

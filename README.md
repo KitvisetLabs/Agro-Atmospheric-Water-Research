@@ -1968,3 +1968,12 @@ Four original machine evidence packets and two additional agricultural service p
 - [AW-M04GR](docs/AW_M04GR_FISAK_RIME_FOG_ION_SUM_UNBALANCED_SAMPLING.md) — original_machine; Soil & Water Research 3:S68–S73, Table2 pS71 and methods pS70; https://swr.agriculturejournals.cz/pdfs/swr/2008/10/15.pdf; accepted null.
 - [AW-G03HQ](docs/AW_G03HQ_MORSHED_RICE_TOTAL_WATER_AND_YIELD_CONFLICT.md) — special_applied_agriculture; International Journal of Agriculture Environment and Food Sciences 7:778–784, Tables6–8 p782; accepted null.
 - [AW-G03HR](docs/AW_G03HR_BALBUENA_PANGOLA_GRAZING_INTERVAL_SCOPE.md) — special_applied_agriculture; Caribbean Food Crops Society 1970 vol8, p25 (PDF p37) bilingual field experiment; accepted null.
+
+### R183 — independent machine and applied agricultural source gates
+Four original machine evidence packets and two additional agricultural service packets, no duplication; each retains separate evidence and acceptance null. R163 correction and R179–R182 source contradictions remain historical and unresolved as documented.
+- [AW-M01HF](docs/AW_M01HF_BAI_FOG_PROJECTED_AREA_CYCLE_SCOPE.md) — original_machine; RSC Advances 16:53307–53313, abstract, method and Fig7; accepted null.
+- [AW-M02HH](docs/AW_M02HH_ORTIZ_CONDENSATE_SAMPLE_STORAGE_GEOMETRY.md) — original_machine; Brazilian Journal of Development 7:25133–25142, primary abstract; accepted null.
+- [AW-M03HL](docs/AW_M03HL_DEHABADI_STARCH_FLOW_EFFECTIVENESS_SCOPE.md) — original_machine; ACS Sustainable Chemistry & Engineering 5:221–231, primary abstract and Figs12–13 indexed excerpts; accepted null.
+- [AW-M04GS](docs/AW_M04GS_GE_DONGHAI_FOG_SIZE_PH_AND_ION_BALANCE.md) — original_machine; Frontiers in Environmental Science, four Donghai winter2020 events, Table1 and section3; accepted null.
+- [AW-G03HS](docs/AW_G03HS_ICAR2024_RICE_FIELD_TOTAL_WATER_PRODUCTIVITY.md) — special_applied_agriculture; Annual Report 2024 p51 Table10, Mendhasal research farm kharif; accepted null.
+- [AW-G03HT](docs/AW_G03HT_MARTINEZ_SEN_PANGOLA_BILINGUAL_YIELD_CONFLICT.md) — special_applied_agriculture; Caribbean Food Crops Society 1970 vol8 p26 (PDF p38), distinct morphology study from prior grazing trial; accepted null.
