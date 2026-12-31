@@ -1,0 +1,25 @@
+{
+  "id": "AW-M04HB",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Wei Sun et al.",
+  "source": "https://doi.org/10.1029/2023JD040355",
+  "publisher": "JGR Atmospheres 129(7), 2024, indexed publisher abstract",
+  "rights": "Factual paraphrase only; reuse license not established; no article text or figures reproduced.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "dataset_doi": "https://doi.org/10.5281/zenodo.10077435",
+  "cloud_mg_c_l": [
+    6.27,
+    8.54
+  ],
+  "aerosol_ug_c_m3": [
+    0.6,
+    1.37
+  ],
+  "characteristic_molecules": 37,
+  "synthetic_liquid_l": 5,
+  "raw_dataset_retrieved": false,
+  "local_quality": null,
+  "accepted": null
+}

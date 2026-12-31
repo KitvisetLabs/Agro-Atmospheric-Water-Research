@@ -1,0 +1,21 @@
+{
+  "id": "AW-M03HU",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Jie Yan; Jiqing Lu; Tian Bai; Lin Li; Zhaoxuan Niu; Yiying Yue; Wanli Cheng; Guangping Han; Orlando J. Rojas",
+  "source": "https://doi.org/10.1002/adfm.202524104",
+  "publisher": "Advanced Functional Materials, first published 2025-12-17, abstract and Fig6 scope",
+  "rights": "CC BY 4.0 article; factual paraphrase, no figures reproduced.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "uptake_g_g": 1.81,
+  "uptake_relative": 1.94,
+  "thermal_efficiency": 0.484,
+  "indoor_yield_ratio": 1.49,
+  "outdoor_g": 66.15,
+  "outdoor_cycles": 10,
+  "outdoor_ml_m2": 1439.04,
+  "outdoor_gain": 0.317,
+  "actual_local_l": null,
+  "accepted": null
+}

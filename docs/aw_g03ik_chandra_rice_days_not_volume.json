@@ -1,0 +1,28 @@
+{
+  "id": "AW-G03IK",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Soumi Chandra; Roderick M. Rejesus; Jose M. Yorobe",
+  "source": "https://doi.org/10.1111/1467-8489.70080",
+  "publisher": "Australian Journal of Agricultural and Resource Economics 70(1) 147–164 (2026), Tables2–3",
+  "rights": "Factual paraphrase only; reuse license not established; no article text or figures reproduced.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "encourage_days": 9.392,
+  "encourage_yield_kg_ha": 878.3,
+  "n_days": 810,
+  "n_yield": 797,
+  "stream_days": [
+    6.17,
+    14.74,
+    7.053
+  ],
+  "stream_n": [
+    155,
+    267,
+    388
+  ],
+  "actual_water_volume": null,
+  "actual_awg_increment": null,
+  "accepted": null
+}

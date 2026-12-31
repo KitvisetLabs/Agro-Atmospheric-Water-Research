@@ -1,0 +1,53 @@
+{
+  "id": "AW-G03IL",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Jose Rodriguez; Edmundo Rivera; Jose Vicente-Chandler",
+  "source": "https://revistas.upr.edu/index.php/jaupr/article/download/10238/8570/9829#page=4",
+  "publisher": "Journal of Agriculture of University of Puerto Rico, pp238–239, rainfall tabulation and Table1 (1974–76 trial)",
+  "rights": "Factual paraphrase only; reuse license not established; no article text or figures reproduced.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "rain_y1_mm": [
+    238,
+    488,
+    250,
+    149,
+    154,
+    21,
+    141,
+    56,
+    53,
+    24,
+    74,
+    178
+  ],
+  "rain_y2_mm": [
+    183,
+    201,
+    173,
+    280,
+    97,
+    119,
+    130,
+    145,
+    78,
+    35,
+    35,
+    96
+  ],
+  "printed_totals_mm": [
+    1826,
+    1672
+  ],
+  "printed_mean_mm": 1749,
+  "pangola_yields_kg_ha_year": [
+    10070,
+    10580
+  ],
+  "printed_mean_yield": 10330,
+  "adjacent_estimate": 12170,
+  "actual_irrigation_mm": null,
+  "actual_awg_increment": null,
+  "accepted": null
+}

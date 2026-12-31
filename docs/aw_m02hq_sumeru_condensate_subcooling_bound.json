@@ -1,0 +1,21 @@
+{
+  "id": "AW-M02HQ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Kasni Sumeru; Triaji Pangripto Pramudantoro; Andriyanto Setyawan",
+  "source": "https://doi.org/10.1051/matecconf/201819708002",
+  "publisher": "MATEC Web of Conferences 197, 08002 (2018), abstract and results pp3–4",
+  "rights": "CC BY 4.0 article; factual paraphrase, no figures reproduced.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "pdf": "https://www.matec-conferences.org/articles/matecconf/pdf/2018/56/matecconf_aasec2018_08002.pdf#page=1",
+  "capacity_gain": 0.112,
+  "power_reduction": 0.059,
+  "cop_gain_printed": 0.164,
+  "capacity_delta_w": 300,
+  "outlet_temp_delta_c": 2.7,
+  "discharge_delta_c": 7.6,
+  "nominal_compressor_kw": 0.75,
+  "actual_net_water_l": null,
+  "accepted": null
+}

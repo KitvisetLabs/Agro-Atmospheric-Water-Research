@@ -1,0 +1,17 @@
+{
+  "id": "AW-M01HO",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Mojtaba Zarei; Bahram Dabir; Nima Esmaeilian; David M. Warsinger",
+  "source": "https://doi.org/10.1016/j.jwpe.2025.106950",
+  "publisher": "Journal of Water Process Engineering 70, 106950 (2025), indexed publisher abstract",
+  "rights": "Factual paraphrase only; reuse license not established; no article text or figures reproduced.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "dew_mg_cm2_h": 55,
+  "fog_mg_cm2_h": 3055,
+  "dew_efficiency": 0.72,
+  "fog_efficiency": 0.45,
+  "local_flux": null,
+  "accepted": null
+}

@@ -2049,3 +2049,12 @@ Four original machine evidence packets and two additional agricultural service p
 - [AW-M04HA](docs/AW_M04HA_GIULIANELLI_FOG_DISSOLVED_SUSPENDED.md) — original_machine; Atmospheric Environment 98 (2014), abstract publisher/author indexed; accepted null.
 - [AW-G03II](docs/AW_G03II_WU_DRIP_RICE_IRRIGATION_MATCH.md) — special_applied_agriculture; Water Practice & Technology (2026), publisher indexed article abstract/results; accepted null.
 - [AW-G03IJ](docs/AW_G03IJ_CHEVALLIER_PANGOLA_TOTAL_WATER_SCOPE.md) — special_applied_agriculture; Applied Soil Ecology 16 (2001), p13 §2.2 and abstract; accepted null.
+
+### R192 — independent machine and applied agricultural source gates
+Four original machine evidence packets and two additional agricultural service packets, no duplication; each retains separate evidence and acceptance null. R163 correction and R179–R191 source contradictions remain historical and unresolved as documented.
+- [AW-M01HO](docs/AW_M01HO_ZAREI_FOG_DEW_FEED_BOUND.md) — original_machine; Journal of Water Process Engineering 70, 106950 (2025), indexed publisher abstract; accepted null.
+- [AW-M02HQ](docs/AW_M02HQ_SUMERU_CONDENSATE_SUBCOOLING_BOUND.md) — original_machine; MATEC Web of Conferences 197, 08002 (2018), abstract and results pp3–4; accepted null.
+- [AW-M03HU](docs/AW_M03HU_YAN_LIGNIN_INTERLAYER_AREA.md) — original_machine; Advanced Functional Materials, first published 2025-12-17, abstract and Fig6 scope; accepted null.
+- [AW-M04HB](docs/AW_M04HB_SUN_CLOUD_WSOC_PHASE_DENOMINATORS.md) — original_machine; JGR Atmospheres 129(7), 2024, indexed publisher abstract; accepted null.
+- [AW-G03IK](docs/AW_G03IK_CHANDRA_RICE_DAYS_NOT_VOLUME.md) — special_applied_agriculture; Australian Journal of Agricultural and Resource Economics 70(1) 147–164 (2026), Tables2–3; accepted null.
+- [AW-G03IL](docs/AW_G03IL_RODRIGUEZ_PANGOLA_RAINFALL_RESIDUAL.md) — special_applied_agriculture; Journal of Agriculture of University of Puerto Rico, pp238–239, rainfall tabulation and Table1 (1974–76 trial); accepted null.
