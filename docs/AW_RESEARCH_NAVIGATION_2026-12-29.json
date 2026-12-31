@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "7d2f3c17a007b16148e0f99e39fad996d3a9dbae",
-  "coverage": "897 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "96011eb2ab8426dd6cc7f3189babe7ea7ad5db24",
+  "coverage": "903 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -10801,6 +10801,84 @@
       ],
       "scripts": [
         "scripts/aw_g03fl_pangola_farm_nutrient_yield_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01GC",
+      "program": "AW-M01",
+      "document": "docs/AW_M01GC_FOG_PROTOTYPE_TO_INSTALLED_SCALE.md",
+      "records": [
+        "docs/aw_m01gc_fog_prototype_to_installed_scale.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01gc_fog_prototype_to_installed_scale.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02GE",
+      "program": "AW-M02",
+      "document": "docs/AW_M02GE_CONDENSATE_CENSUS_UNIT_HOURS.md",
+      "records": [
+        "docs/aw_m02ge_condensate_census_unit_hours.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02ge_condensate_census_unit_hours.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03GI",
+      "program": "AW-M03",
+      "document": "docs/AW_M03GI_DESICCANT_EFFECTIVENESS_SCOPE.md",
+      "records": [
+        "docs/aw_m03gi_desiccant_effectiveness_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03gi_desiccant_effectiveness_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04FP",
+      "program": "AW-M04",
+      "document": "docs/AW_M04FP_FOG_FOUR_SITE_DILUTION.md",
+      "records": [
+        "docs/aw_m04fp_fog_four_site_dilution.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04fp_fog_four_site_dilution.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03FM",
+      "program": "AW-G03",
+      "document": "docs/AW_G03FM_RICE_FREE_CHANNEL_PRICE_SCOPE.md",
+      "records": [
+        "docs/aw_g03fm_rice_free_channel_price_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03fm_rice_free_channel_price_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03FN",
+      "program": "AW-G03",
+      "document": "docs/AW_G03FN_CP_PANGOLA_SPLIT_N_CONFOUND.md",
+      "records": [
+        "docs/aw_g03fn_cp_pangola_split_n_confound.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03fn_cp_pangola_split_n_confound.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -29737,6 +29815,157 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01gc_fog_prototype_to_installed_scale.json",
+      "blob": "39c33c63850ed8a3b26cdca68f413547c3d49ef2",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "candidate_sites",
+        "installed_collectors",
+        "prototype_area_m2",
+        "large_area_m2",
+        "prototype_vessel_L",
+        "reported_scaled_max_L_day",
+        "reported_month_daily_L",
+        "reported_month_total_L",
+        "actual_full_scale_daily_L",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02ge_condensate_census_unit_hours.json",
+      "blob": "6c5c80396e13cbc7d8dcd2d34031a6ee7b25ef4a",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "building_counts",
+        "units_per_building",
+        "runtime_hours",
+        "row_volumes_L",
+        "printed_units",
+        "calculated_units",
+        "calculated_unit_hours",
+        "printed_total_L",
+        "assumed_demand_L_d",
+        "actual_metered_aggregate_L",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03gi_desiccant_effectiveness_scope.json",
+      "blob": "4fa92db14ed88c627c1cf2237deb0371c49d71af",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "dehumidification_effectiveness",
+        "humidification_effectiveness",
+        "air_mass_flow_kg_s",
+        "conditional_serial_product",
+        "actual_water_recovery",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04fp_fog_four_site_dilution.json",
+      "blob": "4c0534e8163bb3ca7c0181aa229276e56d7eb57b",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "sites",
+        "site_altitude_m",
+        "pH_bounds",
+        "major_ion_equivalent_share_lower_bound",
+        "conditional_activity_ratio",
+        "qualified_batch",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03fm_rice_free_channel_price_scope.json",
+      "blob": "6be48398b95d9178fc4aae759adcf1b8265d4204",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "paired_farms",
+        "plots_per_farm",
+        "reported_yield_gain",
+        "reported_net_profit_gain_THB_ha",
+        "conditional_THB_rai",
+        "reported_channel_cash_tariff",
+        "actual_avoided_water_cost_THB",
+        "actual_water_L",
+        "actual_AWG_L",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03fn_cp_pangola_split_n_confound.json",
+      "blob": "60299b9e045d0b9bb2d99901493c2e7d7abf8f39",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "crop",
+        "blocks",
+        "N_sources",
+        "application_treatments",
+        "subplot_area_m2",
+        "N18_two_split_DM60_kg_rai",
+        "N18_one_DM60_kg_rai",
+        "N18_split_gain_pct",
+        "actual_irrigation_L",
+        "actual_marginal_AWG_L",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -32439,7 +32668,25 @@
     "scripts/aw_g03fk_thai_dry_rice_irrigation_cost_scope.test.mjs": "646f519be5a1c642d82c2236133089b4b4698147",
     "docs/aw_g03fl_pangola_farm_nutrient_yield_scope.json": "a972c8c8386566f2ae052719231958b14e7f98d8",
     "docs/AW_G03FL_PANGOLA_FARM_NUTRIENT_YIELD_SCOPE.md": "f6340a94092965dfbbcc5354e6f165ad6d156967",
-    "scripts/aw_g03fl_pangola_farm_nutrient_yield_scope.test.mjs": "e30c1b0762f361ae4b2336ade933bffb3adccd3c"
+    "scripts/aw_g03fl_pangola_farm_nutrient_yield_scope.test.mjs": "e30c1b0762f361ae4b2336ade933bffb3adccd3c",
+    "docs/aw_m01gc_fog_prototype_to_installed_scale.json": "39c33c63850ed8a3b26cdca68f413547c3d49ef2",
+    "docs/AW_M01GC_FOG_PROTOTYPE_TO_INSTALLED_SCALE.md": "2ab20454f2b42881c22eddd1a934976d9578af08",
+    "scripts/aw_m01gc_fog_prototype_to_installed_scale.test.mjs": "221a7e72c4fc0c0420f9cab08516107bbe164e8e",
+    "docs/aw_m02ge_condensate_census_unit_hours.json": "6c5c80396e13cbc7d8dcd2d34031a6ee7b25ef4a",
+    "docs/AW_M02GE_CONDENSATE_CENSUS_UNIT_HOURS.md": "1cfa59ac46405a5a52471bd2a347779052d977f3",
+    "scripts/aw_m02ge_condensate_census_unit_hours.test.mjs": "354bd233d603cb3d9b8565de7755894d3b16c340",
+    "docs/aw_m03gi_desiccant_effectiveness_scope.json": "4fa92db14ed88c627c1cf2237deb0371c49d71af",
+    "docs/AW_M03GI_DESICCANT_EFFECTIVENESS_SCOPE.md": "d41d992c801add0c19b991488ca8f8f9a0b16673",
+    "scripts/aw_m03gi_desiccant_effectiveness_scope.test.mjs": "b0fb330ba2e83ccc8dabf2f969700902e5cbb89e",
+    "docs/aw_m04fp_fog_four_site_dilution.json": "4c0534e8163bb3ca7c0181aa229276e56d7eb57b",
+    "docs/AW_M04FP_FOG_FOUR_SITE_DILUTION.md": "d0e528c471a8a39a1816343e4cafd13a93096b0b",
+    "scripts/aw_m04fp_fog_four_site_dilution.test.mjs": "fd8eae777afd3872ecd6f2594a41dec99dc8f404",
+    "docs/aw_g03fm_rice_free_channel_price_scope.json": "6be48398b95d9178fc4aae759adcf1b8265d4204",
+    "docs/AW_G03FM_RICE_FREE_CHANNEL_PRICE_SCOPE.md": "8e20c468e0a1113317f141a58b39a9fafb164d94",
+    "scripts/aw_g03fm_rice_free_channel_price_scope.test.mjs": "e08a64bd2a9ebdedb53561ecf76d642413e0ff7d",
+    "docs/aw_g03fn_cp_pangola_split_n_confound.json": "60299b9e045d0b9bb2d99901493c2e7d7abf8f39",
+    "docs/AW_G03FN_CP_PANGOLA_SPLIT_N_CONFOUND.md": "1ad48d568ffad497fd7f76d5bd8f533663804727",
+    "scripts/aw_g03fn_cp_pangola_split_n_confound.test.mjs": "8998351aea465b55dc92c697a027e0b7c90c9c21"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -32490,6 +32737,19 @@
     "special_applied_agriculture": [
       "AW-G03FK",
       "AW-G03FL"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r154": {
+    "original_machine": [
+      "AW-M01GC",
+      "AW-M02GE",
+      "AW-M03GI",
+      "AW-M04FP"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03FM",
+      "AW-G03FN"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
