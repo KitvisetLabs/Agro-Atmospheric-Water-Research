@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "21a306b46f36d680f0af820c21be9a2273e04b63",
-  "coverage": "957 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "8908302e96dc2af213a973af99d604795c38a73c",
+  "coverage": "963 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -11581,6 +11581,84 @@
       ],
       "scripts": [
         "scripts/aw_g03gf_pangola_cut_height_rainfall_confound.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01GM",
+      "program": "AW-M01",
+      "document": "docs/AW_M01GM_FOG_WETTABILITY_REGIME_REVERSAL.md",
+      "records": [
+        "docs/aw_m01gm_fog_wettability_regime_reversal.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01gm_fog_wettability_regime_reversal.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02GO",
+      "program": "AW-M02",
+      "document": "docs/AW_M02GO_CONDENSATE_SCHOOL_CAPTURE_DENOMINATOR.md",
+      "records": [
+        "docs/aw_m02go_condensate_school_capture_denominator.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02go_condensate_school_capture_denominator.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03GS",
+      "program": "AW-M03",
+      "document": "docs/AW_M03GS_SILICA_SHELF_REGENERATION_ENERGY_OPTIMUM_SCOPE.md",
+      "records": [
+        "docs/aw_m03gs_silica_shelf_regeneration_energy_optimum_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03gs_silica_shelf_regeneration_energy_optimum_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04FZ",
+      "program": "AW-M04",
+      "document": "docs/AW_M04FZ_FOG_SOIL_PH_MATRIX_NOT_QUALITY.md",
+      "records": [
+        "docs/aw_m04fz_fog_soil_ph_matrix_not_quality.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04fz_fog_soil_ph_matrix_not_quality.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03GG",
+      "program": "AW-G03",
+      "document": "docs/AW_G03GG_RICE_STUBBLE_AWD_WATER_PRODUCTIVITY_AGGREGATION.md",
+      "records": [
+        "docs/aw_g03gg_rice_stubble_awd_water_productivity_aggregation.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03gg_rice_stubble_awd_water_productivity_aggregation.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03GH",
+      "program": "AW-G03",
+      "document": "docs/AW_G03GH_PANGOLA_IRRIGATED_FORAGE_SPECIES_SCOPE.md",
+      "records": [
+        "docs/aw_g03gh_pangola_irrigated_forage_species_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03gh_pangola_irrigated_forage_species_scope.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -31972,6 +32050,170 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01gm_fog_wettability_regime_reversal.json",
+      "blob": "3097049b435a3bf0378f4df9df476a31dd34414f",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "mesh20_advance_deg",
+        "mesh20_recede_deg",
+        "mesh40_advance_deg",
+        "mesh40_recede_deg",
+        "hysteresis_deg",
+        "theoretical_aero_percent",
+        "aero_difference_pp",
+        "atmospheric_observation_minutes",
+        "industrial_observation_minutes",
+        "industrial_peak_deg",
+        "actual_qualified_l",
+        "actual_lcow",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02go_condensate_school_capture_denominator.json",
+      "blob": "a6620e8789f4d12aab38591cce47d1dbe1621b83",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "units",
+        "rooms",
+        "window_h",
+        "approx_collected_l",
+        "approx_drainage_installation_brl",
+        "conditional_l_unit_h",
+        "conditional_brl_per_capacity_l",
+        "alternate_generic_rate_l_h",
+        "alternate_generic_hours",
+        "alternate_generic_l",
+        "actual_month_l",
+        "actual_eligible_l",
+        "actual_lcow",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03gs_silica_shelf_regeneration_energy_optimum_scope.json",
+      "blob": "0f487eb1b21adf5cac3a4ae4721ceaf61ea47e5a",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "temperature_c_range",
+        "velocity_m_s_range",
+        "shelves",
+        "reported_min_energy_at",
+        "rest_min",
+        "synthetic_flow_area_m2",
+        "synthetic_hours",
+        "synthetic_air_volume_m3",
+        "actual_energy_kwh",
+        "actual_recovered_l",
+        "actual_lcow",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04fz_fog_soil_ph_matrix_not_quality.json",
+      "blob": "dc37306ffeee30f374a91f6ebafadb1824878bc6",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "fog_mean_ph",
+        "soil_ph",
+        "ph_difference",
+        "activity_proxy_fog",
+        "activity_proxy_soil",
+        "activity_proxy_ratio",
+        "actual_fog_total_acidity",
+        "actual_soil_fog_mixing_ph",
+        "actual_qualified_water",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03gg_rice_stubble_awd_water_productivity_aggregation.json",
+      "blob": "f5624c558163ea748b9fe13c09014f19a5819afd",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "S1_water_m3_ha",
+        "S2_water_m3_ha",
+        "water_reduction",
+        "grain_Mg_ha",
+        "reported_productivity_kg_m3",
+        "ratio_of_treatment_means_kg_m3",
+        "actual_irrigation_only_reduction",
+        "actual_awg_l",
+        "actual_lcow",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03gh_pangola_irrigated_forage_species_scope.json",
+      "blob": "ca67e5c72ef8a69cb4df4b2c57ca56971f631351",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "source_species",
+        "dry_forage_lb_acre_year",
+        "pangola_kg_rai_year",
+        "pangola_napier_ratio",
+        "pangola_guinea_ratio",
+        "actual_water_input_l",
+        "actual_pangola_water_productivity",
+        "actual_marginal_awg_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -34854,7 +35096,25 @@
     "scripts/aw_g03ge_rice_biochar_awd_total_water_cost_bound.test.mjs": "e69aeb6ec693a06a05eae812975484fd884b6dbb",
     "docs/aw_g03gf_pangola_cut_height_rainfall_confound.json": "b76f5e7ae18b152ab9922bd96a99c30853e083a1",
     "docs/AW_G03GF_PANGOLA_CUT_HEIGHT_RAINFALL_CONFOUND.md": "be50f40232c7a50d2f90efda9adda4da86fe6f33",
-    "scripts/aw_g03gf_pangola_cut_height_rainfall_confound.test.mjs": "a6bb4dffb5f1ff370f6b3853467caabd6e7b44b1"
+    "scripts/aw_g03gf_pangola_cut_height_rainfall_confound.test.mjs": "a6bb4dffb5f1ff370f6b3853467caabd6e7b44b1",
+    "docs/aw_m01gm_fog_wettability_regime_reversal.json": "3097049b435a3bf0378f4df9df476a31dd34414f",
+    "docs/AW_M01GM_FOG_WETTABILITY_REGIME_REVERSAL.md": "39e88df3130e87d464eee4fbbe5aa860857fd7bc",
+    "scripts/aw_m01gm_fog_wettability_regime_reversal.test.mjs": "353e2f5de1a4cf06fb306e260f69ba7b63bbc497",
+    "docs/aw_m02go_condensate_school_capture_denominator.json": "a6620e8789f4d12aab38591cce47d1dbe1621b83",
+    "docs/AW_M02GO_CONDENSATE_SCHOOL_CAPTURE_DENOMINATOR.md": "8ec08072a758e8cbab168a4972db9f17abeca0fe",
+    "scripts/aw_m02go_condensate_school_capture_denominator.test.mjs": "227f1a890d46bb61c31dcc13d2e436ac864d1a98",
+    "docs/aw_m03gs_silica_shelf_regeneration_energy_optimum_scope.json": "0f487eb1b21adf5cac3a4ae4721ceaf61ea47e5a",
+    "docs/AW_M03GS_SILICA_SHELF_REGENERATION_ENERGY_OPTIMUM_SCOPE.md": "79eab0704276793aea166ce3540e8de33686623f",
+    "scripts/aw_m03gs_silica_shelf_regeneration_energy_optimum_scope.test.mjs": "ea0108d72fed08429f984b6b2180031fdae70fb2",
+    "docs/aw_m04fz_fog_soil_ph_matrix_not_quality.json": "dc37306ffeee30f374a91f6ebafadb1824878bc6",
+    "docs/AW_M04FZ_FOG_SOIL_PH_MATRIX_NOT_QUALITY.md": "0585f5880feb5e16dd70df8a18d7af0c067e797b",
+    "scripts/aw_m04fz_fog_soil_ph_matrix_not_quality.test.mjs": "596244a6502a027fd58a6b3c0c5449549ea6f2e9",
+    "docs/aw_g03gg_rice_stubble_awd_water_productivity_aggregation.json": "f5624c558163ea748b9fe13c09014f19a5819afd",
+    "docs/AW_G03GG_RICE_STUBBLE_AWD_WATER_PRODUCTIVITY_AGGREGATION.md": "813e65e46d1570b9c058d8c37da89694a96a44b1",
+    "scripts/aw_g03gg_rice_stubble_awd_water_productivity_aggregation.test.mjs": "9385f1877e69daae1bbfeb9907b892802ae87352",
+    "docs/aw_g03gh_pangola_irrigated_forage_species_scope.json": "ca67e5c72ef8a69cb4df4b2c57ca56971f631351",
+    "docs/AW_G03GH_PANGOLA_IRRIGATED_FORAGE_SPECIES_SCOPE.md": "28fe202ec198e813f5285ba9bb43f386edf40637",
+    "scripts/aw_g03gh_pangola_irrigated_forage_species_scope.test.mjs": "be6d97f0e031f4bc8f1a80959ba9e220c2b482a6"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -35045,5 +35305,18 @@
     "corrected_record": "b85ee0ccf234396ee6faadfe6936e098b153942f",
     "source_ci_failure": 52978198650,
     "reason": "Printed source 2150.85 versus recomputed 2120.85 L/day; retained both and corrected derived row arithmetic. No new source count."
+  },
+  "research_partition_r164": {
+    "original_machine": [
+      "AW-M01GM",
+      "AW-M02GO",
+      "AW-M03GS",
+      "AW-M04FZ"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03GG",
+      "AW-G03GH"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
 }
