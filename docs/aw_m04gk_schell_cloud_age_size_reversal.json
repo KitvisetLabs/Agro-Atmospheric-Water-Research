@@ -1,0 +1,25 @@
+{
+  "id": "AW-M04GK",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Schell et al. (1997)",
+  "source": "https://www.sciencedirect.com/science/article/pii/S1352231096002865",
+  "publisher": "Atmospheric Environment primary indexed abstract DOI 10.1016/S1352-2310(96)00286-5",
+  "rights": "Factual paraphrase only; reuse license not established; no article text or figures reproduced.",
+  "access": "2026-12-31 ICT",
+  "partition": "original_machine",
+  "collector_stages": 2,
+  "synthetic_small_volume_share": 0.8,
+  "synthetic_young_conc_mg_l": [
+    2,
+    10
+  ],
+  "synthetic_aged_conc_mg_l": [
+    10,
+    2
+  ],
+  "synthetic_young_pooled_mg_l": 3.6,
+  "synthetic_aged_pooled_mg_l": 8.4,
+  "actual_paired_assay": null,
+  "accepted": null
+}

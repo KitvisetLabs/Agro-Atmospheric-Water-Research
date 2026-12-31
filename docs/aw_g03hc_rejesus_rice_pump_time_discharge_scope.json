@@ -1,0 +1,33 @@
+{
+  "id": "AW-G03HC",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Rejesus, Palis, Rodriguez, Lampayan and Bouman (2011)",
+  "source": "https://www.sciencedirect.com/science/article/pii/S0306919210001405",
+  "publisher": "Food Policy primary indexed abstract DOI 10.1016/j.foodpol.2010.11.026",
+  "rights": "Factual paraphrase only; reuse license not established; no article text or figures reproduced.",
+  "access": "2026-12-31 ICT",
+  "partition": "special_applied_agriculture",
+  "source_time_reduction_fraction": 0.38,
+  "synthetic_baseline_h": 100,
+  "synthetic_awd_h": 62,
+  "synthetic_baseline_l_h": 100,
+  "synthetic_awd_l_h": [
+    100,
+    150,
+    200
+  ],
+  "synthetic_baseline_l": 10000,
+  "synthetic_awd_l": [
+    6200,
+    9300,
+    12400
+  ],
+  "synthetic_changes_l": [
+    -3800,
+    -700,
+    2400
+  ],
+  "actual_irrigation_l": null,
+  "accepted": null
+}

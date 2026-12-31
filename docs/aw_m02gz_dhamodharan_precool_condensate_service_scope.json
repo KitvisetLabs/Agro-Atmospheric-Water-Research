@@ -1,0 +1,21 @@
+{
+  "id": "AW-M02GZ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Dhamodharan and Ayalur (2019)",
+  "source": "https://www.sciencedirect.com/science/article/abs/pii/S0360132319305311",
+  "publisher": "Building and Environment primary indexed abstract DOI 10.1016/j.buildenv.2019.106321",
+  "rights": "Factual paraphrase only; reuse license not established; no article text or figures reproduced.",
+  "access": "2026-12-31 ICT",
+  "partition": "original_machine",
+  "cooling_tr": 33,
+  "condensate_l_h": 12.5,
+  "conditional_l_h_per_tr": 0.3787878787878788,
+  "nominal_kw_per_tr": 3.5168525,
+  "conditional_nominal_cooling_kw": 116.0561325,
+  "ventilation_m3_h": 170,
+  "control_volume_m3": 44,
+  "conditional_ach": 3.8636363636363638,
+  "actual_electric_sec": null,
+  "accepted": null
+}

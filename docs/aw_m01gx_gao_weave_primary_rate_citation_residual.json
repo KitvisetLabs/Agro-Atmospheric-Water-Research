@@ -1,0 +1,19 @@
+{
+  "id": "AW-M01GX",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Gao, Wang, Xia, Mou and Cai (2018)",
+  "source": "https://pubs.acs.org/doi/abs/10.1021/acssuschemeng.8b01387",
+  "publisher": "ACS Sustainable Chemistry & Engineering primary indexed abstract DOI 10.1021/acssuschemeng.8b01387 pp7216–7220",
+  "rights": "Factual paraphrase only; reuse license not established; no article text or figures reproduced.",
+  "access": "2026-12-31 ICT",
+  "partition": "original_machine",
+  "primary_mg_cm2_h": 1267.2,
+  "later_citing_mg_cm2_h": 1267.5,
+  "source_difference_mg_cm2_h": 0.3,
+  "conditional_rate_kg_m2_h": 12.672,
+  "synthetic_area_cm2": 25,
+  "conditional_sample_g_h": 31.68,
+  "actual_field_rate": null,
+  "accepted": null
+}

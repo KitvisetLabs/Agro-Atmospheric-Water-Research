@@ -1790,3 +1790,12 @@ Four original machine evidence packets and two additional agricultural service p
 - [AW-M04GJ](docs/AW_M04GJ_BATOR_SIZE_FRACTION_WATER_COMPOSITION.md) — original_machine; JGR Atmospheres primary abstract pp28071–28078 DOI 10.1029/97JD02306; accepted null.
 - [AW-G03HA](docs/AW_G03HA_QUANG_RICE_BLOCK_DRYING_INDEX_SCOPE.md) — special_applied_agriculture; Agricultural Water Management primary abstract DOI 10.1016/j.agwat.2019.02.015; accepted null.
 - [AW-G03HB](docs/AW_G03HB_HENDY_PANGOLA_RAIN_SEASON_INTERACTION.md) — special_applied_agriculture; Tropical Grasslands primary archive p27 Table2 and pp25–28; accepted null.
+
+### R175 — independent machine and applied agricultural source gates
+Four original machine evidence packets and two additional agricultural service packets, no duplication; each retains separate evidence and acceptance null.
+- [AW-M01GX](docs/AW_M01GX_GAO_WEAVE_PRIMARY_RATE_CITATION_RESIDUAL.md) — original_machine; ACS Sustainable Chemistry & Engineering primary indexed abstract DOI 10.1021/acssuschemeng.8b01387 pp7216–7220; accepted null.
+- [AW-M02GZ](docs/AW_M02GZ_DHAMODHARAN_PRECOOL_CONDENSATE_SERVICE_SCOPE.md) — original_machine; Building and Environment primary indexed abstract DOI 10.1016/j.buildenv.2019.106321; accepted null.
+- [AW-M03HD](docs/AW_M03HD_LOVIS_COATING_IDEAL_WATER_PRODUCTIVITY.md) — original_machine; Results in Materials primary indexed abstract DOI 10.1016/j.rinma.2025.100734; accepted null.
+- [AW-M04GK](docs/AW_M04GK_SCHELL_CLOUD_AGE_SIZE_REVERSAL.md) — original_machine; Atmospheric Environment primary indexed abstract DOI 10.1016/S1352-2310(96)00286-5; accepted null.
+- [AW-G03HC](docs/AW_G03HC_REJESUS_RICE_PUMP_TIME_DISCHARGE_SCOPE.md) — special_applied_agriculture; Food Policy primary indexed abstract DOI 10.1016/j.foodpol.2010.11.026; accepted null.
+- [AW-G03HD](docs/AW_G03HD_PARADA_PANGOLA_LIVEWEIGHT_BEEF_SCOPE.md) — special_applied_agriculture; Primary departmental research annual report, Parada station pasture results; accepted null.

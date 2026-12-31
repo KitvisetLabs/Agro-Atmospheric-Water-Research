@@ -1,0 +1,19 @@
+{
+  "id": "AW-M03HD",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Lovis, Maddocks, Tremain and Moghtaderi (2025)",
+  "source": "https://www.sciencedirect.com/science/article/pii/S2590048X25000792",
+  "publisher": "Results in Materials primary indexed abstract DOI 10.1016/j.rinma.2025.100734",
+  "rights": "Factual paraphrase only; reuse license not established; no article text or figures reproduced.",
+  "access": "2026-12-31 ICT",
+  "partition": "original_machine",
+  "ideal_l_kg_day": 57,
+  "synthetic_sorbent_kg": 0.1,
+  "conditional_ideal_l_day": 5.7,
+  "synthetic_collected_fraction": 0.5,
+  "synthetic_quality_fraction": 0.8,
+  "conditional_qualified_l_day": 2.28,
+  "actual_qualified_l_day": null,
+  "accepted": null
+}
