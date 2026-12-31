@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "88189f7f307baf328e33aabb1d5768525729988f",
-  "coverage": "1041 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "f38d4b409197397d7e26440a15eaacac4bee6ebd",
+  "coverage": "1047 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -12673,6 +12673,84 @@
       ],
       "scripts": [
         "scripts/aw_g03hh_ayr_pangola_milk_stocking_denominators.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01HA",
+      "program": "AW-M01",
+      "document": "docs/AW_M01HA_XU_CELLULOSE_CAPTURE_MATERIAL_RELEASE_SCOPE.md",
+      "records": [
+        "docs/aw_m01ha_xu_cellulose_capture_material_release_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01ha_xu_cellulose_capture_material_release_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02HC",
+      "program": "AW-M02",
+      "document": "docs/AW_M02HC_TORRES_CANCUN_CONDENSATE_SERVICE_DEMAND_SCOPE.md",
+      "records": [
+        "docs/aw_m02hc_torres_cancun_condensate_service_demand_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02hc_torres_cancun_condensate_service_demand_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03HG",
+      "program": "AW-M03",
+      "document": "docs/AW_M03HG_SHIMOOKA_DESICCANT_PHASE_AIR_VOLUME_SCOPE.md",
+      "records": [
+        "docs/aw_m03hg_shimooka_desiccant_phase_air_volume_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03hg_shimooka_desiccant_phase_air_volume_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04GN",
+      "program": "AW-M04",
+      "document": "docs/AW_M04GN_MENON_FOG_PH_STORAGE_MEASUREMENT_SCOPE.md",
+      "records": [
+        "docs/aw_m04gn_menon_fog_ph_storage_measurement_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04gn_menon_fog_ph_storage_measurement_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03HI",
+      "program": "AW-G03",
+      "document": "docs/AW_G03HI_BRAR_RICE_PUDDLING_WATER_ECONOMIC_SCOPE.md",
+      "records": [
+        "docs/aw_g03hi_brar_rice_puddling_water_economic_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03hi_brar_rice_puddling_water_economic_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03HJ",
+      "program": "AW-G03",
+      "document": "docs/AW_G03HJ_CHEN_PANGOLA_POT_DAILY_WATER_FRESH_DRY_SCOPE.md",
+      "records": [
+        "docs/aw_g03hj_chen_pangola_pot_daily_water_fresh_dry_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03hj_chen_pangola_pot_daily_water_fresh_dry_scope.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -35268,6 +35346,151 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01ha_xu_cellulose_capture_material_release_scope.json",
+      "blob": "52a95874e63ba77653b8d48a05d42003f99e7f65",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "source_rate_mg_cm2_h",
+        "conditional_rate_kg_m2_h",
+        "synthetic_area_cm2",
+        "conditional_g_h",
+        "synthetic_quality_fraction",
+        "conditional_qualified_g_h",
+        "actual_material_release",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02hc_torres_cancun_condensate_service_demand_scope.json",
+      "blob": "d148b17ea787685e8c43a0b043424e485283802c",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "source_collected_l_day",
+        "source_semester_use_l",
+        "conditional_days",
+        "source_group_rows",
+        "source_practices_each",
+        "source_solution_ml_per_practice",
+        "conditional_solution_l",
+        "actual_qualified_substitution_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03hg_shimooka_desiccant_phase_air_volume_scope.json",
+      "blob": "74236e0752f37f0572b1f1ea064085814bd46489",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "airflow_m3_h",
+        "source_phase_min",
+        "conditional_phase_m3",
+        "source_ads_cooling_k",
+        "source_des_heat_k",
+        "source_oa_g_kg_da",
+        "source_ra_g_kg_da",
+        "source_inlet_difference_g_kg",
+        "actual_moisture_removed_kg",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04gn_menon_fog_ph_storage_measurement_scope.json",
+      "blob": "7039cfa0387075dd9993a8a26c435093ec65511b",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "source_field_ph_sd_approx",
+        "source_probe_precision_ph",
+        "synthetic_field_ph",
+        "synthetic_storage_ph",
+        "synthetic_activity_ratio",
+        "conditional_sd_activity_ratio",
+        "actual_storage_shift",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03hi_brar_rice_puddling_water_economic_scope.json",
+      "blob": "c54416ec3e99537747f467632364e62a4815a78f",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "source_irrigation_cm",
+        "conditional_irrigation_m3_ha",
+        "conditional_less_cm",
+        "conditional_less_pct",
+        "actual_awg_supply_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03hj_chen_pangola_pot_daily_water_fresh_dry_scope.json",
+      "blob": "ce9bd9ff9f73d00e8474800c949acd87cc55710a",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "source_daily_ml_pot",
+        "source_fresh_g_pot",
+        "source_dry_g_pot_at_1000",
+        "conditional_daily_reduction_pct",
+        "conditional_fresh_ratio",
+        "conditional_dry_fraction",
+        "actual_field_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -38402,7 +38625,25 @@
     "scripts/aw_g03hg_mishra_rice_shallow_groundwater_scope.test.mjs": "14ac8c37bf9c6499fa973c0903cebf6d6f0055d2",
     "docs/aw_g03hh_ayr_pangola_milk_stocking_denominators.json": "a49c28f7724efdb3d1eeffe7f2497733b37abe0d",
     "docs/AW_G03HH_AYR_PANGOLA_MILK_STOCKING_DENOMINATORS.md": "1963419d977d99dbda7da8313325755139c77e61",
-    "scripts/aw_g03hh_ayr_pangola_milk_stocking_denominators.test.mjs": "8ac48f14748a58b415b4d11321c03154746e2465"
+    "scripts/aw_g03hh_ayr_pangola_milk_stocking_denominators.test.mjs": "8ac48f14748a58b415b4d11321c03154746e2465",
+    "docs/aw_m01ha_xu_cellulose_capture_material_release_scope.json": "52a95874e63ba77653b8d48a05d42003f99e7f65",
+    "docs/AW_M01HA_XU_CELLULOSE_CAPTURE_MATERIAL_RELEASE_SCOPE.md": "256803470c4c8ef91da6c44937ee0d7d0133adcb",
+    "scripts/aw_m01ha_xu_cellulose_capture_material_release_scope.test.mjs": "6a2e7611fafcb53f052df23ca2fa519bcda771af",
+    "docs/aw_m02hc_torres_cancun_condensate_service_demand_scope.json": "d148b17ea787685e8c43a0b043424e485283802c",
+    "docs/AW_M02HC_TORRES_CANCUN_CONDENSATE_SERVICE_DEMAND_SCOPE.md": "f6a86484cdfb2a786ea4a5d0b68737037b6e017d",
+    "scripts/aw_m02hc_torres_cancun_condensate_service_demand_scope.test.mjs": "fe0cce79f336f4cd49dec2e143276a7947107323",
+    "docs/aw_m03hg_shimooka_desiccant_phase_air_volume_scope.json": "74236e0752f37f0572b1f1ea064085814bd46489",
+    "docs/AW_M03HG_SHIMOOKA_DESICCANT_PHASE_AIR_VOLUME_SCOPE.md": "674b04fde602c1dcd88eca371dd82df9d39450fa",
+    "scripts/aw_m03hg_shimooka_desiccant_phase_air_volume_scope.test.mjs": "de66d9b056c8311024ff7b5cff631815de6dbabf",
+    "docs/aw_m04gn_menon_fog_ph_storage_measurement_scope.json": "7039cfa0387075dd9993a8a26c435093ec65511b",
+    "docs/AW_M04GN_MENON_FOG_PH_STORAGE_MEASUREMENT_SCOPE.md": "d2f482806715916e6714e063de6e10702809bd17",
+    "scripts/aw_m04gn_menon_fog_ph_storage_measurement_scope.test.mjs": "0fa4e9fa2c4317a1474edf463d5c7bdfc50aaf6f",
+    "docs/aw_g03hi_brar_rice_puddling_water_economic_scope.json": "c54416ec3e99537747f467632364e62a4815a78f",
+    "docs/AW_G03HI_BRAR_RICE_PUDDLING_WATER_ECONOMIC_SCOPE.md": "d55d576aaad439801b2beecc06de46de7c26fe67",
+    "scripts/aw_g03hi_brar_rice_puddling_water_economic_scope.test.mjs": "42fe33e15d70160dfb25509003db8efd53500930",
+    "docs/aw_g03hj_chen_pangola_pot_daily_water_fresh_dry_scope.json": "ce9bd9ff9f73d00e8474800c949acd87cc55710a",
+    "docs/AW_G03HJ_CHEN_PANGOLA_POT_DAILY_WATER_FRESH_DRY_SCOPE.md": "0243838131097ee69e8784b8edc07ddcc18dbcac",
+    "scripts/aw_g03hj_chen_pangola_pot_daily_water_fresh_dry_scope.test.mjs": "6e77521b79ce26c33db2d9e8c794ca0d130cb401"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -38773,6 +39014,19 @@
     "special_applied_agriculture": [
       "AW-G03HG",
       "AW-G03HH"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r178": {
+    "original_machine": [
+      "AW-M01HA",
+      "AW-M02HC",
+      "AW-M03HG",
+      "AW-M04GN"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03HI",
+      "AW-G03HJ"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
