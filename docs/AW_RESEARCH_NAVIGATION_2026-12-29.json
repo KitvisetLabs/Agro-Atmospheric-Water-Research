@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "bef36d12acf7eca41cd14e5820ad567828c7735a",
-  "coverage": "811 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "f496eefe9763b576c40e0ee25a51ecc34e7bf4a8",
+  "coverage": "816 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -9746,6 +9746,66 @@
       ],
       "scripts": [
         "scripts/aw_g03ep_chidthaisong_rice_acid_sulfate_input_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01FM",
+      "program": "AW-M01",
+      "document": "docs/AW_M01FM_JOHN_TEC_TARGET_VS_STEADY_OUTPUT.md",
+      "records": [
+        "docs/aw_m01fm_john_tec_target_vs_steady_output.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01fm_john_tec_target_vs_steady_output.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02FO",
+      "program": "AW-M02",
+      "document": "docs/AW_M02FO_SHOAR_MODELED_COST_QUALIFIED_DENOMINATOR.md",
+      "records": [
+        "docs/aw_m02fo_shoar_modeled_cost_qualified_denominator.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02fo_shoar_modeled_cost_qualified_denominator.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03FS",
+      "program": "AW-M03",
+      "document": "docs/AW_M03FS_ASHOUR_MODELED_VOLTAGE_CLIMATE_BOUNDARY.md",
+      "records": [
+        "docs/aw_m03fs_ashour_modeled_voltage_climate_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03fs_ashour_modeled_voltage_climate_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04EZ",
+      "program": "AW-M04",
+      "document": "docs/AW_M04EZ_WU_WET_COIL_DNA_NOT_VIABILITY.md",
+      "records": [
+        "docs/aw_m04ez_wu_wet_coil_dna_not_viability.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04ez_wu_wet_coil_dna_not_viability.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03EQ",
+      "program": "AW-G03",
+      "document": "docs/AW_G03EQ_SRIPHIROM_RICE_STAGE_DAILY_INPUT.md",
+      "records": [
+        "docs/aw_g03eq_sriphirom_rice_stage_daily_input.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03eq_sriphirom_rice_stage_daily_input.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -26576,6 +26636,117 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01fm_john_tec_target_vs_steady_output.json",
+      "blob": "ba42fdd442dc93bc945ec04d4be3cbce998cacfb",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "design_target_L",
+        "design_target_h",
+        "steady_ml",
+        "steady_min",
+        "first_drop_min",
+        "stabilization_min",
+        "local_harvest",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02fo_shoar_modeled_cost_qualified_denominator.json",
+      "blob": "ff72a14028b60ccbeab9dc6648576daab0c5427c",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "modeled_USD_L",
+        "modeled_RH_pct",
+        "synthetic_gross_L",
+        "synthetic_qualified_fractions",
+        "actual_LCOW",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03fs_ashour_modeled_voltage_climate_boundary.json",
+      "blob": "2a142abe76c25b356740e8f729d42bff40aa3e64",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "modeled_constant_V",
+        "modeled_cold_humid_g_h",
+        "modeled_hot_dry_g_h",
+        "reported_variable_efficiency_gain",
+        "synthetic_air_kg_h",
+        "synthetic_inlet_humidity_ratio",
+        "synthetic_outlet_humidity_ratio",
+        "actual_wall_SEC",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04ez_wu_wet_coil_dna_not_viability.json",
+      "blob": "f97b5ded4bf74418eee9205b7d0bad5ceaf94904",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "dry_deposition_fraction",
+        "wet_deposition_fraction",
+        "analytes",
+        "viable_pathogen_count",
+        "qualified_water",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03eq_sriphirom_rice_stage_daily_input.json",
+      "blob": "fc8d7a06dd0cdd07b665bd61375c327d834fcd41",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "stages",
+        "CF_mm_day",
+        "AWD_mm_day",
+        "wet_cycles",
+        "dry_cycles",
+        "local_qualified_increment",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -29020,6 +29191,21 @@
     "scripts/aw_m04ey_inbar_chemistry_denominator_scope.test.mjs": "7582bff075dbba1225d8f04e441dbd629a307e00",
     "docs/aw_g03ep_chidthaisong_rice_acid_sulfate_input_boundary.json": "a2a35ee63e8386d30e400242ef4a51fc741070fb",
     "docs/AW_G03EP_CHIDTHAISONG_RICE_ACID_SULFATE_INPUT_BOUNDARY.md": "1b1875b2d5963113d115f2419cb4b7a3b051f482",
-    "scripts/aw_g03ep_chidthaisong_rice_acid_sulfate_input_boundary.test.mjs": "163d278a11452768be20d036d0d88780cb1f0138"
+    "scripts/aw_g03ep_chidthaisong_rice_acid_sulfate_input_boundary.test.mjs": "163d278a11452768be20d036d0d88780cb1f0138",
+    "docs/aw_m01fm_john_tec_target_vs_steady_output.json": "ba42fdd442dc93bc945ec04d4be3cbce998cacfb",
+    "docs/AW_M01FM_JOHN_TEC_TARGET_VS_STEADY_OUTPUT.md": "58b9c47c1883551cb85cc13cd048f617dd274140",
+    "scripts/aw_m01fm_john_tec_target_vs_steady_output.test.mjs": "1eee550429992ac5a9327d4e16c026f2a7efc6f9",
+    "docs/aw_m02fo_shoar_modeled_cost_qualified_denominator.json": "ff72a14028b60ccbeab9dc6648576daab0c5427c",
+    "docs/AW_M02FO_SHOAR_MODELED_COST_QUALIFIED_DENOMINATOR.md": "51a65db506bfdd512d82f689c83f543510fa64aa",
+    "scripts/aw_m02fo_shoar_modeled_cost_qualified_denominator.test.mjs": "89e2be4ea93f864d514df1f4e00728496f0298ed",
+    "docs/aw_m03fs_ashour_modeled_voltage_climate_boundary.json": "2a142abe76c25b356740e8f729d42bff40aa3e64",
+    "docs/AW_M03FS_ASHOUR_MODELED_VOLTAGE_CLIMATE_BOUNDARY.md": "5b20fbc06df36597bd5504407eb812f6b2bfe3f1",
+    "scripts/aw_m03fs_ashour_modeled_voltage_climate_boundary.test.mjs": "67d3e1ef23a6612ea024eceab3189c8b3b84d11a",
+    "docs/aw_m04ez_wu_wet_coil_dna_not_viability.json": "f97b5ded4bf74418eee9205b7d0bad5ceaf94904",
+    "docs/AW_M04EZ_WU_WET_COIL_DNA_NOT_VIABILITY.md": "2d6324db8140d48bf0a6526ff88613d5bb795628",
+    "scripts/aw_m04ez_wu_wet_coil_dna_not_viability.test.mjs": "664cdd2d044bfc4ad7d3e344df0479dcec660c87",
+    "docs/aw_g03eq_sriphirom_rice_stage_daily_input.json": "fc8d7a06dd0cdd07b665bd61375c327d834fcd41",
+    "docs/AW_G03EQ_SRIPHIROM_RICE_STAGE_DAILY_INPUT.md": "886f53b97d7312a9d528b044032a87f624724b42",
+    "scripts/aw_g03eq_sriphirom_rice_stage_daily_input.test.mjs": "480b9d2dd645a66830edeafe05214b2aa405c874"
   }
 }
