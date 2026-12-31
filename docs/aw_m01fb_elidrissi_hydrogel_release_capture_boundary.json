@@ -1,0 +1,30 @@
+{
+  "id": "AW-M01FB",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Ayoub El Idrissi, QiRui Li, Teng Long, Yufan Liu, Yutao Xu, Youhui Chen, Banlian Ruan, Lingbin Lu",
+  "source": "https://doi.org/10.1016/j.cej.2025.171587",
+  "publisher": "Chemical Engineering Journal 527,171587 (2026), indexed publisher abstract and section snippets",
+  "rights": "No open reuse license confirmed; selected factual quantities and original analysis only.",
+  "access": "2026-12-31 ICT",
+  "study_RH_percent": [
+    20,
+    90
+  ],
+  "study_uptake_g_g": [
+    0.48,
+    2.13
+  ],
+  "reported_solar_release_fraction_approx": 0.8,
+  "conditional_released_g_g": [
+    0.384,
+    1.704
+  ],
+  "conditional_uptake_ratio": 4.4375,
+  "synthetic_dry_sorbent_mass_kg": 1,
+  "synthetic_collection_fraction": 0.6,
+  "synthetic_condensate_kg": 1.0224,
+  "actual_condensate_mass": null,
+  "actual_daily_cycle_count": null,
+  "accepted": null
+}

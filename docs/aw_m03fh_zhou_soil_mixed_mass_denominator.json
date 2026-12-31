@@ -1,0 +1,27 @@
+{
+  "id": "AW-M03FH",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Zhiliang Zhou, Jining Zhang, Yinhao Liao, Xiawei Li, Xiangjun Pei, Lihong Zhou, Hua Xiao",
+  "source": "https://doi.org/10.1016/j.jenvman.2025.126948",
+  "publisher": "Journal of Environmental Management 393,126948 (2025), indexed publisher preview",
+  "rights": "No open reuse license confirmed; facts and original arithmetic only.",
+  "access": "2026-12-31 ICT",
+  "material_uptake_g_g": 3.76,
+  "material_conditions_C_RH": [
+    25,
+    90
+  ],
+  "study_mix_percent": 2.4,
+  "study_soil_uptake_g_g": 0.1,
+  "soil_conditions_C_RH": [
+    20,
+    90
+  ],
+  "conditional_only_sorbent_mix_uptake_g_g": 0.09024,
+  "conditional_difference_g_g": 0.009760000000000005,
+  "study_soil_water_percent_at_28d": 6.74,
+  "actual_plant_water_consumed": null,
+  "actual_atmospheric_origin_fraction": null,
+  "accepted": null
+}

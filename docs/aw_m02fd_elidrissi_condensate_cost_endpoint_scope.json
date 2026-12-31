@@ -1,0 +1,36 @@
+{
+  "id": "AW-M02FD",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Ayoub El Idrissi, QiRui Li, Teng Long, Yufan Liu, Yutao Xu, Youhui Chen, Banlian Ruan, Lingbin Lu",
+  "source": "https://doi.org/10.1016/j.cej.2025.171587",
+  "publisher": "Chemical Engineering Journal 527,171587 (2026), indexed publisher abstract and section snippets",
+  "rights": "No open reuse license confirmed; selected factual quantities and original analysis only.",
+  "access": "2026-12-31 ICT",
+  "synthetic_sorbent_kg": 1,
+  "synthetic_released_kg": 1.704,
+  "synthetic_capture_fraction": [
+    0.5,
+    0.8
+  ],
+  "synthetic_quality_fraction": [
+    0.9,
+    0.5
+  ],
+  "synthetic_cost_THB": [
+    100,
+    100
+  ],
+  "synthetic_qualified_kg": [
+    0.7668,
+    0.6816
+  ],
+  "synthetic_cost_THB_qualified_kg": [
+    130.41210224308816,
+    146.71361502347418
+  ],
+  "actual_material_price": null,
+  "actual_regeneration_energy": null,
+  "actual_lcow": null,
+  "accepted": null
+}

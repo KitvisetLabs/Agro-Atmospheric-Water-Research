@@ -1388,3 +1388,12 @@ Next: independently meter raw collection, tank losses, delivered quality and cro
 - [AW-G03ED](docs/AW_G03ED_KANOONI_WHEAT_CROP_DEFICIT_MODEL_SCOPE.md) — kanooni wheat crop deficit model scope; source-scope, acceptance held.
 
 Next: separate fog/rain capture and tank overflow, measure crop stage-specific deficit, qualified delivered volume and actual lifecycle cost. All five accepted null.
+
+## R127 — sorbent release/collection and crop soil-stock boundary (2026-12-31 ICT)
+- [AW-M01FB](docs/AW_M01FB_ELIDRISSI_HYDROGEL_RELEASE_CAPTURE_BOUNDARY.md) — elidrissi hydrogel release capture boundary; source-scope, acceptance held.
+- [AW-M02FD](docs/AW_M02FD_ELIDRISSI_CONDENSATE_COST_ENDPOINT_SCOPE.md) — elidrissi condensate cost endpoint scope; source-scope, acceptance held.
+- [AW-M03FH](docs/AW_M03FH_ZHOU_SOIL_MIXED_MASS_DENOMINATOR.md) — zhou soil mixed mass denominator; source-scope, acceptance held.
+- [AW-M04EO](docs/AW_M04EO_ELIDRISSI_NUTRIENT_WATER_FACTOR_SCOPE.md) — elidrissi nutrient water factor scope; source-scope, acceptance held.
+- [AW-G03EE](docs/AW_G03EE_GOTO_PADDY_STANDING_WATER_BOUNDARY.md) — goto paddy standing water boundary; source-scope, acceptance held.
+
+Next: separate released vapor, qualified liquid condensate, soil moisture stock, nutrient contribution and crop response, then actual cost. Five acceptance fields null.
