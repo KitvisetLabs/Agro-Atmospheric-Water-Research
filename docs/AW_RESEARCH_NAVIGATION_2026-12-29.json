@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "7cc641a0690f5504ce94e5a0c075c3de75b0cf98",
-  "coverage": "1071 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "1873a33c58c81934f33a3bd4b02a90a74781d759",
+  "coverage": "1077 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -13063,6 +13063,84 @@
       ],
       "scripts": [
         "scripts/aw_g03hr_balbuena_pangola_grazing_interval_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01HF",
+      "program": "AW-M01",
+      "document": "docs/AW_M01HF_BAI_FOG_PROJECTED_AREA_CYCLE_SCOPE.md",
+      "records": [
+        "docs/aw_m01hf_bai_fog_projected_area_cycle_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01hf_bai_fog_projected_area_cycle_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02HH",
+      "program": "AW-M02",
+      "document": "docs/AW_M02HH_ORTIZ_CONDENSATE_SAMPLE_STORAGE_GEOMETRY.md",
+      "records": [
+        "docs/aw_m02hh_ortiz_condensate_sample_storage_geometry.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02hh_ortiz_condensate_sample_storage_geometry.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03HL",
+      "program": "AW-M03",
+      "document": "docs/AW_M03HL_DEHABADI_STARCH_FLOW_EFFECTIVENESS_SCOPE.md",
+      "records": [
+        "docs/aw_m03hl_dehabadi_starch_flow_effectiveness_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03hl_dehabadi_starch_flow_effectiveness_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04GS",
+      "program": "AW-M04",
+      "document": "docs/AW_M04GS_GE_DONGHAI_FOG_SIZE_PH_AND_ION_BALANCE.md",
+      "records": [
+        "docs/aw_m04gs_ge_donghai_fog_size_ph_and_ion_balance.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04gs_ge_donghai_fog_size_ph_and_ion_balance.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03HS",
+      "program": "AW-G03",
+      "document": "docs/AW_G03HS_ICAR2024_RICE_FIELD_TOTAL_WATER_PRODUCTIVITY.md",
+      "records": [
+        "docs/aw_g03hs_icar2024_rice_field_total_water_productivity.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03hs_icar2024_rice_field_total_water_productivity.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03HT",
+      "program": "AW-G03",
+      "document": "docs/AW_G03HT_MARTINEZ_SEN_PANGOLA_BILINGUAL_YIELD_CONFLICT.md",
+      "records": [
+        "docs/aw_g03ht_martinez_sen_pangola_bilingual_yield_conflict.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03ht_martinez_sen_pangola_bilingual_yield_conflict.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -36401,6 +36479,151 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01hf_bai_fog_projected_area_cycle_scope.json",
+      "blob": "d8da927419e450a51b17df9f1f7cfec7617287c4",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "reported_peak_g_cm2_h",
+        "reported_cycles",
+        "projected_rate_kg_m2_h",
+        "synthetic_projected_cm2",
+        "conditional_peak_g_h",
+        "humidifier_distance_cm",
+        "fog_flow_cm_s_approx",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02hh_ortiz_condensate_sample_storage_geometry.json",
+      "blob": "d30fb547fc2cc111c11706f3a3f7514be9ed9a21",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "sample_minutes",
+        "author_nominal_pipe_mm",
+        "approx_pipe_length_m",
+        "conditional_inner_diameter_m",
+        "conditional_cylinder_l",
+        "synthetic_sample_l",
+        "conditional_sample_rate_l_h",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03hl_dehabadi_starch_flow_effectiveness_scope.json",
+      "blob": "248bfba5faeb9363849309ca85b49df84d563dae",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "flow_l_min",
+        "rpm",
+        "reported_low_speed_reduction_pct",
+        "reported_high_speed_diff_under_pct",
+        "synthetic_low_flow_latent",
+        "conditional_high_flow_latent",
+        "conditional_moisture_transfer_ratio",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04gs_ge_donghai_fog_size_ph_and_ion_balance.json",
+      "blob": "533fab6314625ff72d85caae1b711fc88a641f61",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "stage",
+        "vwm_ph",
+        "reported_anion_cation_equiv_pct",
+        "conditional_missing_equiv_pct",
+        "conditional_h_small_to_large",
+        "conditional_h_small_to_medium",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03hs_icar2024_rice_field_total_water_productivity.json",
+      "blob": "b293781e34a09b28d4fbe1b2787d6ed3244a8b0d",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "treatments",
+        "grain_kg_ha",
+        "water_er_plus_ir_mm",
+        "derived_kg_m3",
+        "printed_wp",
+        "conditional_awd_water_reduction",
+        "conditional_awd_yield_reduction",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03ht_martinez_sen_pangola_bilingual_yield_conflict.json",
+      "blob": "1f39ad6d6163488ec592c3401c6f480008c9a81c",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "ages_weeks",
+        "dm_t_ha",
+        "fresh_t_ha_es",
+        "fresh_t_ha_en",
+        "conditional_dm_fraction_at20",
+        "reported_cp_pct",
+        "reported_cp_production_t_ha",
+        "conditional_cp_product_t_ha",
+        "conditional_cp_residual_t_ha",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -39625,7 +39848,25 @@
     "scripts/aw_g03hq_morshed_rice_total_water_and_yield_conflict.test.mjs": "237cb84e03c3f791d4a081bd4eb761919144afff",
     "docs/aw_g03hr_balbuena_pangola_grazing_interval_scope.json": "b678ddfbd973c3162e12f9d366aed7f49e1fd0d0",
     "docs/AW_G03HR_BALBUENA_PANGOLA_GRAZING_INTERVAL_SCOPE.md": "c41d9207a7c31dfd792d27d233c18ff8dc319c52",
-    "scripts/aw_g03hr_balbuena_pangola_grazing_interval_scope.test.mjs": "889521d846d4620b5b70d0bbed45f604f3ce3f36"
+    "scripts/aw_g03hr_balbuena_pangola_grazing_interval_scope.test.mjs": "889521d846d4620b5b70d0bbed45f604f3ce3f36",
+    "docs/aw_m01hf_bai_fog_projected_area_cycle_scope.json": "d8da927419e450a51b17df9f1f7cfec7617287c4",
+    "docs/AW_M01HF_BAI_FOG_PROJECTED_AREA_CYCLE_SCOPE.md": "10b0b7bcc6afd109a4fdc0596aee94f42f4939b9",
+    "scripts/aw_m01hf_bai_fog_projected_area_cycle_scope.test.mjs": "43bbfb3a6fd3a04af4196ee223bb7822b7802803",
+    "docs/aw_m02hh_ortiz_condensate_sample_storage_geometry.json": "d30fb547fc2cc111c11706f3a3f7514be9ed9a21",
+    "docs/AW_M02HH_ORTIZ_CONDENSATE_SAMPLE_STORAGE_GEOMETRY.md": "d651679347e79f7ba03fea3b8499e2ceeef04062",
+    "scripts/aw_m02hh_ortiz_condensate_sample_storage_geometry.test.mjs": "45e1bc6b51d7a106fb805ca4d321977ab9778d71",
+    "docs/aw_m03hl_dehabadi_starch_flow_effectiveness_scope.json": "248bfba5faeb9363849309ca85b49df84d563dae",
+    "docs/AW_M03HL_DEHABADI_STARCH_FLOW_EFFECTIVENESS_SCOPE.md": "da938187a6f7066226f0cdf1fd1f3e8746aa95d9",
+    "scripts/aw_m03hl_dehabadi_starch_flow_effectiveness_scope.test.mjs": "bb63b5f731314b47a22d9492fce5b75d60e881da",
+    "docs/aw_m04gs_ge_donghai_fog_size_ph_and_ion_balance.json": "533fab6314625ff72d85caae1b711fc88a641f61",
+    "docs/AW_M04GS_GE_DONGHAI_FOG_SIZE_PH_AND_ION_BALANCE.md": "a3ec9d2545923740aa9faab12ef040a38425b104",
+    "scripts/aw_m04gs_ge_donghai_fog_size_ph_and_ion_balance.test.mjs": "b3162b8413c5eb77de11aa9db8202e42c1ac0a8c",
+    "docs/aw_g03hs_icar2024_rice_field_total_water_productivity.json": "b293781e34a09b28d4fbe1b2787d6ed3244a8b0d",
+    "docs/AW_G03HS_ICAR2024_RICE_FIELD_TOTAL_WATER_PRODUCTIVITY.md": "c0ece7e0efdf61ad877627e6e405c8b1d8a5bfba",
+    "scripts/aw_g03hs_icar2024_rice_field_total_water_productivity.test.mjs": "f7426231f4b61d8e059e004af1cbf3e3142b47a5",
+    "docs/aw_g03ht_martinez_sen_pangola_bilingual_yield_conflict.json": "1f39ad6d6163488ec592c3401c6f480008c9a81c",
+    "docs/AW_G03HT_MARTINEZ_SEN_PANGOLA_BILINGUAL_YIELD_CONFLICT.md": "f147122f3b5449b94ea8a075d756fb7c024b8cdf",
+    "scripts/aw_g03ht_martinez_sen_pangola_bilingual_yield_conflict.test.mjs": "c4327c2069b5e7b6ce6c996b543dae779683df1d"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -40061,6 +40302,19 @@
     "special_applied_agriculture": [
       "AW-G03HQ",
       "AW-G03HR"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r183": {
+    "original_machine": [
+      "AW-M01HF",
+      "AW-M02HH",
+      "AW-M03HL",
+      "AW-M04GS"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03HS",
+      "AW-G03HT"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
