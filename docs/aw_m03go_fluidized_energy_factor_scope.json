@@ -1,0 +1,16 @@
+{
+  "id": "AW-M03GO",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Chih-Hao Chen, Shu-Sheng Ma, Po-Hsun Wu, Yuan-Ching Chiang, Sih-Li Chen (2015)",
+  "source": "https://doi.org/10.1016/j.apenergy.2015.06.041",
+  "publisher": "Applied Energy 155:708–718, abstract/Table1/conclusions",
+  "rights": "Primary-source factual extraction only; exact reuse license unverified; no copied text or figures.",
+  "access": "2026-12-31 ICT",
+  "partition": "original_machine",
+  "reported_energy_factor_kg_kWh": 0.554,
+  "reported_improvement_fraction": 1.24,
+  "single_tube_pressure_drop_reduction_fraction": 0.299,
+  "periodic_half_cycle_min": 40,
+  "accepted": null
+}

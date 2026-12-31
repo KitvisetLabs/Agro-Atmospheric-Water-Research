@@ -1,0 +1,19 @@
+{
+  "id": "AW-G03FY",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Noramon Thongrit and Adis Israngkura (2026)",
+  "source": "https://so06.tci-thaijo.org/index.php/NER/article/download/296409/197408/1412920",
+  "publisher": "Development Economic Review 20(2), Tables10–11 pp113–115, field/secondary CBA",
+  "rights": "Publisher reproduction restricted; independent factual calculations only, no copied table/text.",
+  "access": "2026-12-31 ICT",
+  "partition": "special_applied_agriculture",
+  "reported_CF_water_support_THB_rai": 600,
+  "reference_yield_kg_rai": 683,
+  "other_water_support_THB_rai": 0.38,
+  "printed_water_support_THB_t": [
+    879.03,
+    879.04
+  ],
+  "accepted": null
+}

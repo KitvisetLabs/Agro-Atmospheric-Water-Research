@@ -1,0 +1,21 @@
+{
+  "id": "AW-G03FZ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Sanaeh Kulna, Walaikarn Jeimjetcharoon, Ratchadawan Phunphiphat (DLD 2549/2006)",
+  "source": "https://nutrition.dld.go.th/images/research/research2549/R4907.pdf#page=5",
+  "publisher": "Thai DLD R4907 pp90–103, methods p94",
+  "rights": "Primary-source factual extraction only; exact reuse license unverified; no copied text or figures.",
+  "access": "2026-12-31 ICT",
+  "partition": "special_applied_agriculture",
+  "plot_size_m": [
+    3,
+    5
+  ],
+  "planting_rates": 8,
+  "reps": 4,
+  "water_depth_target_cm": 10,
+  "dry_interval_weeks": 2,
+  "rai_m2": 1600,
+  "accepted": null
+}

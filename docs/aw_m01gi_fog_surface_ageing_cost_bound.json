@@ -1,0 +1,16 @@
+{
+  "id": "AW-M01GI",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "J. Showket, S. Majumder, N. Kumar, S. Sett, P.S. Mahapatra (2024)",
+  "source": "https://doi.org/10.1016/j.mne.2023.100236",
+  "publisher": "Micro and Nano Engineering 22:100236, publisher abstract and highlights",
+  "rights": "CC BY 4.0 publisher link; independent arithmetic only.",
+  "access": "2026-12-31 ICT",
+  "partition": "original_machine",
+  "peak_kg_m2_h": 3.41,
+  "reported_efficiency_drop_fraction": 0.6,
+  "age_days": 30,
+  "synthetic_initial_qualified_fraction": 0.8,
+  "accepted": null
+}

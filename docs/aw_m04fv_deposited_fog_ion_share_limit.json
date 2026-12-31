@@ -1,0 +1,22 @@
+{
+  "id": "AW-M04FV",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Shahina Raushan Saikh, Md Abu Mushtaque, Sanat Kumar Das (2024)",
+  "source": "https://doi.org/10.4209/aaqr.230098",
+  "publisher": "Aerosol and Air Quality Research 24:230098, abstract and methods indexed",
+  "rights": "Primary-source factual extraction only; exact reuse license unverified; no copied text or figures.",
+  "access": "2026-12-31 ICT",
+  "partition": "original_machine",
+  "sampling_fog_days": 11,
+  "campaign_calendar_days": 21,
+  "pH": [
+    6.4,
+    6.8
+  ],
+  "NH4_pct": 35,
+  "sulfate_pct": 23,
+  "nitrate_pct": 8,
+  "correlation_sulfate_nitrate": 0.99,
+  "accepted": null
+}

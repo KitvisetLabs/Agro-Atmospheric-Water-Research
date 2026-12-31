@@ -1,0 +1,16 @@
+{
+  "id": "AW-M02GK",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Carolina Kuhn Novakoski et al. (2024)",
+  "source": "https://doi.org/10.5902/2179460X87077",
+  "publisher": "Ciência e Natura 46 e87077, Table3 discussion pp13–14",
+  "rights": "CC BY-NC-SA 4.0 publisher PDF; independent factual arithmetic, no redistribution.",
+  "access": "2026-12-31 ICT",
+  "partition": "original_machine",
+  "mean_mL_per_hour": 1662,
+  "min_mL_per_hour": 350,
+  "max_mL_per_hour": 2700,
+  "synthetic_hours": 8,
+  "accepted": null
+}

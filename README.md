@@ -1759,3 +1759,12 @@ Four original machine evidence packets and two additional agricultural service p
 - [AW-M04FU](docs/AW_M04FU_FOG_BUFFERING_LEAD_NEGATIVE_CONTROL.md) — original_machine; Environmental Science and Pollution Research 30:25635–25649, DOI10.1007/s11356-022-22571-2, primary abstract; accepted null.
 - [AW-G03FW](docs/AW_G03FW_RICE_SALINITY_WATER_SERVICE_LOSS.md) — special_applied_agriculture; Chilean Journal of Agricultural Research 83(5), abstract and Table7 discussion; accepted null.
 - [AW-G03FX](docs/AW_G03FX_PANGOLA_IRRIGATION_ACCOUNTING_RESIDUAL.md) — special_applied_agriculture; Technical Paper15-5, Comparison Table of Cost and Return; official publication, underlying DLD raw survey not available; accepted null.
+
+### R160 — independent machine and applied agricultural source gates
+Four original machine evidence packets and two additional agricultural service packets, no duplication; each retains separate evidence and acceptance null.
+- [AW-M01GI](docs/AW_M01GI_FOG_SURFACE_AGEING_COST_BOUND.md) — original_machine; Micro and Nano Engineering 22:100236, publisher abstract and highlights; accepted null.
+- [AW-M02GK](docs/AW_M02GK_CONDENSATE_HOURLY_SPREAD_NOT_DAILY.md) — original_machine; Ciência e Natura 46 e87077, Table3 discussion pp13–14; accepted null.
+- [AW-M03GO](docs/AW_M03GO_FLUIDIZED_ENERGY_FACTOR_SCOPE.md) — original_machine; Applied Energy 155:708–718, abstract/Table1/conclusions; accepted null.
+- [AW-M04FV](docs/AW_M04FV_DEPOSITED_FOG_ION_SHARE_LIMIT.md) — original_machine; Aerosol and Air Quality Research 24:230098, abstract and methods indexed; accepted null.
+- [AW-G03FY](docs/AW_G03FY_RICE_RESOURCE_SUBSIDY_DENOMINATOR.md) — special_applied_agriculture; Development Economic Review 20(2), Tables10–11 pp113–115, field/secondary CBA; accepted null.
+- [AW-G03FZ](docs/AW_G03FZ_PANGOLA_DEPTH_TARGET_NOT_METERED_IRRIGATION.md) — special_applied_agriculture; Thai DLD R4907 pp90–103, methods p94; accepted null.
