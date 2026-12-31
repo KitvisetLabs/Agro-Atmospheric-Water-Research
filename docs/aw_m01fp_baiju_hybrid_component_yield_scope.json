@@ -1,0 +1,23 @@
+{
+  "id": "AW-M01FP",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "V. Baiju, A. Asif Sha, Ai Bao Chai, Nibal Fadel Farman Alhialy, Aneesh G. Nath, A. Sudheer",
+  "source": "https://www.sciencedirect.com/science/article/pii/S0196890425001888",
+  "publisher": "Energy Conversion and Management 330:119665 (2025), DOI 10.1016/j.enconman.2025.119665, publisher primary abstract",
+  "rights": "Exact redistribution license unverified; facts and original arithmetic only.",
+  "access": "2026-12-31 ICT",
+  "experimental_TEC_ml_h": 18,
+  "experimental_adsorption_ml_h": 62.8,
+  "experimental_hybrid_ml_h": 80.8,
+  "experimental_RH_pct": 75,
+  "experimental_temp_C": 30,
+  "modeled_RH_pct": 95,
+  "modeled_component_ml_h": [
+    71,
+    121
+  ],
+  "source_daily_L": 1.18,
+  "actual_field_delivery": null,
+  "accepted": null
+}

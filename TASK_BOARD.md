@@ -1497,3 +1497,10 @@ Next: metered energy and collection, matched surface/footprint and quality, pair
 - [AW-M03FU](docs/AW_M03FU_TASHTOUSH_OFFGRID_CLIMATE_SIMULATION_SCOPE.md) — Science of the Total Environment 906:167804 (2024), DOI 10.1016/j.scitotenv.2023.167804, publisher abstract; accepted null.
 - [AW-M04FB](docs/AW_M04FB_MATARNEH_COMPOSITE_SAMPLE_QUALITY_BOUNDARY.md) — Case Studies in Chemical and Environmental Engineering 9:100585 (2024), DOI 10.1016/j.cscee.2023.100585, Tables2/6 and §3.1; accepted null.
 - [AW-G03ES](docs/AW_G03ES_ULLAH_RICE_POT_YIELD_WATER_TRADEOFF.md) — Annals of Applied Biology 173:302–312 (2018), DOI 10.1111/aab.12463, publisher abstract; accepted null.
+
+### R141 — Hybrid yield, modular capital capacity, water-origin balance, sample scope and irrigation baseline
+- [AW-M01FP](docs/AW_M01FP_BAIJU_HYBRID_COMPONENT_YIELD_SCOPE.md) — Energy Conversion and Management 330:119665 (2025), DOI 10.1016/j.enconman.2025.119665, publisher primary abstract; accepted null.
+- [AW-M02FR](docs/AW_M02FR_DENG_MODULAR_MANUFACTURING_COST_SCOPE.md) — Device 2(10):100441 (2024), DOI 10.1016/j.device.2024.100441, publisher primary indexed text Figure6/conclusion; accepted null.
+- [AW-M03FV](docs/AW_M03FV_DALAI_HUMIDIFICATION_WATER_ORIGIN_BOUNDARY.md) — Energy Procedia 109:253–260 (2017), DOI 10.1016/j.egypro.2017.03.058, publisher abstract; accepted null.
+- [AW-M04FC](docs/AW_M04FC_FRANSISKU_SRI_LANKA_SAMPLE_SCOPE.md) — Proceedings of International Forestry and Environment Symposium 28 (2024), DOI 10.31357/fesympo.v28.7103, publisher poster abstract; accepted null.
+- [AW-G03ET](docs/AW_G03ET_ULLAH_FIELD_COMMON_IRRIGATION_BASELINE.md) — Experimental Agriculture 56(3):331–346 (2020; online 2019), DOI 10.1017/S0014479719000395, publisher primary abstract; accepted null.

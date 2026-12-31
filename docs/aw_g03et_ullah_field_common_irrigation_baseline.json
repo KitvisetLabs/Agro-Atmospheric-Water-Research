@@ -1,0 +1,30 @@
+{
+  "id": "AW-G03ET",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Hayat Ullah, Suman Giri, Ahmed Attia, Avishek Datta",
+  "source": "https://www.cambridge.org/core/journals/experimental-agriculture/article/abs/effects-of-establishment-method-and-water-management-on-yield-and-water-productivity-of-tropical-lowland-rice/D31CDE07B7648227C2CC3584B19844B6",
+  "publisher": "Experimental Agriculture 56(3):331–346 (2020; online 2019), DOI 10.1017/S0014479719000395, publisher primary abstract",
+  "rights": "Cambridge University Press 2019 copyright, exact redistribution permission unverified; facts and original arithmetic only.",
+  "access": "2026-12-31 ICT",
+  "years": [
+    2016,
+    2017
+  ],
+  "rice_cultivars": [
+    "Pathumthani1",
+    "RD57"
+  ],
+  "water_regimes": [
+    "CF",
+    "AWD15",
+    "AWD30"
+  ],
+  "AWD15_saving_TP": 0.26,
+  "AWD15_saving_DDS": 0.32,
+  "synthetic_common_TP_CF_L": 100,
+  "RD57_DDS_yield_advantage": 0.5,
+  "RD57_DDS_WP_advantage": 0.9,
+  "local_qualified_increment": null,
+  "accepted": null
+}

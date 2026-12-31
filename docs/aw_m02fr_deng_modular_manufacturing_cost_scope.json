@@ -1,0 +1,19 @@
+{
+  "id": "AW-M02FR",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Fangfang Deng, Primož Poredoš, Jiaqi Yu, Zhihui Chen, Chengjie Xiang, Xinge Yang, Ruzhu Wang",
+  "source": "https://www.sciencedirect.com/science/article/abs/pii/S2666998624002849",
+  "publisher": "Device 2(10):100441 (2024), DOI 10.1016/j.device.2024.100441, publisher primary indexed text Figure6/conclusion",
+  "rights": "Elsevier user license, open archive not open-source grant; facts and original arithmetic only.",
+  "access": "2026-12-31 ICT",
+  "estimated_manufacturing_USD": 35.3,
+  "sorbent_USD": 1.11,
+  "device_L_volume": 3,
+  "reported_peak_collected_g": 144,
+  "low_collected_g": 35,
+  "reported_volumetric_kg_L_day": 0.047,
+  "reported_area_kg_m2_day": 3.78,
+  "actual_LCOW": null,
+  "accepted": null
+}

@@ -1,0 +1,26 @@
+{
+  "id": "AW-M03FV",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Purnendu Dalai, Prasant Nanda, Chinmaya Mund, Debasmita Mishra, Abhijeet Gupta",
+  "source": "https://www.sciencedirect.com/science/article/pii/S1876610217300802",
+  "publisher": "Energy Procedia 109:253–260 (2017), DOI 10.1016/j.egypro.2017.03.058, publisher abstract",
+  "rights": "Publisher open access Creative Commons, subtype unverified; facts and original arithmetic only.",
+  "access": "2026-12-31 ICT",
+  "source_loops": [
+    "fresh water",
+    "air",
+    "refrigerant",
+    "dirty water"
+  ],
+  "synthetic_gross_condensed_L": 10,
+  "synthetic_dirty_water_net_depletion_L": [
+    0,
+    4,
+    10
+  ],
+  "synthetic_other_net_changes_L": 0,
+  "source_net_ambient_water": null,
+  "actual_wall_SEC": null,
+  "accepted": null
+}

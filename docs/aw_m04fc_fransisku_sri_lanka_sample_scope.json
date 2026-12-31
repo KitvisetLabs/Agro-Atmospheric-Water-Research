@@ -1,0 +1,21 @@
+{
+  "id": "AW-M04FC",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "P. T. D. Fransisku, G. Naveendrakumar, K. K. D. D. Jayawardhane",
+  "source": "https://journals.sjp.ac.lk/index.php/fesympo/article/view/7103",
+  "publisher": "Proceedings of International Forestry and Environment Symposium 28 (2024), DOI 10.31357/fesympo.v28.7103, publisher poster abstract",
+  "rights": "Exact redistribution permission unverified; facts and original arithmetic only.",
+  "access": "2026-12-31 ICT",
+  "quality_institution_count": 31,
+  "quality_triplicates": 3,
+  "quantity_unit_count": 11,
+  "quantity_duplicates": 2,
+  "reported_yield_L_h_ton": 0.97,
+  "reported_daily_L_ton": 7.76,
+  "mean_TDS_ppm": 28.37,
+  "sd_TDS_ppm": 13.46,
+  "actual_heavy_metal_clearance": null,
+  "local_qualified_water": null,
+  "accepted": null
+}
