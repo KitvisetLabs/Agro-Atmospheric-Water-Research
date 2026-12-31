@@ -1665,3 +1665,12 @@ Next: metered energy and collection, matched surface/footprint and quality, pair
 - [AW-M04FK](docs/AW_M04FK_NIEBERDING_FOG_EVENT_SAMPLE_INDEPENDENCE.md) — Aerosol and Air Quality Research 18 (2018), 37–48; accepted null.
 - [AW-G03FC](docs/AW_G03FC_SRIPHIROM_COMPLETE_INCOMPLETE_AWD_SEASON.md) — Journal of Cleaner Production 223 (2019); accepted null.
 - [AW-G03FD](docs/AW_G03FD_SOTOMAYOR_PANGOLA_SUPPLEMENTAL_EVENT_DEPTH.md) — Journal of Agriculture of the University of Puerto Rico 57(3) (1973), 173–184; accepted null.
+
+### R150 — independent original machine and additional applied agricultural lanes
+Four original machine research packets (M01–M04) and two special agricultural application packets (G03), disjoint outputs, no dual counting or substitution. Original machine research evaluates capture/transfer/quality; applied agriculture evaluates matched crop service and costs. All accepted endpoints null.
+- [AW-M01FY](docs/AW_M01FY_FOG_PRINTED_COMPLEMENT.md) — original_machine; SN Applied Sciences 3:516, abstract and §2; accepted null.
+- [AW-M02GA](docs/AW_M02GA_CONDENSATE_DUTY_CLOCK.md) — original_machine; ASEE Southeast conference, discussion pp. 4–5; accepted null.
+- [AW-M03GE](docs/AW_M03GE_DESICCANT_TRANSFER_NOT_RECOVERY.md) — original_machine; Renewable Energy 27:13–25, abstract and conclusion preview; accepted null.
+- [AW-M04FL](docs/AW_M04FL_FOG_ACID_EQUIVALENT_SCOPE.md) — original_machine; Geochemical Journal 54:315–326, abstract; accepted null.
+- [AW-G03FE](docs/AW_G03FE_THAI_RICE_RAINY_COST_CLOCK.md) — special_applied_agriculture; Agriculture and Natural Resources 57:777–786, Tables 4–5 p783, DOI 10.34044/j.anres.2023.57.5.04; accepted null.
+- [AW-G03FF](docs/AW_G03FF_PANGOLA_K_YEAR_CONFOUNDER.md) — special_applied_agriculture; J Agric Univ Puerto Rico 72(1):81–90, methods and results pp82–85; accepted null.

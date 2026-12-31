@@ -1,0 +1,46 @@
+{
+  "id": "AW-G03FE",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Suzuki et al. (2023)",
+  "source": "https://li01.tci-thaijo.org/index.php/anres/article/download/261287/177360/1015938#page=7",
+  "publisher": "Agriculture and Natural Resources 57:777–786, Tables 4–5 p783, DOI 10.34044/j.anres.2023.57.5.04",
+  "rights": "CC BY-NC-ND 4.0 https://creativecommons.org/licenses/by-nc-nd/4.0/; factual arithmetic only, no copied tables.",
+  "access": "2026-12-31 ICT",
+  "partition": "special_applied_agriculture",
+  "season": "June–October 2022, Nakhon Pathom",
+  "yield_t_ha": [
+    4.58,
+    3.76,
+    5.27,
+    5.25
+  ],
+  "cost_USD_ha": [
+    968,
+    1129,
+    1314,
+    1511
+  ],
+  "benefit_USD_ha": [
+    1403,
+    1282,
+    1578,
+    2178
+  ],
+  "reported_BC": [
+    0.5,
+    0.11,
+    0.24,
+    0.44
+  ],
+  "profit_USD_ha": [
+    435,
+    153,
+    264,
+    667
+  ],
+  "extra_events_t3_t4": 1,
+  "water_volume": null,
+  "accepted_marginal_AWG": null,
+  "accepted": null
+}

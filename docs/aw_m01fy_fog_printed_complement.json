@@ -1,0 +1,19 @@
+{
+  "id": "AW-M01FY",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Sharifvaghefi and Kazerooni (2021)",
+  "source": "https://doi.org/10.1007/s42452-021-04518-3",
+  "publisher": "SN Applied Sciences 3:516, abstract and §2",
+  "rights": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/; independent calculations, no reproduced figures.",
+  "access": "2026-12-31 ICT",
+  "partition": "original_machine",
+  "reported_efficiency": 0.84,
+  "fold_reported": 60,
+  "generated_L_h": 0.1,
+  "formula": "(generated-collected)/generated",
+  "conditional_complement_L_h": 0.016,
+  "conditional_collection_L_h": 0.084,
+  "energy": null,
+  "accepted": null
+}

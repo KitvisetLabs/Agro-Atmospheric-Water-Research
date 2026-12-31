@@ -1,0 +1,23 @@
+{
+  "id": "AW-M02GA",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Danley and McCreanor (2014)",
+  "source": "https://papers.asee-se.org/proceedings/ASEE2014/Papers2014/78.pdf",
+  "publisher": "ASEE Southeast conference, discussion pp. 4–5",
+  "rights": "Primary-source factual extraction only; exact reuse license unverified; no copied text or figures.",
+  "access": "2026-12-31 ICT",
+  "partition": "original_machine",
+  "collected_L": 24.06,
+  "observed_h": 36,
+  "on_h": 13,
+  "on_min": 22,
+  "reported_running_L_h": 1.87,
+  "reported_calendar_L_h": 0.668,
+  "calendar_calculated_L_h": 0.6683333333333333,
+  "on_clock_quotient_L_h": 1.7999999999999998,
+  "weekly_extrapolated_L": 112.28,
+  "actual_week_L": null,
+  "incremental_energy": null,
+  "accepted": null
+}

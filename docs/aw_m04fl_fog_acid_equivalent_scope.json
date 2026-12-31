@@ -1,0 +1,30 @@
+{
+  "id": "AW-M04FL",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Mochizuki et al. (2020)",
+  "source": "https://doi.org/10.2343/geochemj.2.0601",
+  "publisher": "Geochemical Journal 54:315–326, abstract",
+  "rights": "Primary-source factual extraction only; exact reuse license unverified; no copied text or figures.",
+  "access": "2026-12-31 ICT",
+  "partition": "original_machine",
+  "sample_months": [
+    5,
+    7
+  ],
+  "sample_year": 2015,
+  "pH_bounds": [
+    3.8,
+    5.9
+  ],
+  "organic_acid_equivalent_fraction": [
+    0.04,
+    0.17
+  ],
+  "inorganic_complement": [
+    0.96,
+    0.83
+  ],
+  "qualified_batch": null,
+  "accepted": null
+}
