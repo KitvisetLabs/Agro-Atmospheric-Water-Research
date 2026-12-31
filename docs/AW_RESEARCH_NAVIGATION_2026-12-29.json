@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "a70cedcb62f7ca0c31aeed40fe7ea683e53feb44",
-  "coverage": "1107 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "adba591c92f07ce7f1048c26410e4928f8fe9d8c",
+  "coverage": "1113 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -13531,6 +13531,84 @@
       ],
       "scripts": [
         "scripts/aw_g03id_saichuer_pangola_dld_bilingual_yield_control.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01HL",
+      "program": "AW-M01",
+      "document": "docs/AW_M01HL_PRADHAN_STAMPED_PDMS_FLUX.md",
+      "records": [
+        "docs/aw_m01hl_pradhan_stamped_pdms_flux.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01hl_pradhan_stamped_pdms_flux.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02HN",
+      "program": "AW-M02",
+      "document": "docs/AW_M02HN_SYAHPUTRA_CONDENSATE_TABLE11_RESIDUAL.md",
+      "records": [
+        "docs/aw_m02hn_syahputra_condensate_table11_residual.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02hn_syahputra_condensate_table11_residual.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03HR",
+      "program": "AW-M03",
+      "document": "docs/AW_M03HR_ELWADOOD_BAGY_CYCLE_RECOVERY.md",
+      "records": [
+        "docs/aw_m03hr_elwadood_bagy_cycle_recovery.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03hr_elwadood_bagy_cycle_recovery.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04GY",
+      "program": "AW-M04",
+      "document": "docs/AW_M04GY_WATANABE_TATEYAMA_ION_LOAD_SCOPE.md",
+      "records": [
+        "docs/aw_m04gy_watanabe_tateyama_ion_load_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04gy_watanabe_tateyama_ion_load_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03IE",
+      "program": "AW-G03",
+      "document": "docs/AW_G03IE_BUSS_RICE_WATER_YIELD_MATCH.md",
+      "records": [
+        "docs/aw_g03ie_buss_rice_water_yield_match.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03ie_buss_rice_water_yield_match.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03IF",
+      "program": "AW-G03",
+      "document": "docs/AW_G03IF_MINSON_PANGOLA_RAIN_PROTEIN_CONFOUND.md",
+      "records": [
+        "docs/aw_g03if_minson_pangola_rain_protein_confound.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03if_minson_pangola_rain_protein_confound.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -37762,6 +37840,156 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01hl_pradhan_stamped_pdms_flux.json",
+      "blob": "bb75e00b9acf13b381c841bcec2550226b83e3de",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "flux_kg_m2_h",
+        "contact_angle_deg",
+        "adhesion_micronewton",
+        "synthetic_area_m2",
+        "synthetic_hours",
+        "qualified_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02hn_syahputra_condensate_table11_residual.json",
+      "blob": "9bc5e703ffae102c75b756add5d1eb218dee48ef",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "pdf",
+        "field_mean_l_h",
+        "assumed_h",
+        "printed_l_day",
+        "h1",
+        "h10",
+        "municipal_m3_day",
+        "actual_marginal_kwh",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03hr_elwadood_bagy_cycle_recovery.json",
+      "blob": "9651e4fc96b564dd1c271639263fcaf017d8bad1",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "fulltext",
+        "indoor_sorbed_g_g",
+        "indoor_recovered_g_g",
+        "outdoor_sorbed_g_g",
+        "dry_g",
+        "outdoor_water_g",
+        "outdoor_printed_recovery",
+        "equilibrium_max_g_g",
+        "quality_accepted",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04gy_watanabe_tateyama_ion_load_scope.json",
+      "blob": "596a42d3958fe5838f708c138d6f0dd9b7770c37",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "pdf",
+        "summer_2004_mass_g_month",
+        "summer_2008_mass_g_month",
+        "ionic_concentration_ratio_2008_over_2004",
+        "pH",
+        "bijodaira_nitrate_ueq_l",
+        "midagahara_nitrate_ueq_l",
+        "nitrate_g_mol",
+        "local_quality",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03ie_buss_rice_water_yield_match.json",
+      "blob": "a5dc0377fa9f37a0009d06e78f5d3392e9002ab0",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "cf_yield_mg_ha",
+        "ss_loss_mg_ha",
+        "cf_water_m3",
+        "mean_reduction_m3",
+        "printed_mean_saving",
+        "if_saving",
+        "ss_saving",
+        "volume_area_basis",
+        "actual_awg_increment",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03if_minson_pangola_rain_protein_confound.json",
+      "blob": "a736c6bcb8ab73dd7b9b83cd310cd49738e17a09",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "baseline_cp_pct",
+        "fertilized_cp_pct",
+        "late_application_days",
+        "rain_inch",
+        "rain_days",
+        "actual_irrigation_mm",
+        "actual_awg_increment",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -41094,7 +41322,25 @@
     "scripts/aw_g03ic_shekhar_rice_crop_field_wue_denominators.test.mjs": "00cc892dbc2d25111f1e893d1780f26b8756c8c3",
     "docs/aw_g03id_saichuer_pangola_dld_bilingual_yield_control.json": "62d60bc22f91dad9c7d39b8f269e2bd8a92a17c4",
     "docs/AW_G03ID_SAICHUER_PANGOLA_DLD_BILINGUAL_YIELD_CONTROL.md": "72d1c4dd45005528c00ed1c2363fae5b9eb713c8",
-    "scripts/aw_g03id_saichuer_pangola_dld_bilingual_yield_control.test.mjs": "4971024024812a31b2aafe8514d7b26abb0a4ec6"
+    "scripts/aw_g03id_saichuer_pangola_dld_bilingual_yield_control.test.mjs": "4971024024812a31b2aafe8514d7b26abb0a4ec6",
+    "docs/aw_m01hl_pradhan_stamped_pdms_flux.json": "bb75e00b9acf13b381c841bcec2550226b83e3de",
+    "docs/AW_M01HL_PRADHAN_STAMPED_PDMS_FLUX.md": "986c8b8f5b10b62a08c03d28ec84f612b5b736a8",
+    "scripts/aw_m01hl_pradhan_stamped_pdms_flux.test.mjs": "a55e8b3eefd004088f7d246f5a88b6554dddccf8",
+    "docs/aw_m02hn_syahputra_condensate_table11_residual.json": "9bc5e703ffae102c75b756add5d1eb218dee48ef",
+    "docs/AW_M02HN_SYAHPUTRA_CONDENSATE_TABLE11_RESIDUAL.md": "38b0ce0f2abbba4864941834386c371e3cdd851f",
+    "scripts/aw_m02hn_syahputra_condensate_table11_residual.test.mjs": "4180ebddb69fdaedf736b663c063e4e075504f36",
+    "docs/aw_m03hr_elwadood_bagy_cycle_recovery.json": "9651e4fc96b564dd1c271639263fcaf017d8bad1",
+    "docs/AW_M03HR_ELWADOOD_BAGY_CYCLE_RECOVERY.md": "eaf2b046690d086f5f42188f3edf1956235435a6",
+    "scripts/aw_m03hr_elwadood_bagy_cycle_recovery.test.mjs": "40176d38bc0c0a148d545fecda77a2073f6d0e55",
+    "docs/aw_m04gy_watanabe_tateyama_ion_load_scope.json": "596a42d3958fe5838f708c138d6f0dd9b7770c37",
+    "docs/AW_M04GY_WATANABE_TATEYAMA_ION_LOAD_SCOPE.md": "90f34b5e5e8775200ede44904f6fd919d15a410e",
+    "scripts/aw_m04gy_watanabe_tateyama_ion_load_scope.test.mjs": "3535103123d1bcdae9bdd4d515f1c20798fd29c0",
+    "docs/aw_g03ie_buss_rice_water_yield_match.json": "a5dc0377fa9f37a0009d06e78f5d3392e9002ab0",
+    "docs/AW_G03IE_BUSS_RICE_WATER_YIELD_MATCH.md": "be5ac8edd3d860f400e0d0b16369ffd7ff2ef032",
+    "scripts/aw_g03ie_buss_rice_water_yield_match.test.mjs": "62ef860a5c55bde4ee1ac5514c39ebf88434a819",
+    "docs/aw_g03if_minson_pangola_rain_protein_confound.json": "a736c6bcb8ab73dd7b9b83cd310cd49738e17a09",
+    "docs/AW_G03IF_MINSON_PANGOLA_RAIN_PROTEIN_CONFOUND.md": "c02070f328660501398de2ad37259e9ce2a2f4dc",
+    "scripts/aw_g03if_minson_pangola_rain_protein_confound.test.mjs": "ee42c776ad595f40d49566062745853bc1c2c1c6"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -41608,6 +41854,19 @@
     "special_applied_agriculture": [
       "AW-G03IC",
       "AW-G03ID"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r189": {
+    "original_machine": [
+      "AW-M01HL",
+      "AW-M02HN",
+      "AW-M03HR",
+      "AW-M04GY"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03IE",
+      "AW-G03IF"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
