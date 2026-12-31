@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "dde16d2f31b29a25942cd0be1ef931ecc95565f4",
-  "coverage": "801 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "52c78fe0d339bc5a3186ad8da2362cca0824813a",
+  "coverage": "806 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -9626,6 +9626,66 @@
       ],
       "scripts": [
         "scripts/aw_g03en_punyawansiri_rice_footprint_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01FK",
+      "program": "AW-M01",
+      "document": "docs/AW_M01FK_KUMAR_SAW_WOOD_AREA_SCOPE.md",
+      "records": [
+        "docs/aw_m01fk_kumar_saw_wood_area_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01fk_kumar_saw_wood_area_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02FM",
+      "program": "AW-M02",
+      "document": "docs/AW_M02FM_SRIVASTAVA_SCHEFFLER_ANNUAL_DENOMINATOR.md",
+      "records": [
+        "docs/aw_m02fm_srivastava_scheffler_annual_denominator.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02fm_srivastava_scheffler_annual_denominator.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03FQ",
+      "program": "AW-M03",
+      "document": "docs/AW_M03FQ_AL_FARAYEDHI_CDD_CHAMBER_BOUNDARY.md",
+      "records": [
+        "docs/aw_m03fq_al_farayedhi_cdd_chamber_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03fq_al_farayedhi_cdd_chamber_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04EX",
+      "program": "AW-M04",
+      "document": "docs/AW_M04EX_VALENTINI_CONDENSATE_MICROBIAL_BOUNDARY.md",
+      "records": [
+        "docs/aw_m04ex_valentini_condensate_microbial_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04ex_valentini_condensate_microbial_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03EO",
+      "program": "AW-G03",
+      "document": "docs/AW_G03EO_RUENSUK_RICE_SEASON_AND_SOIL_BOUNDARY.md",
+      "records": [
+        "docs/aw_g03eo_ruensuk_rice_season_and_soil_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03eo_ruensuk_rice_season_and_soil_boundary.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -26213,6 +26273,127 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01fk_kumar_saw_wood_area_scope.json",
+      "blob": "df4d3aa58aa2784e089f870a7a345eb89f3ddb01",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "peak_ml_kg_day",
+        "nominal_mass_kg",
+        "nominal_ml_m2_day",
+        "box_area_m2",
+        "box_count",
+        "concentration_groups_pct",
+        "peak_solar_W_m2",
+        "local_yield",
+        "quality",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02fm_srivastava_scheffler_annual_denominator.json",
+      "blob": "d493bb541f541835ce9a05fe2a5958e9da09bf72",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "daily_L",
+        "assumed_days",
+        "annual_cost_INR",
+        "printed_annual_yield_L",
+        "printed_INR_L",
+        "capital_INR",
+        "rounded_CRF",
+        "printed_capital_annual_INR",
+        "actual_LCOW",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03fq_al_farayedhi_cdd_chamber_boundary.json",
+      "blob": "4cb82691e5c2f88fe75e3fcd3d1499f503ed3c0e",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "measured_kg_ton_CDD",
+        "modeled_kg_ton_CDD",
+        "source_average_pair",
+        "chamber_water_tank_L",
+        "AC_cooling_ton",
+        "peak_daily_kg",
+        "net_external_air_water",
+        "wall_SEC",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04ex_valentini_condensate_microbial_boundary.json",
+      "blob": "84099cb4c433ed381975b0a63bdaa6f27814b431",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "reported_mean_L_h",
+        "assumed_runtime_h_day",
+        "reported_week_L",
+        "reported_month_L",
+        "raw_2014_total_coliform_CFU_100mL",
+        "first_treated_total_coliform_CFU_100mL",
+        "next_treated_total_coliform_CFU_100mL",
+        "qualified_delivery",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03eo_ruensuk_rice_season_and_soil_boundary.json",
+      "blob": "08ff6690a3fd40a5e549a9a3d6a08a05d61648ca",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "dry_AWD_total_m3_ha",
+        "dry_Farmer_total_m3_ha",
+        "wet_rain_m3_ha",
+        "sites",
+        "dry_qualitative_yield_gain_sites",
+        "wet_water_comparison",
+        "local_aw_increment",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -28627,6 +28808,21 @@
     "scripts/aw_m04ew_scalize_condensate_hpc_scope.test.mjs": "2b1242e124bd30d35a9f7039a44f062f19c75e15",
     "docs/aw_g03en_punyawansiri_rice_footprint_boundary.json": "511aecb29dbed3e64303308d81b8d033bb207260",
     "docs/AW_G03EN_PUNYAWANSIRI_RICE_FOOTPRINT_BOUNDARY.md": "6d0f8e7ec375a15fa510dd6f75b9867df828f686",
-    "scripts/aw_g03en_punyawansiri_rice_footprint_boundary.test.mjs": "13f256a925113b4a43815f2da7ee076b1ee1a893"
+    "scripts/aw_g03en_punyawansiri_rice_footprint_boundary.test.mjs": "13f256a925113b4a43815f2da7ee076b1ee1a893",
+    "docs/aw_m01fk_kumar_saw_wood_area_scope.json": "df4d3aa58aa2784e089f870a7a345eb89f3ddb01",
+    "docs/AW_M01FK_KUMAR_SAW_WOOD_AREA_SCOPE.md": "2b6afeef90d593ccbfb7900414753c545fee0c1b",
+    "scripts/aw_m01fk_kumar_saw_wood_area_scope.test.mjs": "ec49866c21dfd5460abc474eaf83e4514137deb5",
+    "docs/aw_m02fm_srivastava_scheffler_annual_denominator.json": "d493bb541f541835ce9a05fe2a5958e9da09bf72",
+    "docs/AW_M02FM_SRIVASTAVA_SCHEFFLER_ANNUAL_DENOMINATOR.md": "ef7d2d48304183da6cc4946c5d7cd8669c662c6d",
+    "scripts/aw_m02fm_srivastava_scheffler_annual_denominator.test.mjs": "10c269a11fb02e1f13251ad407366f321cdf917a",
+    "docs/aw_m03fq_al_farayedhi_cdd_chamber_boundary.json": "4cb82691e5c2f88fe75e3fcd3d1499f503ed3c0e",
+    "docs/AW_M03FQ_AL_FARAYEDHI_CDD_CHAMBER_BOUNDARY.md": "cb173bdae1d19df408cac12de004fd47faf16566",
+    "scripts/aw_m03fq_al_farayedhi_cdd_chamber_boundary.test.mjs": "cd6563e12f3a806b50476b76cd6774ecfa9c6257",
+    "docs/aw_m04ex_valentini_condensate_microbial_boundary.json": "84099cb4c433ed381975b0a63bdaa6f27814b431",
+    "docs/AW_M04EX_VALENTINI_CONDENSATE_MICROBIAL_BOUNDARY.md": "9b0cd10ac6cf1aaa570dbd11aee2846c9cb7eddf",
+    "scripts/aw_m04ex_valentini_condensate_microbial_boundary.test.mjs": "05ab0801000c503c3e1280fe1316c48105c4311d",
+    "docs/aw_g03eo_ruensuk_rice_season_and_soil_boundary.json": "08ff6690a3fd40a5e549a9a3d6a08a05d61648ca",
+    "docs/AW_G03EO_RUENSUK_RICE_SEASON_AND_SOIL_BOUNDARY.md": "d346d2d4fc56f50e80d146b8eecdc917225472c3",
+    "scripts/aw_g03eo_ruensuk_rice_season_and_soil_boundary.test.mjs": "bacc5caea39133d59b17730c220f2d2cae349a32"
   }
 }
