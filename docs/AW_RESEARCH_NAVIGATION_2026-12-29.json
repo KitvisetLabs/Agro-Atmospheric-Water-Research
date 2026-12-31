@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "3a96dffc2ccce4b42f3c3e046dc9396bc8989981",
-  "coverage": "1017 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "a716c6f2216be6f41cea0363ed334aa235daa1ea",
+  "coverage": "1023 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -12361,6 +12361,84 @@
       ],
       "scripts": [
         "scripts/aw_g03gz_blunt_pangola_stocking_and_water_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01GW",
+      "program": "AW-M01",
+      "document": "docs/AW_M01GW_WANG_RADIATIVE_COOLING_INCREMENT_SCOPE.md",
+      "records": [
+        "docs/aw_m01gw_wang_radiative_cooling_increment_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01gw_wang_radiative_cooling_increment_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02GY",
+      "program": "AW-M02",
+      "document": "docs/AW_M02GY_GALINDO_CONDENSATE_OCCUPANCY_TIME_SCOPE.md",
+      "records": [
+        "docs/aw_m02gy_galindo_condensate_occupancy_time_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02gy_galindo_condensate_occupancy_time_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03HC",
+      "program": "AW-M03",
+      "document": "docs/AW_M03HC_TSUJIGUCHI_DESICCANT_HEAT_STEP_BOUNDARY.md",
+      "records": [
+        "docs/aw_m03hc_tsujiguchi_desiccant_heat_step_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03hc_tsujiguchi_desiccant_heat_step_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04GJ",
+      "program": "AW-M04",
+      "document": "docs/AW_M04GJ_BATOR_SIZE_FRACTION_WATER_COMPOSITION.md",
+      "records": [
+        "docs/aw_m04gj_bator_size_fraction_water_composition.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04gj_bator_size_fraction_water_composition.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03HA",
+      "program": "AW-G03",
+      "document": "docs/AW_G03HA_QUANG_RICE_BLOCK_DRYING_INDEX_SCOPE.md",
+      "records": [
+        "docs/aw_g03ha_quang_rice_block_drying_index_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03ha_quang_rice_block_drying_index_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03HB",
+      "program": "AW-G03",
+      "document": "docs/AW_G03HB_HENDY_PANGOLA_RAIN_SEASON_INTERACTION.md",
+      "records": [
+        "docs/aw_g03hb_hendy_pangola_rain_season_interaction.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03hb_hendy_pangola_rain_season_interaction.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -34355,6 +34433,153 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01gw_wang_radiative_cooling_increment_scope.json",
+      "blob": "bd7565929379a3f82cfbb04e028a134bb322d0ff",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "vein_rate_mg_cm2_h",
+        "reported_increment_mg_cm2_h",
+        "conditional_combined_rate_mg_cm2_h",
+        "conditional_increase_pct",
+        "ambient_depression_c",
+        "aluminum_depression_c",
+        "actual_matched_increment",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02gy_galindo_condensate_occupancy_time_scope.json",
+      "blob": "23bdbbf2fcbe856c2a600d959ad506bcef49f0be",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "rows_l_h",
+        "printed_means_l_h",
+        "recomputed_means_l_h",
+        "printed_daily_l",
+        "conditional_daily_l",
+        "ph",
+        "actual_continuous_day_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03hc_tsujiguchi_desiccant_heat_step_boundary.json",
+      "blob": "0b8cce82733bc10198aa8be73e47a09411a87900",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "hot_water_c",
+        "increments_k",
+        "synthetic_mass_kg",
+        "synthetic_cp_kj_kg_k",
+        "synthetic_sensible_kj",
+        "source_response_order",
+        "actual_regeneration_energy",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04gj_bator_size_fraction_water_composition.json",
+      "blob": "7bdaee6a8a042241bf3164f69b1db5c368b18777",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "caltech_small_um",
+        "eth_small_um",
+        "synthetic_drop_um",
+        "caltech_class",
+        "eth_class",
+        "synthetic_vol_l",
+        "synthetic_conc_mg_l",
+        "synthetic_pooled_mg_l",
+        "synthetic_unweighted_mg_l",
+        "actual_assay",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03ha_quang_rice_block_drying_index_scope.json",
+      "blob": "af584497c674ce940471b960da26a33421565836",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "area_ha",
+        "source_drying_index",
+        "synthetic_days",
+        "synthetic_dry_days",
+        "synthetic_wetter_days",
+        "actual_irrigation_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03hb_hendy_pangola_rain_season_interaction.json",
+      "blob": "3a837a6e0b90b99598fc2d123110fc2d5d3fecb2",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "source_rain_in",
+        "source_fraction_nov_mar",
+        "conditional_rain_mm",
+        "conditional_nov_mar_mm",
+        "dm_lb_ac",
+        "printed_totals_lb_ac",
+        "difference_high_vs_zero",
+        "actual_irrigation_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -37417,7 +37642,25 @@
     "scripts/aw_g03gy_chuong_rice_water_productivity_residual.test.mjs": "507039e91ade03ea84f0b6dd79e22512ef838ca1",
     "docs/aw_g03gz_blunt_pangola_stocking_and_water_boundary.json": "3f35d165e867e9c574de2d783196ab50b2a6c009",
     "docs/AW_G03GZ_BLUNT_PANGOLA_STOCKING_AND_WATER_BOUNDARY.md": "a5851d17fd002e9dfcf239dee659b062f93bfd65",
-    "scripts/aw_g03gz_blunt_pangola_stocking_and_water_boundary.test.mjs": "17826581df5423d10825289abb2b521785a6d20c"
+    "scripts/aw_g03gz_blunt_pangola_stocking_and_water_boundary.test.mjs": "17826581df5423d10825289abb2b521785a6d20c",
+    "docs/aw_m01gw_wang_radiative_cooling_increment_scope.json": "bd7565929379a3f82cfbb04e028a134bb322d0ff",
+    "docs/AW_M01GW_WANG_RADIATIVE_COOLING_INCREMENT_SCOPE.md": "0c0f48bb92f8a54a554991e7c967440375a3024b",
+    "scripts/aw_m01gw_wang_radiative_cooling_increment_scope.test.mjs": "def79966576cca43b2d0cc8c159c472c824ab866",
+    "docs/aw_m02gy_galindo_condensate_occupancy_time_scope.json": "23bdbbf2fcbe856c2a600d959ad506bcef49f0be",
+    "docs/AW_M02GY_GALINDO_CONDENSATE_OCCUPANCY_TIME_SCOPE.md": "f1eff9ec949fbd118c37202124d7778b29679f65",
+    "scripts/aw_m02gy_galindo_condensate_occupancy_time_scope.test.mjs": "a824cbd5d14cd152468d6a5ac8ab4336e264840f",
+    "docs/aw_m03hc_tsujiguchi_desiccant_heat_step_boundary.json": "0b8cce82733bc10198aa8be73e47a09411a87900",
+    "docs/AW_M03HC_TSUJIGUCHI_DESICCANT_HEAT_STEP_BOUNDARY.md": "29bb6e79ecbad85df28a5911f77ae2b7571f7fc0",
+    "scripts/aw_m03hc_tsujiguchi_desiccant_heat_step_boundary.test.mjs": "d13db67604d9e7763929b8b4885a8834ec3ac080",
+    "docs/aw_m04gj_bator_size_fraction_water_composition.json": "7bdaee6a8a042241bf3164f69b1db5c368b18777",
+    "docs/AW_M04GJ_BATOR_SIZE_FRACTION_WATER_COMPOSITION.md": "1519b04533554b5e66d42350b8fcfaee1d67a71d",
+    "scripts/aw_m04gj_bator_size_fraction_water_composition.test.mjs": "1dd1e1a3f7b9f5727f062730c34c85624630fa41",
+    "docs/aw_g03ha_quang_rice_block_drying_index_scope.json": "af584497c674ce940471b960da26a33421565836",
+    "docs/AW_G03HA_QUANG_RICE_BLOCK_DRYING_INDEX_SCOPE.md": "f529b8cbcf3eff810fb4b486374a2279837bf896",
+    "scripts/aw_g03ha_quang_rice_block_drying_index_scope.test.mjs": "d962d5ae000b7adce9ee2c62b8a9d8bca3b61961",
+    "docs/aw_g03hb_hendy_pangola_rain_season_interaction.json": "3a837a6e0b90b99598fc2d123110fc2d5d3fecb2",
+    "docs/AW_G03HB_HENDY_PANGOLA_RAIN_SEASON_INTERACTION.md": "5fa70e10944de2e25fd29d8cedc8f6660dfb1873",
+    "scripts/aw_g03hb_hendy_pangola_rain_season_interaction.test.mjs": "c2dbf5a14e1c77a3959236cc47599b3ec2a67cf3"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -37736,6 +37979,19 @@
     "special_applied_agriculture": [
       "AW-G03GY",
       "AW-G03GZ"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r174": {
+    "original_machine": [
+      "AW-M01GW",
+      "AW-M02GY",
+      "AW-M03HC",
+      "AW-M04GJ"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03HA",
+      "AW-G03HB"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
