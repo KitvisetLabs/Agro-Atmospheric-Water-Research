@@ -1,0 +1,20 @@
+{
+  "id": "AW-M01FN",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Anshu Agrawal, Amit Kumar, A. D. Parekh",
+  "source": "https://www.sciencedirect.com/science/article/pii/S135943112301116X",
+  "publisher": "Applied Thermal Engineering 232:121087 (2023), DOI 10.1016/j.applthermaleng.2023.121087, indexed publisher primary abstract",
+  "rights": "Exact redistribution permission unverified; facts and original arithmetic only.",
+  "access": "2026-12-31 ICT",
+  "peak_L_day": 2.13,
+  "collector_m2": 8.46,
+  "case_bed_kg": 20,
+  "case_air_kg_h": 56.01,
+  "adsorption_kg_h": 0.592,
+  "regeneration_kg_h": 0.461,
+  "thermal_efficiency": 0.2432,
+  "overall_efficiency": 0.0358,
+  "accepted_harvest": null,
+  "accepted": null
+}

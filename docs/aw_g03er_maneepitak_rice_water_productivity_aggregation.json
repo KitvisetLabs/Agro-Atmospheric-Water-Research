@@ -1,0 +1,30 @@
+{
+  "id": "AW-G03ER",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "S. Maneepitak, H. Ullah, K. Paothong, B. Kachenchart, A. Datta, R. P. Shrestha",
+  "source": "https://www.sciencedirect.com/science/article/abs/pii/S0378377418305857",
+  "publisher": "Agricultural Water Management 211:89–97 (2019), DOI 10.1016/j.agwat.2018.09.041, publisher abstract and primary snippets",
+  "rights": "Exact redistribution terms unverified; facts and original arithmetic only.",
+  "access": "2026-12-31 ICT",
+  "grain_yield_gain": [
+    0.15,
+    0.07
+  ],
+  "total_water_input_reduction": [
+    0.19,
+    0.39
+  ],
+  "source_TWP_gain": [
+    0.46,
+    0.77
+  ],
+  "seasons": [
+    "wet2016",
+    "dry2016-17"
+  ],
+  "water_regimes": 2,
+  "straw_treatments": 3,
+  "local_qualified_increment": null,
+  "accepted": null
+}

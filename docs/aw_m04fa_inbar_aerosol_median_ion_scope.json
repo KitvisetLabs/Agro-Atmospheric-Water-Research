@@ -1,0 +1,19 @@
+{
+  "id": "AW-M04FA",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Offir Inbar, Alexandra Chudnovsky, Kevin Ohneiser, Albert Ansmann, Stanislav Ratner, Roman Sirota, Yaron Aviv, Dror Avisar",
+  "source": "https://www.sciencedirect.com/science/article/pii/S0048969721030114",
+  "publisher": "Science of the Total Environment 790:147940 (2021), DOI 10.1016/j.scitotenv.2021.147940, publisher abstract",
+  "rights": "Exact redistribution license unverified; facts and arithmetic only.",
+  "access": "2026-12-31 ICT",
+  "Na_median_ug_L": 69,
+  "Cl_median_ug_L": 120,
+  "Ca_dust_median_ug_L": 900,
+  "Na_molar_g_mol": 22.98977,
+  "Cl_molar_g_mol": 35.45,
+  "Ca_molar_g_mol": 40.078,
+  "trajectory_days": 3,
+  "local_qualified_water": null,
+  "accepted": null
+}

@@ -1,0 +1,23 @@
+{
+  "id": "AW-M03FT",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "M. Hemmat Esfe, S. Esfandeh, D. Toghraie",
+  "source": "https://www.sciencedirect.com/science/article/pii/S2214157X21006365",
+  "publisher": "Case Studies in Thermal Engineering 28:101473 (2021), DOI 10.1016/j.csite.2021.101473, publisher abstract",
+  "rights": "Publisher open access CC subtype unverified; facts and original arithmetic only.",
+  "access": "2026-12-31 ICT",
+  "modeled_count": 12,
+  "surface_C_range": [
+    1,
+    12
+  ],
+  "air_C": 35,
+  "air_RH_pct": 80,
+  "max_condensation_kg_m2_h": 0.323,
+  "relative_gain": 0.368,
+  "synthetic_surface_m2": 0.05,
+  "actual_net_collected_L": null,
+  "actual_SEC": null,
+  "accepted": null
+}

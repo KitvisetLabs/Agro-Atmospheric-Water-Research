@@ -1,0 +1,19 @@
+{
+  "id": "AW-M02FP",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Pravesh Kumar Kushwaha, Amit Kumar, Rajesh Choudhary",
+  "source": "https://www.sciencedirect.com/science/article/pii/S2214714424006093",
+  "publisher": "Journal of Water Process Engineering 105377 (2024), DOI 10.1016/j.jwpe.2024.105377, publisher abstract",
+  "rights": "Exact redistribution terms unverified; facts and arithmetic only.",
+  "access": "2026-12-31 ICT",
+  "day_yield_L": 10.5,
+  "estimated_USD_L": 0.24,
+  "reported_payback_years": 5.3,
+  "modeled_lifetime_CO2_t": 13.64,
+  "reported_credit_USD": 197.8,
+  "qualified_marginal_L": null,
+  "actual_credit_USD": null,
+  "actual_LCOW": null,
+  "accepted": null
+}

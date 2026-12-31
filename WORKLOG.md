@@ -1923,3 +1923,10 @@ Next: metered energy and collection, matched surface/footprint and quality, pair
 - [AW-M03FS](docs/AW_M03FS_ASHOUR_MODELED_VOLTAGE_CLIMATE_BOUNDARY.md) — Desalination and Water Treatment 322:101179 (2025), DOI 10.1016/j.dwt.2025.101179, indexed publisher abstract and Eq21; accepted null.
 - [AW-M04EZ](docs/AW_M04EZ_WU_WET_COIL_DNA_NOT_VIABILITY.md) — Atmospheric Environment 144:257–265 (2016), DOI 10.1016/j.atmosenv.2016.09.004, publisher primary abstract; accepted null.
 - [AW-G03EQ](docs/AW_G03EQ_SRIPHIROM_RICE_STAGE_DAILY_INPUT.md) — Chemical Engineering Transactions 63:139–144 (2018), DOI 10.3303/CET1863024, §2.4 Table1 p141; accepted null.
+
+### R139 — Sorbent rate windows, carbon cost boundary, condensation-area model, aerosol chemistry and aggregate rice water productivity
+- [AW-M01FN](docs/AW_M01FN_AGRAWAL_EVACUATED_TUBE_PHASE_RATE_SCOPE.md) — Applied Thermal Engineering 232:121087 (2023), DOI 10.1016/j.applthermaleng.2023.121087, indexed publisher primary abstract; accepted null.
+- [AW-M02FP](docs/AW_M02FP_KUSHWAHA_WHEEL_COST_CARBON_BOUNDARY.md) — Journal of Water Process Engineering 105377 (2024), DOI 10.1016/j.jwpe.2024.105377, publisher abstract; accepted null.
+- [AW-M03FT](docs/AW_M03FT_ESFE_CONDENSATION_SURFACE_MODEL_BOUNDARY.md) — Case Studies in Thermal Engineering 28:101473 (2021), DOI 10.1016/j.csite.2021.101473, publisher abstract; accepted null.
+- [AW-M04FA](docs/AW_M04FA_INBAR_AEROSOL_MEDIAN_ION_SCOPE.md) — Science of the Total Environment 790:147940 (2021), DOI 10.1016/j.scitotenv.2021.147940, publisher abstract; accepted null.
+- [AW-G03ER](docs/AW_G03ER_MANEEPITAK_RICE_WATER_PRODUCTIVITY_AGGREGATION.md) — Agricultural Water Management 211:89–97 (2019), DOI 10.1016/j.agwat.2018.09.041, publisher abstract and primary snippets; accepted null.
