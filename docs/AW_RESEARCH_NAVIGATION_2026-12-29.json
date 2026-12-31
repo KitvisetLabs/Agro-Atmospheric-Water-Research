@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "2fbd13a935c20cc7e68624521f5586669967c0ca",
+  "snapshot_commit": "21a306b46f36d680f0af820c21be9a2273e04b63",
   "coverage": "957 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
@@ -31828,7 +31828,7 @@
     },
     {
       "path": "docs/aw_m02gn_condensate_preliminary_cost_residual.json",
-      "blob": "24eb6712c95396b93d56d7b7c9a9080f9ee1f81e",
+      "blob": "b85ee0ccf234396ee6faadfe6936e098b153942f",
       "top_level_fields": [
         "id",
         "owner",
@@ -31855,7 +31855,8 @@
         "actual_paid_savings",
         "actual_eligible_l",
         "actual_lcow",
-        "accepted"
+        "accepted",
+        "correction"
       ],
       "declared_status": "source_scope"
     },
@@ -34839,9 +34840,9 @@
     "docs/aw_m01gl_fog_tunnel_inclination_projection_scope.json": "4fb4b733c5c46a625001b93df545e40b2a2e9ebd",
     "docs/AW_M01GL_FOG_TUNNEL_INCLINATION_PROJECTION_SCOPE.md": "0930e35eaafa7f56115ef9900946c9f6fbfb8dc3",
     "scripts/aw_m01gl_fog_tunnel_inclination_projection_scope.test.mjs": "970f13a10ab8f4f66fea7da2488bbe53e756a933",
-    "docs/aw_m02gn_condensate_preliminary_cost_residual.json": "24eb6712c95396b93d56d7b7c9a9080f9ee1f81e",
-    "docs/AW_M02GN_CONDENSATE_PRELIMINARY_COST_RESIDUAL.md": "74265402ba60d89613ab82aa7603b68036071c3d",
-    "scripts/aw_m02gn_condensate_preliminary_cost_residual.test.mjs": "d8e136686b9a8d7fd94624d4388e4c89dbf7a260",
+    "docs/aw_m02gn_condensate_preliminary_cost_residual.json": "b85ee0ccf234396ee6faadfe6936e098b153942f",
+    "docs/AW_M02GN_CONDENSATE_PRELIMINARY_COST_RESIDUAL.md": "ffaf5000e4f9cf96d4997a042b93973a75009744",
+    "scripts/aw_m02gn_condensate_preliminary_cost_residual.test.mjs": "141cd20c1e21eec6eb2fa426b6f6551c4141f70b",
     "docs/aw_m03gr_solar_regeneration_direction_reversal.json": "7ec835d5bb0cbcdfa8560482155c7d387e5e86df",
     "docs/AW_M03GR_SOLAR_REGENERATION_DIRECTION_REVERSAL.md": "25dfa8a4e1908a60e1f561db3c59262f05fbf900",
     "scripts/aw_m03gr_solar_regeneration_direction_reversal.test.mjs": "85545296fa39bdb0b45f3f3817a764bbd2813146",
@@ -35036,5 +35037,13 @@
       "AW-G03GF"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "r163_ermes_correction": {
+    "prior_source": "2fbd13a935c20cc7e68624521f5586669967c0ca",
+    "prior_record": "24eb6712c95396b93d56d7b7c9a9080f9ee1f81e",
+    "correction_commit": "21a306b46f36d680f0af820c21be9a2273e04b63",
+    "corrected_record": "b85ee0ccf234396ee6faadfe6936e098b153942f",
+    "source_ci_failure": 52978198650,
+    "reason": "Printed source 2150.85 versus recomputed 2120.85 L/day; retained both and corrected derived row arithmetic. No new source count."
   }
 }
