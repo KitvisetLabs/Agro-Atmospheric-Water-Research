@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "80b410e849f6bb1f91efe4b47de22cad9f3ccf8e",
-  "coverage": "1029 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "32029a7db5b5a1a003ec44363ca8b750fb4b9dfc",
+  "coverage": "1035 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -12517,6 +12517,84 @@
       ],
       "scripts": [
         "scripts/aw_g03hd_parada_pangola_liveweight_beef_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01GY",
+      "program": "AW-M01",
+      "document": "docs/AW_M01GY_ALMASI_HAIRY_HARP_CAPTURE_DRAINAGE_SCOPE.md",
+      "records": [
+        "docs/aw_m01gy_almasi_hairy_harp_capture_drainage_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01gy_almasi_hairy_harp_capture_drainage_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02HA",
+      "program": "AW-M02",
+      "document": "docs/AW_M02HA_CASTRO_CONDENSATE_SINGLE_UNIT_PROJECTION_RESIDUAL.md",
+      "records": [
+        "docs/aw_m02ha_castro_condensate_single_unit_projection_residual.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02ha_castro_condensate_single_unit_projection_residual.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03HE",
+      "program": "AW-M03",
+      "document": "docs/AW_M03HE_LIU_FAM_Z05_SIMULATED_MOISTURE_NOT_PRODUCT.md",
+      "records": [
+        "docs/aw_m03he_liu_fam_z05_simulated_moisture_not_product.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03he_liu_fam_z05_simulated_moisture_not_product.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04GL",
+      "program": "AW-M04",
+      "document": "docs/AW_M04GL_MOORE_MULTISTAGE_CLOUD_CONCENTRATION_BOUNDARY.md",
+      "records": [
+        "docs/aw_m04gl_moore_multistage_cloud_concentration_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04gl_moore_multistage_cloud_concentration_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03HE",
+      "program": "AW-G03",
+      "document": "docs/AW_G03HE_TABBAL_RICE_WATER_INPUT_PRODUCTIVITY_SCOPE.md",
+      "records": [
+        "docs/aw_g03he_tabbal_rice_water_input_productivity_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03he_tabbal_rice_water_input_productivity_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03HF",
+      "program": "AW-G03",
+      "document": "docs/AW_G03HF_PARADA_1962_MIXED_PANGOLA_N_BOUNDARY.md",
+      "records": [
+        "docs/aw_g03hf_parada_1962_mixed_pangola_n_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03hf_parada_1962_mixed_pangola_n_boundary.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -34807,6 +34885,163 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01gy_almasi_hairy_harp_capture_drainage_scope.json",
+      "blob": "0ad6af73e50d39bf21ee2b183bdecca4519a2c76",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "source_capture_factor_approx",
+        "source_yarn_spacing_cm",
+        "synthetic_base_aero",
+        "synthetic_base_capture",
+        "synthetic_base_drain",
+        "synthetic_modified_capture",
+        "synthetic_modified_drain",
+        "synthetic_base_total",
+        "synthetic_modified_totals",
+        "actual_total_efficiency",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02ha_castro_condensate_single_unit_projection_residual.json",
+      "blob": "ddee1567faac39ee19da368af2bf89947ddb76da",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "measured_l",
+        "measured_hours",
+        "source_single_month_l",
+        "source_abstract_single_claim_l",
+        "source_rooms",
+        "source_days_month",
+        "source_days_week",
+        "source_rooms_month_l",
+        "source_conclusion_month_l",
+        "computed_single_month_l",
+        "computed_rooms_day_l",
+        "computed_rooms_month_l",
+        "month_residual_conclusion_l",
+        "single_residual_l",
+        "actual_multiroom_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03he_liu_fam_z05_simulated_moisture_not_product.json",
+      "blob": "018a50f36527a7c0eaad7510243150a3aeefc869",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "regen_c",
+        "modeled_mrc_g_kg",
+        "modeled_dcop",
+        "source_comparison_factors",
+        "synthetic_matched_air_kg",
+        "conditional_removed_kg",
+        "synthetic_capture_fraction",
+        "conditional_captured_kg",
+        "actual_collected_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04gl_moore_multistage_cloud_concentration_boundary.json",
+      "blob": "e0916aec7be448180a3ff459f9f555de9d4d08f4",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "collector_stages",
+        "source_max_min_ratio",
+        "ratio_of_ratios",
+        "synthetic_min_mg_l",
+        "synthetic_max_mg_l",
+        "synthetic_high_volume_fraction",
+        "synthetic_pooled_mg_l",
+        "actual_paired_assay",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03he_tabbal_rice_water_input_productivity_scope.json",
+      "blob": "eeff46dd97b6f0eaf4e3db255cb5e14d7a9c7b4b",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "source_yield_increase_pct",
+        "source_water_reduction_pct",
+        "source_wp_increase_range_pct",
+        "conditional_wp_range_pct",
+        "source_period",
+        "actual_irrigation_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03hf_parada_1962_mixed_pangola_n_boundary.json",
+      "blob": "f3fceaac8431bd34ea3073f34a1b50c11d33f144",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "source_days",
+        "source_stocking_ac_beast",
+        "source_liveweight_gain_lb_ac",
+        "conditional_difference_lb_ac",
+        "conditional_increase_pct",
+        "conditional_gain_lb_ac_day",
+        "actual_irrigation_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -37905,7 +38140,25 @@
     "scripts/aw_g03hc_rejesus_rice_pump_time_discharge_scope.test.mjs": "03e94c868bfb2e138c84193b17513565f23c6a5a",
     "docs/aw_g03hd_parada_pangola_liveweight_beef_scope.json": "fe62748f845f3e23684a3fd2f536929402154e5b",
     "docs/AW_G03HD_PARADA_PANGOLA_LIVEWEIGHT_BEEF_SCOPE.md": "1ef527255d42d9319d95f78dd0c1b12610594b28",
-    "scripts/aw_g03hd_parada_pangola_liveweight_beef_scope.test.mjs": "0fb83920e78542b643175dbb1ddf3fc892922faf"
+    "scripts/aw_g03hd_parada_pangola_liveweight_beef_scope.test.mjs": "0fb83920e78542b643175dbb1ddf3fc892922faf",
+    "docs/aw_m01gy_almasi_hairy_harp_capture_drainage_scope.json": "0ad6af73e50d39bf21ee2b183bdecca4519a2c76",
+    "docs/AW_M01GY_ALMASI_HAIRY_HARP_CAPTURE_DRAINAGE_SCOPE.md": "218efd84bade216430bc6187e4b69cea391ca79e",
+    "scripts/aw_m01gy_almasi_hairy_harp_capture_drainage_scope.test.mjs": "57b7750cf2acc08f867e1c5b9085c072ccdf7328",
+    "docs/aw_m02ha_castro_condensate_single_unit_projection_residual.json": "ddee1567faac39ee19da368af2bf89947ddb76da",
+    "docs/AW_M02HA_CASTRO_CONDENSATE_SINGLE_UNIT_PROJECTION_RESIDUAL.md": "e4ebc64552807e9d5d77f29b841d57c8c07205f5",
+    "scripts/aw_m02ha_castro_condensate_single_unit_projection_residual.test.mjs": "eee7f1538b8055e83628cb9f45b72e24aeba216d",
+    "docs/aw_m03he_liu_fam_z05_simulated_moisture_not_product.json": "018a50f36527a7c0eaad7510243150a3aeefc869",
+    "docs/AW_M03HE_LIU_FAM_Z05_SIMULATED_MOISTURE_NOT_PRODUCT.md": "dc9693df4b7ef4c915bed6b4508ed552e16f6848",
+    "scripts/aw_m03he_liu_fam_z05_simulated_moisture_not_product.test.mjs": "aa55cdefdcea6babbd94259ee80270a748fc12c1",
+    "docs/aw_m04gl_moore_multistage_cloud_concentration_boundary.json": "e0916aec7be448180a3ff459f9f555de9d4d08f4",
+    "docs/AW_M04GL_MOORE_MULTISTAGE_CLOUD_CONCENTRATION_BOUNDARY.md": "e72c0a4308b5c4934084e09a08ce732222c9d5b5",
+    "scripts/aw_m04gl_moore_multistage_cloud_concentration_boundary.test.mjs": "b117a7e9f5bfb3085c966df6319aa348e3cc7eb5",
+    "docs/aw_g03he_tabbal_rice_water_input_productivity_scope.json": "eeff46dd97b6f0eaf4e3db255cb5e14d7a9c7b4b",
+    "docs/AW_G03HE_TABBAL_RICE_WATER_INPUT_PRODUCTIVITY_SCOPE.md": "c82ebc8993e4c11895898ab38689a0d733e5ce5e",
+    "scripts/aw_g03he_tabbal_rice_water_input_productivity_scope.test.mjs": "6e11a850979e65f52b642d30fed4457d330c3d1b",
+    "docs/aw_g03hf_parada_1962_mixed_pangola_n_boundary.json": "f3fceaac8431bd34ea3073f34a1b50c11d33f144",
+    "docs/AW_G03HF_PARADA_1962_MIXED_PANGOLA_N_BOUNDARY.md": "72016c72c6e59b8b29fdf82fe1a9cb88b6d335d1",
+    "scripts/aw_g03hf_parada_1962_mixed_pangola_n_boundary.test.mjs": "7e7d02aeb6635cd11a2ac7bf2b83a5f890219c8e"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -38250,6 +38503,19 @@
     "special_applied_agriculture": [
       "AW-G03HC",
       "AW-G03HD"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r176": {
+    "original_machine": [
+      "AW-M01GY",
+      "AW-M02HA",
+      "AW-M03HE",
+      "AW-M04GL"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03HE",
+      "AW-G03HF"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
