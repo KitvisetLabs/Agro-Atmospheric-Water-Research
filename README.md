@@ -1,3 +1,7 @@
+## Priority: irrigation water for Pangola and rice — every research cycle
+
+[Owner priority and source scope](docs/AWG_PANGOLA_RICE_EVERY_CYCLE_2026-12-31.md) · [five mandatory lanes](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/b5a34ef24c09a5c7ead4e2eb9e88e8139dcf7d5e/research/integration/FIVE_MANDATORY_LANES_2026-12-31.md). Machine-first; no transfer of nameplate output to crop demand.
+
 # Agro-Atmospheric-Water-Research
 
 > Low-cost, high-efficiency atmospheric water harvesting technologies for sustainable agriculture.
