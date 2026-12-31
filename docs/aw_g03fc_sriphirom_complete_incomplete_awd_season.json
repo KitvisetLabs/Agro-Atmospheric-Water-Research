@@ -1,0 +1,28 @@
+{
+  "id": "AW-G03FC",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Patikorn Sriphirom, Amnat Chidthaisong, Sirintornthep Towprayoon",
+  "source": "https://doi.org/10.1016/j.jclepro.2019.03.212",
+  "publisher": "Journal of Cleaner Production 223 (2019)",
+  "rights": "Primary-source factual extraction only; exact reuse license unverified; no copied text or figures.",
+  "access": "2026-12-31 ICT",
+  "site": "Ratchaburi, Thailand",
+  "incomplete_wet": {
+    "total_reduction_pct": 11.88,
+    "irrigation_reduction_pct": 16.72,
+    "yield_change_pct": -9.12
+  },
+  "complete_dry": {
+    "total_reduction_pct": 3.79,
+    "irrigation_reduction_pct": 4.52,
+    "yield_change_pct": 2.42
+  },
+  "synthetic_base_L": 100,
+  "synthetic_irrigation_L": [
+    83.28,
+    95.48
+  ],
+  "actual_AWG_service": null,
+  "accepted": null
+}

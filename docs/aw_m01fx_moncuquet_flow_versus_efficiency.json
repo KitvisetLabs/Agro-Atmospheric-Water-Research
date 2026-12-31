@@ -1,0 +1,25 @@
+{
+  "id": "AW-M01FX",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Adèle Moncuquet, Alexander Mitranescu, Olivier C. Marchand, Sophie Ramananarivo, Camille Duprat",
+  "source": "https://doi.org/10.1016/j.atmosres.2022.106312",
+  "publisher": "Atmospheric Research (2022), 106312",
+  "rights": "Primary-source factual extraction only; exact reuse license unverified; no copied text or figures.",
+  "access": "2026-12-31 ICT",
+  "source_scope": "lab plus in-situ pilot vertical fibres",
+  "synthetic_incoming_L_m2_h": [
+    4,
+    10
+  ],
+  "synthetic_collected_L_m2_h": [
+    2,
+    3
+  ],
+  "synthetic_efficiency": [
+    0.5,
+    0.3
+  ],
+  "actual_local_capture": null,
+  "accepted": null
+}

@@ -1554,3 +1554,11 @@ Next: metered energy and collection, matched surface/footprint and quality, pair
 - [AW-M04FJ](docs/AW_M04FJ_IGAWA_FOG_DEPOLLUTION_LOAD_NOT_DILUTION.md) — Environmental Science & Technology 32(11) (1998), 1566–1572; accepted null.
 - [AW-G03FA](docs/AW_G03FA_STUART_FORCED_AWD_BASELINE_CONFOUND.md) — Field Crops Research 220 (2018), 78–87; accepted null.
 - [AW-G03FB](docs/AW_G03FB_DEUTSCHMANN_PANGOLA_REGROWTH_IRRIGATION_GAP.md) — Italian Journal of Animal Science 16(3) (2017), 521–529; accepted null.
+
+### R149 — Fog flux, modeled condensate versus field disposal, solar fan input, fog assay independence, seasonal rice and Pangola event depth
+- [AW-M01FX](docs/AW_M01FX_MONCUQUET_FLOW_VERSUS_EFFICIENCY.md) — Atmospheric Research (2022), 106312; accepted null.
+- [AW-M02FZ](docs/AW_M02FZ_CARVALHO_BRASILIA_MODEL_NOT_METER.md) — XVI National Symposium on Building Systems, Brasília (2025), Table1 p4; accepted null.
+- [AW-M03GD](docs/AW_M03GD_GAD_SOLAR_FAN_ANCILLARY_SCOPE.md) — Renewable Energy 22(4) (2001), 541–556; accepted null.
+- [AW-M04FK](docs/AW_M04FK_NIEBERDING_FOG_EVENT_SAMPLE_INDEPENDENCE.md) — Aerosol and Air Quality Research 18 (2018), 37–48; accepted null.
+- [AW-G03FC](docs/AW_G03FC_SRIPHIROM_COMPLETE_INCOMPLETE_AWD_SEASON.md) — Journal of Cleaner Production 223 (2019); accepted null.
+- [AW-G03FD](docs/AW_G03FD_SOTOMAYOR_PANGOLA_SUPPLEMENTAL_EVENT_DEPTH.md) — Journal of Agriculture of the University of Puerto Rico 57(3) (1973), 173–184; accepted null.

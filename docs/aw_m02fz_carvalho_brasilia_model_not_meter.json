@@ -1,0 +1,29 @@
+{
+  "id": "AW-M02FZ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Danilo Vieira de Carvalho, Daniel Sant’Ana",
+  "source": "https://eventos.antac.org.br/sispred/pt_BR/article/download/8153/6023/34564#page=1",
+  "publisher": "XVI National Symposium on Building Systems, Brasília (2025), Table1 p4",
+  "rights": "Primary-source factual extraction only; exact reuse license unverified; no copied text or figures.",
+  "access": "2026-12-31 ICT",
+  "TR": [
+    40,
+    17.5,
+    31.8,
+    41.5,
+    46.3
+  ],
+  "assumed_load_fraction": 0.7,
+  "source_factor_L_h_TR": 0.75,
+  "source_table_L_h": [
+    21,
+    9.19,
+    16.7,
+    21.79,
+    24.31
+  ],
+  "conditional_model_total_L_h": 92.9775,
+  "actual_metered_L_h": null,
+  "accepted": null
+}

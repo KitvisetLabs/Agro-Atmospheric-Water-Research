@@ -1,0 +1,22 @@
+{
+  "id": "AW-M03GD",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "H.E. Gad, A.M. Hamed, I.I. El-Sharkawy",
+  "source": "https://doi.org/10.1016/S0960-1481(00)00112-9",
+  "publisher": "Renewable Energy 22(4) (2001), 541–556",
+  "rights": "Primary-source factual extraction only; exact reuse license unverified; no copied text or figures.",
+  "access": "2026-12-31 ICT",
+  "source_recorded_L_m2_day": 1.5,
+  "reported_efficiency_above_pct": 17,
+  "source_night_fans": true,
+  "synthetic_area_m2": 2,
+  "synthetic_gross_L_day": 3,
+  "synthetic_qualified_fraction": 0.5,
+  "synthetic_eligible_L_day": 1.5,
+  "synthetic_cost_units_day": 3,
+  "synthetic_gross_cost": 1,
+  "synthetic_eligible_cost": 2,
+  "actual_wall_energy": null,
+  "accepted": null
+}

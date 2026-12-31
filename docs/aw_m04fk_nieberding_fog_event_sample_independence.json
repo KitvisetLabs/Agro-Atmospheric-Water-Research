@@ -1,0 +1,23 @@
+{
+  "id": "AW-M04FK",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Felix Nieberding, Bettina Breuer, Elisa Braeckevelt, Otto Klemm, Qinghai Song, Yiping Zhang",
+  "source": "https://doi.org/10.4209/aaqr.2017.01.0060",
+  "publisher": "Aerosol and Air Quality Research 18 (2018), 37–48",
+  "rights": "Primary-source factual extraction only; exact reuse license unverified; no copied text or figures.",
+  "access": "2026-12-31 ICT",
+  "pdf": "https://aaqr.org/articles/aaqr-17-01-fog-0060.pdf#page=1",
+  "samples": 117,
+  "major_events": 6,
+  "hours_lower_bound": 140,
+  "event_median_pH": [
+    3.7,
+    4.2
+  ],
+  "reported_acidic_sample_pct": 98,
+  "conditional_sample_event_ratio": 19.5,
+  "conditional_activity_ratio": 3.1622776601683795,
+  "actual_local_assay": null,
+  "accepted": null
+}
