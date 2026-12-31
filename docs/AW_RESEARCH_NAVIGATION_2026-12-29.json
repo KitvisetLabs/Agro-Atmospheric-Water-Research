@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "cc9c4599dc1d7490335efe6b6d747a6f7eaa065f",
-  "coverage": "879 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "1bcf640fe55adefa844ef4a5925839e100d01c81",
+  "coverage": "885 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -10567,6 +10567,84 @@
       ],
       "scripts": [
         "scripts/aw_g03ff_pangola_k_year_confounder.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01FZ",
+      "program": "AW-M01",
+      "document": "docs/AW_M01FZ_CFD_AERODYNAMIC_NOT_TANK.md",
+      "records": [
+        "docs/aw_m01fz_cfd_aerodynamic_not_tank.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01fz_cfd_aerodynamic_not_tank.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02GB",
+      "program": "AW-M02",
+      "document": "docs/AW_M02GB_CONDENSATE_MONTH_WEIGHTING.md",
+      "records": [
+        "docs/aw_m02gb_condensate_month_weighting.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02gb_condensate_month_weighting.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03GF",
+      "program": "AW-M03",
+      "document": "docs/AW_M03GF_PYRAMID_HOST_SOLUTION_RATIO.md",
+      "records": [
+        "docs/aw_m03gf_pyramid_host_solution_ratio.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03gf_pyramid_host_solution_ratio.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04FM",
+      "program": "AW-M04",
+      "document": "docs/AW_M04FM_FOG_THROUGHFALL_MEDIA.md",
+      "records": [
+        "docs/aw_m04fm_fog_throughfall_media.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04fm_fog_throughfall_media.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03FG",
+      "program": "AW-G03",
+      "document": "docs/AW_G03FG_THAI_WATERSHED_FOOTPRINT_SCOPE.md",
+      "records": [
+        "docs/aw_g03fg_thai_watershed_footprint_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03fg_thai_watershed_footprint_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03FH",
+      "program": "AW-G03",
+      "document": "docs/AW_G03FH_PANGOLA_GRAZING_RAIN_UNIT.md",
+      "records": [
+        "docs/aw_g03fh_pangola_grazing_rain_unit.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03fh_pangola_grazing_rain_unit.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -29057,6 +29135,149 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01fz_cfd_aerodynamic_not_tank.json",
+      "blob": "5aed827847ba5ba035dc673302f07fe386adb9aa",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "max_aerodynamic_fraction",
+        "curvature_m",
+        "mesh_ground_m",
+        "wind_m_s",
+        "fixture_upwind_L",
+        "fixture_impaction",
+        "fixture_drainage",
+        "fixture_tank_L",
+        "actual_tank_L",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02gb_condensate_month_weighting.json",
+      "blob": "02bc75a2a227d7674931e8f167ae59aa59fc4025",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "study_days",
+        "overall_L_h",
+        "month_rates_L_h",
+        "equal_weight_L_h",
+        "conditional_24h_L",
+        "actual_cumulative_L",
+        "wall_kWh",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03gf_pyramid_host_solution_ratio.json",
+      "blob": "cb8bebec7ddb93988f8643a125359db4c18180ed",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "initial_solution_concentration",
+        "host_solution_kg",
+        "reported_productivity_L_day_m2",
+        "reported_cloth_gain_fraction",
+        "conditional_per_loaded_kg_ratio",
+        "actual_salt_loss",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04fm_fog_throughfall_media.json",
+      "blob": "6938796cb0b70d2a5aaf3b556b4c21f1b3a15eb4",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "pH_by_medium",
+        "fog_to_throughfall_activity_ratio",
+        "fog_to_bulk_activity_ratio",
+        "qualified_batch",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03fg_thai_watershed_footprint_scope.json",
+      "blob": "1014baa2fe309e314f8301b4406bc76da2463896",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "major_total_m3_ha",
+        "major_rain_share_approx",
+        "second_total_m3_kg",
+        "surface_efficiency_assumed",
+        "components",
+        "conditional_major_nonrain_m3_ha",
+        "actual_AWG_L",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03fh_pangola_grazing_rain_unit.json",
+      "blob": "b72b3c8f4df782d4d502be1363d4dcbb0643403e",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "rain_total_in",
+        "rain_total_cm_reported",
+        "prose_mean_in",
+        "prose_mean_cm",
+        "conditional_mean_cm",
+        "consumed_forage_kg_ha",
+        "TDN_kg_ha",
+        "actual_crop_irrigation_L",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -31705,7 +31926,25 @@
     "scripts/aw_g03fe_thai_rice_rainy_cost_clock.test.mjs": "7ca171e87b890ffc368b46a1eae55afbb9537ab2",
     "docs/aw_g03ff_pangola_k_year_confounder.json": "244663afa607e92911c5950ed15b654f78b3c0b6",
     "docs/AW_G03FF_PANGOLA_K_YEAR_CONFOUNDER.md": "2ad1c3ed786d9370fef04aec33079b302c163f12",
-    "scripts/aw_g03ff_pangola_k_year_confounder.test.mjs": "611111faca58ca303d2de635f0d09884bad35b3b"
+    "scripts/aw_g03ff_pangola_k_year_confounder.test.mjs": "611111faca58ca303d2de635f0d09884bad35b3b",
+    "docs/aw_m01fz_cfd_aerodynamic_not_tank.json": "5aed827847ba5ba035dc673302f07fe386adb9aa",
+    "docs/AW_M01FZ_CFD_AERODYNAMIC_NOT_TANK.md": "48a13c7fe80ba016c7b7430225be9c7e57e7e9ee",
+    "scripts/aw_m01fz_cfd_aerodynamic_not_tank.test.mjs": "dc175f236dab852cdf4be8fd68d04c51c35ab195",
+    "docs/aw_m02gb_condensate_month_weighting.json": "02bc75a2a227d7674931e8f167ae59aa59fc4025",
+    "docs/AW_M02GB_CONDENSATE_MONTH_WEIGHTING.md": "6d655a02af70dd1dacc4f9ae07a9795dc7214f50",
+    "scripts/aw_m02gb_condensate_month_weighting.test.mjs": "ca27edf5cb7b256a08452c3af211230f8c3932b9",
+    "docs/aw_m03gf_pyramid_host_solution_ratio.json": "cb8bebec7ddb93988f8643a125359db4c18180ed",
+    "docs/AW_M03GF_PYRAMID_HOST_SOLUTION_RATIO.md": "af97c115b3429ddee93d7aa0a45f45fda9851a52",
+    "scripts/aw_m03gf_pyramid_host_solution_ratio.test.mjs": "926933352f0d623a710cba4d483ab355a49d57d7",
+    "docs/aw_m04fm_fog_throughfall_media.json": "6938796cb0b70d2a5aaf3b556b4c21f1b3a15eb4",
+    "docs/AW_M04FM_FOG_THROUGHFALL_MEDIA.md": "47329e592c771d4e2fdf1d5a96f309d0614f9167",
+    "scripts/aw_m04fm_fog_throughfall_media.test.mjs": "015e44ce420698fb1eef635fad111070e418ef79",
+    "docs/aw_g03fg_thai_watershed_footprint_scope.json": "1014baa2fe309e314f8301b4406bc76da2463896",
+    "docs/AW_G03FG_THAI_WATERSHED_FOOTPRINT_SCOPE.md": "775e51b3a5880ff897d3113d48da2db6ef502ad4",
+    "scripts/aw_g03fg_thai_watershed_footprint_scope.test.mjs": "26200a3181c0ccf61733167f84f1a430f861f3de",
+    "docs/aw_g03fh_pangola_grazing_rain_unit.json": "b72b3c8f4df782d4d502be1363d4dcbb0643403e",
+    "docs/AW_G03FH_PANGOLA_GRAZING_RAIN_UNIT.md": "9b2cfcde16858d4a0aa08daf1c199ec14fe04d2b",
+    "scripts/aw_g03fh_pangola_grazing_rain_unit.test.mjs": "efab4132ea75993a489bef671737ae7583fd17a9"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -31719,5 +31958,18 @@
       "AW-G03FF"
     ],
     "rule": "Separate outputs/statuses; no dual counting or substitution. Original AW method and water evidence independent of additional applied AWG agricultural service."
+  },
+  "research_partition_r151": {
+    "original_machine": [
+      "AW-M01FZ",
+      "AW-M02GB",
+      "AW-M03GF",
+      "AW-M04FM"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03FG",
+      "AW-G03FH"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
 }
