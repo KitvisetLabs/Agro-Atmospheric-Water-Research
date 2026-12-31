@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "4f5afe8eddc4f85658f7fe9dd6346da46fb7ba2f",
-  "coverage": "993 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "2bd5142c9188079d34594a3d670bbdd7befdfe51",
+  "coverage": "999 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -12049,6 +12049,84 @@
       ],
       "scripts": [
         "scripts/aw_g03gr_pangola_dry_season_irrigation_event_vs_rain_volume.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01GS",
+      "program": "AW-M01",
+      "document": "docs/AW_M01GS_FOG_JANUS_TILT_SOURCE_RESIDUAL.md",
+      "records": [
+        "docs/aw_m01gs_fog_janus_tilt_source_residual.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01gs_fog_janus_tilt_source_residual.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02GU",
+      "program": "AW-M02",
+      "document": "docs/AW_M02GU_CONDENSATE_NATIONAL_MODEL_ENERGY_BOUNDARY.md",
+      "records": [
+        "docs/aw_m02gu_condensate_national_model_energy_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02gu_condensate_national_model_energy_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03GY",
+      "program": "AW-M03",
+      "document": "docs/AW_M03GY_DESICCANT_COMPOSITE_SHEET_SYSTEM_SCALE_GAP.md",
+      "records": [
+        "docs/aw_m03gy_desiccant_composite_sheet_system_scale_gap.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03gy_desiccant_composite_sheet_system_scale_gap.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04GF",
+      "program": "AW-M04",
+      "document": "docs/AW_M04GF_CLOUD_DISSOLVED_METAL_SPECIES_SCOPE.md",
+      "records": [
+        "docs/aw_m04gf_cloud_dissolved_metal_species_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04gf_cloud_dissolved_metal_species_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03GS",
+      "program": "AW-G03",
+      "document": "docs/AW_G03GS_RICEBERRY_WATER_PRODUCTIVITY_TABLE_SCOPE.md",
+      "records": [
+        "docs/aw_g03gs_riceberry_water_productivity_table_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03gs_riceberry_water_productivity_table_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03GT",
+      "program": "AW-G03",
+      "document": "docs/AW_G03GT_DIGIT_GRASS_ANALOGUE_RAINWATER_MIXTURE_SCOPE.md",
+      "records": [
+        "docs/aw_g03gt_digit_grass_analogue_rainwater_mixture_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03gt_digit_grass_analogue_rainwater_mixture_scope.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -33419,6 +33497,171 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01gs_fog_janus_tilt_source_residual.json",
+      "blob": "cbc99caedd91143a8b183ac14988ce1229344852",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "vertical_g_cm2_min",
+        "original_g_cm2_min",
+        "tilt_section_g_cm2_min",
+        "tilt_conclusion_g_cm2_min",
+        "tilt_deg",
+        "vertical_original_ratio",
+        "section_tilt_vertical_ratio",
+        "conclusion_tilt_vertical_ratio",
+        "tilt_residual",
+        "vertical_kg_m2_h",
+        "section_tilt_kg_m2_h",
+        "conclusion_tilt_kg_m2_h",
+        "actual_field_flux",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02gu_condensate_national_model_energy_boundary.json",
+      "blob": "c1eee9c07f7fbf3970f71fd327f5700b64af4e45",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "regional_million_m3",
+        "total_million_m3",
+        "model_plausible_million_m3",
+        "desal_energy_kwh_m3",
+        "recovery_energy_kwh_m3",
+        "source_reported_net_twh",
+        "conditional_unpaired_net_twh",
+        "conditional_reported_net_kwh_m3",
+        "actual_net_twh",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03gy_desiccant_composite_sheet_system_scale_gap.json",
+      "blob": "53439c9c01573b2d4b385272d98542bb951a150c",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "saturation_fraction",
+        "sheet_adsorption_factor",
+        "system_moisture_removal_factor",
+        "system_cooling_factor",
+        "synthetic_sheet_kg",
+        "synthetic_new_sheet_kg",
+        "synthetic_system_removal_kg",
+        "conditional_system_sheet_factor_ratio",
+        "actual_condensed_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04gf_cloud_dissolved_metal_species_scope.json",
+      "blob": "0eae102a12cc14a81728cdef5bf6275d6e870a9e",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "fe_nm",
+        "cu_nm",
+        "fe_molar_g_mol",
+        "cu_molar_g_mol",
+        "fe_mg_l",
+        "cu_mg_l",
+        "day_ferrous_fraction_gt",
+        "conditional_fe2_at_max_mg_l_gt",
+        "actual_paired_fe2",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03gs_riceberry_water_productivity_table_scope.json",
+      "blob": "b6e8897baea6161b878978d608c229e4ac995ca6",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "awd2_2016_yield_kg_rai",
+        "awd2_2016_irrigation_m3_rai",
+        "awd2_2016_total_m3_rai",
+        "cf_2016_total_m3_rai",
+        "cf_2016_irrigation_m3_rai",
+        "printed_wp",
+        "printed_iwp",
+        "ratio_of_means_wp",
+        "ratio_of_means_iwp",
+        "irrigation_saving",
+        "total_saving",
+        "actual_AWG_delivery_m3",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03gt_digit_grass_analogue_rainwater_mixture_scope.json",
+      "blob": "ae808d77d180a871f181bca672284c1067ef2bbf",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "grass_species",
+        "pure_digit_rw_product_kg_ha_mm",
+        "pure_digit_rw_product_kg_m3",
+        "pure_digit_et_mm",
+        "pure_digit_et_m3_ha",
+        "pure_digit_extract_mm",
+        "pure_digit_extract_m3_ha",
+        "mixture_lucerne_share_gt",
+        "synthetic_mix_total_kg",
+        "synthetic_other_mass_lt",
+        "actual_Pangola_AWG_water_m3",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -36409,7 +36652,25 @@
     "scripts/aw_g03gq_rice_metered_irrigation_vs_rain_denominator.test.mjs": "fc52954faaca23f1cafd8aa2533e64cdda37e06c",
     "docs/aw_g03gr_pangola_dry_season_irrigation_event_vs_rain_volume.json": "add5e0c7caa0f27f15629b6ac0e8908c13ebd3b9",
     "docs/AW_G03GR_PANGOLA_DRY_SEASON_IRRIGATION_EVENT_VS_RAIN_VOLUME.md": "6b23c09004d053f0f3df4a52fc2236f077dc313d",
-    "scripts/aw_g03gr_pangola_dry_season_irrigation_event_vs_rain_volume.test.mjs": "3528d6e003dc600a328df74482fcf0c8b518b5ba"
+    "scripts/aw_g03gr_pangola_dry_season_irrigation_event_vs_rain_volume.test.mjs": "3528d6e003dc600a328df74482fcf0c8b518b5ba",
+    "docs/aw_m01gs_fog_janus_tilt_source_residual.json": "cbc99caedd91143a8b183ac14988ce1229344852",
+    "docs/AW_M01GS_FOG_JANUS_TILT_SOURCE_RESIDUAL.md": "76f6b5e4090ec6939d8511b887bfd2835af7cc3c",
+    "scripts/aw_m01gs_fog_janus_tilt_source_residual.test.mjs": "e6f1f157d48fca92fd5217ba8e242de6cb54a9cc",
+    "docs/aw_m02gu_condensate_national_model_energy_boundary.json": "c1eee9c07f7fbf3970f71fd327f5700b64af4e45",
+    "docs/AW_M02GU_CONDENSATE_NATIONAL_MODEL_ENERGY_BOUNDARY.md": "31cbe0bff2e583b0e05fd3ae2f4e1c2e8fb1ee91",
+    "scripts/aw_m02gu_condensate_national_model_energy_boundary.test.mjs": "38e34460cfe0f7c4554a6540a10d554c7c9f4954",
+    "docs/aw_m03gy_desiccant_composite_sheet_system_scale_gap.json": "53439c9c01573b2d4b385272d98542bb951a150c",
+    "docs/AW_M03GY_DESICCANT_COMPOSITE_SHEET_SYSTEM_SCALE_GAP.md": "54573c911f0fe8dcbb3c9449d8c22fef2616912a",
+    "scripts/aw_m03gy_desiccant_composite_sheet_system_scale_gap.test.mjs": "f0c25bed9b0fe87aaca64743fad0d2b3307f9caf",
+    "docs/aw_m04gf_cloud_dissolved_metal_species_scope.json": "0eae102a12cc14a81728cdef5bf6275d6e870a9e",
+    "docs/AW_M04GF_CLOUD_DISSOLVED_METAL_SPECIES_SCOPE.md": "b2f056173e7f849592d5ebd6469a46ac77726459",
+    "scripts/aw_m04gf_cloud_dissolved_metal_species_scope.test.mjs": "b68d18af1173063d114f53384f1d91363e114369",
+    "docs/aw_g03gs_riceberry_water_productivity_table_scope.json": "b6e8897baea6161b878978d608c229e4ac995ca6",
+    "docs/AW_G03GS_RICEBERRY_WATER_PRODUCTIVITY_TABLE_SCOPE.md": "b606eda19b0e0981c1f4fd4c8fe9e9709ecefa60",
+    "scripts/aw_g03gs_riceberry_water_productivity_table_scope.test.mjs": "b11cf903a6decb71547d1f4fa0fe55575905713a",
+    "docs/aw_g03gt_digit_grass_analogue_rainwater_mixture_scope.json": "ae808d77d180a871f181bca672284c1067ef2bbf",
+    "docs/AW_G03GT_DIGIT_GRASS_ANALOGUE_RAINWATER_MIXTURE_SCOPE.md": "5d109ed96db099257b759d6f7ea8f99d79b749e7",
+    "scripts/aw_g03gt_digit_grass_analogue_rainwater_mixture_scope.test.mjs": "52223e31b15df36b9e17d12bdd8faacd37bbb75d"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -36676,6 +36937,19 @@
     "special_applied_agriculture": [
       "AW-G03GQ",
       "AW-G03GR"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r170": {
+    "original_machine": [
+      "AW-M01GS",
+      "AW-M02GU",
+      "AW-M03GY",
+      "AW-M04GF"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03GS",
+      "AW-G03GT"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
