@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "9a5ffac95e9da8abb9401ed5250f20eb5973def9",
-  "coverage": "927 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "6f159640f65b4ed678d93892a6be2acb02b204ca",
+  "coverage": "933 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -11191,6 +11191,84 @@
       ],
       "scripts": [
         "scripts/aw_g03fv_pangola_fertility_margin_not_awg.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01GH",
+      "program": "AW-M01",
+      "document": "docs/AW_M01GH_FOG_MODELED_FLUX_CONSERVATION.md",
+      "records": [
+        "docs/aw_m01gh_fog_modeled_flux_conservation.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01gh_fog_modeled_flux_conservation.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02GJ",
+      "program": "AW-M02",
+      "document": "docs/AW_M02GJ_CONDENSATE_STORAGE_AND_PAYBACK_SCOPE.md",
+      "records": [
+        "docs/aw_m02gj_condensate_storage_and_payback_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02gj_condensate_storage_and_payback_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03GN",
+      "program": "AW-M03",
+      "document": "docs/AW_M03GN_SORBENT_REGENERATION_FAN_WORK_BOUND.md",
+      "records": [
+        "docs/aw_m03gn_sorbent_regeneration_fan_work_bound.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03gn_sorbent_regeneration_fan_work_bound.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04FU",
+      "program": "AW-M04",
+      "document": "docs/AW_M04FU_FOG_BUFFERING_LEAD_NEGATIVE_CONTROL.md",
+      "records": [
+        "docs/aw_m04fu_fog_buffering_lead_negative_control.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04fu_fog_buffering_lead_negative_control.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03FW",
+      "program": "AW-G03",
+      "document": "docs/AW_G03FW_RICE_SALINITY_WATER_SERVICE_LOSS.md",
+      "records": [
+        "docs/aw_g03fw_rice_salinity_water_service_loss.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03fw_rice_salinity_water_service_loss.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03FX",
+      "program": "AW-G03",
+      "document": "docs/AW_G03FX_PANGOLA_IRRIGATION_ACCOUNTING_RESIDUAL.md",
+      "records": [
+        "docs/aw_g03fx_pangola_irrigation_accounting_residual.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03fx_pangola_irrigation_accounting_residual.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -30808,6 +30886,134 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01gh_fog_modeled_flux_conservation.json",
+      "blob": "009d06066e863b6c411fa406d88305c689a81bec",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "droplet_um",
+        "wind_m_s",
+        "LWC_g_m3",
+        "predicted_L_m2_h",
+        "shade_coeff",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02gj_condensate_storage_and_payback_scope.json",
+      "blob": "430d99c84ad330faebf0b4090fb816f952950723",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "modeled_units",
+        "estimated_L_workday",
+        "tanks",
+        "tank_L",
+        "annual_volume_m3",
+        "tariff_BRL_m3",
+        "install_BRL",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03gn_sorbent_regeneration_fan_work_bound.json",
+      "blob": "e57c4cda9d7584b2744272fcf49e6547fad4b2a0",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "airflow_m3_h",
+        "regeneration_h",
+        "pressure_mbar",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04fu_fog_buffering_lead_negative_control.json",
+      "blob": "a726b321dcae849acfdd9d72f7fe2e009edfab88",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "sites",
+        "seasons",
+        "pH_approx",
+        "buffer_range_pH",
+        "lead_over_drinking_limit_sites",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03fw_rice_salinity_water_service_loss.json",
+      "blob": "4fe5192d0c630e94f3bcc47789a50f85d3ca844b",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "irrigation_CF_printed",
+        "irrigation_AWD_printed",
+        "moderate_salinity_yield_loss_fraction",
+        "WP_gain_pct",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03fx_pangola_irrigation_accounting_residual.json",
+      "blob": "8400c18bba4b505a8d858796738b6a3b30e20af0",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "irrigated",
+        "nonirrigated",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -33600,7 +33806,25 @@
     "scripts/aw_g03fu_rice_nursery_water_depth_scale.test.mjs": "5722f0e39b495935c1acd4315091405fe24c68f2",
     "docs/aw_g03fv_pangola_fertility_margin_not_awg.json": "96fbb3e460c5fe51ca2b44f1f4b7db1555f5457e",
     "docs/AW_G03FV_PANGOLA_FERTILITY_MARGIN_NOT_AWG.md": "ad99a5f11a116c67a8d85b97334361b7b639dd36",
-    "scripts/aw_g03fv_pangola_fertility_margin_not_awg.test.mjs": "f0c6f767c3a77b92cb735bb15fc416cb1b97e951"
+    "scripts/aw_g03fv_pangola_fertility_margin_not_awg.test.mjs": "f0c6f767c3a77b92cb735bb15fc416cb1b97e951",
+    "docs/aw_m01gh_fog_modeled_flux_conservation.json": "009d06066e863b6c411fa406d88305c689a81bec",
+    "docs/AW_M01GH_FOG_MODELED_FLUX_CONSERVATION.md": "76b40ea361cf901e4baf43e0b251b219064f1f43",
+    "scripts/aw_m01gh_fog_modeled_flux_conservation.test.mjs": "e7a7727d22b42c51a311bf8cf51aca3fb22ae3b0",
+    "docs/aw_m02gj_condensate_storage_and_payback_scope.json": "430d99c84ad330faebf0b4090fb816f952950723",
+    "docs/AW_M02GJ_CONDENSATE_STORAGE_AND_PAYBACK_SCOPE.md": "d4546233e0ea30c539e0ec515a90d5afd97cde4d",
+    "scripts/aw_m02gj_condensate_storage_and_payback_scope.test.mjs": "d3e0fb067a1405d4333289b3de46793242a78540",
+    "docs/aw_m03gn_sorbent_regeneration_fan_work_bound.json": "e57c4cda9d7584b2744272fcf49e6547fad4b2a0",
+    "docs/AW_M03GN_SORBENT_REGENERATION_FAN_WORK_BOUND.md": "cff302bcb686c242df553b9e7aceca61ea6ce668",
+    "scripts/aw_m03gn_sorbent_regeneration_fan_work_bound.test.mjs": "1fe379addf4f7a2d1b68bdc7eaf45e8f3150d94d",
+    "docs/aw_m04fu_fog_buffering_lead_negative_control.json": "a726b321dcae849acfdd9d72f7fe2e009edfab88",
+    "docs/AW_M04FU_FOG_BUFFERING_LEAD_NEGATIVE_CONTROL.md": "a353d32484141e03bb9f4b8852e88d02970d3045",
+    "scripts/aw_m04fu_fog_buffering_lead_negative_control.test.mjs": "bd08bcb44f6b6598bc52e3ed53d2379477bcc492",
+    "docs/aw_g03fw_rice_salinity_water_service_loss.json": "4fe5192d0c630e94f3bcc47789a50f85d3ca844b",
+    "docs/AW_G03FW_RICE_SALINITY_WATER_SERVICE_LOSS.md": "8105636df6d13ce61a78cd7afcaf8b969a61d9e3",
+    "scripts/aw_g03fw_rice_salinity_water_service_loss.test.mjs": "4af7ae0983c4f5ea74b178aef5ae0c797d07a35a",
+    "docs/aw_g03fx_pangola_irrigation_accounting_residual.json": "8400c18bba4b505a8d858796738b6a3b30e20af0",
+    "docs/AW_G03FX_PANGOLA_IRRIGATION_ACCOUNTING_RESIDUAL.md": "5492727aa40ac1216ede09306ce249dad2a13fbe",
+    "scripts/aw_g03fx_pangola_irrigation_accounting_residual.test.mjs": "b83f931e2d35980c7ab36f055b2b561c160dee6a"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -33716,6 +33940,19 @@
     "special_applied_agriculture": [
       "AW-G03FU",
       "AW-G03FV"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r159": {
+    "original_machine": [
+      "AW-M01GH",
+      "AW-M02GJ",
+      "AW-M03GN",
+      "AW-M04FU"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03FW",
+      "AW-G03FX"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
