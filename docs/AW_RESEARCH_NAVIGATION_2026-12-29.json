@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "6f99f2260a350f1c36945bfa138119c1a1cdb987",
-  "coverage": "1173 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "bd768c01957fbbc8f4e4e162c82e44417cb3fa57",
+  "coverage": "1179 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -14389,6 +14389,84 @@
       ],
       "scripts": [
         "scripts/aw_g03iz_luh_hwalien_fresh_cut_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01HW",
+      "program": "AW-M01",
+      "document": "docs/AW_M01HW_LI_TIO2_PATTERN_BASELINE.md",
+      "records": [
+        "docs/aw_m01hw_li_tio2_pattern_baseline.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01hw_li_tio2_pattern_baseline.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02HY",
+      "program": "AW-M02",
+      "document": "docs/AW_M02HY_IBRAHIM_CONDENSATE_PRECOOL_OPPORTUNITY.md",
+      "records": [
+        "docs/aw_m02hy_ibrahim_condensate_precool_opportunity.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02hy_ibrahim_condensate_precool_opportunity.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03IC",
+      "program": "AW-M03",
+      "document": "docs/AW_M03IC_SCHWENG_CARBON_SCALE_BOUNDARY.md",
+      "records": [
+        "docs/aw_m03ic_schweng_carbon_scale_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03ic_schweng_carbon_scale_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04HJ",
+      "program": "AW-M04",
+      "document": "docs/AW_M04HJ_FORMENTI_AEROSOL_PHASE_SCOPE.md",
+      "records": [
+        "docs/aw_m04hj_formenti_aerosol_phase_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04hj_formenti_aerosol_phase_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03JA",
+      "program": "AW-G03",
+      "document": "docs/AW_G03JA_WANG_AWD_ROOT_N_DENOMINATOR.md",
+      "records": [
+        "docs/aw_g03ja_wang_awd_root_n_denominator.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03ja_wang_awd_root_n_denominator.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03JB",
+      "program": "AW-G03",
+      "document": "docs/AW_G03JB_WANG_PANGOLA_TOPDRESS_TIMING.md",
+      "records": [
+        "docs/aw_g03jb_wang_pangola_topdress_timing.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03jb_wang_pangola_topdress_timing.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -40228,6 +40306,148 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01hw_li_tio2_pattern_baseline.json",
+      "blob": "8b6866caceda0ec6efae4645a16118c3615352ce",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "optimized_mg_cm2_h",
+        "fold_uniform",
+        "field_flux",
+        "tio2_leaching",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02hy_ibrahim_condensate_precool_opportunity.json",
+      "blob": "f30557745c311e5003f48514cb7e88a9853fcefb",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "rated_TR",
+        "air_temperature_drop_C",
+        "compressor_power_reduction",
+        "COP_increase",
+        "second_law_increase",
+        "actual_wall_energy",
+        "net_recovered_water",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03ic_schweng_carbon_scale_boundary.json",
+      "blob": "812763d18be1bd55ae7dabfb5e1f34fee3f80b70",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "scale_kg",
+        "uptake_30RH_gg",
+        "total_gg_lower_bound",
+        "total_bound_strict",
+        "liquid_yield",
+        "wall_energy",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04hj_formenti_aerosol_phase_scope.json",
+      "blob": "5f47707f82bed52df0a7dc330cbb2e68cdc8572f",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "air_Na_ug_m3",
+        "air_Cl_ug_m3",
+        "air_sulfate_ug_m3",
+        "natural_Fe_solubility_up_to",
+        "anthropogenic_Fe_solubility_less_than",
+        "actual_liquid_concentration",
+        "liquid_water_content",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03ja_wang_awd_root_n_denominator.json",
+      "blob": "c3ed7302f4ed94a05051696aefda96f948292016",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "study_years",
+        "water_N_practices",
+        "yield_gain",
+        "water_saving",
+        "WUE_gain",
+        "fertilizer_saving",
+        "matched_water_denominator",
+        "AWG_service",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03jb_wang_pangola_topdress_timing.json",
+      "blob": "93065d320ef0007fe069078866d9b858e2f59319",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "species",
+        "field_years",
+        "reported_delay",
+        "measured_water_mm",
+        "measured_yield",
+        "download_status",
+        "illustrative_delay_days",
+        "illustrative_difference_days",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -43758,7 +43978,25 @@
     "scripts/aw_g03iy_wang_rice_crab_water_partitions.test.mjs": "ef43aae1cf4802edf15534c5780dd486f9984feb",
     "docs/aw_g03iz_luh_hwalien_fresh_cut_scope.json": "6cdc753261301e29d3c6b19703f94d2d32c1f4d6",
     "docs/AW_G03IZ_LUH_HWALIEN_FRESH_CUT_SCOPE.md": "332a974a08ea15d761c51381f4077a6813507d87",
-    "scripts/aw_g03iz_luh_hwalien_fresh_cut_scope.test.mjs": "e915b5f2d5423b0b3b1b00d1b0dd7ea894b57ce7"
+    "scripts/aw_g03iz_luh_hwalien_fresh_cut_scope.test.mjs": "e915b5f2d5423b0b3b1b00d1b0dd7ea894b57ce7",
+    "docs/aw_m01hw_li_tio2_pattern_baseline.json": "8b6866caceda0ec6efae4645a16118c3615352ce",
+    "docs/AW_M01HW_LI_TIO2_PATTERN_BASELINE.md": "1b6da7c5ad18ac7543a2d1b5b3297dda7a500f51",
+    "scripts/aw_m01hw_li_tio2_pattern_baseline.test.mjs": "e8266c0d4916304b1b97b247c8dc51c4fc4eec40",
+    "docs/aw_m02hy_ibrahim_condensate_precool_opportunity.json": "f30557745c311e5003f48514cb7e88a9853fcefb",
+    "docs/AW_M02HY_IBRAHIM_CONDENSATE_PRECOOL_OPPORTUNITY.md": "d79283fec136d46257484b48f4533dd920d7d14b",
+    "scripts/aw_m02hy_ibrahim_condensate_precool_opportunity.test.mjs": "ddd302910d2accac8bcbc7fbee86a37ee1c88060",
+    "docs/aw_m03ic_schweng_carbon_scale_boundary.json": "812763d18be1bd55ae7dabfb5e1f34fee3f80b70",
+    "docs/AW_M03IC_SCHWENG_CARBON_SCALE_BOUNDARY.md": "ea2e9b802a2d3132c5e22afcabd7f4af0c746f4d",
+    "scripts/aw_m03ic_schweng_carbon_scale_boundary.test.mjs": "3b34319d29ef059b63689bf6ec6fdc813dbb388c",
+    "docs/aw_m04hj_formenti_aerosol_phase_scope.json": "5f47707f82bed52df0a7dc330cbb2e68cdc8572f",
+    "docs/AW_M04HJ_FORMENTI_AEROSOL_PHASE_SCOPE.md": "b3b88a9f3fa264876f83fae1bb7060850dc813fd",
+    "scripts/aw_m04hj_formenti_aerosol_phase_scope.test.mjs": "eb3843c76f4c8a640b5d1952f6556af814eb88bd",
+    "docs/aw_g03ja_wang_awd_root_n_denominator.json": "c3ed7302f4ed94a05051696aefda96f948292016",
+    "docs/AW_G03JA_WANG_AWD_ROOT_N_DENOMINATOR.md": "41adaeaf396bb4ec5fab27c60564963bbc10ea94",
+    "scripts/aw_g03ja_wang_awd_root_n_denominator.test.mjs": "e00a59f9dbdf86fd05f002bf8b2769cf8255b4b7",
+    "docs/aw_g03jb_wang_pangola_topdress_timing.json": "93065d320ef0007fe069078866d9b858e2f59319",
+    "docs/AW_G03JB_WANG_PANGOLA_TOPDRESS_TIMING.md": "5b4572f19c74d405e83fadc5827f3b19b833fcfc",
+    "scripts/aw_g03jb_wang_pangola_topdress_timing.test.mjs": "e1836b3eef9e114d85255cf5cedcc7e7b8e95325"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -44415,6 +44653,19 @@
     "special_applied_agriculture": [
       "AW-G03IY",
       "AW-G03IZ"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r200": {
+    "original_machine": [
+      "AW-M01HW",
+      "AW-M02HY",
+      "AW-M03IC",
+      "AW-M04HJ"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03JA",
+      "AW-G03JB"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
