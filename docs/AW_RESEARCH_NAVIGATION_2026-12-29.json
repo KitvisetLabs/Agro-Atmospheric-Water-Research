@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "2389793b598db017dd0d5484ba52180262f71754",
-  "coverage": "826 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "7ead58ad2b001385b50108bbc5e74a2cf5815397",
+  "coverage": "831 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -9926,6 +9926,66 @@
       ],
       "scripts": [
         "scripts/aw_g03es_ullah_rice_pot_yield_water_tradeoff.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01FP",
+      "program": "AW-M01",
+      "document": "docs/AW_M01FP_BAIJU_HYBRID_COMPONENT_YIELD_SCOPE.md",
+      "records": [
+        "docs/aw_m01fp_baiju_hybrid_component_yield_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01fp_baiju_hybrid_component_yield_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02FR",
+      "program": "AW-M02",
+      "document": "docs/AW_M02FR_DENG_MODULAR_MANUFACTURING_COST_SCOPE.md",
+      "records": [
+        "docs/aw_m02fr_deng_modular_manufacturing_cost_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02fr_deng_modular_manufacturing_cost_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03FV",
+      "program": "AW-M03",
+      "document": "docs/AW_M03FV_DALAI_HUMIDIFICATION_WATER_ORIGIN_BOUNDARY.md",
+      "records": [
+        "docs/aw_m03fv_dalai_humidification_water_origin_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03fv_dalai_humidification_water_origin_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04FC",
+      "program": "AW-M04",
+      "document": "docs/AW_M04FC_FRANSISKU_SRI_LANKA_SAMPLE_SCOPE.md",
+      "records": [
+        "docs/aw_m04fc_fransisku_sri_lanka_sample_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04fc_fransisku_sri_lanka_sample_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03ET",
+      "program": "AW-G03",
+      "document": "docs/AW_G03ET_ULLAH_FIELD_COMMON_IRRIGATION_BASELINE.md",
+      "records": [
+        "docs/aw_g03et_ullah_field_common_irrigation_baseline.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03et_ullah_field_common_irrigation_baseline.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -27104,6 +27164,128 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01fp_baiju_hybrid_component_yield_scope.json",
+      "blob": "264da1983b0e165b679f5d1adb301b6a25fcf576",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "experimental_TEC_ml_h",
+        "experimental_adsorption_ml_h",
+        "experimental_hybrid_ml_h",
+        "experimental_RH_pct",
+        "experimental_temp_C",
+        "modeled_RH_pct",
+        "modeled_component_ml_h",
+        "source_daily_L",
+        "actual_field_delivery",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02fr_deng_modular_manufacturing_cost_scope.json",
+      "blob": "c7d37f55ad86104b36ca572407da9f631067449e",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "estimated_manufacturing_USD",
+        "sorbent_USD",
+        "device_L_volume",
+        "reported_peak_collected_g",
+        "low_collected_g",
+        "reported_volumetric_kg_L_day",
+        "reported_area_kg_m2_day",
+        "actual_LCOW",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03fv_dalai_humidification_water_origin_boundary.json",
+      "blob": "d51baa45e90f5b5a3b55993722cb5d3e40e4c83f",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "source_loops",
+        "synthetic_gross_condensed_L",
+        "synthetic_dirty_water_net_depletion_L",
+        "synthetic_other_net_changes_L",
+        "source_net_ambient_water",
+        "actual_wall_SEC",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04fc_fransisku_sri_lanka_sample_scope.json",
+      "blob": "f2def2cc4a9e218b6596d85c8b95a659d45dc6e8",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "quality_institution_count",
+        "quality_triplicates",
+        "quantity_unit_count",
+        "quantity_duplicates",
+        "reported_yield_L_h_ton",
+        "reported_daily_L_ton",
+        "mean_TDS_ppm",
+        "sd_TDS_ppm",
+        "actual_heavy_metal_clearance",
+        "local_qualified_water",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03et_ullah_field_common_irrigation_baseline.json",
+      "blob": "ba4a09d09dd05fe795b04c9dd7c183af9136e660",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "years",
+        "rice_cultivars",
+        "water_regimes",
+        "AWD15_saving_TP",
+        "AWD15_saving_DDS",
+        "synthetic_common_TP_CF_L",
+        "RD57_DDS_yield_advantage",
+        "RD57_DDS_WP_advantage",
+        "local_qualified_increment",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -29593,6 +29775,21 @@
     "scripts/aw_m04fb_matarneh_composite_sample_quality_boundary.test.mjs": "8634103f3b85d815ef1625cb5d2e2e75068b6e34",
     "docs/aw_g03es_ullah_rice_pot_yield_water_tradeoff.json": "9e57ce34cb93d7045b8377b35a2509ebd1abda8f",
     "docs/AW_G03ES_ULLAH_RICE_POT_YIELD_WATER_TRADEOFF.md": "bf1d17cecd8ed3546d5815fada8bd15f3df9c333",
-    "scripts/aw_g03es_ullah_rice_pot_yield_water_tradeoff.test.mjs": "31b8edb8b6a57470df63649d243cb88f2689991e"
+    "scripts/aw_g03es_ullah_rice_pot_yield_water_tradeoff.test.mjs": "31b8edb8b6a57470df63649d243cb88f2689991e",
+    "docs/aw_m01fp_baiju_hybrid_component_yield_scope.json": "264da1983b0e165b679f5d1adb301b6a25fcf576",
+    "docs/AW_M01FP_BAIJU_HYBRID_COMPONENT_YIELD_SCOPE.md": "e95dd068c352581f661b706b6b82e63667715207",
+    "scripts/aw_m01fp_baiju_hybrid_component_yield_scope.test.mjs": "be9f2992cd7fdfba2dc6c8c2b612fa2930e69b8c",
+    "docs/aw_m02fr_deng_modular_manufacturing_cost_scope.json": "c7d37f55ad86104b36ca572407da9f631067449e",
+    "docs/AW_M02FR_DENG_MODULAR_MANUFACTURING_COST_SCOPE.md": "331b81fe28b200de6476c19a6340f49c25904fce",
+    "scripts/aw_m02fr_deng_modular_manufacturing_cost_scope.test.mjs": "92844ee52607105d28a5fd90867b330349b6b35f",
+    "docs/aw_m03fv_dalai_humidification_water_origin_boundary.json": "d51baa45e90f5b5a3b55993722cb5d3e40e4c83f",
+    "docs/AW_M03FV_DALAI_HUMIDIFICATION_WATER_ORIGIN_BOUNDARY.md": "05f7b95a9013593c5cc24661fd3d3acb52ab0d1e",
+    "scripts/aw_m03fv_dalai_humidification_water_origin_boundary.test.mjs": "205f033ff61f2ba76bd245d032401cd2d424db97",
+    "docs/aw_m04fc_fransisku_sri_lanka_sample_scope.json": "f2def2cc4a9e218b6596d85c8b95a659d45dc6e8",
+    "docs/AW_M04FC_FRANSISKU_SRI_LANKA_SAMPLE_SCOPE.md": "620139a46fcf165aa9cb8042f697751e428d3d31",
+    "scripts/aw_m04fc_fransisku_sri_lanka_sample_scope.test.mjs": "b71c2090f9223c446a8e8ddf563bb09882016cb9",
+    "docs/aw_g03et_ullah_field_common_irrigation_baseline.json": "ba4a09d09dd05fe795b04c9dd7c183af9136e660",
+    "docs/AW_G03ET_ULLAH_FIELD_COMMON_IRRIGATION_BASELINE.md": "ef513539277e1a160ce0448ef7e7a9a6f4810003",
+    "scripts/aw_g03et_ullah_field_common_irrigation_baseline.test.mjs": "e5dac21e179ddebf90f4f543de4c337d9019cf1a"
   }
 }
