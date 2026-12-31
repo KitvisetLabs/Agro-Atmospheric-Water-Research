@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "56ae9db68907809b45302085909399b59db64ec3",
-  "coverage": "1095 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "7f752239daeb0fb9731daff50bc664bad2244734",
+  "coverage": "1101 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -13375,6 +13375,84 @@
       ],
       "scripts": [
         "scripts/aw_g03hz_kaeokliang_pangola_soil_depth_control.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01HJ",
+      "program": "AW-M01",
+      "document": "docs/AW_M01HJ_WANG_MBP_FOG_FILM_RATE_BOUND.md",
+      "records": [
+        "docs/aw_m01hj_wang_mbp_fog_film_rate_bound.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01hj_wang_mbp_fog_film_rate_bound.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02HL",
+      "program": "AW-M02",
+      "document": "docs/AW_M02HL_BRYANT_AHU_CONDENSATE_DUTY_PROJECTION.md",
+      "records": [
+        "docs/aw_m02hl_bryant_ahu_condensate_duty_projection.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02hl_bryant_ahu_condensate_duty_projection.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03HP",
+      "program": "AW-M03",
+      "document": "docs/AW_M03HP_KANG_HRIMP_CYCLE_TIME_SCOPE.md",
+      "records": [
+        "docs/aw_m03hp_kang_hrimp_cycle_time_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03hp_kang_hrimp_cycle_time_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04GW",
+      "program": "AW-M04",
+      "document": "docs/AW_M04GW_THALMANN_FOG_WET_ION_FLUX_RATIO.md",
+      "records": [
+        "docs/aw_m04gw_thalmann_fog_wet_ion_flux_ratio.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04gw_thalmann_fog_wet_ion_flux_ratio.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03IA",
+      "program": "AW-G03",
+      "document": "docs/AW_G03IA_ISLAM_BORO_MATCHED_GRAIN_WATER_CONTROL.md",
+      "records": [
+        "docs/aw_g03ia_islam_boro_matched_grain_water_control.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03ia_islam_boro_matched_grain_water_control.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03IB",
+      "program": "AW-G03",
+      "document": "docs/AW_G03IB_ANTONIO_MEDINA_PANGOLA_MAIN_EFFECT_UNIT_RESIDUAL.md",
+      "records": [
+        "docs/aw_g03ib_antonio_medina_pangola_main_effect_unit_residual.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03ib_antonio_medina_pangola_main_effect_unit_residual.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -37300,6 +37378,163 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01hj_wang_mbp_fog_film_rate_bound.json",
+      "blob": "b9659f35f470317307a93ae0092f557030ba8ef3",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "reported_rate_g_cm2_h",
+        "conditional_kg_m2_h",
+        "synthetic_area_cm2",
+        "synthetic_operation_min",
+        "conditional_collected_g",
+        "synthetic_capture_fraction",
+        "conditional_input_min_g",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02hl_bryant_ahu_condensate_duty_projection.json",
+      "blob": "02d48c8f78e8d544d89d00b7b952bf953c594662",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "reported_gal",
+        "reported_l",
+        "days",
+        "cooling_ton",
+        "conditional_l_day",
+        "conditional_gal_day",
+        "conditional_gal_day_ton",
+        "reported_factor_gal_day_ton",
+        "synthetic_tons",
+        "synthetic_days",
+        "projected_gal",
+        "us_gallon_l",
+        "conditional_gallon_to_l_residual",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03hp_kang_hrimp_cycle_time_scope.json",
+      "blob": "095d2fc78e73c484bb2240ccae1b68f4f56f2fb3",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "equilibrium_minutes",
+        "rh_percent",
+        "released_fraction",
+        "release_min",
+        "synthetic_bound_water_g",
+        "conditional_release_g",
+        "conditional_unreleased_g",
+        "conditional_serial_cycles",
+        "reported_winter_l_kg_day",
+        "winter_rh_percent",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04gw_thalmann_fog_wet_ion_flux_ratio.json",
+      "blob": "fdf7b88797005c397ac869782380559a7e67c11c",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "components",
+        "swiss_fog",
+        "swiss_wet",
+        "forest_fog",
+        "forest_wet",
+        "swiss_ratio",
+        "forest_ratio",
+        "swiss_n_ratio",
+        "forest_n_ratio",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03ia_islam_boro_matched_grain_water_control.json",
+      "blob": "dfb732661e466e3d9c8e5d8c61205cd3829fd43d",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "regimes",
+        "CF_yield_t_ha",
+        "regime_yield_t_ha",
+        "reported_water_savings",
+        "conditional_yield_fraction",
+        "conditional_equal_grain_water_ratio",
+        "conditional_productivity_gain",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03ib_antonio_medina_pangola_main_effect_unit_residual.json",
+      "blob": "a99a2e43b6f7f6390250a8cb8fd9d56e359517c0",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "planting_density_kg_fresh_ha",
+        "DM_main_kg_ha",
+        "DM_printed_t_ha",
+        "conditional_DM_t_ha",
+        "conditional_unit_residual_t_ha",
+        "conditional_high_low_gain",
+        "n_main_kg_ha",
+        "n_main_DM_kg_ha",
+        "conditional_n208_vs300_gain",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -40596,7 +40831,25 @@
     "scripts/aw_g03hy_paul_rice_salinity_yield_tradeoff.test.mjs": "093f641449f9c4ca4271f651499b28998fca8aea",
     "docs/aw_g03hz_kaeokliang_pangola_soil_depth_control.json": "a030b0a602c55ebe76650116201766fd8f5d0863",
     "docs/AW_G03HZ_KAEOKLIANG_PANGOLA_SOIL_DEPTH_CONTROL.md": "18c9a5f42e7e71b842cf2bdb726d6be59fb2f3b4",
-    "scripts/aw_g03hz_kaeokliang_pangola_soil_depth_control.test.mjs": "61661b098554124d3cbce027600e5d8d311163c8"
+    "scripts/aw_g03hz_kaeokliang_pangola_soil_depth_control.test.mjs": "61661b098554124d3cbce027600e5d8d311163c8",
+    "docs/aw_m01hj_wang_mbp_fog_film_rate_bound.json": "b9659f35f470317307a93ae0092f557030ba8ef3",
+    "docs/AW_M01HJ_WANG_MBP_FOG_FILM_RATE_BOUND.md": "dee89be7d1226266997665b29d6d73ed03b08502",
+    "scripts/aw_m01hj_wang_mbp_fog_film_rate_bound.test.mjs": "4c76045609805dfed0a2d9c337f1a3db05497af7",
+    "docs/aw_m02hl_bryant_ahu_condensate_duty_projection.json": "02d48c8f78e8d544d89d00b7b952bf953c594662",
+    "docs/AW_M02HL_BRYANT_AHU_CONDENSATE_DUTY_PROJECTION.md": "7b60049f32bba0576660bc164e61b5651bf972d8",
+    "scripts/aw_m02hl_bryant_ahu_condensate_duty_projection.test.mjs": "74d512cf07370a709b2c40609d4e0f41e195c571",
+    "docs/aw_m03hp_kang_hrimp_cycle_time_scope.json": "095d2fc78e73c484bb2240ccae1b68f4f56f2fb3",
+    "docs/AW_M03HP_KANG_HRIMP_CYCLE_TIME_SCOPE.md": "7813d332559d72d9ffa9ba621640d0ca8ac435f3",
+    "scripts/aw_m03hp_kang_hrimp_cycle_time_scope.test.mjs": "6f8c0d3b05a13b254c0e9984cd51316d77d9bb0a",
+    "docs/aw_m04gw_thalmann_fog_wet_ion_flux_ratio.json": "fdf7b88797005c397ac869782380559a7e67c11c",
+    "docs/AW_M04GW_THALMANN_FOG_WET_ION_FLUX_RATIO.md": "218e5fa73cd5bc380e167c938ffd995f6a8b0067",
+    "scripts/aw_m04gw_thalmann_fog_wet_ion_flux_ratio.test.mjs": "3b861b92a9905f677f6c287ceea9796796470e7d",
+    "docs/aw_g03ia_islam_boro_matched_grain_water_control.json": "dfb732661e466e3d9c8e5d8c61205cd3829fd43d",
+    "docs/AW_G03IA_ISLAM_BORO_MATCHED_GRAIN_WATER_CONTROL.md": "9f54f39f6ff2f190147a6cebb32d57d6eb98098e",
+    "scripts/aw_g03ia_islam_boro_matched_grain_water_control.test.mjs": "9b34a90084a4b5793355e5d8dba247b259246f8e",
+    "docs/aw_g03ib_antonio_medina_pangola_main_effect_unit_residual.json": "a99a2e43b6f7f6390250a8cb8fd9d56e359517c0",
+    "docs/AW_G03IB_ANTONIO_MEDINA_PANGOLA_MAIN_EFFECT_UNIT_RESIDUAL.md": "8cd947389130eb37c47f298ecea273ab23579995",
+    "scripts/aw_g03ib_antonio_medina_pangola_main_effect_unit_residual.test.mjs": "b6db266b29eb4abf5a0610e3202398df6de25fbc"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -41084,6 +41337,19 @@
     "special_applied_agriculture": [
       "AW-G03HY",
       "AW-G03HZ"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r187": {
+    "original_machine": [
+      "AW-M01HJ",
+      "AW-M02HL",
+      "AW-M03HP",
+      "AW-M04GW"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03IA",
+      "AW-G03IB"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
