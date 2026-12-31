@@ -1,0 +1,16 @@
+{
+  "id": "AW-M01HZ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Qiong Wang, Yihang Zhang, Guangyi Tian, Zhiguang Guo",
+  "source": "https://doi.org/10.1021/acsami.5c10459",
+  "publisher": "ACS Applied Materials & Interfaces (2025), indexed author abstract PMID40637168",
+  "rights": "Factual paraphrase and original arithmetic only; reuse license not confirmed.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "rate_g_cm2_min": 0.83,
+  "fold_original": 3,
+  "field_flux": null,
+  "area_basis": null,
+  "accepted": null
+}

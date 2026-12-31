@@ -1,0 +1,18 @@
+{
+  "id": "AW-G03JH",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "A. O. Taylor, J. A. Rowley, B. J. Hunt",
+  "source": "https://doi.org/10.1080/00288233.1976.10420978",
+  "publisher": "New Zealand Journal of Agricultural Research 19(4):477–481 (1976), Table5 p480",
+  "rights": "Factual paraphrase and original arithmetic only; reuse license not confirmed.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "new_cool_season_kgDM_ha": 3932,
+  "prior_warm_season_kgDM_ha": 6891,
+  "printed_annual_total": 10823,
+  "cool_supplementary_water": false,
+  "cool_plots": 4,
+  "irrigation_volume": null,
+  "accepted": null
+}

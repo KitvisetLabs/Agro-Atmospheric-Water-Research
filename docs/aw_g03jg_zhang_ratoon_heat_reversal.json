@@ -1,0 +1,23 @@
+{
+  "id": "AW-G03JG",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Haiwei Zhang, Youqin Xiao, Zhanzhi Gong, Nan Xu, Ruoting Mei, Xinyi Gu, Juan Li, Jiancheng Wen, Shuochen Jiang",
+  "source": "https://doi.org/10.1186/s12870-026-09118-0",
+  "publisher": "BMC Plant Biology 26:1316 (2026), abstract/results",
+  "rights": "Publisher open access, selected factual arithmetic only.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "normal_years": [
+    2020,
+    2021
+  ],
+  "extreme_year": 2022,
+  "T3_normal_ratoon_yield_gain": 0.241,
+  "T3_normal_ratoon_WUE_gain": 0.33,
+  "T3_hot_ratoon_yield_loss": 0.1637,
+  "T3_hot_ratoon_WUE_loss": 0.1034,
+  "water_denominator_matched": null,
+  "AWG_service": null,
+  "accepted": null
+}

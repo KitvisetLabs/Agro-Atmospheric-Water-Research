@@ -2148,3 +2148,12 @@ Four original machine evidence packets and two additional agricultural service p
 - [AW-M04HL](docs/AW_M04HL_NAPOLITANO_FOG_ISOTOPE_MISSINGNESS.md) — original_machine; Atmospheric Environment 382:122209 (2026), publisher abstract and sample/results snippets; accepted null.
 - [AW-G03JE](docs/AW_G03JE_YANG_RATOON_CROP_STAGE_IRRIGATION.md) — special_applied_agriculture; Field Crops Research 110077 (2025), publisher abstract/conclusion and highlights; accepted null.
 - [AW-G03JF](docs/AW_G03JF_TAYLOR_PANGOLA_IRRIGATED_DRYLAND.md) — special_applied_agriculture; New Zealand Journal of Agricultural Research 19(2):127–133 (1976), Tables3–5 p129–130; accepted null.
+
+### R203 — independent machine and applied agricultural source gates
+Four original machine evidence packets and two additional agricultural service packets, no duplication; each retains separate evidence and acceptance null. R163 correction and R179–R202 discrepancies remain historical.
+- [AW-M01HZ](docs/AW_M01HZ_WANG_ORIGAMI_FOG_RATE_SCOPE.md) — original_machine; ACS Applied Materials & Interfaces (2025), indexed author abstract PMID40637168; accepted null.
+- [AW-M02IB](docs/AW_M02IB_KUMAR_TEC_ENERGY_COST_BOUNDARY.md) — original_machine; Journal of the Brazilian Society of Mechanical Sciences and Engineering 48:426 (2026), publisher abstract; accepted null.
+- [AW-M03IF](docs/AW_M03IF_VU_GELATIN_DESORPTION_VS_COLLECTION.md) — original_machine; Advanced Functional Materials (2026), publisher abstract; accepted null.
+- [AW-M04HM](docs/AW_M04HM_ADYANIS_POP_PHASE_MEDIAN_SCOPE.md) — original_machine; Environmental Science & Technology 60(18):13544–13554 (2026), publisher/author abstract; accepted null.
+- [AW-G03JG](docs/AW_G03JG_ZHANG_RATOON_HEAT_REVERSAL.md) — special_applied_agriculture; BMC Plant Biology 26:1316 (2026), abstract/results; accepted null.
+- [AW-G03JH](docs/AW_G03JH_TAYLOR_PANGOLA_COOL_SEASON_CONTINUATION.md) — special_applied_agriculture; New Zealand Journal of Agricultural Research 19(4):477–481 (1976), Table5 p480; accepted null.

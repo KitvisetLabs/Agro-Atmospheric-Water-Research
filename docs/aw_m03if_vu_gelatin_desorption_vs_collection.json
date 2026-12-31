@@ -1,0 +1,18 @@
+{
+  "id": "AW-M03IF",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "An Hoai Vu, Weixin Guan, Chuxin Lei, Yaxuan Zhao, Debapriyo Roy, Guihua Yu",
+  "source": "https://doi.org/10.1002/adfm.76903",
+  "publisher": "Advanced Functional Materials (2026), publisher abstract",
+  "rights": "Factual paraphrase and original arithmetic only; reuse license not confirmed.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "uptake_gg": 0.92,
+  "RH_percent": 30,
+  "desorption_L_m2_day": 2.7,
+  "supplement": "adfm76903-sup-0001-SuppMat.docx",
+  "material_loading": null,
+  "actual_liquid": null,
+  "accepted": null
+}

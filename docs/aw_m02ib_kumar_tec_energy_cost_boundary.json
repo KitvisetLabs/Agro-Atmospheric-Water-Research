@@ -1,0 +1,21 @@
+{
+  "id": "AW-M02IB",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Sanjeev Kumar, Minesh Vohra",
+  "source": "https://doi.org/10.1007/s40430-026-06363-0",
+  "publisher": "Journal of the Brazilian Society of Mechanical Sciences and Engineering 48:426 (2026), publisher abstract",
+  "rights": "Factual paraphrase and original arithmetic only; reuse license not confirmed.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "rate_mL_h_lower_bound": 190,
+  "temperature_C": 30,
+  "RH_percent": 85,
+  "reported_SEC_kWh_L": 0.434,
+  "reported_cost_USD_L": 0.043,
+  "reported_electricity_cost": 0.1,
+  "reported_system_cost_USD": 46.6,
+  "full_wall_scope": null,
+  "qualified_LCOW": null,
+  "accepted": null
+}

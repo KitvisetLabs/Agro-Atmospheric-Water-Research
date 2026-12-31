@@ -1,0 +1,19 @@
+{
+  "id": "AW-M04HM",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Latonia Nur Adyanis, Yu-Mei Hsu, Neng-Huei Lin, Otto Klemm, Cindy Soo Yun Tan, Guo-Ping Chang-Chien, Lin-Chi Wang",
+  "source": "https://doi.org/10.1021/acs.est.5c14333",
+  "publisher": "Environmental Science & Technology 60(18):13544–13554 (2026), publisher/author abstract",
+  "rights": "Factual paraphrase and original arithmetic only; reuse license not confirmed.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "year": 2018,
+  "particle_median_pg_L": 7500,
+  "aqueous_median_pg_L": 1300,
+  "particle_max_pg_L": 71000,
+  "aqueous_max_pg_L": 20000,
+  "paired_total_median": null,
+  "qualified_water": null,
+  "accepted": null
+}
