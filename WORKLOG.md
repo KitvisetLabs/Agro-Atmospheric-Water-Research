@@ -2223,3 +2223,12 @@ Four original machine evidence packets and two additional agricultural service p
 - [AW-M04GI](docs/AW_M04GI_PLESSOW_CLOUD_LEAD_MEDIAN_SCOPE.md) — original_machine; Atmospheric Environment primary author PDF DOI 10.1016/S1352-2310(00)00134-5 Table1 pp370–371; accepted null.
 - [AW-G03GY](docs/AW_G03GY_CHUONG_RICE_WATER_PRODUCTIVITY_RESIDUAL.md) — special_applied_agriculture; AASIC7 primary conference paper Tables4–5 pp212–214; accepted null.
 - [AW-G03GZ](docs/AW_G03GZ_BLUNT_PANGOLA_STOCKING_AND_WATER_BOUNDARY.md) — special_applied_agriculture; Tropical Grasslands primary archive pp90–93, independent 1973/74–1974/75 trial; accepted null.
+
+### R174 — independent machine and applied agricultural source gates
+Four original machine evidence packets and two additional agricultural service packets, no duplication; each retains separate evidence and acceptance null.
+- [AW-M01GW](docs/AW_M01GW_WANG_RADIATIVE_COOLING_INCREMENT_SCOPE.md) — original_machine; Colloids and Surfaces A primary indexed abstract DOI 10.1016/j.colsurfa.2022.130584; accepted null.
+- [AW-M02GY](docs/AW_M02GY_GALINDO_CONDENSATE_OCCUPANCY_TIME_SCOPE.md) — original_machine; ICTCBW primary proceedings PDF Tables1–3 and conclusion; accepted null.
+- [AW-M03HC](docs/AW_M03HC_TSUJIGUCHI_DESICCANT_HEAT_STEP_BOUNDARY.md) — original_machine; International Journal of Refrigeration primary indexed abstract DOI 10.1016/j.ijrefrig.2019.03.011; accepted null.
+- [AW-M04GJ](docs/AW_M04GJ_BATOR_SIZE_FRACTION_WATER_COMPOSITION.md) — original_machine; JGR Atmospheres primary abstract pp28071–28078 DOI 10.1029/97JD02306; accepted null.
+- [AW-G03HA](docs/AW_G03HA_QUANG_RICE_BLOCK_DRYING_INDEX_SCOPE.md) — special_applied_agriculture; Agricultural Water Management primary abstract DOI 10.1016/j.agwat.2019.02.015; accepted null.
+- [AW-G03HB](docs/AW_G03HB_HENDY_PANGOLA_RAIN_SEASON_INTERACTION.md) — special_applied_agriculture; Tropical Grasslands primary archive p27 Table2 and pp25–28; accepted null.

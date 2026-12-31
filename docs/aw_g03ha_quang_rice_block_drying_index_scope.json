@@ -1,0 +1,18 @@
+{
+  "id": "AW-G03HA",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Le Xuan Quang et al. (2019)",
+  "source": "https://www.sciencedirect.com/science/article/pii/S0378377418314690",
+  "publisher": "Agricultural Water Management primary abstract DOI 10.1016/j.agwat.2019.02.015",
+  "rights": "Factual paraphrase only; reuse license not established; no article text or figures reproduced.",
+  "access": "2026-12-31 ICT",
+  "partition": "special_applied_agriculture",
+  "area_ha": 44,
+  "source_drying_index": 0.6,
+  "synthetic_days": 100,
+  "synthetic_dry_days": 60,
+  "synthetic_wetter_days": 40,
+  "actual_irrigation_l": null,
+  "accepted": null
+}

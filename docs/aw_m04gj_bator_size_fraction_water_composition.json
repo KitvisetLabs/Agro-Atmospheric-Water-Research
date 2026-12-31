@@ -1,0 +1,34 @@
+{
+  "id": "AW-M04GJ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Bator and Collett Jr. (1997)",
+  "source": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/97JD02306",
+  "publisher": "JGR Atmospheres primary abstract pp28071–28078 DOI 10.1029/97JD02306",
+  "rights": "Publisher free access, reuse license not established; factual paraphrase only.",
+  "access": "2026-12-31 ICT",
+  "partition": "original_machine",
+  "caltech_small_um": [
+    4,
+    23
+  ],
+  "eth_small_um": [
+    3,
+    10
+  ],
+  "synthetic_drop_um": 15,
+  "caltech_class": "small",
+  "eth_class": "large",
+  "synthetic_vol_l": [
+    0.1,
+    0.9
+  ],
+  "synthetic_conc_mg_l": [
+    20,
+    2
+  ],
+  "synthetic_pooled_mg_l": 3.8,
+  "synthetic_unweighted_mg_l": 11,
+  "actual_assay": null,
+  "accepted": null
+}

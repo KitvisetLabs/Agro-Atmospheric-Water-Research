@@ -1,0 +1,49 @@
+{
+  "id": "AW-M02GY",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Ronald M. Galindo (2019)",
+  "source": "https://conf.e-jikei.org/ICTCBW/2019/proceedings/materials/proc_files/GS_papers/camerareadymanuscript_GS_ICTCBW2019_A017.pdf#page=2",
+  "publisher": "ICTCBW primary proceedings PDF Tables1–3 and conclusion",
+  "rights": "Factual paraphrase only; reuse license not established; no article text or figures reproduced.",
+  "access": "2026-12-31 ICT",
+  "partition": "original_machine",
+  "rows_l_h": [
+    [
+      0.56,
+      0.57,
+      0.45
+    ],
+    [
+      1.31,
+      1.34,
+      1.08
+    ],
+    [
+      1.53,
+      1.44,
+      1.26
+    ]
+  ],
+  "printed_means_l_h": [
+    0.53,
+    1.24,
+    1.41
+  ],
+  "recomputed_means_l_h": [
+    0.5266666666666667,
+    1.2433333333333334,
+    1.4100000000000001
+  ],
+  "printed_daily_l": [
+    25.92,
+    36.72
+  ],
+  "conditional_daily_l": [
+    25.92,
+    36.72
+  ],
+  "ph": 8.6,
+  "actual_continuous_day_l": null,
+  "accepted": null
+}

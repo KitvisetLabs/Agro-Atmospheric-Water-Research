@@ -1,0 +1,29 @@
+{
+  "id": "AW-M03HC",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Tsujiguchi, Osaka, Kumita and Kodama (2019)",
+  "source": "https://www.sciencedirect.com/science/article/abs/pii/S0140700719301100",
+  "publisher": "International Journal of Refrigeration primary indexed abstract DOI 10.1016/j.ijrefrig.2019.03.011",
+  "rights": "Factual paraphrase only; reuse license not established; no article text or figures reproduced.",
+  "access": "2026-12-31 ICT",
+  "partition": "original_machine",
+  "hot_water_c": [
+    50,
+    60,
+    70
+  ],
+  "increments_k": [
+    10,
+    10
+  ],
+  "synthetic_mass_kg": 10,
+  "synthetic_cp_kj_kg_k": 4.18,
+  "synthetic_sensible_kj": [
+    418,
+    418
+  ],
+  "source_response_order": "50_to_60_greater_than_60_to_70",
+  "actual_regeneration_energy": null,
+  "accepted": null
+}

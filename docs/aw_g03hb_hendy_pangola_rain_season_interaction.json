@@ -1,0 +1,57 @@
+{
+  "id": "AW-G03HB",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Kay Hendy (1972)",
+  "source": "https://www.tropicalgrasslands.info/public/journals/4/Historic/Tropical%20Grasslands%20Journal%20archive/titles%20only/early%20vol%20pdfs/Vol%206%20No%201/Vol%206%5B1%5D%20Paper%204%20hendy.pdf#page=3",
+  "publisher": "Tropical Grasslands primary archive p27 Table2 and pp25–28",
+  "rights": "Factual paraphrase only; reuse license not established; no article text or figures reproduced.",
+  "access": "2026-12-31 ICT",
+  "partition": "special_applied_agriculture",
+  "source_rain_in": 76.7,
+  "source_fraction_nov_mar": 0.78,
+  "conditional_rain_mm": 1948.18,
+  "conditional_nov_mar_mm": 1519.5804,
+  "dm_lb_ac": [
+    [
+      1690,
+      3750,
+      7030,
+      1900
+    ],
+    [
+      2480,
+      4470,
+      10430,
+      2600
+    ],
+    [
+      3200,
+      6610,
+      10060,
+      2480
+    ],
+    [
+      4040,
+      4150,
+      11400,
+      2430
+    ],
+    [
+      4990,
+      8180,
+      10050,
+      2150
+    ]
+  ],
+  "printed_totals_lb_ac": [
+    14370,
+    19980,
+    22350,
+    22020,
+    25370
+  ],
+  "difference_high_vs_zero": 11000,
+  "actual_irrigation_l": null,
+  "accepted": null
+}

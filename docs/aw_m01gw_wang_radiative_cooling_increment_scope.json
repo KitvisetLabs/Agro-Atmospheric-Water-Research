@@ -1,0 +1,19 @@
+{
+  "id": "AW-M01GW",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Wang, Yang, Wu and Guo (2023)",
+  "source": "https://www.sciencedirect.com/science/article/pii/S0927775722023391",
+  "publisher": "Colloids and Surfaces A primary indexed abstract DOI 10.1016/j.colsurfa.2022.130584",
+  "rights": "Factual paraphrase only; reuse license not established; no article text or figures reproduced.",
+  "access": "2026-12-31 ICT",
+  "partition": "original_machine",
+  "vein_rate_mg_cm2_h": 786.15,
+  "reported_increment_mg_cm2_h": 198.51,
+  "conditional_combined_rate_mg_cm2_h": 984.66,
+  "conditional_increase_pct": 25.25090631558863,
+  "ambient_depression_c": 3.5,
+  "aluminum_depression_c": 5.4,
+  "actual_matched_increment": null,
+  "accepted": null
+}
