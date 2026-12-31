@@ -1,0 +1,36 @@
+{
+  "id": "AW-G03GA",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Bumrungbut, Hanpattanakit, Chidthaisong, Saengngam, Wanitchang (2020)",
+  "source": "https://ejournals.swu.ac.th/index.php/SWUJournal/article/view/13155",
+  "publisher": "SWU Science and Technology 12(24), primary Thai/English abstract",
+  "rights": "Primary-source factual extraction only; exact reuse license unverified; no copied text or figures.",
+  "access": "2026-12-31 ICT",
+  "partition": "special_applied_agriculture",
+  "site": "Prachin Buri Rice Research Center",
+  "crop": "RD41",
+  "control_flood_cm": 10,
+  "T2_reflood_cm": 5,
+  "T3_reflood_cm": 10,
+  "AWD_trigger_below_cm": 15,
+  "T2_water_reduction": 0.52,
+  "T3_water_reduction": 0.32,
+  "wet_root_km_ha": [
+    8847,
+    11217,
+    11896
+  ],
+  "remaining_fraction": [
+    0.48,
+    0.68
+  ],
+  "root_ratio": [
+    1.2678874194642251,
+    1.3446365999773935
+  ],
+  "actual_qualified_awg_l": null,
+  "actual_marginal_delivery": null,
+  "matched_cost": null,
+  "accepted": null
+}

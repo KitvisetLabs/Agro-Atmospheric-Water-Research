@@ -1,0 +1,31 @@
+{
+  "id": "AW-G03GB",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Sotomayor-Rios, Rodríguez-García, Silva",
+  "source": "https://revistas.upr.edu/index.php/jaupr/article/download/10697/9021",
+  "publisher": "Journal of Agriculture of the University of Puerto Rico PDF Tables1–2 pp28–29 and printed p31",
+  "rights": "Primary-source factual extraction only; exact reuse license unverified; no copied text or figures.",
+  "access": "2026-12-31 ICT",
+  "partition": "special_applied_agriculture",
+  "crop": "Pangola PI111110",
+  "replications": 4,
+  "cut_height_in": 2,
+  "cut_intervals_days": [
+    30,
+    60
+  ],
+  "dry_forage_lb_acre_year": [
+    16420,
+    23183
+  ],
+  "ratio": 1.4118757612667479,
+  "all_treatment_green_lb_acre_year": 81327,
+  "all_treatment_dry_lb_acre_year": 18963,
+  "reported_dm_percent": 23.5,
+  "ratio_of_means_dm_percent": 23.31697960087056,
+  "actual_irrigated_l": null,
+  "actual_awg_delivery": null,
+  "matched_lcow": null,
+  "accepted": null
+}

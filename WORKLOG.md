@@ -2104,3 +2104,12 @@ Four original machine evidence packets and two additional agricultural service p
 - [AW-M04FV](docs/AW_M04FV_DEPOSITED_FOG_ION_SHARE_LIMIT.md) — original_machine; Aerosol and Air Quality Research 24:230098, abstract and methods indexed; accepted null.
 - [AW-G03FY](docs/AW_G03FY_RICE_RESOURCE_SUBSIDY_DENOMINATOR.md) — special_applied_agriculture; Development Economic Review 20(2), Tables10–11 pp113–115, field/secondary CBA; accepted null.
 - [AW-G03FZ](docs/AW_G03FZ_PANGOLA_DEPTH_TARGET_NOT_METERED_IRRIGATION.md) — special_applied_agriculture; Thai DLD R4907 pp90–103, methods p94; accepted null.
+
+### R161 — independent machine and applied agricultural source gates
+Four original machine evidence packets and two additional agricultural service packets, no duplication; each retains separate evidence and acceptance null.
+- [AW-M01GJ](docs/AW_M01GJ_FOG_CLOG_DEPOSITION_DRAINAGE_SCOPE.md) — original_machine; Authors’ preprint pp19–21 Eqs14–15, final DOI 10.1021/acs.langmuir.4c00075; accepted null.
+- [AW-M02GL](docs/AW_M02GL_CONDENSATE_MEAN_ROUNDING_TIME_SCOPE.md) — original_machine; ENTAC 2026 DOI 10.46421/entac.v21i1.8721 Table1 and abstract; accepted null.
+- [AW-M03GP](docs/AW_M03GP_ROTARY_DESICCANT_UPTAKE_GEOMETRIC_SCOPE.md) — original_machine; Renewable Energy 30:1689–1712 indexed publisher abstract; accepted null.
+- [AW-M04FW](docs/AW_M04FW_FOG_RAIN_CONCENTRATION_DEPOSITION_DISTINCTION.md) — original_machine; Water Air Soil Pollution 186:273–288 primary abstract; accepted null.
+- [AW-G03GA](docs/AW_G03GA_RICE_RD41_WATER_AND_ROOT_SERVICE.md) — special_applied_agriculture; SWU Science and Technology 12(24), primary Thai/English abstract; accepted null.
+- [AW-G03GB](docs/AW_G03GB_PANGOLA_CUT_INTERVAL_DEMAND_CONFOUND.md) — special_applied_agriculture; Journal of Agriculture of the University of Puerto Rico PDF Tables1–2 pp28–29 and printed p31; accepted null.

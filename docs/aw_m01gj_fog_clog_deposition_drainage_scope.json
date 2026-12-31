@@ -1,0 +1,30 @@
+{
+  "id": "AW-M01GJ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Mukhopadhyay, Datta, Dutta, Datta, Ganguly (2024)",
+  "source": "https://arxiv.org/pdf/2401.05284",
+  "publisher": "Authors’ preprint pp19–21 Eqs14–15, final DOI 10.1021/acs.langmuir.4c00075",
+  "rights": "Primary-source factual extraction only; exact reuse license unverified; no copied text or figures.",
+  "access": "2026-12-31 ICT",
+  "partition": "original_machine",
+  "doi": "10.1021/acs.langmuir.4c00075",
+  "model_fog_diameter_um": 5,
+  "model_velocity_m_s": 5,
+  "st_boundary": 0.14,
+  "synthetic_st": [
+    0.05,
+    0.1
+  ],
+  "synthetic_deposition": [
+    0.030849033387726356,
+    0.05985169969330187
+  ],
+  "synthetic_aero": 0.5,
+  "synthetic_drain": 0.8,
+  "synthetic_net": 0.02394067987732075,
+  "actual_drainage": null,
+  "actual_collected": null,
+  "actual_lcow": null,
+  "accepted": null
+}

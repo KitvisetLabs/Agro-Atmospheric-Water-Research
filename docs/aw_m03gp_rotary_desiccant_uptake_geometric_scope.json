@@ -1,0 +1,23 @@
+{
+  "id": "AW-M03GP",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Hamed, Khalil, Kabeel, Bassuoni, Elzahaby (2005)",
+  "source": "https://doi.org/10.1016/j.renene.2004.11.014",
+  "publisher": "Renewable Energy 30:1689–1712 indexed publisher abstract",
+  "rights": "Primary-source factual extraction only; exact reuse license unverified; no copied text or figures.",
+  "access": "2026-12-31 ICT",
+  "partition": "original_machine",
+  "diameter_m": 0.5,
+  "thickness_m": 0.1,
+  "slots": 350,
+  "uptake_kg_h": 0.095,
+  "face_m2": 0.19634954084936207,
+  "envelope_m3": 0.019634954084936207,
+  "face_normalized_kg_m2_h": 0.48383102699936187,
+  "envelope_normalized_kg_m3_h": 4.8383102699936185,
+  "actual_recovered_liquid": null,
+  "heat_kwh": null,
+  "whole_cycle_kwh_l": null,
+  "accepted": null
+}
