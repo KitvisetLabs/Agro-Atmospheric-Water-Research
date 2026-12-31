@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "cbd6d482b066ed0147d2c190fa4e0923a08e3ad3",
-  "coverage": "755 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "99747b914f85847c323b435b2f83db0913bfb7e4",
+  "coverage": "760 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -9074,6 +9074,66 @@
       ],
       "scripts": [
         "scripts/aw_g03ed_kanooni_wheat_crop_deficit_model_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01FB",
+      "program": "AW-M01",
+      "document": "docs/AW_M01FB_ELIDRISSI_HYDROGEL_RELEASE_CAPTURE_BOUNDARY.md",
+      "records": [
+        "docs/aw_m01fb_elidrissi_hydrogel_release_capture_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01fb_elidrissi_hydrogel_release_capture_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02FD",
+      "program": "AW-M02",
+      "document": "docs/AW_M02FD_ELIDRISSI_CONDENSATE_COST_ENDPOINT_SCOPE.md",
+      "records": [
+        "docs/aw_m02fd_elidrissi_condensate_cost_endpoint_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02fd_elidrissi_condensate_cost_endpoint_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03FH",
+      "program": "AW-M03",
+      "document": "docs/AW_M03FH_ZHOU_SOIL_MIXED_MASS_DENOMINATOR.md",
+      "records": [
+        "docs/aw_m03fh_zhou_soil_mixed_mass_denominator.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03fh_zhou_soil_mixed_mass_denominator.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04EO",
+      "program": "AW-M04",
+      "document": "docs/AW_M04EO_ELIDRISSI_NUTRIENT_WATER_FACTOR_SCOPE.md",
+      "records": [
+        "docs/aw_m04eo_elidrissi_nutrient_water_factor_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04eo_elidrissi_nutrient_water_factor_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03EE",
+      "program": "AW-G03",
+      "document": "docs/AW_G03EE_GOTO_PADDY_STANDING_WATER_BOUNDARY.md",
+      "records": [
+        "docs/aw_g03ee_goto_paddy_standing_water_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03ee_goto_paddy_standing_water_boundary.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -24434,6 +24494,143 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01fb_elidrissi_hydrogel_release_capture_boundary.json",
+      "blob": "8af20ff4ef8f395b2232f4e7bc217e05c854e27e",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "study_RH_percent",
+        "study_uptake_g_g",
+        "reported_solar_release_fraction_approx",
+        "conditional_released_g_g",
+        "conditional_uptake_ratio",
+        "synthetic_dry_sorbent_mass_kg",
+        "synthetic_collection_fraction",
+        "synthetic_condensate_kg",
+        "actual_condensate_mass",
+        "actual_daily_cycle_count",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02fd_elidrissi_condensate_cost_endpoint_scope.json",
+      "blob": "69426e47f785d2c107ec4bc6cddf1f08e1fe5989",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "synthetic_sorbent_kg",
+        "synthetic_released_kg",
+        "synthetic_capture_fraction",
+        "synthetic_quality_fraction",
+        "synthetic_cost_THB",
+        "synthetic_qualified_kg",
+        "synthetic_cost_THB_qualified_kg",
+        "actual_material_price",
+        "actual_regeneration_energy",
+        "actual_lcow",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03fh_zhou_soil_mixed_mass_denominator.json",
+      "blob": "f6c938dce721542f5e13d7a4277dd147d68006f1",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "material_uptake_g_g",
+        "material_conditions_C_RH",
+        "study_mix_percent",
+        "study_soil_uptake_g_g",
+        "soil_conditions_C_RH",
+        "conditional_only_sorbent_mix_uptake_g_g",
+        "conditional_difference_g_g",
+        "study_soil_water_percent_at_28d",
+        "actual_plant_water_consumed",
+        "actual_atmospheric_origin_fraction",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04eo_elidrissi_nutrient_water_factor_scope.json",
+      "blob": "ddf4146bff343c08643d6860fcf8b119d5a2d80e",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "study_maize_survival_control_days",
+        "study_maize_survival_treatment_days",
+        "conditional_survival_ratio",
+        "conditional_survival_delta_days",
+        "reported_relative_soil_retention_gain",
+        "reported_relative_biomass_gain",
+        "synthetic_baseline_retained_kg",
+        "synthetic_retained_kg",
+        "synthetic_baseline_biomass_kg",
+        "synthetic_biomass_kg",
+        "actual_isolated_water_effect",
+        "actual_leached_ions",
+        "actual_crop_clearance",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03ee_goto_paddy_standing_water_boundary.json",
+      "blob": "e19641dccf933f24e3f989dab10a4ee9f2af77bc",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "observed_annual_precip_mm",
+        "potential_annual_evaporation_mm",
+        "conditional_annual_difference_mm",
+        "conditional_annual_difference_L_rai",
+        "study_effective_precip_standing_water_upper_mm",
+        "conditional_upper_volume_L_rai",
+        "study_rainy_precip_storage_change_fraction_upper",
+        "pangola_historical_event_L_rai",
+        "conditional_pangola_event_mm",
+        "synthetic_1mm_target_kg",
+        "synthetic_released_kg_per_kg_sorbent",
+        "synthetic_sorbent_equivalents_kg",
+        "actual_crop_deficit_L",
+        "actual_field_water_L",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -26710,6 +26907,21 @@
     "scripts/aw_m04en_kanooni_quality_sar_unit_hold.test.mjs": "3126435248e9b2c3fbc5764bb4f1f7f9e18260a6",
     "docs/aw_g03ed_kanooni_wheat_crop_deficit_model_scope.json": "ddd48aab5273bf6198e05fba51e2033f2d6a74cc",
     "docs/AW_G03ED_KANOONI_WHEAT_CROP_DEFICIT_MODEL_SCOPE.md": "b02395b660b01c1a196af106b2b970ba156ff6f9",
-    "scripts/aw_g03ed_kanooni_wheat_crop_deficit_model_scope.test.mjs": "2d4770fc3cc1491f98b1c45bdaae36592f82fcc8"
+    "scripts/aw_g03ed_kanooni_wheat_crop_deficit_model_scope.test.mjs": "2d4770fc3cc1491f98b1c45bdaae36592f82fcc8",
+    "docs/aw_m01fb_elidrissi_hydrogel_release_capture_boundary.json": "8af20ff4ef8f395b2232f4e7bc217e05c854e27e",
+    "docs/AW_M01FB_ELIDRISSI_HYDROGEL_RELEASE_CAPTURE_BOUNDARY.md": "67ce25df6fd2a251ef76d43259e51c6c5ecf211d",
+    "scripts/aw_m01fb_elidrissi_hydrogel_release_capture_boundary.test.mjs": "120f70f2b0084e64ccaa81c157e0abc0aaeaba1f",
+    "docs/aw_m02fd_elidrissi_condensate_cost_endpoint_scope.json": "69426e47f785d2c107ec4bc6cddf1f08e1fe5989",
+    "docs/AW_M02FD_ELIDRISSI_CONDENSATE_COST_ENDPOINT_SCOPE.md": "e1daf05ea2f0d82c01e2b17e499b4bfdff4835d3",
+    "scripts/aw_m02fd_elidrissi_condensate_cost_endpoint_scope.test.mjs": "52336f68fadf98f0a875343f7ad49e8b6a54963e",
+    "docs/aw_m03fh_zhou_soil_mixed_mass_denominator.json": "f6c938dce721542f5e13d7a4277dd147d68006f1",
+    "docs/AW_M03FH_ZHOU_SOIL_MIXED_MASS_DENOMINATOR.md": "3d4c64412dcb21896807567a9ca3fda8967cfcf8",
+    "scripts/aw_m03fh_zhou_soil_mixed_mass_denominator.test.mjs": "3375b26e71dbddee6b0c195b008fc90886ddcd1b",
+    "docs/aw_m04eo_elidrissi_nutrient_water_factor_scope.json": "ddf4146bff343c08643d6860fcf8b119d5a2d80e",
+    "docs/AW_M04EO_ELIDRISSI_NUTRIENT_WATER_FACTOR_SCOPE.md": "e1e207fa3448d801246c9e0b104f5c2453c51f60",
+    "scripts/aw_m04eo_elidrissi_nutrient_water_factor_scope.test.mjs": "228bb99a0e6af1fc53659b60907129382ee8586f",
+    "docs/aw_g03ee_goto_paddy_standing_water_boundary.json": "e19641dccf933f24e3f989dab10a4ee9f2af77bc",
+    "docs/AW_G03EE_GOTO_PADDY_STANDING_WATER_BOUNDARY.md": "39633f66e64aff92c5f8f7af3b392638aa411952",
+    "scripts/aw_g03ee_goto_paddy_standing_water_boundary.test.mjs": "8a080b09d25e4c0632905f1f1461a96c7ac3fcc3"
   }
 }
