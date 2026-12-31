@@ -1,0 +1,39 @@
+{
+  "id": "AW-G03EF",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Koki Homma, Takeshi Horie, Tatsuhiko Shiraiwa, Suda Sripodok, Nopporn Supapoj",
+  "source": "https://doi.org/10.1016/j.fcr.2003.08.010",
+  "publisher": "Field Crops Research 88(1),11–19 (2004), indexed publisher preview",
+  "rights": "No open reuse license confirmed; selected factual values and original arithmetic only.",
+  "access": "2026-12-31 ICT",
+  "precipitation_years": [
+    1997,
+    1998
+  ],
+  "reported_precipitation_mm": [
+    1114,
+    1186
+  ],
+  "historical_reference_precip_mm": 1506,
+  "conditional_reference_difference_mm": [
+    392,
+    320
+  ],
+  "conditional_reference_difference_L_rai": [
+    627200,
+    512000
+  ],
+  "conditional_normal_fraction": [
+    0.7397078353253652,
+    0.7875166002656042
+  ],
+  "reported_heading_delay_approx_d": 10,
+  "pangola_historical_event_L_rai": 64000,
+  "synthetic_1mm_target_L": 1600,
+  "source_wheel_max_day_L": 10.34,
+  "synthetic_source_day_equivalents": 154.73887814313346,
+  "actual_deficit_L": null,
+  "actual_Thai_awg_field_L": null,
+  "accepted": null
+}

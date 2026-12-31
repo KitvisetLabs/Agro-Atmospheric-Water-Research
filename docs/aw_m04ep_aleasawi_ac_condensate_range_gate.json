@@ -1,0 +1,40 @@
+{
+  "id": "AW-M04EP",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Nada Abdulrahman F. Al-Easawi, Beadaa Abdalqadir Mahdii, Yaaroub Faleh Al Fatlawy",
+  "source": "https://doi.org/10.24996/ijs.2026.67.8.7",
+  "publisher": "Iraqi Journal of Science 67(8),4236–4251 (2026), publisher abstract",
+  "rights": "CC BY-NC4.0, article reference with factual quantities/own analysis only.",
+  "access": "2026-12-31 ICT",
+  "study_sites": 12,
+  "study_sample_window_h": 8,
+  "reported_volume_range_L": [
+    1.31,
+    2.08
+  ],
+  "conditional_window_rate_L_h": [
+    0.16375,
+    0.26
+  ],
+  "reported_Pb_mg_L": [
+    0.003,
+    0.056
+  ],
+  "reported_Fe_mg_L": [
+    0.07,
+    28
+  ],
+  "conditional_range_ratios": [
+    18.666666666666668,
+    399.99999999999994
+  ],
+  "reported_p_values": [
+    0.058803,
+    0.075266
+  ],
+  "test_alpha": 0.05,
+  "actual_paired_extrema": null,
+  "actual_safe_water": null,
+  "accepted": null
+}

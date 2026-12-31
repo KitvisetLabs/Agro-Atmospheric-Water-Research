@@ -1,0 +1,33 @@
+{
+  "id": "AW-M01FC",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Pravesh Kumar Kushwaha and Amit Kumar",
+  "source": "https://doi.org/10.1016/j.solmat.2024.113288",
+  "publisher": "Solar Energy Materials and Solar Cells 279,113288 (2025), indexed publisher abstract/method and conclusion excerpts",
+  "rights": "Subscription article, open license not confirmed; selected factual quantities and original analysis only.",
+  "access": "2026-12-31 ICT",
+  "experiment_days": 7,
+  "reported_operating_hours": [
+    9,
+    18
+  ],
+  "conditional_window_h": 9,
+  "reported_selected_yield_L_day": [
+    8.6,
+    9.55,
+    10.34
+  ],
+  "conditional_window_mean_L_h": [
+    0.9555555555555555,
+    1.0611111111111111,
+    1.1488888888888888
+  ],
+  "conditional_delta_percent": [
+    11.046511627906996,
+    20.232558139534884
+  ],
+  "actual_weekly_total_L": null,
+  "actual_24h_yield_L": null,
+  "accepted": null
+}

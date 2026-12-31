@@ -1,0 +1,35 @@
+{
+  "id": "AW-M03FI",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Husham M. Ahmed, Muhammad Aqeel Ashraf, Chan Kah Yoong, Tan Yi Fei",
+  "source": "https://doi.org/10.26480/wcm.04.2025.774.778",
+  "publisher": "Water Conservation & Management 9(4),774–778 (2025), article page and indexed publisher PDF p776/p777",
+  "rights": "CC BY4.0 publisher; selected facts and original calculations, no figures reproduced.",
+  "access": "2026-12-31 ICT",
+  "tested_refrigeration_tons": [
+    2,
+    3
+  ],
+  "tested_condensate_L_h": [
+    1.963,
+    2.54
+  ],
+  "conditional_L_h_per_refrigeration_ton": [
+    0.9815,
+    0.8466666666666667
+  ],
+  "installed_counts": [
+    10,
+    5
+  ],
+  "synthetic_all_on_L_h": 32.33,
+  "reported_site_range_L_h": [
+    8,
+    20
+  ],
+  "actual_joint_run_time_h": null,
+  "actual_incremental_energy": null,
+  "actual_qualified_irrigation_L": null,
+  "accepted": null
+}

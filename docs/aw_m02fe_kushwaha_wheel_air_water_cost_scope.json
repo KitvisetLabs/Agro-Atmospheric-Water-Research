@@ -1,0 +1,48 @@
+{
+  "id": "AW-M02FE",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Pravesh Kumar Kushwaha and Amit Kumar",
+  "source": "https://doi.org/10.1016/j.solmat.2024.113288",
+  "publisher": "Solar Energy Materials and Solar Cells 279,113288 (2025), indexed publisher abstract/method and conclusion excerpts",
+  "rights": "Subscription article, open license not confirmed; selected factual quantities and original analysis only.",
+  "access": "2026-12-31 ICT",
+  "reported_base_humidity_ratio_g_per_kg_dry_air": 20,
+  "reported_air_flow_kg_h": [
+    144,
+    180
+  ],
+  "conditional_window_h": 9,
+  "conditional_inlet_vapor_kg": [
+    25.92,
+    32.4
+  ],
+  "reported_selected_L": [
+    8.6,
+    10.34
+  ],
+  "conditional_apparent_yield_mass_fraction": [
+    0.3317901234567901,
+    0.3191358024691358
+  ],
+  "reported_max_energy_efficiency": 0.102,
+  "synthetic_cost_THB": [
+    100,
+    100
+  ],
+  "synthetic_accepted_fraction": [
+    0.9,
+    0.7
+  ],
+  "synthetic_qualified_L": [
+    7.74,
+    7.238
+  ],
+  "synthetic_THB_L": [
+    12.919896640826874,
+    13.815971262779772
+  ],
+  "actual_wall_SEC": null,
+  "actual_LCOW": null,
+  "accepted": null
+}

@@ -1837,3 +1837,12 @@ Next: separate fog/rain capture and tank overflow, measure crop stage-specific d
 - [AW-G03EE](docs/AW_G03EE_GOTO_PADDY_STANDING_WATER_BOUNDARY.md) — goto paddy standing water boundary; source-scope, acceptance held.
 
 Next: separate released vapor, qualified liquid condensate, soil moisture stock, nutrient contribution and crop response, then actual cost. Five acceptance fields null.
+
+## R128 — solar-regenerated wheel, AC reuse, quality heterogeneity and rice phenology (2026-12-31 ICT)
+- [AW-M01FC](docs/AW_M01FC_KUSHWAHA_WHEEL_SOLAR_WINDOW_SCOPE.md) — kushwaha wheel solar window scope; source-scope, acceptance held.
+- [AW-M02FE](docs/AW_M02FE_KUSHWAHA_WHEEL_AIR_WATER_COST_SCOPE.md) — kushwaha wheel air water cost scope; source-scope, acceptance held.
+- [AW-M03FI](docs/AW_M03FI_AHMED_AC_REUSE_CAPACITY_DUTY_SCOPE.md) — ahmed ac reuse capacity duty scope; source-scope, acceptance held.
+- [AW-M04EP](docs/AW_M04EP_ALEASAWI_AC_CONDENSATE_RANGE_GATE.md) — aleasawi ac condensate range gate; source-scope, acceptance held.
+- [AW-G03EF](docs/AW_G03EF_HOMMA_RICE_HEADING_DROUGHT_SCOPE.md) — homma rice heading drought scope; source-scope, acceptance held.
+
+Next: matched water and energy windows, incremental reuse vs standalone generation, sample quality, then measured crop-stage deficit and actual delivered LCOW. Five acceptance fields null.

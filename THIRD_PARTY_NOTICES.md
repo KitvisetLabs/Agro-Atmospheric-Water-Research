@@ -1191,3 +1191,10 @@ FogQuest (organization), official FAQ, undated, [primary source](https://www.fog
 - Zhiliang Zhou, Jining Zhang, Yinhao Liao, Xiawei Li, Xiangjun Pei, Lihong Zhou, Hua Xiao, [Journal of Environmental Management 393,126948 (2025), indexed publisher preview](https://doi.org/10.1016/j.jenvman.2025.126948); No open reuse license confirmed; facts and original arithmetic only.
 - Shinkichi Goto, Tsuneo Kuwagata, Pisarn Konghakote, Anan Polthanee, Yasushi Ishigooka, Hitoshi Toritani, Toshihiro Hasegawa, [Paddy Water Environ 6,153–157 (2008), publisher subscription preview abstract](https://doi.org/10.1007/s10333-007-0100-z); Springer subscription; no open reuse license confirmed; citation and selected facts only.
 All accessed 31 Dec 2026 ICT.
+
+## R128 sources
+- Pravesh Kumar Kushwaha and Amit Kumar, [Solar Energy Materials and Solar Cells 279,113288 (2025), indexed publisher abstract/method and conclusion excerpts](https://doi.org/10.1016/j.solmat.2024.113288); Subscription article, open license not confirmed; selected factual quantities and original analysis only.
+- Husham M. Ahmed, Muhammad Aqeel Ashraf, Chan Kah Yoong, Tan Yi Fei, [Water Conservation & Management 9(4),774–778 (2025), article page and indexed publisher PDF p776/p777](https://doi.org/10.26480/wcm.04.2025.774.778); CC BY4.0 publisher; selected facts and original calculations, no figures reproduced.
+- Nada Abdulrahman F. Al-Easawi, Beadaa Abdalqadir Mahdii, Yaaroub Faleh Al Fatlawy, [Iraqi Journal of Science 67(8),4236–4251 (2026), publisher abstract](https://doi.org/10.24996/ijs.2026.67.8.7); CC BY-NC4.0, article reference with factual quantities/own analysis only.
+- Koki Homma, Takeshi Horie, Tatsuhiko Shiraiwa, Suda Sripodok, Nopporn Supapoj, [Field Crops Research 88(1),11–19 (2004), indexed publisher preview](https://doi.org/10.1016/j.fcr.2003.08.010); No open reuse license confirmed; selected factual values and original arithmetic only.
+All accessed 31 Dec 2026 ICT.
