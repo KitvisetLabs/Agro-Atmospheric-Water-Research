@@ -1,0 +1,23 @@
+{
+  "id": "AW-M04GQ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Fišák, Stoyanova, Chaloupecký, Řezáčová, Tsacheva, Kupenova and Marinov (2009)",
+  "source": "https://doi.org/10.17221/473-SWR",
+  "publisher": "Soil & Water Research 4:S123–S130, Table 3 pS126 and Table1 pS125; https://swr.agriculturejournals.cz/pdfs/swr/2009/10/04.pdf",
+  "rights": "Factual paraphrase only; reuse license not established; no article text or figures reproduced.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "sample": "R-06",
+  "lwc_g_m3": 0.036,
+  "nitrate_air_ug_m3": 0.931,
+  "sulfate_air_ug_m3": 0.721,
+  "conditional_liquid_mg_l": [
+    25.861111111111114,
+    20.02777777777778
+  ],
+  "assumed_water_density_kg_l": 1,
+  "rime_sample_count": 6,
+  "fog_sample_count": 5,
+  "accepted": null
+}

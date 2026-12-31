@@ -1,0 +1,46 @@
+{
+  "id": "AW-G03HP",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "O.A. Thomas, Ministry of Agriculture Jamaica (1975)",
+  "source": "https://ageconsearch.umn.edu/record/264655/files/wiae-1975-46.pdf#page=13",
+  "publisher": "10th West Indies Agricultural Economics Conference; Bodles 1969–1971 Table1 guide remarks and Table2 p172 (PDF page9)",
+  "rights": "Factual paraphrase only; reuse license not established; no article text or figures reproduced.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "reported_irr_in_per_fortnight": 2,
+  "conditional_depth_mm": 50.8,
+  "conditional_m3_ha_fortnight": 508,
+  "harvest_interval_count_per_10wk": [
+    2,
+    2,
+    1
+  ],
+  "reported_dm_ton_ac_yr": [
+    10.5,
+    11.1,
+    17.1
+  ],
+  "crude_protein_lb_ac": [
+    2485,
+    2255,
+    2164
+  ],
+  "digestible_cp_lb_ac": [
+    1638,
+    1407,
+    1110
+  ],
+  "derived_digestible_fraction": [
+    0.6591549295774648,
+    0.6239467849223946,
+    0.5129390018484289
+  ],
+  "printed_digestible_pct": [
+    66,
+    62,
+    51
+  ],
+  "narrative_cp_upper_lb_ac": 2405,
+  "accepted": null
+}

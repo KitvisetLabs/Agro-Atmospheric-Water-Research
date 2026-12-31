@@ -1950,3 +1950,12 @@ Four original machine evidence packets and two additional agricultural service p
 - [AW-M04GP](docs/AW_M04GP_FISAK_EVENT_SAMPLE_SITE_MEANS.md) — original_machine; Atmospheric Research 64:75–87, publisher-indexed abstract and method; accepted null.
 - [AW-G03HM](docs/AW_G03HM_LIANG_RICE_WATER_PRODUCTIVITY_SERVICE_CONTROL.md) — special_applied_agriculture; Agricultural Water Management 163:319–331, author abstract; accepted null.
 - [AW-G03HN](docs/AW_G03HN_QDAS_SOUTH_JOHNSTONE_PANGOLA_RAIN_SCOPE.md) — special_applied_agriculture; Annual report p15 PDF, South Johnstone Experiment Station source-indexed text; accepted null.
+
+### R181 — independent machine and applied agricultural source gates
+Four original machine evidence packets and two additional agricultural service packets, no duplication; each retains separate evidence and acceptance null. R163 correction and R179 source contradictions remain historical and unresolved as documented.
+- [AW-M01HD](docs/AW_M01HD_ZHANG_JANUS_FOG_VS_SEAWATER_EVAPORATION.md) — original_machine; Desalination 540:115975, indexed primary abstract; accepted null.
+- [AW-M02HF](docs/AW_M02HF_BAMISAYE_CONDENSATE_CUMULATIVE_PEAK_BOUND.md) — original_machine; Current Journal of Applied Science and Technology 32(3):1–13, author abstract; accepted null.
+- [AW-M03HJ](docs/AW_M03HJ_SHAKOURI_STARCH_LATENT_EFFECTIVENESS_SCOPE.md) — original_machine; ACS Omega 4:14378–14389, abstract and p14381; accepted null.
+- [AW-M04GQ](docs/AW_M04GQ_FISAK_2006_AIR_LIQUID_DENOMINATORS.md) — original_machine; Soil & Water Research 4:S123–S130, Table 3 pS126 and Table1 pS125; https://swr.agriculturejournals.cz/pdfs/swr/2009/10/04.pdf; accepted null.
+- [AW-G03HO](docs/AW_G03HO_WIJESUNDARA_RICE_DEPTH_LABEL_AMBIGUITY.md) — special_applied_agriculture; Brazilian Journal of Development 10(11):e74475, author abstract; accepted null.
+- [AW-G03HP](docs/AW_G03HP_THOMAS_BODLES_HARVEST_IRRIGATION_SCOPE.md) — special_applied_agriculture; 10th West Indies Agricultural Economics Conference; Bodles 1969–1971 Table1 guide remarks and Table2 p172 (PDF page9); accepted null.

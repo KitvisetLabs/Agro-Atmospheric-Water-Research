@@ -1,0 +1,28 @@
+{
+  "id": "AW-M02HF",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Bamisaye and Oke (2019)",
+  "source": "https://doi.org/10.9734/CJAST/2019/46188",
+  "publisher": "Current Journal of Applied Science and Technology 32(3):1–13, author abstract",
+  "rights": "CC BY 4.0 indicated in article; factual paraphrase only.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "collection_l": 528,
+  "period_months": 6,
+  "conditional_mean_l_month": 88,
+  "reported_peak_l_h": 1.07,
+  "conditional_hours_lower_bound": 493.4579439252336,
+  "r_squared": [
+    0.964,
+    0.9793,
+    0.9803
+  ],
+  "increment": [
+    0.0153,
+    0.001
+  ],
+  "nominal_cooling_w": 2500,
+  "rated_flow_m3_h": 400,
+  "accepted": null
+}

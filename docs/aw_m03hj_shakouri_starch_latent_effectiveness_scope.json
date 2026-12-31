@@ -1,0 +1,20 @@
+{
+  "id": "AW-M03HJ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Shakouri, Krishnan, Karoyo, Dehabadi, Wilson and Simonson (2019)",
+  "source": "https://doi.org/10.1021/acsomega.9b00755",
+  "publisher": "ACS Omega 4:14378–14389, abstract and p14381",
+  "rights": "Factual paraphrase only; reuse license not established; no article text or figures reproduced.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "cyclic_latent_pct": 65.4,
+  "estimated_step_latent_pct": 64.6,
+  "reported_plusminus_pp": 2,
+  "delta_pp": 0.8,
+  "interval_overlap_pp": 3.2,
+  "native_uptake_wt_pct": 33.5,
+  "cpb05_uptake_wt_pct": 36,
+  "relative_uptake_gain": 0.07462686567164178,
+  "accepted": null
+}

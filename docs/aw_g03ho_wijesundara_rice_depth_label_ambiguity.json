@@ -1,0 +1,30 @@
+{
+  "id": "AW-G03HO",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Wijesundara (2024)",
+  "source": "https://doi.org/10.34117/bjdv10n11-014",
+  "publisher": "Brazilian Journal of Development 10(11):e74475, author abstract",
+  "rights": "Factual paraphrase only; reuse license not established; no article text or figures reproduced.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "reported_depth_like_feet": [
+    3.7,
+    5.3
+  ],
+  "grain_t_ha": [
+    6.04,
+    5.04
+  ],
+  "conditional_depth_mm": [
+    1127.76,
+    1615.44
+  ],
+  "conditional_irr_reduction": 0.3018867924528301,
+  "conditional_productivity_kg_m3": [
+    0.5355749450237639,
+    0.31198930322388946
+  ],
+  "grain_difference_kg_ha": 1000,
+  "accepted": null
+}

@@ -1,0 +1,18 @@
+{
+  "id": "AW-M01HD",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Yi Zhang, Yingying Cai, Jian Shi, Hideaki Morikawa and Chunhong Zhu (2022)",
+  "source": "https://doi.org/10.1016/j.desal.2022.115975",
+  "publisher": "Desalination 540:115975, indexed primary abstract",
+  "rights": "Factual paraphrase only; reuse license not established; no article text or figures reproduced.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "fog_rate_mg_cm2_h": 1666.2,
+  "fog_rate_kg_m2_h": 16.662,
+  "seawater_evap_kg_m2_h": 1.05,
+  "synthetic_area_m2": 0.01,
+  "synthetic_fog_g_h": 166.62,
+  "synthetic_evap_g_h": 10.5,
+  "accepted": null
+}
