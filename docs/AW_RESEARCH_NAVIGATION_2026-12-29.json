@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "0af6077fb070b4d57f6eba7f07dc74e7377073f8",
-  "coverage": "796 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "dde16d2f31b29a25942cd0be1ef931ecc95565f4",
+  "coverage": "801 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -9566,6 +9566,66 @@
       ],
       "scripts": [
         "scripts/aw_g03em_blunt_jones_pangola_leaf_stress_gate.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01FJ",
+      "program": "AW-M01",
+      "document": "docs/AW_M01FJ_WILLIAM_CLOTH_EVAPORATED_NOT_COLLECTED.md",
+      "records": [
+        "docs/aw_m01fj_william_cloth_evaporated_not_collected.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01fj_william_cloth_evaporated_not_collected.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02FL",
+      "program": "AW-M02",
+      "document": "docs/AW_M02FL_KUMAR_VERMICULITE_SALVAGE_SCOPE.md",
+      "records": [
+        "docs/aw_m02fl_kumar_vermiculite_salvage_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02fl_kumar_vermiculite_salvage_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03FP",
+      "program": "AW-M03",
+      "document": "docs/AW_M03FP_MUNOZ_GARCIA_TREE_DUTY_SCOPE.md",
+      "records": [
+        "docs/aw_m03fp_munoz_garcia_tree_duty_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03fp_munoz_garcia_tree_duty_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04EW",
+      "program": "AW-M04",
+      "document": "docs/AW_M04EW_SCALIZE_CONDENSATE_HPC_SCOPE.md",
+      "records": [
+        "docs/aw_m04ew_scalize_condensate_hpc_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04ew_scalize_condensate_hpc_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03EN",
+      "program": "AW-G03",
+      "document": "docs/AW_G03EN_PUNYAWANSIRI_RICE_FOOTPRINT_BOUNDARY.md",
+      "records": [
+        "docs/aw_g03en_punyawansiri_rice_footprint_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03en_punyawansiri_rice_footprint_boundary.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -26022,6 +26082,137 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01fj_william_cloth_evaporated_not_collected.json",
+      "blob": "31e797827d1feb9d7b9d648cd29ec7cd77428b9a",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "evaporated_L_m2_day",
+        "efficiency_pct",
+        "relative_evap_gain",
+        "efficiency_pp",
+        "cloth_natural_g_m2_day",
+        "unweighted_natural_mean",
+        "actual_collected_L",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02fl_kumar_vermiculite_salvage_scope.json",
+      "blob": "c709af2d0eea2126d8ad9543e95639f1b772f46e",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "capital_USD",
+        "salvage_USD",
+        "years",
+        "rate",
+        "printed_CRF",
+        "printed_SFF",
+        "printed_annual_capital",
+        "printed_maintenance",
+        "printed_annual_salvage",
+        "printed_annual",
+        "formula_annual",
+        "peak_ml_kg_day",
+        "assumed_annual_L_kg",
+        "printed_ratio",
+        "formula_ratio",
+        "actual_lcow",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03fp_munoz_garcia_tree_duty_scope.json",
+      "blob": "c84b216d1c6c361b02c2c6ad26c2a575fab22270",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "example_energy_Wh",
+        "example_1h_ml",
+        "conditional_sec_kWh_L",
+        "hypothetical_pv_Wh_day",
+        "predicted_ml_day",
+        "conditional_pv_kWh_L",
+        "battery_V",
+        "battery_Ah",
+        "nominal_battery_Wh",
+        "actual_tree_delivery_L",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04ew_scalize_condensate_hpc_scope.json",
+      "blob": "b55c4e1bf36f9da8088acc9c34340d3f5afeb3ac",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "AC_units",
+        "mean_L_h",
+        "hypothetical_hours",
+        "conditional_day_L",
+        "lab_daily_upper_L",
+        "conditional_surplus_lower_L",
+        "water_types",
+        "samples_per_water_type",
+        "hpc_samples_per_type",
+        "conditional_hpc_fraction",
+        "actual_qualified_L",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03en_punyawansiri_rice_footprint_boundary.json",
+      "blob": "511aecb29dbed3e64303308d81b8d033bb207260",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "seasons",
+        "reported_plot_delivery_reduction_pct",
+        "water_footprint_m3_t",
+        "conditional_relative_WF_decrease",
+        "conditional_WF_diff_L_kg",
+        "actual_metered_requirement_L",
+        "actual_aw_supply_L",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -28421,6 +28612,21 @@
     "scripts/aw_m04ev_noutcha_condensate_table_mass_conflict.test.mjs": "28029d2fa94fd8367975996e982091b7d3089124",
     "docs/aw_g03em_blunt_jones_pangola_leaf_stress_gate.json": "c979c3cc99d9b2a7b166e59235f320ef69e3444a",
     "docs/AW_G03EM_BLUNT_JONES_PANGOLA_LEAF_STRESS_GATE.md": "627fcf5d90196db3b32887dd04aa818a899cab79",
-    "scripts/aw_g03em_blunt_jones_pangola_leaf_stress_gate.test.mjs": "45c547d0c8d543c29873066ad92319678d844bb4"
+    "scripts/aw_g03em_blunt_jones_pangola_leaf_stress_gate.test.mjs": "45c547d0c8d543c29873066ad92319678d844bb4",
+    "docs/aw_m01fj_william_cloth_evaporated_not_collected.json": "31e797827d1feb9d7b9d648cd29ec7cd77428b9a",
+    "docs/AW_M01FJ_WILLIAM_CLOTH_EVAPORATED_NOT_COLLECTED.md": "ce476a1ac9f7f7581e2701de5352bfbd4a7918cd",
+    "scripts/aw_m01fj_william_cloth_evaporated_not_collected.test.mjs": "2144a7e976d0e6f2d2ac5c2748e5530d09add459",
+    "docs/aw_m02fl_kumar_vermiculite_salvage_scope.json": "c709af2d0eea2126d8ad9543e95639f1b772f46e",
+    "docs/AW_M02FL_KUMAR_VERMICULITE_SALVAGE_SCOPE.md": "0a99681c6dff188f994944a38bb1932c0a616d0b",
+    "scripts/aw_m02fl_kumar_vermiculite_salvage_scope.test.mjs": "1e9dfaf6c043de792e70d5a4ad7f162b0a7c37cf",
+    "docs/aw_m03fp_munoz_garcia_tree_duty_scope.json": "c84b216d1c6c361b02c2c6ad26c2a575fab22270",
+    "docs/AW_M03FP_MUNOZ_GARCIA_TREE_DUTY_SCOPE.md": "173b413a282df80d1c7b1bbf162a6842faed0891",
+    "scripts/aw_m03fp_munoz_garcia_tree_duty_scope.test.mjs": "f09d1d6c6c18448c5d5bc6607624bfbcd17354b1",
+    "docs/aw_m04ew_scalize_condensate_hpc_scope.json": "b55c4e1bf36f9da8088acc9c34340d3f5afeb3ac",
+    "docs/AW_M04EW_SCALIZE_CONDENSATE_HPC_SCOPE.md": "8bec04f80347eb755ff7c419efaaad406ff5cdce",
+    "scripts/aw_m04ew_scalize_condensate_hpc_scope.test.mjs": "2b1242e124bd30d35a9f7039a44f062f19c75e15",
+    "docs/aw_g03en_punyawansiri_rice_footprint_boundary.json": "511aecb29dbed3e64303308d81b8d033bb207260",
+    "docs/AW_G03EN_PUNYAWANSIRI_RICE_FOOTPRINT_BOUNDARY.md": "6d0f8e7ec375a15fa510dd6f75b9867df828f686",
+    "scripts/aw_g03en_punyawansiri_rice_footprint_boundary.test.mjs": "13f256a925113b4a43815f2da7ee076b1ee1a893"
   }
 }
