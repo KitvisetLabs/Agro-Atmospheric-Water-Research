@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "f496eefe9763b576c40e0ee25a51ecc34e7bf4a8",
-  "coverage": "816 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "e419ce01c3025abe79716db13fd23948a3167247",
+  "coverage": "821 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -9806,6 +9806,66 @@
       ],
       "scripts": [
         "scripts/aw_g03eq_sriphirom_rice_stage_daily_input.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01FN",
+      "program": "AW-M01",
+      "document": "docs/AW_M01FN_AGRAWAL_EVACUATED_TUBE_PHASE_RATE_SCOPE.md",
+      "records": [
+        "docs/aw_m01fn_agrawal_evacuated_tube_phase_rate_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01fn_agrawal_evacuated_tube_phase_rate_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02FP",
+      "program": "AW-M02",
+      "document": "docs/AW_M02FP_KUSHWAHA_WHEEL_COST_CARBON_BOUNDARY.md",
+      "records": [
+        "docs/aw_m02fp_kushwaha_wheel_cost_carbon_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02fp_kushwaha_wheel_cost_carbon_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03FT",
+      "program": "AW-M03",
+      "document": "docs/AW_M03FT_ESFE_CONDENSATION_SURFACE_MODEL_BOUNDARY.md",
+      "records": [
+        "docs/aw_m03ft_esfe_condensation_surface_model_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03ft_esfe_condensation_surface_model_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04FA",
+      "program": "AW-M04",
+      "document": "docs/AW_M04FA_INBAR_AEROSOL_MEDIAN_ION_SCOPE.md",
+      "records": [
+        "docs/aw_m04fa_inbar_aerosol_median_ion_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04fa_inbar_aerosol_median_ion_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03ER",
+      "program": "AW-G03",
+      "document": "docs/AW_G03ER_MANEEPITAK_RICE_WATER_PRODUCTIVITY_AGGREGATION.md",
+      "records": [
+        "docs/aw_g03er_maneepitak_rice_water_productivity_aggregation.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03er_maneepitak_rice_water_productivity_aggregation.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -26747,6 +26807,127 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01fn_agrawal_evacuated_tube_phase_rate_scope.json",
+      "blob": "5ecd24f85dd21ea866789e5a931c1ee61ecf048c",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "peak_L_day",
+        "collector_m2",
+        "case_bed_kg",
+        "case_air_kg_h",
+        "adsorption_kg_h",
+        "regeneration_kg_h",
+        "thermal_efficiency",
+        "overall_efficiency",
+        "accepted_harvest",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02fp_kushwaha_wheel_cost_carbon_boundary.json",
+      "blob": "e8e35f1ce8da6367f9cc5518e28809d57a15a86f",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "day_yield_L",
+        "estimated_USD_L",
+        "reported_payback_years",
+        "modeled_lifetime_CO2_t",
+        "reported_credit_USD",
+        "qualified_marginal_L",
+        "actual_credit_USD",
+        "actual_LCOW",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03ft_esfe_condensation_surface_model_boundary.json",
+      "blob": "e5817fc9cdbdf1194e3fe1b0f03497889bc95cac",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "modeled_count",
+        "surface_C_range",
+        "air_C",
+        "air_RH_pct",
+        "max_condensation_kg_m2_h",
+        "relative_gain",
+        "synthetic_surface_m2",
+        "actual_net_collected_L",
+        "actual_SEC",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04fa_inbar_aerosol_median_ion_scope.json",
+      "blob": "c9a0155dff12f715ee7e59de9d6b30ac09d84bf6",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "Na_median_ug_L",
+        "Cl_median_ug_L",
+        "Ca_dust_median_ug_L",
+        "Na_molar_g_mol",
+        "Cl_molar_g_mol",
+        "Ca_molar_g_mol",
+        "trajectory_days",
+        "local_qualified_water",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03er_maneepitak_rice_water_productivity_aggregation.json",
+      "blob": "c5b4bd8281531fa49838624c62de720d1599ab26",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "grain_yield_gain",
+        "total_water_input_reduction",
+        "source_TWP_gain",
+        "seasons",
+        "water_regimes",
+        "straw_treatments",
+        "local_qualified_increment",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -29206,6 +29387,21 @@
     "scripts/aw_m04ez_wu_wet_coil_dna_not_viability.test.mjs": "664cdd2d044bfc4ad7d3e344df0479dcec660c87",
     "docs/aw_g03eq_sriphirom_rice_stage_daily_input.json": "fc8d7a06dd0cdd07b665bd61375c327d834fcd41",
     "docs/AW_G03EQ_SRIPHIROM_RICE_STAGE_DAILY_INPUT.md": "886f53b97d7312a9d528b044032a87f624724b42",
-    "scripts/aw_g03eq_sriphirom_rice_stage_daily_input.test.mjs": "480b9d2dd645a66830edeafe05214b2aa405c874"
+    "scripts/aw_g03eq_sriphirom_rice_stage_daily_input.test.mjs": "480b9d2dd645a66830edeafe05214b2aa405c874",
+    "docs/aw_m01fn_agrawal_evacuated_tube_phase_rate_scope.json": "5ecd24f85dd21ea866789e5a931c1ee61ecf048c",
+    "docs/AW_M01FN_AGRAWAL_EVACUATED_TUBE_PHASE_RATE_SCOPE.md": "d5551332836bac3d2f0828c3aec011f7cb2a6eea",
+    "scripts/aw_m01fn_agrawal_evacuated_tube_phase_rate_scope.test.mjs": "7aa71a5c5ed4b4285d706e61d23f4307c42b05bc",
+    "docs/aw_m02fp_kushwaha_wheel_cost_carbon_boundary.json": "e8e35f1ce8da6367f9cc5518e28809d57a15a86f",
+    "docs/AW_M02FP_KUSHWAHA_WHEEL_COST_CARBON_BOUNDARY.md": "d194f6bb7d497ae12b248dc4534c52f501d529f6",
+    "scripts/aw_m02fp_kushwaha_wheel_cost_carbon_boundary.test.mjs": "2a25226218df2aeca40f4c3e795bd8d4473ae286",
+    "docs/aw_m03ft_esfe_condensation_surface_model_boundary.json": "e5817fc9cdbdf1194e3fe1b0f03497889bc95cac",
+    "docs/AW_M03FT_ESFE_CONDENSATION_SURFACE_MODEL_BOUNDARY.md": "974fa5411023df9201a6a9aa7ee111491bdc2340",
+    "scripts/aw_m03ft_esfe_condensation_surface_model_boundary.test.mjs": "cb6a1fc1d05cd91af655622bc4168a3e1f2aa794",
+    "docs/aw_m04fa_inbar_aerosol_median_ion_scope.json": "c9a0155dff12f715ee7e59de9d6b30ac09d84bf6",
+    "docs/AW_M04FA_INBAR_AEROSOL_MEDIAN_ION_SCOPE.md": "61bf6f738f21deae7c7bfc86d66b9012769cfe7d",
+    "scripts/aw_m04fa_inbar_aerosol_median_ion_scope.test.mjs": "0d6b0998539de4b0ceed2f04ef8412231c7c7759",
+    "docs/aw_g03er_maneepitak_rice_water_productivity_aggregation.json": "c5b4bd8281531fa49838624c62de720d1599ab26",
+    "docs/AW_G03ER_MANEEPITAK_RICE_WATER_PRODUCTIVITY_AGGREGATION.md": "50319e3013579d3bd82b51bbfcf7d1ad5e6dd13c",
+    "scripts/aw_g03er_maneepitak_rice_water_productivity_aggregation.test.mjs": "4e7458bcd2b017ec4908af8ba75c4573135ef67d"
   }
 }
