@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "19a2f6fb6367d851668808e0685beeaf2ba5a8fb",
-  "coverage": "969 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "5a40e59cbf1352bb63741adeaa6f50ab86cf6a9d",
+  "coverage": "975 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -11737,6 +11737,84 @@
       ],
       "scripts": [
         "scripts/aw_g03gj_pangola_split_nitrogen_water_comparator_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01GO",
+      "program": "AW-M01",
+      "document": "docs/AW_M01GO_COOLING_TOWER_DRIFT_RECOVERY_DENOMINATOR.md",
+      "records": [
+        "docs/aw_m01go_cooling_tower_drift_recovery_denominator.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01go_cooling_tower_drift_recovery_denominator.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02GQ",
+      "program": "AW-M02",
+      "document": "docs/AW_M02GQ_CONDENSATE_GARANHUNS_MONTHLY_ROW_RESIDUAL.md",
+      "records": [
+        "docs/aw_m02gq_condensate_garanhuns_monthly_row_residual.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02gq_condensate_garanhuns_monthly_row_residual.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03GU",
+      "program": "AW-M03",
+      "document": "docs/AW_M03GU_SILICA_PACKED_BED_LENGTH_PARTICLE_SCOPE.md",
+      "records": [
+        "docs/aw_m03gu_silica_packed_bed_length_particle_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03gu_silica_packed_bed_length_particle_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04GB",
+      "program": "AW-M04",
+      "document": "docs/AW_M04GB_CLOUD_RAIN_ION_RATIO_EXCEPTIONS.md",
+      "records": [
+        "docs/aw_m04gb_cloud_rain_ion_ratio_exceptions.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04gb_cloud_rain_ion_ratio_exceptions.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03GK",
+      "program": "AW-G03",
+      "document": "docs/AW_G03GK_RICE_IRRIGATION_ARSENIC_MATCHED_SERVICE.md",
+      "records": [
+        "docs/aw_g03gk_rice_irrigation_arsenic_matched_service.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03gk_rice_irrigation_arsenic_matched_service.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03GL",
+      "program": "AW-G03",
+      "document": "docs/AW_G03GL_PANGOLA_NITROGEN_CUT_CROSS_FACTOR_BASELINE.md",
+      "records": [
+        "docs/aw_g03gl_pangola_nitrogen_cut_cross_factor_baseline.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03gl_pangola_nitrogen_cut_cross_factor_baseline.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -32454,6 +32532,171 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01go_cooling_tower_drift_recovery_denominator.json",
+      "blob": "69938791f8ea9a90598cd57aa99519337e81795c",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "reported_potential_recovery_fraction",
+        "reported_potential_m3_h",
+        "plant_rating_mw",
+        "conditional_drift_m3_h",
+        "conditional_unrecovered_m3_h",
+        "plant_normalized_m3_mwh",
+        "actual_fullscale_recovery",
+        "actual_aux_energy",
+        "actual_qualified_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02gq_condensate_garanhuns_monthly_row_residual.json",
+      "blob": "ca3f9158b90c31e628bdf63c2441bf8511fae442",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "per_unit_mean_l_h",
+        "row_sum_l_h",
+        "abstract_mean_l_h",
+        "days",
+        "hours_day",
+        "printed_month_l",
+        "recomputed_all_units_l",
+        "printed_implied_hour_sum",
+        "residual_l",
+        "conditional_excluding_last_unit_l",
+        "actual_month_l",
+        "actual_eligible_l",
+        "actual_lcow",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03gu_silica_packed_bed_length_particle_scope.json",
+      "blob": "c809201917545351787598bac84103ce004c54be",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "particle_diameter_mm",
+        "column_length_cm",
+        "regeneration_c",
+        "length_particle_ratio",
+        "synthetic_linear_pressure_pa_at_short",
+        "synthetic_linear_pressure_pa_at_long",
+        "actual_pressure_pa",
+        "actual_recovered_l",
+        "actual_lcow",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04gb_cloud_rain_ion_ratio_exceptions.json",
+      "blob": "aca9087ebb3abe085be8ff7edaa9970fca853f07",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "site_alt_m",
+        "monsoon_years",
+        "cloud_rain_total_ionic_ratio_approx",
+        "cloud_rain_ammonium_ratio",
+        "cloud_rain_bicarbonate_ratio",
+        "cloud_weighted_ph",
+        "rain_weighted_ph",
+        "ph_proxy_ratio",
+        "actual_complete_quality",
+        "actual_eligible_water",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03gk_rice_irrigation_arsenic_matched_service.json",
+      "blob": "6daa0d90874d7d0f58307a33be26bc5d9281f29d",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "irrigation_mean_m3_ha",
+        "reduction",
+        "grain_as_RS_ug_kg",
+        "grain_as_RR_ug_kg",
+        "early_awd_RS_as_change",
+        "early_awd_RR_as_change",
+        "early_awd_irrigation_saved_m3_ha",
+        "conditional_diesel_l_m3",
+        "historical_usd_l",
+        "conditional_saving_usd_ha",
+        "actual_awg_l",
+        "actual_crop_qualified_water",
+        "actual_lcow",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03gl_pangola_nitrogen_cut_cross_factor_baseline.json",
+      "blob": "b1127cf02d065e31641a20c124e3f2c46a936646",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "replications",
+        "n_levels_kg_rai",
+        "n_levels_kg_ha",
+        "cut_intervals_days",
+        "conditional_treatment_cells",
+        "conditional_subplots",
+        "actual_plot_n",
+        "actual_irrigation_l",
+        "actual_marginal_awg_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -35372,7 +35615,25 @@
     "scripts/aw_g03gi_rice_awd_seedling_age_water_service.test.mjs": "7c1c4d10978189e7c01f34c1b703cf7bba6ec03d",
     "docs/aw_g03gj_pangola_split_nitrogen_water_comparator_scope.json": "ae1dc187db13e20b21cd3ced2f31cea78b9f2633",
     "docs/AW_G03GJ_PANGOLA_SPLIT_NITROGEN_WATER_COMPARATOR_SCOPE.md": "3dafb33d2cd8f8fe203a49295e4784b4a2da5fd5",
-    "scripts/aw_g03gj_pangola_split_nitrogen_water_comparator_scope.test.mjs": "af67810cd1e70e660808ed9777d87c2f5a6dd2ed"
+    "scripts/aw_g03gj_pangola_split_nitrogen_water_comparator_scope.test.mjs": "af67810cd1e70e660808ed9777d87c2f5a6dd2ed",
+    "docs/aw_m01go_cooling_tower_drift_recovery_denominator.json": "69938791f8ea9a90598cd57aa99519337e81795c",
+    "docs/AW_M01GO_COOLING_TOWER_DRIFT_RECOVERY_DENOMINATOR.md": "9a107f92e458dfd3611d5f2b26c79436183a997f",
+    "scripts/aw_m01go_cooling_tower_drift_recovery_denominator.test.mjs": "3f0d7afbb53f2aaa9121279d7b70f559d333e337",
+    "docs/aw_m02gq_condensate_garanhuns_monthly_row_residual.json": "ca3f9158b90c31e628bdf63c2441bf8511fae442",
+    "docs/AW_M02GQ_CONDENSATE_GARANHUNS_MONTHLY_ROW_RESIDUAL.md": "561a7711d31fd1c602e81899b4d0e84391ca3ddd",
+    "scripts/aw_m02gq_condensate_garanhuns_monthly_row_residual.test.mjs": "2470856680ea3b3aa521e1cb7822939e04b12597",
+    "docs/aw_m03gu_silica_packed_bed_length_particle_scope.json": "c809201917545351787598bac84103ce004c54be",
+    "docs/AW_M03GU_SILICA_PACKED_BED_LENGTH_PARTICLE_SCOPE.md": "79a253fdbc0f0a59430857d56ce75d0a7f4aef89",
+    "scripts/aw_m03gu_silica_packed_bed_length_particle_scope.test.mjs": "2d7aa7b937533f0be76384f389da603d0d0e66c5",
+    "docs/aw_m04gb_cloud_rain_ion_ratio_exceptions.json": "aca9087ebb3abe085be8ff7edaa9970fca853f07",
+    "docs/AW_M04GB_CLOUD_RAIN_ION_RATIO_EXCEPTIONS.md": "27623a6dcfb36bae4b6f234e328ccba6b3fc6bc2",
+    "scripts/aw_m04gb_cloud_rain_ion_ratio_exceptions.test.mjs": "3af0b519c9e22966a1c1f739226dc077ccdb222f",
+    "docs/aw_g03gk_rice_irrigation_arsenic_matched_service.json": "6daa0d90874d7d0f58307a33be26bc5d9281f29d",
+    "docs/AW_G03GK_RICE_IRRIGATION_ARSENIC_MATCHED_SERVICE.md": "c33510c98895b34fc156363f378b809a0cad5eae",
+    "scripts/aw_g03gk_rice_irrigation_arsenic_matched_service.test.mjs": "0afe1ade0b0ffae7f8c5aba7dca8fb0b5d97653e",
+    "docs/aw_g03gl_pangola_nitrogen_cut_cross_factor_baseline.json": "b1127cf02d065e31641a20c124e3f2c46a936646",
+    "docs/AW_G03GL_PANGOLA_NITROGEN_CUT_CROSS_FACTOR_BASELINE.md": "a03da008d29e4381eba2b7f4ce9275cbc9df9558",
+    "scripts/aw_g03gl_pangola_nitrogen_cut_cross_factor_baseline.test.mjs": "960b6628565131fd94e8d75caae3bbde02794c32"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -35587,6 +35848,19 @@
     "special_applied_agriculture": [
       "AW-G03GI",
       "AW-G03GJ"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r166": {
+    "original_machine": [
+      "AW-M01GO",
+      "AW-M02GQ",
+      "AW-M03GU",
+      "AW-M04GB"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03GK",
+      "AW-G03GL"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
