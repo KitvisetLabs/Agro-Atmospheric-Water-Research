@@ -1,0 +1,9 @@
+# AW-M04EJ — TOMASZKIEWICZ DEW SOIL ENDPOINT SCOPE
+
+Research-owner: Kanutsanan Pongpanna | 2026-12-31 ICT | Source scope and conditional analysis, not site validation.
+
+**Source:** Tomaszkiewicz et al. [source](https://doi.org/10.1016/j.agrformet.2016.09.009), [§3.2 Fig.6 and text p417](https://scholarworks.aub.edu.lb/server/api/core/bitstreams/7749216d-ea1f-4033-b8dd-f2c6eb93b73c/content#page=7), visually verified. Authors report shallow soil above nominal wilting threshold on 87% of nights in dew-associated condition versus 10% in comparator (difference 77 percentage points); control high value coincided with rainfall and 15 cm effect described as negligible. Crucially experimental soil contained no vegetation and collector shaded the dew-associated soil, so moisture difference is not crop survival evidence or isolated dew causality. No raw matched quality panel identified; no microbial, chemistry, metals, salinity or local irrigation clearance. Only point VWC data, no root-zone retained water volume. Next compare shaded non-dew control and separate qualification of stored water before crop-specific evaluation; no claim of safe consumption or agronomic efficacy.
+
+**Reproduce:** [machine-readable record](aw_m04ej_tomaszkiewicz_dew_soil_endpoint_scope.json), [test](../scripts/aw_m04ej_tomaszkiewicz_dew_soil_endpoint_scope.test.mjs); `node --test scripts/aw_m04ej_tomaszkiewicz_dew_soil_endpoint_scope.test.mjs`.
+
+**Handoff:** read [machine-first scope](OWNER_SCOPE_MACHINE_FIRST.md), [every-cycle Pangola/rice directive](AWG_PANGOLA_RICE_EVERY_CYCLE_2026-12-31.md) and [R121 crop comparator](AW_G03DY_PANGOLA_RICE_AWG_DEMAND_BOUNDARIES.md). Keep field, modeled and conditional quantities distinct; conditioning as research discipline rather than causal proof. No actual implementation, safety or cost claim.

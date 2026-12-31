@@ -1,0 +1,64 @@
+{
+  "id": "AW-G03DZ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "M. Tomaszkiewicz, M. Abou Najm, R. Zurayk, M. El-Fadel",
+  "source": "https://doi.org/10.1016/j.agrformet.2016.09.009",
+  "pdf": "https://scholarworks.aub.edu.lb/server/api/core/bitstreams/7749216d-ea1f-4033-b8dd-f2c6eb93b73c/content",
+  "rights": "AUB repository journal PDF (published 2017; online 23 Sep 2016), © 2016 Elsevier B.V. all rights reserved; verified printed pp411/414/417/419/420. Isolated facts and original arithmetic only; no full table, text, figure or raw dataset redistributed.",
+  "access": "2026-12-31 ICT",
+  "rice_source": {
+    "authors": "Phayom Saraphirom, Sukanlaya Choenkwan, Arunee Promkhambut, Tansuda Jinai",
+    "source": "https://doi.org/10.24259/fs.v9i2.43675",
+    "pdf": "https://journal.unhas.ac.id/index.php/fs/article/download/43675/13403#page=16",
+    "edition": "Forest and Society 9(2),684–706, December 2025; Table9 printed p699; CC BY 4.0 https://creativecommons.org/licenses/by/4.0/"
+  },
+  "rice_model_245_m3_rai_year": [
+    281.01,
+    281.89,
+    291.49
+  ],
+  "rice_model_585_m3_rai_year": [
+    284.27,
+    277.57,
+    290.72
+  ],
+  "conditional_matched_stage_difference_m3_rai_year": [
+    3.259999999999991,
+    -4.319999999999993,
+    -0.7699999999999818
+  ],
+  "conditional_matched_stage_difference_pct": [
+    1.1601010640190708,
+    -1.53251268225194,
+    -0.26416000548903285
+  ],
+  "reported_text_pct_increase_range": [
+    5,
+    8
+  ],
+  "table9_inclusive_label_overlap_dates": [
+    "October 24"
+  ],
+  "reported_moderate_target_kg_rai_approx": 200,
+  "reported_drought_supplement_m3_rai_min": 200,
+  "reported_high_target_kg_rai_over": 300,
+  "reported_245_2048_peak_m3_rai": 1298.5,
+  "prior_Pangola_event_L_rai": 64000,
+  "illustrative_fraction": 0.01,
+  "conditional_1pct_L_rai": [
+    640,
+    2000,
+    12985
+  ],
+  "conditional_dew_all_study_raw_L_m2_night": 0.057779467680608355,
+  "conditional_area_night_equivalents": [
+    11076.59910502764,
+    34614.37220321138,
+    224733.81152934986
+  ],
+  "actual_local_crop_deficit": null,
+  "actual_qualified_AWG_supply": null,
+  "actual_lcow": null,
+  "accepted": null
+}

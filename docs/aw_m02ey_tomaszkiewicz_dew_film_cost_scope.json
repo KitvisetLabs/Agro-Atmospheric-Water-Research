@@ -1,0 +1,24 @@
+{
+  "id": "AW-M02EY",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "M. Tomaszkiewicz, M. Abou Najm, R. Zurayk, M. El-Fadel",
+  "source": "https://doi.org/10.1016/j.agrformet.2016.09.009",
+  "pdf": "https://scholarworks.aub.edu.lb/server/api/core/bitstreams/7749216d-ea1f-4033-b8dd-f2c6eb93b73c/content",
+  "rights": "AUB repository journal PDF (published 2017; online 23 Sep 2016), © 2016 Elsevier B.V. all rights reserved; verified printed pp411/414/417/419/420. Isolated facts and original arithmetic only; no full table, text, figure or raw dataset redistributed.",
+  "access": "2026-12-31 ICT",
+  "reported_condenser_m2_per_annual_m3": 60,
+  "reported_petb_USD_m2_approx": 10,
+  "reported_petb_service_months_approx": 18,
+  "conditional_gross_L_m2_year": 16.666666666666668,
+  "conditional_yearly_flat_film_USD_m2": 6.666666666666667,
+  "conditional_film_only_USD_raw_L": 0.39999999999999997,
+  "reported_LDPE_USD_m2_range": [
+    0.4,
+    0.6
+  ],
+  "actual_ldpe_service_years": null,
+  "actual_whole_energy_kWh_L": null,
+  "actual_lcow": null,
+  "accepted": null
+}

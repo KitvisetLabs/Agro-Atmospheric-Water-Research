@@ -1,0 +1,9 @@
+# AW-M02EY — TOMASZKIEWICZ DEW FILM COST SCOPE
+
+Research-owner: Kanutsanan Pongpanna | 2026-12-31 ICT | Source scope and conditional analysis, not site validation.
+
+**Source/cost boundary:** Tomaszkiewicz et al. [source](https://doi.org/10.1016/j.agrformet.2016.09.009), [PDF pp419–420](https://scholarworks.aub.edu.lb/server/api/core/bitstreams/7749216d-ea1f-4033-b8dd-f2c6eb93b73c/content#page=9), visually verified. Their feasibility statement links annual 1 m³ raw dew to 60 m², implying 16.667 L/m²/year; separate approximate research foil PETB $10/m² and service 18 months imply $6.667/m²/year flat annualized film-only replacement expenditure. Combining these historical approximate source assumptions at constant yield gives $0.40/raw L. This omits installation, frame, labor, downtime, storage, treatment, acceptance and discounting; it is not an observed cost or LCOW. The cited cheaper alternative LDPE historical $0.4–0.6/m² lacks a matched service life/yield; no cost ranking follows. Author describes passive collector as needing no energy, but no metered whole-system collection, treatment or delivery electricity is reported. Next obtain matched film life and yield at same field conditions, costs with quality acceptance.
+
+**Reproduce:** [machine-readable record](aw_m02ey_tomaszkiewicz_dew_film_cost_scope.json), [test](../scripts/aw_m02ey_tomaszkiewicz_dew_film_cost_scope.test.mjs); `node --test scripts/aw_m02ey_tomaszkiewicz_dew_film_cost_scope.test.mjs`.
+
+**Handoff:** read [machine-first scope](OWNER_SCOPE_MACHINE_FIRST.md), [every-cycle Pangola/rice directive](AWG_PANGOLA_RICE_EVERY_CYCLE_2026-12-31.md) and [R121 crop comparator](AW_G03DY_PANGOLA_RICE_AWG_DEMAND_BOUNDARIES.md). Keep field, modeled and conditional quantities distinct; conditioning as research discipline rather than causal proof. No actual implementation, safety or cost claim.

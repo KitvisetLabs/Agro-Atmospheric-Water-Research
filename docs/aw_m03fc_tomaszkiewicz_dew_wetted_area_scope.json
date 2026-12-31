@@ -1,0 +1,32 @@
+{
+  "id": "AW-M03FC",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "M. Tomaszkiewicz, M. Abou Najm, R. Zurayk, M. El-Fadel",
+  "source": "https://doi.org/10.1016/j.agrformet.2016.09.009",
+  "pdf": "https://scholarworks.aub.edu.lb/server/api/core/bitstreams/7749216d-ea1f-4033-b8dd-f2c6eb93b73c/content",
+  "rights": "AUB repository journal PDF (published 2017; online 23 Sep 2016), © 2016 Elsevier B.V. all rights reserved; verified printed pp411/414/417/419/420. Isolated facts and original arithmetic only; no full table, text, figure or raw dataset redistributed.",
+  "access": "2026-12-31 ICT",
+  "reported_mean_sample_L_m2": 0.129,
+  "reported_condenser_area_m2": 1,
+  "reported_emitter_diameter_m": [
+    0.6,
+    0.1
+  ],
+  "source_equivalent_depth_mm": [
+    0.46,
+    16.4
+  ],
+  "conditional_uniform_wetted_area_m2": [
+    0.2827433388230814,
+    0.007853981633974483
+  ],
+  "conditional_uniform_depth_mm": [
+    0.45624417019676666,
+    16.424790127083597
+  ],
+  "conditional_depth_ratio": 35.99999999999999,
+  "actual_root_retained_water": null,
+  "actual_local_pangola_or_rice_effect": null,
+  "accepted": null
+}

@@ -1,0 +1,8 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+const d=JSON.parse(fs.readFileSync(new URL('../docs/aw_m01ew_tomaszkiewicz_dew_night_scope.json',import.meta.url),'utf8'));
+const near=(a,b)=>assert.ok(Math.abs(a-b)<1e-7,`${a} != ${b}`);
+test('AW-M01EW source identity',()=>{assert.equal(d.id,'AW-M01EW');assert.equal(d.source,'https://doi.org/10.1016/j.agrformet.2016.09.009');assert.equal(d.owner,'Kanutsanan Pongpanna');});
+test('AW-M01EW arithmetic and adverse',()=>{const p=d.table3_periods_derived,s=k=>p.reduce((a,b)=>a+b[k],0);assert.equal(s('study_nights'),d.conditional_combined_study_nights);assert.equal(s('rain_nights'),d.conditional_combined_rain_nights);assert.equal(s('dew_nights'),d.conditional_combined_dew_nights);assert.equal(s('study_nights')-s('rain_nights'),d.conditional_combined_nonrain_nights);near(s('dew_nights')/s('study_nights'),d.conditional_event_fraction_all);near(s('dew_nights')/(s('study_nights')-s('rain_nights')),d.conditional_event_fraction_nonrain);near(s('rounded_mean_times_count_L_m2'),d.conditional_combined_L_m2);near(d.conditional_combined_L_m2/s('dew_nights'),d.conditional_event_mean_L_m2);near(d.conditional_combined_L_m2/d.conditional_combined_nonrain_nights,d.conditional_nonrain_mean_L_m2);near(d.conditional_combined_L_m2/s('study_nights'),d.conditional_all_study_mean_L_m2);near(s('dew_nights')*.0005,d.conditional_rounding_halfwidth_L_m2);assert.notEqual(d.reported_abstract_night_fraction,d.conditional_event_fraction_all);assert.equal(d.actual_full_season_total,null);});
+test('AW-M01EW evidence hold',()=>{assert.equal(d.status,'source_scope');assert.equal(d.accepted,null);});

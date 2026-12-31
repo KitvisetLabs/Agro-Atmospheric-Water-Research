@@ -1,0 +1,22 @@
+{
+  "id": "AW-M04EJ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "M. Tomaszkiewicz, M. Abou Najm, R. Zurayk, M. El-Fadel",
+  "source": "https://doi.org/10.1016/j.agrformet.2016.09.009",
+  "pdf": "https://scholarworks.aub.edu.lb/server/api/core/bitstreams/7749216d-ea1f-4033-b8dd-f2c6eb93b73c/content",
+  "rights": "AUB repository journal PDF (published 2017; online 23 Sep 2016), © 2016 Elsevier B.V. all rights reserved; verified printed pp411/414/417/419/420. Isolated facts and original arithmetic only; no full table, text, figure or raw dataset redistributed.",
+  "access": "2026-12-31 ICT",
+  "reported_shallow_depth_cm": 5,
+  "reported_deep_depth_cm": 15,
+  "reported_with_dew_above_wilting_pct": 87,
+  "reported_without_dew_above_wilting_pct": 10,
+  "conditional_difference_pp": 77,
+  "reported_setup_vegetation": false,
+  "reported_shade_confound": true,
+  "reported_deep_effect_negligible": true,
+  "actual_plant_survival": null,
+  "actual_irrigation_qualified_L": null,
+  "actual_potability": null,
+  "accepted": null
+}

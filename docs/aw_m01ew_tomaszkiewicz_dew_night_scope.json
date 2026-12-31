@@ -1,0 +1,40 @@
+{
+  "id": "AW-M01EW",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "M. Tomaszkiewicz, M. Abou Najm, R. Zurayk, M. El-Fadel",
+  "source": "https://doi.org/10.1016/j.agrformet.2016.09.009",
+  "pdf": "https://scholarworks.aub.edu.lb/server/api/core/bitstreams/7749216d-ea1f-4033-b8dd-f2c6eb93b73c/content",
+  "rights": "AUB repository journal PDF (published 2017; online 23 Sep 2016), © 2016 Elsevier B.V. all rights reserved; verified printed pp411/414/417/419/420. Isolated facts and original arithmetic only; no full table, text, figure or raw dataset redistributed.",
+  "access": "2026-12-31 ICT",
+  "reported_abstract_night_fraction": 0.43,
+  "reported_abstract_avg_L_m2": 0.13,
+  "table3_periods_derived": [
+    {
+      "study_nights": 83,
+      "rain_nights": 2,
+      "dew_nights": 45,
+      "rounded_mean_times_count_L_m2": 4.61
+    },
+    {
+      "study_nights": 180,
+      "rain_nights": 32,
+      "dew_nights": 78,
+      "rounded_mean_times_count_L_m2": 10.586
+    }
+  ],
+  "conditional_combined_study_nights": 263,
+  "conditional_combined_rain_nights": 34,
+  "conditional_combined_dew_nights": 123,
+  "conditional_combined_nonrain_nights": 229,
+  "conditional_event_fraction_all": 0.467680608365019,
+  "conditional_event_fraction_nonrain": 0.537117903930131,
+  "conditional_combined_L_m2": 15.196,
+  "conditional_event_mean_L_m2": 0.12354471544715445,
+  "conditional_nonrain_mean_L_m2": 0.06635807860262008,
+  "conditional_all_study_mean_L_m2": 0.057779467680608355,
+  "conditional_rounding_halfwidth_L_m2": 0.0615,
+  "actual_full_season_total": null,
+  "actual_local_yield": null,
+  "accepted": null
+}
