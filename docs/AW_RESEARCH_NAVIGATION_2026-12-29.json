@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "054469d7ea5d1bda309bcf86c9df020f947be57a",
-  "coverage": "750 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "cbd6d482b066ed0147d2c190fa4e0923a08e3ad3",
+  "coverage": "755 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -9014,6 +9014,66 @@
       ],
       "scripts": [
         "scripts/aw_g03ec_moroizumi_soil_upflux_crop_comparator.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01FA",
+      "program": "AW-M01",
+      "document": "docs/AW_M01FA_KANOONI_FOG_DAY_CALENDAR_DENOMINATOR_SCOPE.md",
+      "records": [
+        "docs/aw_m01fa_kanooni_fog_day_calendar_denominator_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01fa_kanooni_fog_day_calendar_denominator_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02FC",
+      "program": "AW-M02",
+      "document": "docs/AW_M02FC_KANOONI_MESH_SCALING_COST_SCOPE.md",
+      "records": [
+        "docs/aw_m02fc_kanooni_mesh_scaling_cost_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02fc_kanooni_mesh_scaling_cost_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03FG",
+      "program": "AW-M03",
+      "document": "docs/AW_M03FG_CASTELLI_ANNUAL_FOG_VS_EVENT_SCOPE.md",
+      "records": [
+        "docs/aw_m03fg_castelli_annual_fog_vs_event_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03fg_castelli_annual_fog_vs_event_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04EN",
+      "program": "AW-M04",
+      "document": "docs/AW_M04EN_KANOONI_QUALITY_SAR_UNIT_HOLD.md",
+      "records": [
+        "docs/aw_m04en_kanooni_quality_sar_unit_hold.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04en_kanooni_quality_sar_unit_hold.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03ED",
+      "program": "AW-G03",
+      "document": "docs/AW_G03ED_KANOONI_WHEAT_CROP_DEFICIT_MODEL_SCOPE.md",
+      "records": [
+        "docs/aw_g03ed_kanooni_wheat_crop_deficit_model_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03ed_kanooni_wheat_crop_deficit_model_scope.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -24239,6 +24299,141 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01fa_kanooni_fog_day_calendar_denominator_scope.json",
+      "blob": "affc9865f122f378e0ca52dc742f485f7588a8a4",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "period_days",
+        "fog_days",
+        "collected_mixed_L",
+        "nominal_single_mesh_m2",
+        "collector_count",
+        "reported_fog_day_L_m2",
+        "conditional_fog_day_L_m2",
+        "conditional_calendar_day_L_m2",
+        "conditional_fog_day_fraction",
+        "october_collected_L",
+        "conditional_october_fraction",
+        "actual_pure_fog_L",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02fc_kanooni_mesh_scaling_cost_scope.json",
+      "blob": "94a198b19a48951577506d6c18ce788c2d6b1ab1",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "reported_design_lfc_count",
+        "lfc_area_m2",
+        "conditional_mesh_m2",
+        "reported_fog_day_L_m2",
+        "conditional_raw_fog_day_L",
+        "conditional_raw_calendar_day_L",
+        "synthetic_qualified_fraction",
+        "synthetic_cost_THB",
+        "synthetic_qualified_day_L",
+        "synthetic_THB_L",
+        "actual_LCOW",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03fg_castelli_annual_fog_vs_event_scope.json",
+      "blob": "7699469a363e16b9fb0fef473430c95cd18e58b5",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "study_sites",
+        "mesh_each_m2",
+        "best_annual_mean_L_m2_d",
+        "reported_peak_L_m2_d",
+        "conditional_best_365_L_m2",
+        "conditional_peak_to_mean",
+        "subsequent_locations",
+        "mesh_total_lower_bound_m2",
+        "conditional_location_mean_mesh_lower_bound",
+        "actual_delivered_crop_L",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04en_kanooni_quality_sar_unit_hold.json",
+      "blob": "71111d2fa75a771f9c2c8d8d6c75f59edc5d7a99",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "sodium_mg_L",
+        "calcium_mg_L",
+        "magnesium_mg_L",
+        "tds_mg_L",
+        "ec_printed",
+        "ec_unit_header_ambiguous",
+        "equivalent_mass_mg_meq",
+        "conditional_SAR",
+        "actual_EC_unit",
+        "actual_crop_clearance",
+        "actual_safe_L",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03ed_kanooni_wheat_crop_deficit_model_scope.json",
+      "blob": "ddd48aab5273bf6198e05fba51e2033f2d6a74cc",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "dry_normal_irrigation_demand_mm",
+        "dry_normal_applied_scenario_mm",
+        "conditional_deficit_coverage",
+        "dry_normal_modeled_rainfed_yield_t_ha",
+        "dry_normal_modeled_supp_yield_t_ha",
+        "conditional_yield_delta_t_ha",
+        "conditional_marginal_irrigation_kg_m3",
+        "conditional_supplement_L_rai",
+        "historical_pangola_event_L_rai",
+        "actual_rice_pangola_deficit",
+        "actual_delivered_safe_water",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -26500,6 +26695,21 @@
     "scripts/aw_m04em_cuevas_collection_vs_quality_sample_scope.test.mjs": "6be8adc1098aec21eb7284d629733751e959ed09",
     "docs/aw_g03ec_moroizumi_soil_upflux_crop_comparator.json": "2033d0a0cc01e2be365ac02d640e8f0fd6f398da",
     "docs/AW_G03EC_MOROIZUMI_SOIL_UPFLUX_CROP_COMPARATOR.md": "f1a2c1e3f9d6e5dd7dc1858b80018faa365bcad1",
-    "scripts/aw_g03ec_moroizumi_soil_upflux_crop_comparator.test.mjs": "8ef0ff6c1266683f4324abe53ef74a5bd52783ff"
+    "scripts/aw_g03ec_moroizumi_soil_upflux_crop_comparator.test.mjs": "8ef0ff6c1266683f4324abe53ef74a5bd52783ff",
+    "docs/aw_m01fa_kanooni_fog_day_calendar_denominator_scope.json": "affc9865f122f378e0ca52dc742f485f7588a8a4",
+    "docs/AW_M01FA_KANOONI_FOG_DAY_CALENDAR_DENOMINATOR_SCOPE.md": "17553968d3222b6d11d4f50f7ad8f0bd749a13c2",
+    "scripts/aw_m01fa_kanooni_fog_day_calendar_denominator_scope.test.mjs": "fd3d4b2e05287990d55606ff049b48912ca8b8bf",
+    "docs/aw_m02fc_kanooni_mesh_scaling_cost_scope.json": "94a198b19a48951577506d6c18ce788c2d6b1ab1",
+    "docs/AW_M02FC_KANOONI_MESH_SCALING_COST_SCOPE.md": "468d8e03658e0d3bbe2b12446ea6152196b64346",
+    "scripts/aw_m02fc_kanooni_mesh_scaling_cost_scope.test.mjs": "5703963a4fb9aa3a2227ccd603f064fab26b24ae",
+    "docs/aw_m03fg_castelli_annual_fog_vs_event_scope.json": "7699469a363e16b9fb0fef473430c95cd18e58b5",
+    "docs/AW_M03FG_CASTELLI_ANNUAL_FOG_VS_EVENT_SCOPE.md": "ce6a55c1a5bf882a1c14a7b82e17b1ef1b4d0b05",
+    "scripts/aw_m03fg_castelli_annual_fog_vs_event_scope.test.mjs": "1090a797aeb5c01c9dcba66a4bc8f1496fd35e57",
+    "docs/aw_m04en_kanooni_quality_sar_unit_hold.json": "71111d2fa75a771f9c2c8d8d6c75f59edc5d7a99",
+    "docs/AW_M04EN_KANOONI_QUALITY_SAR_UNIT_HOLD.md": "796471619ec0cab9208054a9c3f81063d29c0d76",
+    "scripts/aw_m04en_kanooni_quality_sar_unit_hold.test.mjs": "3126435248e9b2c3fbc5764bb4f1f7f9e18260a6",
+    "docs/aw_g03ed_kanooni_wheat_crop_deficit_model_scope.json": "ddd48aab5273bf6198e05fba51e2033f2d6a74cc",
+    "docs/AW_G03ED_KANOONI_WHEAT_CROP_DEFICIT_MODEL_SCOPE.md": "b02395b660b01c1a196af106b2b970ba156ff6f9",
+    "scripts/aw_g03ed_kanooni_wheat_crop_deficit_model_scope.test.mjs": "2d4770fc3cc1491f98b1c45bdaae36592f82fcc8"
   }
 }
