@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "896e6e5d9dc05956af11d688d2b9d08258e41032",
-  "coverage": "1059 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "af9088bfb63e063aed124267de701c0bf1c8357d",
+  "coverage": "1065 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -12907,6 +12907,84 @@
       ],
       "scripts": [
         "scripts/aw_g03hn_qdas_south_johnstone_pangola_rain_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01HD",
+      "program": "AW-M01",
+      "document": "docs/AW_M01HD_ZHANG_JANUS_FOG_VS_SEAWATER_EVAPORATION.md",
+      "records": [
+        "docs/aw_m01hd_zhang_janus_fog_vs_seawater_evaporation.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01hd_zhang_janus_fog_vs_seawater_evaporation.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02HF",
+      "program": "AW-M02",
+      "document": "docs/AW_M02HF_BAMISAYE_CONDENSATE_CUMULATIVE_PEAK_BOUND.md",
+      "records": [
+        "docs/aw_m02hf_bamisaye_condensate_cumulative_peak_bound.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02hf_bamisaye_condensate_cumulative_peak_bound.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03HJ",
+      "program": "AW-M03",
+      "document": "docs/AW_M03HJ_SHAKOURI_STARCH_LATENT_EFFECTIVENESS_SCOPE.md",
+      "records": [
+        "docs/aw_m03hj_shakouri_starch_latent_effectiveness_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03hj_shakouri_starch_latent_effectiveness_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04GQ",
+      "program": "AW-M04",
+      "document": "docs/AW_M04GQ_FISAK_2006_AIR_LIQUID_DENOMINATORS.md",
+      "records": [
+        "docs/aw_m04gq_fisak_2006_air_liquid_denominators.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04gq_fisak_2006_air_liquid_denominators.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03HO",
+      "program": "AW-G03",
+      "document": "docs/AW_G03HO_WIJESUNDARA_RICE_DEPTH_LABEL_AMBIGUITY.md",
+      "records": [
+        "docs/aw_g03ho_wijesundara_rice_depth_label_ambiguity.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03ho_wijesundara_rice_depth_label_ambiguity.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03HP",
+      "program": "AW-G03",
+      "document": "docs/AW_G03HP_THOMAS_BODLES_HARVEST_IRRIGATION_SCOPE.md",
+      "records": [
+        "docs/aw_g03hp_thomas_bodles_harvest_irrigation_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03hp_thomas_bodles_harvest_irrigation_scope.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -35938,6 +36016,155 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01hd_zhang_janus_fog_vs_seawater_evaporation.json",
+      "blob": "7877cc7da420c805e9897a0869d7045d67f07faa",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "fog_rate_mg_cm2_h",
+        "fog_rate_kg_m2_h",
+        "seawater_evap_kg_m2_h",
+        "synthetic_area_m2",
+        "synthetic_fog_g_h",
+        "synthetic_evap_g_h",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02hf_bamisaye_condensate_cumulative_peak_bound.json",
+      "blob": "78f042f4ad6f554240e112be3bbbf571cac39fd8",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "collection_l",
+        "period_months",
+        "conditional_mean_l_month",
+        "reported_peak_l_h",
+        "conditional_hours_lower_bound",
+        "r_squared",
+        "increment",
+        "nominal_cooling_w",
+        "rated_flow_m3_h",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03hj_shakouri_starch_latent_effectiveness_scope.json",
+      "blob": "27979ab1f7139daf8416901fecfbe04605d17c08",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "cyclic_latent_pct",
+        "estimated_step_latent_pct",
+        "reported_plusminus_pp",
+        "delta_pp",
+        "interval_overlap_pp",
+        "native_uptake_wt_pct",
+        "cpb05_uptake_wt_pct",
+        "relative_uptake_gain",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04gq_fisak_2006_air_liquid_denominators.json",
+      "blob": "c6b053de2b61dcfff66c78b76a5eb776476e7561",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "sample",
+        "lwc_g_m3",
+        "nitrate_air_ug_m3",
+        "sulfate_air_ug_m3",
+        "conditional_liquid_mg_l",
+        "assumed_water_density_kg_l",
+        "rime_sample_count",
+        "fog_sample_count",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03ho_wijesundara_rice_depth_label_ambiguity.json",
+      "blob": "bdd037d314d6fefc9f4217046f8603c25979b083",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "reported_depth_like_feet",
+        "grain_t_ha",
+        "conditional_depth_mm",
+        "conditional_irr_reduction",
+        "conditional_productivity_kg_m3",
+        "grain_difference_kg_ha",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03hp_thomas_bodles_harvest_irrigation_scope.json",
+      "blob": "a5a4c184cb19d06fb3953c6e6a11a1a2ccde5cc3",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "reported_irr_in_per_fortnight",
+        "conditional_depth_mm",
+        "conditional_m3_ha_fortnight",
+        "harvest_interval_count_per_10wk",
+        "reported_dm_ton_ac_yr",
+        "crude_protein_lb_ac",
+        "digestible_cp_lb_ac",
+        "derived_digestible_fraction",
+        "printed_digestible_pct",
+        "narrative_cp_upper_lb_ac",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -39126,7 +39353,25 @@
     "scripts/aw_g03hm_liang_rice_water_productivity_service_control.test.mjs": "4ee8e10ec8c7f6c402f7552b0d2c610e9394d17c",
     "docs/aw_g03hn_qdas_south_johnstone_pangola_rain_scope.json": "449dd55c60d47d34de7193286b06008f10e717f5",
     "docs/AW_G03HN_QDAS_SOUTH_JOHNSTONE_PANGOLA_RAIN_SCOPE.md": "c8286713e4d119d7ecf812b6924127691e7d78cf",
-    "scripts/aw_g03hn_qdas_south_johnstone_pangola_rain_scope.test.mjs": "25cafbbd8e04fb69c5b6bae40df738f9b0da3eaa"
+    "scripts/aw_g03hn_qdas_south_johnstone_pangola_rain_scope.test.mjs": "25cafbbd8e04fb69c5b6bae40df738f9b0da3eaa",
+    "docs/aw_m01hd_zhang_janus_fog_vs_seawater_evaporation.json": "7877cc7da420c805e9897a0869d7045d67f07faa",
+    "docs/AW_M01HD_ZHANG_JANUS_FOG_VS_SEAWATER_EVAPORATION.md": "6e97943359663ab4336cfcf338fbb678e655f59a",
+    "scripts/aw_m01hd_zhang_janus_fog_vs_seawater_evaporation.test.mjs": "dd7ca3bdf7cadb7dfa5fd1c9a79e997c65b6e908",
+    "docs/aw_m02hf_bamisaye_condensate_cumulative_peak_bound.json": "78f042f4ad6f554240e112be3bbbf571cac39fd8",
+    "docs/AW_M02HF_BAMISAYE_CONDENSATE_CUMULATIVE_PEAK_BOUND.md": "20eaff9a2347c486d5fb3eb27974d0b80558e1de",
+    "scripts/aw_m02hf_bamisaye_condensate_cumulative_peak_bound.test.mjs": "f267b1c71c2eac196a6150c39f4e87dd93cc21ca",
+    "docs/aw_m03hj_shakouri_starch_latent_effectiveness_scope.json": "27979ab1f7139daf8416901fecfbe04605d17c08",
+    "docs/AW_M03HJ_SHAKOURI_STARCH_LATENT_EFFECTIVENESS_SCOPE.md": "0ca8f0c1c0fc3a4a81f735b1efff1687ef150211",
+    "scripts/aw_m03hj_shakouri_starch_latent_effectiveness_scope.test.mjs": "1b69a46ed6276c4f0f8b38f3db8166508f78e24d",
+    "docs/aw_m04gq_fisak_2006_air_liquid_denominators.json": "c6b053de2b61dcfff66c78b76a5eb776476e7561",
+    "docs/AW_M04GQ_FISAK_2006_AIR_LIQUID_DENOMINATORS.md": "332c4baad14eefceb4600558e50db72cf788fe01",
+    "scripts/aw_m04gq_fisak_2006_air_liquid_denominators.test.mjs": "5d5b3a8685b880e71fc9dc665b7c95b8b48560f2",
+    "docs/aw_g03ho_wijesundara_rice_depth_label_ambiguity.json": "bdd037d314d6fefc9f4217046f8603c25979b083",
+    "docs/AW_G03HO_WIJESUNDARA_RICE_DEPTH_LABEL_AMBIGUITY.md": "28a325d3519c395eca32f794a4bffa2099302460",
+    "scripts/aw_g03ho_wijesundara_rice_depth_label_ambiguity.test.mjs": "b6eee7d20a1f6bef6c6c679481e6362f45b24b48",
+    "docs/aw_g03hp_thomas_bodles_harvest_irrigation_scope.json": "a5a4c184cb19d06fb3953c6e6a11a1a2ccde5cc3",
+    "docs/AW_G03HP_THOMAS_BODLES_HARVEST_IRRIGATION_SCOPE.md": "717f4b96ca16a6ea4020458c57ac0c4b5c880480",
+    "scripts/aw_g03hp_thomas_bodles_harvest_irrigation_scope.test.mjs": "7f11ffd40dff70713aa97fe7b8cdee2817fc8fae"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -39536,6 +39781,19 @@
     "special_applied_agriculture": [
       "AW-G03HM",
       "AW-G03HN"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r181": {
+    "original_machine": [
+      "AW-M01HD",
+      "AW-M02HF",
+      "AW-M03HJ",
+      "AW-M04GQ"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03HO",
+      "AW-G03HP"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
