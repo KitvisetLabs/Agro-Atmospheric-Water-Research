@@ -1,0 +1,19 @@
+{
+  "id": "AW-M02GJ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Pedro Dattrino Fortes, Patrick W. Cotrim F.P.M.G. Jardim, Juliana Gonçalves Fernandes (2015)",
+  "source": "https://www.aedb.br/seget/arquivos/artigos15/37822430.pdf",
+  "publisher": "XII SEGeT conference, abstract §§5,6.2,7.2",
+  "rights": "Primary-source factual extraction only; exact reuse license unverified; no copied text or figures.",
+  "access": "2026-12-31 ICT",
+  "partition": "original_machine",
+  "modeled_units": 12,
+  "estimated_L_workday": 44.5,
+  "tanks": 2,
+  "tank_L": 100,
+  "annual_volume_m3": 13,
+  "tariff_BRL_m3": 9.31,
+  "install_BRL": 818.1,
+  "accepted": null
+}

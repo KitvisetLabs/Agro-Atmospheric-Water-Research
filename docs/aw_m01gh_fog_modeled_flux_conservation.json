@@ -1,0 +1,23 @@
+{
+  "id": "AW-M01GH",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Palanichamy Gandhidasan, Habib I. Abualhamayel, Faheemuddin Patel (2018)",
+  "source": "https://doi.org/10.4209/aaqr.2016.11.0481",
+  "publisher": "Aerosol and Air Quality Research 18:200–213, abstract",
+  "rights": "Primary-source factual extraction only; exact reuse license unverified; no copied text or figures.",
+  "access": "2026-12-31 ICT",
+  "partition": "original_machine",
+  "droplet_um": 30,
+  "wind_m_s": 4,
+  "LWC_g_m3": [
+    0.2,
+    3
+  ],
+  "predicted_L_m2_h": [
+    0.65,
+    9.7
+  ],
+  "shade_coeff": 0.56,
+  "accepted": null
+}

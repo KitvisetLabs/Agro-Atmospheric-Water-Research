@@ -1,0 +1,25 @@
+{
+  "id": "AW-G03FW",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Hasil Sembiring et al. (2023)",
+  "source": "https://doi.org/10.4067/S0718-58392023000500510",
+  "publisher": "Chilean Journal of Agricultural Research 83(5), abstract and Table7 discussion",
+  "rights": "Publisher Creative Commons Attribution label; independent arithmetic only.",
+  "access": "2026-12-31 ICT",
+  "partition": "special_applied_agriculture",
+  "irrigation_CF_printed": [
+    5.869,
+    5.406
+  ],
+  "irrigation_AWD_printed": [
+    3.927,
+    4.072
+  ],
+  "moderate_salinity_yield_loss_fraction": 0.082,
+  "WP_gain_pct": [
+    32.7,
+    20.4
+  ],
+  "accepted": null
+}

@@ -1750,3 +1750,12 @@ Four original machine evidence packets and two additional agricultural service p
 - [AW-M04FT](docs/AW_M04FT_FOG_ALKALINITY_SHARE_BOUND.md) — original_machine; Environmental Monitoring and Assessment 133:435–445, DOI10.1007/s10661-006-9598-6, abstract; accepted null.
 - [AW-G03FU](docs/AW_G03FU_RICE_NURSERY_WATER_DEPTH_SCALE.md) — special_applied_agriculture; Khon Kaen Agriculture Journal 52(5):1021–1038 DOI10.14456/kaj.2024.74, Methods/Table6 p1033; accepted null.
 - [AW-G03FV](docs/AW_G03FV_PANGOLA_FERTILITY_MARGIN_NOT_AWG.md) — special_applied_agriculture; Thai DLD Animal Nutrition annual research report, project 50(1)-0214-044, English abstract; accepted null.
+
+### R159 — independent machine and applied agricultural source gates
+Four original machine evidence packets and two additional agricultural service packets, no duplication; each retains separate evidence and acceptance null.
+- [AW-M01GH](docs/AW_M01GH_FOG_MODELED_FLUX_CONSERVATION.md) — original_machine; Aerosol and Air Quality Research 18:200–213, abstract; accepted null.
+- [AW-M02GJ](docs/AW_M02GJ_CONDENSATE_STORAGE_AND_PAYBACK_SCOPE.md) — original_machine; XII SEGeT conference, abstract §§5,6.2,7.2; accepted null.
+- [AW-M03GN](docs/AW_M03GN_SORBENT_REGENERATION_FAN_WORK_BOUND.md) — original_machine; International Journal of Heat and Technology 34:103–109, Tables3–4; accepted null.
+- [AW-M04FU](docs/AW_M04FU_FOG_BUFFERING_LEAD_NEGATIVE_CONTROL.md) — original_machine; Environmental Science and Pollution Research 30:25635–25649, DOI10.1007/s11356-022-22571-2, primary abstract; accepted null.
+- [AW-G03FW](docs/AW_G03FW_RICE_SALINITY_WATER_SERVICE_LOSS.md) — special_applied_agriculture; Chilean Journal of Agricultural Research 83(5), abstract and Table7 discussion; accepted null.
+- [AW-G03FX](docs/AW_G03FX_PANGOLA_IRRIGATION_ACCOUNTING_RESIDUAL.md) — special_applied_agriculture; Technical Paper15-5, Comparison Table of Cost and Return; official publication, underlying DLD raw survey not available; accepted null.

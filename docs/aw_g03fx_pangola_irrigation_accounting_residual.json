@@ -1,0 +1,24 @@
+{
+  "id": "AW-G03FX",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "JICA/Thai agricultural flood countermeasure technical paper series; table credited Chainat Center DLD (2004/05 historical)",
+  "source": "https://openjicareport.jica.go.jp/pdf/12128914.pdf#page=188",
+  "publisher": "Technical Paper15-5, Comparison Table of Cost and Return; official publication, underlying DLD raw survey not available",
+  "rights": "Primary-source factual extraction only; exact reuse license unverified; no copied text or figures.",
+  "access": "2026-12-31 ICT",
+  "partition": "special_applied_agriculture",
+  "irrigated": {
+    "variable": 3965.89,
+    "fixed": 1340.59,
+    "printed_cost": 5267.83,
+    "net": 3344.48
+  },
+  "nonirrigated": {
+    "variable": 1324.46,
+    "fixed": 420.2,
+    "printed_cost": 1603.45,
+    "net": 1095.85
+  },
+  "accepted": null
+}

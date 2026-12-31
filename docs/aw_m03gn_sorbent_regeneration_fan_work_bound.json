@@ -1,0 +1,24 @@
+{
+  "id": "AW-M03GN",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Ahlem Zouaoui, Leila Zili-Ghedira, Sassi Ben Nasrallah (2016)",
+  "source": "https://doi.org/10.18280/ijht.340115",
+  "publisher": "International Journal of Heat and Technology 34:103–109, Tables3–4",
+  "rights": "Primary-source factual extraction only; exact reuse license unverified; no copied text or figures.",
+  "access": "2026-12-31 ICT",
+  "partition": "original_machine",
+  "airflow_m3_h": [
+    155.507,
+    530.14
+  ],
+  "regeneration_h": [
+    3.7,
+    1.55
+  ],
+  "pressure_mbar": [
+    1,
+    4
+  ],
+  "accepted": null
+}
