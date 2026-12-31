@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "e419ce01c3025abe79716db13fd23948a3167247",
-  "coverage": "821 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "2389793b598db017dd0d5484ba52180262f71754",
+  "coverage": "826 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -9866,6 +9866,66 @@
       ],
       "scripts": [
         "scripts/aw_g03er_maneepitak_rice_water_productivity_aggregation.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01FO",
+      "program": "AW-M01",
+      "document": "docs/AW_M01FO_MIRMANTO_SPIRAL_COIL_HEAT_BOUNDARY.md",
+      "records": [
+        "docs/aw_m01fo_mirmanto_spiral_coil_heat_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01fo_mirmanto_spiral_coil_heat_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02FQ",
+      "program": "AW-M02",
+      "document": "docs/AW_M02FQ_AGRAWAL_DOUBLE_OPEN_COST_RANK_BOUNDARY.md",
+      "records": [
+        "docs/aw_m02fq_agrawal_double_open_cost_rank_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02fq_agrawal_double_open_cost_rank_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03FU",
+      "program": "AW-M03",
+      "document": "docs/AW_M03FU_TASHTOUSH_OFFGRID_CLIMATE_SIMULATION_SCOPE.md",
+      "records": [
+        "docs/aw_m03fu_tashtoush_offgrid_climate_simulation_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03fu_tashtoush_offgrid_climate_simulation_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04FB",
+      "program": "AW-M04",
+      "document": "docs/AW_M04FB_MATARNEH_COMPOSITE_SAMPLE_QUALITY_BOUNDARY.md",
+      "records": [
+        "docs/aw_m04fb_matarneh_composite_sample_quality_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04fb_matarneh_composite_sample_quality_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03ES",
+      "program": "AW-G03",
+      "document": "docs/AW_G03ES_ULLAH_RICE_POT_YIELD_WATER_TRADEOFF.md",
+      "records": [
+        "docs/aw_g03es_ullah_rice_pot_yield_water_tradeoff.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03es_ullah_rice_pot_yield_water_tradeoff.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -26928,6 +26988,122 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01fo_mirmanto_spiral_coil_heat_boundary.json",
+      "blob": "1407f4101c1a23205ba9bf769a85d8d443b104f9",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "highest_mean_water_kg",
+        "window_h",
+        "air_speed_m_s",
+        "absorbed_heat_W",
+        "reported_efficiency",
+        "actual_wall_SEC",
+        "actual_qualified_water",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02fq_agrawal_double_open_cost_rank_boundary.json",
+      "blob": "b97cc6b67fef6e558398bc80ce1156d81eda06e1",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "gross_L_day",
+        "collector_m2",
+        "estimated_USD_L",
+        "prior_R139_nominal_USD_L",
+        "prior_R139_gross_L_day",
+        "qualified_local_cost",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03fu_tashtoush_offgrid_climate_simulation_scope.json",
+      "blob": "794d30cbfa886bd0bcd96cbd3879d15a763b2221",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "modeled_yield_L_day_coastal",
+        "modeled_yield_L_day_desert",
+        "modeled_kg_kWh",
+        "actual_wall_energy",
+        "actual_delivered_water",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04fb_matarneh_composite_sample_quality_boundary.json",
+      "blob": "6933e6ad5752a837fa941adf6be5fc67d7bb22c0",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "unit_samples",
+        "composite_count",
+        "composite_volume_L",
+        "BOD_mg_L",
+        "source_JS_BOD_threshold",
+        "source_FAO_BOD_threshold",
+        "source_quantity_L_month",
+        "source_group_quantity_L_month",
+        "microbiology_clearance",
+        "actual_qualified_water",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03es_ullah_rice_pot_yield_water_tradeoff.json",
+      "blob": "9e57ce34cb93d7045b8377b35a2509ebd1abda8f",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "soil_threshold_kPa",
+        "DDS_grain_g_pot",
+        "WDS_reduction",
+        "TP_reduction",
+        "highest_WP_other_relative_loss_range",
+        "extreme_threshold_grain_loss_range",
+        "local_crop_daily_water",
+        "local_marginal_service",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -29402,6 +29578,21 @@
     "scripts/aw_m04fa_inbar_aerosol_median_ion_scope.test.mjs": "0d6b0998539de4b0ceed2f04ef8412231c7c7759",
     "docs/aw_g03er_maneepitak_rice_water_productivity_aggregation.json": "c5b4bd8281531fa49838624c62de720d1599ab26",
     "docs/AW_G03ER_MANEEPITAK_RICE_WATER_PRODUCTIVITY_AGGREGATION.md": "50319e3013579d3bd82b51bbfcf7d1ad5e6dd13c",
-    "scripts/aw_g03er_maneepitak_rice_water_productivity_aggregation.test.mjs": "4e7458bcd2b017ec4908af8ba75c4573135ef67d"
+    "scripts/aw_g03er_maneepitak_rice_water_productivity_aggregation.test.mjs": "4e7458bcd2b017ec4908af8ba75c4573135ef67d",
+    "docs/aw_m01fo_mirmanto_spiral_coil_heat_boundary.json": "1407f4101c1a23205ba9bf769a85d8d443b104f9",
+    "docs/AW_M01FO_MIRMANTO_SPIRAL_COIL_HEAT_BOUNDARY.md": "570d6a864b9641848efdf53f8e3617c96c85167a",
+    "scripts/aw_m01fo_mirmanto_spiral_coil_heat_boundary.test.mjs": "385955072a0fec6a18b5fe2e308b34ece09e7413",
+    "docs/aw_m02fq_agrawal_double_open_cost_rank_boundary.json": "b97cc6b67fef6e558398bc80ce1156d81eda06e1",
+    "docs/AW_M02FQ_AGRAWAL_DOUBLE_OPEN_COST_RANK_BOUNDARY.md": "a15ee24473c193e45f62ba4585528faf59931c46",
+    "scripts/aw_m02fq_agrawal_double_open_cost_rank_boundary.test.mjs": "5f4958581ebdb5cdd9a9160254fda5c20e9eb0fd",
+    "docs/aw_m03fu_tashtoush_offgrid_climate_simulation_scope.json": "794d30cbfa886bd0bcd96cbd3879d15a763b2221",
+    "docs/AW_M03FU_TASHTOUSH_OFFGRID_CLIMATE_SIMULATION_SCOPE.md": "26f2a8ccd6dce342d7ad3419a3a23367199aacc0",
+    "scripts/aw_m03fu_tashtoush_offgrid_climate_simulation_scope.test.mjs": "29ca2678f22b36255a670582fe735d8df8d04216",
+    "docs/aw_m04fb_matarneh_composite_sample_quality_boundary.json": "6933e6ad5752a837fa941adf6be5fc67d7bb22c0",
+    "docs/AW_M04FB_MATARNEH_COMPOSITE_SAMPLE_QUALITY_BOUNDARY.md": "069a2a23c1a59d2ce08c5d1ad558aee4f1a0547d",
+    "scripts/aw_m04fb_matarneh_composite_sample_quality_boundary.test.mjs": "8634103f3b85d815ef1625cb5d2e2e75068b6e34",
+    "docs/aw_g03es_ullah_rice_pot_yield_water_tradeoff.json": "9e57ce34cb93d7045b8377b35a2509ebd1abda8f",
+    "docs/AW_G03ES_ULLAH_RICE_POT_YIELD_WATER_TRADEOFF.md": "bf1d17cecd8ed3546d5815fada8bd15f3df9c333",
+    "scripts/aw_g03es_ullah_rice_pot_yield_water_tradeoff.test.mjs": "31b8edb8b6a57470df63649d243cb88f2689991e"
   }
 }
