@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "5a40e59cbf1352bb63741adeaa6f50ab86cf6a9d",
-  "coverage": "975 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "53af14b7a774f0a7bc6b4197c1246f18ce79bdac",
+  "coverage": "981 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -11815,6 +11815,84 @@
       ],
       "scripts": [
         "scripts/aw_g03gl_pangola_nitrogen_cut_cross_factor_baseline.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01GP",
+      "program": "AW-M01",
+      "document": "docs/AW_M01GP_FOG_PERIODIC_VIBRATION_INCREMENTAL_ENERGY.md",
+      "records": [
+        "docs/aw_m01gp_fog_periodic_vibration_incremental_energy.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01gp_fog_periodic_vibration_incremental_energy.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02GR",
+      "program": "AW-M02",
+      "document": "docs/AW_M02GR_CONDENSATE_GAZIPUR_ANNUAL_COST_ROW_CHECK.md",
+      "records": [
+        "docs/aw_m02gr_condensate_gazipur_annual_cost_row_check.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02gr_condensate_gazipur_annual_cost_row_check.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03GV",
+      "program": "AW-M03",
+      "document": "docs/AW_M03GV_DESICCANT_DIFFUSIVITY_SENSITIVITY_SCOPE.md",
+      "records": [
+        "docs/aw_m03gv_desiccant_diffusivity_sensitivity_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03gv_desiccant_diffusivity_sensitivity_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04GC",
+      "program": "AW-M04",
+      "document": "docs/AW_M04GC_CLOUD_BLACK_CARBON_FILTERED_SCOPE.md",
+      "records": [
+        "docs/aw_m04gc_cloud_black_carbon_filtered_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04gc_cloud_black_carbon_filtered_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03GM",
+      "program": "AW-G03",
+      "document": "docs/AW_G03GM_RICE_SHALLOW_GROUNDWATER_WATER_SAVING_BOUND.md",
+      "records": [
+        "docs/aw_g03gm_rice_shallow_groundwater_water_saving_bound.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03gm_rice_shallow_groundwater_water_saving_bound.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03GN",
+      "program": "AW-G03",
+      "document": "docs/AW_G03GN_PANGOLA_REGROWTH_TOTAL_N_RESPONSE_BOUND.md",
+      "records": [
+        "docs/aw_g03gn_pangola_regrowth_total_n_response_bound.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03gn_pangola_regrowth_total_n_response_bound.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -32697,6 +32775,177 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01gp_fog_periodic_vibration_incremental_energy.json",
+      "blob": "ffc83efb8172757e0d922d9961aa8dc7cdbb8ab8",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "flow_m_s",
+        "frequency_hz",
+        "input_w_range",
+        "max_relative_improvements",
+        "reported_periodic_energy_reduction_vs_continuous",
+        "synthetic_baseline_l",
+        "synthetic_increment_l",
+        "synthetic_continuous_wh",
+        "synthetic_periodic_wh",
+        "actual_net_increment_l",
+        "actual_energy_increment_wh",
+        "actual_lcow",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02gr_condensate_gazipur_annual_cost_row_check.json",
+      "blob": "373d3aba7721a836a60fe78aedb6474aaee31f42",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "day_l_h",
+        "night_l_h",
+        "units_each",
+        "day_h",
+        "night_h",
+        "printed_daily_l",
+        "annual_days",
+        "conditional_annual_l",
+        "heater_unit_tk",
+        "heater_qty",
+        "heater_printed_total_tk",
+        "printed_cost_tk",
+        "conditional_corrected_cost_tk",
+        "actual_qualified_annual_l",
+        "actual_paid_water_cost",
+        "actual_lcow",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03gv_desiccant_diffusivity_sensitivity_scope.json",
+      "blob": "8122abe5fa329760deb67fbcc11a0ff544744ccc",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "theoretical_tortuosity",
+        "diffusivity_sets",
+        "synthetic_d_ref",
+        "synthetic_d_high_tau",
+        "synthetic_radius_m",
+        "synthetic_time_s",
+        "actual_diffusion_coefficient",
+        "actual_recovered_l",
+        "actual_lcow",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04gc_cloud_black_carbon_filtered_scope.json",
+      "blob": "c34ba3c5919c7ee1404bb87cb228967da5128eda",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "campaign_years",
+        "rain_bc_c_umol_l",
+        "carbon_molar_mass",
+        "rain_bc_c_mg_l",
+        "reported_cloud_rain_ratio_approx",
+        "conditional_cloud_bc_c_umol_l",
+        "conditional_cloud_bc_c_mg_l",
+        "excluded_outlier_samples",
+        "filter_um",
+        "actual_full_contaminant_load",
+        "actual_qualified_water",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03gm_rice_shallow_groundwater_water_saving_bound.json",
+      "blob": "319493e78305b7cb06fd5b074c56203f98916722",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "combined_baseline_mm",
+        "combined_relative_reduction",
+        "irrigation_relative_reduction",
+        "hydrological_scope_groundwater_cm",
+        "percolation_mm_day",
+        "synthetic_combined_baseline_m3_rai",
+        "synthetic_cross_endpoint_reduction_m3_rai",
+        "actual_matched_site_savings",
+        "actual_awg_delivered_l",
+        "actual_lcow",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03gn_pangola_regrowth_total_n_response_bound.json",
+      "blob": "a82d396d90da089bb5ffda991bbd6b6d95ef2020",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "n_rates_kg_rai",
+        "first_cut_kg_dm_rai",
+        "regrowth_mean_kg_dm_rai",
+        "regrowth_cuts",
+        "reported_total_kg_dm_rai",
+        "recomputed_total",
+        "reported_minus_recomputed",
+        "incremental_kg_dm_per_kg_n",
+        "actual_irrigation_l",
+        "actual_water_productivity",
+        "actual_marginal_awg_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -35633,7 +35882,25 @@
     "scripts/aw_g03gk_rice_irrigation_arsenic_matched_service.test.mjs": "0afe1ade0b0ffae7f8c5aba7dca8fb0b5d97653e",
     "docs/aw_g03gl_pangola_nitrogen_cut_cross_factor_baseline.json": "b1127cf02d065e31641a20c124e3f2c46a936646",
     "docs/AW_G03GL_PANGOLA_NITROGEN_CUT_CROSS_FACTOR_BASELINE.md": "a03da008d29e4381eba2b7f4ce9275cbc9df9558",
-    "scripts/aw_g03gl_pangola_nitrogen_cut_cross_factor_baseline.test.mjs": "960b6628565131fd94e8d75caae3bbde02794c32"
+    "scripts/aw_g03gl_pangola_nitrogen_cut_cross_factor_baseline.test.mjs": "960b6628565131fd94e8d75caae3bbde02794c32",
+    "docs/aw_m01gp_fog_periodic_vibration_incremental_energy.json": "ffc83efb8172757e0d922d9961aa8dc7cdbb8ab8",
+    "docs/AW_M01GP_FOG_PERIODIC_VIBRATION_INCREMENTAL_ENERGY.md": "fbcaf79215127b3dcd3ba261e62a2f6a9eae6fcb",
+    "scripts/aw_m01gp_fog_periodic_vibration_incremental_energy.test.mjs": "2d929ac37dba30b6d9c7b0892612a71046c5ba8a",
+    "docs/aw_m02gr_condensate_gazipur_annual_cost_row_check.json": "373d3aba7721a836a60fe78aedb6474aaee31f42",
+    "docs/AW_M02GR_CONDENSATE_GAZIPUR_ANNUAL_COST_ROW_CHECK.md": "dfbb81fbb380496471a9a61789aec35827b00ce4",
+    "scripts/aw_m02gr_condensate_gazipur_annual_cost_row_check.test.mjs": "7182445e8cfd1d2127c803c426212f6f80360f2b",
+    "docs/aw_m03gv_desiccant_diffusivity_sensitivity_scope.json": "8122abe5fa329760deb67fbcc11a0ff544744ccc",
+    "docs/AW_M03GV_DESICCANT_DIFFUSIVITY_SENSITIVITY_SCOPE.md": "80128ec31c755811bfddd075dfff5024906944a7",
+    "scripts/aw_m03gv_desiccant_diffusivity_sensitivity_scope.test.mjs": "6868c878276cb122bb45e2c3e60033ead86903c7",
+    "docs/aw_m04gc_cloud_black_carbon_filtered_scope.json": "c34ba3c5919c7ee1404bb87cb228967da5128eda",
+    "docs/AW_M04GC_CLOUD_BLACK_CARBON_FILTERED_SCOPE.md": "88f0d094d3e361aed79a5bc0a913a8ce0dd70f45",
+    "scripts/aw_m04gc_cloud_black_carbon_filtered_scope.test.mjs": "eb5bfe6b1e0512df1552263ba28978d42ce48abf",
+    "docs/aw_g03gm_rice_shallow_groundwater_water_saving_bound.json": "319493e78305b7cb06fd5b074c56203f98916722",
+    "docs/AW_G03GM_RICE_SHALLOW_GROUNDWATER_WATER_SAVING_BOUND.md": "55a3cd240ecd845f44c889602649db9cc5b87f74",
+    "scripts/aw_g03gm_rice_shallow_groundwater_water_saving_bound.test.mjs": "21605335a20be6f35b3ca815329abc7a636217ea",
+    "docs/aw_g03gn_pangola_regrowth_total_n_response_bound.json": "a82d396d90da089bb5ffda991bbd6b6d95ef2020",
+    "docs/AW_G03GN_PANGOLA_REGROWTH_TOTAL_N_RESPONSE_BOUND.md": "244df05198b64e031dc11211a23b77e89d632190",
+    "scripts/aw_g03gn_pangola_regrowth_total_n_response_bound.test.mjs": "0a0e9b6e086dc900ac92d3d069234b45be3896ae"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -35861,6 +36128,19 @@
     "special_applied_agriculture": [
       "AW-G03GK",
       "AW-G03GL"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r167": {
+    "original_machine": [
+      "AW-M01GP",
+      "AW-M02GR",
+      "AW-M03GV",
+      "AW-M04GC"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03GM",
+      "AW-G03GN"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
