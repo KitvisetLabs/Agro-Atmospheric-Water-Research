@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "8908302e96dc2af213a973af99d604795c38a73c",
-  "coverage": "963 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "19a2f6fb6367d851668808e0685beeaf2ba5a8fb",
+  "coverage": "969 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -11659,6 +11659,84 @@
       ],
       "scripts": [
         "scripts/aw_g03gh_pangola_irrigated_forage_species_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01GN",
+      "program": "AW-M01",
+      "document": "docs/AW_M01GN_FOG_COLLECTOR_FLOW_DIRECTION_EFFICIENCY.md",
+      "records": [
+        "docs/aw_m01gn_fog_collector_flow_direction_efficiency.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01gn_fog_collector_flow_direction_efficiency.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02GP",
+      "program": "AW-M02",
+      "document": "docs/AW_M02GP_CONDENSATE_GAMMA_ZERO_AND_TIME_SCOPE.md",
+      "records": [
+        "docs/aw_m02gp_condensate_gamma_zero_and_time_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02gp_condensate_gamma_zero_and_time_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03GT",
+      "program": "AW-M03",
+      "document": "docs/AW_M03GT_DESICCANT_SIMULATOR_PHASE_MASS_BALANCE.md",
+      "records": [
+        "docs/aw_m03gt_desiccant_simulator_phase_mass_balance.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03gt_desiccant_simulator_phase_mass_balance.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04GA",
+      "program": "AW-M04",
+      "document": "docs/AW_M04GA_KOREA_FOG_PH_AGGREGATION_ION_MASS.md",
+      "records": [
+        "docs/aw_m04ga_korea_fog_ph_aggregation_ion_mass.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04ga_korea_fog_ph_aggregation_ion_mass.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03GI",
+      "program": "AW-G03",
+      "document": "docs/AW_G03GI_RICE_AWD_SEEDLING_AGE_WATER_SERVICE.md",
+      "records": [
+        "docs/aw_g03gi_rice_awd_seedling_age_water_service.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03gi_rice_awd_seedling_age_water_service.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03GJ",
+      "program": "AW-G03",
+      "document": "docs/AW_G03GJ_PANGOLA_SPLIT_NITROGEN_WATER_COMPARATOR_SCOPE.md",
+      "records": [
+        "docs/aw_g03gj_pangola_split_nitrogen_water_comparator_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03gj_pangola_split_nitrogen_water_comparator_scope.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -32214,6 +32292,168 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01gn_fog_collector_flow_direction_efficiency.json",
+      "blob": "c26d84dad93077770af1ad7a7b51f7911c465172",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "bidirectional_eff_percent",
+        "unidirectional_eff_percent",
+        "delta_pp",
+        "ratio",
+        "synthetic_generated_l",
+        "synthetic_capture_l",
+        "actual_added_fan_energy",
+        "actual_qualified_l",
+        "actual_lcow",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02gp_condensate_gamma_zero_and_time_scope.json",
+      "blob": "3babf46a903c1c6d2725148a4a491d43a6d62e8c",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "observed_hours",
+        "mean_l_h",
+        "conditional_total_l",
+        "room_m2",
+        "normalized_l_m2_h",
+        "pseudo_r2",
+        "zero_replacement_l",
+        "synthetic_zero_hours",
+        "synthetic_artificial_l",
+        "actual_total_l",
+        "actual_negative_count",
+        "actual_qualified_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03gt_desiccant_simulator_phase_mass_balance.json",
+      "blob": "69981c3d307a89ee6e812230a50748545eef0557",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "synthetic_adsorbed_kg",
+        "synthetic_desorbed_kg",
+        "synthetic_condenser_fraction",
+        "synthetic_retained_liquid_kg",
+        "synthetic_residual_bed_kg",
+        "synthetic_uncondensed_vapor_kg",
+        "synthetic_capture_fraction_of_uptake",
+        "actual_liquid_kg",
+        "actual_solar_heat_kwh",
+        "actual_lcow",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04ga_korea_fog_ph_aggregation_ion_mass.json",
+      "blob": "56ee3d4be5d7ad0bf5af8ae8f8def207ce6d9dee",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "mean_ph",
+        "ph_of_mean_h",
+        "activity_proxy_ratio",
+        "ion_ueq_l",
+        "molar_g_mol",
+        "abs_charge",
+        "mass_mg_l",
+        "actual_full_ion_balance",
+        "actual_quality_qualified",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03gi_rice_awd_seedling_age_water_service.json",
+      "blob": "beed915e98c9f5c9f1246a1c04b6cabe8b3d56a8",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "seasons",
+        "threshold_cm_below",
+        "reduction_range",
+        "synthetic_baseline_m3",
+        "synthetic_remaining_m3",
+        "highest_yield_seedling_days",
+        "older_seedling_days",
+        "actual_irrigation_only_saving",
+        "actual_qualified_awg_l",
+        "actual_lcow",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03gj_pangola_split_nitrogen_water_comparator_scope.json",
+      "blob": "ae1dc187db13e20b21cd3ced2f31cea78b9f2633",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "crop",
+        "replications",
+        "n_rates_kg_rai",
+        "n_rates_kg_ha",
+        "abstract_recommendation_kg_rai",
+        "abstract_recommendation_kg_ha",
+        "abstract_mature_days_gt",
+        "actual_irrigation_l",
+        "actual_yield_response_numeric",
+        "actual_marginal_awg_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -35114,7 +35354,25 @@
     "scripts/aw_g03gg_rice_stubble_awd_water_productivity_aggregation.test.mjs": "9385f1877e69daae1bbfeb9907b892802ae87352",
     "docs/aw_g03gh_pangola_irrigated_forage_species_scope.json": "ca67e5c72ef8a69cb4df4b2c57ca56971f631351",
     "docs/AW_G03GH_PANGOLA_IRRIGATED_FORAGE_SPECIES_SCOPE.md": "28fe202ec198e813f5285ba9bb43f386edf40637",
-    "scripts/aw_g03gh_pangola_irrigated_forage_species_scope.test.mjs": "be6d97f0e031f4bc8f1a80959ba9e220c2b482a6"
+    "scripts/aw_g03gh_pangola_irrigated_forage_species_scope.test.mjs": "be6d97f0e031f4bc8f1a80959ba9e220c2b482a6",
+    "docs/aw_m01gn_fog_collector_flow_direction_efficiency.json": "c26d84dad93077770af1ad7a7b51f7911c465172",
+    "docs/AW_M01GN_FOG_COLLECTOR_FLOW_DIRECTION_EFFICIENCY.md": "d5a8c3ad5b24d0f36bdccc566fa9ef22d22b4f4f",
+    "scripts/aw_m01gn_fog_collector_flow_direction_efficiency.test.mjs": "68153959a3da42e9376006c938aa1f710bb4dc67",
+    "docs/aw_m02gp_condensate_gamma_zero_and_time_scope.json": "3babf46a903c1c6d2725148a4a491d43a6d62e8c",
+    "docs/AW_M02GP_CONDENSATE_GAMMA_ZERO_AND_TIME_SCOPE.md": "6da4ba0ea043f53fa509f167fdc00cc8cd897524",
+    "scripts/aw_m02gp_condensate_gamma_zero_and_time_scope.test.mjs": "89c8d3e2a1632734118ef4b5e63fffc441a67f76",
+    "docs/aw_m03gt_desiccant_simulator_phase_mass_balance.json": "69981c3d307a89ee6e812230a50748545eef0557",
+    "docs/AW_M03GT_DESICCANT_SIMULATOR_PHASE_MASS_BALANCE.md": "7e0ed56dbcb9415edb560ecf53b7c6efe89e9d89",
+    "scripts/aw_m03gt_desiccant_simulator_phase_mass_balance.test.mjs": "bba6a6b6acca7afd723187689ca0075634abfc20",
+    "docs/aw_m04ga_korea_fog_ph_aggregation_ion_mass.json": "56ee3d4be5d7ad0bf5af8ae8f8def207ce6d9dee",
+    "docs/AW_M04GA_KOREA_FOG_PH_AGGREGATION_ION_MASS.md": "3636e9e0c25761473daa315b0a63a243c90ad267",
+    "scripts/aw_m04ga_korea_fog_ph_aggregation_ion_mass.test.mjs": "fb14f755916580f9d9fc784724cebc0ab10b944a",
+    "docs/aw_g03gi_rice_awd_seedling_age_water_service.json": "beed915e98c9f5c9f1246a1c04b6cabe8b3d56a8",
+    "docs/AW_G03GI_RICE_AWD_SEEDLING_AGE_WATER_SERVICE.md": "6a527c6e0b2c692e536162232a34844188f4c84f",
+    "scripts/aw_g03gi_rice_awd_seedling_age_water_service.test.mjs": "7c1c4d10978189e7c01f34c1b703cf7bba6ec03d",
+    "docs/aw_g03gj_pangola_split_nitrogen_water_comparator_scope.json": "ae1dc187db13e20b21cd3ced2f31cea78b9f2633",
+    "docs/AW_G03GJ_PANGOLA_SPLIT_NITROGEN_WATER_COMPARATOR_SCOPE.md": "3dafb33d2cd8f8fe203a49295e4784b4a2da5fd5",
+    "scripts/aw_g03gj_pangola_split_nitrogen_water_comparator_scope.test.mjs": "af67810cd1e70e660808ed9777d87c2f5a6dd2ed"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -35316,6 +35574,19 @@
     "special_applied_agriculture": [
       "AW-G03GG",
       "AW-G03GH"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r165": {
+    "original_machine": [
+      "AW-M01GN",
+      "AW-M02GP",
+      "AW-M03GT",
+      "AW-M04GA"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03GI",
+      "AW-G03GJ"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
