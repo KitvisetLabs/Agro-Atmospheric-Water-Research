@@ -1,0 +1,33 @@
+{
+  "id": "AW-M01GY",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Almasi, Nosraty and Mirdehghan (2025)",
+  "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12749363/",
+  "publisher": "Scientific Reports primary full text DOI 10.1038/s41598-025-28497-2 Eq.1 and conclusion",
+  "rights": "Factual paraphrase only; reuse license not established; no article text or figures reproduced.",
+  "access": "2026-12-31 ICT",
+  "partition": "original_machine",
+  "source_capture_factor_approx": 2.5,
+  "source_yarn_spacing_cm": [
+    1,
+    3
+  ],
+  "synthetic_base_aero": 0.5,
+  "synthetic_base_capture": 0.2,
+  "synthetic_base_drain": 0.8,
+  "synthetic_modified_capture": 0.5,
+  "synthetic_modified_drain": [
+    0.8,
+    0.32,
+    0.16
+  ],
+  "synthetic_base_total": 0.08,
+  "synthetic_modified_totals": [
+    0.2,
+    0.08,
+    0.04
+  ],
+  "actual_total_efficiency": null,
+  "accepted": null
+}

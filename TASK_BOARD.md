@@ -1799,3 +1799,12 @@ Four original machine evidence packets and two additional agricultural service p
 - [AW-M04GK](docs/AW_M04GK_SCHELL_CLOUD_AGE_SIZE_REVERSAL.md) — original_machine; Atmospheric Environment primary indexed abstract DOI 10.1016/S1352-2310(96)00286-5; accepted null.
 - [AW-G03HC](docs/AW_G03HC_REJESUS_RICE_PUMP_TIME_DISCHARGE_SCOPE.md) — special_applied_agriculture; Food Policy primary indexed abstract DOI 10.1016/j.foodpol.2010.11.026; accepted null.
 - [AW-G03HD](docs/AW_G03HD_PARADA_PANGOLA_LIVEWEIGHT_BEEF_SCOPE.md) — special_applied_agriculture; Primary departmental research annual report, Parada station pasture results; accepted null.
+
+### R176 — independent machine and applied agricultural source gates
+Four original machine evidence packets and two additional agricultural service packets, no duplication; each retains separate evidence and acceptance null.
+- [AW-M01GY](docs/AW_M01GY_ALMASI_HAIRY_HARP_CAPTURE_DRAINAGE_SCOPE.md) — original_machine; Scientific Reports primary full text DOI 10.1038/s41598-025-28497-2 Eq.1 and conclusion; accepted null.
+- [AW-M02HA](docs/AW_M02HA_CASTRO_CONDENSATE_SINGLE_UNIT_PROJECTION_RESIDUAL.md) — original_machine; UFC primary undergraduate research thesis §5.1 Quadros6–7 and §6; accepted null.
+- [AW-M03HE](docs/AW_M03HE_LIU_FAM_Z05_SIMULATED_MOISTURE_NOT_PRODUCT.md) — original_machine; Energy primary indexed abstract DOI 10.1016/j.energy.2021.122957; accepted null.
+- [AW-M04GL](docs/AW_M04GL_MOORE_MULTISTAGE_CLOUD_CONCENTRATION_BOUNDARY.md) — original_machine; Atmospheric Environment primary abstract DOI 10.1016/j.atmosenv.2003.12.013; accepted null.
+- [AW-G03HE](docs/AW_G03HE_TABBAL_RICE_WATER_INPUT_PRODUCTIVITY_SCOPE.md) — special_applied_agriculture; Agricultural Water Management primary abstract DOI 10.1016/S0378-3774(02)00007-0; accepted null.
+- [AW-G03HF](docs/AW_G03HF_PARADA_1962_MIXED_PANGOLA_N_BOUNDARY.md) — special_applied_agriculture; Primary departmental annual report p13 Table5, 184-day Parada trial; accepted null.

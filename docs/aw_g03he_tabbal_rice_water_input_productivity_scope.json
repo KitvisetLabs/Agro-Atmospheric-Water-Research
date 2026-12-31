@@ -1,0 +1,27 @@
+{
+  "id": "AW-G03HE",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Tabbal, Bouman, Bhuiyan, Sibayan and Sattar (2002)",
+  "source": "https://www.sciencedirect.com/science/article/abs/pii/S0378377402000070",
+  "publisher": "Agricultural Water Management primary abstract DOI 10.1016/S0378-3774(02)00007-0",
+  "rights": "Factual paraphrase only; reuse license not established; no article text or figures reproduced.",
+  "access": "2026-12-31 ICT",
+  "partition": "special_applied_agriculture",
+  "source_yield_increase_pct": [
+    3,
+    17
+  ],
+  "source_water_reduction_pct": 19,
+  "source_wp_increase_range_pct": [
+    25,
+    48
+  ],
+  "conditional_wp_range_pct": [
+    27.16049382716048,
+    44.44444444444442
+  ],
+  "source_period": "crop growth, not land preparation",
+  "actual_irrigation_l": null,
+  "accepted": null
+}

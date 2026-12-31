@@ -1,0 +1,25 @@
+{
+  "id": "AW-G03HF",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Queensland Department of Agriculture and Stock (1962–63)",
+  "source": "https://era.daf.qld.gov.au/10378/1/QDAS_Annual%20Report_1962-1963.pdf#page=16",
+  "publisher": "Primary departmental annual report p13 Table5, 184-day Parada trial",
+  "rights": "Factual paraphrase only; reuse license not established; no article text or figures reproduced.",
+  "access": "2026-12-31 ICT",
+  "partition": "special_applied_agriculture",
+  "source_days": 184,
+  "source_stocking_ac_beast": 1,
+  "source_liveweight_gain_lb_ac": [
+    255,
+    276
+  ],
+  "conditional_difference_lb_ac": 21,
+  "conditional_increase_pct": 8.235294117647058,
+  "conditional_gain_lb_ac_day": [
+    1.3858695652173914,
+    1.5
+  ],
+  "actual_irrigation_l": null,
+  "accepted": null
+}

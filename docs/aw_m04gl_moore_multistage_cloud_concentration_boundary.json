@@ -1,0 +1,32 @@
+{
+  "id": "AW-M04GL",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Moore et al. (2004)",
+  "source": "https://www.sciencedirect.com/science/article/abs/pii/S1352231003010835",
+  "publisher": "Atmospheric Environment primary abstract DOI 10.1016/j.atmosenv.2003.12.013",
+  "rights": "Factual paraphrase only; reuse license not established; no article text or figures reproduced.",
+  "access": "2026-12-31 ICT",
+  "partition": "original_machine",
+  "collector_stages": [
+    2,
+    5
+  ],
+  "source_max_min_ratio": [
+    2,
+    30
+  ],
+  "ratio_of_ratios": 15,
+  "synthetic_min_mg_l": 1,
+  "synthetic_max_mg_l": [
+    2,
+    30
+  ],
+  "synthetic_high_volume_fraction": 0.01,
+  "synthetic_pooled_mg_l": [
+    1.01,
+    1.29
+  ],
+  "actual_paired_assay": null,
+  "accepted": null
+}

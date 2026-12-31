@@ -1,0 +1,24 @@
+{
+  "id": "AW-M03HE",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Liu et al. (2022)",
+  "source": "https://www.sciencedirect.com/science/article/pii/S0360544221032060",
+  "publisher": "Energy primary indexed abstract DOI 10.1016/j.energy.2021.122957",
+  "rights": "Factual paraphrase only; reuse license not established; no article text or figures reproduced.",
+  "access": "2026-12-31 ICT",
+  "partition": "original_machine",
+  "regen_c": 50,
+  "modeled_mrc_g_kg": 0.495,
+  "modeled_dcop": 0.57,
+  "source_comparison_factors": [
+    2.3,
+    15.4
+  ],
+  "synthetic_matched_air_kg": 1000,
+  "conditional_removed_kg": 0.495,
+  "synthetic_capture_fraction": 0.7,
+  "conditional_captured_kg": 0.3465,
+  "actual_collected_l": null,
+  "accepted": null
+}
