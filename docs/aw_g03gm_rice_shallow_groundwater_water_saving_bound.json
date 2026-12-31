@@ -1,0 +1,43 @@
+{
+  "id": "AW-G03GM",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Belder, Bouman, Cabangon, Lu, Quilang, Li, Spiertz, Tuong (2004)",
+  "source": "https://research.wur.nl/en/publications/effect-of-water-saving-irrigation-on-rice-yield-and-water-use-in-/",
+  "publisher": "Agricultural Water Management65:193–210 DOI10.1016/j.agwat.2003.09.002 author-affiliated institutional abstract",
+  "rights": "Primary-source factual extraction only; exact reuse license unverified; no copied text or figures.",
+  "access": "2026-12-31 ICT",
+  "partition": "special_applied_agriculture",
+  "combined_baseline_mm": [
+    600,
+    960
+  ],
+  "combined_relative_reduction": [
+    0.06,
+    0.14
+  ],
+  "irrigation_relative_reduction": [
+    0.15,
+    0.18
+  ],
+  "hydrological_scope_groundwater_cm": [
+    0,
+    30
+  ],
+  "percolation_mm_day": [
+    1,
+    4.5
+  ],
+  "synthetic_combined_baseline_m3_rai": [
+    960,
+    1536
+  ],
+  "synthetic_cross_endpoint_reduction_m3_rai": [
+    57.6,
+    215.04
+  ],
+  "actual_matched_site_savings": null,
+  "actual_awg_delivered_l": null,
+  "actual_lcow": null,
+  "accepted": null
+}

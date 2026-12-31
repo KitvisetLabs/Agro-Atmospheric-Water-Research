@@ -1,0 +1,27 @@
+{
+  "id": "AW-M03GV",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "San, Ni, Hsu (2002)",
+  "source": "https://www.sciencedirect.com/science/article/abs/pii/S1290072901013023",
+  "publisher": "International Journal of Thermal Sciences41:41–49 DOI10.1016/S1290-0729(01)01302-3 primary abstract",
+  "rights": "Primary-source factual extraction only; exact reuse license unverified; no copied text or figures.",
+  "access": "2026-12-31 ICT",
+  "partition": "original_machine",
+  "theoretical_tortuosity": [
+    1,
+    2.8
+  ],
+  "diffusivity_sets": 3,
+  "synthetic_d_ref": 1e-10,
+  "synthetic_d_high_tau": 3.571428571428572e-11,
+  "synthetic_radius_m": 0.001,
+  "synthetic_time_s": [
+    10000,
+    28000
+  ],
+  "actual_diffusion_coefficient": null,
+  "actual_recovered_l": null,
+  "actual_lcow": null,
+  "accepted": null
+}

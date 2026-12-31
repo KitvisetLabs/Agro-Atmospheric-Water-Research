@@ -1,0 +1,41 @@
+{
+  "id": "AW-G03GN",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Isuwan and Chobtang (2016)",
+  "source": "https://li01.tci-thaijo.org/index.php/joacmu/article/download/245733/167983#page=4",
+  "publisher": "Journal of Agriculture32(1):118–125 Table1 printed p121",
+  "rights": "Primary-source factual extraction only; exact reuse license unverified; no copied text or figures.",
+  "access": "2026-12-31 ICT",
+  "partition": "special_applied_agriculture",
+  "n_rates_kg_rai": [
+    0,
+    64
+  ],
+  "first_cut_kg_dm_rai": [
+    368,
+    590
+  ],
+  "regrowth_mean_kg_dm_rai": [
+    155,
+    393
+  ],
+  "regrowth_cuts": 4,
+  "reported_total_kg_dm_rai": [
+    987,
+    2162
+  ],
+  "recomputed_total": [
+    988,
+    2162
+  ],
+  "reported_minus_recomputed": [
+    -1,
+    0
+  ],
+  "incremental_kg_dm_per_kg_n": 18.359375,
+  "actual_irrigation_l": null,
+  "actual_water_productivity": null,
+  "actual_marginal_awg_l": null,
+  "accepted": null
+}

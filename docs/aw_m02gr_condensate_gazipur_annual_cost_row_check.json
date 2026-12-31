@@ -1,0 +1,36 @@
+{
+  "id": "AW-M02GR",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Alom, Ahsan, Imteaz (2021)",
+  "source": "https://www.deswater.com/DWT_articles/vol_210_papers/210_2021_164.pdf#page=4",
+  "publisher": "Desalination and Water Treatment210:164–169 DOI10.5004/dwt.2021.26571 Tables3–5 pp167–168",
+  "rights": "Original PDF copyright Desalination Publications; facts and independent arithmetic only; no copied table.",
+  "access": "2026-12-31 ICT",
+  "partition": "original_machine",
+  "day_l_h": [
+    2.159,
+    2.997,
+    3.101
+  ],
+  "night_l_h": [
+    1.849,
+    2.695,
+    2.702
+  ],
+  "units_each": 5,
+  "day_h": 9,
+  "night_h": 5,
+  "printed_daily_l": 552.715,
+  "annual_days": 293,
+  "conditional_annual_l": 161945.495,
+  "heater_unit_tk": 15000,
+  "heater_qty": 1,
+  "heater_printed_total_tk": 10000,
+  "printed_cost_tk": 1458000,
+  "conditional_corrected_cost_tk": 1463000,
+  "actual_qualified_annual_l": null,
+  "actual_paid_water_cost": null,
+  "actual_lcow": null,
+  "accepted": null
+}

@@ -2160,3 +2160,12 @@ Four original machine evidence packets and two additional agricultural service p
 - [AW-M04GB](docs/AW_M04GB_CLOUD_RAIN_ION_RATIO_EXCEPTIONS.md) — original_machine; Environmental Science and Pollution Research31:53304–53314 DOI10.1007/s11356-024-34793-7 primary abstract; accepted null.
 - [AW-G03GK](docs/AW_G03GK_RICE_IRRIGATION_ARSENIC_MATCHED_SERVICE.md) — special_applied_agriculture; Global Change Biology21:407–417 DOI10.1111/gcb.12701 Tables3–4 printed p413; accepted null.
 - [AW-G03GL](docs/AW_G03GL_PANGOLA_NITROGEN_CUT_CROSS_FACTOR_BASELINE.md) — special_applied_agriculture; Agriculture and Natural Resources33(1):21–32 primary abstract; accepted null.
+
+### R167 — independent machine and applied agricultural source gates
+Four original machine evidence packets and two additional agricultural service packets, no duplication; each retains separate evidence and acceptance null.
+- [AW-M01GP](docs/AW_M01GP_FOG_PERIODIC_VIBRATION_INCREMENTAL_ENERGY.md) — original_machine; Results in Engineering29:108617 DOI10.1016/j.rineng.2025.108617 primary abstract/highlights; accepted null.
+- [AW-M02GR](docs/AW_M02GR_CONDENSATE_GAZIPUR_ANNUAL_COST_ROW_CHECK.md) — original_machine; Desalination and Water Treatment210:164–169 DOI10.5004/dwt.2021.26571 Tables3–5 pp167–168; accepted null.
+- [AW-M03GV](docs/AW_M03GV_DESICCANT_DIFFUSIVITY_SENSITIVITY_SCOPE.md) — original_machine; International Journal of Thermal Sciences41:41–49 DOI10.1016/S1290-0729(01)01302-3 primary abstract; accepted null.
+- [AW-M04GC](docs/AW_M04GC_CLOUD_BLACK_CARBON_FILTERED_SCOPE.md) — original_machine; Atmospheric Environment129:256–264 DOI10.1016/j.atmosenv.2016.01.028 indexed primary abstract/overview; accepted null.
+- [AW-G03GM](docs/AW_G03GM_RICE_SHALLOW_GROUNDWATER_WATER_SAVING_BOUND.md) — special_applied_agriculture; Agricultural Water Management65:193–210 DOI10.1016/j.agwat.2003.09.002 author-affiliated institutional abstract; accepted null.
+- [AW-G03GN](docs/AW_G03GN_PANGOLA_REGROWTH_TOTAL_N_RESPONSE_BOUND.md) — special_applied_agriculture; Journal of Agriculture32(1):118–125 Table1 printed p121; accepted null.

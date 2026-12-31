@@ -1,0 +1,40 @@
+{
+  "id": "AW-M01GP",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Dodangeh and Heyhat (2026)",
+  "source": "https://www.sciencedirect.com/science/article/pii/S2590123025046614",
+  "publisher": "Results in Engineering29:108617 DOI10.1016/j.rineng.2025.108617 primary abstract/highlights",
+  "rights": "Primary-source factual extraction only; exact reuse license unverified; no copied text or figures.",
+  "access": "2026-12-31 ICT",
+  "partition": "original_machine",
+  "flow_m_s": [
+    1,
+    4
+  ],
+  "frequency_hz": [
+    5,
+    50,
+    150
+  ],
+  "input_w_range": [
+    1,
+    5
+  ],
+  "max_relative_improvements": [
+    0.197,
+    0.21
+  ],
+  "reported_periodic_energy_reduction_vs_continuous": 0.9,
+  "synthetic_baseline_l": 10,
+  "synthetic_increment_l": [
+    1.97,
+    2.1
+  ],
+  "synthetic_continuous_wh": 10,
+  "synthetic_periodic_wh": 1,
+  "actual_net_increment_l": null,
+  "actual_energy_increment_wh": null,
+  "actual_lcow": null,
+  "accepted": null
+}

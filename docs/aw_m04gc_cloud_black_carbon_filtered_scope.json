@@ -1,0 +1,26 @@
+{
+  "id": "AW-M04GC",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Budhavant, Rao, Safai, Leck, Rodhe (2016)",
+  "source": "https://www.sciencedirect.com/science/article/pii/S1352231016300395",
+  "publisher": "Atmospheric Environment129:256–264 DOI10.1016/j.atmosenv.2016.01.028 indexed primary abstract/overview",
+  "rights": "Primary-source factual extraction only; exact reuse license unverified; no copied text or figures.",
+  "access": "2026-12-31 ICT",
+  "partition": "original_machine",
+  "campaign_years": [
+    2008,
+    2010
+  ],
+  "rain_bc_c_umol_l": 16,
+  "carbon_molar_mass": 12.011,
+  "rain_bc_c_mg_l": 0.192176,
+  "reported_cloud_rain_ratio_approx": 3,
+  "conditional_cloud_bc_c_umol_l": 48,
+  "conditional_cloud_bc_c_mg_l": 0.576528,
+  "excluded_outlier_samples": 8,
+  "filter_um": 0.4,
+  "actual_full_contaminant_load": null,
+  "actual_qualified_water": null,
+  "accepted": null
+}
