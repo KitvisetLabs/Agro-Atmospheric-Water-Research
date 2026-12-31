@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "195e86c4a663fd56f919842f33ba0eaab4f714cc",
-  "coverage": "1185 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "6f1e72d54f478bee4e2fc0c4926dcdb898e5910a",
+  "coverage": "1191 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -14545,6 +14545,84 @@
       ],
       "scripts": [
         "scripts/aw_g03jd_alexandre_pangola_regrowth_day_basis.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01HY",
+      "program": "AW-M01",
+      "document": "docs/AW_M01HY_ZHANG_CONICAL_ACTIVE_FOG_RATE.md",
+      "records": [
+        "docs/aw_m01hy_zhang_conical_active_fog_rate.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01hy_zhang_conical_active_fog_rate.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02IA",
+      "program": "AW-M02",
+      "document": "docs/AW_M02IA_DHAMODHARAN_LOAD_VENTILATION_MODEL.md",
+      "records": [
+        "docs/aw_m02ia_dhamodharan_load_ventilation_model.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02ia_dhamodharan_load_ventilation_model.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03IE",
+      "program": "AW-M03",
+      "document": "docs/AW_M03IE_KHALIFA_ALGINATE_TWO_BATCH_SCOPE.md",
+      "records": [
+        "docs/aw_m03ie_khalifa_alginate_two_batch_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03ie_khalifa_alginate_two_batch_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04HL",
+      "program": "AW-M04",
+      "document": "docs/AW_M04HL_NAPOLITANO_FOG_ISOTOPE_MISSINGNESS.md",
+      "records": [
+        "docs/aw_m04hl_napolitano_fog_isotope_missingness.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04hl_napolitano_fog_isotope_missingness.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03JE",
+      "program": "AW-G03",
+      "document": "docs/AW_G03JE_YANG_RATOON_CROP_STAGE_IRRIGATION.md",
+      "records": [
+        "docs/aw_g03je_yang_ratoon_crop_stage_irrigation.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03je_yang_ratoon_crop_stage_irrigation.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03JF",
+      "program": "AW-G03",
+      "document": "docs/AW_G03JF_TAYLOR_PANGOLA_IRRIGATED_DRYLAND.md",
+      "records": [
+        "docs/aw_g03jf_taylor_pangola_irrigated_dryland.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03jf_taylor_pangola_irrigated_dryland.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -40674,6 +40752,156 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01hy_zhang_conical_active_fog_rate.json",
+      "blob": "912f72deb6ad7b1565da707d622d0c885b4a8d94",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "rate_g_m2_min",
+        "increase_fraction",
+        "wall_energy",
+        "field_flux",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02ia_dhamodharan_load_ventilation_model.json",
+      "blob": "384c22a137663d7ede5f9eb312cb7830a1f0ce51",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "training_points",
+        "model_cap_TR",
+        "validation_TR",
+        "latent_load",
+        "ventilation",
+        "condensate_gain",
+        "analytic_error_upper",
+        "rf_error_upper",
+        "raw_data",
+        "wall_energy",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03ie_khalifa_alginate_two_batch_scope.json",
+      "blob": "07c63cf898d091c36c7708c3a794a9a31a709962",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "temperature_C",
+        "yield_L_kg_cycle",
+        "RH",
+        "high_RH",
+        "high_RH_equilibrium_gg",
+        "two_batch_yield",
+        "initial_gg",
+        "final_gg",
+        "cycles",
+        "verified_raw_balance",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04hl_napolitano_fog_isotope_missingness.json",
+      "blob": "d3661e3f156b22b7de1ffbf0ac077ce729fc3191",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "events",
+        "collected_samples",
+        "carbon_isotope_measured",
+        "event3_collected",
+        "event3_insufficient",
+        "delta13C_per_mille",
+        "event_means",
+        "pathogen_dose",
+        "volume_weights",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03je_yang_ratoon_crop_stage_irrigation.json",
+      "blob": "d52348a72e5670d5d658645dcdb41abf950a5d82",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "main_irrigation_reduction",
+        "ratoon_irrigation_reduction",
+        "wp_gain",
+        "ratoon_WDR_yield_reduction_range",
+        "highlight_reduction",
+        "conclusion_reduction",
+        "matched_total_water",
+        "AWG_delivery",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03jf_taylor_pangola_irrigated_dryland.json",
+      "blob": "9fcf6579c5acd17c479e4b6f5e1d47dd43d8842a",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "dry_kgDM_ha",
+        "irrigated_kgDM_ha",
+        "printed_dry_total",
+        "printed_irrigated_total",
+        "printed_year2_increment",
+        "printed_year2_percent",
+        "irrigation_depth",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -44240,7 +44468,25 @@
     "scripts/aw_g03jc_tercete_rice_irrigation_iwp.test.mjs": "a81e6a16bcba137f4054d0795ae3847141ae253a",
     "docs/aw_g03jd_alexandre_pangola_regrowth_day_basis.json": "adf56bbac8069227cfa98808f3cb454de1e3588c",
     "docs/AW_G03JD_ALEXANDRE_PANGOLA_REGROWTH_DAY_BASIS.md": "008decc2caeffe22affc81eb23721822fcc7c710",
-    "scripts/aw_g03jd_alexandre_pangola_regrowth_day_basis.test.mjs": "fa08913caa88fdabad78bc94699ba0ef6ec7f900"
+    "scripts/aw_g03jd_alexandre_pangola_regrowth_day_basis.test.mjs": "fa08913caa88fdabad78bc94699ba0ef6ec7f900",
+    "docs/aw_m01hy_zhang_conical_active_fog_rate.json": "912f72deb6ad7b1565da707d622d0c885b4a8d94",
+    "docs/AW_M01HY_ZHANG_CONICAL_ACTIVE_FOG_RATE.md": "bec25951c0b9dcf4e47a35bd98e0654ad86b0d0d",
+    "scripts/aw_m01hy_zhang_conical_active_fog_rate.test.mjs": "9fcbe8b670f61f6935952ac3044ba506c43799ae",
+    "docs/aw_m02ia_dhamodharan_load_ventilation_model.json": "384c22a137663d7ede5f9eb312cb7830a1f0ce51",
+    "docs/AW_M02IA_DHAMODHARAN_LOAD_VENTILATION_MODEL.md": "af6184d390a54b37288bd15b7267e69bd95f89bb",
+    "scripts/aw_m02ia_dhamodharan_load_ventilation_model.test.mjs": "5dc3f40b8d687a9db61f8a5fbdb2af2119c55313",
+    "docs/aw_m03ie_khalifa_alginate_two_batch_scope.json": "07c63cf898d091c36c7708c3a794a9a31a709962",
+    "docs/AW_M03IE_KHALIFA_ALGINATE_TWO_BATCH_SCOPE.md": "7b2a59e2bb0b9af17eafaa3822155dfc9f31626c",
+    "scripts/aw_m03ie_khalifa_alginate_two_batch_scope.test.mjs": "483e5ea05d86c63dbf1c939b6eb9c5687f0b6cda",
+    "docs/aw_m04hl_napolitano_fog_isotope_missingness.json": "d3661e3f156b22b7de1ffbf0ac077ce729fc3191",
+    "docs/AW_M04HL_NAPOLITANO_FOG_ISOTOPE_MISSINGNESS.md": "6862f2124c11592ba22a7c3f006376331d0d1839",
+    "scripts/aw_m04hl_napolitano_fog_isotope_missingness.test.mjs": "45a2f62cd9aa2d26a31daac524684e90558f679b",
+    "docs/aw_g03je_yang_ratoon_crop_stage_irrigation.json": "d52348a72e5670d5d658645dcdb41abf950a5d82",
+    "docs/AW_G03JE_YANG_RATOON_CROP_STAGE_IRRIGATION.md": "2050d32a421aa580da86a3868707d8d47890f372",
+    "scripts/aw_g03je_yang_ratoon_crop_stage_irrigation.test.mjs": "be4f2fde58d05c77c9e81995a006d9c20e179255",
+    "docs/aw_g03jf_taylor_pangola_irrigated_dryland.json": "9fcf6579c5acd17c479e4b6f5e1d47dd43d8842a",
+    "docs/AW_G03JF_TAYLOR_PANGOLA_IRRIGATED_DRYLAND.md": "9073c3ea69a026c0c5e75706a6cbb4d176bc778c",
+    "scripts/aw_g03jf_taylor_pangola_irrigated_dryland.test.mjs": "14f919abd59360036e375bb8e69f1b8e4124f1f9"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -44923,6 +45169,19 @@
     "special_applied_agriculture": [
       "AW-G03JC",
       "AW-G03JD"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r202": {
+    "original_machine": [
+      "AW-M01HY",
+      "AW-M02IA",
+      "AW-M03IE",
+      "AW-M04HL"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03JE",
+      "AW-G03JF"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
