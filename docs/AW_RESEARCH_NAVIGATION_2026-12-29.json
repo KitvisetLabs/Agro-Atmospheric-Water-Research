@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "6eb0726d56d79a2abd73cd33b41e871e928021e2",
-  "coverage": "1143 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "aa5eadc8e329013e5a174ca5ecba859ec5a8291e",
+  "coverage": "1149 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -13999,6 +13999,84 @@
       ],
       "scripts": [
         "scripts/aw_g03ip_gusmao_survenola_stress_event_volume.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01HR",
+      "program": "AW-M01",
+      "document": "docs/AW_M01HR_WU_ACTIVE_AREA_FOG_FEED_COST.md",
+      "records": [
+        "docs/aw_m01hr_wu_active_area_fog_feed_cost.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01hr_wu_active_area_fog_feed_cost.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02HT",
+      "program": "AW-M02",
+      "document": "docs/AW_M02HT_AHMED_PRECOOL_WATER_DEFICIT.md",
+      "records": [
+        "docs/aw_m02ht_ahmed_precool_water_deficit.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02ht_ahmed_precool_water_deficit.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03HX",
+      "program": "AW-M03",
+      "document": "docs/AW_M03HX_ALI_XEROGEL_INCIDENT_ENERGY_SCOPE.md",
+      "records": [
+        "docs/aw_m03hx_ali_xerogel_incident_energy_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03hx_ali_xerogel_incident_energy_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04HE",
+      "program": "AW-M04",
+      "document": "docs/AW_M04HE_XU_INTERSTITIAL_NITRATE_RATE.md",
+      "records": [
+        "docs/aw_m04he_xu_interstitial_nitrate_rate.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04he_xu_interstitial_nitrate_rate.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03IQ",
+      "program": "AW-G03",
+      "document": "docs/AW_G03IQ_ISLAM_RICE_VALIDATION_FIXED_INPUT.md",
+      "records": [
+        "docs/aw_g03iq_islam_rice_validation_fixed_input.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03iq_islam_rice_validation_fixed_input.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03IR",
+      "program": "AW-G03",
+      "document": "docs/AW_G03IR_MIDDLETON_CROP_CUT_FREQUENCY_SERVICE.md",
+      "records": [
+        "docs/aw_g03ir_middleton_crop_cut_frequency_service.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03ir_middleton_crop_cut_frequency_service.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -39118,6 +39196,160 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01hr_wu_active_area_fog_feed_cost.json",
+      "blob": "8bcf3d6266838e38153bddbdc43e0ab875761fa3",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "active_cm2",
+        "rate_mg_cm2_h",
+        "feed_ml_h",
+        "coupon_yuan",
+        "array_mass_lower_g",
+        "array_minutes",
+        "source_cost_label",
+        "qualified_L",
+        "LCOW",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02ht_ahmed_precool_water_deficit.json",
+      "blob": "48021f510853e647bcaee4e64d9bc10b776d6975",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "pad_demand_kg_h",
+        "condensate_kg_h",
+        "cost_assumed_USD_kWh",
+        "cost_assumed_h_day",
+        "actual_matched_net_kg_h",
+        "accepted_water_L",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03hx_ali_xerogel_incident_energy_scope.json",
+      "blob": "2c77de406458ad7e76fe4ce373b826a2b9c70382",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "uptake_g_g",
+        "RH_pct",
+        "illumination_W_m2",
+        "desorption_h",
+        "released_fraction",
+        "stable_cycles",
+        "cited_cycles_day",
+        "qualified_L",
+        "wall_kWh",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04he_xu_interstitial_nitrate_rate.json",
+      "blob": "0dd8923aca13826c7e81a3c9c442323cd68d5eb5",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "air_nitrate_max_ug_m3_h",
+        "no2_model_night_pct",
+        "no2_model_day_pct",
+        "synthetic_hours",
+        "water_nitrate_mg_L",
+        "qualified_L",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03iq_islam_rice_validation_fixed_input.json",
+      "blob": "0ad019d07faeab157d44f09a51d1a5ebfce200bd",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "validation_year",
+        "plots",
+        "treatments",
+        "replicates",
+        "observed_GY_t_ha",
+        "observed_WP_kg_m3",
+        "reported_gain_pct",
+        "validation_yield_R2",
+        "validation_yield_NSE",
+        "projected_positive",
+        "projected_total",
+        "baseline_GY",
+        "baseline_WI_cm",
+        "actual_AWG_L",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03ir_middleton_crop_cut_frequency_service.json",
+      "blob": "02677ee95946cebebe80b0710bcf13422e43b4a8",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "period_weeks",
+        "periods",
+        "cut_intervals_weeks",
+        "pangola_stoloniferous_heights_first_cm",
+        "all_heights_second_cm",
+        "actual_cuts",
+        "metered_irrigation_L",
+        "actual_AWG_L",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -42558,7 +42790,25 @@
     "scripts/aw_g03io_hu_rice_total_water_equal_grain.test.mjs": "c844a3323fe3f5924fe4bc3fbb1b7c60f5d43a26",
     "docs/aw_g03ip_gusmao_survenola_stress_event_volume.json": "49e31886b0bc31ccfe3f0bbce3b7de107664e69c",
     "docs/AW_G03IP_GUSMAO_SURVENOLA_STRESS_EVENT_VOLUME.md": "afb90ab837f2091ff9a126eea60e17ab0e14aca5",
-    "scripts/aw_g03ip_gusmao_survenola_stress_event_volume.test.mjs": "4a5019ed0b92ad6007fc670315685f0b8608d8af"
+    "scripts/aw_g03ip_gusmao_survenola_stress_event_volume.test.mjs": "4a5019ed0b92ad6007fc670315685f0b8608d8af",
+    "docs/aw_m01hr_wu_active_area_fog_feed_cost.json": "8bcf3d6266838e38153bddbdc43e0ab875761fa3",
+    "docs/AW_M01HR_WU_ACTIVE_AREA_FOG_FEED_COST.md": "ad9bd3e31e18f13f9fce11fb35b7eac77e0d1381",
+    "scripts/aw_m01hr_wu_active_area_fog_feed_cost.test.mjs": "f78ffc95e2eaa49932d09bce6b1a4ae6ec0917fd",
+    "docs/aw_m02ht_ahmed_precool_water_deficit.json": "48021f510853e647bcaee4e64d9bc10b776d6975",
+    "docs/AW_M02HT_AHMED_PRECOOL_WATER_DEFICIT.md": "65a917dc6fb802843c970ac441af8cd7cee7c309",
+    "scripts/aw_m02ht_ahmed_precool_water_deficit.test.mjs": "f2f8d283f306d9adde928bda4c0f641fa1271d50",
+    "docs/aw_m03hx_ali_xerogel_incident_energy_scope.json": "2c77de406458ad7e76fe4ce373b826a2b9c70382",
+    "docs/AW_M03HX_ALI_XEROGEL_INCIDENT_ENERGY_SCOPE.md": "6cd747c042031e0e400c2176dec2ff66e7e3f467",
+    "scripts/aw_m03hx_ali_xerogel_incident_energy_scope.test.mjs": "53f4ed45da9fe9ce14d8370db07853f42c3037a5",
+    "docs/aw_m04he_xu_interstitial_nitrate_rate.json": "0dd8923aca13826c7e81a3c9c442323cd68d5eb5",
+    "docs/AW_M04HE_XU_INTERSTITIAL_NITRATE_RATE.md": "58e56faa6bc6f8d19c1b806af29e5ca10f2a3bd7",
+    "scripts/aw_m04he_xu_interstitial_nitrate_rate.test.mjs": "54a28dd6de9891fdae04a8a48016ae5983208b54",
+    "docs/aw_g03iq_islam_rice_validation_fixed_input.json": "0ad019d07faeab157d44f09a51d1a5ebfce200bd",
+    "docs/AW_G03IQ_ISLAM_RICE_VALIDATION_FIXED_INPUT.md": "d99bbf52f1021b7d74339a242bb70bebd6542aaa",
+    "scripts/aw_g03iq_islam_rice_validation_fixed_input.test.mjs": "f63fc6f6fa152325e85e0e57a60de02fa1a62365",
+    "docs/aw_g03ir_middleton_crop_cut_frequency_service.json": "02677ee95946cebebe80b0710bcf13422e43b4a8",
+    "docs/AW_G03IR_MIDDLETON_CROP_CUT_FREQUENCY_SERVICE.md": "306b05c7cfc7b62031e3c46b48a2b7288ff5f63d",
+    "scripts/aw_g03ir_middleton_crop_cut_frequency_service.test.mjs": "77d16ef4f09e9ae2c89222f23beb695745def96a"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -43150,6 +43400,19 @@
     "special_applied_agriculture": [
       "AW-G03IO",
       "AW-G03IP"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r195": {
+    "original_machine": [
+      "AW-M01HR",
+      "AW-M02HT",
+      "AW-M03HX",
+      "AW-M04HE"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03IQ",
+      "AW-G03IR"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
