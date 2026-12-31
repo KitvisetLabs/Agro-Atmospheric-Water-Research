@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "9b13641341928e4a15018ff1533d5451c40241f5",
-  "coverage": "745 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "054469d7ea5d1bda309bcf86c9df020f947be57a",
+  "coverage": "750 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -8954,6 +8954,66 @@
       ],
       "scripts": [
         "scripts/aw_g03eb_tsubo_rainfed_field_water_balance_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01EZ",
+      "program": "AW-M01",
+      "document": "docs/AW_M01EZ_CUEVAS_FOG_COLLECTOR_APPLIED_WATER_SCOPE.md",
+      "records": [
+        "docs/aw_m01ez_cuevas_fog_collector_applied_water_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01ez_cuevas_fog_collector_applied_water_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02FB",
+      "program": "AW-M02",
+      "document": "docs/AW_M02FB_CUEVAS_METER_VS_NAMEPLATE_COST_SCOPE.md",
+      "records": [
+        "docs/aw_m02fb_cuevas_meter_vs_nameplate_cost_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02fb_cuevas_meter_vs_nameplate_cost_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03FF",
+      "program": "AW-M03",
+      "document": "docs/AW_M03FF_CUEVAS_FOG_EFFECT_ZERO_CONTROL_SCOPE.md",
+      "records": [
+        "docs/aw_m03ff_cuevas_fog_effect_zero_control_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03ff_cuevas_fog_effect_zero_control_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04EM",
+      "program": "AW-M04",
+      "document": "docs/AW_M04EM_CUEVAS_COLLECTION_VS_QUALITY_SAMPLE_SCOPE.md",
+      "records": [
+        "docs/aw_m04em_cuevas_collection_vs_quality_sample_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04em_cuevas_collection_vs_quality_sample_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03EC",
+      "program": "AW-G03",
+      "document": "docs/AW_G03EC_MOROIZUMI_SOIL_UPFLUX_CROP_COMPARATOR.md",
+      "records": [
+        "docs/aw_g03ec_moroizumi_soil_upflux_crop_comparator.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03ec_moroizumi_soil_upflux_crop_comparator.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -24046,6 +24106,139 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01ez_cuevas_fog_collector_applied_water_scope.json",
+      "blob": "c4282c966871c0da365a8b0e3cc3d20e1f66d815",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "collector_units_each",
+        "area_each_m2",
+        "species_each",
+        "plants_per_species",
+        "irrigated_plants_per_species",
+        "irrigation_2021_L_plant",
+        "conditional_area_m2",
+        "conditional_irrigated_plant_count_each",
+        "conditional_applied_L_site",
+        "conditional_applied_L_collector_m2",
+        "actual_harvest_L",
+        "actual_local_qualified_L",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02fb_cuevas_meter_vs_nameplate_cost_scope.json",
+      "blob": "4bf60dc80790de9926f9cb7b5c4fcadf8af72554",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "drippers_per_plant",
+        "dripper_nominal_L_h",
+        "annual_2021_L_plant",
+        "conditional_runtime_h",
+        "synthetic_cost_THB",
+        "synthetic_raw_L",
+        "synthetic_qualified_fraction",
+        "synthetic_cost_THB_per_qualified_L",
+        "actual_runtime_h",
+        "actual_LCOW",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03ff_cuevas_fog_effect_zero_control_scope.json",
+      "blob": "92e0e8e84b26d18804cfd28d36ae364b35c69490",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "months",
+        "species",
+        "positive_irrigation",
+        "negative_irrigation",
+        "positive_pruning",
+        "negative_pruning",
+        "nominal_opportunities",
+        "conditional_effect_fraction",
+        "synthetic_treatment_mm",
+        "synthetic_control_mm",
+        "synthetic_treatment_over_control",
+        "actual_usable_increment_L",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04em_cuevas_collection_vs_quality_sample_scope.json",
+      "blob": "787e5b06c0ddf45ff902092873e0ef877a9f8e50",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "funnels_per_plant",
+        "funnel_diameter_cm",
+        "bottle_capacity_L",
+        "conditional_funnel_area_m2",
+        "conditional_capacity_depth_mm",
+        "secondary_quality_source",
+        "actual_crop_quality_assay",
+        "actual_safe_water_L",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03ec_moroizumi_soil_upflux_crop_comparator.json",
+      "blob": "2033d0a0cc01e2be365ac02d640e8f0fd6f398da",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "study_ET_mm_d",
+        "conditional_ET_L_rai_d",
+        "study_dry_upflow_mm",
+        "study_dry_upflow_mm_d",
+        "conditional_upflow_L_rai",
+        "conditional_upflow_L_rai_d",
+        "conditional_duration_d",
+        "pangola_historical_event_L_rai",
+        "conditional_event_mm",
+        "actual_crop_deficit_L",
+        "actual_AWG_field_supply_L",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -26292,6 +26485,21 @@
     "scripts/aw_m04el_ikeura_pvc_contact_detection_scope.test.mjs": "03c43d5e3de64ae0f276c253bb66d2a29b4bbcc1",
     "docs/AW_G03EB_TSUBO_RAINFED_FIELD_WATER_BALANCE_SCOPE.md": "cef37cc2c97c1905063a6d9b86dbce23823d32e5",
     "docs/aw_g03eb_tsubo_rainfed_field_water_balance_scope.json": "33bc70c4b8065baf42e3d2e2947e31aa688e4e1c",
-    "scripts/aw_g03eb_tsubo_rainfed_field_water_balance_scope.test.mjs": "98cf3f6e6c03cd21a66c7f5dd10cdd29061df4c7"
+    "scripts/aw_g03eb_tsubo_rainfed_field_water_balance_scope.test.mjs": "98cf3f6e6c03cd21a66c7f5dd10cdd29061df4c7",
+    "docs/aw_m01ez_cuevas_fog_collector_applied_water_scope.json": "c4282c966871c0da365a8b0e3cc3d20e1f66d815",
+    "docs/AW_M01EZ_CUEVAS_FOG_COLLECTOR_APPLIED_WATER_SCOPE.md": "567f9f2fa3247ba627c8b4ee0143e3e400c6ac89",
+    "scripts/aw_m01ez_cuevas_fog_collector_applied_water_scope.test.mjs": "babc1e3b3e8694346cdd6463b4972c4767818a74",
+    "docs/aw_m02fb_cuevas_meter_vs_nameplate_cost_scope.json": "4bf60dc80790de9926f9cb7b5c4fcadf8af72554",
+    "docs/AW_M02FB_CUEVAS_METER_VS_NAMEPLATE_COST_SCOPE.md": "2ba8fb34e1f37d5dd8bba1a346fe940e6ad2afc6",
+    "scripts/aw_m02fb_cuevas_meter_vs_nameplate_cost_scope.test.mjs": "d38a62e1bd795ca473d0e63aa61a6ef747f05c7d",
+    "docs/aw_m03ff_cuevas_fog_effect_zero_control_scope.json": "92e0e8e84b26d18804cfd28d36ae364b35c69490",
+    "docs/AW_M03FF_CUEVAS_FOG_EFFECT_ZERO_CONTROL_SCOPE.md": "4aa60492f59f01e88cb9ecac2513fef9b64981da",
+    "scripts/aw_m03ff_cuevas_fog_effect_zero_control_scope.test.mjs": "5630bef28a6d65b85b8c235bf5095c5160b3f2b7",
+    "docs/aw_m04em_cuevas_collection_vs_quality_sample_scope.json": "787e5b06c0ddf45ff902092873e0ef877a9f8e50",
+    "docs/AW_M04EM_CUEVAS_COLLECTION_VS_QUALITY_SAMPLE_SCOPE.md": "a01a664addd551ccb60e2950e7096f86128a243b",
+    "scripts/aw_m04em_cuevas_collection_vs_quality_sample_scope.test.mjs": "6be8adc1098aec21eb7284d629733751e959ed09",
+    "docs/aw_g03ec_moroizumi_soil_upflux_crop_comparator.json": "2033d0a0cc01e2be365ac02d640e8f0fd6f398da",
+    "docs/AW_G03EC_MOROIZUMI_SOIL_UPFLUX_CROP_COMPARATOR.md": "f1a2c1e3f9d6e5dd7dc1858b80018faa365bcad1",
+    "scripts/aw_g03ec_moroizumi_soil_upflux_crop_comparator.test.mjs": "8ef0ff6c1266683f4324abe53ef74a5bd52783ff"
   }
 }
