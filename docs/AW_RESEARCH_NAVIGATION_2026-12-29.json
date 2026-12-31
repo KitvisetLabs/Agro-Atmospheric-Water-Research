@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "2a7bd92a468c7b7b25d7784c9722c8d62f79584c",
-  "coverage": "909 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "ee9e94eebbe6bb6b8af76cd56f44e9226a999922",
+  "coverage": "915 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -10957,6 +10957,84 @@
       ],
       "scripts": [
         "scripts/aw_g03fp_giant_pangola_moisture_confound.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01GE",
+      "program": "AW-M01",
+      "document": "docs/AW_M01GE_FOG_SHADE_MODEL_DRAINAGE_HOLD.md",
+      "records": [
+        "docs/aw_m01ge_fog_shade_model_drainage_hold.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01ge_fog_shade_model_drainage_hold.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02GG",
+      "program": "AW-M02",
+      "document": "docs/AW_M02GG_CONDENSATE_HETEROGENEOUS_UNIT_HOURS.md",
+      "records": [
+        "docs/aw_m02gg_condensate_heterogeneous_unit_hours.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02gg_condensate_heterogeneous_unit_hours.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03GK",
+      "program": "AW-M03",
+      "document": "docs/AW_M03GK_DESICCANT_DRY_SUPPORT_DENOMINATOR.md",
+      "records": [
+        "docs/aw_m03gk_desiccant_dry_support_denominator.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03gk_desiccant_dry_support_denominator.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04FR",
+      "program": "AW-M04",
+      "document": "docs/AW_M04FR_NEUTRAL_FOG_ION_BALANCE_NOT_CLEARANCE.md",
+      "records": [
+        "docs/aw_m04fr_neutral_fog_ion_balance_not_clearance.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04fr_neutral_fog_ion_balance_not_clearance.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03FQ",
+      "program": "AW-G03",
+      "document": "docs/AW_G03FQ_RICE_IRRIGATION_VS_CONSUMPTIVE_DENOMINATOR.md",
+      "records": [
+        "docs/aw_g03fq_rice_irrigation_vs_consumptive_denominator.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03fq_rice_irrigation_vs_consumptive_denominator.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03FR",
+      "program": "AW-G03",
+      "document": "docs/AW_G03FR_PANGOLA_RAINFALL_SEASONAL_CONFOUND.md",
+      "records": [
+        "docs/aw_g03fr_pangola_rainfall_seasonal_confound.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03fr_pangola_rainfall_seasonal_confound.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -30179,6 +30257,140 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01ge_fog_shade_model_drainage_hold.json",
+      "blob": "1046f0ab771a43e7a25a8861afc94e308f56e8f5",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "case_IV_wire_numeric_pct",
+        "case_IV_wire_variable_pct",
+        "case_IV_flexible_numeric_pct",
+        "case_IV_flexible_variable_pct",
+        "assumed_drainage",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02gg_condensate_heterogeneous_unit_hours.json",
+      "blob": "67cf21ca3257ea763e5404b4829c29217d0ee15e",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "project_evaporators",
+        "abstract_rate_L_h",
+        "abstract_hours",
+        "table_total_L_day",
+        "estimated_toilet_L_day",
+        "capex_BRL",
+        "annual_saving_BRL",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03gk_desiccant_dry_support_denominator.json",
+      "blob": "be994c25be3ce97c519f4115567f27d903254ae2",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "layers",
+        "ratio_min",
+        "ratio_max",
+        "low_ratio_uptake_per_initial_desiccant",
+        "synthetic_sand_kg",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04fr_neutral_fog_ion_balance_not_clearance.json",
+      "blob": "51eef44bf295184a6e0cfb07ffa7c36c1de39f39",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "samples",
+        "pH_mean",
+        "cations_ueq_L",
+        "anions_ueq_L",
+        "nitrate_ueq_L",
+        "sulfate_ueq_L",
+        "reported_mean_sulfate_acid_pct",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03fq_rice_irrigation_vs_consumptive_denominator.json",
+      "blob": "52af75a82f4f10069668c09db4fa136cde7791b2",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "WP_irrigation_kg_m3",
+        "WF_consumptive_m3_t",
+        "plot_length_m",
+        "plot_width_m",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03fr_pangola_rainfall_seasonal_confound.json",
+      "blob": "5bae122cf3f661e80e2f35ec451b2ad6d0919640",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "annual_rain_in",
+        "star_consumed_lb_acre_year2",
+        "star_minus_pangola_lb_acre_year2",
+        "inch_mm",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -32917,7 +33129,25 @@
     "scripts/aw_g03fo_rice_plot_water_vs_marginal_service.test.mjs": "1e3755dfbb54f16c7faa6cdeccb2b0a232568186",
     "docs/aw_g03fp_giant_pangola_moisture_confound.json": "a03d5927c26bf41ffba650fb86e6dbf24140cd71",
     "docs/AW_G03FP_GIANT_PANGOLA_MOISTURE_CONFOUND.md": "843c273a22492136965c9798c389360d20e8742d",
-    "scripts/aw_g03fp_giant_pangola_moisture_confound.test.mjs": "17dc537d38f52f8031eee29eb2157d634d22fe39"
+    "scripts/aw_g03fp_giant_pangola_moisture_confound.test.mjs": "17dc537d38f52f8031eee29eb2157d634d22fe39",
+    "docs/aw_m01ge_fog_shade_model_drainage_hold.json": "1046f0ab771a43e7a25a8861afc94e308f56e8f5",
+    "docs/AW_M01GE_FOG_SHADE_MODEL_DRAINAGE_HOLD.md": "a764383a2a72a21dbf4f6e16b0b48136cb96ab5e",
+    "scripts/aw_m01ge_fog_shade_model_drainage_hold.test.mjs": "6fdce5eea04fb7f5a898e43f3c1610b3e7065473",
+    "docs/aw_m02gg_condensate_heterogeneous_unit_hours.json": "67cf21ca3257ea763e5404b4829c29217d0ee15e",
+    "docs/AW_M02GG_CONDENSATE_HETEROGENEOUS_UNIT_HOURS.md": "8b4591cc94b497f7a708646e9ab4ec7330fe0ddb",
+    "scripts/aw_m02gg_condensate_heterogeneous_unit_hours.test.mjs": "8b9549e873b9ebfb47c5c0dfd7bf5313f4880454",
+    "docs/aw_m03gk_desiccant_dry_support_denominator.json": "be994c25be3ce97c519f4115567f27d903254ae2",
+    "docs/AW_M03GK_DESICCANT_DRY_SUPPORT_DENOMINATOR.md": "eb5c12012737a312e35f5d3ae1c8345927932dd6",
+    "scripts/aw_m03gk_desiccant_dry_support_denominator.test.mjs": "e2e272173808d4b378c407ff257a810776e1c9f5",
+    "docs/aw_m04fr_neutral_fog_ion_balance_not_clearance.json": "51eef44bf295184a6e0cfb07ffa7c36c1de39f39",
+    "docs/AW_M04FR_NEUTRAL_FOG_ION_BALANCE_NOT_CLEARANCE.md": "d2a44e315a008120046589623928b7e6f09b7349",
+    "scripts/aw_m04fr_neutral_fog_ion_balance_not_clearance.test.mjs": "d137f2cd72b00432eac62454b58d6a5f61379514",
+    "docs/aw_g03fq_rice_irrigation_vs_consumptive_denominator.json": "52af75a82f4f10069668c09db4fa136cde7791b2",
+    "docs/AW_G03FQ_RICE_IRRIGATION_VS_CONSUMPTIVE_DENOMINATOR.md": "b8bd3d580c65d13c849db74bd4b7e48317b4e419",
+    "scripts/aw_g03fq_rice_irrigation_vs_consumptive_denominator.test.mjs": "1e6a01dc7373e4148e9198408bb4d27020809591",
+    "docs/aw_g03fr_pangola_rainfall_seasonal_confound.json": "5bae122cf3f661e80e2f35ec451b2ad6d0919640",
+    "docs/AW_G03FR_PANGOLA_RAINFALL_SEASONAL_CONFOUND.md": "846d4ab670eebb0bea8fa5733daa32c59f3b75f7",
+    "scripts/aw_g03fr_pangola_rainfall_seasonal_confound.test.mjs": "1657c756f43b92f1b0a6466a6ec73eab37e70c52"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -32994,6 +33224,19 @@
     "special_applied_agriculture": [
       "AW-G03FO",
       "AW-G03FP"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r156": {
+    "original_machine": [
+      "AW-M01GE",
+      "AW-M02GG",
+      "AW-M03GK",
+      "AW-M04FR"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03FQ",
+      "AW-G03FR"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
