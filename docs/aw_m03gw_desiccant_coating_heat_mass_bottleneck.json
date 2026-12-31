@@ -1,0 +1,31 @@
+{
+  "id": "AW-M03GW",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "A. Li, K. Thu, A.B. Ismail, M.W. Shahzad and K.C. Ng (2016)",
+  "source": "https://doi.org/10.1016/j.ijheatmasstransfer.2015.08.097",
+  "publisher": "International Journal of Heat and Mass Transfer 92:149–157, abstract and conclusion",
+  "rights": "Factual source-scope analysis only; redistribution license unverified; no article or figure copied.",
+  "access": "2026-12-31 ICT",
+  "partition": "original_machine",
+  "binder_wt_percent": 3.3,
+  "heat_factor": [
+    3.4,
+    4.6
+  ],
+  "mass_factor": [
+    1.5,
+    2
+  ],
+  "synthetic_baseline_mass_min": 30,
+  "synthetic_mass_min": [
+    15,
+    20
+  ],
+  "synthetic_heat_min": [
+    6.521739130434783,
+    8.823529411764707
+  ],
+  "actual_cycle_minutes": null,
+  "accepted": null
+}

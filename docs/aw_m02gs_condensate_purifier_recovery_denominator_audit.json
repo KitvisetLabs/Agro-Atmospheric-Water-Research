@@ -1,0 +1,31 @@
+{
+  "id": "AW-M02GS",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Francisco de Souza Fadigas and Gilmara Fernandes Eça (2024)",
+  "source": "https://editoralicuri.com.br/index.php/ojs/article/download/474/361/1887#page=6",
+  "publisher": "Licuri, pp.32–44, Tables 3 and 5 printed pp.37,40",
+  "rights": "Factual source-scope analysis only; redistribution license unverified; no article or figure copied.",
+  "access": "2026-12-31 ICT",
+  "partition": "original_machine",
+  "raw_l_h": [
+    1.29,
+    0.81,
+    1.16,
+    1.33,
+    1.23
+  ],
+  "raw_mean_printed": 1.16,
+  "product_mean_printed": 11.11,
+  "reject_mean_printed": 1.83,
+  "source_text_reject_percent": 17,
+  "pooled_reject_fraction": 0.14142194744976816,
+  "reject_over_product": 0.16471647164716474,
+  "source_tds_raw": 17.04,
+  "source_tds_product": 0.46,
+  "source_text_tds_factor": 17,
+  "tds_ratio": 37.04347826086956,
+  "conditional_product_l_per_capture_hour": 0.9959505409582688,
+  "actual_product_per_capture_hour": null,
+  "accepted": null
+}

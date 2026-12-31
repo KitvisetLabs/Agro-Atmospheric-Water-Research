@@ -1,0 +1,35 @@
+{
+  "id": "AW-G03GP",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Fernando Abruña (1980)",
+  "source": "https://revistas.upr.edu/index.php/jaupr/article/download/10243/8575#page=12",
+  "publisher": "J. Agriculture Univ. Puerto Rico 64(1):9–27; printed pp11–12,20, DOI 10.46429/jaupr.v64i1.10243",
+  "rights": "Factual source-scope analysis only; redistribution license unverified; no article or figure copied.",
+  "access": "2026-12-31 ICT",
+  "partition": "special_applied_agriculture",
+  "mucara_field_pot_pct": [
+    56,
+    81,
+    50,
+    58
+  ],
+  "pandura_field_pot_pct": [
+    43,
+    97,
+    73,
+    97
+  ],
+  "mucara_printed_aggregate_pct": 60,
+  "pandura_printed_aggregate_pct": 75,
+  "unweighted_means_pct": [
+    61.25,
+    77.5
+  ],
+  "pot_flood_hours": 2,
+  "pot_weekly_events": 2,
+  "conditional_flood_hours_week": 4,
+  "field_irrigated": false,
+  "actual_water_volume": null,
+  "accepted": null
+}

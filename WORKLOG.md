@@ -2169,3 +2169,12 @@ Four original machine evidence packets and two additional agricultural service p
 - [AW-M04GC](docs/AW_M04GC_CLOUD_BLACK_CARBON_FILTERED_SCOPE.md) — original_machine; Atmospheric Environment129:256–264 DOI10.1016/j.atmosenv.2016.01.028 indexed primary abstract/overview; accepted null.
 - [AW-G03GM](docs/AW_G03GM_RICE_SHALLOW_GROUNDWATER_WATER_SAVING_BOUND.md) — special_applied_agriculture; Agricultural Water Management65:193–210 DOI10.1016/j.agwat.2003.09.002 author-affiliated institutional abstract; accepted null.
 - [AW-G03GN](docs/AW_G03GN_PANGOLA_REGROWTH_TOTAL_N_RESPONSE_BOUND.md) — special_applied_agriculture; Journal of Agriculture32(1):118–125 Table1 printed p121; accepted null.
+
+### R168 — independent machine and applied agricultural source gates
+Four original machine evidence packets and two additional agricultural service packets, no duplication; each retains separate evidence and acceptance null.
+- [AW-M01GQ](docs/AW_M01GQ_FOG_ASYMMETRIC_FLUX_RESIDUAL_DIMENSIONS.md) — original_machine; Surfaces and Interfaces, publisher abstract; accepted null.
+- [AW-M02GS](docs/AW_M02GS_CONDENSATE_PURIFIER_RECOVERY_DENOMINATOR_AUDIT.md) — original_machine; Licuri, pp.32–44, Tables 3 and 5 printed pp.37,40; accepted null.
+- [AW-M03GW](docs/AW_M03GW_DESICCANT_COATING_HEAT_MASS_BOTTLENECK.md) — original_machine; International Journal of Heat and Mass Transfer 92:149–157, abstract and conclusion; accepted null.
+- [AW-M04GD](docs/AW_M04GD_CLOUD_SE_SPECIATION_ACIDITY_LAB_SCOPE.md) — original_machine; Atmospheric Research 276:106253; indexed publisher abstract and methods excerpt; accepted null.
+- [AW-G03GO](docs/AW_G03GO_RICE_STRAW_FLOODING_STATIC_STORAGE_SCOPE.md) — special_applied_agriculture; Kasetsart J. Nat. Sci. 33:295–302, methods and discussion p.297; accepted null.
+- [AW-G03GP](docs/AW_G03GP_PANGOLA_POT_FIELD_WATER_CONFOUNDING.md) — special_applied_agriculture; J. Agriculture Univ. Puerto Rico 64(1):9–27; printed pp11–12,20, DOI 10.46429/jaupr.v64i1.10243; accepted null.

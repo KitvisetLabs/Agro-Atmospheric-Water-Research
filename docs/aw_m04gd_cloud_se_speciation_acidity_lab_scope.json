@@ -1,0 +1,20 @@
+{
+  "id": "AW-M04GD",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Masako Kagawa, Nagayoshi Katsuta and Yutaka Ishizaka (2022)",
+  "source": "https://doi.org/10.1016/j.atmosres.2022.106253",
+  "publisher": "Atmospheric Research 276:106253; indexed publisher abstract and methods excerpt",
+  "rights": "Factual source-scope analysis only; redistribution license unverified; no article or figure copied.",
+  "access": "2026-12-31 ICT",
+  "partition": "original_machine",
+  "mean_cloud_pH": 4.3,
+  "cloud_events": 6,
+  "lab_pH_approx": 4,
+  "lab_peroxide_to_selenious_ratio_approx": 3000,
+  "cloud_h_activity_proxy": 0.00005011872336272725,
+  "lab_h_activity_proxy": 0.0001,
+  "lab_cloud_activity_ratio": 1.9952623149688795,
+  "actual_total_se_mg_l": null,
+  "accepted": null
+}

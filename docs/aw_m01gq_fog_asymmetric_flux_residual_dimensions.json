@@ -1,0 +1,20 @@
+{
+  "id": "AW-M01GQ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Xinwen Zhang et al. (2026)",
+  "source": "https://doi.org/10.1016/j.surfin.2026.109273",
+  "publisher": "Surfaces and Interfaces, publisher abstract",
+  "rights": "Factual source-scope analysis only; redistribution license unverified; no article or figure copied.",
+  "access": "2026-12-31 ICT",
+  "partition": "original_machine",
+  "flux_mg_cm2_h": 766,
+  "residual_mg_cm3": 11.3,
+  "flux_kg_m2_h": 7.66,
+  "residual_kg_m3": 11.3,
+  "synthetic_thickness_m": 0.002,
+  "synthetic_residual_kg_m2": 0.0226,
+  "synthetic_hours": 0.002950391644908616,
+  "actual_retention_time": null,
+  "accepted": null
+}

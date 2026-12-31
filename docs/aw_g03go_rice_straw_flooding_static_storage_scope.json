@@ -1,0 +1,42 @@
+{
+  "id": "AW-G03GO",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Komsan Nakornsri, Prasan Vongsaroj and Somran Inthalang (1999)",
+  "source": "https://li01.tci-thaijo.org/index.php/anres/article/download/240445/163982/824685#page=3",
+  "publisher": "Kasetsart J. Nat. Sci. 33:295–302, methods and discussion p.297",
+  "rights": "CC BY-NC-ND 4.0 stated on article page; independent factual analysis, no article/figure reproduction.",
+  "access": "2026-12-31 ICT",
+  "partition": "special_applied_agriculture",
+  "pre_flood_days": [
+    1,
+    10,
+    20
+  ],
+  "straw_kg_rai": [
+    0,
+    1500,
+    2000,
+    2500
+  ],
+  "replicates": 4,
+  "plot_m": [
+    4,
+    8
+  ],
+  "standing_depth_cm": [
+    5,
+    10
+  ],
+  "standing_m3_per_plot": [
+    1.6,
+    3.2
+  ],
+  "standing_m3_rai": [
+    80,
+    160
+  ],
+  "conditional_subplots": 48,
+  "actual_irrigation_m3": null,
+  "accepted": null
+}
