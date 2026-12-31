@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "afdbf6e8adf14cb7a52d4e1506ed99bbc8580f96",
-  "coverage": "1005 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "3bcdd1c16968fcc90ec6b763215f864d97847123",
+  "coverage": "1011 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -12205,6 +12205,84 @@
       ],
       "scripts": [
         "scripts/aw_g03gv_pangola_seasonal_fertilizer_source_conflict.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01GU",
+      "program": "AW-M01",
+      "document": "docs/AW_M01GU_YU_FOG_NET_SAMPLE_BOUNDARY.md",
+      "records": [
+        "docs/aw_m01gu_yu_fog_net_sample_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01gu_yu_fog_net_sample_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02GW",
+      "program": "AW-M02",
+      "document": "docs/AW_M02GW_SENSOY_DEFROST_REUSE_BOUNDARY.md",
+      "records": [
+        "docs/aw_m02gw_sensoy_defrost_reuse_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02gw_sensoy_defrost_reuse_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03HA",
+      "program": "AW-M03",
+      "document": "docs/AW_M03HA_VIVEKH_SORBENT_CYCLE_SCOPE.md",
+      "records": [
+        "docs/aw_m03ha_vivekh_sorbent_cycle_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03ha_vivekh_sorbent_cycle_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04GH",
+      "program": "AW-M04",
+      "document": "docs/AW_M04GH_ANDERSON_CLOUD_CONCENTRATION_LOADING.md",
+      "records": [
+        "docs/aw_m04gh_anderson_cloud_concentration_loading.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04gh_anderson_cloud_concentration_loading.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03GW",
+      "program": "AW-G03",
+      "document": "docs/AW_G03GW_BUENO_RICE_ADAPTATION_SCOPE.md",
+      "records": [
+        "docs/aw_g03gw_bueno_rice_adaptation_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03gw_bueno_rice_adaptation_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03GX",
+      "program": "AW-G03",
+      "document": "docs/AW_G03GX_JONES_PANGOLA_IRRIGATION_EXTRAPOLATION.md",
+      "records": [
+        "docs/aw_g03gx_jones_pangola_irrigation_extrapolation.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03gx_jones_pangola_irrigation_extrapolation.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -33902,6 +33980,155 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01gu_yu_fog_net_sample_boundary.json",
+      "blob": "8b5098c1d5386a3b8f76a9fde3a028c6503c1718",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "rate_mg_h_cm2",
+        "sample_cm2",
+        "humidifier_ml_h",
+        "conditional_sample_g_h",
+        "conditional_ratio",
+        "actual_efficiency",
+        "installed_cost",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02gw_sensoy_defrost_reuse_boundary.json",
+      "blob": "1aef1548aef9e80130d1920b180d0e094076a5ee",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "saving_pct",
+        "maximum_cop",
+        "synthetic_baseline_kwh",
+        "synthetic_after_kwh",
+        "synthetic_defrost_l",
+        "synthetic_rehumidified_l",
+        "net_l",
+        "actual_net_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03ha_vivekh_sorbent_cycle_scope.json",
+      "blob": "4d87f8290921fbd3924b6083aebd9d8e897a3d8f",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "sorption_factor",
+        "duration_min",
+        "regeneration_c",
+        "prior_regeneration_c",
+        "synthetic_hour_counts",
+        "synthetic_relative",
+        "actual_yield",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04gh_anderson_cloud_concentration_loading.json",
+      "blob": "ee56e1fe8390f77a90ebbd36d85189bd6a7d1eff",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "sites",
+        "years",
+        "possible_site_year_cells",
+        "synthetic_lwc_g_m3",
+        "synthetic_ion_mg_l",
+        "synthetic_air_loading_mg_m3",
+        "actual_assay",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03gw_bueno_rice_adaptation_scope.json",
+      "blob": "80fc440292d053a52f337b8bbb7786e789c84619",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "genotypes",
+        "adapted",
+        "threshold_kpa",
+        "loss_pct_2006",
+        "loss_pct_2008",
+        "synthetic_reference_kg",
+        "synthetic_2006_kg",
+        "synthetic_2008_kg",
+        "irrigation_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03gx_jones_pangola_irrigation_extrapolation.json",
+      "blob": "4ca0949fc51e3b86c701c6035ff955e7f407b98b",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "nitrogen_range_kg_ha_yr",
+        "stocking_range_steers_ha",
+        "modeled_unconstrained_gain_kg_ha_yr",
+        "modeled_unconstrained_n",
+        "modeled_inrange_gain_kg_ha_yr",
+        "modeled_inrange_n",
+        "modeled_gain_difference",
+        "modeled_n_extrapolation",
+        "actual_irrigation_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -36928,7 +37155,25 @@
     "scripts/aw_g03gu_rice_sandy_loam_water_yield_tradeoff.test.mjs": "762d8e90a9aec26b92c9ce8ba8937a67489be422",
     "docs/aw_g03gv_pangola_seasonal_fertilizer_source_conflict.json": "68c9a9cf7c2c72756fb696d3640e610d56c7e97e",
     "docs/AW_G03GV_PANGOLA_SEASONAL_FERTILIZER_SOURCE_CONFLICT.md": "bdd88cfc315a6cdee5ddd8e425de925577395dfc",
-    "scripts/aw_g03gv_pangola_seasonal_fertilizer_source_conflict.test.mjs": "0eb71ddc178435d23d6e8a96b21185afe4d3e074"
+    "scripts/aw_g03gv_pangola_seasonal_fertilizer_source_conflict.test.mjs": "0eb71ddc178435d23d6e8a96b21185afe4d3e074",
+    "docs/aw_m01gu_yu_fog_net_sample_boundary.json": "8b5098c1d5386a3b8f76a9fde3a028c6503c1718",
+    "docs/AW_M01GU_YU_FOG_NET_SAMPLE_BOUNDARY.md": "1e682a50028c7705734d89d1a082ce5b08b0dce1",
+    "scripts/aw_m01gu_yu_fog_net_sample_boundary.test.mjs": "5b2e454a4fc5ad0524b9b5803a75dd0c1c5e05ad",
+    "docs/aw_m02gw_sensoy_defrost_reuse_boundary.json": "1aef1548aef9e80130d1920b180d0e094076a5ee",
+    "docs/AW_M02GW_SENSOY_DEFROST_REUSE_BOUNDARY.md": "723e32d3a6c60aa0fdb898f564685761bf2c39a9",
+    "scripts/aw_m02gw_sensoy_defrost_reuse_boundary.test.mjs": "17065d93e938e5517d364d967371f8a695830c22",
+    "docs/aw_m03ha_vivekh_sorbent_cycle_scope.json": "4d87f8290921fbd3924b6083aebd9d8e897a3d8f",
+    "docs/AW_M03HA_VIVEKH_SORBENT_CYCLE_SCOPE.md": "a123f85ef991350ecac5065cc70110f949c9aa32",
+    "scripts/aw_m03ha_vivekh_sorbent_cycle_scope.test.mjs": "ae31fa76d1d4a97097fe39b7cb1993fa312f44e5",
+    "docs/aw_m04gh_anderson_cloud_concentration_loading.json": "ee56e1fe8390f77a90ebbd36d85189bd6a7d1eff",
+    "docs/AW_M04GH_ANDERSON_CLOUD_CONCENTRATION_LOADING.md": "f07973bc99fcbddf25961b9285f1f7d7e7529637",
+    "scripts/aw_m04gh_anderson_cloud_concentration_loading.test.mjs": "ba5b11b71f37f56b45fee3d604afbdddf95d0cdd",
+    "docs/aw_g03gw_bueno_rice_adaptation_scope.json": "80fc440292d053a52f337b8bbb7786e789c84619",
+    "docs/AW_G03GW_BUENO_RICE_ADAPTATION_SCOPE.md": "5d802c381c9c26b4bf2bcc044133db2a6ae562e3",
+    "scripts/aw_g03gw_bueno_rice_adaptation_scope.test.mjs": "4c11692af8c71b1131bc8ff3b226c207cadc6102",
+    "docs/aw_g03gx_jones_pangola_irrigation_extrapolation.json": "4ca0949fc51e3b86c701c6035ff955e7f407b98b",
+    "docs/AW_G03GX_JONES_PANGOLA_IRRIGATION_EXTRAPOLATION.md": "d5cc361dfe1ebb381dd8e88a352abd6751fe2bb6",
+    "scripts/aw_g03gx_jones_pangola_irrigation_extrapolation.test.mjs": "6f174f1c14f8de8a29a7256479308db3f9267da1"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -37221,6 +37466,19 @@
     "special_applied_agriculture": [
       "AW-G03GU",
       "AW-G03GV"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r172": {
+    "original_machine": [
+      "AW-M01GU",
+      "AW-M02GW",
+      "AW-M03HA",
+      "AW-M04GH"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03GW",
+      "AW-G03GX"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
