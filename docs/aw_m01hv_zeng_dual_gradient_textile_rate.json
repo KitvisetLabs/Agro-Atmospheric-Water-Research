@@ -1,0 +1,16 @@
+{
+  "id": "AW-M01HV",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Chuan Zeng, Yating Ji, Xiaoyan Li, Jinping Zhang, Yinjie Chen, Zaisheng Cai",
+  "source": "https://doi.org/10.1016/j.cej.2025.165498",
+  "publisher": "Chemical Engineering Journal 519:165498 (2025), publisher indexed abstract",
+  "rights": "Factual paraphrase and original arithmetic only; reuse license not confirmed.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "rate_mg_cm2_h": 2573.3,
+  "converted_kg_m2_h": 25.733,
+  "field_flux": null,
+  "wall_energy": null,
+  "accepted": null
+}

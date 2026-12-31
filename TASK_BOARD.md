@@ -2006,3 +2006,12 @@ Four original machine evidence packets and two additional agricultural service p
 - [AW-M04HH](docs/AW_M04HH_GIORIO_NAMIBIA_PHASE_RATIO.md) — original_machine; Atmospheric Chemistry and Physics 25:16107–16125; accepted null.
 - [AW-G03IW](docs/AW_G03IW_HAN_RICE_CRAB_CHAIN_BASELINE.md) — special_applied_agriculture; Agriculture, Ecosystems & Environment 408:110477; accepted null.
 - [AW-G03IX](docs/AW_G03IX_LUH_PANGOLA_HSINHUA_CUT_COUNT.md) — special_applied_agriculture; Joint Commission on Rural Reconstruction Animal Industry Series No.6, Table3 printed24; accepted null.
+
+### R199 — independent machine and applied agricultural source gates
+Four original machine evidence packets and two additional agricultural service packets, no duplication; each retains separate evidence and acceptance null. R163 correction and R179–R198 discrepancies remain historical.
+- [AW-M01HV](docs/AW_M01HV_ZENG_DUAL_GRADIENT_TEXTILE_RATE.md) — original_machine; Chemical Engineering Journal 519:165498 (2025), publisher indexed abstract; accepted null.
+- [AW-M02HX](docs/AW_M02HX_AHMED_BAHRAIN_MONTH_ROWS.md) — original_machine; Journal of Energy Technologies and Policy 9(7) (2019), pp36–37 DOI 10.7176/JETP/9-7-05; accepted null.
+- [AW-M03IB](docs/AW_M03IB_SCHWENG_SULFONATE_ENDPOINTS.md) — original_machine; Nanoscale 18(5):2830–2836 (2026), Table2, abstract and Fig3d/f, DOI 10.1039/D5NR04338G; accepted null.
+- [AW-M04HI](docs/AW_M04HI_ECKARDT_NAMIB_EVENT_DENOMINATOR.md) — original_machine; Atmospheric Environment 32(14–15):2595–2599 (1998), DOI 10.1016/S1352-2310(97)00498-6, indexed publisher results; accepted null.
+- [AW-G03IY](docs/AW_G03IY_WANG_RICE_CRAB_WATER_PARTITIONS.md) — special_applied_agriculture; Agricultural Water Management 334:110704 (2026), DOI 10.1016/j.agwat.2026.110704; accepted null.
+- [AW-G03IZ](docs/AW_G03IZ_LUH_HWALIEN_FRESH_CUT_SCOPE.md) — special_applied_agriculture; Joint Commission on Rural Reconstruction Animal Industry Series No.6 (1961), printed24 Hwalien narrative; accepted null.

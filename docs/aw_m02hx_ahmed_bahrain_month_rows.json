@@ -1,0 +1,38 @@
+{
+  "id": "AW-M02HX",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Husham M. Ahmed",
+  "source": "https://www.iiste.org/Journals/index.php/JETP/article/download/49844/51507",
+  "publisher": "Journal of Energy Technologies and Policy 9(7) (2019), pp36–37 DOI 10.7176/JETP/9-7-05",
+  "rights": "Factual paraphrase and original arithmetic only; reuse license not confirmed.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "months_2017": [
+    1.75,
+    1.64,
+    1.83,
+    2.2,
+    2.37,
+    2.28,
+    2.18
+  ],
+  "rows_2018_table1": [
+    1.91,
+    1.74,
+    1.81,
+    2.23,
+    2.28,
+    2.49,
+    2.01
+  ],
+  "oct_2018_table3": 1.99,
+  "printed_mean": [
+    2.036,
+    2.065
+  ],
+  "rated_TR": 2,
+  "actual_runtime": null,
+  "wall_energy": null,
+  "accepted": null
+}

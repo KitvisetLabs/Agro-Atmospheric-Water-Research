@@ -1,0 +1,25 @@
+{
+  "id": "AW-G03IY",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Tianyi Wang, LiLi Jiang, Junyan Zhang, Chengxin Feng, Nan Sun, Chong Du, Tangzhe Nie",
+  "source": "https://www.sciencedirect.com/science/article/pii/S0378377426005858",
+  "publisher": "Agricultural Water Management 334:110704 (2026), DOI 10.1016/j.agwat.2026.110704",
+  "rights": "Publisher OA Creative Commons mark; exact subtype not verified; facts/original arithmetic only.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "years": 3,
+  "rice_reduction": [
+    0.247,
+    0.26
+  ],
+  "crab_reduction": [
+    0.36,
+    0.37
+  ],
+  "carbon_reduction": 0.325,
+  "carbon_per_value_reduction": 0.351,
+  "baseline_rice_fraction": null,
+  "local_AWG_supply": null,
+  "accepted": null
+}

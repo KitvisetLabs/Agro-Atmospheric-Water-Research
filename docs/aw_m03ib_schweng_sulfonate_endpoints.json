@@ -1,0 +1,23 @@
+{
+  "id": "AW-M03IB",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Paul Schweng, Lisa Pammer, Robert T. Woodward",
+  "source": "https://pubs.rsc.org/en/content/articlepdf/2026/nr/d5nr04338g#page=9",
+  "publisher": "Nanoscale 18(5):2830–2836 (2026), Table2, abstract and Fig3d/f, DOI 10.1039/D5NR04338G",
+  "rights": "Publisher accepted manuscript marked CC BY3.0; selected facts only, not copied figures.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "table2_90rh": 0.71,
+  "abstract_90rh": 0.69,
+  "kinetics_90rh": 0.72,
+  "kinetics_hours": 8,
+  "table2_30rh": 0.18,
+  "cycles": 120,
+  "cycle_rh": [
+    0,
+    40
+  ],
+  "liquid_yield": null,
+  "accepted": null
+}
