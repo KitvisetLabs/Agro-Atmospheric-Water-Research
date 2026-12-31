@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "46f0109279870f87fde8f9bd7fb7d1aa7f24b872",
-  "coverage": "770 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "4e15a2bcdbcf5ece2cdbd3c028e2c52b718631a7",
+  "coverage": "775 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -9254,6 +9254,66 @@
       ],
       "scripts": [
         "scripts/aw_g03eg_perret_rice_blue_green_cycle_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01FE",
+      "program": "AW-M01",
+      "document": "docs/AW_M01FE_UTTASILP_CHAINGMAI_PV_DAY_SCOPE.md",
+      "records": [
+        "docs/aw_m01fe_uttasilp_chaingmai_pv_day_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01fe_uttasilp_chaingmai_pv_day_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02FG",
+      "program": "AW-M02",
+      "document": "docs/AW_M02FG_DJAFAR_COPPER_FAN_EFFICIENCY_SCOPE.md",
+      "records": [
+        "docs/aw_m02fg_djafar_copper_fan_efficiency_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02fg_djafar_copper_fan_efficiency_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03FK",
+      "program": "AW-M03",
+      "document": "docs/AW_M03FK_IRFAN_HYDROPHOBIC_AREA_EFFICIENCY_CONTROL.md",
+      "records": [
+        "docs/aw_m03fk_irfan_hydrophobic_area_efficiency_control.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03fk_irfan_hydrophobic_area_efficiency_control.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04ER",
+      "program": "AW-M04",
+      "document": "docs/AW_M04ER_NASUTION_CONDENSATE_TDS_COPPER_SCOPE.md",
+      "records": [
+        "docs/aw_m04er_nasution_condensate_tds_copper_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04er_nasution_condensate_tds_copper_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03EH",
+      "program": "AW-G03",
+      "document": "docs/AW_G03EH_BYAM_PANGOLA_SOIL_DEFICIT_BOUNDARY.md",
+      "records": [
+        "docs/aw_g03eh_byam_pangola_soil_deficit_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03eh_byam_pangola_soil_deficit_boundary.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -25012,6 +25072,144 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01fe_uttasilp_chaingmai_pv_day_scope.json",
+      "blob": "6e1acc14592ce80731365b565a715d23c351e1e1",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "study_site",
+        "reported_preliminary_L_day_approx",
+        "source_T_C_range",
+        "source_RH_percent_range",
+        "reported_PV_nameplate_W",
+        "reported_battery_Ah",
+        "conditional_nameplate_W_per_reported_L_day",
+        "synthetic_full_power_h",
+        "synthetic_PV_energy_kWh",
+        "actual_battery_voltage",
+        "actual_day_energy_kWh",
+        "actual_captured_time_series",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02fg_djafar_copper_fan_efficiency_scope.json",
+      "blob": "ce3a7e929fbdcb1b733308cb1c7f16886f5e5040",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "reported_window_h",
+        "reported_configuration_names",
+        "reported_water_mL",
+        "conditional_rate_mL_h",
+        "reported_abstract_eff_percent",
+        "reported_double_inlet_eff_percent",
+        "conditional_eff_difference_pp",
+        "conditional_water_ratio_inlet",
+        "actual_full_wall_energy",
+        "actual_lcow",
+        "accepted",
+        "synthetic_energy_inlet_over_no",
+        "synthetic_sec_ratio"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03fk_irfan_hydrophobic_area_efficiency_control.json",
+      "blob": "9dfb42c7c9b4ffc12fa56629bd0c9c77406f0d6a",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "reported_surface_area_cm2",
+        "reported_output_mL_h",
+        "reported_output_increment_mL_h",
+        "conditional_comparator_mL_h",
+        "conditional_output_relative_gain",
+        "reported_efficiency_percent",
+        "reported_efficiency_improvement_percent_ambiguous",
+        "conditional_comparator_eff_if_pp",
+        "conditional_comparator_eff_if_relative",
+        "synthetic_area_normalized_mL_h_m2",
+        "actual_effective_device_area_m2",
+        "actual_wall_SEC",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04er_nasution_condensate_tds_copper_scope.json",
+      "blob": "b6409dfeae0a7e354fae1c6dc440fa5d991d512a",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "reported_units",
+        "reported_max_L_day",
+        "reported_annual_estimate_L",
+        "conditional_annual_days_equivalent",
+        "conditional_unit_day_L",
+        "reported_TDS_mg_L",
+        "reported_Cu_mg_L",
+        "conditional_Cu_minus_TDS_mg_L",
+        "actual_paired_analyte_scope",
+        "actual_qualified_crop_L",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03eh_byam_pangola_soil_deficit_boundary.json",
+      "blob": "ee03768732bbd00534a9273f96924432f7b9c0ea",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "study_location",
+        "study_deficit_cm",
+        "study_soil_depth_cm",
+        "conditional_vwc_deficit_fraction",
+        "conditional_recharge_L_rai",
+        "study_reported_dry_max_deficit_cm",
+        "conditional_dry_max_recharge_L_rai",
+        "historical_thai_pangola_pumped_event_L_rai",
+        "source_thai_preliminary_AWG_L_day",
+        "synthetic_source_day_equivalents",
+        "actual_Thai_deficit",
+        "actual_field_delivery_L",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -27333,6 +27531,21 @@
     "scripts/aw_m04eq_montillo_condensate_treatment_repeat_scope.test.mjs": "4c626e9234ee2b38ce32a6252689f66af9bda43c",
     "docs/aw_g03eg_perret_rice_blue_green_cycle_scope.json": "c6c5b6ee675100d64c8e30d1b9a77d18c38c9f3b",
     "docs/AW_G03EG_PERRET_RICE_BLUE_GREEN_CYCLE_SCOPE.md": "252d4bb67bc3d7b2b25cf4239492854606853611",
-    "scripts/aw_g03eg_perret_rice_blue_green_cycle_scope.test.mjs": "aff953b6636a6253b10f76d9f6c3880059aa238d"
+    "scripts/aw_g03eg_perret_rice_blue_green_cycle_scope.test.mjs": "aff953b6636a6253b10f76d9f6c3880059aa238d",
+    "docs/aw_m01fe_uttasilp_chaingmai_pv_day_scope.json": "6e1acc14592ce80731365b565a715d23c351e1e1",
+    "docs/AW_M01FE_UTTASILP_CHAINGMAI_PV_DAY_SCOPE.md": "682734d1af7b3044c075132d14f60dd562bd6968",
+    "scripts/aw_m01fe_uttasilp_chaingmai_pv_day_scope.test.mjs": "2c197958f1e07d93c679dbbe9bdbc557c662a960",
+    "docs/aw_m02fg_djafar_copper_fan_efficiency_scope.json": "ce3a7e929fbdcb1b733308cb1c7f16886f5e5040",
+    "docs/AW_M02FG_DJAFAR_COPPER_FAN_EFFICIENCY_SCOPE.md": "18ef5cf84847e4b97eae152f66fa03100b7724db",
+    "scripts/aw_m02fg_djafar_copper_fan_efficiency_scope.test.mjs": "f4ad74596ee952fc67bf2769691b76da3e253118",
+    "docs/aw_m03fk_irfan_hydrophobic_area_efficiency_control.json": "9dfb42c7c9b4ffc12fa56629bd0c9c77406f0d6a",
+    "docs/AW_M03FK_IRFAN_HYDROPHOBIC_AREA_EFFICIENCY_CONTROL.md": "af6badc0bd6a35807af70c0aafdc3677d751875f",
+    "scripts/aw_m03fk_irfan_hydrophobic_area_efficiency_control.test.mjs": "3dbb65931793ba5803f03c8dfe9179ea151b2865",
+    "docs/aw_m04er_nasution_condensate_tds_copper_scope.json": "b6409dfeae0a7e354fae1c6dc440fa5d991d512a",
+    "docs/AW_M04ER_NASUTION_CONDENSATE_TDS_COPPER_SCOPE.md": "94a3a1fa9321922cfbd4f201fe8dede38df077e2",
+    "scripts/aw_m04er_nasution_condensate_tds_copper_scope.test.mjs": "768e6e36066d814f14a4dd0814f3f37f04863f76",
+    "docs/aw_g03eh_byam_pangola_soil_deficit_boundary.json": "ee03768732bbd00534a9273f96924432f7b9c0ea",
+    "docs/AW_G03EH_BYAM_PANGOLA_SOIL_DEFICIT_BOUNDARY.md": "ce214dec4b9cccd3538eee35c6628b2a9cb416fe",
+    "scripts/aw_g03eh_byam_pangola_soil_deficit_boundary.test.mjs": "dc9f6d1f84f2375d9125b961e8fc3909a8e2de7b"
   }
 }
