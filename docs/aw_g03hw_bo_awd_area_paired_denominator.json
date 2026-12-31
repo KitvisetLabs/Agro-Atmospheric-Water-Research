@@ -1,0 +1,19 @@
+{
+  "id": "AW-G03HW",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Yan Bo, Xuhui Wang, Kees Jan van Groenigen, Bruce A Linquist, Christoph Müller, Tao Li, Jianchang Yang, Jonas Jägermeyr, Yue Qin, Feng Zhou",
+  "source": "https://www.giss.nasa.gov/pubs/abs/bo04500c.html",
+  "publisher": "Nature Food 2024 5:1005–1013 doi:10.1038/s43016-024-01081-z; author publication collection https://ntrs.nasa.gov/api/citations/20250008197/downloads/2024%20GISS%20Research%20Publications%20Book-2.pdf#page=79",
+  "rights": "Factual paraphrase only; reuse license not established; no article text or figures reproduced.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "paired_observations": 1187,
+  "studies": 123,
+  "conditional_pairs_per_study": 9.65040650406504,
+  "modeled_area_fraction": 0.37,
+  "synthetic_area_ha": 1000,
+  "conditional_area_ha": 370,
+  "not_established_fraction": 0.63,
+  "accepted": null
+}

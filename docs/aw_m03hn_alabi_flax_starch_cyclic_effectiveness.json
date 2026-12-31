@@ -1,0 +1,45 @@
+{
+  "id": "AW-M03HN",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Wahab O. Alabi, Abdalla H. Karoyo, Easwaran N. Krishnan, Leila Dehabadi, Lee D. Wilson, Carey J. Simonson",
+  "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7191841/pdf/#page=6",
+  "publisher": "ACS Omega 2020 5:9529–9539 doi:10.1021/acsomega.0c00762 pp9533–9535",
+  "rights": "ACS AuthorChoice explicitly restricts redistribution/adaptation to noncommercial; factual arithmetic only.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "flax_cyclic_pct": [
+    72,
+    68
+  ],
+  "starch_cyclic_pct": [
+    62,
+    58
+  ],
+  "flax_single_pct": [
+    66,
+    65
+  ],
+  "starch_single_pct": [
+    68,
+    64
+  ],
+  "cyclic_diff_pp": [
+    10,
+    10
+  ],
+  "cyclic_relative": [
+    0.16129032258064516,
+    0.1724137931034483
+  ],
+  "single_diff_pp": [
+    -2,
+    1
+  ],
+  "swelling_percent": [
+    2015,
+    452
+  ],
+  "swelling_ratio": 4.457964601769912,
+  "accepted": null
+}

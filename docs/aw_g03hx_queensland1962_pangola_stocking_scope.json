@@ -1,0 +1,18 @@
+{
+  "id": "AW-G03HX",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Queensland Department of Agriculture and Stock",
+  "source": "https://era.daf.qld.gov.au/id/eprint/10377/1/QDAS_Annual%20Report_1961-1962.pdf#page=16",
+  "publisher": "Annual report1961–1962 printed13, South Johnstone grazing trial",
+  "rights": "Factual paraphrase only; reuse license not established; no article text or figures reproduced.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "acres_per_beast": 0.5,
+  "beast_per_acre": 2,
+  "ha_per_acre": 0.40468564224,
+  "conditional_beast_per_ha": 4.942107629343307,
+  "pangola_stand_loss_reported": false,
+  "centro_poor_reported": true,
+  "accepted": null
+}

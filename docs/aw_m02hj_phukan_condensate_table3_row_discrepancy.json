@@ -1,0 +1,109 @@
+{
+  "id": "AW-M02HJ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Bashab Jyoti Phukan",
+  "source": "https://iarjset.com/wp-content/uploads/2023/09/IARJSET.2023.10905.pdf#page=5",
+  "publisher": "IARJSET 2023 10(9) p32 Table3 doi:10.17148/IARJSET.2023.10905",
+  "rights": "CC BY4.0 source; factual derived calculations only.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "columns": [
+    "measured_no_fresh_air",
+    "analytical_no_fresh_air",
+    "measured_with_fresh_air",
+    "analytical_with_fresh_air"
+  ],
+  "rates_l_h": [
+    [
+      2.2,
+      1.9,
+      1.8,
+      1.5,
+      1.4,
+      1.2,
+      2.3,
+      1.9,
+      1.5,
+      1.1,
+      1.5,
+      1.7
+    ],
+    [
+      2.4,
+      2.3,
+      2.2,
+      2.3,
+      2.2,
+      2.1,
+      2.5,
+      2,
+      2,
+      1.9,
+      2.2,
+      2.5
+    ],
+    [
+      2.2,
+      1.9,
+      3,
+      2.8,
+      2,
+      1.6,
+      2.3,
+      1.9,
+      3.2,
+      2.6,
+      2.1,
+      1.9
+    ],
+    [
+      2.4,
+      2.3,
+      3.3,
+      3.1,
+      2.2,
+      2.3,
+      2.5,
+      2,
+      3.5,
+      3.1,
+      2.2,
+      2.4
+    ]
+  ],
+  "interval_h": 1,
+  "printed_total_l": [
+    20,
+    25.5,
+    25.7,
+    31.4
+  ],
+  "printed_average_l_h": [
+    1.68,
+    1.96,
+    2.3,
+    2.61
+  ],
+  "conditional_row_total_l": [
+    20,
+    26.6,
+    27.5,
+    31.3
+  ],
+  "conditional_row_average_l_h": [
+    1.6666666666666667,
+    2.216666666666667,
+    2.2916666666666665,
+    2.6083333333333334
+  ],
+  "residual_l": [
+    0,
+    1.1,
+    1.8,
+    -0.1
+  ],
+  "conditional_measured_gain_fraction": 0.375,
+  "printed_total_gain_fraction": 0.285,
+  "accepted": null
+}

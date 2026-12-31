@@ -2322,3 +2322,12 @@ Four original machine evidence packets and two additional agricultural service p
 - [AW-M04GT](docs/AW_M04GT_KHOURY_FOG_SITE_WEIGHTED_ION_CONTROL.md) — original_machine; Air 2024 2(3) 229–246 doi:10.3390/air2030014 §2.2, §3.2.1–2; accepted null.
 - [AW-G03HU](docs/AW_G03HU_BASHIR_RICE_IRRIGATION_RAIN_DRAINAGE_BALANCE.md) — special_applied_agriculture; Scientific Reports 2026 16:22210 doi:10.1038/s41598-026-53265-1 Table4 p8; accepted null.
 - [AW-G03HV](docs/AW_G03HV_TEISSIER_PANGOLA_CUT_FERTILIZER_SCOPE.md) — special_applied_agriculture; CFCS 1970 Vol VIII printed p24 bilingual research summary; accepted null.
+
+### R185 — independent machine and applied agricultural source gates
+Four original machine evidence packets and two additional agricultural service packets, no duplication; each retains separate evidence and acceptance null. R163 correction and R179–R184 source contradictions remain historical and unresolved as documented. Phukan R185 preserves printed totals and independently recomputed rows, plus conflicting date scope.
+- [AW-M01HH](docs/AW_M01HH_ZHAO_LIU_TOPOLOGICAL_FOG_RATE.md) — original_machine; Progress in Organic Coatings 220 (2026) 110417 doi:10.1016/j.porgcoat.2026.110417; accepted null.
+- [AW-M02HJ](docs/AW_M02HJ_PHUKAN_CONDENSATE_TABLE3_ROW_DISCREPANCY.md) — original_machine; IARJSET 2023 10(9) p32 Table3 doi:10.17148/IARJSET.2023.10905; accepted null.
+- [AW-M03HN](docs/AW_M03HN_ALABI_FLAX_STARCH_CYCLIC_EFFECTIVENESS.md) — original_machine; ACS Omega 2020 5:9529–9539 doi:10.1021/acsomega.0c00762 pp9533–9535; accepted null.
+- [AW-M04GU](docs/AW_M04GU_MICHNA_FOG_DEPOSITION_EXPOSURE_DENOMINATOR.md) — original_machine; Atmospheric Research 2015 pp31–44 doi:10.1016/j.atmosres.2014.02.008; ETH record https://www.research-collection.ethz.ch/entities/publication/5d90a6b6-054f-4b2b-a5e5-406148d3f45f; accepted null.
+- [AW-G03HW](docs/AW_G03HW_BO_AWD_AREA_PAIRED_DENOMINATOR.md) — special_applied_agriculture; Nature Food 2024 5:1005–1013 doi:10.1038/s43016-024-01081-z; author publication collection https://ntrs.nasa.gov/api/citations/20250008197/downloads/2024%20GISS%20Research%20Publications%20Book-2.pdf#page=79; accepted null.
+- [AW-G03HX](docs/AW_G03HX_QUEENSLAND1962_PANGOLA_STOCKING_SCOPE.md) — special_applied_agriculture; Annual report1961–1962 printed13, South Johnstone grazing trial; accepted null.

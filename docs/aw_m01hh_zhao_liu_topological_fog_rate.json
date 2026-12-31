@@ -1,0 +1,17 @@
+{
+  "id": "AW-M01HH",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Jing Zhao, Yujun Liu, Zijin Cheng, Jiangpeng Qu, Junqin Ma, Zhiyong Fan",
+  "source": "https://www.sciencedirect.com/science/article/abs/pii/S030094402600473X",
+  "publisher": "Progress in Organic Coatings 220 (2026) 110417 doi:10.1016/j.porgcoat.2026.110417",
+  "rights": "Factual paraphrase only; reuse license not established; no article text or figures reproduced.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "rate_mg_cm2_h": 7644,
+  "channel_um": 50,
+  "conditional_kg_m2_h": 76.44,
+  "synthetic_area_cm2": 10,
+  "conditional_g_h": 76.44,
+  "accepted": null
+}
