@@ -1,0 +1,22 @@
+{
+  "id": "AW-M04GR",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Fišák, Tesař and Fottová (2008)",
+  "source": "https://doi.org/10.17221/1406-SWR",
+  "publisher": "Soil & Water Research 3:S68–S73, Table2 pS71 and methods pS70; https://swr.agriculturejournals.cz/pdfs/swr/2008/10/15.pdf",
+  "rights": "Factual paraphrase only; reuse license not established; no article text or figures reproduced.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "fog_samples": 77,
+  "rime_samples": 14,
+  "sample_count_ratio": 5.5,
+  "rime_sum_mean_mg_l": 44.49,
+  "fog_sum_mean_mg_l": 82.69,
+  "ratio": 0.538033619542871,
+  "relative_reduction": 0.461966380457129,
+  "rime_ca_mg_l": 2.84,
+  "fog_ca_mg_l": 3.17,
+  "printed_rime_fog_ca_ratio": 0.9,
+  "accepted": null
+}

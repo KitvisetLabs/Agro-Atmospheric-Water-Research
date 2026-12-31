@@ -1,0 +1,21 @@
+{
+  "id": "AW-M01HE",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Yi Zhang, Feifei Wang, Yongtao Yu, Jiajia Wu, Yingying Cai, Jian Shi, Hideaki Morikawa and Chunhong Zhu (2023)",
+  "source": "https://doi.org/10.1016/j.cej.2023.143330",
+  "publisher": "Chemical Engineering Journal 466:143330, author abstract and paper",
+  "rights": "Publisher all rights reserved; factual quantities only, no article text/figures or underlying dataset reused.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "fog_uptake_g_g": 22.44,
+  "uptake_h": 5,
+  "conditional_mean_g_g_h": 4.488,
+  "synthetic_dry_mass_g": 10,
+  "conditional_uptake_kg": 0.2244,
+  "solar_release_kg_m2_h": 1.67,
+  "seawater_evap_lower_kg_m2_h": 1.89,
+  "synthetic_area_m2": 0.01,
+  "conditional_vapor_kg_h": 0.0167,
+  "accepted": null
+}

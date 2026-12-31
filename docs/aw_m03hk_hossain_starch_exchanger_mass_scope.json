@@ -1,0 +1,28 @@
+{
+  "id": "AW-M03HK",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Hossain, Karoyo, Dehabadi, Fathieh, Simonson and Wilson (2018)",
+  "source": "https://doi.org/10.1021/acsomega.8b00131",
+  "publisher": "ACS Omega 3:3796–3808, author results transient vapor exchanger",
+  "rights": "ACS AuthorChoice noncommercial article terms; factual paraphrase only, no adapted paper.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "desiccants": [
+    "SP15",
+    "HAS15",
+    "SG13"
+  ],
+  "vapor_mass_mg_mg": [
+    0.152,
+    0.052,
+    0.026
+  ],
+  "ratio_sp_has": 2.9230769230769234,
+  "ratio_sp_sg": 5.846153846153847,
+  "synthetic_desiccant_kg": 1,
+  "conditional_vapor_removed_kg": 0.152,
+  "reported_regen_fraction_approx": 0.98,
+  "synthetic_released_vapor_kg": 0.14896,
+  "accepted": null
+}

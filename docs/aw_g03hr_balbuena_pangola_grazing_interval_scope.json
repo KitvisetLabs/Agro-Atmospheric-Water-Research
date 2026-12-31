@@ -1,0 +1,44 @@
+{
+  "id": "AW-G03HR",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Romeo Balbuena and K.M. Sen (1970)",
+  "source": "https://static1.squarespace.com/static/5bb88ab5aadd347e10f9c704/t/5bcf0eb871c10b8fc62b8833/1540296387206/CFCS_1970_Vol.%2B8%2BSanto%2BDomingo%2C%2BDominican%2BRepublic.pdf#page=37",
+  "publisher": "Caribbean Food Crops Society 1970 vol8, p25 (PDF p37) bilingual field experiment",
+  "rights": "Factual paraphrase only; reuse license not established; no article text or figures reproduced.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "plot_ha": [
+    0.5,
+    0.5
+  ],
+  "study_days": 250,
+  "dm_metric_t_ha": [
+    5.6,
+    6.8
+  ],
+  "relative_gain": 0.2142857142857144,
+  "intervals_a_days": [
+    32,
+    35,
+    61,
+    104
+  ],
+  "intervals_b_days": [
+    27,
+    35,
+    45,
+    53,
+    61
+  ],
+  "mean_interval_days": [
+    58,
+    44.2
+  ],
+  "derived_mean_difference": 13.8,
+  "interval_sums": [
+    232,
+    221
+  ],
+  "accepted": null
+}

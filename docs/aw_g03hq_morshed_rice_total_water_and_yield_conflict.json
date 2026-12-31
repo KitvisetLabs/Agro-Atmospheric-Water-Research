@@ -1,0 +1,49 @@
+{
+  "id": "AW-G03HQ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Md. Mahadi Morshed (2023)",
+  "source": "https://doi.org/10.31015/jaefs.2023.4.7",
+  "publisher": "International Journal of Agriculture Environment and Food Sciences 7:778–784, Tables6–8 p782",
+  "rights": "CC BY-NC 4.0 article; factual paraphrase and independent arithmetic only.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "water_cm": [
+    126.8,
+    111.8,
+    106.8,
+    101.8
+  ],
+  "irrigation_count": [
+    9,
+    6,
+    5,
+    4
+  ],
+  "common_components_cm": [
+    20,
+    27.2,
+    34.6
+  ],
+  "application_cm": 5,
+  "grain_t_ha": [
+    4.9,
+    4.68,
+    3.955,
+    3.632
+  ],
+  "derived_fraction": [
+    0.8071428571428572,
+    0.7412244897959184
+  ],
+  "derived_yield_reduction": [
+    0.19285714285714284,
+    0.2587755102040816
+  ],
+  "printed_t2_t3_reduction_pct": [
+    15.49,
+    22.39
+  ],
+  "t1_total_water_reduction": 0.1182965299684543,
+  "accepted": null
+}

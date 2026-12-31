@@ -1853,3 +1853,12 @@ Four original machine evidence packets and two additional agricultural service p
 - [AW-M04GQ](docs/AW_M04GQ_FISAK_2006_AIR_LIQUID_DENOMINATORS.md) — original_machine; Soil & Water Research 4:S123–S130, Table 3 pS126 and Table1 pS125; https://swr.agriculturejournals.cz/pdfs/swr/2009/10/04.pdf; accepted null.
 - [AW-G03HO](docs/AW_G03HO_WIJESUNDARA_RICE_DEPTH_LABEL_AMBIGUITY.md) — special_applied_agriculture; Brazilian Journal of Development 10(11):e74475, author abstract; accepted null.
 - [AW-G03HP](docs/AW_G03HP_THOMAS_BODLES_HARVEST_IRRIGATION_SCOPE.md) — special_applied_agriculture; 10th West Indies Agricultural Economics Conference; Bodles 1969–1971 Table1 guide remarks and Table2 p172 (PDF page9); accepted null.
+
+### R182 — independent machine and applied agricultural source gates
+Four original machine evidence packets and two additional agricultural service packets, no duplication; each retains separate evidence and acceptance null. R163 correction and R179 source contradictions remain historical and unresolved as documented.
+- [AW-M01HE](docs/AW_M01HE_ZHANG_HYDROGEL_FOG_UPTAKE_VAPOR_RELEASE.md) — original_machine; Chemical Engineering Journal 466:143330, author abstract and paper; accepted null.
+- [AW-M02HG](docs/AW_M02HG_FERREIRA_WEEK_ANNUAL_CONDENSATE_CONFLICT.md) — original_machine; Agrarian Academy 3(6):99–107, methods p102 and narrative p103; https://www.conhecer.org.br/Agrarian%20Academy/2016b/uso%20de%20agua.pdf; accepted null.
+- [AW-M03HK](docs/AW_M03HK_HOSSAIN_STARCH_EXCHANGER_MASS_SCOPE.md) — original_machine; ACS Omega 3:3796–3808, author results transient vapor exchanger; accepted null.
+- [AW-M04GR](docs/AW_M04GR_FISAK_RIME_FOG_ION_SUM_UNBALANCED_SAMPLING.md) — original_machine; Soil & Water Research 3:S68–S73, Table2 pS71 and methods pS70; https://swr.agriculturejournals.cz/pdfs/swr/2008/10/15.pdf; accepted null.
+- [AW-G03HQ](docs/AW_G03HQ_MORSHED_RICE_TOTAL_WATER_AND_YIELD_CONFLICT.md) — special_applied_agriculture; International Journal of Agriculture Environment and Food Sciences 7:778–784, Tables6–8 p782; accepted null.
+- [AW-G03HR](docs/AW_G03HR_BALBUENA_PANGOLA_GRAZING_INTERVAL_SCOPE.md) — special_applied_agriculture; Caribbean Food Crops Society 1970 vol8, p25 (PDF p37) bilingual field experiment; accepted null.

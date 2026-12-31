@@ -1,0 +1,23 @@
+{
+  "id": "AW-M02HG",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Elvis Pantaleão Ferreira and Marco Tose (2016)",
+  "source": "https://doi.org/10.18677/Agrarian_Academy_2016b14",
+  "publisher": "Agrarian Academy 3(6):99–107, methods p102 and narrative p103; https://www.conhecer.org.br/Agrarian%20Academy/2016b/uso%20de%20agua.pdf",
+  "rights": "Factual paraphrase only; reuse license not established; no article text or figures reproduced.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "unit_inventory": 150,
+  "hours_day": 8,
+  "days_school": 140,
+  "synthetic_days_week": 5,
+  "author_week_l": 8759.64,
+  "author_year_l": 172780.72,
+  "reported_demand_year_l": 420600,
+  "conditional_weeks": 28,
+  "conditional_total_l": 245269.92,
+  "conditional_residual_l": 72489.2,
+  "author_year_to_demand": 0.4107958155016643,
+  "accepted": null
+}
