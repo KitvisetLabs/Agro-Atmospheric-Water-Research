@@ -1,0 +1,38 @@
+{
+  "id": "AW-G03EU",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Kantasinee Chaengpui, Weera Srisa-ad, Mantana Sucharit, Phun Srima, Supachai Kaewlumyai",
+  "source": "https://water.rid.go.th/hwm/cropwater/iwmd/db/banner/118.pdf",
+  "publisher": "Thai Royal Irrigation Department field report, Table 3 PDF p.6, 2015/16",
+  "rights": "Government-hosted primary report, exact redistribution license unverified; facts only.",
+  "access": "2026-12-31 ICT",
+  "crop": "Phitsanulok 2 rice",
+  "CF": {
+    "irrig_mm": 626.06,
+    "rain_mm": 73.5,
+    "total_mm": 699.56,
+    "yield_kg_rai": 1058.58
+  },
+  "AWD_cont": {
+    "irrig_mm": 435.75,
+    "rain_mm": 73.5,
+    "total_mm": 509.25,
+    "yield_kg_rai": 1044.37
+  },
+  "AWD_twice": {
+    "irrig_mm": 492.69,
+    "rain_mm": 73.5,
+    "total_mm": 566.19,
+    "yield_kg_rai": 1106.14,
+    "reported_wp_table": 1.227,
+    "reported_wp_prose": 1.22
+  },
+  "difference_mm": 190.31,
+  "L_per_mm_rai": 1600,
+  "difference_L_rai": 304496,
+  "irrig_rel": 0.3039804491582277,
+  "total_rel": 0.27204242666819145,
+  "actual_Pangola_demand": null,
+  "accepted": null
+}

@@ -1607,3 +1607,10 @@ Next: metered energy and collection, matched surface/footprint and quality, pair
 - [AW-M03FV](docs/AW_M03FV_DALAI_HUMIDIFICATION_WATER_ORIGIN_BOUNDARY.md) — Energy Procedia 109:253–260 (2017), DOI 10.1016/j.egypro.2017.03.058, publisher abstract; accepted null.
 - [AW-M04FC](docs/AW_M04FC_FRANSISKU_SRI_LANKA_SAMPLE_SCOPE.md) — Proceedings of International Forestry and Environment Symposium 28 (2024), DOI 10.31357/fesympo.v28.7103, publisher poster abstract; accepted null.
 - [AW-G03ET](docs/AW_G03ET_ULLAH_FIELD_COMMON_IRRIGATION_BASELINE.md) — Experimental Agriculture 56(3):331–346 (2020; online 2019), DOI 10.1017/S0014479719000395, publisher primary abstract; accepted null.
+
+### R142 — Fog selection, condensate allocation, TEC marginal operation, stored irrigation quality and rice rain separation
+- [AW-M01FQ](docs/AW_M01FQ_FERNANDEZ_FOG_DRAINAGE_SELECTION.md) — Atmospheric Research 315 (2025), 107869; accepted null.
+- [AW-M02FS](docs/AW_M02FS_DHAMODHARAN_CONDENSATE_COMPETING_USE.md) — Applied Thermal Engineering 236 (2024), 121492; accepted null.
+- [AW-M03FW](docs/AW_M03FW_SHOURIDEH_TEC_MARGINAL_OPERATING_MODE.md) — Thermal Science and Engineering Progress (2018), pp. 14–26; accepted null.
+- [AW-M04FD](docs/AW_M04FD_HO_STORAGE_MICROBIAL_CROP_ENDPOINT.md) — Water Reuse 15(2) (2025), 300–318; author-hosted article PDF p.307; accepted null.
+- [AW-G03EU](docs/AW_G03EU_RID_PHITSANULOK_IRRIGATION_RAIN_SCOPE.md) — Thai Royal Irrigation Department field report, Table 3 PDF p.6, 2015/16; accepted null.

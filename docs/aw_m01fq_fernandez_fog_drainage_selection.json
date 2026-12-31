@@ -1,0 +1,22 @@
+{
+  "id": "AW-M01FQ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "D. Fernandez, S. Kim, T. Robinson",
+  "source": "https://doi.org/10.1016/j.atmosres.2024.107869",
+  "publisher": "Atmospheric Research 315 (2025), 107869",
+  "rights": "Publisher open access Creative Commons label; exact variant unverified; facts only.",
+  "access": "2026-12-31 ICT",
+  "locator": "§3.4, Table 1",
+  "all_events": 56,
+  "eligible": 29,
+  "over100": 2,
+  "retained": 27,
+  "mean_collector_pct": 28,
+  "mesh_pct": 35,
+  "all_efficiency_events": 5,
+  "retained_fraction": 0.48214285714285715,
+  "conditional_r2_delta": 0.10700000000000004,
+  "local_field": null,
+  "accepted": null
+}

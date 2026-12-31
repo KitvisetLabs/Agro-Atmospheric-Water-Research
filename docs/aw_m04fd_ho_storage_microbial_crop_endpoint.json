@@ -1,0 +1,28 @@
+{
+  "id": "AW-M04FD",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Johannes Ho, Javad Ahmadi, Claudia Stange, Carolin Schweikart, Jörg E. Drewes, Andreas Tiehm",
+  "source": "https://doi.org/10.2166/wrd.2025.030",
+  "publisher": "Water Reuse 15(2) (2025), 300–318; author-hosted article PDF p.307",
+  "rights": "CC BY 4.0 article label; facts and original analysis only.",
+  "access": "2026-12-31 ICT",
+  "author_pdf": "https://www.nutzwasser.org/public/fileadmin/Pictures/Oeffentlichkeit/Publications/Ho_et_al._2025_Microbial_safety_and_antibiotic_resistance_of_crops_after_irrigation_with_reclaimed_water.pdf",
+  "A": [
+    12,
+    17
+  ],
+  "B": [
+    52,
+    53
+  ],
+  "below_source_Ecoli_CFU_per_100mL": 10,
+  "coliform_B": [
+    17,
+    53
+  ],
+  "fails_A": 5,
+  "fails_B": 1,
+  "actual_AWG_assay": null,
+  "accepted": null
+}

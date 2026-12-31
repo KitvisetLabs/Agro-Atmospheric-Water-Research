@@ -1,0 +1,24 @@
+{
+  "id": "AW-M03FW",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Amir Hossein Shourideh, Wael Bou Ajram, Jalal Al Lami, Salem Haggag, Abraham Mansouri",
+  "source": "https://doi.org/10.1016/j.tsep.2018.02.015",
+  "publisher": "Thermal Science and Engineering Progress (2018), pp. 14–26",
+  "rights": "Primary abstract accessible; exact reuse license unverified; citation, facts and original calculations only.",
+  "access": "2026-12-31 ICT",
+  "actual_numeric_mode": null,
+  "synthetic": {
+    "low_L": 10,
+    "high_L": 15,
+    "low_energy": 10,
+    "high_energy": 30,
+    "demand_L": 12,
+    "baseline_L": 2,
+    "increment_no_baseline_L": 2,
+    "increment_with_baseline_L": 0,
+    "increment_energy_per_L": 10
+  },
+  "actual_LCOW": null,
+  "accepted": null
+}

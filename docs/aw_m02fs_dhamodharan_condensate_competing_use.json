@@ -1,0 +1,19 @@
+{
+  "id": "AW-M02FS",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Dhamodharan, Bakthavatsalam Kannappan Ayalur, J. Judefelix, Rajendran Prabakaran, Sung Chul Kim",
+  "source": "https://doi.org/10.1016/j.applthermaleng.2023.121492",
+  "publisher": "Applied Thermal Engineering 236 (2024), 121492",
+  "rights": "Primary abstract accessible; exact reuse license unverified; citation, facts and original calculations only.",
+  "access": "2026-12-31 ICT",
+  "gross_L_h": 8.2,
+  "thermal_capacity_kW": 35,
+  "temperature_C": 15,
+  "reported_energy_saving_pct": 35,
+  "reported_payback_years": 6.2,
+  "thermal_ratio": 0.23428571428571426,
+  "actual_wall_kWh": null,
+  "actual_field": null,
+  "accepted": null
+}
