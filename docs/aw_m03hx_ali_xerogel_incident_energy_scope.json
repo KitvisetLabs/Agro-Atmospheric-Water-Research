@@ -1,0 +1,27 @@
+{
+  "id": "AW-M03HX",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Amira S. Mohammed Ali, Faisal Almarzooqi, Maguy Abi Jaoude, Fawzi Banat (2025)",
+  "source": "https://doi.org/10.1016/j.seppur.2025.134765",
+  "publisher": "Separation and Purification Technology 134765",
+  "rights": "Factual paraphrase only; reuse license not established, no source text or images reproduced.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "uptake_g_g": [
+    0.4,
+    3.2
+  ],
+  "RH_pct": [
+    20,
+    90
+  ],
+  "illumination_W_m2": 800,
+  "desorption_h": 6,
+  "released_fraction": 0.68,
+  "stable_cycles": 20,
+  "cited_cycles_day": 3,
+  "qualified_L": null,
+  "wall_kWh": null,
+  "accepted": null
+}

@@ -1,0 +1,32 @@
+{
+  "id": "AW-G03IQ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Md Touhidul Islam, Biswas Monon Rahman, Azizul Hakim, Anindita Janefar Palma, Akash, Nushrat Jahan Mumu, Nusrat Jahan, A. K. M. Adham (2026)",
+  "source": "https://doi.org/10.2166/wcc.2026.391",
+  "publisher": "Journal of Water and Climate Change jwc2026391",
+  "rights": "CC BY-NC 4.0 metadata; factual paraphrase only.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "validation_year": 2025,
+  "plots": 27,
+  "treatments": 9,
+  "replicates": 3,
+  "observed_GY_t_ha": [
+    6.35,
+    5.99
+  ],
+  "observed_WP_kg_m3": [
+    0.61,
+    0.89
+  ],
+  "reported_gain_pct": 43.8,
+  "validation_yield_R2": 0.991,
+  "validation_yield_NSE": 0.892,
+  "projected_positive": 100,
+  "projected_total": 108,
+  "baseline_GY": 6.6,
+  "baseline_WI_cm": 75.87,
+  "actual_AWG_L": null,
+  "accepted": null
+}

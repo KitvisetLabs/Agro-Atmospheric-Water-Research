@@ -2076,3 +2076,12 @@ Four original machine evidence packets and two additional agricultural service p
 - [AW-M04HD](docs/AW_M04HD_YU_NITRATE_AEROSOL_PHASE.md) — original_machine; Applied Geochemistry 155:105721; accepted null.
 - [AW-G03IO](docs/AW_G03IO_HU_RICE_TOTAL_WATER_EQUAL_GRAIN.md) — special_applied_agriculture; Water Supply 25:1629–1643; accepted null.
 - [AW-G03IP](docs/AW_G03IP_GUSMAO_SURVENOLA_STRESS_EVENT_VOLUME.md) — special_applied_agriculture; Revista Mexicana de Ciencias Pecuarias 11:38–52; accepted null.
+
+### R195 — independent machine and applied agricultural source gates
+Four original machine evidence packets and two additional agricultural service packets, no duplication; each retains separate evidence and acceptance null. R163 correction and R179–R194 source contradictions remain historical and unresolved as documented.
+- [AW-M01HR](docs/AW_M01HR_WU_ACTIVE_AREA_FOG_FEED_COST.md) — original_machine; Nature Communications 16:9793; accepted null.
+- [AW-M02HT](docs/AW_M02HT_AHMED_PRECOOL_WATER_DEFICIT.md) — original_machine; Scientific Reports 15:4933; accepted null.
+- [AW-M03HX](docs/AW_M03HX_ALI_XEROGEL_INCIDENT_ENERGY_SCOPE.md) — original_machine; Separation and Purification Technology 134765; accepted null.
+- [AW-M04HE](docs/AW_M04HE_XU_INTERSTITIAL_NITRATE_RATE.md) — original_machine; Environmental Science & Technology 58:22298–22311; accepted null.
+- [AW-G03IQ](docs/AW_G03IQ_ISLAM_RICE_VALIDATION_FIXED_INPUT.md) — special_applied_agriculture; Journal of Water and Climate Change jwc2026391; accepted null.
+- [AW-G03IR](docs/AW_G03IR_MIDDLETON_CROP_CUT_FREQUENCY_SERVICE.md) — special_applied_agriculture; Tropical Grasslands 16:112–117; accepted null.

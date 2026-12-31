@@ -1,0 +1,32 @@
+{
+  "id": "AW-G03IR",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "C. H. Middleton (1982)",
+  "source": "https://www.tropicalgrasslands.info/public/journals/4/Historic/Tropical%20Grasslands%20Journal%20archive/Abstracts/Vol_15_1981/Abs_16_03_82_pp112_117.html",
+  "publisher": "Tropical Grasslands 16:112–117",
+  "rights": "Factual paraphrase only; reuse license not established, no source text or images reproduced.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "period_weeks": 48,
+  "periods": 2,
+  "cut_intervals_weeks": [
+    3,
+    6,
+    12
+  ],
+  "pangola_stoloniferous_heights_first_cm": [
+    5,
+    10,
+    15
+  ],
+  "all_heights_second_cm": [
+    5,
+    10,
+    20
+  ],
+  "actual_cuts": null,
+  "metered_irrigation_L": null,
+  "actual_AWG_L": null,
+  "accepted": null
+}
