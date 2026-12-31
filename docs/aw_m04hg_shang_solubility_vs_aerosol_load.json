@@ -1,0 +1,26 @@
+{
+  "id": "AW-M04HG",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Tao Shang, Lingdong Kong, Jianhua Qi (2024)",
+  "source": "https://doi.org/10.1016/j.marpolbul.2024.116711",
+  "publisher": "Marine Pollution Bulletin 206:116711",
+  "rights": "Factual paraphrase only; reuse license not established, no source text or images reproduced.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "fog_air_conc_ratio": [
+    0.28,
+    0.56
+  ],
+  "fog_haze_solubility_change_pct": [
+    4,
+    193
+  ],
+  "dry_deposition_share_pct": [
+    56,
+    89
+  ],
+  "actual_liquid_conc": null,
+  "actual_qualified_L": null,
+  "accepted": null
+}

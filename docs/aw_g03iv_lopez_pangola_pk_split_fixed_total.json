@@ -1,0 +1,24 @@
+{
+  "id": "AW-G03IV",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Abel Avila Lopez, Gonzalo Ocampo (1977)",
+  "source": "https://uknowledge.uky.edu/igc/1977/sess7/46/",
+  "publisher": "International Grassland Congress proceedings session7 paper46",
+  "rights": "Factual paraphrase only; reuse license not established, no source text or images reproduced.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "study_years": 3,
+  "PK_splits": [
+    1,
+    2,
+    4,
+    6
+  ],
+  "P2O5_kg_ha_year": 200,
+  "K2O_kg_ha_year": 250,
+  "N_kg_ha_cut": 75,
+  "actual_irrigation_L": null,
+  "actual_AWG_L": null,
+  "accepted": null
+}

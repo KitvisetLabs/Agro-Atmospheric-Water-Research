@@ -1,0 +1,35 @@
+{
+  "id": "AW-G03IU",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Haotian Chen, Yunyi Gu, Shengkai Yang, Xiaohan Zhong, Meijie Jia, Wei Cai, Kuanyu Zhu, Junfei Gu, Kaifeng Huang, Hao Zhang, Zhiqin Wang, Zujian Zhang, Lijun Liu, Jianhua Zhang, Weiyang Zhang (2026)",
+  "source": "https://doi.org/10.1016/j.jia.2026.02.015",
+  "publisher": "Journal of Integrative Agriculture 25:3595–3608",
+  "rights": "Open-access Creative Commons subtype not reconfirmed; factual paraphrase.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "years": [
+    2023,
+    2024
+  ],
+  "grain_gain_pct": [
+    18.7,
+    13.4
+  ],
+  "head_rice_gain_pct": [
+    23.1,
+    24.6
+  ],
+  "biochar_t_ha": 10,
+  "threshold_kPa": [
+    -10,
+    -15
+  ],
+  "depth_cm": [
+    15,
+    20
+  ],
+  "actual_irrigation_L": null,
+  "actual_AWG_L": null,
+  "accepted": null
+}

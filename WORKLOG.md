@@ -2430,3 +2430,12 @@ Four original machine evidence packets and two additional agricultural service p
 - [AW-M04HF](docs/AW_M04HF_NAPOLITANO_FILTERED_ELEMENT_SCOPE.md) — original_machine; Atmospheric Environment 384:122327; accepted null.
 - [AW-G03IS](docs/AW_G03IS_ZENG_RICE_CONTROL_SAVING_SCOPE.md) — special_applied_agriculture; Agricultural Water Management 280:108216; accepted null.
 - [AW-G03IT](docs/AW_G03IT_LADEIRA_IRRIGATION_FERTILIZER_INTERACTION.md) — special_applied_agriculture; Revista Ceres 13(74):105–116; accepted null.
+
+### R197 — independent machine and applied agricultural source gates
+Four original machine evidence packets and two additional agricultural service packets, no duplication; each retains separate evidence and acceptance null. R163 correction and R179–R196 source contradictions remain historical and unresolved as documented.
+- [AW-M01HT](docs/AW_M01HT_HAN_MICROFIBER_RATE_BASELINE.md) — original_machine; Small 22:e09852; accepted null.
+- [AW-M02HV](docs/AW_M02HV_GOUDARZI_CONDENSATE_STORAGE_SCOPE.md) — original_machine; Applied Thermal Engineering 300:131291; accepted null.
+- [AW-M03HZ](docs/AW_M03HZ_DONG_BIOMASS_SORBENT_ELECTRICAL_SEPARATION.md) — original_machine; Chemical Engineering Journal 550:184570; accepted null.
+- [AW-M04HG](docs/AW_M04HG_SHANG_SOLUBILITY_VS_AEROSOL_LOAD.md) — original_machine; Marine Pollution Bulletin 206:116711; accepted null.
+- [AW-G03IU](docs/AW_G03IU_CHEN_RICE_BIOCHAR_QUALITY_CONFOUND.md) — special_applied_agriculture; Journal of Integrative Agriculture 25:3595–3608; accepted null.
+- [AW-G03IV](docs/AW_G03IV_LOPEZ_PANGOLA_PK_SPLIT_FIXED_TOTAL.md) — special_applied_agriculture; International Grassland Congress proceedings session7 paper46; accepted null.

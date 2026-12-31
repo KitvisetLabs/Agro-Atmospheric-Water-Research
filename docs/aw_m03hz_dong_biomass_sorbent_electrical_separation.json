@@ -1,0 +1,34 @@
+{
+  "id": "AW-M03HZ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Xiaopu Dong, Qizhao Shao, Qiyu Liu, Xueqing Qiu, Jinhao Huang, Dafeng Zheng (2026)",
+  "source": "https://doi.org/10.1016/j.cej.2026.184570",
+  "publisher": "Chemical Engineering Journal 550:184570",
+  "rights": "Factual paraphrase only; reuse license not established, no source text or images reproduced.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "LiCl_mass_pct": [
+    48.44,
+    17.03
+  ],
+  "uptake_g_g": [
+    1.35,
+    2.1,
+    5.92,
+    0.47
+  ],
+  "RH_pct": [
+    30,
+    60,
+    90,
+    7
+  ],
+  "yield_L_m2_day": 2.56,
+  "voltage_mV": 65,
+  "current_mA": 14.5,
+  "measured_simultaneously": false,
+  "actual_electrical_power_W": null,
+  "actual_qualified_L": null,
+  "accepted": null
+}

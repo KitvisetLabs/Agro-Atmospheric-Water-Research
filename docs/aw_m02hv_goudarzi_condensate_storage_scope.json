@@ -1,0 +1,19 @@
+{
+  "id": "AW-M02HV",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Koorosh Goudarzi (2026)",
+  "source": "https://doi.org/10.1016/j.applthermaleng.2026.131291",
+  "publisher": "Applied Thermal Engineering 300:131291",
+  "rights": "Factual paraphrase only; reuse license not established, no source text or images reproduced.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "lab_stored_kJ": 163.035,
+  "lab_max_temp_reduction_C": 3.4,
+  "model_facility_TR": 500,
+  "model_saving_pct": 44.6,
+  "model_payback_years": 1.8,
+  "actual_facility_saving": null,
+  "actual_qualified_L": null,
+  "accepted": null
+}
