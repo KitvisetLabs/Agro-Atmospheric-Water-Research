@@ -1,0 +1,18 @@
+{
+  "id": "AW-M04GM",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Hu, Yin and Chen (2019; online 2018)",
+  "source": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2018JD029453",
+  "publisher": "JGR Atmospheres primary model paper DOI 10.1029/2018JD029453 §3 Fig8",
+  "rights": "Factual paraphrase only; reuse license not established; no article text or figures reproduced.",
+  "access": "2026-12-31 ICT",
+  "partition": "original_machine",
+  "source_modeled_ph_per_s": 0.0036,
+  "source_drop_min_um": 20,
+  "synthetic_interval_s": 60,
+  "conditional_ph_change": 0.216,
+  "conditional_h_activity_ratio": 0.6081350012787179,
+  "actual_assay": null,
+  "accepted": null
+}

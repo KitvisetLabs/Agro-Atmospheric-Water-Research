@@ -1914,3 +1914,12 @@ Four original machine evidence packets and two additional agricultural service p
 - [AW-M04GL](docs/AW_M04GL_MOORE_MULTISTAGE_CLOUD_CONCENTRATION_BOUNDARY.md) — original_machine; Atmospheric Environment primary abstract DOI 10.1016/j.atmosenv.2003.12.013; accepted null.
 - [AW-G03HE](docs/AW_G03HE_TABBAL_RICE_WATER_INPUT_PRODUCTIVITY_SCOPE.md) — special_applied_agriculture; Agricultural Water Management primary abstract DOI 10.1016/S0378-3774(02)00007-0; accepted null.
 - [AW-G03HF](docs/AW_G03HF_PARADA_1962_MIXED_PANGOLA_N_BOUNDARY.md) — special_applied_agriculture; Primary departmental annual report p13 Table5, 184-day Parada trial; accepted null.
+
+### R177 — independent machine and applied agricultural source gates
+Four original machine evidence packets and two additional agricultural service packets, no duplication; each retains separate evidence and acceptance null.
+- [AW-M01GZ](docs/AW_M01GZ_ZHANG_SPINE_HARP_SCALE_SEPARATION.md) — original_machine; Chemical Engineering Journal primary indexed abstract DOI 10.1016/j.cej.2025.166738; accepted null.
+- [AW-M02HB](docs/AW_M02HB_ALI_CONDENSATE_REGRESSION_DOMAIN_CONTROL.md) — original_machine; Author-uploaded primary article Global Science and Technology Journal 6(3):44–56 p54 Eq3/Table1; accepted null.
+- [AW-M03HF](docs/AW_M03HF_GOLDSWORTHY_SORPTION_HEAT_SCOPE.md) — original_machine; Microporous and Mesoporous Materials primary abstract DOI 10.1016/j.micromeso.2014.04.046; accepted null.
+- [AW-M04GM](docs/AW_M04GM_HU_MODELED_CLOUD_PH_RATE_BOUNDARY.md) — original_machine; JGR Atmospheres primary model paper DOI 10.1029/2018JD029453 §3 Fig8; accepted null.
+- [AW-G03HG](docs/AW_G03HG_MISHRA_RICE_SHALLOW_GROUNDWATER_SCOPE.md) — special_applied_agriculture; Agricultural Water Management primary indexed abstract DOI 10.1016/0378-3774(90)90045-Z; accepted null.
+- [AW-G03HH](docs/AW_G03HH_AYR_PANGOLA_MILK_STOCKING_DENOMINATORS.md) — special_applied_agriculture; Primary departmental research report Table1 p220; accepted null.

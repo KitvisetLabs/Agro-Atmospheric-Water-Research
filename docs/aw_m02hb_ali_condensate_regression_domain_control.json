@@ -1,0 +1,39 @@
+{
+  "id": "AW-M02HB",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Md. Arafat Ali, Sumaiya Saifur and Muhammad Ashraf Ali (2018)",
+  "source": "https://www.researchgate.net/publication/328365864_Quantification_of_Condensate_Water_Generated_from_Air_Conditioning_System",
+  "publisher": "Author-uploaded primary article Global Science and Technology Journal 6(3):44–56 p54 Eq3/Table1",
+  "rights": "Factual paraphrase only; reuse license not established; no article text or figures reproduced.",
+  "access": "2026-12-31 ICT",
+  "partition": "original_machine",
+  "source_train_sets": 8,
+  "source_held_sets": 6,
+  "source_observations": 54,
+  "source_r2": 0.766753458,
+  "source_coeff": [
+    30.5,
+    5,
+    -0.35
+  ],
+  "synthetic_t_c": 5,
+  "synthetic_h_pp": 10,
+  "synthetic_elapsed_min": [
+    30,
+    60,
+    1200
+  ],
+  "synthetic_raw_ml_per_ton": [
+    192,
+    181.5,
+    -217.5
+  ],
+  "synthetic_nonnegative_guard_ml_per_ton": [
+    192,
+    181.5,
+    0
+  ],
+  "actual_prediction": null,
+  "accepted": null
+}

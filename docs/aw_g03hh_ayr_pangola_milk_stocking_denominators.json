@@ -1,0 +1,39 @@
+{
+  "id": "AW-G03HH",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Queensland Agricultural Journal / Ayr Research Station (1979)",
+  "source": "https://era.daf.qld.gov.au/14086/1/Vol_105NS_No_3.pdf#page=30",
+  "publisher": "Primary departmental research report Table1 p220",
+  "rights": "Factual paraphrase only; reuse license not established; no article text or figures reproduced.",
+  "access": "2026-12-31 ICT",
+  "partition": "special_applied_agriculture",
+  "source_stocking_cows_ha": [
+    5.9,
+    7.9
+  ],
+  "source_milk_l_ha": [
+    22067,
+    15808,
+    25163,
+    19851
+  ],
+  "source_milk_l_cow": [
+    3740,
+    2679,
+    3185,
+    2513
+  ],
+  "conditional_stocking_from_ratios": [
+    5.9002673796791445,
+    5.900709219858156,
+    7.900470957613814,
+    7.899323517707919
+  ],
+  "source_irrigation_interval_weeks": [
+    2,
+    3
+  ],
+  "actual_irrigation_l": null,
+  "accepted": null
+}

@@ -1,0 +1,19 @@
+{
+  "id": "AW-M01GZ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Zhang, Li and Guo (2025)",
+  "source": "https://www.sciencedirect.com/science/article/pii/S138589472507576X",
+  "publisher": "Chemical Engineering Journal primary indexed abstract DOI 10.1016/j.cej.2025.166738",
+  "rights": "Factual paraphrase only; reuse license not established; no article text or figures reproduced.",
+  "access": "2026-12-31 ICT",
+  "partition": "original_machine",
+  "source_single_fiber_increase_pct": 305,
+  "source_system_rate_kg_m2_h": 17.5,
+  "source_wind_limit_m_s": 2,
+  "conditional_single_multiplier": 4.05,
+  "synthetic_area_m2": 0.04,
+  "conditional_kg_h": 0.7,
+  "actual_system_baseline": null,
+  "accepted": null
+}

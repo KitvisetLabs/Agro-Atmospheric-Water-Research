@@ -1,0 +1,35 @@
+{
+  "id": "AW-M03HF",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "M. J. Goldsworthy (2014)",
+  "source": "https://www.sciencedirect.com/science/article/pii/S1387181114002340",
+  "publisher": "Microporous and Mesoporous Materials primary abstract DOI 10.1016/j.micromeso.2014.04.046",
+  "rights": "Factual paraphrase only; reuse license not established; no article text or figures reproduced.",
+  "access": "2026-12-31 ICT",
+  "partition": "original_machine",
+  "source_temp_c": [
+    20,
+    160
+  ],
+  "source_pressure_mbar": [
+    1,
+    500
+  ],
+  "source_heat_factor": [
+    1,
+    1.6
+  ],
+  "source_minimum_relative_uptake": 0.1,
+  "synthetic_vaporization_kj_kg": 2450,
+  "conditional_sorption_heat_kj_kg": [
+    2450,
+    3920
+  ],
+  "conditional_kwh_kg": [
+    0.6805555555555556,
+    1.0888888888888888
+  ],
+  "actual_regeneration_kwh_l": null,
+  "accepted": null
+}

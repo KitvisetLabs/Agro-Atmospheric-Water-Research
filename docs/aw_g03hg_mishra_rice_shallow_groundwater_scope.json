@@ -1,0 +1,32 @@
+{
+  "id": "AW-G03HG",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Mishra, Rathore and Pant (1990)",
+  "source": "https://www.sciencedirect.com/science/article/abs/pii/037837749090045Z",
+  "publisher": "Agricultural Water Management primary indexed abstract DOI 10.1016/0378-3774(90)90045-Z",
+  "rights": "Factual paraphrase only; reuse license not established; no article text or figures reproduced.",
+  "access": "2026-12-31 ICT",
+  "partition": "special_applied_agriculture",
+  "source_crop_yield_q_ha": [
+    55,
+    60
+  ],
+  "source_wue_kg_ha_mm": [
+    3.21,
+    3.67
+  ],
+  "source_groundwater_rel_increase_pct": 27.1,
+  "conditional_yield_kg_ha": [
+    5500,
+    6000
+  ],
+  "conditional_wue_kg_m3": [
+    0.321,
+    0.367
+  ],
+  "synthetic_medium_groundwater_mm": 100,
+  "synthetic_shallow_groundwater_mm": 127.1,
+  "actual_awg_irrigation_l": null,
+  "accepted": null
+}
