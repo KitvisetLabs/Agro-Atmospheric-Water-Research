@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "71da99e64f51074a56000be77f765d382a5958ae",
-  "coverage": "735 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "0adf71a48d20f697a013d084ae0e2e83de358e94",
+  "coverage": "740 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -8834,6 +8834,66 @@
       ],
       "scripts": [
         "scripts/aw_g03dz_ban_thum_rice_stage_dew_supplement_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01EX",
+      "program": "AW-M01",
+      "document": "docs/AW_M01EX_CASALLAS_BARLEY_FODDER_OUTPUT_SCOPE.md",
+      "records": [
+        "docs/aw_m01ex_casallas_barley_fodder_output_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01ex_casallas_barley_fodder_output_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02EZ",
+      "program": "AW-M02",
+      "document": "docs/AW_M02EZ_CASALLAS_BARLEY_FODDER_SEC_SCOPE.md",
+      "records": [
+        "docs/aw_m02ez_casallas_barley_fodder_sec_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02ez_casallas_barley_fodder_sec_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03FD",
+      "program": "AW-M03",
+      "document": "docs/AW_M03FD_CASALLAS_HYDRO_CROP_WATER_ORIGIN_SCOPE.md",
+      "records": [
+        "docs/aw_m03fd_casallas_hydro_crop_water_origin_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03fd_casallas_hydro_crop_water_origin_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04EK",
+      "program": "AW-M04",
+      "document": "docs/AW_M04EK_CASALLAS_USE_QUALIFICATION_SCOPE.md",
+      "records": [
+        "docs/aw_m04ek_casallas_use_qualification_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04ek_casallas_use_qualification_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03EA",
+      "program": "AW-G03",
+      "document": "docs/AW_G03EA_RD41_RICE_IRRIGATION_DENOMINATOR_FODDER_COMPARATOR.md",
+      "records": [
+        "docs/aw_g03ea_rd41_rice_irrigation_denominator_fodder_comparator.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03ea_rd41_rice_irrigation_denominator_fodder_comparator.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -23654,6 +23714,141 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01ex_casallas_barley_fodder_output_scope.json",
+      "blob": "3c7792a80f714395a1d7111cfa249f241ea288ac",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "reported_test_count_total",
+        "reported_sites",
+        "reported_species",
+        "reported_mL_h",
+        "reported_RH_pct",
+        "reported_air_degC",
+        "reported_assumed_water_L_kg",
+        "reported_fraction_pct",
+        "conditional_24h_L",
+        "conditional_168h_L",
+        "conditional_fraction_pct",
+        "actual_measured_168h",
+        "actual_pangola_water_replacement",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02ez_casallas_barley_fodder_sec_scope.json",
+      "blob": "e5fb3c152e965ec893fc3806a03d6c83e963320f",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "reported_paired_mL_h",
+        "reported_paired_power_W",
+        "conditional_kWh_raw_L",
+        "conditional_168h_electric_kWh",
+        "illustrative_tariff_THB_kWh",
+        "conditional_electricity_only_THB_raw_L",
+        "actual_wall_energy",
+        "actual_lcow",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03fd_casallas_hydro_crop_water_origin_scope.json",
+      "blob": "4f9ba06ef4a48c2c258d6602177217a962de7422",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "reported_enclosed_crop_and_water_recycling",
+        "illustrative_same_gross_condensate_L",
+        "synthetic_recovered_crop_water_L",
+        "synthetic_external_origin_residual_L",
+        "synthetic_net_origin_ratio",
+        "actual_molecular_origin",
+        "actual_displaced_external_makeup_L",
+        "actual_local_qualified_water",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04ek_casallas_use_qualification_scope.json",
+      "blob": "2f418f63848cee9216a24de69265d535b358bd3e",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "reported_test_count_total",
+        "reported_sites_count",
+        "illustrative_possible_nonzero_site_allocations",
+        "conditional_equal_split_only",
+        "actual_site_sample_counts",
+        "actual_end_use_water_quality_panel",
+        "actual_human_consumption_clearance",
+        "actual_pangola_rice_irrigation_clearance",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03ea_rd41_rice_irrigation_denominator_fodder_comparator.json",
+      "blob": "478b7c93be3cd3ff3fcc91b2e2cfc7b545eafcfa",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "rice_source",
+        "reported_preproof_table3_I_m3_ha",
+        "reported_preproof_table3_R_mm",
+        "reported_final_abstract_water_m3_ha",
+        "conditional_I_plus_R_m3_ha",
+        "conditional_I_plus_R_minus_abstract_m3_ha",
+        "conditional_implied_R_mm",
+        "conditional_table_I_saving_pct",
+        "conditional_table_AWD_I_L_rai",
+        "prior_Pangola_pumped_event_L_rai",
+        "illustrative_share",
+        "conditional_share_L_rai",
+        "conditional_fodder_best_168h_raw_L",
+        "conditional_cross_context_168h_equivalents",
+        "actual_rain_scope",
+        "actual_local_water_deficit",
+        "actual_qualified_AWG_supply",
+        "actual_lcow",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -25870,6 +26065,21 @@
     "scripts/aw_m04ej_tomaszkiewicz_dew_soil_endpoint_scope.test.mjs": "b0a217e15f3d56bca2af9fb37a85758aa5b2d49b",
     "docs/AW_G03DZ_BAN_THUM_RICE_STAGE_DEW_SUPPLEMENT_SCOPE.md": "e518d384768f35750b83b541c20f383f91633759",
     "docs/aw_g03dz_ban_thum_rice_stage_dew_supplement_scope.json": "ff2b2506e5a936cd90839a4d8bc2f13ae3236845",
-    "scripts/aw_g03dz_ban_thum_rice_stage_dew_supplement_scope.test.mjs": "97f747132e3c1a8aab4937b062e149c7fecdee80"
+    "scripts/aw_g03dz_ban_thum_rice_stage_dew_supplement_scope.test.mjs": "97f747132e3c1a8aab4937b062e149c7fecdee80",
+    "docs/AW_M01EX_CASALLAS_BARLEY_FODDER_OUTPUT_SCOPE.md": "db37c18851179eebd59e7c3fb95013175e88ab9f",
+    "docs/aw_m01ex_casallas_barley_fodder_output_scope.json": "3c7792a80f714395a1d7111cfa249f241ea288ac",
+    "scripts/aw_m01ex_casallas_barley_fodder_output_scope.test.mjs": "c908e0b1b72fd36fc21cb5890837d0063377b6b5",
+    "docs/AW_M02EZ_CASALLAS_BARLEY_FODDER_SEC_SCOPE.md": "f0f2faae636686b69b216618c4954ee56ed8a259",
+    "docs/aw_m02ez_casallas_barley_fodder_sec_scope.json": "e5fb3c152e965ec893fc3806a03d6c83e963320f",
+    "scripts/aw_m02ez_casallas_barley_fodder_sec_scope.test.mjs": "ee05ff0b36912aa3809041d4fc171b4bd1ae0058",
+    "docs/AW_M03FD_CASALLAS_HYDRO_CROP_WATER_ORIGIN_SCOPE.md": "80d979ce1864f39b0c32710fdcf2f5d566d20746",
+    "docs/aw_m03fd_casallas_hydro_crop_water_origin_scope.json": "4f9ba06ef4a48c2c258d6602177217a962de7422",
+    "scripts/aw_m03fd_casallas_hydro_crop_water_origin_scope.test.mjs": "ffa4e7fcea2ebbcfc64702729995371f8395a44b",
+    "docs/AW_M04EK_CASALLAS_USE_QUALIFICATION_SCOPE.md": "b37be5fb31a2a7264482681f2cace4c6c189e367",
+    "docs/aw_m04ek_casallas_use_qualification_scope.json": "2f418f63848cee9216a24de69265d535b358bd3e",
+    "scripts/aw_m04ek_casallas_use_qualification_scope.test.mjs": "cbe484900981eadf6de213042121efb63dceef8e",
+    "docs/AW_G03EA_RD41_RICE_IRRIGATION_DENOMINATOR_FODDER_COMPARATOR.md": "33e35352af71a747b4faf62014c690110de0972f",
+    "docs/aw_g03ea_rd41_rice_irrigation_denominator_fodder_comparator.json": "478b7c93be3cd3ff3fcc91b2e2cfc7b545eafcfa",
+    "scripts/aw_g03ea_rd41_rice_irrigation_denominator_fodder_comparator.test.mjs": "6048af1cb5c51e999ae77cff944c60978f6c50ea"
   }
 }
