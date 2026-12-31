@@ -1,0 +1,15 @@
+{
+  "id": "AW-M01HU",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Xinyue Peng, Jinping Zhang, Peibo Du, Chuan Zeng, Xiaoyan Li, Chengcheng Li, Yangfang Cai, Yating Ji, Zaisheng Cai (2026)",
+  "source": "https://doi.org/10.1002/adfm.79148",
+  "publisher": "Advanced Functional Materials 36:e79148",
+  "rights": "Factual paraphrase and original arithmetic only; reuse license not confirmed.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "rate_mg_cm2_h": 3663.9,
+  "synthetic_cm2": 10,
+  "actual_collection_L": null,
+  "accepted": null
+}

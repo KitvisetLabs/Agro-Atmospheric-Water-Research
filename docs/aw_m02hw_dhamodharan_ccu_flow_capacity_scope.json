@@ -1,0 +1,27 @@
+{
+  "id": "AW-M02HW",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Palanisamy Dhamodharan, A.K. Bakthavatsalam, Santhosh Kumar Annamalai, Rajendran Prabakaran, Sung Chul Kim (2024)",
+  "source": "https://doi.org/10.1007/s10973-024-12923-0",
+  "publisher": "Journal of Thermal Analysis and Calorimetry 149:3303–3316",
+  "rights": "Factual paraphrase and original arithmetic only; reuse license not confirmed.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "cooling_kW": [
+    115,
+    175
+  ],
+  "condensate_L_h": [
+    23,
+    35
+  ],
+  "water_C": [
+    15,
+    10
+  ],
+  "cabin_m3": 6,
+  "actual_wall_kWh": null,
+  "actual_qualified_L": null,
+  "accepted": null
+}

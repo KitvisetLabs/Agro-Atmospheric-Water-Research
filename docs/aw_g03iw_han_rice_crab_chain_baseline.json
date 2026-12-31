@@ -1,0 +1,18 @@
+{
+  "id": "AW-G03IW",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Hongwei Han, Taotao Chen, Daocai Chi, Yijian Tong, Haixia Liu, Feng Zhang, Yikui Bai (2026)",
+  "source": "https://doi.org/10.1016/j.agee.2026.110477",
+  "publisher": "Agriculture, Ecosystems & Environment 408:110477",
+  "rights": "Factual paraphrase and original arithmetic only; reuse license not confirmed.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "RC_CF_vs_RM_CF_ratio": 1.147,
+  "RC_AWD_vs_RC_CF_ratio": 0.8281,
+  "reported_WUE_gain": 1.1428,
+  "field_years": 3,
+  "ditch_area_pct": 5.79,
+  "actual_AWG_L": null,
+  "accepted": null
+}

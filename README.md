@@ -2103,3 +2103,12 @@ Four original machine evidence packets and two additional agricultural service p
 - [AW-M04HG](docs/AW_M04HG_SHANG_SOLUBILITY_VS_AEROSOL_LOAD.md) — original_machine; Marine Pollution Bulletin 206:116711; accepted null.
 - [AW-G03IU](docs/AW_G03IU_CHEN_RICE_BIOCHAR_QUALITY_CONFOUND.md) — special_applied_agriculture; Journal of Integrative Agriculture 25:3595–3608; accepted null.
 - [AW-G03IV](docs/AW_G03IV_LOPEZ_PANGOLA_PK_SPLIT_FIXED_TOTAL.md) — special_applied_agriculture; International Grassland Congress proceedings session7 paper46; accepted null.
+
+### R198 — independent machine and applied agricultural source gates
+Four original machine evidence packets and two additional agricultural service packets, no duplication; each retains separate evidence and acceptance null. R163 correction and R179–R197 discrepancies remain historical.
+- [AW-M01HU](docs/AW_M01HU_PENG_JANUS_FABRIC_RATE.md) — original_machine; Advanced Functional Materials 36:e79148; accepted null.
+- [AW-M02HW](docs/AW_M02HW_DHAMODHARAN_CCU_FLOW_CAPACITY_SCOPE.md) — original_machine; Journal of Thermal Analysis and Calorimetry 149:3303–3316; accepted null.
+- [AW-M03IA](docs/AW_M03IA_NARYSHKINA_WASTE_POLYMER_UPTAKE.md) — original_machine; Chem Circularity 100175; accepted null.
+- [AW-M04HH](docs/AW_M04HH_GIORIO_NAMIBIA_PHASE_RATIO.md) — original_machine; Atmospheric Chemistry and Physics 25:16107–16125; accepted null.
+- [AW-G03IW](docs/AW_G03IW_HAN_RICE_CRAB_CHAIN_BASELINE.md) — special_applied_agriculture; Agriculture, Ecosystems & Environment 408:110477; accepted null.
+- [AW-G03IX](docs/AW_G03IX_LUH_PANGOLA_HSINHUA_CUT_COUNT.md) — special_applied_agriculture; Joint Commission on Rural Reconstruction Animal Industry Series No.6, Table3 printed24; accepted null.

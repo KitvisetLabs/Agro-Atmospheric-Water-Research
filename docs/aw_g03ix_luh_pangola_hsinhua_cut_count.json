@@ -1,0 +1,28 @@
+{
+  "id": "AW-G03IX",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "T. H. Luh, C. Huang, Howard W. Ream (1961)",
+  "source": "https://www.moa.gov.tw/redirect_files.php?file_name=vAtQWGEqualWGEqualbqrMluIwPmwPp1yFBz&link=H0KDfU8eocdJwgguyw4l7w9IHro4Lzebf3qIO8QWGEqualWGEqualSy2CPfwoEIlKDfcdK6aMjPwSkZ7Qo679mh6MugyzbKWGPlusHL#page=29",
+  "publisher": "Joint Commission on Rural Reconstruction Animal Industry Series No.6, Table3 printed24",
+  "rights": "Factual paraphrase and original arithmetic only; reuse license not confirmed.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "year_DM_kg_ha": [
+    24074,
+    18323
+  ],
+  "cuts": [
+    4,
+    5
+  ],
+  "printed_annual_mean": 21199,
+  "annual_climatology_mm": 1750,
+  "N_kg_ha": [
+    130,
+    100
+  ],
+  "actual_irrigation_L": null,
+  "actual_AWG_L": null,
+  "accepted": null
+}

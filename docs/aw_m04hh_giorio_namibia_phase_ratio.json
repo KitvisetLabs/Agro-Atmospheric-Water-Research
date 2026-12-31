@@ -1,0 +1,29 @@
+{
+  "id": "AW-M04HH",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Chiara Giorio et al. (2025)",
+  "source": "https://doi.org/10.5194/acp-25-16107-2025",
+  "publisher": "Atmospheric Chemistry and Physics 25:16107–16125",
+  "rights": "CC BY 4.0, factual paraphrase.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "fog_samples": 9,
+  "episodes": 5,
+  "seawater_samples": 2,
+  "filter_um": 0.22,
+  "metals": [
+    "Al",
+    "Fe",
+    "Cu",
+    "Ni"
+  ],
+  "max_air_equiv_ratio": [
+    4.7,
+    17,
+    5,
+    6.5
+  ],
+  "actual_qualified_L": null,
+  "accepted": null
+}
