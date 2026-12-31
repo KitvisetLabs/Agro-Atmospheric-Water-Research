@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "ee9e94eebbe6bb6b8af76cd56f44e9226a999922",
-  "coverage": "915 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "90fea25de89333bc57f1becf9484932985c70c94",
+  "coverage": "921 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -11035,6 +11035,84 @@
       ],
       "scripts": [
         "scripts/aw_g03fr_pangola_rainfall_seasonal_confound.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01GF",
+      "program": "AW-M01",
+      "document": "docs/AW_M01GF_FOG_MESH_RANGE_COST_BREAK_EVEN.md",
+      "records": [
+        "docs/aw_m01gf_fog_mesh_range_cost_break_even.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01gf_fog_mesh_range_cost_break_even.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02GH",
+      "program": "AW-M02",
+      "document": "docs/AW_M02GH_CONDENSATE_OPERATING_DAY_DENOMINATOR.md",
+      "records": [
+        "docs/aw_m02gh_condensate_operating_day_denominator.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02gh_condensate_operating_day_denominator.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03GL",
+      "program": "AW-M03",
+      "document": "docs/AW_M03GL_PACKED_BED_AIR_GRADIENT_BOUND.md",
+      "records": [
+        "docs/aw_m03gl_packed_bed_air_gradient_bound.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03gl_packed_bed_air_gradient_bound.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04FS",
+      "program": "AW-M04",
+      "document": "docs/AW_M04FS_FOG_SULFUR_SPECIATION_LOAD.md",
+      "records": [
+        "docs/aw_m04fs_fog_sulfur_speciation_load.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04fs_fog_sulfur_speciation_load.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03FS",
+      "program": "AW-G03",
+      "document": "docs/AW_G03FS_RICE_PUMP_CARBON_BASELINE.md",
+      "records": [
+        "docs/aw_g03fs_rice_pump_carbon_baseline.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03fs_rice_pump_carbon_baseline.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03FT",
+      "program": "AW-G03",
+      "document": "docs/AW_G03FT_PANGOLA_TDN_NOT_DRY_HARVEST.md",
+      "records": [
+        "docs/aw_g03ft_pangola_tdn_not_dry_harvest.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03ft_pangola_tdn_not_dry_harvest.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -30391,6 +30469,137 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01gf_fog_mesh_range_cost_break_even.json",
+      "blob": "9f0a235444c7ef267e2a5bc785780d1c2bb4f780",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "eff_2D_pct",
+        "eff_3D_pct",
+        "permeability_L_m2_s",
+        "pressure_test_Pa",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02gh_condensate_operating_day_denominator.json",
+      "blob": "b2013614741306be95182fa1f74f2e1ff166521f",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "units",
+        "rated_capacity_BTU_h",
+        "week3_L",
+        "week3_days",
+        "week6_L",
+        "week6_days",
+        "week7_L",
+        "week7_days",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03gl_packed_bed_air_gradient_bound.json",
+      "blob": "21fc99c5753b3a535b5b84b5f43e72552a123e82",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "reported_air_moisture_g_kg",
+        "synthetic_air_kg",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04fs_fog_sulfur_speciation_load.json",
+      "blob": "dc4006006d3629c00cff7429a428b7401a5af55a",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "sulfate_uM",
+        "S_IV_uM",
+        "nitrate_uM",
+        "ammonium_uM",
+        "pH_range",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03fs_rice_pump_carbon_baseline.json",
+      "blob": "62efa15ac92b235e6f1dd6b8519393029638746f",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "pump_irrigation_tCO2e_t",
+        "gravity_irrigation_tCO2e_t",
+        "pump_wet2021_total",
+        "gravity_wet2021_total",
+        "pump_factor_kgCO2e_m3",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03ft_pangola_tdn_not_dry_harvest.json",
+      "blob": "7a067a3b7151c70fe251087e491ee41f6f74f46f",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "trial_days",
+        "common_TDN_lb_acre",
+        "giant_TDN_lb_acre",
+        "signal_TDN_lb_acre",
+        "rain_in",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -33147,7 +33356,25 @@
     "scripts/aw_g03fq_rice_irrigation_vs_consumptive_denominator.test.mjs": "1e6a01dc7373e4148e9198408bb4d27020809591",
     "docs/aw_g03fr_pangola_rainfall_seasonal_confound.json": "5bae122cf3f661e80e2f35ec451b2ad6d0919640",
     "docs/AW_G03FR_PANGOLA_RAINFALL_SEASONAL_CONFOUND.md": "846d4ab670eebb0bea8fa5733daa32c59f3b75f7",
-    "scripts/aw_g03fr_pangola_rainfall_seasonal_confound.test.mjs": "1657c756f43b92f1b0a6466a6ec73eab37e70c52"
+    "scripts/aw_g03fr_pangola_rainfall_seasonal_confound.test.mjs": "1657c756f43b92f1b0a6466a6ec73eab37e70c52",
+    "docs/aw_m01gf_fog_mesh_range_cost_break_even.json": "9f0a235444c7ef267e2a5bc785780d1c2bb4f780",
+    "docs/AW_M01GF_FOG_MESH_RANGE_COST_BREAK_EVEN.md": "2c52a79a6541003368a7f8d6fa9472a8f7da4b2e",
+    "scripts/aw_m01gf_fog_mesh_range_cost_break_even.test.mjs": "d51087cc8a60a95f0902016b2d389a0810fa8e1d",
+    "docs/aw_m02gh_condensate_operating_day_denominator.json": "b2013614741306be95182fa1f74f2e1ff166521f",
+    "docs/AW_M02GH_CONDENSATE_OPERATING_DAY_DENOMINATOR.md": "1312fd2bac25d1abb0bc1a30ab1de910b8d45a4b",
+    "scripts/aw_m02gh_condensate_operating_day_denominator.test.mjs": "2a4714f1abcfdafff6860c79929023f6c12aaa5b",
+    "docs/aw_m03gl_packed_bed_air_gradient_bound.json": "21fc99c5753b3a535b5b84b5f43e72552a123e82",
+    "docs/AW_M03GL_PACKED_BED_AIR_GRADIENT_BOUND.md": "fd525eda399680431c2563d7380db689d71cc68a",
+    "scripts/aw_m03gl_packed_bed_air_gradient_bound.test.mjs": "c361669b179ed19f469501c90cc6d0548b637615",
+    "docs/aw_m04fs_fog_sulfur_speciation_load.json": "dc4006006d3629c00cff7429a428b7401a5af55a",
+    "docs/AW_M04FS_FOG_SULFUR_SPECIATION_LOAD.md": "ed865fd3108b39d8cc6b6a80b204908ffd9ee19c",
+    "scripts/aw_m04fs_fog_sulfur_speciation_load.test.mjs": "8869c46e464a163ab849e300cddc8c407f7e2d0e",
+    "docs/aw_g03fs_rice_pump_carbon_baseline.json": "62efa15ac92b235e6f1dd6b8519393029638746f",
+    "docs/AW_G03FS_RICE_PUMP_CARBON_BASELINE.md": "3b91c922e93a472ba1dc62e193bef225fd1e2dcc",
+    "scripts/aw_g03fs_rice_pump_carbon_baseline.test.mjs": "5b378c49151818742dcfb87c50a9cc1997baa2f9",
+    "docs/aw_g03ft_pangola_tdn_not_dry_harvest.json": "7a067a3b7151c70fe251087e491ee41f6f74f46f",
+    "docs/AW_G03FT_PANGOLA_TDN_NOT_DRY_HARVEST.md": "09850316f669a266fe94c9cba9f93d095d821b7e",
+    "scripts/aw_g03ft_pangola_tdn_not_dry_harvest.test.mjs": "64e7bb13aff78eec20f052d42ea78b063d25def8"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -33237,6 +33464,19 @@
     "special_applied_agriculture": [
       "AW-G03FQ",
       "AW-G03FR"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r157": {
+    "original_machine": [
+      "AW-M01GF",
+      "AW-M02GH",
+      "AW-M03GL",
+      "AW-M04FS"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03FS",
+      "AW-G03FT"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
