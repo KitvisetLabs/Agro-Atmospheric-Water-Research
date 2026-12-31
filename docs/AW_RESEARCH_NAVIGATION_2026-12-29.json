@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "12d8fe35266d5d161d271154fddd97e7965d077d",
-  "coverage": "1089 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "56ae9db68907809b45302085909399b59db64ec3",
+  "coverage": "1095 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -13297,6 +13297,84 @@
       ],
       "scripts": [
         "scripts/aw_g03hx_queensland1962_pangola_stocking_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01HI",
+      "program": "AW-M01",
+      "document": "docs/AW_M01HI_DUAN_CELLULOSE_FOG_STEPWISE_RATE.md",
+      "records": [
+        "docs/aw_m01hi_duan_cellulose_fog_stepwise_rate.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01hi_duan_cellulose_fog_stepwise_rate.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02HK",
+      "program": "AW-M02",
+      "document": "docs/AW_M02HK_GALINDO_AC_CONDENSATE_AREA_RESIDUAL.md",
+      "records": [
+        "docs/aw_m02hk_galindo_ac_condensate_area_residual.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02hk_galindo_ac_condensate_area_residual.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03HO",
+      "program": "AW-M03",
+      "document": "docs/AW_M03HO_SETH_PECTIN_UPTAKE_SOLAR_EXPOSURE.md",
+      "records": [
+        "docs/aw_m03ho_seth_pectin_uptake_solar_exposure.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03ho_seth_pectin_uptake_solar_exposure.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04GV",
+      "program": "AW-M04",
+      "document": "docs/AW_M04GV_YAMAGUCHI_FOG_N_DEPOSITION_SCOPE.md",
+      "records": [
+        "docs/aw_m04gv_yamaguchi_fog_n_deposition_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04gv_yamaguchi_fog_n_deposition_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03HY",
+      "program": "AW-G03",
+      "document": "docs/AW_G03HY_PAUL_RICE_SALINITY_YIELD_TRADEOFF.md",
+      "records": [
+        "docs/aw_g03hy_paul_rice_salinity_yield_tradeoff.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03hy_paul_rice_salinity_yield_tradeoff.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03HZ",
+      "program": "AW-G03",
+      "document": "docs/AW_G03HZ_KAEOKLIANG_PANGOLA_SOIL_DEPTH_CONTROL.md",
+      "records": [
+        "docs/aw_g03hz_kaeokliang_pangola_soil_depth_control.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03hz_kaeokliang_pangola_soil_depth_control.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -37072,6 +37150,156 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01hi_duan_cellulose_fog_stepwise_rate.json",
+      "blob": "450f5bb72c691c8f8281c84c6d4554f474877bda",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "rates_g_cm2_h",
+        "pretreatment_h",
+        "conditional_rates_kg_m2_h",
+        "step_fraction",
+        "combined_fraction",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02hk_galindo_ac_condensate_area_residual.json",
+      "blob": "4ccd0a4a0147e51e3e5b1824f39dd0358d06eb69",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "unit_count",
+        "measured_l_h",
+        "predicted_l_h",
+        "conditional_hours",
+        "conditional_total_l_day",
+        "prediction_minus_measured",
+        "assumed_l_m2",
+        "conditional_area_m2",
+        "printed_area_m2",
+        "implied_l_residual",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03ho_seth_pectin_uptake_solar_exposure.json",
+      "blob": "c53c15a1f0b22634b35a4cc73a83cf7f753ed6d5",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "uptake_g_g",
+        "rh_percent",
+        "regeneration_min",
+        "irradiance_kw_m2",
+        "conditional_incident_kwh_m2",
+        "synthetic_sorbent_g",
+        "conditional_uptake_g",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04gv_yamaguchi_fog_n_deposition_scope.json",
+      "blob": "7b0c64b4f33d6c165982e7c386342e7447e2e4c6",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "samples",
+        "pH_threshold",
+        "reported_percent_at_or_above",
+        "conditional_count",
+        "estimated_growing_season_fog_mm",
+        "conditional_m3_ha",
+        "estimated_growing_season_n_meq_m2",
+        "conditional_kg_n_ha",
+        "highlight_annual_n_meq_m2",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03hy_paul_rice_salinity_yield_tradeoff.json",
+      "blob": "c118572550460244846cd20c269905e2c77c1f6e",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "low_salinity_CF_kg_m3",
+        "low_salinity_AWD_kg_m3",
+        "conditional_gain",
+        "medium_salinity_CF_t_ha",
+        "medium_salinity_AWD_t_ha",
+        "conditional_yield_loss",
+        "sites_per_region",
+        "regions",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03hz_kaeokliang_pangola_soil_depth_control.json",
+      "blob": "a030b0a602c55ebe76650116201766fd8f5d0863",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "depth_cm",
+        "before_bulk_Mg_m3",
+        "after_bulk_Mg_m3",
+        "layer_difference",
+        "conditional_equal_depth_before",
+        "conditional_equal_depth_after",
+        "conditional_top_relative",
+        "reported_soil_carbon_change_Mg_rai",
+        "conditional_Mg_ha",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -40350,7 +40578,25 @@
     "scripts/aw_g03hw_bo_awd_area_paired_denominator.test.mjs": "ec90085bed9a9744b99d557f32e93ecb8c6f174c",
     "docs/aw_g03hx_queensland1962_pangola_stocking_scope.json": "0b833cea35a4afaeda248d649fa4483f94411b89",
     "docs/AW_G03HX_QUEENSLAND1962_PANGOLA_STOCKING_SCOPE.md": "f4a2308b2d731f9d735853b3b0f20b2d268466cb",
-    "scripts/aw_g03hx_queensland1962_pangola_stocking_scope.test.mjs": "7422fca7e3bb40cab6e17fb1a0164414492a53c9"
+    "scripts/aw_g03hx_queensland1962_pangola_stocking_scope.test.mjs": "7422fca7e3bb40cab6e17fb1a0164414492a53c9",
+    "docs/aw_m01hi_duan_cellulose_fog_stepwise_rate.json": "450f5bb72c691c8f8281c84c6d4554f474877bda",
+    "docs/AW_M01HI_DUAN_CELLULOSE_FOG_STEPWISE_RATE.md": "e03d4e0989a9b9099501f8a4039e6a96815bdb71",
+    "scripts/aw_m01hi_duan_cellulose_fog_stepwise_rate.test.mjs": "9e36c29ae0a727d815c6dcaaf6e4f688dc1de574",
+    "docs/aw_m02hk_galindo_ac_condensate_area_residual.json": "4ccd0a4a0147e51e3e5b1824f39dd0358d06eb69",
+    "docs/AW_M02HK_GALINDO_AC_CONDENSATE_AREA_RESIDUAL.md": "56140b47df9fa8162ca3760c1dce7ad44bc162e8",
+    "scripts/aw_m02hk_galindo_ac_condensate_area_residual.test.mjs": "85780d9ba50be6e9a384485336504dba95bd48ea",
+    "docs/aw_m03ho_seth_pectin_uptake_solar_exposure.json": "c53c15a1f0b22634b35a4cc73a83cf7f753ed6d5",
+    "docs/AW_M03HO_SETH_PECTIN_UPTAKE_SOLAR_EXPOSURE.md": "d9d2ed711b4e1d00cb90a8dbde8b42e51b3ea7c9",
+    "scripts/aw_m03ho_seth_pectin_uptake_solar_exposure.test.mjs": "3bb9fb80c75bcd81cbaa05032e5f930aea26f8e0",
+    "docs/aw_m04gv_yamaguchi_fog_n_deposition_scope.json": "7b0c64b4f33d6c165982e7c386342e7447e2e4c6",
+    "docs/AW_M04GV_YAMAGUCHI_FOG_N_DEPOSITION_SCOPE.md": "401bde33e2574f3bd129e70c793de65ee014d20a",
+    "scripts/aw_m04gv_yamaguchi_fog_n_deposition_scope.test.mjs": "7a8b6d0dc3b91beb559eb71e056feb87b7ecc2cd",
+    "docs/aw_g03hy_paul_rice_salinity_yield_tradeoff.json": "c118572550460244846cd20c269905e2c77c1f6e",
+    "docs/AW_G03HY_PAUL_RICE_SALINITY_YIELD_TRADEOFF.md": "139a291c2133f2843f74c6e5b80acf9778e926d6",
+    "scripts/aw_g03hy_paul_rice_salinity_yield_tradeoff.test.mjs": "093f641449f9c4ca4271f651499b28998fca8aea",
+    "docs/aw_g03hz_kaeokliang_pangola_soil_depth_control.json": "a030b0a602c55ebe76650116201766fd8f5d0863",
+    "docs/AW_G03HZ_KAEOKLIANG_PANGOLA_SOIL_DEPTH_CONTROL.md": "18c9a5f42e7e71b842cf2bdb726d6be59fb2f3b4",
+    "scripts/aw_g03hz_kaeokliang_pangola_soil_depth_control.test.mjs": "61661b098554124d3cbce027600e5d8d311163c8"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -40825,6 +41071,19 @@
     "special_applied_agriculture": [
       "AW-G03HW",
       "AW-G03HX"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r186": {
+    "original_machine": [
+      "AW-M01HI",
+      "AW-M02HK",
+      "AW-M03HO",
+      "AW-M04GV"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03HY",
+      "AW-G03HZ"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
