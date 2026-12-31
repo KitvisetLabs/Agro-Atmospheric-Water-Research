@@ -1,0 +1,23 @@
+{
+  "id": "AW-M03FM",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "V. P. Joshi, V. S. Joshi, H. A. Kothari, M. D. Mahajan, M. B. Chaudhari, K. D. Sant",
+  "source": "https://doi.org/10.1016/j.egypro.2017.03.085",
+  "publisher": "Energy Procedia109 161–166 (2017), publisher indexed abstract",
+  "rights": "Creative Commons variant unverified; facts/citation only.",
+  "access": "2026-12-31 ICT",
+  "module_count": 10,
+  "module_side_m": 0.04,
+  "nominal_module_face_m2": 0.016,
+  "internal_sink_area_m2": 0.2,
+  "conditional_area_ratio": 12.5,
+  "channel_m": 0.7,
+  "sink_m": 0.65,
+  "conditional_length_ratio": 0.9285714285714287,
+  "run_hours": 10,
+  "reported_gain_fraction": 0.81,
+  "relative_output_ratio": 1.81,
+  "actual_absolute_water": null,
+  "accepted": null
+}

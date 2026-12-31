@@ -1871,3 +1871,10 @@ Next: metered energy and collection, matched surface/footprint and quality, pair
 - [AW-M03FL](docs/AW_M03FL_KANNAPPAN_POROUS_RECOVERABLE_CONTROL.md) — Results in Engineering 32 113878 (2026), sections3.5/4; accepted null.
 - [AW-M04ES](docs/AW_M04ES_SIAM_CONDENSATE_TABLE_TEXT_CONFLICT.md) — Water 11(8)1696 (2019), Tables2–4; accepted null.
 - [AW-G03EI](docs/AW_G03EI_CLERMONT_DAUPHIN_RICE_DROUGHT_SALINITY_SCOPE.md) — Field Crops Research 118(3)289–296 (2010), publisher indexed abstract and site snippet; accepted null.
+
+### R132 — measured capture, modeled energy, area comparisons, low-electrolyte quality and rice supply scale
+- [AW-M01FG](docs/AW_M01FG_ALENEZI_INTERVAL_MASS_DISCREPANCY.md) — J Korean Soc Marine Engineering 42(5)358–363 (2018), Table1 and §2–4; https://www.e-jamet.org/_PR/view/index.php?aidx=14594&bidx=1126; accepted null.
+- [AW-M02FI](docs/AW_M02FI_ESLAMI_MODEL_ENERGY_COST_BOUNDARY.md) — Energy Conversion and Management 174 417–429 (2018), publisher indexed abstract and methods; accepted null.
+- [AW-M03FM](docs/AW_M03FM_JOSHI_HEATSINK_AREA_RELATIVE_SCOPE.md) — Energy Procedia109 161–166 (2017), publisher indexed abstract; accepted null.
+- [AW-M04ET](docs/AW_M04ET_SEGUELA_LOW_EC_HPC_CENSOR_GATE.md) — Water Conservation Science and Engineering5 215–234 (2020), Tables4–5 p224, https://d-nb.info/1223972755/34#page=10; accepted null.
+- [AW-G03EJ](docs/AW_G03EJ_PERRET_SAM_CHUK_SUPPLY_SCALE.md) — Cahiers Agricultures22 385–392 (2013), Tables1–2 printed388 https://revues.cirad.fr/index.php/cahiers-agricultures/article/download/31045/30805/31280#page=4; accepted null.

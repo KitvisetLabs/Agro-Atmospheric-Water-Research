@@ -1,0 +1,34 @@
+{
+  "id": "AW-M04ET",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Geraldine Seguela, J. R. Littlewood, G. Karani",
+  "source": "https://doi.org/10.1007/s41101-020-00095-5",
+  "publisher": "Water Conservation Science and Engineering5 215–234 (2020), Tables4–5 p224, https://d-nb.info/1223972755/34#page=10",
+  "rights": "CC BY4.0 https://creativecommons.org/licenses/by/4.0/; selected facts and original calculations.",
+  "access": "2026-12-31 ICT",
+  "raw_hpc_CFU_100ml": [
+    96,
+    250
+  ],
+  "treated_hpc_upper_exclusive": 1,
+  "conditional_reduction_lower": [
+    0.9895833333333334,
+    0.996
+  ],
+  "raw_ec_dS_m": [
+    0.06,
+    0.05
+  ],
+  "treated_ec_dS_m": 0.09,
+  "desal_ec_dS_m": 0.13,
+  "source_screen_EC_min": 0.7,
+  "conditional_treated_ec_fraction": 0.1285714285714286,
+  "raw_TDS_mg_L": [
+    40,
+    30
+  ],
+  "treated_TDS_mg_L": 56,
+  "qualified_lot": null,
+  "accepted": null
+}

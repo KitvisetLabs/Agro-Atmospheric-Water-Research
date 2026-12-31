@@ -1,0 +1,23 @@
+{
+  "id": "AW-M02FI",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "M. Eslami, F. Tajeddini, N. Etaati",
+  "source": "https://doi.org/10.1016/j.enconman.2018.08.045",
+  "publisher": "Energy Conversion and Management 174 417–429 (2018), publisher indexed abstract and methods",
+  "rights": "Elsevier license not checked; facts and own arithmetic only.",
+  "access": "2026-12-31 ICT",
+  "model_ml_h": 26,
+  "model_W": 20,
+  "model_temp_K": 318,
+  "temp_C": 44.85000000000002,
+  "RH_pct": 75,
+  "model_kWh_L": 0.7692307692307693,
+  "model_L_kWh": 1.2999999999999998,
+  "synthetic_tariff_THB_kWh": 4,
+  "synthetic_gross_energy_THB_L": 3.076923076923077,
+  "synthetic_fraction": 0.8,
+  "synthetic_qualified_energy_THB_L": 3.8461538461538463,
+  "actual_lcow": null,
+  "accepted": null
+}

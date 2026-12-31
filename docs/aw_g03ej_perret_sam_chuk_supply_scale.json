@@ -1,0 +1,41 @@
+{
+  "id": "AW-G03EJ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "S. R. Perret, P. Saringkarn, D. Jourdain, M. S. Babel",
+  "source": "https://doi.org/10.1684/agr.2013.0660",
+  "publisher": "Cahiers Agricultures22 385–392 (2013), Tables1–2 printed388 https://revues.cirad.fr/index.php/cahiers-agricultures/article/download/31045/30805/31280#page=4",
+  "rights": "Article redistribution rights not verified; factual citation and own computations.",
+  "access": "2026-12-31 ICT",
+  "farm_count": 20,
+  "year": 2010,
+  "yield_kg_ha": [
+    5400,
+    5230
+  ],
+  "farm_wp_kg_m3": [
+    0.325,
+    0.517
+  ],
+  "system_wp_kg_m3": [
+    0.201,
+    0.32
+  ],
+  "farm_efficiency": 0.7,
+  "system_efficiency": 0.434,
+  "conditional_conveyance": 0.62,
+  "implied_farm_m3_ha": [
+    16615.384615384613,
+    10116.05415860735
+  ],
+  "implied_system_m3_ha": [
+    26865.671641791043,
+    16343.75
+  ],
+  "conditional_farm_L_rai": [
+    2658461.538461538,
+    1618568.6653771761
+  ],
+  "actual_crop_deficit_L": null,
+  "accepted": null
+}
