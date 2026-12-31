@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "aa9f7da5cf5055f5b65fadadcef80df62b1366a6",
-  "coverage": "1161 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "ed2a8404153465f08f2435a11d0fee5b16676efe",
+  "coverage": "1167 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -14233,6 +14233,84 @@
       ],
       "scripts": [
         "scripts/aw_g03iv_lopez_pangola_pk_split_fixed_total.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01HU",
+      "program": "AW-M01",
+      "document": "docs/AW_M01HU_PENG_JANUS_FABRIC_RATE.md",
+      "records": [
+        "docs/aw_m01hu_peng_janus_fabric_rate.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01hu_peng_janus_fabric_rate.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02HW",
+      "program": "AW-M02",
+      "document": "docs/AW_M02HW_DHAMODHARAN_CCU_FLOW_CAPACITY_SCOPE.md",
+      "records": [
+        "docs/aw_m02hw_dhamodharan_ccu_flow_capacity_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02hw_dhamodharan_ccu_flow_capacity_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03IA",
+      "program": "AW-M03",
+      "document": "docs/AW_M03IA_NARYSHKINA_WASTE_POLYMER_UPTAKE.md",
+      "records": [
+        "docs/aw_m03ia_naryshkina_waste_polymer_uptake.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03ia_naryshkina_waste_polymer_uptake.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04HH",
+      "program": "AW-M04",
+      "document": "docs/AW_M04HH_GIORIO_NAMIBIA_PHASE_RATIO.md",
+      "records": [
+        "docs/aw_m04hh_giorio_namibia_phase_ratio.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04hh_giorio_namibia_phase_ratio.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03IW",
+      "program": "AW-G03",
+      "document": "docs/AW_G03IW_HAN_RICE_CRAB_CHAIN_BASELINE.md",
+      "records": [
+        "docs/aw_g03iw_han_rice_crab_chain_baseline.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03iw_han_rice_crab_chain_baseline.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03IX",
+      "program": "AW-G03",
+      "document": "docs/AW_G03IX_LUH_PANGOLA_HSINHUA_CUT_COUNT.md",
+      "records": [
+        "docs/aw_g03ix_luh_pangola_hsinhua_cut_count.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03ix_luh_pangola_hsinhua_cut_count.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -39793,6 +39871,143 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01hu_peng_janus_fabric_rate.json",
+      "blob": "e9252406a0b0101273cc6599db28b962ec70f674",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "rate_mg_cm2_h",
+        "synthetic_cm2",
+        "actual_collection_L",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02hw_dhamodharan_ccu_flow_capacity_scope.json",
+      "blob": "0dd576b0a04088e8eaa70337e8f698e778ee2e4a",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "cooling_kW",
+        "condensate_L_h",
+        "water_C",
+        "cabin_m3",
+        "actual_wall_kWh",
+        "actual_qualified_L",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03ia_naryshkina_waste_polymer_uptake.json",
+      "blob": "f434e698db6954e7eafc85d17b1aef60e324ef70",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "RH_pct",
+        "uptake_g_g",
+        "temperature_C",
+        "cycles",
+        "actual_liquid_L",
+        "actual_LCOW",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04hh_giorio_namibia_phase_ratio.json",
+      "blob": "b7d108a9ff06e3e7eaddd7bfc8934ee480a65d8a",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "fog_samples",
+        "episodes",
+        "seawater_samples",
+        "filter_um",
+        "metals",
+        "max_air_equiv_ratio",
+        "actual_qualified_L",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03iw_han_rice_crab_chain_baseline.json",
+      "blob": "c1775e6cda94d1b9bf2a5e3fa965e24bef74de41",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "RC_CF_vs_RM_CF_ratio",
+        "RC_AWD_vs_RC_CF_ratio",
+        "reported_WUE_gain",
+        "field_years",
+        "ditch_area_pct",
+        "actual_AWG_L",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03ix_luh_pangola_hsinhua_cut_count.json",
+      "blob": "ba746940cd8bcabd1703d567954def9e8fc52ad4",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "year_DM_kg_ha",
+        "cuts",
+        "printed_annual_mean",
+        "annual_climatology_mm",
+        "N_kg_ha",
+        "actual_irrigation_L",
+        "actual_AWG_L",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -43287,7 +43502,25 @@
     "scripts/aw_g03iu_chen_rice_biochar_quality_confound.test.mjs": "152d0ee696567577536cebf3c818d259437b2fb8",
     "docs/aw_g03iv_lopez_pangola_pk_split_fixed_total.json": "c039749287e62802935fb82f1fb81e5d6bd5a3a1",
     "docs/AW_G03IV_LOPEZ_PANGOLA_PK_SPLIT_FIXED_TOTAL.md": "c94e30239fd80a9dbc2fb5d326b884398372d436",
-    "scripts/aw_g03iv_lopez_pangola_pk_split_fixed_total.test.mjs": "c6747fd91e65f9f2b97135a2e0d0404af8de3943"
+    "scripts/aw_g03iv_lopez_pangola_pk_split_fixed_total.test.mjs": "c6747fd91e65f9f2b97135a2e0d0404af8de3943",
+    "docs/aw_m01hu_peng_janus_fabric_rate.json": "e9252406a0b0101273cc6599db28b962ec70f674",
+    "docs/AW_M01HU_PENG_JANUS_FABRIC_RATE.md": "9c0d17b2cf917846a2f2ca9eb76c9fb1b86ca609",
+    "scripts/aw_m01hu_peng_janus_fabric_rate.test.mjs": "55889b51e5a84dde3758c28235d07c1af0b17d3f",
+    "docs/aw_m02hw_dhamodharan_ccu_flow_capacity_scope.json": "0dd576b0a04088e8eaa70337e8f698e778ee2e4a",
+    "docs/AW_M02HW_DHAMODHARAN_CCU_FLOW_CAPACITY_SCOPE.md": "06ecc80c8fb4d81999ca65715bf88c3a316523ae",
+    "scripts/aw_m02hw_dhamodharan_ccu_flow_capacity_scope.test.mjs": "706cb6ea0c532cafd253759277f76e7f0e1d9e33",
+    "docs/aw_m03ia_naryshkina_waste_polymer_uptake.json": "f434e698db6954e7eafc85d17b1aef60e324ef70",
+    "docs/AW_M03IA_NARYSHKINA_WASTE_POLYMER_UPTAKE.md": "0fb07632f9c22eb7559e9bf36c3c9c5d1dd2f55f",
+    "scripts/aw_m03ia_naryshkina_waste_polymer_uptake.test.mjs": "04074f3c1e8a517b08a3c66062cea62dc39348f4",
+    "docs/aw_m04hh_giorio_namibia_phase_ratio.json": "b7d108a9ff06e3e7eaddd7bfc8934ee480a65d8a",
+    "docs/AW_M04HH_GIORIO_NAMIBIA_PHASE_RATIO.md": "0fe2bc95a237571951fd2fd1cc3456863cc9dbde",
+    "scripts/aw_m04hh_giorio_namibia_phase_ratio.test.mjs": "c363a45ba30a6bc80ad1492da3a11f50416dddd9",
+    "docs/aw_g03iw_han_rice_crab_chain_baseline.json": "c1775e6cda94d1b9bf2a5e3fa965e24bef74de41",
+    "docs/AW_G03IW_HAN_RICE_CRAB_CHAIN_BASELINE.md": "8a1467136a53aa0ba739c5f4fd952fc15dbfd925",
+    "scripts/aw_g03iw_han_rice_crab_chain_baseline.test.mjs": "82911eb0ce8ebb6cd86186bb7069f15507aacb8f",
+    "docs/aw_g03ix_luh_pangola_hsinhua_cut_count.json": "ba746940cd8bcabd1703d567954def9e8fc52ad4",
+    "docs/AW_G03IX_LUH_PANGOLA_HSINHUA_CUT_COUNT.md": "d1cdeb452c16dc51539584133f603806b7bb4294",
+    "scripts/aw_g03ix_luh_pangola_hsinhua_cut_count.test.mjs": "db1cfe844d5b2eac8a7892f9a86b3d5e51b12309"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -43918,6 +44151,19 @@
     "special_applied_agriculture": [
       "AW-G03IU",
       "AW-G03IV"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r198": {
+    "original_machine": [
+      "AW-M01HU",
+      "AW-M02HW",
+      "AW-M03IA",
+      "AW-M04HH"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03IW",
+      "AW-G03IX"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
