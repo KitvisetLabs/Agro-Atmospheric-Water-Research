@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "af9088bfb63e063aed124267de701c0bf1c8357d",
-  "coverage": "1065 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "7cc641a0690f5504ce94e5a0c075c3de75b0cf98",
+  "coverage": "1071 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -12985,6 +12985,84 @@
       ],
       "scripts": [
         "scripts/aw_g03hp_thomas_bodles_harvest_irrigation_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01HE",
+      "program": "AW-M01",
+      "document": "docs/AW_M01HE_ZHANG_HYDROGEL_FOG_UPTAKE_VAPOR_RELEASE.md",
+      "records": [
+        "docs/aw_m01he_zhang_hydrogel_fog_uptake_vapor_release.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01he_zhang_hydrogel_fog_uptake_vapor_release.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02HG",
+      "program": "AW-M02",
+      "document": "docs/AW_M02HG_FERREIRA_WEEK_ANNUAL_CONDENSATE_CONFLICT.md",
+      "records": [
+        "docs/aw_m02hg_ferreira_week_annual_condensate_conflict.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02hg_ferreira_week_annual_condensate_conflict.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03HK",
+      "program": "AW-M03",
+      "document": "docs/AW_M03HK_HOSSAIN_STARCH_EXCHANGER_MASS_SCOPE.md",
+      "records": [
+        "docs/aw_m03hk_hossain_starch_exchanger_mass_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03hk_hossain_starch_exchanger_mass_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04GR",
+      "program": "AW-M04",
+      "document": "docs/AW_M04GR_FISAK_RIME_FOG_ION_SUM_UNBALANCED_SAMPLING.md",
+      "records": [
+        "docs/aw_m04gr_fisak_rime_fog_ion_sum_unbalanced_sampling.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04gr_fisak_rime_fog_ion_sum_unbalanced_sampling.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03HQ",
+      "program": "AW-G03",
+      "document": "docs/AW_G03HQ_MORSHED_RICE_TOTAL_WATER_AND_YIELD_CONFLICT.md",
+      "records": [
+        "docs/aw_g03hq_morshed_rice_total_water_and_yield_conflict.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03hq_morshed_rice_total_water_and_yield_conflict.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03HR",
+      "program": "AW-G03",
+      "document": "docs/AW_G03HR_BALBUENA_PANGOLA_GRAZING_INTERVAL_SCOPE.md",
+      "records": [
+        "docs/aw_g03hr_balbuena_pangola_grazing_interval_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03hr_balbuena_pangola_grazing_interval_scope.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -36165,6 +36243,164 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01he_zhang_hydrogel_fog_uptake_vapor_release.json",
+      "blob": "501856b8314ac76a1eaebef11d74441f2432cc0f",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "fog_uptake_g_g",
+        "uptake_h",
+        "conditional_mean_g_g_h",
+        "synthetic_dry_mass_g",
+        "conditional_uptake_kg",
+        "solar_release_kg_m2_h",
+        "seawater_evap_lower_kg_m2_h",
+        "synthetic_area_m2",
+        "conditional_vapor_kg_h",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02hg_ferreira_week_annual_condensate_conflict.json",
+      "blob": "55f00605594056543f08c178c29aace80c6f75a5",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "unit_inventory",
+        "hours_day",
+        "days_school",
+        "synthetic_days_week",
+        "author_week_l",
+        "author_year_l",
+        "reported_demand_year_l",
+        "conditional_weeks",
+        "conditional_total_l",
+        "conditional_residual_l",
+        "author_year_to_demand",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03hk_hossain_starch_exchanger_mass_scope.json",
+      "blob": "00e81834ae6821cbb1f8257b4a705d93eced475f",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "desiccants",
+        "vapor_mass_mg_mg",
+        "ratio_sp_has",
+        "ratio_sp_sg",
+        "synthetic_desiccant_kg",
+        "conditional_vapor_removed_kg",
+        "reported_regen_fraction_approx",
+        "synthetic_released_vapor_kg",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04gr_fisak_rime_fog_ion_sum_unbalanced_sampling.json",
+      "blob": "13a50fa5b656bb657c8acf101128a83d1498c2d8",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "fog_samples",
+        "rime_samples",
+        "sample_count_ratio",
+        "rime_sum_mean_mg_l",
+        "fog_sum_mean_mg_l",
+        "ratio",
+        "relative_reduction",
+        "rime_ca_mg_l",
+        "fog_ca_mg_l",
+        "printed_rime_fog_ca_ratio",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03hq_morshed_rice_total_water_and_yield_conflict.json",
+      "blob": "283b1464518d960d5e9a61dc6020ab99cb8624b5",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "water_cm",
+        "irrigation_count",
+        "common_components_cm",
+        "application_cm",
+        "grain_t_ha",
+        "derived_fraction",
+        "derived_yield_reduction",
+        "printed_t2_t3_reduction_pct",
+        "t1_total_water_reduction",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03hr_balbuena_pangola_grazing_interval_scope.json",
+      "blob": "b678ddfbd973c3162e12f9d366aed7f49e1fd0d0",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "plot_ha",
+        "study_days",
+        "dm_metric_t_ha",
+        "relative_gain",
+        "intervals_a_days",
+        "intervals_b_days",
+        "mean_interval_days",
+        "derived_mean_difference",
+        "interval_sums",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -39371,7 +39607,25 @@
     "scripts/aw_g03ho_wijesundara_rice_depth_label_ambiguity.test.mjs": "b6eee7d20a1f6bef6c6c679481e6362f45b24b48",
     "docs/aw_g03hp_thomas_bodles_harvest_irrigation_scope.json": "a5a4c184cb19d06fb3953c6e6a11a1a2ccde5cc3",
     "docs/AW_G03HP_THOMAS_BODLES_HARVEST_IRRIGATION_SCOPE.md": "717f4b96ca16a6ea4020458c57ac0c4b5c880480",
-    "scripts/aw_g03hp_thomas_bodles_harvest_irrigation_scope.test.mjs": "7f11ffd40dff70713aa97fe7b8cdee2817fc8fae"
+    "scripts/aw_g03hp_thomas_bodles_harvest_irrigation_scope.test.mjs": "7f11ffd40dff70713aa97fe7b8cdee2817fc8fae",
+    "docs/aw_m01he_zhang_hydrogel_fog_uptake_vapor_release.json": "501856b8314ac76a1eaebef11d74441f2432cc0f",
+    "docs/AW_M01HE_ZHANG_HYDROGEL_FOG_UPTAKE_VAPOR_RELEASE.md": "983f8ec444aa4d1e0c5c384046a360619d4f5a0c",
+    "scripts/aw_m01he_zhang_hydrogel_fog_uptake_vapor_release.test.mjs": "da9192f0ae220ec2370cbf667b77d62d7a1f7797",
+    "docs/aw_m02hg_ferreira_week_annual_condensate_conflict.json": "55f00605594056543f08c178c29aace80c6f75a5",
+    "docs/AW_M02HG_FERREIRA_WEEK_ANNUAL_CONDENSATE_CONFLICT.md": "2ee06727b918d9259ee3e7f721a68b0940534a5b",
+    "scripts/aw_m02hg_ferreira_week_annual_condensate_conflict.test.mjs": "633dda5cc7223fb454cd99c4e3ea28d061007ff3",
+    "docs/aw_m03hk_hossain_starch_exchanger_mass_scope.json": "00e81834ae6821cbb1f8257b4a705d93eced475f",
+    "docs/AW_M03HK_HOSSAIN_STARCH_EXCHANGER_MASS_SCOPE.md": "290c648294db6f533bc4bd09b3a867c4e60b03f1",
+    "scripts/aw_m03hk_hossain_starch_exchanger_mass_scope.test.mjs": "3a3dd141a72708e7b8b86577a26de773bfe54df2",
+    "docs/aw_m04gr_fisak_rime_fog_ion_sum_unbalanced_sampling.json": "13a50fa5b656bb657c8acf101128a83d1498c2d8",
+    "docs/AW_M04GR_FISAK_RIME_FOG_ION_SUM_UNBALANCED_SAMPLING.md": "adeb362a7f73de368bb3be76963175c4664c54d0",
+    "scripts/aw_m04gr_fisak_rime_fog_ion_sum_unbalanced_sampling.test.mjs": "82760bcac11d84c1a8b2098cb4f35b85f52fd135",
+    "docs/aw_g03hq_morshed_rice_total_water_and_yield_conflict.json": "283b1464518d960d5e9a61dc6020ab99cb8624b5",
+    "docs/AW_G03HQ_MORSHED_RICE_TOTAL_WATER_AND_YIELD_CONFLICT.md": "842475e67d1716a56950a68dd0f6300dc1670650",
+    "scripts/aw_g03hq_morshed_rice_total_water_and_yield_conflict.test.mjs": "237cb84e03c3f791d4a081bd4eb761919144afff",
+    "docs/aw_g03hr_balbuena_pangola_grazing_interval_scope.json": "b678ddfbd973c3162e12f9d366aed7f49e1fd0d0",
+    "docs/AW_G03HR_BALBUENA_PANGOLA_GRAZING_INTERVAL_SCOPE.md": "c41d9207a7c31dfd792d27d233c18ff8dc319c52",
+    "scripts/aw_g03hr_balbuena_pangola_grazing_interval_scope.test.mjs": "889521d846d4620b5b70d0bbed45f604f3ce3f36"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -39794,6 +40048,19 @@
     "special_applied_agriculture": [
       "AW-G03HO",
       "AW-G03HP"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r182": {
+    "original_machine": [
+      "AW-M01HE",
+      "AW-M02HG",
+      "AW-M03HK",
+      "AW-M04GR"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03HQ",
+      "AW-G03HR"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
