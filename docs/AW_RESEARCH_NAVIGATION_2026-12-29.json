@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "6c39d97d70a8e3198ea8b0aba4a3187c5bfa079a",
-  "coverage": "1053 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "896e6e5d9dc05956af11d688d2b9d08258e41032",
+  "coverage": "1059 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -12829,6 +12829,84 @@
       ],
       "scripts": [
         "scripts/aw_g03hl_chang_pangola_climate_regression_df.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01HC",
+      "program": "AW-M01",
+      "document": "docs/AW_M01HC_ZHANG_FUNGI_MIMETIC_COMPOSITE_SCOPE.md",
+      "records": [
+        "docs/aw_m01hc_zhang_fungi_mimetic_composite_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01hc_zhang_fungi_mimetic_composite_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02HE",
+      "program": "AW-M02",
+      "document": "docs/AW_M02HE_SUMERU_TWO_CITY_CAPACITY_CONFOUND.md",
+      "records": [
+        "docs/aw_m02he_sumeru_two_city_capacity_confound.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02he_sumeru_two_city_capacity_confound.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03HI",
+      "program": "AW-M03",
+      "document": "docs/AW_M03HI_AUMOND_MIL160_CYCLED_NOT_LIQUID.md",
+      "records": [
+        "docs/aw_m03hi_aumond_mil160_cycled_not_liquid.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03hi_aumond_mil160_cycled_not_liquid.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04GP",
+      "program": "AW-M04",
+      "document": "docs/AW_M04GP_FISAK_EVENT_SAMPLE_SITE_MEANS.md",
+      "records": [
+        "docs/aw_m04gp_fisak_event_sample_site_means.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04gp_fisak_event_sample_site_means.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03HM",
+      "program": "AW-G03",
+      "document": "docs/AW_G03HM_LIANG_RICE_WATER_PRODUCTIVITY_SERVICE_CONTROL.md",
+      "records": [
+        "docs/aw_g03hm_liang_rice_water_productivity_service_control.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03hm_liang_rice_water_productivity_service_control.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03HN",
+      "program": "AW-G03",
+      "document": "docs/AW_G03HN_QDAS_SOUTH_JOHNSTONE_PANGOLA_RAIN_SCOPE.md",
+      "records": [
+        "docs/aw_g03hn_qdas_south_johnstone_pangola_rain_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03hn_qdas_south_johnstone_pangola_rain_scope.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -35716,6 +35794,150 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01hc_zhang_fungi_mimetic_composite_scope.json",
+      "blob": "e47264a32eaa12d717fc67756673d7d5231eddb2",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "rate_mg_cm2_h",
+        "temp_c",
+        "rh_pct",
+        "synthetic_area_cm2",
+        "synthetic_g_h",
+        "rate_kg_m2_h",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02he_sumeru_two_city_capacity_confound.json",
+      "blob": "18cbc3e7baae8d3f66405760ec9e2c5bd70aef36",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "city",
+        "nominal_hp",
+        "duration_h",
+        "observed_total_l",
+        "averages_l_h",
+        "ratio",
+        "author_approx_bandung_l_h",
+        "conditional_total_residual_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03hi_aumond_mil160_cycled_not_liquid.json",
+      "blob": "47a597041835aa92051995d143d57bec6fd7c415",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "materials",
+        "wet_mg_g",
+        "remaining_mg_g",
+        "cycled_mg_g",
+        "relative_gain",
+        "static_mil160_g_kg",
+        "synthetic_mass_kg",
+        "synthetic_capture_fraction",
+        "synthetic_collected_kg",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04gp_fisak_event_sample_site_means.json",
+      "blob": "8be8e5dd11df44545897b856052b08e33b3b873c",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "adequate_samples",
+        "events",
+        "min_sample_ml",
+        "samples_per_event",
+        "ions",
+        "mountain_max_mean_mg_l",
+        "urban_max_mean_mg_l",
+        "ratios",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03hm_liang_rice_water_productivity_service_control.json",
+      "blob": "23bfdff747412198fc51ad1c9d23d3c209ce3fb0",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "irrigation_savings_pct",
+        "irrigation_productivity_gain_pct",
+        "conditional_input_fraction",
+        "conditional_yield_proxy",
+        "methane_reduction_pct",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03hn_qdas_south_johnstone_pangola_rain_scope.json",
+      "blob": "449dd55c60d47d34de7193286b06008f10e717f5",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "annual_rainfall_under_in",
+        "spring_3_month_rain_under_in",
+        "conditional_rain_upper_mm",
+        "pangola_liveweight_gain_lb_ac_yr",
+        "conditional_gain_kg_ha_yr",
+        "other_site_guinea_centro_lb_ac_yr",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -38886,7 +39108,25 @@
     "scripts/aw_g03hk_xu_rice_water_budget_scope_conflict.test.mjs": "9df954cff6a8a132954097276dc951be0d251cda",
     "docs/aw_g03hl_chang_pangola_climate_regression_df.json": "b11dfd2a7eccb3257f8c384ff1319664b8a3b0d0",
     "docs/AW_G03HL_CHANG_PANGOLA_CLIMATE_REGRESSION_DF.md": "162a6beec8be7d2afc5cc43861d3b7c4ce67e4b6",
-    "scripts/aw_g03hl_chang_pangola_climate_regression_df.test.mjs": "f26421e47d9b83b5315816e058b9cab13a70b671"
+    "scripts/aw_g03hl_chang_pangola_climate_regression_df.test.mjs": "f26421e47d9b83b5315816e058b9cab13a70b671",
+    "docs/aw_m01hc_zhang_fungi_mimetic_composite_scope.json": "e47264a32eaa12d717fc67756673d7d5231eddb2",
+    "docs/AW_M01HC_ZHANG_FUNGI_MIMETIC_COMPOSITE_SCOPE.md": "d0fb22882792a56e47943914d6b2990aa2a0ec67",
+    "scripts/aw_m01hc_zhang_fungi_mimetic_composite_scope.test.mjs": "80949743bbab9edf2c9c2c4435a3c6e3f78e8bfe",
+    "docs/aw_m02he_sumeru_two_city_capacity_confound.json": "18cbc3e7baae8d3f66405760ec9e2c5bd70aef36",
+    "docs/AW_M02HE_SUMERU_TWO_CITY_CAPACITY_CONFOUND.md": "590d4913ebf12ecaa70fa562862de8da18bfbc5f",
+    "scripts/aw_m02he_sumeru_two_city_capacity_confound.test.mjs": "ad690733de3bc5c8e047564cd65b19257c7dba50",
+    "docs/aw_m03hi_aumond_mil160_cycled_not_liquid.json": "47a597041835aa92051995d143d57bec6fd7c415",
+    "docs/AW_M03HI_AUMOND_MIL160_CYCLED_NOT_LIQUID.md": "0539f73ec79c7c15334cae1c25406d761668c595",
+    "scripts/aw_m03hi_aumond_mil160_cycled_not_liquid.test.mjs": "60661a9a22e4c6b2dd2fd6fc6c1078b337f4080b",
+    "docs/aw_m04gp_fisak_event_sample_site_means.json": "8be8e5dd11df44545897b856052b08e33b3b873c",
+    "docs/AW_M04GP_FISAK_EVENT_SAMPLE_SITE_MEANS.md": "1c59eb1a77ee998d9834df2e91f3ebfba65f51f9",
+    "scripts/aw_m04gp_fisak_event_sample_site_means.test.mjs": "36325f0d38dad995d83d5dc7054e760c8b2d6e6a",
+    "docs/aw_g03hm_liang_rice_water_productivity_service_control.json": "23bfdff747412198fc51ad1c9d23d3c209ce3fb0",
+    "docs/AW_G03HM_LIANG_RICE_WATER_PRODUCTIVITY_SERVICE_CONTROL.md": "8cf28b9db828f327a0974569d2e76f591b2216b0",
+    "scripts/aw_g03hm_liang_rice_water_productivity_service_control.test.mjs": "4ee8e10ec8c7f6c402f7552b0d2c610e9394d17c",
+    "docs/aw_g03hn_qdas_south_johnstone_pangola_rain_scope.json": "449dd55c60d47d34de7193286b06008f10e717f5",
+    "docs/AW_G03HN_QDAS_SOUTH_JOHNSTONE_PANGOLA_RAIN_SCOPE.md": "c8286713e4d119d7ecf812b6924127691e7d78cf",
+    "scripts/aw_g03hn_qdas_south_johnstone_pangola_rain_scope.test.mjs": "25cafbbd8e04fb69c5b6bae40df738f9b0da3eaa"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -39283,6 +39523,19 @@
     "special_applied_agriculture": [
       "AW-G03HK",
       "AW-G03HL"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r180": {
+    "original_machine": [
+      "AW-M01HC",
+      "AW-M02HE",
+      "AW-M03HI",
+      "AW-M04GP"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03HM",
+      "AW-G03HN"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
