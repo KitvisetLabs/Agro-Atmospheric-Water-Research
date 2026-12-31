@@ -1,0 +1,28 @@
+{
+  "id": "AW-G03GH",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Little, Vicente, Abruna (1959)",
+  "source": "https://acsess.onlinelibrary.wiley.com/doi/10.2134/agronj1959.00021962005100020016x",
+  "publisher": "Agronomy Journal51(2):111–113 primary publisher synopsis DOI10.2134/agronj1959.00021962005100020016x",
+  "rights": "Primary-source factual extraction only; exact reuse license unverified; no copied text or figures.",
+  "access": "2026-12-31 ICT",
+  "partition": "special_applied_agriculture",
+  "source_species": [
+    "Napier",
+    "Guinea",
+    "Pangola"
+  ],
+  "dry_forage_lb_acre_year": [
+    51491,
+    41714,
+    18907
+  ],
+  "pangola_kg_rai_year": 3390.709249626973,
+  "pangola_napier_ratio": 0.3671903827853411,
+  "pangola_guinea_ratio": 0.4532531044733183,
+  "actual_water_input_l": null,
+  "actual_pangola_water_productivity": null,
+  "actual_marginal_awg_l": null,
+  "accepted": null
+}

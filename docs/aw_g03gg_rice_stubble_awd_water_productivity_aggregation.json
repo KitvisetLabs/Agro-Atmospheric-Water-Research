@@ -1,0 +1,45 @@
+{
+  "id": "AW-G03GG",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Samoy-Pascual, Sibayan, Grospe, Remocal, T-Padre, Tokida, Minamikawa (2019)",
+  "source": "https://www.tandfonline.com/doi/pdf/10.1080/00380768.2019.1579615#page=5",
+  "publisher": "Soil Science and Plant Nutrition65:203–207 DOI10.1080/00380768.2019.1579615 Table1 printed p206",
+  "rights": "Primary-source factual extraction only; exact reuse license unverified; no copied text or figures.",
+  "access": "2026-12-31 ICT",
+  "partition": "special_applied_agriculture",
+  "S1_water_m3_ha": [
+    11230,
+    5842
+  ],
+  "S2_water_m3_ha": [
+    9956,
+    5693
+  ],
+  "water_reduction": [
+    0.479786286731968,
+    0.42818400964242664
+  ],
+  "grain_Mg_ha": [
+    7.19,
+    7.09,
+    6.58,
+    6.18
+  ],
+  "reported_productivity_kg_m3": [
+    0.77,
+    1.23,
+    0.69,
+    1.1
+  ],
+  "ratio_of_treatment_means_kg_m3": [
+    0.6402493321460374,
+    1.2136254707292022,
+    0.6609079951787866,
+    1.0855436500966098
+  ],
+  "actual_irrigation_only_reduction": null,
+  "actual_awg_l": null,
+  "actual_lcow": null,
+  "accepted": null
+}

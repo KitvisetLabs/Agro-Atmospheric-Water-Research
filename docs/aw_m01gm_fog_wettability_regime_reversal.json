@@ -1,0 +1,30 @@
+{
+  "id": "AW-M01GM",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Kang, Lee, Kim, Moon, Jang, Jung (2021)",
+  "source": "https://www.frontiersin.org/journals/physics/articles/10.3389/fphy.2021.680641/full",
+  "publisher": "Frontiers in Physics9:680641 DOI10.3389/fphy.2021.680641 Figures5–10",
+  "rights": "Open-access Frontiers article; exact reuse terms not rechecked; factual extraction only.",
+  "access": "2026-12-31 ICT",
+  "partition": "original_machine",
+  "mesh20_advance_deg": 144.4,
+  "mesh20_recede_deg": 135.6,
+  "mesh40_advance_deg": 148,
+  "mesh40_recede_deg": 137.2,
+  "hysteresis_deg": [
+    8.8,
+    10.8
+  ],
+  "theoretical_aero_percent": [
+    22.7,
+    22
+  ],
+  "aero_difference_pp": 0.7,
+  "atmospheric_observation_minutes": 30,
+  "industrial_observation_minutes": 300,
+  "industrial_peak_deg": 30,
+  "actual_qualified_l": null,
+  "actual_lcow": null,
+  "accepted": null
+}

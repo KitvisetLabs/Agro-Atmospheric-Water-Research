@@ -2133,3 +2133,12 @@ Four original machine evidence packets and two additional agricultural service p
 - [AW-G03GF](docs/AW_G03GF_PANGOLA_CUT_HEIGHT_RAINFALL_CONFOUND.md) — special_applied_agriculture; Journal of Agriculture of University of Puerto Rico pp46–49, Table1 p47; accepted null.
 
 R163 correction: AW-M02GN Table2 printed p92 source row255.75 vs7×2.15×15=225.75L/day; reported 2150.85/47318.7 vs corrected 2120.85/46658.7 L. No additional independent source count; source values kept, acceptance null. See [corrected packet](docs/AW_M02GN_CONDENSATE_PRELIMINARY_COST_RESIDUAL.md).
+
+### R164 — independent machine and applied agricultural source gates
+Four original machine evidence packets and two additional agricultural service packets, no duplication; each retains separate evidence and acceptance null.
+- [AW-M01GM](docs/AW_M01GM_FOG_WETTABILITY_REGIME_REVERSAL.md) — original_machine; Frontiers in Physics9:680641 DOI10.3389/fphy.2021.680641 Figures5–10; accepted null.
+- [AW-M02GO](docs/AW_M02GO_CONDENSATE_SCHOOL_CAPTURE_DENOMINATOR.md) — original_machine; 10º Fórum de Extensão e Cultura UEM, results/discussion; accepted null.
+- [AW-M03GS](docs/AW_M03GS_SILICA_SHELF_REGENERATION_ENERGY_OPTIMUM_SCOPE.md) — original_machine; Renewable Energy13:105–119 DOI10.1016/S0960-1481(97)00056-6 primary abstract; accepted null.
+- [AW-M04FZ](docs/AW_M04FZ_FOG_SOIL_PH_MATRIX_NOT_QUALITY.md) — original_machine; Tellus B57(5):436–439 primary abstract DOI10.3402/tellusb.v57i5.16566; accepted null.
+- [AW-G03GG](docs/AW_G03GG_RICE_STUBBLE_AWD_WATER_PRODUCTIVITY_AGGREGATION.md) — special_applied_agriculture; Soil Science and Plant Nutrition65:203–207 DOI10.1080/00380768.2019.1579615 Table1 printed p206; accepted null.
+- [AW-G03GH](docs/AW_G03GH_PANGOLA_IRRIGATED_FORAGE_SPECIES_SCOPE.md) — special_applied_agriculture; Agronomy Journal51(2):111–113 primary publisher synopsis DOI10.2134/agronj1959.00021962005100020016x; accepted null.

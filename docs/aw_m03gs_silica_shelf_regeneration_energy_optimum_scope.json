@@ -1,0 +1,43 @@
+{
+  "id": "AW-M03GS",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Sukhmeet Singh and Parm Pal Singh (1998)",
+  "source": "https://www.sciencedirect.com/science/article/pii/S0960148197000566",
+  "publisher": "Renewable Energy13:105–119 DOI10.1016/S0960-1481(97)00056-6 primary abstract",
+  "rights": "Primary-source factual extraction only; exact reuse license unverified; no copied text or figures.",
+  "access": "2026-12-31 ICT",
+  "partition": "original_machine",
+  "temperature_c_range": [
+    42,
+    72
+  ],
+  "velocity_m_s_range": [
+    0.175,
+    0.55
+  ],
+  "shelves": [
+    2,
+    3,
+    4
+  ],
+  "reported_min_energy_at": [
+    52,
+    0.175
+  ],
+  "rest_min": [
+    30,
+    60,
+    180
+  ],
+  "synthetic_flow_area_m2": 0.1,
+  "synthetic_hours": 1,
+  "synthetic_air_volume_m3": [
+    63,
+    198
+  ],
+  "actual_energy_kwh": null,
+  "actual_recovered_l": null,
+  "actual_lcow": null,
+  "accepted": null
+}

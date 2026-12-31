@@ -1,0 +1,21 @@
+{
+  "id": "AW-M04FZ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Kulshrestha, Sekar, Krishna, Hazarika, Dey, Rao (2005)",
+  "source": "https://reference-global.com/article/10.3402/tellusb.v57i5.16566?tab=abstract",
+  "publisher": "Tellus B57(5):436–439 primary abstract DOI10.3402/tellusb.v57i5.16566",
+  "rights": "Publisher CC BY 4.0; factual extraction and independent arithmetic.",
+  "access": "2026-12-31 ICT",
+  "partition": "original_machine",
+  "fog_mean_ph": 5.6,
+  "soil_ph": 4.9,
+  "ph_difference": 0.7,
+  "activity_proxy_fog": 0.0000025118864315095823,
+  "activity_proxy_soil": 0.000012589254117941661,
+  "activity_proxy_ratio": 5.011872336272722,
+  "actual_fog_total_acidity": null,
+  "actual_soil_fog_mixing_ph": null,
+  "actual_qualified_water": null,
+  "accepted": null
+}
