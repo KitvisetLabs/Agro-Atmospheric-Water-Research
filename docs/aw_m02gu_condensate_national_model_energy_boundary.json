@@ -1,0 +1,44 @@
+{
+  "id": "AW-M02GU",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Mustafa Jaradat, Anas Y. Alshoubaki, Ohoud Aljaloudi, Madhar Haddad (2026)",
+  "source": "https://doi.org/10.1016/j.wri.2026.100383",
+  "publisher": "Water Resources and Industry 36:100383; publisher abstract and separately pre-proof §3.3, pp21–23",
+  "rights": "Factual source-scope analysis only; redistribution license unverified; no article or figure copied.",
+  "access": "2026-12-31 ICT",
+  "partition": "original_machine",
+  "regional_million_m3": [
+    62,
+    125,
+    105,
+    80
+  ],
+  "total_million_m3": 372,
+  "model_plausible_million_m3": [
+    290,
+    455
+  ],
+  "desal_energy_kwh_m3": [
+    3,
+    5
+  ],
+  "recovery_energy_kwh_m3": [
+    0.5,
+    1
+  ],
+  "source_reported_net_twh": [
+    0.5,
+    1.4
+  ],
+  "conditional_unpaired_net_twh": [
+    0.744,
+    1.674
+  ],
+  "conditional_reported_net_kwh_m3": [
+    1.3440860215053763,
+    3.763440860215054
+  ],
+  "actual_net_twh": null,
+  "accepted": null
+}

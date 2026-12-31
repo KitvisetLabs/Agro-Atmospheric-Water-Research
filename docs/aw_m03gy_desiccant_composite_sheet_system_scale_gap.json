@@ -1,0 +1,30 @@
+{
+  "id": "AW-M03GY",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "T.S. Ge, J.Y. Zhang, Y.J. Dai, R.Z. Wang (2017)",
+  "source": "https://doi.org/10.1016/j.energy.2017.09.090",
+  "publisher": "Energy 141:149–158 publisher abstract",
+  "rights": "Factual source-scope analysis only; redistribution license unverified; no article or figure copied.",
+  "access": "2026-12-31 ICT",
+  "partition": "original_machine",
+  "saturation_fraction": 0.75,
+  "sheet_adsorption_factor": [
+    2,
+    3
+  ],
+  "system_moisture_removal_factor": 1.2,
+  "system_cooling_factor": 1.5,
+  "synthetic_sheet_kg": 0.1,
+  "synthetic_new_sheet_kg": [
+    0.2,
+    0.3
+  ],
+  "synthetic_system_removal_kg": 0.12,
+  "conditional_system_sheet_factor_ratio": [
+    0.4,
+    0.6
+  ],
+  "actual_condensed_l": null,
+  "accepted": null
+}

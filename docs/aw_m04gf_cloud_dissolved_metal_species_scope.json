@@ -1,0 +1,33 @@
+{
+  "id": "AW-M04GF",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "David L. Sedlak et al. (1997)",
+  "source": "https://doi.org/10.1016/S1352-2310(96)00080-5",
+  "publisher": "Atmospheric Environment 31:2515–2526, author abstract",
+  "rights": "Factual source-scope analysis only; redistribution license unverified; no article or figure copied.",
+  "access": "2026-12-31 ICT",
+  "partition": "original_machine",
+  "fe_nm": [
+    60,
+    1600
+  ],
+  "cu_nm": [
+    4.2,
+    31
+  ],
+  "fe_molar_g_mol": 55.845,
+  "cu_molar_g_mol": 63.546,
+  "fe_mg_l": [
+    0.0033507,
+    0.089352
+  ],
+  "cu_mg_l": [
+    0.0002668932,
+    0.001969926
+  ],
+  "day_ferrous_fraction_gt": 0.5,
+  "conditional_fe2_at_max_mg_l_gt": 0.044676,
+  "actual_paired_fe2": null,
+  "accepted": null
+}

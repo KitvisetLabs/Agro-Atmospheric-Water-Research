@@ -1,0 +1,23 @@
+{
+  "id": "AW-G03GT",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Sean R. Murphy, Suzanne P. Boschma and Steven Harden (2022)",
+  "source": "https://doi.org/10.1016/j.agwat.2021.107266",
+  "publisher": "Agricultural Water Management 259:107266, abstract and discussion preview",
+  "rights": "Factual source-scope analysis only; redistribution license unverified; no article or figure copied.",
+  "access": "2026-12-31 ICT",
+  "partition": "special_applied_agriculture",
+  "grass_species": "Digitaria eriantha; Pangola cultivar identity unverified",
+  "pure_digit_rw_product_kg_ha_mm": 14.6,
+  "pure_digit_rw_product_kg_m3": 1.46,
+  "pure_digit_et_mm": 666,
+  "pure_digit_et_m3_ha": 6660,
+  "pure_digit_extract_mm": 174,
+  "pure_digit_extract_m3_ha": 1740,
+  "mixture_lucerne_share_gt": 0.67,
+  "synthetic_mix_total_kg": 100,
+  "synthetic_other_mass_lt": 33,
+  "actual_Pangola_AWG_water_m3": null,
+  "accepted": null
+}

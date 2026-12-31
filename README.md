@@ -1851,3 +1851,12 @@ Four original machine evidence packets and two additional agricultural service p
 - [AW-M04GE](docs/AW_M04GE_CLOUD_PEROXIDE_CENSORING_ACTIVITY_RANGE.md) — original_machine; Atmospheric Environment 35:645–655, indexed publisher abstract and summary; accepted null.
 - [AW-G03GQ](docs/AW_G03GQ_RICE_METERED_IRRIGATION_VS_RAIN_DENOMINATOR.md) — special_applied_agriculture; IJAT 17(3):1171–1182, Tables1,4–6 pp1175–1177; methods p1174; accepted null.
 - [AW-G03GR](docs/AW_G03GR_PANGOLA_DRY_SEASON_IRRIGATION_EVENT_VS_RAIN_VOLUME.md) — special_applied_agriculture; J. Agriculture Univ. Puerto Rico 62(4):389–398, procedure p390; accepted null.
+
+### R170 — independent machine and applied agricultural source gates
+Four original machine evidence packets and two additional agricultural service packets, no duplication; each retains separate evidence and acceptance null.
+- [AW-M01GS](docs/AW_M01GS_FOG_JANUS_TILT_SOURCE_RESIDUAL.md) — original_machine; Small Structures, §2.5, abstract and conclusion; accepted null.
+- [AW-M02GU](docs/AW_M02GU_CONDENSATE_NATIONAL_MODEL_ENERGY_BOUNDARY.md) — original_machine; Water Resources and Industry 36:100383; publisher abstract and separately pre-proof §3.3, pp21–23; accepted null.
+- [AW-M03GY](docs/AW_M03GY_DESICCANT_COMPOSITE_SHEET_SYSTEM_SCALE_GAP.md) — original_machine; Energy 141:149–158 publisher abstract; accepted null.
+- [AW-M04GF](docs/AW_M04GF_CLOUD_DISSOLVED_METAL_SPECIES_SCOPE.md) — original_machine; Atmospheric Environment 31:2515–2526, author abstract; accepted null.
+- [AW-G03GS](docs/AW_G03GS_RICEBERRY_WATER_PRODUCTIVITY_TABLE_SCOPE.md) — special_applied_agriculture; Thai Agricultural Research Journal 38(2):128–138, Tables3–5 pp134–135; DOI 10.14456/thaidoa-agres.2020.9; accepted null.
+- [AW-G03GT](docs/AW_G03GT_DIGIT_GRASS_ANALOGUE_RAINWATER_MIXTURE_SCOPE.md) — special_applied_agriculture; Agricultural Water Management 259:107266, abstract and discussion preview; accepted null.
