@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "7ddbbf71b5187104efe43324239bebce4422b77a",
-  "coverage": "1131 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "645e3d9d98e208edb5e8313e349c2ed4618229f8",
+  "coverage": "1137 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -13843,6 +13843,84 @@
       ],
       "scripts": [
         "scripts/aw_g03il_rodriguez_pangola_rainfall_residual.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01HP",
+      "program": "AW-M01",
+      "document": "docs/AW_M01HP_WANG_SHORT_FOG_DURATION_BOUND.md",
+      "records": [
+        "docs/aw_m01hp_wang_short_fog_duration_bound.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01hp_wang_short_fog_duration_bound.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02HR",
+      "program": "AW-M02",
+      "document": "docs/AW_M02HR_ARDITA_CONDENSATE_INTERMITTENT_COOLING.md",
+      "records": [
+        "docs/aw_m02hr_ardita_condensate_intermittent_cooling.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02hr_ardita_condensate_intermittent_cooling.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03HV",
+      "program": "AW-M03",
+      "document": "docs/AW_M03HV_LU_PCC20_CYCLE_DENOMINATOR.md",
+      "records": [
+        "docs/aw_m03hv_lu_pcc20_cycle_denominator.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03hv_lu_pcc20_cycle_denominator.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04HC",
+      "program": "AW-M04",
+      "document": "docs/AW_M04HC_SHEN_CLOUD_AEROSOL_ACIDITY.md",
+      "records": [
+        "docs/aw_m04hc_shen_cloud_aerosol_acidity.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04hc_shen_cloud_aerosol_acidity.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03IM",
+      "program": "AW-G03",
+      "document": "docs/AW_G03IM_XIAO_RICE_WUE_RATIO_SCOPE.md",
+      "records": [
+        "docs/aw_g03im_xiao_rice_wue_ratio_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03im_xiao_rice_wue_ratio_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03IN",
+      "program": "AW-G03",
+      "document": "docs/AW_G03IN_WIYABOT_PANGOLA_BED_WATER_UNKNOWN.md",
+      "records": [
+        "docs/aw_g03in_wiyabot_pangola_bed_water_unknown.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03in_wiyabot_pangola_bed_water_unknown.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -38675,6 +38753,147 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01hp_wang_short_fog_duration_bound.json",
+      "blob": "0edc59366fe7e2ed57e7d3dde56313d860ecebd8",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "flux_g_m2_h",
+        "reported_alt_mg_cm2_h",
+        "window_h",
+        "improvement_lower_pct",
+        "local_flux",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02hr_ardita_condensate_intermittent_cooling.json",
+      "blob": "80052e069f1f255c2e75aeb9fc1f4166cce188f9",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "condensate_ml_min",
+        "temperature_c",
+        "cooling_capacity_gain",
+        "cop_gain",
+        "compressor_power_reduction",
+        "actual_outlet_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03hv_lu_pcc20_cycle_denominator.json",
+      "blob": "cadea3f44f51d4065de2c61a955f6ec6bf526363",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "uptake_g_g",
+        "rh",
+        "daily_g_kg",
+        "daily_ml_m2",
+        "cycles",
+        "actual_local_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04hc_shen_cloud_aerosol_acidity.json",
+      "blob": "6dbb91b2d1023945edcc77c0a41c72d47f07430d",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "cloud_ph",
+        "aerosol_ph",
+        "cloud_diacids_ug_l",
+        "synthetic_volume_l",
+        "local_quality",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03im_xiao_rice_wue_ratio_scope.json",
+      "blob": "f4e71ac7c47406edf518c19e542f62ac7a1fbb2a",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "ii_yield_gain",
+        "ii_wue_gain",
+        "awd_yield_gain",
+        "awd_wue_gain",
+        "ii_economic_gain",
+        "awd_economic_gain",
+        "actual_irrigation_volume",
+        "actual_awg_increment",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03in_wiyabot_pangola_bed_water_unknown.json",
+      "blob": "10af6e8f4dfd973e6d0f3fdebe6596a28fe4c705",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "bed_m",
+        "stolon_kg_rai",
+        "rai_m2",
+        "preplant_soak_days",
+        "postplant_pool_days",
+        "first_harvest_days",
+        "printed_fertilizer_mg_rai",
+        "actual_water_depth_mm",
+        "actual_awg_increment",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -42079,7 +42298,25 @@
     "scripts/aw_g03ik_chandra_rice_days_not_volume.test.mjs": "1da60ca88d6b502e9e0a99667b27fcbc8e7e32d2",
     "docs/aw_g03il_rodriguez_pangola_rainfall_residual.json": "55df2876d8f1029cf29c0e2670795f371ea85274",
     "docs/AW_G03IL_RODRIGUEZ_PANGOLA_RAINFALL_RESIDUAL.md": "956718c17f9e816f74ea5a485af916e99cf4ecde",
-    "scripts/aw_g03il_rodriguez_pangola_rainfall_residual.test.mjs": "eebfa7d12a737b836ec7b64fea997d45e3b50102"
+    "scripts/aw_g03il_rodriguez_pangola_rainfall_residual.test.mjs": "eebfa7d12a737b836ec7b64fea997d45e3b50102",
+    "docs/aw_m01hp_wang_short_fog_duration_bound.json": "0edc59366fe7e2ed57e7d3dde56313d860ecebd8",
+    "docs/AW_M01HP_WANG_SHORT_FOG_DURATION_BOUND.md": "9c077720fdfb37a2128b4664e35ca0c69e59263a",
+    "scripts/aw_m01hp_wang_short_fog_duration_bound.test.mjs": "ed474f472d773694c5f15fc26f2fd60469c22e65",
+    "docs/aw_m02hr_ardita_condensate_intermittent_cooling.json": "80052e069f1f255c2e75aeb9fc1f4166cce188f9",
+    "docs/AW_M02HR_ARDITA_CONDENSATE_INTERMITTENT_COOLING.md": "e851c3b9917fec31a20ab5f9d8e3b0902641fa52",
+    "scripts/aw_m02hr_ardita_condensate_intermittent_cooling.test.mjs": "9e94cf05adccadb9be04c26171dc789e4d1b7278",
+    "docs/aw_m03hv_lu_pcc20_cycle_denominator.json": "cadea3f44f51d4065de2c61a955f6ec6bf526363",
+    "docs/AW_M03HV_LU_PCC20_CYCLE_DENOMINATOR.md": "d33c1eb109e9f223eb48f83dc9b921ac0d724b70",
+    "scripts/aw_m03hv_lu_pcc20_cycle_denominator.test.mjs": "6a68cacee1ab543ce0989b3c6c9f43c2dcc199cb",
+    "docs/aw_m04hc_shen_cloud_aerosol_acidity.json": "6dbb91b2d1023945edcc77c0a41c72d47f07430d",
+    "docs/AW_M04HC_SHEN_CLOUD_AEROSOL_ACIDITY.md": "d6cb00069a19906c2fe0d3e899436c6b5c789b51",
+    "scripts/aw_m04hc_shen_cloud_aerosol_acidity.test.mjs": "01e458d0b451dc1a1c65bd3a44a8be705cc639a6",
+    "docs/aw_g03im_xiao_rice_wue_ratio_scope.json": "f4e71ac7c47406edf518c19e542f62ac7a1fbb2a",
+    "docs/AW_G03IM_XIAO_RICE_WUE_RATIO_SCOPE.md": "4efdb2c800031769363c96879840ab84d8ccd8f7",
+    "scripts/aw_g03im_xiao_rice_wue_ratio_scope.test.mjs": "2b1de939e30eb7ac8c94374c1df3bde5c1a11eff",
+    "docs/aw_g03in_wiyabot_pangola_bed_water_unknown.json": "10af6e8f4dfd973e6d0f3fdebe6596a28fe4c705",
+    "docs/AW_G03IN_WIYABOT_PANGOLA_BED_WATER_UNKNOWN.md": "ae83ed7e96979a53074adcf49f5b711cf81a0c76",
+    "scripts/aw_g03in_wiyabot_pangola_bed_water_unknown.test.mjs": "4572278dd392f74e9904f8ae11a719ada21a6c40"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -42645,6 +42882,19 @@
     "special_applied_agriculture": [
       "AW-G03IK",
       "AW-G03IL"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r193": {
+    "original_machine": [
+      "AW-M01HP",
+      "AW-M02HR",
+      "AW-M03HV",
+      "AW-M04HC"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03IM",
+      "AW-G03IN"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
