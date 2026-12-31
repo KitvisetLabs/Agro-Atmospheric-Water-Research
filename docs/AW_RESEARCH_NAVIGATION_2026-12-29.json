@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "bd768c01957fbbc8f4e4e162c82e44417cb3fa57",
-  "coverage": "1179 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "195e86c4a663fd56f919842f33ba0eaab4f714cc",
+  "coverage": "1185 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -14467,6 +14467,84 @@
       ],
       "scripts": [
         "scripts/aw_g03jb_wang_pangola_topdress_timing.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01HX",
+      "program": "AW-M01",
+      "document": "docs/AW_M01HX_FU_SPONGE_EXTRUSION_BOUNDARY.md",
+      "records": [
+        "docs/aw_m01hx_fu_sponge_extrusion_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01hx_fu_sponge_extrusion_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02HZ",
+      "program": "AW-M02",
+      "document": "docs/AW_M02HZ_ANDERSON_DAYTON_FOUR_HOUR_SCOPE.md",
+      "records": [
+        "docs/aw_m02hz_anderson_dayton_four_hour_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02hz_anderson_dayton_four_hour_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03ID",
+      "program": "AW-M03",
+      "document": "docs/AW_M03ID_NAGHAVI_MOF_UNMATCHED_ENDPOINTS.md",
+      "records": [
+        "docs/aw_m03id_naghavi_mof_unmatched_endpoints.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03id_naghavi_mof_unmatched_endpoints.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04HK",
+      "program": "AW-M04",
+      "document": "docs/AW_M04HK_EVANS_FOG_MICROBIAL_DENOMINATORS.md",
+      "records": [
+        "docs/aw_m04hk_evans_fog_microbial_denominators.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04hk_evans_fog_microbial_denominators.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03JC",
+      "program": "AW-G03",
+      "document": "docs/AW_G03JC_TERCETE_RICE_IRRIGATION_IWP.md",
+      "records": [
+        "docs/aw_g03jc_tercete_rice_irrigation_iwp.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03jc_tercete_rice_irrigation_iwp.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03JD",
+      "program": "AW-G03",
+      "document": "docs/AW_G03JD_ALEXANDRE_PANGOLA_REGROWTH_DAY_BASIS.md",
+      "records": [
+        "docs/aw_g03jd_alexandre_pangola_regrowth_day_basis.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03jd_alexandre_pangola_regrowth_day_basis.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -40448,6 +40526,154 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01hx_fu_sponge_extrusion_boundary.json",
+      "blob": "afa29959aa7796df90c2ceeb0a57ed3bb7501ca0",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "relative_gain_percent",
+        "blank_dimensions_mm",
+        "projected_face_cm2",
+        "blank_volume_cm3",
+        "absolute_yield",
+        "extrusion_energy",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02hz_anderson_dayton_four_hour_scope.json",
+      "blob": "535efe3a7f508c138fcb258fedb34496f223f677",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "avg_L_4h",
+        "max_L_4h",
+        "hours",
+        "project_years",
+        "annual_yield",
+        "wall_energy",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03id_naghavi_mof_unmatched_endpoints.json",
+      "blob": "b7c240d402cae813b32454951844326ec740184d",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "MOF801_gg",
+        "MOF801_RH",
+        "MOF801_C",
+        "Al_fumarate_gg",
+        "Al_fumarate_RH",
+        "Al_fumarate_C",
+        "regeneration_C_approx",
+        "field_months",
+        "measured_liquid",
+        "measured_total_energy",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04hk_evans_fog_microbial_denominators.json",
+      "blob": "930df86437310cdf72e930106250dc81b1ba5e2b",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "Namib_events",
+        "Namib_bacterial_OTUs",
+        "Namib_fungal_OTUs",
+        "Maine_events",
+        "Maine_bacterial_OTUs",
+        "Maine_fungal_OTUs",
+        "pathogenicity",
+        "CFU_per_L",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03jc_tercete_rice_irrigation_iwp.json",
+      "blob": "73e189fab0750e7a0bfab96ce90dc63b3ab0d16f",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "AR_ML_ha",
+        "CF_ML_ha",
+        "reported_saving",
+        "yield_gain",
+        "IWP_AR_t_ML",
+        "IWP_CF_t_ML",
+        "ET_relative_gain",
+        "deep_perc_reduction",
+        "AWG_delivery",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03jd_alexandre_pangola_regrowth_day_basis.json",
+      "blob": "adf56bbac8069227cfa98808f3cb454de1e3588c",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "regrowth_days",
+        "herbage_kgDM_ha",
+        "reported_daily",
+        "dry_season_daily",
+        "intermediate_season_daily",
+        "water_depth",
+        "irrigated_both",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -43996,7 +44222,25 @@
     "scripts/aw_g03ja_wang_awd_root_n_denominator.test.mjs": "e00a59f9dbdf86fd05f002bf8b2769cf8255b4b7",
     "docs/aw_g03jb_wang_pangola_topdress_timing.json": "93065d320ef0007fe069078866d9b858e2f59319",
     "docs/AW_G03JB_WANG_PANGOLA_TOPDRESS_TIMING.md": "5b4572f19c74d405e83fadc5827f3b19b833fcfc",
-    "scripts/aw_g03jb_wang_pangola_topdress_timing.test.mjs": "e1836b3eef9e114d85255cf5cedcc7e7b8e95325"
+    "scripts/aw_g03jb_wang_pangola_topdress_timing.test.mjs": "e1836b3eef9e114d85255cf5cedcc7e7b8e95325",
+    "docs/aw_m01hx_fu_sponge_extrusion_boundary.json": "afa29959aa7796df90c2ceeb0a57ed3bb7501ca0",
+    "docs/AW_M01HX_FU_SPONGE_EXTRUSION_BOUNDARY.md": "57de28dd96adb340c5ec69157f3b4831d71923cf",
+    "scripts/aw_m01hx_fu_sponge_extrusion_boundary.test.mjs": "054ec3422a4946da35bdb3a0b3765317e2b963c0",
+    "docs/aw_m02hz_anderson_dayton_four_hour_scope.json": "535efe3a7f508c138fcb258fedb34496f223f677",
+    "docs/AW_M02HZ_ANDERSON_DAYTON_FOUR_HOUR_SCOPE.md": "3f65dba91cb5dceebaeec7086af18b952b7c6204",
+    "scripts/aw_m02hz_anderson_dayton_four_hour_scope.test.mjs": "e1a8979f520d49b3cb9b88335f88d3cfb3adabf5",
+    "docs/aw_m03id_naghavi_mof_unmatched_endpoints.json": "b7c240d402cae813b32454951844326ec740184d",
+    "docs/AW_M03ID_NAGHAVI_MOF_UNMATCHED_ENDPOINTS.md": "91524fb4352bba2dd6d848db9814dde65c186c7c",
+    "scripts/aw_m03id_naghavi_mof_unmatched_endpoints.test.mjs": "f418f9c93df33d76b14cf2d1a3b3bb8feaba5f00",
+    "docs/aw_m04hk_evans_fog_microbial_denominators.json": "930df86437310cdf72e930106250dc81b1ba5e2b",
+    "docs/AW_M04HK_EVANS_FOG_MICROBIAL_DENOMINATORS.md": "9b5b3104bfa4e22380d0b28b54fa3801ad1d1e66",
+    "scripts/aw_m04hk_evans_fog_microbial_denominators.test.mjs": "eb66021e256261f4a2c9cca2165f63dc130efc22",
+    "docs/aw_g03jc_tercete_rice_irrigation_iwp.json": "73e189fab0750e7a0bfab96ce90dc63b3ab0d16f",
+    "docs/AW_G03JC_TERCETE_RICE_IRRIGATION_IWP.md": "970fb8b22c4dad91235fae3673d64d0cf861d4fb",
+    "scripts/aw_g03jc_tercete_rice_irrigation_iwp.test.mjs": "a81e6a16bcba137f4054d0795ae3847141ae253a",
+    "docs/aw_g03jd_alexandre_pangola_regrowth_day_basis.json": "adf56bbac8069227cfa98808f3cb454de1e3588c",
+    "docs/AW_G03JD_ALEXANDRE_PANGOLA_REGROWTH_DAY_BASIS.md": "008decc2caeffe22affc81eb23721822fcc7c710",
+    "scripts/aw_g03jd_alexandre_pangola_regrowth_day_basis.test.mjs": "fa08913caa88fdabad78bc94699ba0ef6ec7f900"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -44666,6 +44910,19 @@
     "special_applied_agriculture": [
       "AW-G03JA",
       "AW-G03JB"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r201": {
+    "original_machine": [
+      "AW-M01HX",
+      "AW-M02HZ",
+      "AW-M03ID",
+      "AW-M04HK"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03JC",
+      "AW-G03JD"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
