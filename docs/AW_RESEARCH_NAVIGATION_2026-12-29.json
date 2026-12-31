@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "7b63e227c8204deecd984a6c5313e92cc9ce30de",
-  "coverage": "1155 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "aa9f7da5cf5055f5b65fadadcef80df62b1366a6",
+  "coverage": "1161 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -14155,6 +14155,84 @@
       ],
       "scripts": [
         "scripts/aw_g03it_ladeira_irrigation_fertilizer_interaction.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01HT",
+      "program": "AW-M01",
+      "document": "docs/AW_M01HT_HAN_MICROFIBER_RATE_BASELINE.md",
+      "records": [
+        "docs/aw_m01ht_han_microfiber_rate_baseline.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01ht_han_microfiber_rate_baseline.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02HV",
+      "program": "AW-M02",
+      "document": "docs/AW_M02HV_GOUDARZI_CONDENSATE_STORAGE_SCOPE.md",
+      "records": [
+        "docs/aw_m02hv_goudarzi_condensate_storage_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02hv_goudarzi_condensate_storage_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03HZ",
+      "program": "AW-M03",
+      "document": "docs/AW_M03HZ_DONG_BIOMASS_SORBENT_ELECTRICAL_SEPARATION.md",
+      "records": [
+        "docs/aw_m03hz_dong_biomass_sorbent_electrical_separation.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03hz_dong_biomass_sorbent_electrical_separation.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04HG",
+      "program": "AW-M04",
+      "document": "docs/AW_M04HG_SHANG_SOLUBILITY_VS_AEROSOL_LOAD.md",
+      "records": [
+        "docs/aw_m04hg_shang_solubility_vs_aerosol_load.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04hg_shang_solubility_vs_aerosol_load.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03IU",
+      "program": "AW-G03",
+      "document": "docs/AW_G03IU_CHEN_RICE_BIOCHAR_QUALITY_CONFOUND.md",
+      "records": [
+        "docs/aw_g03iu_chen_rice_biochar_quality_confound.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03iu_chen_rice_biochar_quality_confound.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03IV",
+      "program": "AW-G03",
+      "document": "docs/AW_G03IV_LOPEZ_PANGOLA_PK_SPLIT_FIXED_TOTAL.md",
+      "records": [
+        "docs/aw_g03iv_lopez_pangola_pk_split_fixed_total.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03iv_lopez_pangola_pk_split_fixed_total.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -39573,6 +39651,148 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01ht_han_microfiber_rate_baseline.json",
+      "blob": "112557c26ca8142e487dbf39406361f0d9d8814b",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "collection_g_min",
+        "reported_prior_ratio",
+        "actual_area_m2",
+        "actual_qualified_L",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02hv_goudarzi_condensate_storage_scope.json",
+      "blob": "466d5c9f530dae653f98285b4187f83a29935ac5",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "lab_stored_kJ",
+        "lab_max_temp_reduction_C",
+        "model_facility_TR",
+        "model_saving_pct",
+        "model_payback_years",
+        "actual_facility_saving",
+        "actual_qualified_L",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03hz_dong_biomass_sorbent_electrical_separation.json",
+      "blob": "787d3745f38a306dc129212f3288585471797b72",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "LiCl_mass_pct",
+        "uptake_g_g",
+        "RH_pct",
+        "yield_L_m2_day",
+        "voltage_mV",
+        "current_mA",
+        "measured_simultaneously",
+        "actual_electrical_power_W",
+        "actual_qualified_L",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04hg_shang_solubility_vs_aerosol_load.json",
+      "blob": "d710da8492c051b716f5bf31cb41b3abbc0be0d1",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "fog_air_conc_ratio",
+        "fog_haze_solubility_change_pct",
+        "dry_deposition_share_pct",
+        "actual_liquid_conc",
+        "actual_qualified_L",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03iu_chen_rice_biochar_quality_confound.json",
+      "blob": "3fed1874ef62ae1f24f7ff7320adf05a88dd63e9",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "years",
+        "grain_gain_pct",
+        "head_rice_gain_pct",
+        "biochar_t_ha",
+        "threshold_kPa",
+        "depth_cm",
+        "actual_irrigation_L",
+        "actual_AWG_L",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03iv_lopez_pangola_pk_split_fixed_total.json",
+      "blob": "c039749287e62802935fb82f1fb81e5d6bd5a3a1",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "study_years",
+        "PK_splits",
+        "P2O5_kg_ha_year",
+        "K2O_kg_ha_year",
+        "N_kg_ha_cut",
+        "actual_irrigation_L",
+        "actual_AWG_L",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -43049,7 +43269,25 @@
     "scripts/aw_g03is_zeng_rice_control_saving_scope.test.mjs": "023e5d17f8dabdcc5e7abe0b4856004b0451abec",
     "docs/aw_g03it_ladeira_irrigation_fertilizer_interaction.json": "cba3598839c55e126a908814cf3fee9b8c62ceb7",
     "docs/AW_G03IT_LADEIRA_IRRIGATION_FERTILIZER_INTERACTION.md": "c67bec5ff761ef45511e042409718e9eba15c112",
-    "scripts/aw_g03it_ladeira_irrigation_fertilizer_interaction.test.mjs": "2aacb694319a282663bf71586be3f7b3df2ff8bd"
+    "scripts/aw_g03it_ladeira_irrigation_fertilizer_interaction.test.mjs": "2aacb694319a282663bf71586be3f7b3df2ff8bd",
+    "docs/aw_m01ht_han_microfiber_rate_baseline.json": "112557c26ca8142e487dbf39406361f0d9d8814b",
+    "docs/AW_M01HT_HAN_MICROFIBER_RATE_BASELINE.md": "390466988ed8d6579a464fb4be1d2e8ef56d6627",
+    "scripts/aw_m01ht_han_microfiber_rate_baseline.test.mjs": "c62004d7615d24841be975490aaf9964c2837b06",
+    "docs/aw_m02hv_goudarzi_condensate_storage_scope.json": "466d5c9f530dae653f98285b4187f83a29935ac5",
+    "docs/AW_M02HV_GOUDARZI_CONDENSATE_STORAGE_SCOPE.md": "2b00f945efcadd2b5bf0291780a4c2d62564e78d",
+    "scripts/aw_m02hv_goudarzi_condensate_storage_scope.test.mjs": "b491cec39a0f2e91293117b260b23e4b466d8a3a",
+    "docs/aw_m03hz_dong_biomass_sorbent_electrical_separation.json": "787d3745f38a306dc129212f3288585471797b72",
+    "docs/AW_M03HZ_DONG_BIOMASS_SORBENT_ELECTRICAL_SEPARATION.md": "1eeb8a0cd30fd2683f34da725999c7bf1c8fd939",
+    "scripts/aw_m03hz_dong_biomass_sorbent_electrical_separation.test.mjs": "67f43102bb5d739d0aeb9555de73e95afec97e26",
+    "docs/aw_m04hg_shang_solubility_vs_aerosol_load.json": "d710da8492c051b716f5bf31cb41b3abbc0be0d1",
+    "docs/AW_M04HG_SHANG_SOLUBILITY_VS_AEROSOL_LOAD.md": "ee9f830faefa24073f028489be41d3565b0d687f",
+    "scripts/aw_m04hg_shang_solubility_vs_aerosol_load.test.mjs": "43f6d874ade4cea65e73cb77aa03b60e141142c3",
+    "docs/aw_g03iu_chen_rice_biochar_quality_confound.json": "3fed1874ef62ae1f24f7ff7320adf05a88dd63e9",
+    "docs/AW_G03IU_CHEN_RICE_BIOCHAR_QUALITY_CONFOUND.md": "217d658b57170ccd06e976fde8612ffc3f042c3b",
+    "scripts/aw_g03iu_chen_rice_biochar_quality_confound.test.mjs": "152d0ee696567577536cebf3c818d259437b2fb8",
+    "docs/aw_g03iv_lopez_pangola_pk_split_fixed_total.json": "c039749287e62802935fb82f1fb81e5d6bd5a3a1",
+    "docs/AW_G03IV_LOPEZ_PANGOLA_PK_SPLIT_FIXED_TOTAL.md": "c94e30239fd80a9dbc2fb5d326b884398372d436",
+    "scripts/aw_g03iv_lopez_pangola_pk_split_fixed_total.test.mjs": "c6747fd91e65f9f2b97135a2e0d0404af8de3943"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -43667,6 +43905,19 @@
     "special_applied_agriculture": [
       "AW-G03IS",
       "AW-G03IT"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r197": {
+    "original_machine": [
+      "AW-M01HT",
+      "AW-M02HV",
+      "AW-M03HZ",
+      "AW-M04HG"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03IU",
+      "AW-G03IV"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
