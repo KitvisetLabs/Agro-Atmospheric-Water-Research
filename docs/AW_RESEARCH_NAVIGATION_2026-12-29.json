@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "c6c2f3d3e6f3998c0b783a724f8409d30499a5ef",
-  "coverage": "987 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "4f5afe8eddc4f85658f7fe9dd6346da46fb7ba2f",
+  "coverage": "993 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -11971,6 +11971,84 @@
       ],
       "scripts": [
         "scripts/aw_g03gp_pangola_pot_field_water_confounding.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01GR",
+      "program": "AW-M01",
+      "document": "docs/AW_M01GR_FOG_JANUS_TIME_FLUX_NON_EQUIVALENCE.md",
+      "records": [
+        "docs/aw_m01gr_fog_janus_time_flux_non_equivalence.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01gr_fog_janus_time_flux_non_equivalence.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02GT",
+      "program": "AW-M02",
+      "document": "docs/AW_M02GT_AC_CONDENSATE_MONITORED_VS_INSTALLED_CAPACITY.md",
+      "records": [
+        "docs/aw_m02gt_ac_condensate_monitored_vs_installed_capacity.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02gt_ac_condensate_monitored_vs_installed_capacity.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03GX",
+      "program": "AW-M03",
+      "document": "docs/AW_M03GX_DESICCANT_FILM_AREA_AND_RESISTANCE_SCOPE.md",
+      "records": [
+        "docs/aw_m03gx_desiccant_film_area_and_resistance_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03gx_desiccant_film_area_and_resistance_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04GE",
+      "program": "AW-M04",
+      "document": "docs/AW_M04GE_CLOUD_PEROXIDE_CENSORING_ACTIVITY_RANGE.md",
+      "records": [
+        "docs/aw_m04ge_cloud_peroxide_censoring_activity_range.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04ge_cloud_peroxide_censoring_activity_range.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03GQ",
+      "program": "AW-G03",
+      "document": "docs/AW_G03GQ_RICE_METERED_IRRIGATION_VS_RAIN_DENOMINATOR.md",
+      "records": [
+        "docs/aw_g03gq_rice_metered_irrigation_vs_rain_denominator.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03gq_rice_metered_irrigation_vs_rain_denominator.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03GR",
+      "program": "AW-G03",
+      "document": "docs/AW_G03GR_PANGOLA_DRY_SEASON_IRRIGATION_EVENT_VS_RAIN_VOLUME.md",
+      "records": [
+        "docs/aw_g03gr_pangola_dry_season_irrigation_event_vs_rain_volume.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03gr_pangola_dry_season_irrigation_event_vs_rain_volume.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -33181,6 +33259,166 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01gr_fog_janus_time_flux_non_equivalence.json",
+      "blob": "fc9c53b2fc83d391dae116b17bad05f23bf7d04d",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "spinning_minutes",
+        "contact_angle_difference_deg",
+        "flux_ratio",
+        "janus_absorption_ms",
+        "hydrophilic_min_ms",
+        "minimum_time_ratio",
+        "synthetic_baseline_l",
+        "synthetic_janus_l",
+        "actual_field_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02gt_ac_condensate_monitored_vs_installed_capacity.json",
+      "blob": "26990dda1fdf8ed797e89e3c9853ba4ff9ccc009",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "monitored_l_h",
+        "total_estimated_l_h",
+        "total_installed_btu_h",
+        "monitored_over_estimated",
+        "estimate_per_1000_btu_h",
+        "synthetic_8h_monitored_l",
+        "synthetic_8h_estimated_l",
+        "actual_annual_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03gx_desiccant_film_area_and_resistance_scope.json",
+      "blob": "a33e767cbae740f6f6a38bc38fde2850ac3ea3b6",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "dry_mass_g",
+        "film_density_kg_m3",
+        "estimated_thickness_um",
+        "fin_count",
+        "fin_width_mm",
+        "fin_depth_mm",
+        "inferred_area_m2",
+        "flat_two_face_area_m2",
+        "desorption_velocity_threshold_m_s",
+        "actual_condensed_mass",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04ge_cloud_peroxide_censoring_activity_range.json",
+      "blob": "5eee64f9381bee775c6e59e87e37e65f307bf63f",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "pH_range",
+        "peroxide_max_uM",
+        "peroxide_min",
+        "peroxide_min_censored",
+        "hydrogen_activity_ratio",
+        "synthetic_all_h2o2_mg_l",
+        "actual_h2o2_mg_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03gq_rice_metered_irrigation_vs_rain_denominator.json",
+      "blob": "535eba67a8e88a1649f2b85baeef707b791ef55b",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "cf12_irrigation_m3_ha",
+        "awd10_12_irrigation_m3_ha",
+        "cf25_irrigation_m3_ha",
+        "rain_m3_ha",
+        "cf12_yield_kg_ha",
+        "awd10_12_yield_kg_ha",
+        "irrigation_saving_fraction",
+        "synthetic_combined_input_saving",
+        "cf25_recomputed_saving",
+        "cf25_printed_pct",
+        "conditional_l_kg",
+        "reported_l_kg",
+        "table_letters",
+        "actual_AWG_delivery",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03gr_pangola_dry_season_irrigation_event_vs_rain_volume.json",
+      "blob": "add5e0c7caa0f27f15629b6ac0e8908c13ebd3b9",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "source_annual_avg_rain_cm",
+        "plot_ha",
+        "nominal_annual_rain_m3_plot",
+        "approx_irrigation_interval_days",
+        "harvest_age_days",
+        "synthetic_event_counts",
+        "hay_dm_fraction",
+        "synthetic_hay_wet_kg",
+        "synthetic_hay_dm_kg",
+        "actual_crop_irrigation_m3",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -36153,7 +36391,25 @@
     "scripts/aw_g03go_rice_straw_flooding_static_storage_scope.test.mjs": "4b3bb83de67c2045098c7b5eaecd1d3f2ee0f9d2",
     "docs/aw_g03gp_pangola_pot_field_water_confounding.json": "0a72f6541cc4fb0ec894d7958e1e927eb68a165c",
     "docs/AW_G03GP_PANGOLA_POT_FIELD_WATER_CONFOUNDING.md": "7a13dcbc31875010f71bedd2b9a6a2d4be840f30",
-    "scripts/aw_g03gp_pangola_pot_field_water_confounding.test.mjs": "db5c0ce3d94a1d7e71e21cb6ba22f5c21a1f5305"
+    "scripts/aw_g03gp_pangola_pot_field_water_confounding.test.mjs": "db5c0ce3d94a1d7e71e21cb6ba22f5c21a1f5305",
+    "docs/aw_m01gr_fog_janus_time_flux_non_equivalence.json": "fc9c53b2fc83d391dae116b17bad05f23bf7d04d",
+    "docs/AW_M01GR_FOG_JANUS_TIME_FLUX_NON_EQUIVALENCE.md": "1a0424fac3e77f4657863073a1c0ed7d53c6e5da",
+    "scripts/aw_m01gr_fog_janus_time_flux_non_equivalence.test.mjs": "7305dfdaab35056e9863f1665b2334f0648c8700",
+    "docs/aw_m02gt_ac_condensate_monitored_vs_installed_capacity.json": "26990dda1fdf8ed797e89e3c9853ba4ff9ccc009",
+    "docs/AW_M02GT_AC_CONDENSATE_MONITORED_VS_INSTALLED_CAPACITY.md": "039500900a9a9972d2dfb888eddcc5c90314deed",
+    "scripts/aw_m02gt_ac_condensate_monitored_vs_installed_capacity.test.mjs": "93626a95b816ec112cb42017fd1915285ba97790",
+    "docs/aw_m03gx_desiccant_film_area_and_resistance_scope.json": "a33e767cbae740f6f6a38bc38fde2850ac3ea3b6",
+    "docs/AW_M03GX_DESICCANT_FILM_AREA_AND_RESISTANCE_SCOPE.md": "252bd957722105c286477ba00377d1b31057fc26",
+    "scripts/aw_m03gx_desiccant_film_area_and_resistance_scope.test.mjs": "4ea6c3601b177614e2074a4f94ebfc3feef99cf5",
+    "docs/aw_m04ge_cloud_peroxide_censoring_activity_range.json": "5eee64f9381bee775c6e59e87e37e65f307bf63f",
+    "docs/AW_M04GE_CLOUD_PEROXIDE_CENSORING_ACTIVITY_RANGE.md": "1ca8a6b544e59791efea7604236f1c03ce9bedef",
+    "scripts/aw_m04ge_cloud_peroxide_censoring_activity_range.test.mjs": "689cecc9fa1e736d57dd8fa39e7069d76a67ab82",
+    "docs/aw_g03gq_rice_metered_irrigation_vs_rain_denominator.json": "535eba67a8e88a1649f2b85baeef707b791ef55b",
+    "docs/AW_G03GQ_RICE_METERED_IRRIGATION_VS_RAIN_DENOMINATOR.md": "2c3d4eedb1a062200df4dcddd7aadfac4c907c0e",
+    "scripts/aw_g03gq_rice_metered_irrigation_vs_rain_denominator.test.mjs": "fc52954faaca23f1cafd8aa2533e64cdda37e06c",
+    "docs/aw_g03gr_pangola_dry_season_irrigation_event_vs_rain_volume.json": "add5e0c7caa0f27f15629b6ac0e8908c13ebd3b9",
+    "docs/AW_G03GR_PANGOLA_DRY_SEASON_IRRIGATION_EVENT_VS_RAIN_VOLUME.md": "6b23c09004d053f0f3df4a52fc2236f077dc313d",
+    "scripts/aw_g03gr_pangola_dry_season_irrigation_event_vs_rain_volume.test.mjs": "3528d6e003dc600a328df74482fcf0c8b518b5ba"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -36407,6 +36663,19 @@
     "special_applied_agriculture": [
       "AW-G03GO",
       "AW-G03GP"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r169": {
+    "original_machine": [
+      "AW-M01GR",
+      "AW-M02GT",
+      "AW-M03GX",
+      "AW-M04GE"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03GQ",
+      "AW-G03GR"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
