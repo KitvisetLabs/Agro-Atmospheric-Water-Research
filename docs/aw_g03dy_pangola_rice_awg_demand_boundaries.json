@@ -1,0 +1,85 @@
+{
+  "id": "AW-G03DY",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Johannes Max Matzen and Paul Kohlenbach",
+  "source": "https://doi.org/10.1016/j.ceja.2026.101619",
+  "publisher": "https://www.sciencedirect.com/science/article/pii/S2666821126005867",
+  "rights": "Primary publisher indexed full text, journal issue March 2027; available in index 2026-12-31 ICT, exact online date and exact CC variant not recovered (publisher label Creative Commons); direct reopen intermittent. Citation and isolated facts only, no source text/table/figures/derived restricted materials or raw data redistributed; no blanket relicensing.",
+  "access": "2026-12-31 ICT",
+  "crop_sources": {
+    "pangola": {
+      "authors": "Nopawan Chomchai (นพวรรณ ชมชัย), Chainat Animal Nutrition Research and Development Center, DLD",
+      "source": "https://nutrition.dld.go.th/images/knowledge/pangola_nopawan.pdf#page=23",
+      "locator": "June 2010, registration 53(2)-0214-089, printed pp23–26; PDF page 23 contains 64 m³ statement, PDF page26 cycle context",
+      "rights": "public official handbook, explicit reuse license not located; factual citation only"
+    },
+    "rice": {
+      "authors": "Thunwadee Tachapattaworakul Suksaroj et al.",
+      "source": "https://doi.org/10.3390/w18222892",
+      "locator": "Water 18(22),2892, 19 November 2026, §2.2/Table5",
+      "rights": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ ; original arithmetic on selected published facts; no raw data or table redistribution"
+    }
+  },
+  "pangola_event_m3_rai": 64,
+  "pangola_typical_cycle_events": 3,
+  "pangola_cycle_day_range": [
+    45,
+    50
+  ],
+  "conditional_pangola_cycle_L_rai": 192000,
+  "conditional_pangola_cycle_avg_L_rai_day": [
+    3840,
+    4266.666666666667
+  ],
+  "rice_treatment_plot_apportioned_m3_ha": {
+    "wet_flooded": [
+      4689.2,
+      4696.6
+    ],
+    "wet_AWD": [
+      4072.5,
+      4074.4
+    ],
+    "dry_flooded": [
+      4820.4,
+      4843.8
+    ],
+    "dry_AWD": [
+      4194.9,
+      4206.6
+    ]
+  },
+  "rice_treatment_mean_m3_ha": {
+    "wet_flooded": 4692.9,
+    "wet_AWD": 4073.45,
+    "dry_flooded": 4832.1,
+    "dry_AWD": 4200.75
+  },
+  "rice_AWD_pct_saving": [
+    13.19972724754416,
+    13.06574781151053
+  ],
+  "rice_AWD_L_rai": [
+    651752,
+    672120
+  ],
+  "rice_AWD_cycle_days": [
+    124,
+    121
+  ],
+  "conditional_rice_AWD_L_rai_day": [
+    5256.064516129032,
+    5554.710743801653
+  ],
+  "synthetic_best_lab_raw_L_m2_day": 1.98,
+  "conditional_pangola_area_days_per_rai_event": 32323.232323232325,
+  "conditional_rice_area_days_rai": [
+    329167.6767676768,
+    339454.54545454547
+  ],
+  "actual_local_demand": null,
+  "actual_qualified_supply": null,
+  "actual_lcow": null,
+  "accepted": null
+}

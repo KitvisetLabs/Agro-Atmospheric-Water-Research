@@ -1158,3 +1158,8 @@ Garrett E. Stanley (2025), Air Force Institute of Technology MSc thesis, [primar
 
 ## AW-G03BF sources
 FogQuest (organization), official FAQ, undated, [primary source](https://www.fogquest.org/f-a-q), accessed 2026-12-30. Primary organization's public experience estimates, all rights reserved; facts and original arithmetic only, not peer-reviewed matched cost ledger.
+
+## R121 source references (no imported article datasets or assets)
+- Johannes Max Matzen and Paul Kohlenbach, [journal-version primary study](https://doi.org/10.1016/j.ceja.2026.101619), issue March 2027 indexed 31 Dec 2026, exact CC variant unavailable (publisher label Creative Commons), citation and factual arithmetic only. [SSRN preprint](https://doi.org/10.2139/ssrn.7583158) posted 8 Oct 2026 is all rights reserved; distinct edition not independent data. No figures, tables, prose, raw data or supplement imported.
+- Nopawan Chomchai (นพวรรณ ชมชัย), [DLD handbook](https://nutrition.dld.go.th/images/knowledge/pangola_nopawan.pdf#page=23), June 2010, registration 53(2)-0214-089, no explicit redistribution rights located, factual citation/our arithmetic only. No source images or prose imported.
+- Thunwadee Tachapattaworakul Suksaroj et al., [Water 18(22),2892](https://doi.org/10.3390/w18222892), 19 Nov 2026, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), isolated reported facts and our arithmetic, original work remains under original license. All accessed 31 Dec 2026 ICT.

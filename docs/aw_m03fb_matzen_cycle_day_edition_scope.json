@@ -1,0 +1,31 @@
+{
+  "id": "AW-M03FB",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Johannes Max Matzen and Paul Kohlenbach",
+  "source": "https://doi.org/10.1016/j.ceja.2026.101619",
+  "publisher": "https://www.sciencedirect.com/science/article/pii/S2666821126005867",
+  "rights": "Primary publisher indexed full text, journal issue March 2027; available in index 2026-12-31 ICT, exact online date and exact CC variant not recovered (publisher label Creative Commons); direct reopen intermittent. Citation and isolated facts only, no source text/table/figures/derived restricted materials or raw data redistributed; no blanket relicensing.",
+  "access": "2026-12-31 ICT",
+  "preprint_source": "https://doi.org/10.2139/ssrn.7583158",
+  "preprint_access": "8 October 2026 posted; SSRN all rights reserved, citation and isolated facts only",
+  "reported_preprint_L_m2_cycle_range": [
+    0.8,
+    1.7
+  ],
+  "reported_journal_L_m2_day_range": [
+    0.9,
+    2
+  ],
+  "reported_cycle_h_range": [
+    19,
+    165
+  ],
+  "synthetic_1_cycle_L_m2_to_day": [
+    0.14545454545454545,
+    1.263157894736842
+  ],
+  "observed_same_cycle_conversion": null,
+  "independent_study_count": 1,
+  "accepted": null
+}

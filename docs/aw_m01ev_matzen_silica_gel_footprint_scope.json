@@ -1,0 +1,30 @@
+{
+  "id": "AW-M01EV",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Johannes Max Matzen and Paul Kohlenbach",
+  "source": "https://doi.org/10.1016/j.ceja.2026.101619",
+  "publisher": "https://www.sciencedirect.com/science/article/pii/S2666821126005867",
+  "rights": "Primary publisher indexed full text, journal issue March 2027; available in index 2026-12-31 ICT, exact online date and exact CC variant not recovered (publisher label Creative Commons); direct reopen intermittent. Citation and isolated facts only, no source text/table/figures/derived restricted materials or raw data redistributed; no blanket relicensing.",
+  "access": "2026-12-31 ICT",
+  "reported_cycles": 25,
+  "reported_footprint_m2": 0.7,
+  "reported_peak_by_climate_L_m2_day": [
+    0.95,
+    1.65,
+    1.98
+  ],
+  "reported_peak_cycle": [
+    5,
+    24,
+    17
+  ],
+  "conditional_L_per_device_day": [
+    0.665,
+    1.155,
+    1.386
+  ],
+  "artificial_solar": true,
+  "actual_outdoor_yield": null,
+  "accepted": null
+}

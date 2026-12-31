@@ -1,0 +1,29 @@
+{
+  "id": "AW-M02EX",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Johannes Max Matzen and Paul Kohlenbach",
+  "source": "https://doi.org/10.1016/j.ceja.2026.101619",
+  "publisher": "https://www.sciencedirect.com/science/article/pii/S2666821126005867",
+  "rights": "Primary publisher indexed full text, journal issue March 2027; available in index 2026-12-31 ICT, exact online date and exact CC variant not recovered (publisher label Creative Commons); direct reopen intermittent. Citation and isolated facts only, no source text/table/figures/derived restricted materials or raw data redistributed; no blanket relicensing.",
+  "access": "2026-12-31 ICT",
+  "reported_electric_Wh_L_range": [
+    172,
+    371
+  ],
+  "reported_solar_L_kWh_range": [
+    0.15,
+    0.29
+  ],
+  "conditional_electric_kWh_L_range": [
+    0.172,
+    0.371
+  ],
+  "conditional_solar_kWh_L_range": [
+    3.4482758620689657,
+    6.666666666666667
+  ],
+  "paired_cycle_full_energy": null,
+  "actual_lcow": null,
+  "accepted": null
+}

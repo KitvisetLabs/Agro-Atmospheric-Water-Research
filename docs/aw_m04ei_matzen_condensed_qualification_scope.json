@@ -1,0 +1,30 @@
+{
+  "id": "AW-M04EI",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Johannes Max Matzen and Paul Kohlenbach",
+  "source": "https://doi.org/10.1016/j.ceja.2026.101619",
+  "publisher": "https://www.sciencedirect.com/science/article/pii/S2666821126005867",
+  "rights": "Primary publisher indexed full text, journal issue March 2027; available in index 2026-12-31 ICT, exact online date and exact CC variant not recovered (publisher label Creative Commons); direct reopen intermittent. Citation and isolated facts only, no source text/table/figures/derived restricted materials or raw data redistributed; no blanket relicensing.",
+  "access": "2026-12-31 ICT",
+  "reported_desorbed_g_kg_cycle_range": [
+    70.9,
+    264.5
+  ],
+  "reported_condensed_g_kg_cycle_range": [
+    51.6,
+    235.1
+  ],
+  "reported_condensation_efficiency_pct_range": [
+    73,
+    95
+  ],
+  "synthetic_nominal_sorbent_kg": 5.4,
+  "conditional_condensed_g_per_device_cycle": [
+    278.64000000000004,
+    1269.54
+  ],
+  "actual_qualified_plant_water_L": null,
+  "actual_potability": null,
+  "accepted": null
+}
