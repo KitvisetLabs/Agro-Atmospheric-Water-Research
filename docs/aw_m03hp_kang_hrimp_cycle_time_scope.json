@@ -1,0 +1,31 @@
+{
+  "id": "AW-M03HP",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Rongfei Kang, Wenxin Fan, Kunyan Sui",
+  "source": "https://pubmed.ncbi.nlm.nih.gov/42334482/",
+  "publisher": "ACS Appl Mater Interfaces 2026 18:36854–36865 doi:10.1021/acsami.6c08757",
+  "rights": "Factual paraphrase only; reuse license not established; no article text or figures reproduced.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "equilibrium_minutes": [
+    45,
+    90
+  ],
+  "rh_percent": [
+    30,
+    90
+  ],
+  "released_fraction": 0.834,
+  "release_min": 29.5,
+  "synthetic_bound_water_g": 100,
+  "conditional_release_g": 83.4,
+  "conditional_unreleased_g": 16.6,
+  "conditional_serial_cycles": [
+    19.328859060402685,
+    12.05020920502092
+  ],
+  "reported_winter_l_kg_day": 1.07,
+  "winter_rh_percent": 43,
+  "accepted": null
+}

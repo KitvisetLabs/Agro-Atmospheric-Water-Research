@@ -2340,3 +2340,12 @@ Four original machine evidence packets and two additional agricultural service p
 - [AW-M04GV](docs/AW_M04GV_YAMAGUCHI_FOG_N_DEPOSITION_SCOPE.md) — original_machine; Atmospheric Research 151 (2015) 82–92 doi:10.1016/j.atmosres.2014.01.023; accepted null.
 - [AW-G03HY](docs/AW_G03HY_PAUL_RICE_SALINITY_YIELD_TRADEOFF.md) — special_applied_agriculture; Discover Agriculture 4 (2026) 325 doi:10.1007/s44279-026-00804-z abstract §2.4 §3.1; accepted null.
 - [AW-G03HZ](docs/AW_G03HZ_KAEOKLIANG_PANGOLA_SOIL_DEPTH_CONTROL.md) — special_applied_agriculture; Thai DLD research report 2561 (2018), reg57(1)-0214-021, printed157 Table1 and p152 abstract; accepted null.
+
+### R187 — independent machine and applied agricultural source gates
+Four original machine evidence packets and two additional agricultural service packets, no duplication; each retains separate evidence and acceptance null. R163 correction and R179–R186 source contradictions remain historical and unresolved as documented. R187 records Bryant gallon conversion and Antonio-Medina DM unit residual separately.
+- [AW-M01HJ](docs/AW_M01HJ_WANG_MBP_FOG_FILM_RATE_BOUND.md) — original_machine; ACS Appl Mater Interfaces 2026 18(36):50234–50242 doi:10.1021/acsami.6c14930; accepted null.
+- [AW-M02HL](docs/AW_M02HL_BRYANT_AHU_CONDENSATE_DUTY_PROJECTION.md) — original_machine; ESL-HH-08-12-40 2008 §Results, Eq2 p9–10; accepted null.
+- [AW-M03HP](docs/AW_M03HP_KANG_HRIMP_CYCLE_TIME_SCOPE.md) — original_machine; ACS Appl Mater Interfaces 2026 18:36854–36865 doi:10.1021/acsami.6c08757; accepted null.
+- [AW-M04GW](docs/AW_M04GW_THALMANN_FOG_WET_ION_FLUX_RATIO.md) — original_machine; Atmospheric Research 64 (2002)147–158 doi:10.1016/S0169-8095(02)00087-X; accepted null.
+- [AW-G03IA](docs/AW_G03IA_ISLAM_BORO_MATCHED_GRAIN_WATER_CONTROL.md) — special_applied_agriculture; Water Practice & Technology 2025 20(5):1131–1152 doi:10.2166/wpt.2025.071 indexed abstract and Tables4–5 text; author copy https://www.researchgate.net/publication/391553409_Optimizing_water_footprints_and_yield_sustainability_in_Boro_rice_through_alternate_wetting_and_intense_drying_a_climate-resilient_strategy_for_Bangladesh; accepted null.
+- [AW-G03IB](docs/AW_G03IB_ANTONIO_MEDINA_PANGOLA_MAIN_EFFECT_UNIT_RESIDUAL.md) — special_applied_agriculture; Ecosistemas y Recursos Agropecuarios 12(1) e4120 2025 doi:10.19136/era.a12n1.4120 Tables2–3 pp6–7; accepted null.

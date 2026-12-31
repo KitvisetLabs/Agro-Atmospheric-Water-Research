@@ -1,0 +1,19 @@
+{
+  "id": "AW-M01HJ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Xinping Wang, Hongtao Liu, Wei Sun, Fei Wang, Zhuan Chen, Yongping Hou, Junqiu Zhang, Yongmei Zheng",
+  "source": "https://pubmed.ncbi.nlm.nih.gov/42701093/",
+  "publisher": "ACS Appl Mater Interfaces 2026 18(36):50234–50242 doi:10.1021/acsami.6c14930",
+  "rights": "Factual paraphrase only; reuse license not established; no article text or figures reproduced.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "reported_rate_g_cm2_h": 2.52,
+  "conditional_kg_m2_h": 25.2,
+  "synthetic_area_cm2": 10,
+  "synthetic_operation_min": 15,
+  "conditional_collected_g": 6.3,
+  "synthetic_capture_fraction": 0.5,
+  "conditional_input_min_g": 12.6,
+  "accepted": null
+}

@@ -1,0 +1,37 @@
+{
+  "id": "AW-G03IA",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Md Touhidul Islam, Md Asibur Rahman Abir, Nusrat Jahan and colleagues",
+  "source": "https://iwaponline.com/wpt/article/20/5/1131/108117/Optimizing-water-footprints-and-yield",
+  "publisher": "Water Practice & Technology 2025 20(5):1131–1152 doi:10.2166/wpt.2025.071 indexed abstract and Tables4–5 text; author copy https://www.researchgate.net/publication/391553409_Optimizing_water_footprints_and_yield_sustainability_in_Boro_rice_through_alternate_wetting_and_intense_drying_a_climate-resilient_strategy_for_Bangladesh",
+  "rights": "CC BY4.0 source; factual values and independent arithmetic only.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "regimes": [
+    "AWMD",
+    "AWID"
+  ],
+  "CF_yield_t_ha": 6.6,
+  "regime_yield_t_ha": [
+    6.13,
+    5.1
+  ],
+  "reported_water_savings": [
+    0.3864,
+    0.4612
+  ],
+  "conditional_yield_fraction": [
+    0.9287878787878788,
+    0.7727272727272727
+  ],
+  "conditional_equal_grain_water_ratio": [
+    0.6606460032626428,
+    0.6972705882352941
+  ],
+  "conditional_productivity_gain": [
+    0.5136699458733356,
+    0.43416346088951885
+  ],
+  "accepted": null
+}
