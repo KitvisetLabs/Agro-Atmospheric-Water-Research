@@ -1,0 +1,19 @@
+{
+  "id": "AW-M04FR",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Kamrun Nahar et al. (2022)",
+  "source": "https://doi.org/10.3390/atmos13030497",
+  "publisher": "Atmosphere 13(3):497 §§2.2,3.4,3.7",
+  "rights": "MDPI journal open-access CC BY policy; factual calculations, no copied figure or article.",
+  "access": "2026-12-31 ICT",
+  "partition": "original_machine",
+  "samples": 18,
+  "pH_mean": 7.03,
+  "cations_ueq_L": 3130,
+  "anions_ueq_L": 2910,
+  "nitrate_ueq_L": 1002.4,
+  "sulfate_ueq_L": 725.24,
+  "reported_mean_sulfate_acid_pct": 54.7,
+  "accepted": null
+}

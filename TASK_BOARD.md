@@ -1619,3 +1619,12 @@ Four original machine evidence packets and two additional agricultural service p
 - [AW-M04FQ](docs/AW_M04FQ_CLOUD_FRACTION_SEQUENCING_NOT_CFU.md) — original_machine; Aerosol and Air Quality Research 18:1–14, Fig.3 and sequencing methods indexed; accepted null.
 - [AW-G03FO](docs/AW_G03FO_RICE_PLOT_WATER_VS_MARGINAL_SERVICE.md) — special_applied_agriculture; Agriculture and Natural Resources 58:603–616 DOI10.34044/j.anres.2024.58.5.07, p605/p607/Fig2 p613; accepted null.
 - [AW-G03FP](docs/AW_G03FP_GIANT_PANGOLA_MOISTURE_CONFOUND.md) — special_applied_agriculture; Agriculture and Natural Resources 22(1):37–44 abstract; accepted null.
+
+### R156 — independent machine and applied agricultural source gates
+Four original machine evidence packets and two additional agricultural service packets, no duplication; each retains separate evidence and acceptance null.
+- [AW-M01GE](docs/AW_M01GE_FOG_SHADE_MODEL_DRAINAGE_HOLD.md) — original_machine; IOE Graduate Conference pp389–394, Tables 3–4; accepted null.
+- [AW-M02GG](docs/AW_M02GG_CONDENSATE_HETEROGENEOUS_UNIT_HOURS.md) — original_machine; Revista Hábitat Sustentable 3(2):66–74, Tables1–3 p71; accepted null.
+- [AW-M03GK](docs/AW_M03GK_DESICCANT_DRY_SUPPORT_DENOMINATOR.md) — original_machine; Renewable Energy 28:1587–1596, indexed abstract/Fig2 discussion; accepted null.
+- [AW-M04FR](docs/AW_M04FR_NEUTRAL_FOG_ION_BALANCE_NOT_CLEARANCE.md) — original_machine; Atmosphere 13(3):497 §§2.2,3.4,3.7; accepted null.
+- [AW-G03FQ](docs/AW_G03FQ_RICE_IRRIGATION_VS_CONSUMPTIVE_DENOMINATOR.md) — special_applied_agriculture; Scientific Reports 15:39660, abstract and phase2 methods; accepted null.
+- [AW-G03FR](docs/AW_G03FR_PANGOLA_RAINFALL_SEASONAL_CONFOUND.md) — special_applied_agriculture; Journal of Agriculture of University of Puerto Rico, p107 Fig2 discussion; accepted null.

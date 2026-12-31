@@ -1,0 +1,19 @@
+{
+  "id": "AW-M02GG",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "C. Bastos and J. Calmon (2013)",
+  "source": "https://dialnet.unirioja.es/descarga/articulo/5224396.pdf",
+  "publisher": "Revista Hábitat Sustentable 3(2):66–74, Tables1–3 p71",
+  "rights": "Primary-source factual extraction only; exact reuse license unverified; no copied text or figures.",
+  "access": "2026-12-31 ICT",
+  "partition": "original_machine",
+  "project_evaporators": 137,
+  "abstract_rate_L_h": 4.8,
+  "abstract_hours": 10,
+  "table_total_L_day": 4298.1,
+  "estimated_toilet_L_day": 5530,
+  "capex_BRL": 23700,
+  "annual_saving_BRL": 5415.6,
+  "accepted": null
+}

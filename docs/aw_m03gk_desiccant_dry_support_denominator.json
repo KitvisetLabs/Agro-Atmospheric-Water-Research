@@ -1,0 +1,17 @@
+{
+  "id": "AW-M03GK",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Ahmed M. Hamed (2003)",
+  "source": "https://doi.org/10.1016/S0960-1481(03)00005-3",
+  "publisher": "Renewable Energy 28:1587–1596, indexed abstract/Fig2 discussion",
+  "rights": "Primary-source factual extraction only; exact reuse license unverified; no copied text or figures.",
+  "access": "2026-12-31 ICT",
+  "partition": "original_machine",
+  "layers": 7,
+  "ratio_min": 0.1,
+  "ratio_max": 0.4,
+  "low_ratio_uptake_per_initial_desiccant": 1.07,
+  "synthetic_sand_kg": 1,
+  "accepted": null
+}

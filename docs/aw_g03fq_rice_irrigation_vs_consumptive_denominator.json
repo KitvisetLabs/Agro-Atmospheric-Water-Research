@@ -1,0 +1,24 @@
+{
+  "id": "AW-G03FQ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Bittawat Wichaidist et al. (2025)",
+  "source": "https://doi.org/10.1038/s41598-025-23184-8",
+  "publisher": "Scientific Reports 15:39660, abstract and phase2 methods",
+  "rights": "Primary-source factual extraction only; exact reuse license unverified; no copied text or figures.",
+  "access": "2026-12-31 ICT",
+  "partition": "special_applied_agriculture",
+  "WP_irrigation_kg_m3": [
+    1.16,
+    2.72,
+    3.92
+  ],
+  "WF_consumptive_m3_t": [
+    1079.93,
+    584.9,
+    517.57
+  ],
+  "plot_length_m": 2,
+  "plot_width_m": 1,
+  "accepted": null
+}

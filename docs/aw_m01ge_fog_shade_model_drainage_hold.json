@@ -1,0 +1,17 @@
+{
+  "id": "AW-M01GE",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Sanjay Mahat, Ajay Kumar Jha, Kamal Darlami (2019)",
+  "source": "https://conference.ioe.edu.np/publications/ioegc2019-summer/IOEGC-2019-Summer-051.pdf",
+  "publisher": "IOE Graduate Conference pp389–394, Tables 3–4",
+  "rights": "Primary-source factual extraction only; exact reuse license unverified; no copied text or figures.",
+  "access": "2026-12-31 ICT",
+  "partition": "original_machine",
+  "case_IV_wire_numeric_pct": 36.66,
+  "case_IV_wire_variable_pct": 21.09,
+  "case_IV_flexible_numeric_pct": 33.07,
+  "case_IV_flexible_variable_pct": 17.01,
+  "assumed_drainage": 1,
+  "accepted": null
+}

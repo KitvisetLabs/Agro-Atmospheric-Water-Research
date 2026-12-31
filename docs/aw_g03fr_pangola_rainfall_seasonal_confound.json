@@ -1,0 +1,19 @@
+{
+  "id": "AW-G03FR",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Rubén Caro-Costas, Fernando Abruña, José Vicente-Chandler (1972)",
+  "source": "https://revistas.upr.edu/index.php/jaupr/article/download/10854/9160#page=4",
+  "publisher": "Journal of Agriculture of University of Puerto Rico, p107 Fig2 discussion",
+  "rights": "Primary-source factual extraction only; exact reuse license unverified; no copied text or figures.",
+  "access": "2026-12-31 ICT",
+  "partition": "special_applied_agriculture",
+  "annual_rain_in": [
+    75.6,
+    100.4
+  ],
+  "star_consumed_lb_acre_year2": 17167,
+  "star_minus_pangola_lb_acre_year2": 2000,
+  "inch_mm": 25.4,
+  "accepted": null
+}
