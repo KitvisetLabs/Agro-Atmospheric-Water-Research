@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "e1e733ed943c86e59e23798003b8ce0129efc3ec",
-  "coverage": "836 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "7cc1e14babc3a25dfff97902043b85df3dcc7432",
+  "coverage": "841 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -10046,6 +10046,66 @@
       ],
       "scripts": [
         "scripts/aw_g03eu_rid_phitsanulok_irrigation_rain_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01FR",
+      "program": "AW-M01",
+      "document": "docs/AW_M01FR_MOSA_FOG_RAIN_WIND_NONMONOTONIC.md",
+      "records": [
+        "docs/aw_m01fr_mosa_fog_rain_wind_nonmonotonic.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01fr_mosa_fog_rain_wind_nonmonotonic.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02FT",
+      "program": "AW-M02",
+      "document": "docs/AW_M02FT_KIM_AC_RUNTIME_CONDENSATE_COMPETITION.md",
+      "records": [
+        "docs/aw_m02ft_kim_ac_runtime_condensate_competition.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02ft_kim_ac_runtime_condensate_competition.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03FX",
+      "program": "AW-M03",
+      "document": "docs/AW_M03FX_WANG_SORPTION_HEAT_QUALIFIED_DENOMINATOR.md",
+      "records": [
+        "docs/aw_m03fx_wang_sorption_heat_qualified_denominator.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03fx_wang_sorption_heat_qualified_denominator.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04FE",
+      "program": "AW-M04",
+      "document": "docs/AW_M04FE_XU_YANGTZE_FOG_METAL_SHARE_NOT_CONCENTRATION.md",
+      "records": [
+        "docs/aw_m04fe_xu_yangtze_fog_metal_share_not_concentration.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04fe_xu_yangtze_fog_metal_share_not_concentration.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03EV",
+      "program": "AW-G03",
+      "document": "docs/AW_G03EV_SRIPHIROM_KALASIN_WATER_PROFIT_BASELINE.md",
+      "records": [
+        "docs/aw_g03ev_sriphirom_kalasin_water_profit_baseline.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03ev_sriphirom_kalasin_water_profit_baseline.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -27466,6 +27526,124 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01fr_mosa_fog_rain_wind_nonmonotonic.json",
+      "blob": "7ad1696b27f05501c2b93dc905143ff76165efaf",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "wind_kmh",
+        "wind_ms",
+        "model_MSE",
+        "model_R",
+        "RMSE",
+        "R_squared_arithmetic",
+        "actual_fog_only_yield",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02ft_kim_ac_runtime_condensate_competition.json",
+      "blob": "0b2b56b46d6b4f6f45b8ef08f5d8d4c1c12645e3",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "reported_COP_improvement_pct",
+        "nominal_RH_pct",
+        "operation_constraint_RH_pct",
+        "conditional_equal_cooling_energy_ratio",
+        "conditional_saving_fraction",
+        "field_condensate_L",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03fx_wang_sorption_heat_qualified_denominator.json",
+      "blob": "af4761cd678be1e355023368da123fb06330df96",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "gross_kg_day",
+        "heat_MJ_kg",
+        "conditional_MJ_day",
+        "conditional_kWh_heat_day",
+        "thermal_kWh_kg",
+        "synthetic_eligible_fractions",
+        "synthetic_heat_kWh_per_eligible_kg",
+        "actual_wall_kWh",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04fe_xu_yangtze_fog_metal_share_not_concentration.json",
+      "blob": "ac9faf6b6f078aa1f383d70b3aaa8e093d49aba2",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "sample_count",
+        "pH_range",
+        "EC_uS_cm",
+        "metal_species",
+        "metal_percent",
+        "four_sum_pct",
+        "remainder_pct",
+        "actual_local_concentrations",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03ev_sriphirom_kalasin_water_profit_baseline.json",
+      "blob": "5a381311d5f3553a4191a013dcfd97266110f22f",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "site",
+        "seasons",
+        "drying_cm",
+        "reported_average_irrigation_saving_pct",
+        "reported_annual_GHG_reduction_AWD_pct",
+        "reported_annual_GHG_reduction_biochar_pct",
+        "synthetic_baseline_L",
+        "synthetic_AWD_L",
+        "actual_AWG_crop_L",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -29985,6 +30163,21 @@
     "scripts/aw_m04fd_ho_storage_microbial_crop_endpoint.test.mjs": "c03707c34d2229c27ef36ea58179f628702ff759",
     "docs/aw_g03eu_rid_phitsanulok_irrigation_rain_scope.json": "4220e5cdd230b49124b6b34be6b90c8cc610a16c",
     "docs/AW_G03EU_RID_PHITSANULOK_IRRIGATION_RAIN_SCOPE.md": "d574841137731387de9ea328e8fc4ad312b035b4",
-    "scripts/aw_g03eu_rid_phitsanulok_irrigation_rain_scope.test.mjs": "a02523fa69ce42ec59493813ec2bddc2629b7772"
+    "scripts/aw_g03eu_rid_phitsanulok_irrigation_rain_scope.test.mjs": "a02523fa69ce42ec59493813ec2bddc2629b7772",
+    "docs/aw_m01fr_mosa_fog_rain_wind_nonmonotonic.json": "7ad1696b27f05501c2b93dc905143ff76165efaf",
+    "docs/AW_M01FR_MOSA_FOG_RAIN_WIND_NONMONOTONIC.md": "61428bdaf309d3847e483ad9d8106bbbfeaebdf9",
+    "scripts/aw_m01fr_mosa_fog_rain_wind_nonmonotonic.test.mjs": "9a52699ffd2130bbb9910b1da131a2bf59bf5a10",
+    "docs/aw_m02ft_kim_ac_runtime_condensate_competition.json": "0b2b56b46d6b4f6f45b8ef08f5d8d4c1c12645e3",
+    "docs/AW_M02FT_KIM_AC_RUNTIME_CONDENSATE_COMPETITION.md": "0835a6e432e8082fbb594eed7a3e830c881aeccb",
+    "scripts/aw_m02ft_kim_ac_runtime_condensate_competition.test.mjs": "38a545ff4c082939798e468f9525f66aedc4b6e9",
+    "docs/aw_m03fx_wang_sorption_heat_qualified_denominator.json": "af4761cd678be1e355023368da123fb06330df96",
+    "docs/AW_M03FX_WANG_SORPTION_HEAT_QUALIFIED_DENOMINATOR.md": "13cc45ab29550b3ffa8199830fe16761eaa9c335",
+    "scripts/aw_m03fx_wang_sorption_heat_qualified_denominator.test.mjs": "4984fd0fa8905fe7c1dde252e31f9ae416cd943d",
+    "docs/aw_m04fe_xu_yangtze_fog_metal_share_not_concentration.json": "ac9faf6b6f078aa1f383d70b3aaa8e093d49aba2",
+    "docs/AW_M04FE_XU_YANGTZE_FOG_METAL_SHARE_NOT_CONCENTRATION.md": "6a683a41074a39d9189c5995603499c37e6a9e06",
+    "scripts/aw_m04fe_xu_yangtze_fog_metal_share_not_concentration.test.mjs": "85feb6f5e240df310f96996d820187142825dec8",
+    "docs/aw_g03ev_sriphirom_kalasin_water_profit_baseline.json": "5a381311d5f3553a4191a013dcfd97266110f22f",
+    "docs/AW_G03EV_SRIPHIROM_KALASIN_WATER_PROFIT_BASELINE.md": "092630e6c0c878ed50bb5253dd3e478daa89d3bc",
+    "scripts/aw_g03ev_sriphirom_kalasin_water_profit_baseline.test.mjs": "428cfd3587cef4742cf9a0e25e70eb64eb891d46"
   }
 }
