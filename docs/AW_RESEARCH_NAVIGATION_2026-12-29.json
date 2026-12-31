@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "36aee29cfe79dc35ddd6fc47fd88f54bb0f10027",
-  "coverage": "780 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "6ac186ff5b7cc8f8d8bf1839e93d413bb51ce417",
+  "coverage": "785 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -9374,6 +9374,66 @@
       ],
       "scripts": [
         "scripts/aw_g03ei_clermont_dauphin_rice_drought_salinity_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01FG",
+      "program": "AW-M01",
+      "document": "docs/AW_M01FG_ALENEZI_INTERVAL_MASS_DISCREPANCY.md",
+      "records": [
+        "docs/aw_m01fg_alenezi_interval_mass_discrepancy.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01fg_alenezi_interval_mass_discrepancy.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02FI",
+      "program": "AW-M02",
+      "document": "docs/AW_M02FI_ESLAMI_MODEL_ENERGY_COST_BOUNDARY.md",
+      "records": [
+        "docs/aw_m02fi_eslami_model_energy_cost_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02fi_eslami_model_energy_cost_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03FM",
+      "program": "AW-M03",
+      "document": "docs/AW_M03FM_JOSHI_HEATSINK_AREA_RELATIVE_SCOPE.md",
+      "records": [
+        "docs/aw_m03fm_joshi_heatsink_area_relative_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03fm_joshi_heatsink_area_relative_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04ET",
+      "program": "AW-M04",
+      "document": "docs/AW_M04ET_SEGUELA_LOW_EC_HPC_CENSOR_GATE.md",
+      "records": [
+        "docs/aw_m04et_seguela_low_ec_hpc_censor_gate.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04et_seguela_low_ec_hpc_censor_gate.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03EJ",
+      "program": "AW-G03",
+      "document": "docs/AW_G03EJ_PERRET_SAM_CHUK_SUPPLY_SCALE.md",
+      "records": [
+        "docs/aw_g03ej_perret_sam_chuk_supply_scale.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03ej_perret_sam_chuk_supply_scale.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -25401,6 +25461,145 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01fg_alenezi_interval_mass_discrepancy.json",
+      "blob": "b695807df970f1c3ee6203bcd476463e17ed72b6",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "two_h_count",
+        "interval_sum_g",
+        "abstract_g",
+        "results_ml",
+        "elapsed_h",
+        "mean_g_h",
+        "peak_interval_g",
+        "peak_g_h",
+        "approx_W",
+        "conditional_kWh",
+        "solar_operation_verified",
+        "accepted",
+        "interval_g"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02fi_eslami_model_energy_cost_boundary.json",
+      "blob": "c572278869ef4782bfefde972168a941a2595760",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "model_ml_h",
+        "model_W",
+        "model_temp_K",
+        "temp_C",
+        "RH_pct",
+        "model_kWh_L",
+        "model_L_kWh",
+        "synthetic_tariff_THB_kWh",
+        "synthetic_gross_energy_THB_L",
+        "synthetic_fraction",
+        "synthetic_qualified_energy_THB_L",
+        "actual_lcow",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03fm_joshi_heatsink_area_relative_scope.json",
+      "blob": "c31ad33ff129790697f05788fc983ddccc87a21e",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "module_count",
+        "module_side_m",
+        "nominal_module_face_m2",
+        "internal_sink_area_m2",
+        "conditional_area_ratio",
+        "channel_m",
+        "sink_m",
+        "conditional_length_ratio",
+        "run_hours",
+        "reported_gain_fraction",
+        "relative_output_ratio",
+        "actual_absolute_water",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04et_seguela_low_ec_hpc_censor_gate.json",
+      "blob": "56477f89aad534d499ace1374aa7cc66a84bfe27",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "raw_hpc_CFU_100ml",
+        "treated_hpc_upper_exclusive",
+        "conditional_reduction_lower",
+        "raw_ec_dS_m",
+        "treated_ec_dS_m",
+        "desal_ec_dS_m",
+        "source_screen_EC_min",
+        "conditional_treated_ec_fraction",
+        "raw_TDS_mg_L",
+        "treated_TDS_mg_L",
+        "qualified_lot",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03ej_perret_sam_chuk_supply_scale.json",
+      "blob": "8465756ce30808f97eb6f7f991dda8946f25f52e",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "farm_count",
+        "year",
+        "yield_kg_ha",
+        "farm_wp_kg_m3",
+        "system_wp_kg_m3",
+        "farm_efficiency",
+        "system_efficiency",
+        "conditional_conveyance",
+        "implied_farm_m3_ha",
+        "implied_system_m3_ha",
+        "conditional_farm_L_rai",
+        "actual_crop_deficit_L",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -27752,6 +27951,21 @@
     "scripts/aw_m04es_siam_condensate_table_text_conflict.test.mjs": "a57444b324826c68a6c95d762e3901eeacff763c",
     "docs/aw_g03ei_clermont_dauphin_rice_drought_salinity_scope.json": "ddf013e05ff9763a7154ab09fb6e13a459a7e1c1",
     "docs/AW_G03EI_CLERMONT_DAUPHIN_RICE_DROUGHT_SALINITY_SCOPE.md": "5d7c758d57d6532f73d16bbcfdc79b59e1d43919",
-    "scripts/aw_g03ei_clermont_dauphin_rice_drought_salinity_scope.test.mjs": "57117e703107c449cc51c14bf454c8568f747d8a"
+    "scripts/aw_g03ei_clermont_dauphin_rice_drought_salinity_scope.test.mjs": "57117e703107c449cc51c14bf454c8568f747d8a",
+    "docs/aw_m01fg_alenezi_interval_mass_discrepancy.json": "b695807df970f1c3ee6203bcd476463e17ed72b6",
+    "docs/AW_M01FG_ALENEZI_INTERVAL_MASS_DISCREPANCY.md": "475b68680b8f5cf1a2e7d29d3726a8514625c475",
+    "scripts/aw_m01fg_alenezi_interval_mass_discrepancy.test.mjs": "908129e9231d6e89aebe749bfdc5cc481db25a11",
+    "docs/aw_m02fi_eslami_model_energy_cost_boundary.json": "c572278869ef4782bfefde972168a941a2595760",
+    "docs/AW_M02FI_ESLAMI_MODEL_ENERGY_COST_BOUNDARY.md": "cd54b80f49c1b8dfb0c26b83197b87b932a7be24",
+    "scripts/aw_m02fi_eslami_model_energy_cost_boundary.test.mjs": "55e26f8ac4930f491773e09f9bbbbdadc0e4d3e5",
+    "docs/aw_m03fm_joshi_heatsink_area_relative_scope.json": "c31ad33ff129790697f05788fc983ddccc87a21e",
+    "docs/AW_M03FM_JOSHI_HEATSINK_AREA_RELATIVE_SCOPE.md": "3f1734d41dd288b60d3019f4b909c3faa55416a3",
+    "scripts/aw_m03fm_joshi_heatsink_area_relative_scope.test.mjs": "8af7940bed6cf512f9ebbd55c9d5db373a7a041d",
+    "docs/aw_m04et_seguela_low_ec_hpc_censor_gate.json": "56477f89aad534d499ace1374aa7cc66a84bfe27",
+    "docs/AW_M04ET_SEGUELA_LOW_EC_HPC_CENSOR_GATE.md": "be4809f00605dbc18532e5c25e05db9cab0374e1",
+    "scripts/aw_m04et_seguela_low_ec_hpc_censor_gate.test.mjs": "32d7c5fb52dd46bec0b89d40191164b780675bd4",
+    "docs/aw_g03ej_perret_sam_chuk_supply_scale.json": "8465756ce30808f97eb6f7f991dda8946f25f52e",
+    "docs/AW_G03EJ_PERRET_SAM_CHUK_SUPPLY_SCALE.md": "f5120a9d24ef656aafbd36914dc4426ae9f91010",
+    "scripts/aw_g03ej_perret_sam_chuk_supply_scale.test.mjs": "cb336f82480e1898663f66dc8b510d7dc0e3bd05"
   }
 }
