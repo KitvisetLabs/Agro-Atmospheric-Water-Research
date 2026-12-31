@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "a1bb0244262427d25c914f381468934bb19ced1e",
-  "coverage": "846 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "3219fd2d93d42bbf298817055baf2361caaaf29a",
+  "coverage": "851 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -10166,6 +10166,66 @@
       ],
       "scripts": [
         "scripts/aw_g03ew_isuwan_rice_soil_heterogeneous_denominator.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01FT",
+      "program": "AW-M01",
+      "document": "docs/AW_M01FT_SHANYENGANA_MESH_WEAVE_DENOMINATOR.md",
+      "records": [
+        "docs/aw_m01ft_shanyengana_mesh_weave_denominator.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01ft_shanyengana_mesh_weave_denominator.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02FV",
+      "program": "AW-M02",
+      "document": "docs/AW_M02FV_CHEN_CONDENSATE_PRECOOLER_RATIO_AGGREGATION.md",
+      "records": [
+        "docs/aw_m02fv_chen_condensate_precooler_ratio_aggregation.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02fv_chen_condensate_precooler_ratio_aggregation.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03FZ",
+      "program": "AW-M03",
+      "document": "docs/AW_M03FZ_KUMAR_THREE_DAY_SOLAR_GEL_SCOPE.md",
+      "records": [
+        "docs/aw_m03fz_kumar_three_day_solar_gel_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03fz_kumar_three_day_solar_gel_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04FG",
+      "program": "AW-M04",
+      "document": "docs/AW_M04FG_KHOURY_LEBANON_EVENT_SAMPLE_ION_SCOPE.md",
+      "records": [
+        "docs/aw_m04fg_khoury_lebanon_event_sample_ion_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04fg_khoury_lebanon_event_sample_ion_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03EX",
+      "program": "AW-G03",
+      "document": "docs/AW_G03EX_SUNTORNCHAI_RICE_ABSOLUTE_AND_RELATIVE_SAVINGS.md",
+      "records": [
+        "docs/aw_g03ex_suntornchai_rice_absolute_and_relative_savings.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03ex_suntornchai_rice_absolute_and_relative_savings.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -27839,6 +27899,132 @@
         "publisher_url"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01ft_shanyengana_mesh_weave_denominator.json",
+      "blob": "54eaf6c00a93d75fb285fb0467780607a4e03e82",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "pdf",
+        "figure",
+        "n",
+        "raschel_mL_m2_day",
+        "shade_pct",
+        "relative_pct",
+        "conditional_mL_m2_day",
+        "figure5_mean_relative_pct",
+        "figure5_relative_range_pct",
+        "actual_field",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02fv_chen_condensate_precooler_ratio_aggregation.json",
+      "blob": "6290123e0662fdc8a89fd254b85c12530d11bac7",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "reported_cooling_gain_pct",
+        "reported_power_decrease_pct",
+        "reported_EER_improvement_pct",
+        "conditional_ratio_of_averages",
+        "conditional_EER_gain_pct",
+        "actual_return_water_L",
+        "actual_AWG_cost",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03fz_kumar_three_day_solar_gel_scope.json",
+      "blob": "7ca39653846de4c0b99e0a87037627e6fbf9ca73",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "site",
+        "test_days",
+        "gross_L_day",
+        "reported_mL_kg_day",
+        "average_radiation_W_m2",
+        "conditional_implied_silica_kg",
+        "conditional_three_day_L",
+        "actual_power_and_lifetime",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04fg_khoury_lebanon_event_sample_ion_scope.json",
+      "blob": "a74682ab0d6bfa7ddd4f4528dc14102a987bd096",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "abstract_mirror",
+        "reported_events",
+        "site_sample_counts",
+        "sample_sum",
+        "pH_range",
+        "EC_uS_cm",
+        "Zn_ug_L",
+        "Ni_ug_L",
+        "TIC_site_uEq_L",
+        "actual_AWG_assays",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03ex_suntornchai_rice_absolute_and_relative_savings.json",
+      "blob": "0eee539b07218884f9cd67fe0257619825e405b3",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "pdf",
+        "site",
+        "crop",
+        "soil",
+        "CF_m3_rai",
+        "AWD_m3_rai",
+        "computed_savings_m3_rai",
+        "computed_saving_pct",
+        "reported_abstract_savings",
+        "average_yield_kg_rai_AWD_CF",
+        "actual_AWG_delivery",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -30388,6 +30574,21 @@
     "scripts/aw_m04ff_wang_sejila_ion_load_fog_v_rain.test.mjs": "f593955429348ef8bdd9acbcdac3118f960e239e",
     "docs/aw_g03ew_isuwan_rice_soil_heterogeneous_denominator.json": "6869d6084979d4d1728ac88ab9cbd3ba16b7b234",
     "docs/AW_G03EW_ISUWAN_RICE_SOIL_HETEROGENEOUS_DENOMINATOR.md": "b3f44db44453ce1eff4f9790bddeed322e9d5250",
-    "scripts/aw_g03ew_isuwan_rice_soil_heterogeneous_denominator.test.mjs": "0d18e7de90e3643ecba139bd7f8d79291174628a"
+    "scripts/aw_g03ew_isuwan_rice_soil_heterogeneous_denominator.test.mjs": "0d18e7de90e3643ecba139bd7f8d79291174628a",
+    "docs/aw_m01ft_shanyengana_mesh_weave_denominator.json": "54eaf6c00a93d75fb285fb0467780607a4e03e82",
+    "docs/AW_M01FT_SHANYENGANA_MESH_WEAVE_DENOMINATOR.md": "5a9fcdacde7859c4bc74bf9c4755d385aa5813cf",
+    "scripts/aw_m01ft_shanyengana_mesh_weave_denominator.test.mjs": "8c868071b25af8a74ca6dfde43f51462015431eb",
+    "docs/aw_m02fv_chen_condensate_precooler_ratio_aggregation.json": "6290123e0662fdc8a89fd254b85c12530d11bac7",
+    "docs/AW_M02FV_CHEN_CONDENSATE_PRECOOLER_RATIO_AGGREGATION.md": "eddcd40fc59a8c1faeda605e4a10db74a0ad5f55",
+    "scripts/aw_m02fv_chen_condensate_precooler_ratio_aggregation.test.mjs": "1d47be5679cc86580f44dd4c09dd7b5c0db21c57",
+    "docs/aw_m03fz_kumar_three_day_solar_gel_scope.json": "7ca39653846de4c0b99e0a87037627e6fbf9ca73",
+    "docs/AW_M03FZ_KUMAR_THREE_DAY_SOLAR_GEL_SCOPE.md": "640cdb6e447fa0960c94f9691b5524b0853ac4c8",
+    "scripts/aw_m03fz_kumar_three_day_solar_gel_scope.test.mjs": "fc89cba81c5b8f2c998f4543269fef9280c2f52d",
+    "docs/aw_m04fg_khoury_lebanon_event_sample_ion_scope.json": "a74682ab0d6bfa7ddd4f4528dc14102a987bd096",
+    "docs/AW_M04FG_KHOURY_LEBANON_EVENT_SAMPLE_ION_SCOPE.md": "1085d4d2d59e7d4a1e95361941789c32324cd80a",
+    "scripts/aw_m04fg_khoury_lebanon_event_sample_ion_scope.test.mjs": "40e280b16ac6c6906c29b6292a2dd9b50d37d9df",
+    "docs/aw_g03ex_suntornchai_rice_absolute_and_relative_savings.json": "0eee539b07218884f9cd67fe0257619825e405b3",
+    "docs/AW_G03EX_SUNTORNCHAI_RICE_ABSOLUTE_AND_RELATIVE_SAVINGS.md": "5008baf91b76c5ee1ba8f95b25deec70e9e74043",
+    "scripts/aw_g03ex_suntornchai_rice_absolute_and_relative_savings.test.mjs": "547055c2b2f2f3f793ffa41902798c9abb5e46fe"
   }
 }
