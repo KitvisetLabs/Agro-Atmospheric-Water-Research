@@ -1,0 +1,19 @@
+{
+  "id": "AW-M03HO",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Sonali Seth, Ankit Nagar, Tanmayaa Nayak, Vivek Yadav, Sujan Manna, Thalappil Pradeep",
+  "source": "https://pubmed.ncbi.nlm.nih.gov/41948914/",
+  "publisher": "Chemical Communications 2026 62:8230–8234 doi:10.1039/d6cc00921b; RSC https://pubs.rsc.org/en/content/articlelanding/2026/cc/d6cc00921b",
+  "rights": "Factual paraphrase only; reuse license not established; no article text or figures reproduced.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "uptake_g_g": 3.8,
+  "rh_percent": 99,
+  "regeneration_min": 120,
+  "irradiance_kw_m2": 1,
+  "conditional_incident_kwh_m2": 2,
+  "synthetic_sorbent_g": 100,
+  "conditional_uptake_g": 380,
+  "accepted": null
+}

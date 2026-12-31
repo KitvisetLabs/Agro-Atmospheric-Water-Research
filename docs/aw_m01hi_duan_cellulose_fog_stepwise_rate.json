@@ -1,0 +1,28 @@
+{
+  "id": "AW-M01HI",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Chao Duan, Yueyin Liu, Kang Yang, Xiaoshuang Liu, Yuchen Bie, Dong Zhang, He Feng, Chuanyin Xiong, Xinqi Wang, Yonghao Ni",
+  "source": "https://www.sciencedirect.com/science/article/abs/pii/S1383586626025529",
+  "publisher": "Separation and Purification Technology 409 (2026) 139286 doi:10.1016/j.seppur.2026.139286",
+  "rights": "Factual paraphrase only; reuse license not established; no article text or figures reproduced.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "rates_g_cm2_h": [
+    1.481,
+    2.519,
+    3.996
+  ],
+  "pretreatment_h": 2,
+  "conditional_rates_kg_m2_h": [
+    14.81,
+    25.19,
+    39.96
+  ],
+  "step_fraction": [
+    0.7008777852802162,
+    0.5863437872171495
+  ],
+  "combined_fraction": 1.6981769074949358,
+  "accepted": null
+}

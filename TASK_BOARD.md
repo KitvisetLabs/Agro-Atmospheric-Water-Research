@@ -1889,3 +1889,12 @@ Four original machine evidence packets and two additional agricultural service p
 - [AW-M04GU](docs/AW_M04GU_MICHNA_FOG_DEPOSITION_EXPOSURE_DENOMINATOR.md) — original_machine; Atmospheric Research 2015 pp31–44 doi:10.1016/j.atmosres.2014.02.008; ETH record https://www.research-collection.ethz.ch/entities/publication/5d90a6b6-054f-4b2b-a5e5-406148d3f45f; accepted null.
 - [AW-G03HW](docs/AW_G03HW_BO_AWD_AREA_PAIRED_DENOMINATOR.md) — special_applied_agriculture; Nature Food 2024 5:1005–1013 doi:10.1038/s43016-024-01081-z; author publication collection https://ntrs.nasa.gov/api/citations/20250008197/downloads/2024%20GISS%20Research%20Publications%20Book-2.pdf#page=79; accepted null.
 - [AW-G03HX](docs/AW_G03HX_QUEENSLAND1962_PANGOLA_STOCKING_SCOPE.md) — special_applied_agriculture; Annual report1961–1962 printed13, South Johnstone grazing trial; accepted null.
+
+### R186 — independent machine and applied agricultural source gates
+Four original machine evidence packets and two additional agricultural service packets, no duplication; each retains separate evidence and acceptance null. R163 correction and R179–R185 source contradictions remain historical and unresolved as documented. Galindo R186 preserves the source prediction direction and proposed area residual.
+- [AW-M01HI](docs/AW_M01HI_DUAN_CELLULOSE_FOG_STEPWISE_RATE.md) — original_machine; Separation and Purification Technology 409 (2026) 139286 doi:10.1016/j.seppur.2026.139286; accepted null.
+- [AW-M02HK](docs/AW_M02HK_GALINDO_AC_CONDENSATE_AREA_RESIDUAL.md) — original_machine; ICAE2019 primary proceedings pp2–3 §§3.1/3.3; accepted null.
+- [AW-M03HO](docs/AW_M03HO_SETH_PECTIN_UPTAKE_SOLAR_EXPOSURE.md) — original_machine; Chemical Communications 2026 62:8230–8234 doi:10.1039/d6cc00921b; RSC https://pubs.rsc.org/en/content/articlelanding/2026/cc/d6cc00921b; accepted null.
+- [AW-M04GV](docs/AW_M04GV_YAMAGUCHI_FOG_N_DEPOSITION_SCOPE.md) — original_machine; Atmospheric Research 151 (2015) 82–92 doi:10.1016/j.atmosres.2014.01.023; accepted null.
+- [AW-G03HY](docs/AW_G03HY_PAUL_RICE_SALINITY_YIELD_TRADEOFF.md) — special_applied_agriculture; Discover Agriculture 4 (2026) 325 doi:10.1007/s44279-026-00804-z abstract §2.4 §3.1; accepted null.
+- [AW-G03HZ](docs/AW_G03HZ_KAEOKLIANG_PANGOLA_SOIL_DEPTH_CONTROL.md) — special_applied_agriculture; Thai DLD research report 2561 (2018), reg57(1)-0214-021, printed157 Table1 and p152 abstract; accepted null.

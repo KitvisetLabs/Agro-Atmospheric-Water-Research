@@ -1,0 +1,29 @@
+{
+  "id": "AW-G03HY",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Priya Lal Chandra Paul, Debjit Roy, Mohammad Shamsudduha, Md Belal Hossain, Md Mahbubul Alam, Rakiba Shultana, Afrin Jahan Mila, Jaed Hasnat",
+  "source": "https://link.springer.com/article/10.1007/s44279-026-00804-z",
+  "publisher": "Discover Agriculture 4 (2026) 325 doi:10.1007/s44279-026-00804-z abstract §2.4 §3.1",
+  "rights": "CC BY-NC-ND4.0 article; factual calculations only, no adapted article/figures.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "low_salinity_CF_kg_m3": [
+    0.58,
+    0.57
+  ],
+  "low_salinity_AWD_kg_m3": [
+    0.75,
+    0.69
+  ],
+  "conditional_gain": [
+    0.2931034482758621,
+    0.21052631578947367
+  ],
+  "medium_salinity_CF_t_ha": 5.8,
+  "medium_salinity_AWD_t_ha": 5,
+  "conditional_yield_loss": 0.13793103448275856,
+  "sites_per_region": 5,
+  "regions": 2,
+  "accepted": null
+}

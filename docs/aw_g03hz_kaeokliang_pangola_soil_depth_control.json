@@ -1,0 +1,45 @@
+{
+  "id": "AW-G03HZ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Ornvimol Kaeokliang, Kumpee Pakdeethai, Thumrongsakd Pholbumrung",
+  "source": "https://nutrition.dld.go.th/images/research/research2561.pdf#page=164",
+  "publisher": "Thai DLD research report 2561 (2018), reg57(1)-0214-021, printed157 Table1 and p152 abstract",
+  "rights": "Factual paraphrase only; reuse license not established; no article text or figures reproduced.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "depth_cm": [
+    "0-10",
+    "10-20",
+    "20-30"
+  ],
+  "before_bulk_Mg_m3": [
+    1.57,
+    1.76,
+    1.76
+  ],
+  "after_bulk_Mg_m3": [
+    1.89,
+    1.71,
+    1.78
+  ],
+  "layer_difference": [
+    0.32,
+    -0.05,
+    0.02
+  ],
+  "conditional_equal_depth_before": 1.6966666666666665,
+  "conditional_equal_depth_after": 1.7933333333333332,
+  "conditional_top_relative": 0.20382165605095537,
+  "reported_soil_carbon_change_Mg_rai": [
+    0.012,
+    0.019,
+    0.018
+  ],
+  "conditional_Mg_ha": [
+    0.075,
+    0.11875,
+    0.1125
+  ],
+  "accepted": null
+}

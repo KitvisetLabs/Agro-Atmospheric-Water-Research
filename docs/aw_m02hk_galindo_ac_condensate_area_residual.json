@@ -1,0 +1,38 @@
+{
+  "id": "AW-M02HK",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Jose Carlos Galindo González, Carlos E. Arrieta González, Iván Mora Ustariz, Iván Maestre Arévalo",
+  "source": "https://www.energy-proceedings.org/wp-content/uploads/2020/03/1073_Paper_0602113139.pdf#page=2",
+  "publisher": "ICAE2019 primary proceedings pp2–3 §§3.1/3.3",
+  "rights": "©2019 proceedings; factual paraphrase only, license unverified.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "unit_count": [
+    18,
+    22,
+    27
+  ],
+  "measured_l_h": [
+    1.25,
+    1.31,
+    4.54
+  ],
+  "predicted_l_h": [
+    1.48,
+    1.97,
+    2.95
+  ],
+  "conditional_hours": 12,
+  "conditional_total_l_day": 2086.8,
+  "prediction_minus_measured": [
+    0.23,
+    0.66,
+    -1.59
+  ],
+  "assumed_l_m2": 6,
+  "conditional_area_m2": 347.8,
+  "printed_area_m2": 376.24,
+  "implied_l_residual": 170.64,
+  "accepted": null
+}

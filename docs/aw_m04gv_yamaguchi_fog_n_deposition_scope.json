@@ -1,0 +1,36 @@
+{
+  "id": "AW-M04GV",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Takashi Yamaguchi, Genki Katata, Izumi Noguchi, Shigekatsu Sakai, Yoko Watanabe, Mitsuo Uematsu, Hiroshi Furutani",
+  "source": "https://www.sciencedirect.com/science/article/abs/pii/S016980951400057X",
+  "publisher": "Atmospheric Research 151 (2015) 82–92 doi:10.1016/j.atmosres.2014.01.023",
+  "rights": "Factual paraphrase only; reuse license not established; no article text or figures reproduced.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "samples": 258,
+  "pH_threshold": 4,
+  "reported_percent_at_or_above": 93,
+  "conditional_count": 239.94,
+  "estimated_growing_season_fog_mm": [
+    107,
+    140
+  ],
+  "conditional_m3_ha": [
+    1070,
+    1400
+  ],
+  "estimated_growing_season_n_meq_m2": [
+    26,
+    30
+  ],
+  "conditional_kg_n_ha": [
+    3.64,
+    4.2
+  ],
+  "highlight_annual_n_meq_m2": [
+    26,
+    41
+  ],
+  "accepted": null
+}
