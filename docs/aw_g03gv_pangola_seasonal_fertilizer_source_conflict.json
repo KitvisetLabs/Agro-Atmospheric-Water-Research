@@ -1,0 +1,28 @@
+{
+  "id": "AW-G03GV",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Ivan Moreno Galárraga (1965)",
+  "source": "https://repositorio.iniap.gob.ec/server/api/core/bitstreams/2c69b2be-b2c5-4a8b-9556-1b5f42b1857f/content#page=5",
+  "publisher": "INIAP thesis summary Spanish p53/English p56, metadata handle 41000/567",
+  "rights": "Factual source-scope analysis only; redistribution license unverified; no article or figure copied.",
+  "access": "2026-12-31 ICT",
+  "partition": "special_applied_agriculture",
+  "urea_spanish_kg_ha": 100,
+  "urea_english_kg_ha": 400,
+  "urea_n_fraction": 0.45,
+  "conditional_n_kg_ha": [
+    45,
+    180
+  ],
+  "split_count": 2,
+  "conditional_n_per_split_kg_ha": [
+    22.5,
+    90
+  ],
+  "treatments": 8,
+  "reps": 3,
+  "conditional_per_grass_cells": 24,
+  "actual_irrigation_m3": null,
+  "accepted": null
+}

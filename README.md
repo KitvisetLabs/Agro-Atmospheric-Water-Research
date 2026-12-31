@@ -1860,3 +1860,12 @@ Four original machine evidence packets and two additional agricultural service p
 - [AW-M04GF](docs/AW_M04GF_CLOUD_DISSOLVED_METAL_SPECIES_SCOPE.md) — original_machine; Atmospheric Environment 31:2515–2526, author abstract; accepted null.
 - [AW-G03GS](docs/AW_G03GS_RICEBERRY_WATER_PRODUCTIVITY_TABLE_SCOPE.md) — special_applied_agriculture; Thai Agricultural Research Journal 38(2):128–138, Tables3–5 pp134–135; DOI 10.14456/thaidoa-agres.2020.9; accepted null.
 - [AW-G03GT](docs/AW_G03GT_DIGIT_GRASS_ANALOGUE_RAINWATER_MIXTURE_SCOPE.md) — special_applied_agriculture; Agricultural Water Management 259:107266, abstract and discussion preview; accepted null.
+
+### R171 — independent machine and applied agricultural source gates
+Four original machine evidence packets and two additional agricultural service packets, no duplication; each retains separate evidence and acceptance null.
+- [AW-M01GT](docs/AW_M01GT_FOG_AUXILIARY_WATER_NET_BALANCE.md) — original_machine; Small, early view 28 Nov 2026; author abstract indexed PMID43104802; accepted null.
+- [AW-M02GV](docs/AW_M02GV_CONDENSATE_EVAPORATED_VS_RETAINED_SERVICE.md) — original_machine; Energy Reports 15:109037, §3.3.2 and conclusion; accepted null.
+- [AW-M03GZ](docs/AW_M03GZ_DESICCANT_RELEASE_VS_CONDENSED_WATER.md) — original_machine; Energy 245:123206 author abstract; accepted null.
+- [AW-M04GG](docs/AW_M04GG_FOG_DUPLICATE_SAMPLES_AND_PH_SCOPE.md) — original_machine; Atmospheric Environment 29(17):2235–2252, indexed publisher abstract; accepted null.
+- [AW-G03GU](docs/AW_G03GU_RICE_SANDY_LOAM_WATER_YIELD_TRADEOFF.md) — special_applied_agriculture; IJAT 9(6):1545–1560, Table4a and methods; accepted null.
+- [AW-G03GV](docs/AW_G03GV_PANGOLA_SEASONAL_FERTILIZER_SOURCE_CONFLICT.md) — special_applied_agriculture; INIAP thesis summary Spanish p53/English p56, metadata handle 41000/567; accepted null.

@@ -1,0 +1,30 @@
+{
+  "id": "AW-M02GV",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Syed Farhan Rafid, Md. Saif Uddin, Md. Shahid Shahriar Tushar, Aloke Kumar Mozumder (2026)",
+  "source": "https://doi.org/10.1016/j.egyr.2026.109037",
+  "publisher": "Energy Reports 15:109037, §3.3.2 and conclusion",
+  "rights": "Factual source-scope analysis only; redistribution license unverified; no article or figure copied.",
+  "access": "2026-12-31 ICT",
+  "partition": "original_machine",
+  "peak_cop_factor": 1.2,
+  "average_comparison_cop_factor": 1.03,
+  "comparison_initial_ratio_wording": 1.32,
+  "synthetic_baseline_energy_kwh": 1,
+  "conditional_peak_energy_saving": 0.16666666666666663,
+  "conditional_average_energy_saving": 0.029126213592232997,
+  "synthetic_collected_l": 5,
+  "synthetic_pad_evap_l": [
+    0,
+    3,
+    5
+  ],
+  "synthetic_remaining_l": [
+    5,
+    2,
+    0
+  ],
+  "actual_retained_l": null,
+  "accepted": null
+}

@@ -1,0 +1,34 @@
+{
+  "id": "AW-M01GT",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Yangguang Yang, Zhecun Wang, Zhanpeng Xu, Haifang Shi (2026)",
+  "source": "https://doi.org/10.1002/smll.76913",
+  "publisher": "Small, early view 28 Nov 2026; author abstract indexed PMID43104802",
+  "rights": "Factual source-scope analysis only; redistribution license unverified; no article or figure copied.",
+  "access": "2026-12-31 ICT",
+  "partition": "original_machine",
+  "source_auxiliary_water": true,
+  "synthetic_gross_l": [
+    10,
+    10,
+    10
+  ],
+  "synthetic_auxiliary_input_l": [
+    0,
+    2,
+    10
+  ],
+  "synthetic_inventory_change_l": [
+    0,
+    0,
+    0
+  ],
+  "synthetic_net_l": [
+    10,
+    8,
+    0
+  ],
+  "actual_net_l": null,
+  "accepted": null
+}

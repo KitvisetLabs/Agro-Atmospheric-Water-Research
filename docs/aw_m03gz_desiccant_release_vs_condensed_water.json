@@ -1,0 +1,22 @@
+{
+  "id": "AW-M03GZ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "K. Chen, X. Zheng, S.N. Wang (2022)",
+  "source": "https://doi.org/10.1016/j.energy.2022.123206",
+  "publisher": "Energy 245:123206 author abstract",
+  "rights": "Factual source-scope analysis only; redistribution license unverified; no article or figure copied.",
+  "access": "2026-12-31 ICT",
+  "partition": "original_machine",
+  "release_70c_fraction_gt": 0.95,
+  "release_40c_fraction": 0.86,
+  "synthetic_adsorbed_kg": 0.2,
+  "synthetic_release_70c_kg_gt": 0.19,
+  "synthetic_release_40c_kg": 0.172,
+  "synthetic_condense_fraction": 0.8,
+  "synthetic_condensed_40c_kg": 0.1376,
+  "internal_cooling_capacity_ratio": 2.3,
+  "internal_cooling_rate_ratio": 1.5,
+  "actual_condensed_kg": null,
+  "accepted": null
+}

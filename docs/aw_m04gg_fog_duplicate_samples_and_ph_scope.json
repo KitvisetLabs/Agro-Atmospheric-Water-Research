@@ -1,0 +1,23 @@
+{
+  "id": "AW-M04GG",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Robert S. Schemenauer, Catharine M. Banic, Natty Urquizo (1995)",
+  "source": "https://doi.org/10.1016/1352-2310(95)00153-P",
+  "publisher": "Atmospheric Environment 29(17):2235–2252, indexed publisher abstract",
+  "rights": "Factual source-scope analysis only; redistribution license unverified; no article or figure copied.",
+  "access": "2026-12-31 ICT",
+  "partition": "original_machine",
+  "analyses": 8034,
+  "mountain_fog_samples": 1140,
+  "conditional_pairs": 570,
+  "fog_share_analyses": 0.14189693801344286,
+  "roundtop_fog_pH": 3.9,
+  "tremblant_fog_pH": 3.72,
+  "roundtop_precip_pH": 4.22,
+  "tremblant_precip_pH": 4.19,
+  "roundtop_fog_precip_activity_proxy": 2.0892961308540396,
+  "tremblant_fog_precip_activity_proxy": 2.9512092266663856,
+  "actual_independent_events": null,
+  "accepted": null
+}
