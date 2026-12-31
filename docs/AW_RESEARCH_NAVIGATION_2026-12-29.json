@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "0adf71a48d20f697a013d084ae0e2e83de358e94",
-  "coverage": "740 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "9b13641341928e4a15018ff1533d5451c40241f5",
+  "coverage": "745 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -8894,6 +8894,66 @@
       ],
       "scripts": [
         "scripts/aw_g03ea_rd41_rice_irrigation_denominator_fodder_comparator.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01EY",
+      "program": "AW-M01",
+      "document": "docs/AW_M01EY_IKEURA_GREENHOUSE_ET_COLLECTION_SCOPE.md",
+      "records": [
+        "docs/aw_m01ey_ikeura_greenhouse_et_collection_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01ey_ikeura_greenhouse_et_collection_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02FA",
+      "program": "AW-M02",
+      "document": "docs/AW_M02FA_IKEURA_SOLAR_FAN_QUALIFIED_COST_SCOPE.md",
+      "records": [
+        "docs/aw_m02fa_ikeura_solar_fan_qualified_cost_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02fa_ikeura_solar_fan_qualified_cost_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03FE",
+      "program": "AW-M03",
+      "document": "docs/AW_M03FE_IKEURA_REPEATED_RECOVERY_ACCOUNT_SCOPE.md",
+      "records": [
+        "docs/aw_m03fe_ikeura_repeated_recovery_account_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03fe_ikeura_repeated_recovery_account_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04EL",
+      "program": "AW-M04",
+      "document": "docs/AW_M04EL_IKEURA_PVC_CONTACT_DETECTION_SCOPE.md",
+      "records": [
+        "docs/aw_m04el_ikeura_pvc_contact_detection_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04el_ikeura_pvc_contact_detection_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03EB",
+      "program": "AW-G03",
+      "document": "docs/AW_G03EB_TSUBO_RAINFED_FIELD_WATER_BALANCE_SCOPE.md",
+      "records": [
+        "docs/aw_g03eb_tsubo_rainfed_field_water_balance_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03eb_tsubo_rainfed_field_water_balance_scope.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -23849,6 +23909,143 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01ey_ikeura_greenhouse_et_collection_scope.json",
+      "blob": "4c6487fbcc3620208b88d6c8487b72347a956537",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "reported_trials_count",
+        "reported_cold_warm_collection_ratio_approx",
+        "conditional_ratio_difference_pp",
+        "conditional_relative_ratio_drop",
+        "synthetic_cold_ET_L",
+        "synthetic_warm_ET_L",
+        "synthetic_cold_collection_L",
+        "synthetic_warm_collection_L",
+        "conditional_equal_collection_ET_multiplier",
+        "actual_paired_ET_L",
+        "actual_water_origin_imported_L",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02fa_ikeura_solar_fan_qualified_cost_scope.json",
+      "blob": "00ce9c4f83d87c1327810d01a0492ef1e6f417ce",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "reported_solar_fans",
+        "reported_ratio_cold_warm_approx",
+        "synthetic_equal_ET_L",
+        "synthetic_raw_L",
+        "synthetic_equal_period_cost_THB",
+        "synthetic_raw_cost_THB_L",
+        "synthetic_accepted_fraction_cold_warm",
+        "synthetic_accepted_L",
+        "synthetic_qualified_cost_THB_L",
+        "conditional_equal_raw_cost_warm_to_cold_cost_ratio",
+        "actual_fan_electrical_kWh",
+        "actual_qualified_output_L",
+        "actual_lcow",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03fe_ikeura_repeated_recovery_account_scope.json",
+      "blob": "956490d2fddd7e224ab232ca6c85cb90f04c9d0e",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "reported_ratio_cold_warm_approx",
+        "synthetic_initial_external_L",
+        "synthetic_repeat_passes",
+        "synthetic_gross_capture_over_3_passes",
+        "synthetic_remaining_inventory_after_3",
+        "synthetic_unrecovered_over_3",
+        "synthetic_external_makeup_ideal_steady_L_per_100_ET",
+        "actual_reentry_or_makeup_reduction_L",
+        "actual_new_air_water_L",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04el_ikeura_pvc_contact_detection_scope.json",
+      "blob": "2bcf3a2a11f0ffbcffb6073eb56bff7e39b219c5",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "quality_comparator_source",
+        "reported_tap_samples",
+        "reported_benzyl_chloride_detect_pct",
+        "conditional_nearest_integer_count_candidates",
+        "reported_historical_tap_max_ug_L",
+        "reported_paper_comparison_ug_L",
+        "conditional_paper_reference_ratio",
+        "actual_tap_detect_count",
+        "actual_greenhouse_leachate_concentration",
+        "actual_irrigation_qualification",
+        "actual_potability",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03eb_tsubo_rainfed_field_water_balance_scope.json",
+      "blob": "33bc70c4b8065baf42e3d2e2947e31aa688e4e1c",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "rice_source",
+        "selected_rows_mm",
+        "conditional_R_minus_ET_mm",
+        "conditional_D_plus_L_mm",
+        "conditional_closure_mm",
+        "conditional_storage_change_L_rai",
+        "prior_pangola_pumped_event_L_rai",
+        "conditional_prior_pangola_equivalent_mm",
+        "synthetic_unchanged_flow_delta_KhonKaen_mm",
+        "actual_local_deficit",
+        "actual_marginal_crop_response",
+        "actual_qualified_awg_makeup_L",
+        "actual_lcow",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -26080,6 +26277,21 @@
     "scripts/aw_m04ek_casallas_use_qualification_scope.test.mjs": "cbe484900981eadf6de213042121efb63dceef8e",
     "docs/AW_G03EA_RD41_RICE_IRRIGATION_DENOMINATOR_FODDER_COMPARATOR.md": "33e35352af71a747b4faf62014c690110de0972f",
     "docs/aw_g03ea_rd41_rice_irrigation_denominator_fodder_comparator.json": "478b7c93be3cd3ff3fcc91b2e2cfc7b545eafcfa",
-    "scripts/aw_g03ea_rd41_rice_irrigation_denominator_fodder_comparator.test.mjs": "6048af1cb5c51e999ae77cff944c60978f6c50ea"
+    "scripts/aw_g03ea_rd41_rice_irrigation_denominator_fodder_comparator.test.mjs": "6048af1cb5c51e999ae77cff944c60978f6c50ea",
+    "docs/AW_M01EY_IKEURA_GREENHOUSE_ET_COLLECTION_SCOPE.md": "9c667b252e323289b6c5cb1022de206bcbb49731",
+    "docs/aw_m01ey_ikeura_greenhouse_et_collection_scope.json": "4c6487fbcc3620208b88d6c8487b72347a956537",
+    "scripts/aw_m01ey_ikeura_greenhouse_et_collection_scope.test.mjs": "59104c3011e3c2b8c3f5c667223a9cc405c067f7",
+    "docs/AW_M02FA_IKEURA_SOLAR_FAN_QUALIFIED_COST_SCOPE.md": "69223d5b34b329dac2d9e1fd031126d581d198a4",
+    "docs/aw_m02fa_ikeura_solar_fan_qualified_cost_scope.json": "00ce9c4f83d87c1327810d01a0492ef1e6f417ce",
+    "scripts/aw_m02fa_ikeura_solar_fan_qualified_cost_scope.test.mjs": "ae11655acc76f3f8786d87934fd7ec9f66a43293",
+    "docs/AW_M03FE_IKEURA_REPEATED_RECOVERY_ACCOUNT_SCOPE.md": "1202b792ef87fd90b8896ba21e7bf6db8c827c8f",
+    "docs/aw_m03fe_ikeura_repeated_recovery_account_scope.json": "956490d2fddd7e224ab232ca6c85cb90f04c9d0e",
+    "scripts/aw_m03fe_ikeura_repeated_recovery_account_scope.test.mjs": "6f8ccfcaac1969f839537b5ae1824cdd29d627b8",
+    "docs/AW_M04EL_IKEURA_PVC_CONTACT_DETECTION_SCOPE.md": "4382a3c69be2d60e07bcc0c5f10549c6b76b591d",
+    "docs/aw_m04el_ikeura_pvc_contact_detection_scope.json": "2bcf3a2a11f0ffbcffb6073eb56bff7e39b219c5",
+    "scripts/aw_m04el_ikeura_pvc_contact_detection_scope.test.mjs": "03c43d5e3de64ae0f276c253bb66d2a29b4bbcc1",
+    "docs/AW_G03EB_TSUBO_RAINFED_FIELD_WATER_BALANCE_SCOPE.md": "cef37cc2c97c1905063a6d9b86dbce23823d32e5",
+    "docs/aw_g03eb_tsubo_rainfed_field_water_balance_scope.json": "33bc70c4b8065baf42e3d2e2947e31aa688e4e1c",
+    "scripts/aw_g03eb_tsubo_rainfed_field_water_balance_scope.test.mjs": "98cf3f6e6c03cd21a66c7f5dd10cdd29061df4c7"
   }
 }
