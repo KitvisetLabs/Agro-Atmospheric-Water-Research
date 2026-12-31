@@ -1532,3 +1532,10 @@ Next: metered energy and collection, matched surface/footprint and quality, pair
 - [AW-M03FZ](docs/AW_M03FZ_KUMAR_THREE_DAY_SOLAR_GEL_SCOPE.md) — Materials Today: Proceedings 45(9) (2021), 7881–7884; accepted null.
 - [AW-M04FG](docs/AW_M04FG_KHOURY_LEBANON_EVENT_SAMPLE_ION_SCOPE.md) — Atmospheric Pollution Research 15 (2024), 101958; accepted null.
 - [AW-G03EX](docs/AW_G03EX_SUNTORNCHAI_RICE_ABSOLUTE_AND_RELATIVE_SAVINGS.md) — Khon Kaen Agriculture Journal 49(5) (2021), 1259–1267, p1262 Figure1; accepted null.
+
+### R146 — Rain admixture, simulated substitution, solar modification, mist chemistry and rice water hold
+- [AW-M01FU](docs/AW_M01FU_WANG_OYAMA_RAIN_CONTAMINATION_SCOPE.md) — Water, Air & Soil Pollution 232 (2021), 260; accepted null.
+- [AW-M02FW](docs/AW_M02FW_MAGRINI_HVAC_DEMAND_INTERACTION.md) — Sustainability 9(8) (2017), 1309, §5; accepted null.
+- [AW-M03GA](docs/AW_M03GA_ESSA_SOLAR_STILL_MODIFIER_COMMON_BASELINE.md) — Sustainable Energy Technologies and Assessments 39 (2020), 100712; accepted null.
+- [AW-M04FH](docs/AW_M04FH_IGAWA_MIST_ION_ESTIMATION_NOT_BULK_ASSAY.md) — Atmospheric Environment 171 (2017), 230–236; accepted null.
+- [AW-G03EY](docs/AW_G03EY_PATTANI_RICE_YIELD_UNIT_WATER_HOLD.md) — Pattani Rice Research Center, Thai Rice Department, 2021 dry-season experiment abstract; accepted null.

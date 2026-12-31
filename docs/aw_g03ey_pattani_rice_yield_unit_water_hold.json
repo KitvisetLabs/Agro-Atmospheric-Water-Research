@@ -1,0 +1,34 @@
+{
+  "id": "AW-G03EY",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "บุบผารัตน์ หมอกมัว, บุปผารุ่ง รอดภัย, ณัฐชย รัตนไพบูลย์, สากีนะ ดาเวี",
+  "source": "https://files.ricethailand.go.th/files/69/documents/page_doc/files-rice-1766129348912.pdf#page=1",
+  "publisher": "Pattani Rice Research Center, Thai Rice Department, 2021 dry-season experiment abstract",
+  "rights": "Primary-source factual extraction only; exact reuse license unverified; no copied text or figures.",
+  "access": "2026-12-31 ICT",
+  "site": "Pa Rai, Mae Lan, Pattani",
+  "season": 2021,
+  "rai_per_practice": 5,
+  "cultivars": [
+    "Pathum Thani 1",
+    "RD43"
+  ],
+  "Thai_AWD_kg_rai": [
+    685,
+    650
+  ],
+  "Thai_FP_kg_rai": [
+    525,
+    515
+  ],
+  "conditional_yield_gain_pct": [
+    30.476190476190478,
+    26.21359223300972
+  ],
+  "English_FP_unit": "kg/acre (conflicts with Thai kg/rai)",
+  "reported_abstract_profit_or_outcome_pct": 50,
+  "measured_irrigation_volume": null,
+  "actual_AWG_delivery": null,
+  "accepted": null
+}

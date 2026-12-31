@@ -1,0 +1,23 @@
+{
+  "id": "AW-M03GA",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "F.A. Essa, Ammar H. Elsheikh, Ravishankar Sathyamurthy, A. Muthu Manokar, A.W. Kandeal, S. Shanmugan, A.E. Kabeel, Swellam W. Sharshir, Hitesh Panchal, M.M. Younes",
+  "source": "https://doi.org/10.1016/j.seta.2020.100712",
+  "publisher": "Sustainable Energy Technologies and Assessments 39 (2020), 100712",
+  "rights": "Primary-source factual extraction only; exact reuse license unverified; no copied text or figures.",
+  "access": "2026-12-31 ICT",
+  "source_productivity_improvement_pct": [
+    72,
+    166
+  ],
+  "synthetic_base_L": 1,
+  "synthetic_modified_L": [
+    1.72,
+    2.66
+  ],
+  "conditional_gravel_vs_fin_gain_pct": 54.65116279069768,
+  "actual_collected_L": null,
+  "actual_lifetime": null,
+  "accepted": null
+}

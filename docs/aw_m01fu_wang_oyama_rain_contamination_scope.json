@@ -1,0 +1,17 @@
+{
+  "id": "AW-M01FU",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Yize Wang, Hiroshi Okochi, Manabu Igawa",
+  "source": "https://doi.org/10.1007/s11270-021-05205-0",
+  "publisher": "Water, Air & Soil Pollution 232 (2021), 260",
+  "rights": "Primary-source factual extraction only; exact reuse license unverified; no copied text or figures.",
+  "access": "2026-12-31 ICT",
+  "reported_average_rain_fraction": 0.3,
+  "synthetic_mixed_L": 10,
+  "synthetic_rain_L": 3,
+  "synthetic_nonrain_L": 7,
+  "synthetic_gross_over_nonrain": 1.4285714285714286,
+  "actual_fog_only_L": null,
+  "accepted": null
+}

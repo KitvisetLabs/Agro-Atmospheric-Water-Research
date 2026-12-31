@@ -1,0 +1,22 @@
+{
+  "id": "AW-M02FW",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Anna Magrini, Lucia Cattani, Marco Cartesegna, Lorenza Magnani",
+  "source": "https://doi.org/10.3390/su9081309",
+  "publisher": "Sustainability 9(8) (2017), 1309, §5",
+  "rights": "Publisher open access; acknowledgment states technical content patented/copyrighted by SEAS; no replication of protected design or assertion of open hardware; facts and original arithmetic only.",
+  "access": "2026-12-31 ICT",
+  "modelled_design_m3_day": 70.3,
+  "reported_design_share_pct": 47,
+  "conditional_nominal_m3_day": 149.5744680851064,
+  "modelled_annual_average_share_above_pct": 24,
+  "reported_management_pct": 30,
+  "synthetic_original_demand": 100,
+  "synthetic_remaining_demand": 70,
+  "synthetic_capture": 24,
+  "synthetic_remaining_external": 46,
+  "synthetic_capture_share_of_new_demand": 0.34285714285714286,
+  "actual_LCOW": null,
+  "accepted": null
+}

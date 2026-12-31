@@ -1,0 +1,19 @@
+{
+  "id": "AW-M04FH",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Manabu Igawa, Kosuke Kamijo, Ben Nanzai, Kiyoshi Matsumoto",
+  "source": "https://doi.org/10.1016/j.atmosenv.2017.10.029",
+  "publisher": "Atmospheric Environment 171 (2017), 230–236",
+  "rights": "Primary-source factual extraction only; exact reuse license unverified; no copied text or figures.",
+  "access": "2026-12-31 ICT",
+  "estimated_ion_eq_L": 1,
+  "estimated_pH": 4.5,
+  "conditional_ion_meq_L": 1000,
+  "synthetic_mist_L": 0.01,
+  "synthetic_ion_eq": 0.01,
+  "synthetic_final_L": 1,
+  "synthetic_final_eq_L": 0.01,
+  "actual_collector_assay": null,
+  "accepted": null
+}
