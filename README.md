@@ -1,3 +1,7 @@
+## Owner research continuity: 16 principal queues
+
+[All-16 principal and scalable sublane directive](docs/OWNER_ALL16_SCALABLE_RESEARCH_DIRECTIVE_2026-12-31.md) — eleven original queues plus five additional special queues, separately credited; expand distinct tasks and agents with source, evidence, reproducibility, and next steps. Original AW machine research and additional applied agricultural AWG research remain separate.
+
 ## Priority: irrigation water for Pangola and rice — every research cycle
 
 [Owner priority and source scope](docs/AWG_PANGOLA_RICE_EVERY_CYCLE_2026-12-31.md) · [five mandatory lanes](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/b5a34ef24c09a5c7ead4e2eb9e88e8139dcf7d5e/research/integration/FIVE_MANDATORY_LANES_2026-12-31.md). Machine-first; no transfer of nameplate output to crop demand.

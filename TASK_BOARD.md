@@ -1571,3 +1571,6 @@ Four original machine research packets (M01–M04) and two special agricultural 
 - [AW-M04FL](docs/AW_M04FL_FOG_ACID_EQUIVALENT_SCOPE.md) — original_machine; Geochemical Journal 54:315–326, abstract; accepted null.
 - [AW-G03FE](docs/AW_G03FE_THAI_RICE_RAINY_COST_CLOCK.md) — special_applied_agriculture; Agriculture and Natural Resources 57:777–786, Tables 4–5 p783, DOI 10.34044/j.anres.2023.57.5.04; accepted null.
 - [AW-G03FF](docs/AW_G03FF_PANGOLA_K_YEAR_CONFOUNDER.md) — special_applied_agriculture; J Agric Univ Puerto Rico 72(1):81–90, methods and results pp82–85; accepted null.
+
+## Owner continuity directive (policy only)
+- [All-16 principal queues and scalable sublane template](docs/OWNER_ALL16_SCALABLE_RESEARCH_DIRECTIVE_2026-12-31.md); no double credit; all research queues retain independent evidence gates.
