@@ -1,0 +1,20 @@
+{
+  "id": "AW-G03IM",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Z. Xiao et al.",
+  "source": "https://doi.org/10.1016/j.fcr.2025.110035",
+  "publisher": "Field Crops Research 332, 110035 (2025), author abstract",
+  "rights": "Factual paraphrase only; reuse license not established; no article text or figures reproduced.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "ii_yield_gain": 0.0561,
+  "ii_wue_gain": 0.0776,
+  "awd_yield_gain": 0.1207,
+  "awd_wue_gain": 0.1227,
+  "ii_economic_gain": 0.1314,
+  "awd_economic_gain": 0.2918,
+  "actual_irrigation_volume": null,
+  "actual_awg_increment": null,
+  "accepted": null
+}

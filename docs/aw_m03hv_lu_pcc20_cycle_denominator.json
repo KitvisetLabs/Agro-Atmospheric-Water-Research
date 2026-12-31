@@ -1,0 +1,24 @@
+{
+  "id": "AW-M03HV",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Jiqing Lu; Jie Yan; Feifei Pei; Zhaoxuan Niu; Jiayin Li; Guangping Han; Dong Wang; Yiying Yue; Wanli Cheng",
+  "source": "https://doi.org/10.1002/adfm.202505359",
+  "publisher": "Advanced Functional Materials 35(42) 2505359 (2025), publisher abstract",
+  "rights": "Factual paraphrase only; reuse license not established; no article text or figures reproduced.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "uptake_g_g": [
+    0.99,
+    5.43
+  ],
+  "rh": [
+    20,
+    80
+  ],
+  "daily_g_kg": 1417,
+  "daily_ml_m2": 1134.4,
+  "cycles": 9,
+  "actual_local_l": null,
+  "accepted": null
+}

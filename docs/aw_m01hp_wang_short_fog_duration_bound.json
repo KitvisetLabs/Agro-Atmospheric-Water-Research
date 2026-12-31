@@ -1,0 +1,17 @@
+{
+  "id": "AW-M01HP",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Yanjun Wang et al.",
+  "source": "https://doi.org/10.1021/acs.est.3c09504",
+  "publisher": "Environmental Science & Technology 58(8) 3812–3822 (2024), primary author abstract",
+  "rights": "Factual paraphrase only; reuse license not established; no article text or figures reproduced.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "flux_g_m2_h": 67.31,
+  "reported_alt_mg_cm2_h": 6.731,
+  "window_h": 6,
+  "improvement_lower_pct": 130,
+  "local_flux": null,
+  "accepted": null
+}

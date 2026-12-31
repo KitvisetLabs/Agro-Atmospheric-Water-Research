@@ -2394,3 +2394,12 @@ Four original machine evidence packets and two additional agricultural service p
 - [AW-M04HB](docs/AW_M04HB_SUN_CLOUD_WSOC_PHASE_DENOMINATORS.md) — original_machine; JGR Atmospheres 129(7), 2024, indexed publisher abstract; accepted null.
 - [AW-G03IK](docs/AW_G03IK_CHANDRA_RICE_DAYS_NOT_VOLUME.md) — special_applied_agriculture; Australian Journal of Agricultural and Resource Economics 70(1) 147–164 (2026), Tables2–3; accepted null.
 - [AW-G03IL](docs/AW_G03IL_RODRIGUEZ_PANGOLA_RAINFALL_RESIDUAL.md) — special_applied_agriculture; Journal of Agriculture of University of Puerto Rico, pp238–239, rainfall tabulation and Table1 (1974–76 trial); accepted null.
+
+### R193 — independent machine and applied agricultural source gates
+Four original machine evidence packets and two additional agricultural service packets, no duplication; each retains separate evidence and acceptance null. R163 correction and R179–R192 source contradictions remain historical and unresolved as documented.
+- [AW-M01HP](docs/AW_M01HP_WANG_SHORT_FOG_DURATION_BOUND.md) — original_machine; Environmental Science & Technology 58(8) 3812–3822 (2024), primary author abstract; accepted null.
+- [AW-M02HR](docs/AW_M02HR_ARDITA_CONDENSATE_INTERMITTENT_COOLING.md) — original_machine; Journal of Physics Conference Series 953 012059 (2018), abstract; accepted null.
+- [AW-M03HV](docs/AW_M03HV_LU_PCC20_CYCLE_DENOMINATOR.md) — original_machine; Advanced Functional Materials 35(42) 2505359 (2025), publisher abstract; accepted null.
+- [AW-M04HC](docs/AW_M04HC_SHEN_CLOUD_AEROSOL_ACIDITY.md) — original_machine; Science of the Total Environment 925, 171775 (2024), author abstract; accepted null.
+- [AW-G03IM](docs/AW_G03IM_XIAO_RICE_WUE_RATIO_SCOPE.md) — special_applied_agriculture; Field Crops Research 332, 110035 (2025), author abstract; accepted null.
+- [AW-G03IN](docs/AW_G03IN_WIYABOT_PANGOLA_BED_WATER_UNKNOWN.md) — special_applied_agriculture; International Journal of Agricultural Technology 14(3) 441–454 (2018), p443 methods and Fig1; accepted null.

@@ -1,0 +1,27 @@
+{
+  "id": "AW-G03IN",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "T. Wiyabot",
+  "source": "https://li04.tci-thaijo.org/index.php/IJAT/article/download/5964/632/37161#page=3",
+  "publisher": "International Journal of Agricultural Technology 14(3) 441–454 (2018), p443 methods and Fig1",
+  "rights": "Factual paraphrase only; reuse license not established; no article text or figures reproduced.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "bed_m": [
+    3,
+    4
+  ],
+  "stolon_kg_rai": [
+    200,
+    250
+  ],
+  "rai_m2": 1600,
+  "preplant_soak_days": 7,
+  "postplant_pool_days": 2,
+  "first_harvest_days": 70,
+  "printed_fertilizer_mg_rai": 25,
+  "actual_water_depth_mm": null,
+  "actual_awg_increment": null,
+  "accepted": null
+}

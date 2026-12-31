@@ -1,0 +1,17 @@
+{
+  "id": "AW-M04HC",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Minxia Shen et al.",
+  "source": "https://doi.org/10.1016/j.scitotenv.2024.171775",
+  "publisher": "Science of the Total Environment 925, 171775 (2024), author abstract",
+  "rights": "Factual paraphrase only; reuse license not established; no article text or figures reproduced.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "cloud_ph": 7.6,
+  "aerosol_ph": 3.2,
+  "cloud_diacids_ug_l": 1237.4,
+  "synthetic_volume_l": 5,
+  "local_quality": null,
+  "accepted": null
+}
