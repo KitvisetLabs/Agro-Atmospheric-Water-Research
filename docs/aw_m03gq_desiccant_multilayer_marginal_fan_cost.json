@@ -1,0 +1,32 @@
+{
+  "id": "AW-M03GQ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Kabeel (2009)",
+  "source": "https://www.sciencedirect.com/science/article/abs/pii/S0960148108001419",
+  "publisher": "Renewable Energy34:255–265 DOI10.1016/j.renene.2008.04.011 primary abstract/methods",
+  "rights": "Primary-source factual extraction only; exact reuse license unverified; no copied text or figures.",
+  "access": "2026-12-31 ICT",
+  "partition": "original_machine",
+  "layers": 8,
+  "synthetic_uptake_g": [
+    80,
+    60,
+    40,
+    20,
+    10,
+    5,
+    3,
+    2
+  ],
+  "synthetic_energy_wh_layer": 10,
+  "synthetic_four_kg": 0.2,
+  "synthetic_eight_kg": 0.22,
+  "synthetic_four_wh_g": 0.2,
+  "synthetic_eight_wh_g": 0.36363636363636365,
+  "synthetic_marginal_wh_g": 2,
+  "actual_adsorption": null,
+  "actual_recovered": null,
+  "actual_lcow": null,
+  "accepted": null
+}

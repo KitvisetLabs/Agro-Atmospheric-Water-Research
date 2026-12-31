@@ -1,0 +1,31 @@
+{
+  "id": "AW-M01GK",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Huang, Chen, Li, Li, Yu, Tan (2025)",
+  "source": "https://www.sciencedirect.com/science/article/abs/pii/S1383586624028764",
+  "publisher": "Separation and Purification Technology 354(5)129137 DOI10.1016/j.seppur.2024.129137, abstract/Equation6 preview",
+  "rights": "Primary-source factual extraction only; exact reuse license unverified; no copied text or figures.",
+  "access": "2026-12-31 ICT",
+  "partition": "original_machine",
+  "model_velocity_m_s": 1,
+  "diameter_um": [
+    10,
+    1000
+  ],
+  "spacing_mm": [
+    0.02,
+    64
+  ],
+  "drain_assumed": 1,
+  "synthetic_passing_ratio": 0.6,
+  "synthetic_shade": 0.4,
+  "synthetic_capture": 0.5,
+  "synthetic_model_eff": 0.12,
+  "synthetic_actual_drain": 0.7,
+  "synthetic_net": 0.084,
+  "actual_drain": null,
+  "actual_collected": null,
+  "actual_lcow": null,
+  "accepted": null
+}

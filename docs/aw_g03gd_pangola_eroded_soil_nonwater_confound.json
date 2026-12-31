@@ -1,0 +1,20 @@
+{
+  "id": "AW-G03GD",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Abruña and Lugo-López",
+  "source": "https://revistas.upr.edu/index.php/jaupr/article/download/6920/5570",
+  "publisher": "Journal of Agriculture of University of Puerto Rico, primary abstract PDF p1, manuscript submitted 1986",
+  "rights": "Primary-source factual extraction only; exact reuse license unverified; no copied text or figures.",
+  "access": "2026-12-31 ICT",
+  "partition": "special_applied_agriculture",
+  "reported_fertilized_subsoil_topsoil_ratio": 0.8,
+  "synthetic_topsoil_dm_kg": 1000,
+  "synthetic_subsoil_dm_kg": 800,
+  "synthetic_gap_kg": 200,
+  "synthetic_relative_increase": 0.25,
+  "actual_irrigated_l": null,
+  "actual_water_response": null,
+  "actual_marginal_awg_l": null,
+  "accepted": null
+}

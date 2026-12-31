@@ -1,0 +1,34 @@
+{
+  "id": "AW-G03GC",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Vanichsan and Kwanyuen (2014)",
+  "source": "https://ph02.tci-thaijo.org/index.php/eit-researchjournal/article/download/87227/68982/212701#page=5",
+  "publisher": "Engineering Journal of Research and Development25(1), printed p63 §3.1 screenshot; journal abstract",
+  "rights": "EIT publisher copyright; factual numerical extraction and own arithmetic only.",
+  "access": "2026-12-31 ICT",
+  "partition": "special_applied_agriculture",
+  "control_g_ch4_m2_crop": [
+    30.05,
+    30.41
+  ],
+  "awd_g_ch4_m2_crop": [
+    5.55,
+    5.82
+  ],
+  "relative_emission_reduction": [
+    0.8153078202995008,
+    0.8086155869779678
+  ],
+  "avoided_kg_ch4_rai_crop": [
+    39.2,
+    39.344
+  ],
+  "model_control_tg_year": 0.126,
+  "model_awd_tg_year": 0.029,
+  "model_reduction": 0.7698412698412698,
+  "actual_awg_l": null,
+  "actual_water_savings_l": null,
+  "matched_lcow": null,
+  "accepted": null
+}

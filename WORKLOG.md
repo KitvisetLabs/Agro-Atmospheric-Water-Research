@@ -2113,3 +2113,12 @@ Four original machine evidence packets and two additional agricultural service p
 - [AW-M04FW](docs/AW_M04FW_FOG_RAIN_CONCENTRATION_DEPOSITION_DISTINCTION.md) — original_machine; Water Air Soil Pollution 186:273–288 primary abstract; accepted null.
 - [AW-G03GA](docs/AW_G03GA_RICE_RD41_WATER_AND_ROOT_SERVICE.md) — special_applied_agriculture; SWU Science and Technology 12(24), primary Thai/English abstract; accepted null.
 - [AW-G03GB](docs/AW_G03GB_PANGOLA_CUT_INTERVAL_DEMAND_CONFOUND.md) — special_applied_agriculture; Journal of Agriculture of the University of Puerto Rico PDF Tables1–2 pp28–29 and printed p31; accepted null.
+
+### R162 — independent machine and applied agricultural source gates
+Four original machine evidence packets and two additional agricultural service packets, no duplication; each retains separate evidence and acceptance null.
+- [AW-M01GK](docs/AW_M01GK_FOG_THIN_GRID_CLOGGING_MODEL_SCOPE.md) — original_machine; Separation and Purification Technology 354(5)129137 DOI10.1016/j.seppur.2024.129137, abstract/Equation6 preview; accepted null.
+- [AW-M02GM](docs/AW_M02GM_CONDENSATE_PROTOTYPE_STORAGE_PV_NAMEPLATE.md) — original_machine; BJPE10(2)225–232 DOI10.47456/bjpe.v10i2.44255 pp227–230; accepted null.
+- [AW-M03GQ](docs/AW_M03GQ_DESICCANT_MULTILAYER_MARGINAL_FAN_COST.md) — original_machine; Renewable Energy34:255–265 DOI10.1016/j.renene.2008.04.011 primary abstract/methods; accepted null.
+- [AW-M04FX](docs/AW_M04FX_FOG_QUALITY_SITE_SAMPLE_WEIGHTING.md) — original_machine; Atmospheric Research DOI10.1016/j.atmosres.2009.11.008 primary abstract/method snippets; accepted null.
+- [AW-G03GC](docs/AW_G03GC_RICE_AWD_METHANE_SERVICE_NOT_WATER_VOLUME.md) — special_applied_agriculture; Engineering Journal of Research and Development25(1), printed p63 §3.1 screenshot; journal abstract; accepted null.
+- [AW-G03GD](docs/AW_G03GD_PANGOLA_ERODED_SOIL_NONWATER_CONFOUND.md) — special_applied_agriculture; Journal of Agriculture of University of Puerto Rico, primary abstract PDF p1, manuscript submitted 1986; accepted null.

@@ -1,0 +1,37 @@
+{
+  "id": "AW-M04FX",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Błaś, Polkowska, Sobik, Klimaszewska, Nowiński, Namieśnik (2010)",
+  "source": "https://www.sciencedirect.com/science/article/abs/pii/S0169809509003287",
+  "publisher": "Atmospheric Research DOI10.1016/j.atmosres.2009.11.008 primary abstract/method snippets",
+  "rights": "Primary-source factual extraction only; exact reuse license unverified; no copied text or figures.",
+  "access": "2026-12-31 ICT",
+  "partition": "original_machine",
+  "sites": [
+    "Borucino",
+    "Zakopane",
+    "Szrenica"
+  ],
+  "samples": [
+    25,
+    4,
+    155
+  ],
+  "sample_total": 184,
+  "site_sample_weights": [
+    0.1358695652173913,
+    0.021739130434782608,
+    0.842391304347826
+  ],
+  "synthetic_fail_rates": [
+    0.8,
+    0.5,
+    0.1
+  ],
+  "synthetic_pooled_fail": 0.20380434782608695,
+  "synthetic_equal_site_fail": 0.46666666666666673,
+  "actual_fail_rates": null,
+  "cleared_water": null,
+  "accepted": null
+}
