@@ -1,0 +1,18 @@
+{
+  "id": "AW-M03IC",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Paul Schweng, A. Naryshkina, R. A. Glabonjat, Robert T. Woodward",
+  "source": "https://ucrisportal.univie.ac.at/en/publications/scalable-sulfonated-activated-carbons-as-high-capacity-sorbents-f-2/",
+  "publisher": "Carbon 247:120964 (2026), university author publication abstract DOI 10.1016/j.carbon.2025.120964",
+  "rights": "Author institutional record publisher copyright ©2025 authors; exact reuse grant not confirmed; facts only.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "scale_kg": 1.6,
+  "uptake_30RH_gg": 0.28,
+  "total_gg_lower_bound": 1.4,
+  "total_bound_strict": true,
+  "liquid_yield": null,
+  "wall_energy": null,
+  "accepted": null
+}

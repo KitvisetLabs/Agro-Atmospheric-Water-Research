@@ -1,0 +1,23 @@
+{
+  "id": "AW-G03JB",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Yeong-Chyn Wang",
+  "source": "https://uknowledge.uky.edu/igc/1989/session4b/29/",
+  "publisher": "International Grassland Congress 1989, Session4b paper29, UKnowledge author description",
+  "rights": "Factual paraphrase and original arithmetic only; reuse license not confirmed.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "species": "Digitaria decumbens",
+  "field_years": 2,
+  "reported_delay": "occasionally several weeks waiting for rainfall",
+  "measured_water_mm": null,
+  "measured_yield": null,
+  "download_status": "PDF inaccessible via web tool",
+  "illustrative_delay_days": [
+    7,
+    21
+  ],
+  "illustrative_difference_days": 14,
+  "accepted": null
+}

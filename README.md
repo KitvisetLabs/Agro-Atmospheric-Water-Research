@@ -2121,3 +2121,12 @@ Four original machine evidence packets and two additional agricultural service p
 - [AW-M04HI](docs/AW_M04HI_ECKARDT_NAMIB_EVENT_DENOMINATOR.md) — original_machine; Atmospheric Environment 32(14–15):2595–2599 (1998), DOI 10.1016/S1352-2310(97)00498-6, indexed publisher results; accepted null.
 - [AW-G03IY](docs/AW_G03IY_WANG_RICE_CRAB_WATER_PARTITIONS.md) — special_applied_agriculture; Agricultural Water Management 334:110704 (2026), DOI 10.1016/j.agwat.2026.110704; accepted null.
 - [AW-G03IZ](docs/AW_G03IZ_LUH_HWALIEN_FRESH_CUT_SCOPE.md) — special_applied_agriculture; Joint Commission on Rural Reconstruction Animal Industry Series No.6 (1961), printed24 Hwalien narrative; accepted null.
+
+### R200 — independent machine and applied agricultural source gates
+Four original machine evidence packets and two additional agricultural service packets, no duplication; each retains separate evidence and acceptance null. R163 correction and R179–R199 discrepancies remain historical.
+- [AW-M01HW](docs/AW_M01HW_LI_TIO2_PATTERN_BASELINE.md) — original_machine; ACS Applied Nano Materials 8:2753–2762 (2025), indexed publisher abstract; accepted null.
+- [AW-M02HY](docs/AW_M02HY_IBRAHIM_CONDENSATE_PRECOOL_OPPORTUNITY.md) — original_machine; Applied Thermal Engineering 110:1255–1263 (2017), indexed publisher abstract; accepted null.
+- [AW-M03IC](docs/AW_M03IC_SCHWENG_CARBON_SCALE_BOUNDARY.md) — original_machine; Carbon 247:120964 (2026), university author publication abstract DOI 10.1016/j.carbon.2025.120964; accepted null.
+- [AW-M04HJ](docs/AW_M04HJ_FORMENTI_AEROSOL_PHASE_SCOPE.md) — original_machine; Atmospheric Chemistry and Physics 25:16127–16145 (2025), DOI 10.5194/acp-25-16127-2025; accepted null.
+- [AW-G03JA](docs/AW_G03JA_WANG_AWD_ROOT_N_DENOMINATOR.md) — special_applied_agriculture; Field Crops Research 110577 (2026), publisher abstract and field site/results excerpts; accepted null.
+- [AW-G03JB](docs/AW_G03JB_WANG_PANGOLA_TOPDRESS_TIMING.md) — special_applied_agriculture; International Grassland Congress 1989, Session4b paper29, UKnowledge author description; accepted null.

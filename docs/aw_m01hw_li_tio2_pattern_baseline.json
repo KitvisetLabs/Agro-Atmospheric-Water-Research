@@ -1,0 +1,16 @@
+{
+  "id": "AW-M01HW",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "W. F. Li, G. L. Liu, W. T. Kong, H. Jia",
+  "source": "https://doi.org/10.1021/acsanm.4c06054",
+  "publisher": "ACS Applied Nano Materials 8:2753–2762 (2025), indexed publisher abstract",
+  "rights": "Factual paraphrase and original arithmetic only; reuse license not confirmed.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "optimized_mg_cm2_h": 609.1,
+  "fold_uniform": 5.6,
+  "field_flux": null,
+  "tio2_leaching": null,
+  "accepted": null
+}

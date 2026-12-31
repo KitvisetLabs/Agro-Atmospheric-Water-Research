@@ -1,0 +1,19 @@
+{
+  "id": "AW-M02HY",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Nasiru I. Ibrahim, Abdulghani A. Al-Farayedhi, P. Gandhidasan",
+  "source": "https://doi.org/10.1016/j.applthermaleng.2016.09.042",
+  "publisher": "Applied Thermal Engineering 110:1255–1263 (2017), indexed publisher abstract",
+  "rights": "Factual paraphrase and original arithmetic only; reuse license not confirmed.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "rated_TR": 1.5,
+  "air_temperature_drop_C": 4,
+  "compressor_power_reduction": 0.061,
+  "COP_increase": 0.214,
+  "second_law_increase": 0.205,
+  "actual_wall_energy": null,
+  "net_recovered_water": null,
+  "accepted": null
+}

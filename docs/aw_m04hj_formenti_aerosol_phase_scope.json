@@ -1,0 +1,19 @@
+{
+  "id": "AW-M04HJ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Paola Formenti et al.",
+  "source": "https://acp.copernicus.org/articles/25/16127/2025/",
+  "publisher": "Atmospheric Chemistry and Physics 25:16127–16145 (2025), DOI 10.5194/acp-25-16127-2025",
+  "rights": "Copernicus open access; selected facts and original arithmetic only.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "air_Na_ug_m3": 22,
+  "air_Cl_ug_m3": 39,
+  "air_sulfate_ug_m3": 9.1,
+  "natural_Fe_solubility_up_to": 0.05,
+  "anthropogenic_Fe_solubility_less_than": 0.01,
+  "actual_liquid_concentration": null,
+  "liquid_water_content": null,
+  "accepted": null
+}

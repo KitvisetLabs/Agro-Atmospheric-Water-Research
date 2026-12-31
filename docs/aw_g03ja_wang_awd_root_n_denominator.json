@@ -1,0 +1,23 @@
+{
+  "id": "AW-G03JA",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Bin Wang, Solomon Yokamo, Muhammad Ahmed Akram, Yiliu Wang, Muhammad Irfan, Xinyuan Lu, Yifan Wang, Yujie Zha, Xiaoqin Chen, Dianjun Lu, Huoyan Wang",
+  "source": "https://doi.org/10.1016/j.fcr.2026.110577",
+  "publisher": "Field Crops Research 110577 (2026), publisher abstract and field site/results excerpts",
+  "rights": "Factual paraphrase and original arithmetic only; reuse license not confirmed.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "study_years": [
+    2023,
+    2024
+  ],
+  "water_N_practices": 10,
+  "yield_gain": 0.125,
+  "water_saving": 0.236,
+  "WUE_gain": 0.311,
+  "fertilizer_saving": 0.2,
+  "matched_water_denominator": null,
+  "AWG_service": null,
+  "accepted": null
+}
