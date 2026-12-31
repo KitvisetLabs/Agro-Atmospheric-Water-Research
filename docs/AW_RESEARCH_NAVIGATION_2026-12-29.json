@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "b9e73ab4e3edb8f2426778de703ef08073c4f386",
-  "coverage": "791 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "0af6077fb070b4d57f6eba7f07dc74e7377073f8",
+  "coverage": "796 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -9506,6 +9506,66 @@
       ],
       "scripts": [
         "scripts/aw_g03el_blunt_pangola_moisture_response.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01FI",
+      "program": "AW-M01",
+      "document": "docs/AW_M01FI_TARIGAN_PSYS_UNIT_CONFLICT.md",
+      "records": [
+        "docs/aw_m01fi_tarigan_psys_unit_conflict.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01fi_tarigan_psys_unit_conflict.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02FK",
+      "program": "AW-M02",
+      "document": "docs/AW_M02FK_AGRAWAL_PCM_YIELD_COST_BOUNDARY.md",
+      "records": [
+        "docs/aw_m02fk_agrawal_pcm_yield_cost_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02fk_agrawal_pcm_yield_cost_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03FO",
+      "program": "AW-M03",
+      "document": "docs/AW_M03FO_HAND_PEUKER_FLOODED_FIN_CONTROL.md",
+      "records": [
+        "docs/aw_m03fo_hand_peuker_flooded_fin_control.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03fo_hand_peuker_flooded_fin_control.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04EV",
+      "program": "AW-M04",
+      "document": "docs/AW_M04EV_NOUTCHA_CONDENSATE_TABLE_MASS_CONFLICT.md",
+      "records": [
+        "docs/aw_m04ev_noutcha_condensate_table_mass_conflict.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04ev_noutcha_condensate_table_mass_conflict.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03EM",
+      "program": "AW-G03",
+      "document": "docs/AW_G03EM_BLUNT_JONES_PANGOLA_LEAF_STRESS_GATE.md",
+      "records": [
+        "docs/aw_g03em_blunt_jones_pangola_leaf_stress_gate.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03em_blunt_jones_pangola_leaf_stress_gate.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -25832,6 +25892,136 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01fi_tarigan_psys_unit_conflict.json",
+      "blob": "e8ca6b22b346130ac9bba0182530b8adc301c6ff",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "v_m_s",
+        "yield_ml_h",
+        "power_W",
+        "reported_psys",
+        "actual_dimensional_ml_Wh",
+        "conditional_sec_kWh_L",
+        "prose_peak",
+        "conclusion_alt_velocity",
+        "actual_wall_energy",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02fk_agrawal_pcm_yield_cost_boundary.json",
+      "blob": "a7038da2489237b59f9b9affe230ad1103d74824",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "peak_L_day",
+        "collector_m2",
+        "silica_kg",
+        "conditional_L_m2_day",
+        "conditional_L_kg_day",
+        "nominal_USD_L",
+        "conditional_day_USD",
+        "payback_months",
+        "energy_payback_months",
+        "synthetic_qualified_fraction",
+        "synthetic_qualified_USD_L",
+        "actual_lcow",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03fo_hand_peuker_flooded_fin_control.json",
+      "blob": "6418c3c245d6eed0001bb1a3983a2ad83068565b",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "finned_rotation_peak_L_kWh",
+        "finned_tilt_peak_L_kWh",
+        "PTFE_peak_L_kWh",
+        "unfilled_fins_L_kWh",
+        "filled_fins_L_kWh",
+        "relative_drop",
+        "unfilled_SEC",
+        "filled_SEC",
+        "sec_multiplier",
+        "actual_daily_L",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04ev_noutcha_condensate_table_mass_conflict.json",
+      "blob": "ff11853b2070ccb8848ddb276117cc5bd88238ed",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "sample_columns",
+        "printed_historical_threshold_CFU_ml",
+        "bacterial_CFU_ml",
+        "above_threshold_count",
+        "above_fraction",
+        "sample_I_TDS_mg_L",
+        "sample_I_chloride_mg_L",
+        "conditional_chloride_tds_ratio",
+        "qualified_lot",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03em_blunt_jones_pangola_leaf_stress_gate.json",
+      "blob": "c979c3cc99d9b2a7b166e59235f320ef69e3444a",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "source_net_pan_Ep_zero_mm",
+        "source_vegetative_reproductive_LDR_ratio",
+        "synthetic_Ep_mm",
+        "synthetic_index_M_mm",
+        "synthetic_index_fraction",
+        "trial_periods",
+        "period_months",
+        "distinct_N_rates",
+        "actual_soil_water_L",
+        "actual_irrigation_L",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -28216,6 +28406,21 @@
     "scripts/aw_m04eu_alipour_city_scale_and_microbial_gate.test.mjs": "fb45854fa6078a0c9d52d91da931ea4ea355ab0d",
     "docs/aw_g03el_blunt_pangola_moisture_response.json": "3d3868eca347b2eadf1b1c3759c4c8f938b6e62f",
     "docs/AW_G03EL_BLUNT_PANGOLA_MOISTURE_RESPONSE.md": "a2ce2fb2d7029d1d743f7df51efb708ce4b496b8",
-    "scripts/aw_g03el_blunt_pangola_moisture_response.test.mjs": "809fe72104c806b78eb407b92fc299cb66e8e870"
+    "scripts/aw_g03el_blunt_pangola_moisture_response.test.mjs": "809fe72104c806b78eb407b92fc299cb66e8e870",
+    "docs/aw_m01fi_tarigan_psys_unit_conflict.json": "e8ca6b22b346130ac9bba0182530b8adc301c6ff",
+    "docs/AW_M01FI_TARIGAN_PSYS_UNIT_CONFLICT.md": "c4b1422b53d6acfae631325640b8f38b9e764509",
+    "scripts/aw_m01fi_tarigan_psys_unit_conflict.test.mjs": "906485a33163f793cafef838c0f4d03e3090f622",
+    "docs/aw_m02fk_agrawal_pcm_yield_cost_boundary.json": "a7038da2489237b59f9b9affe230ad1103d74824",
+    "docs/AW_M02FK_AGRAWAL_PCM_YIELD_COST_BOUNDARY.md": "7ea10cb3767cc4afe0d72d7da06fab89982baf97",
+    "scripts/aw_m02fk_agrawal_pcm_yield_cost_boundary.test.mjs": "0a7077263cb4f22ff5a57e5818ad5b702b2ac534",
+    "docs/aw_m03fo_hand_peuker_flooded_fin_control.json": "6418c3c245d6eed0001bb1a3983a2ad83068565b",
+    "docs/AW_M03FO_HAND_PEUKER_FLOODED_FIN_CONTROL.md": "36f3188381c223491bbf0946873c523a1a848463",
+    "scripts/aw_m03fo_hand_peuker_flooded_fin_control.test.mjs": "1f7a098173800b1294efee92a86da01c2c86ef5e",
+    "docs/aw_m04ev_noutcha_condensate_table_mass_conflict.json": "ff11853b2070ccb8848ddb276117cc5bd88238ed",
+    "docs/AW_M04EV_NOUTCHA_CONDENSATE_TABLE_MASS_CONFLICT.md": "1d6c15f4944bc2cc482d97fab22e95f95f4f8794",
+    "scripts/aw_m04ev_noutcha_condensate_table_mass_conflict.test.mjs": "28029d2fa94fd8367975996e982091b7d3089124",
+    "docs/aw_g03em_blunt_jones_pangola_leaf_stress_gate.json": "c979c3cc99d9b2a7b166e59235f320ef69e3444a",
+    "docs/AW_G03EM_BLUNT_JONES_PANGOLA_LEAF_STRESS_GATE.md": "627fcf5d90196db3b32887dd04aa818a899cab79",
+    "scripts/aw_g03em_blunt_jones_pangola_leaf_stress_gate.test.mjs": "45c547d0c8d543c29873066ad92319678d844bb4"
   }
 }
