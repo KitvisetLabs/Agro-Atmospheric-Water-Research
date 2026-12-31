@@ -1,0 +1,11 @@
+# AW-G03EC — MOROIZUMI SOIL UPFLUX CROP COMPARATOR
+
+Research-owner: Kanutsanan Pongpanna | 2026-12-31 ICT | Source scope, not local validation.
+
+**Primary evidence:** Toshitsugu Moroizumi, Hiromasa Hamada, Somsak Sukchan, Masahiro Ikemoto, [Agricultural Water Management 96(1),160–166, 2009; indexed publisher preview and institutional abstract](https://doi.org/10.1016/j.agwat.2008.07.007). Article preview; no open license confirmed. Selected factual values and original arithmetic only.
+
+New Moroizumi et al. [2009 study](https://doi.org/10.1016/j.agwat.2008.07.007), [publisher preview](https://www.sciencedirect.com/science/article/abs/pii/S0378377408001820), [institutional abstract](https://okayama.elsevierpure.com/en/publications/soil-water-content-and-water-balance-in-rainfed-fields-in-northea/): one-year Khon Kaen rice/sugarcane field study; estimated ET averages 3.7/4.2 mm/day for lower/sloping fields, equivalent 5,920/6,720 L/rai/day, not metered irrigation. Estimated dry-season upward source below 1m profile 373mm, 1.9mm/day, equivalent 596,800 L/rai or 3,040 L/rai/day; 373/1.9≈196.3 days is rounded implied interval, not observed dates. Dry-season upward flux linked to sugarcane, NOT rice-specific ET adjustment; never subtract dry flux from unmatched annual average. Historical DLD Pangola event 64,000 L/rai=40mm is supply event not current demand. Cuevas applied 288L per wild shrub/year is an entirely different denominator; cannot compare crop sufficiency by direct ratios without plant density, timing, losses, and quality. Need crop-stage ET/soil storage and independently measured usable AWG to farm delivery.
+
+**Reproduce:** [machine-readable record](aw_g03ec_moroizumi_soil_upflux_crop_comparator.json), [test](../scripts/aw_g03ec_moroizumi_soil_upflux_crop_comparator.test.mjs). `node --test scripts/aw_g03ec_moroizumi_soil_upflux_crop_comparator.test.mjs`.
+
+**Handoff:** [machine-first](OWNER_SCOPE_MACHINE_FIRST.md), [Pangola/rice every cycle](AWG_PANGOLA_RICE_EVERY_CYCLE_2026-12-31.md), [R124 field scope](AW_G03EB_TSUBO_RAINFED_FIELD_WATER_BALANCE_SCOPE.md). Use conditioning as methodological discipline, not causal proof. Actual local supply, acceptance, quality clearance and LCOW remain unknown.

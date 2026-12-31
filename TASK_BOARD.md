@@ -1370,3 +1370,12 @@ R89 correction/extension: AW-M01M already audited this source; 225 observed days
 - [AW-M03FE IKEURA_REPEATED_RECOVERY_ACCOUNT_SCOPE](docs/AW_M03FE_IKEURA_REPEATED_RECOVERY_ACCOUNT_SCOPE.md) — Recovery is not new withdrawal. Synthetic100L external initial inventory at fixed .3/.2 per pass: gross cumulative captures41.7/24.8L over three passes while retained3rd inventory2.7/.8L; no real loop loss or savings measured.
 - [AW-M04EL IKEURA_PVC_CONTACT_DETECTION_SCOPE](docs/AW_M04EL_IKEURA_PVC_CONTACT_DETECTION_SCOPE.md) — Independent 2019 PVC-contact study—not greenhouse—reported benzyl chloride detection43% of58 (nearest-integer conditional25), max11.01 vs paper historical comparison20µg/L. Detection≠exceedance; greenhouse chemistry and irrigation clearance unknown.
 - [AW-G03EB TSUBO_RAINFED_FIELD_WATER_BALANCE_SCOPE](docs/AW_G03EB_TSUBO_RAINFED_FIELD_WATER_BALANCE_SCOPE.md) — Historical NE KDML105 2000 rainfed budget Khon Kaen R−ET +175/−82mm, D+L322/239mm => storage−147/−321; Phimai A lateral inflow−98/−185mm gives +75/+173 stocks. L derived residual, closure not independent measurement. Prior Pangola64,000L/rai 40mm volume comparison only.
+
+## R125 — actual fog irrigation boundary and regional soil-water source (2026-12-31 ICT)
+- [AW-M01EZ](docs/AW_M01EZ_CUEVAS_FOG_COLLECTOR_APPLIED_WATER_SCOPE.md) — cuevas fog collector applied water scope; source-scope, acceptance held.
+- [AW-M02FB](docs/AW_M02FB_CUEVAS_METER_VS_NAMEPLATE_COST_SCOPE.md) — cuevas meter vs nameplate cost scope; source-scope, acceptance held.
+- [AW-M03FF](docs/AW_M03FF_CUEVAS_FOG_EFFECT_ZERO_CONTROL_SCOPE.md) — cuevas fog effect zero control scope; source-scope, acceptance held.
+- [AW-M04EM](docs/AW_M04EM_CUEVAS_COLLECTION_VS_QUALITY_SAMPLE_SCOPE.md) — cuevas collection vs quality sample scope; source-scope, acceptance held.
+- [AW-G03EC](docs/AW_G03EC_MOROIZUMI_SOIL_UPFLUX_CROP_COMPARATOR.md) — moroizumi soil upflux crop comparator; source-scope, acceptance held.
+
+Next: independently meter raw collection, tank losses, delivered quality and crop-stage deficit before local design or LCOW; all five accepted null.

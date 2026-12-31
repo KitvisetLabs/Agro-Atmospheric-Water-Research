@@ -1,0 +1,32 @@
+{
+  "id": "AW-M01EZ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Jaime G. Cuevas, Enrique Ostria-Gallardo, Pedro Hernández, Catalina Bustamante, Rodrigo Acuña",
+  "source": "https://doi.org/10.4067/s0717-92002025000300285",
+  "publisher": "Bosque 46(3), 2025, SciELO HTML Methods/Results",
+  "rights": "Article footer Creative Commons Attribution; exact version not stated. Selected factual quantities and original calculations only; no raw data/table reproduction.",
+  "access": "2026-12-31 ICT",
+  "collector_units_each": 2,
+  "area_each_m2": [
+    150,
+    60
+  ],
+  "species_each": 5,
+  "plants_per_species": 12,
+  "irrigated_plants_per_species": 6,
+  "irrigation_2021_L_plant": 288,
+  "conditional_area_m2": [
+    300,
+    120
+  ],
+  "conditional_irrigated_plant_count_each": 30,
+  "conditional_applied_L_site": 8640,
+  "conditional_applied_L_collector_m2": [
+    28.8,
+    72
+  ],
+  "actual_harvest_L": null,
+  "actual_local_qualified_L": null,
+  "accepted": null
+}

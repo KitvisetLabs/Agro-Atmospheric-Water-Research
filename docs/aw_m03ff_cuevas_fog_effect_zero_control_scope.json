@@ -1,0 +1,35 @@
+{
+  "id": "AW-M03FF",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Jaime G. Cuevas, Enrique Ostria-Gallardo, Pedro Hernández, Catalina Bustamante, Rodrigo Acuña",
+  "source": "https://doi.org/10.4067/s0717-92002025000300285",
+  "publisher": "Bosque 46(3), 2025, SciELO HTML Methods/Results",
+  "rights": "Article footer Creative Commons Attribution; exact version not stated. Selected factual quantities and original calculations only; no raw data/table reproduction.",
+  "access": "2026-12-31 ICT",
+  "months": 17,
+  "species": 10,
+  "positive_irrigation": 5,
+  "negative_irrigation": 7,
+  "positive_pruning": 5,
+  "negative_pruning": 10,
+  "nominal_opportunities": 170,
+  "conditional_effect_fraction": [
+    0.07058823529411765,
+    0.08823529411764706
+  ],
+  "synthetic_treatment_mm": [
+    2,
+    2
+  ],
+  "synthetic_control_mm": [
+    0,
+    1
+  ],
+  "synthetic_treatment_over_control": [
+    null,
+    2
+  ],
+  "actual_usable_increment_L": null,
+  "accepted": null
+}

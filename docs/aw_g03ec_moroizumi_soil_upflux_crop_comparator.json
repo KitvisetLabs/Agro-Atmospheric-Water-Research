@@ -1,0 +1,28 @@
+{
+  "id": "AW-G03EC",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Toshitsugu Moroizumi, Hiromasa Hamada, Somsak Sukchan, Masahiro Ikemoto",
+  "source": "https://doi.org/10.1016/j.agwat.2008.07.007",
+  "publisher": "Agricultural Water Management 96(1),160–166, 2009; indexed publisher preview and institutional abstract",
+  "rights": "Article preview; no open license confirmed. Selected factual values and original arithmetic only.",
+  "access": "2026-12-31 ICT",
+  "study_ET_mm_d": [
+    3.7,
+    4.2
+  ],
+  "conditional_ET_L_rai_d": [
+    5920,
+    6720
+  ],
+  "study_dry_upflow_mm": 373,
+  "study_dry_upflow_mm_d": 1.9,
+  "conditional_upflow_L_rai": 596800,
+  "conditional_upflow_L_rai_d": 3040,
+  "conditional_duration_d": 196.31578947368422,
+  "pangola_historical_event_L_rai": 64000,
+  "conditional_event_mm": 40,
+  "actual_crop_deficit_L": null,
+  "actual_AWG_field_supply_L": null,
+  "accepted": null
+}

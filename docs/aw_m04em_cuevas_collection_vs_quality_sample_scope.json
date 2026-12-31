@@ -1,0 +1,19 @@
+{
+  "id": "AW-M04EM",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Jaime G. Cuevas, Enrique Ostria-Gallardo, Pedro Hernández, Catalina Bustamante, Rodrigo Acuña",
+  "source": "https://doi.org/10.4067/s0717-92002025000300285",
+  "publisher": "Bosque 46(3), 2025, SciELO HTML Methods/Results",
+  "rights": "Article footer Creative Commons Attribution; exact version not stated. Selected factual quantities and original calculations only; no raw data/table reproduction.",
+  "access": "2026-12-31 ICT",
+  "funnels_per_plant": 3,
+  "funnel_diameter_cm": 14,
+  "bottle_capacity_L": 1,
+  "conditional_funnel_area_m2": 0.04618141200776996,
+  "conditional_capacity_depth_mm": 64.9612012619981,
+  "secondary_quality_source": "https://doi.org/10.1007/s11356-018-2278-6",
+  "actual_crop_quality_assay": null,
+  "actual_safe_water_L": null,
+  "accepted": null
+}

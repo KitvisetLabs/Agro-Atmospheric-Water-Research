@@ -1,0 +1,33 @@
+{
+  "id": "AW-M02FB",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Jaime G. Cuevas, Enrique Ostria-Gallardo, Pedro Hernández, Catalina Bustamante, Rodrigo Acuña",
+  "source": "https://doi.org/10.4067/s0717-92002025000300285",
+  "publisher": "Bosque 46(3), 2025, SciELO HTML Methods/Results",
+  "rights": "Article footer Creative Commons Attribution; exact version not stated. Selected factual quantities and original calculations only; no raw data/table reproduction.",
+  "access": "2026-12-31 ICT",
+  "drippers_per_plant": 2,
+  "dripper_nominal_L_h": 2,
+  "annual_2021_L_plant": 288,
+  "conditional_runtime_h": 72,
+  "synthetic_cost_THB": [
+    100,
+    100
+  ],
+  "synthetic_raw_L": [
+    100,
+    80
+  ],
+  "synthetic_qualified_fraction": [
+    0.5,
+    0.9
+  ],
+  "synthetic_cost_THB_per_qualified_L": [
+    2,
+    1.3888888888888888
+  ],
+  "actual_runtime_h": null,
+  "actual_LCOW": null,
+  "accepted": null
+}
