@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "53af14b7a774f0a7bc6b4197c1246f18ce79bdac",
-  "coverage": "981 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "c6c2f3d3e6f3998c0b783a724f8409d30499a5ef",
+  "coverage": "987 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -11893,6 +11893,84 @@
       ],
       "scripts": [
         "scripts/aw_g03gn_pangola_regrowth_total_n_response_bound.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01GQ",
+      "program": "AW-M01",
+      "document": "docs/AW_M01GQ_FOG_ASYMMETRIC_FLUX_RESIDUAL_DIMENSIONS.md",
+      "records": [
+        "docs/aw_m01gq_fog_asymmetric_flux_residual_dimensions.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01gq_fog_asymmetric_flux_residual_dimensions.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02GS",
+      "program": "AW-M02",
+      "document": "docs/AW_M02GS_CONDENSATE_PURIFIER_RECOVERY_DENOMINATOR_AUDIT.md",
+      "records": [
+        "docs/aw_m02gs_condensate_purifier_recovery_denominator_audit.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02gs_condensate_purifier_recovery_denominator_audit.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03GW",
+      "program": "AW-M03",
+      "document": "docs/AW_M03GW_DESICCANT_COATING_HEAT_MASS_BOTTLENECK.md",
+      "records": [
+        "docs/aw_m03gw_desiccant_coating_heat_mass_bottleneck.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03gw_desiccant_coating_heat_mass_bottleneck.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04GD",
+      "program": "AW-M04",
+      "document": "docs/AW_M04GD_CLOUD_SE_SPECIATION_ACIDITY_LAB_SCOPE.md",
+      "records": [
+        "docs/aw_m04gd_cloud_se_speciation_acidity_lab_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04gd_cloud_se_speciation_acidity_lab_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03GO",
+      "program": "AW-G03",
+      "document": "docs/AW_G03GO_RICE_STRAW_FLOODING_STATIC_STORAGE_SCOPE.md",
+      "records": [
+        "docs/aw_g03go_rice_straw_flooding_static_storage_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03go_rice_straw_flooding_static_storage_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03GP",
+      "program": "AW-G03",
+      "document": "docs/AW_G03GP_PANGOLA_POT_FIELD_WATER_CONFOUNDING.md",
+      "records": [
+        "docs/aw_g03gp_pangola_pot_field_water_confounding.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03gp_pangola_pot_field_water_confounding.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -32946,6 +33024,163 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01gq_fog_asymmetric_flux_residual_dimensions.json",
+      "blob": "8627bc25089152387864195fc0043392a2f6715e",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "flux_mg_cm2_h",
+        "residual_mg_cm3",
+        "flux_kg_m2_h",
+        "residual_kg_m3",
+        "synthetic_thickness_m",
+        "synthetic_residual_kg_m2",
+        "synthetic_hours",
+        "actual_retention_time",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02gs_condensate_purifier_recovery_denominator_audit.json",
+      "blob": "09ff178befa131376604d38a5a2d0f444105ff78",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "raw_l_h",
+        "raw_mean_printed",
+        "product_mean_printed",
+        "reject_mean_printed",
+        "source_text_reject_percent",
+        "pooled_reject_fraction",
+        "reject_over_product",
+        "source_tds_raw",
+        "source_tds_product",
+        "source_text_tds_factor",
+        "tds_ratio",
+        "conditional_product_l_per_capture_hour",
+        "actual_product_per_capture_hour",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03gw_desiccant_coating_heat_mass_bottleneck.json",
+      "blob": "95224fcc9d562972ca8126ae1ea1dc3601d2e388",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "binder_wt_percent",
+        "heat_factor",
+        "mass_factor",
+        "synthetic_baseline_mass_min",
+        "synthetic_mass_min",
+        "synthetic_heat_min",
+        "actual_cycle_minutes",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04gd_cloud_se_speciation_acidity_lab_scope.json",
+      "blob": "33803b280f14722869133968452b6df49021cb52",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "mean_cloud_pH",
+        "cloud_events",
+        "lab_pH_approx",
+        "lab_peroxide_to_selenious_ratio_approx",
+        "cloud_h_activity_proxy",
+        "lab_h_activity_proxy",
+        "lab_cloud_activity_ratio",
+        "actual_total_se_mg_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03go_rice_straw_flooding_static_storage_scope.json",
+      "blob": "fb40b927f2531f838df4eeb7b5e57ca2c6783233",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "pre_flood_days",
+        "straw_kg_rai",
+        "replicates",
+        "plot_m",
+        "standing_depth_cm",
+        "standing_m3_per_plot",
+        "standing_m3_rai",
+        "conditional_subplots",
+        "actual_irrigation_m3",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03gp_pangola_pot_field_water_confounding.json",
+      "blob": "0a72f6541cc4fb0ec894d7958e1e927eb68a165c",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "mucara_field_pot_pct",
+        "pandura_field_pot_pct",
+        "mucara_printed_aggregate_pct",
+        "pandura_printed_aggregate_pct",
+        "unweighted_means_pct",
+        "pot_flood_hours",
+        "pot_weekly_events",
+        "conditional_flood_hours_week",
+        "field_irrigated",
+        "actual_water_volume",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -35900,7 +36135,25 @@
     "scripts/aw_g03gm_rice_shallow_groundwater_water_saving_bound.test.mjs": "21605335a20be6f35b3ca815329abc7a636217ea",
     "docs/aw_g03gn_pangola_regrowth_total_n_response_bound.json": "a82d396d90da089bb5ffda991bbd6b6d95ef2020",
     "docs/AW_G03GN_PANGOLA_REGROWTH_TOTAL_N_RESPONSE_BOUND.md": "244df05198b64e031dc11211a23b77e89d632190",
-    "scripts/aw_g03gn_pangola_regrowth_total_n_response_bound.test.mjs": "0a0e9b6e086dc900ac92d3d069234b45be3896ae"
+    "scripts/aw_g03gn_pangola_regrowth_total_n_response_bound.test.mjs": "0a0e9b6e086dc900ac92d3d069234b45be3896ae",
+    "docs/aw_m01gq_fog_asymmetric_flux_residual_dimensions.json": "8627bc25089152387864195fc0043392a2f6715e",
+    "docs/AW_M01GQ_FOG_ASYMMETRIC_FLUX_RESIDUAL_DIMENSIONS.md": "6aec3ce0dff10b32061f94afeb3958e9ed9feaa0",
+    "scripts/aw_m01gq_fog_asymmetric_flux_residual_dimensions.test.mjs": "ac78a12218c1643c762e53da0a07513ef46ee4d6",
+    "docs/aw_m02gs_condensate_purifier_recovery_denominator_audit.json": "09ff178befa131376604d38a5a2d0f444105ff78",
+    "docs/AW_M02GS_CONDENSATE_PURIFIER_RECOVERY_DENOMINATOR_AUDIT.md": "d7689d11da48041e5e748281b4b40adb9981a104",
+    "scripts/aw_m02gs_condensate_purifier_recovery_denominator_audit.test.mjs": "d62e76405d8b901c81a1cd96157fcdb9fa521887",
+    "docs/aw_m03gw_desiccant_coating_heat_mass_bottleneck.json": "95224fcc9d562972ca8126ae1ea1dc3601d2e388",
+    "docs/AW_M03GW_DESICCANT_COATING_HEAT_MASS_BOTTLENECK.md": "cc27627ce84074dc314c9680c4f672f4a5e1599a",
+    "scripts/aw_m03gw_desiccant_coating_heat_mass_bottleneck.test.mjs": "392d0e482bf627fd12a41bacf992397d83d91057",
+    "docs/aw_m04gd_cloud_se_speciation_acidity_lab_scope.json": "33803b280f14722869133968452b6df49021cb52",
+    "docs/AW_M04GD_CLOUD_SE_SPECIATION_ACIDITY_LAB_SCOPE.md": "2c804d2f0321cd1d60aad88ed58be30f83bcb9c4",
+    "scripts/aw_m04gd_cloud_se_speciation_acidity_lab_scope.test.mjs": "1b8bb90194c6b205815bf8dc84725565abe9e712",
+    "docs/aw_g03go_rice_straw_flooding_static_storage_scope.json": "fb40b927f2531f838df4eeb7b5e57ca2c6783233",
+    "docs/AW_G03GO_RICE_STRAW_FLOODING_STATIC_STORAGE_SCOPE.md": "d66c227c05f3bae89fc043d10e3afb9f9d8e31a7",
+    "scripts/aw_g03go_rice_straw_flooding_static_storage_scope.test.mjs": "4b3bb83de67c2045098c7b5eaecd1d3f2ee0f9d2",
+    "docs/aw_g03gp_pangola_pot_field_water_confounding.json": "0a72f6541cc4fb0ec894d7958e1e927eb68a165c",
+    "docs/AW_G03GP_PANGOLA_POT_FIELD_WATER_CONFOUNDING.md": "7a13dcbc31875010f71bedd2b9a6a2d4be840f30",
+    "scripts/aw_g03gp_pangola_pot_field_water_confounding.test.mjs": "db5c0ce3d94a1d7e71e21cb6ba22f5c21a1f5305"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -36141,6 +36394,19 @@
     "special_applied_agriculture": [
       "AW-G03GM",
       "AW-G03GN"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r168": {
+    "original_machine": [
+      "AW-M01GQ",
+      "AW-M02GS",
+      "AW-M03GW",
+      "AW-M04GD"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03GO",
+      "AW-G03GP"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
