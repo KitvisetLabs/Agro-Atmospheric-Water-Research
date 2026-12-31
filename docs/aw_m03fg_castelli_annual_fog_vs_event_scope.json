@@ -1,0 +1,21 @@
+{
+  "id": "AW-M03FG",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Giulio Castelli, Aida Cuni Sanchez, Aixa Mestrallet, Limber Cruz Montaño, Teresa Lopez de Armentia, Fabio Salbitano, Elena Bresci",
+  "source": "https://doi.org/10.1016/j.jaridenv.2022.104884",
+  "publisher": "Journal of Arid Environments 208,104884 (2023) publisher indexed abstract; separate EGU25-12868 abstract",
+  "rights": "Article and conference abstract reference only, exact journal license not confirmed.",
+  "access": "2026-12-31 ICT",
+  "study_sites": 10,
+  "mesh_each_m2": 1,
+  "best_annual_mean_L_m2_d": 6.01,
+  "reported_peak_L_m2_d": 8.93,
+  "conditional_best_365_L_m2": 2193.65,
+  "conditional_peak_to_mean": 1.48585690515807,
+  "subsequent_locations": 4,
+  "mesh_total_lower_bound_m2": 330,
+  "conditional_location_mean_mesh_lower_bound": 82.5,
+  "actual_delivered_crop_L": null,
+  "accepted": null
+}

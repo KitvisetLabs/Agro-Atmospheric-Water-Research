@@ -1,0 +1,26 @@
+{
+  "id": "AW-M04EN",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Amin Kanooni and Mohammad Reza Kohan",
+  "source": "https://doi.org/10.2166/ws.2023.217",
+  "publisher": "Water Supply 23(9),3675–3693 (2023), indexed publisher text; direct open blocked",
+  "rights": "Publisher footer CC BY 4.0. Selected factual values and original calculations; no table/figure reproduction.",
+  "access": "2026-12-31 ICT",
+  "sodium_mg_L": 1.8,
+  "calcium_mg_L": 4.4,
+  "magnesium_mg_L": 3.2,
+  "tds_mg_L": 45,
+  "ec_printed": 0.0065,
+  "ec_unit_header_ambiguous": "mg/L column is not conductivity unit",
+  "equivalent_mass_mg_meq": [
+    22.99,
+    20.039,
+    12.1525
+  ],
+  "conditional_SAR": 0.15933950501442695,
+  "actual_EC_unit": null,
+  "actual_crop_clearance": null,
+  "actual_safe_L": null,
+  "accepted": null
+}

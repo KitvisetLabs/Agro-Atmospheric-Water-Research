@@ -1819,3 +1819,12 @@ R89 correction/extension: AW-M01M already audited this source; 225 observed days
 - [AW-G03EC](docs/AW_G03EC_MOROIZUMI_SOIL_UPFLUX_CROP_COMPARATOR.md) — moroizumi soil upflux crop comparator; source-scope, acceptance held.
 
 Next: independently meter raw collection, tank losses, delivered quality and crop-stage deficit before local design or LCOW; all five accepted null.
+
+## R126 — fog-event denominators, wheat model and quality gate (2026-12-31 ICT)
+- [AW-M01FA](docs/AW_M01FA_KANOONI_FOG_DAY_CALENDAR_DENOMINATOR_SCOPE.md) — kanooni fog day calendar denominator scope; source-scope, acceptance held.
+- [AW-M02FC](docs/AW_M02FC_KANOONI_MESH_SCALING_COST_SCOPE.md) — kanooni mesh scaling cost scope; source-scope, acceptance held.
+- [AW-M03FG](docs/AW_M03FG_CASTELLI_ANNUAL_FOG_VS_EVENT_SCOPE.md) — castelli annual fog vs event scope; source-scope, acceptance held.
+- [AW-M04EN](docs/AW_M04EN_KANOONI_QUALITY_SAR_UNIT_HOLD.md) — kanooni quality sar unit hold; source-scope, acceptance held.
+- [AW-G03ED](docs/AW_G03ED_KANOONI_WHEAT_CROP_DEFICIT_MODEL_SCOPE.md) — kanooni wheat crop deficit model scope; source-scope, acceptance held.
+
+Next: separate fog/rain capture and tank overflow, measure crop stage-specific deficit, qualified delivered volume and actual lifecycle cost. All five accepted null.

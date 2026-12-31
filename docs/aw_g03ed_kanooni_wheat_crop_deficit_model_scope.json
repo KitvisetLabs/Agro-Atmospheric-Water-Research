@@ -1,0 +1,46 @@
+{
+  "id": "AW-G03ED",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Amin Kanooni and Mohammad Reza Kohan",
+  "source": "https://doi.org/10.2166/ws.2023.217",
+  "publisher": "Water Supply 23(9),3675–3693 (2023), indexed publisher text; direct open blocked",
+  "rights": "Publisher footer CC BY 4.0. Selected factual values and original calculations; no table/figure reproduction.",
+  "access": "2026-12-31 ICT",
+  "dry_normal_irrigation_demand_mm": [
+    177.7,
+    115.3
+  ],
+  "dry_normal_applied_scenario_mm": [
+    60,
+    30
+  ],
+  "conditional_deficit_coverage": [
+    0.3376477208778841,
+    0.26019080659150046
+  ],
+  "dry_normal_modeled_rainfed_yield_t_ha": [
+    1.8,
+    3.9
+  ],
+  "dry_normal_modeled_supp_yield_t_ha": [
+    3.5,
+    4.5
+  ],
+  "conditional_yield_delta_t_ha": [
+    1.7,
+    0.6
+  ],
+  "conditional_marginal_irrigation_kg_m3": [
+    2.8333333333333335,
+    2
+  ],
+  "conditional_supplement_L_rai": [
+    96000,
+    48000
+  ],
+  "historical_pangola_event_L_rai": 64000,
+  "actual_rice_pangola_deficit": null,
+  "actual_delivered_safe_water": null,
+  "accepted": null
+}

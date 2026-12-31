@@ -1,0 +1,23 @@
+{
+  "id": "AW-M01FA",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Amin Kanooni and Mohammad Reza Kohan",
+  "source": "https://doi.org/10.2166/ws.2023.217",
+  "publisher": "Water Supply 23(9),3675–3693 (2023), indexed publisher text; direct open blocked",
+  "rights": "Publisher footer CC BY 4.0. Selected factual values and original calculations; no table/figure reproduction.",
+  "access": "2026-12-31 ICT",
+  "period_days": 225,
+  "fog_days": 81,
+  "collected_mixed_L": 289,
+  "nominal_single_mesh_m2": 1,
+  "collector_count": 3,
+  "reported_fog_day_L_m2": 3.6,
+  "conditional_fog_day_L_m2": 3.567901234567901,
+  "conditional_calendar_day_L_m2": 1.2844444444444445,
+  "conditional_fog_day_fraction": 0.36,
+  "october_collected_L": 146,
+  "conditional_october_fraction": 0.5051903114186851,
+  "actual_pure_fog_L": null,
+  "accepted": null
+}

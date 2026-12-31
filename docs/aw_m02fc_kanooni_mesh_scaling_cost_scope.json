@@ -1,0 +1,22 @@
+{
+  "id": "AW-M02FC",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Amin Kanooni and Mohammad Reza Kohan",
+  "source": "https://doi.org/10.2166/ws.2023.217",
+  "publisher": "Water Supply 23(9),3675–3693 (2023), indexed publisher text; direct open blocked",
+  "rights": "Publisher footer CC BY 4.0. Selected factual values and original calculations; no table/figure reproduction.",
+  "access": "2026-12-31 ICT",
+  "reported_design_lfc_count": 36,
+  "lfc_area_m2": 48,
+  "conditional_mesh_m2": 1728,
+  "reported_fog_day_L_m2": 3.6,
+  "conditional_raw_fog_day_L": 6220.8,
+  "conditional_raw_calendar_day_L": 2219.52,
+  "synthetic_qualified_fraction": 0.7,
+  "synthetic_cost_THB": 1000,
+  "synthetic_qualified_day_L": 1553.664,
+  "synthetic_THB_L": 0.6436398088647224,
+  "actual_LCOW": null,
+  "accepted": null
+}
