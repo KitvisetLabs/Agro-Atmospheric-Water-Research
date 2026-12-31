@@ -1,0 +1,27 @@
+{
+  "id": "AW-M03FP",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "M. A. Muñoz-García, G. P. Moreda, M. P. Raga-Arroyo, O. Marín-González",
+  "source": "https://doi.org/10.1016/j.compag.2013.01.014",
+  "publisher": "Computers and Electronics in Agriculture (2013), institutional author paper PDF p7–8 https://oa.upm.es/21685/9/INVE_MEM_2013_145714_2.pdf",
+  "rights": "Rights not verified; citation and original calculations only.",
+  "access": "2026-12-31 ICT",
+  "example_energy_Wh": 60,
+  "example_1h_ml": [
+    2,
+    4
+  ],
+  "conditional_sec_kWh_L": [
+    30,
+    15
+  ],
+  "hypothetical_pv_Wh_day": 180,
+  "predicted_ml_day": 10,
+  "conditional_pv_kWh_L": 18,
+  "battery_V": 12,
+  "battery_Ah": 17,
+  "nominal_battery_Wh": 204,
+  "actual_tree_delivery_L": null,
+  "accepted": null
+}

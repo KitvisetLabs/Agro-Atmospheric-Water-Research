@@ -1,0 +1,34 @@
+{
+  "id": "AW-G03EN",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Surasit Punyawansiri, Kantasinee Chaengpui, Bancha Kwanyuen",
+  "source": "https://ph02.tci-thaijo.org/index.php/jtir/article/view/241444",
+  "publisher": "Interdisciplinary Research Review15(5)32–37 (2020), publisher abstract",
+  "rights": "Exact article rights not checked; facts and original calculations only.",
+  "access": "2026-12-31 ICT",
+  "seasons": [
+    2016,
+    2017
+  ],
+  "reported_plot_delivery_reduction_pct": [
+    33.64,
+    18.26
+  ],
+  "water_footprint_m3_t": [
+    883.35,
+    912.9,
+    1150.45
+  ],
+  "conditional_relative_WF_decrease": [
+    0.23217002042678958,
+    0.20648441914033644
+  ],
+  "conditional_WF_diff_L_kg": [
+    267.1,
+    237.55000000000007
+  ],
+  "actual_metered_requirement_L": null,
+  "actual_aw_supply_L": null,
+  "accepted": null
+}

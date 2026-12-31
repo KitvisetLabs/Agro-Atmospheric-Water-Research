@@ -1,0 +1,22 @@
+{
+  "id": "AW-M04EW",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Paulo Sergio Scalize, Samara Silva Soares, Andreia Cristina Fonseca Alves, Thaynara Azevedo Marques, Gabriel Gade Martins Mesquita, Nara Ballaminut, Antonio Carvalho João Albuquerque",
+  "source": "https://doi.org/10.1515/eng-2018-0031",
+  "publisher": "Open Engineering8 284–292 (2018), Methods and Results, UFG publisher copy",
+  "rights": "CC BY-NC-ND4.0; facts/citation only.",
+  "access": "2026-12-31 ICT",
+  "AC_units": 3,
+  "mean_L_h": 3.08,
+  "hypothetical_hours": 10,
+  "conditional_day_L": 30.8,
+  "lab_daily_upper_L": 20,
+  "conditional_surplus_lower_L": 10.8,
+  "water_types": 3,
+  "samples_per_water_type": 10,
+  "hpc_samples_per_type": 5,
+  "conditional_hpc_fraction": 0.5,
+  "actual_qualified_L": null,
+  "accepted": null
+}

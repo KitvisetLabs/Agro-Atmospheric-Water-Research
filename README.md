@@ -1557,3 +1557,10 @@ Next: metered energy and collection, matched surface/footprint and quality, pair
 - [AW-M03FO](docs/AW_M03FO_HAND_PEUKER_FLOODED_FIN_CONTROL.md) — Heliyon5 e02752 (2019), author abstract archived PubMed31720480 and indexed primary PDF; accepted null.
 - [AW-M04EV](docs/AW_M04EV_NOUTCHA_CONDENSATE_TABLE_MASS_CONFLICT.md) — Advances in Applied Science Research7(6)45–48 (2016), publisher-hosted original Table3; accepted null.
 - [AW-G03EM](docs/AW_G03EM_BLUNT_JONES_PANGOLA_LEAF_STRESS_GATE.md) — Australian Journal of Experimental Agriculture and Animal Husbandry20(106)556–560 (1980), CSIRO publisher abstract; accepted null.
+
+### R135 — evaporated versus captured, annual cost reconciliation, young-tree TEC, condensate assay scope, and Thai rice footprint
+- [AW-M01FJ](docs/AW_M01FJ_WILLIAM_CLOTH_EVAPORATED_NOT_COLLECTED.md) — Energy90(2)1707–1720 (2015), publisher indexed abstract and conclusion; accepted null.
+- [AW-M02FL](docs/AW_M02FL_KUMAR_VERMICULITE_SALVAGE_SCOPE.md) — Applied Water Science7 2103–2111 (2017; online2016), source cost section Eqs8–13; accepted null.
+- [AW-M03FP](docs/AW_M03FP_MUNOZ_GARCIA_TREE_DUTY_SCOPE.md) — Computers and Electronics in Agriculture (2013), institutional author paper PDF p7–8 https://oa.upm.es/21685/9/INVE_MEM_2013_145714_2.pdf; accepted null.
+- [AW-M04EW](docs/AW_M04EW_SCALIZE_CONDENSATE_HPC_SCOPE.md) — Open Engineering8 284–292 (2018), Methods and Results, UFG publisher copy; accepted null.
+- [AW-G03EN](docs/AW_G03EN_PUNYAWANSIRI_RICE_FOOTPRINT_BOUNDARY.md) — Interdisciplinary Research Review15(5)32–37 (2020), publisher abstract; accepted null.

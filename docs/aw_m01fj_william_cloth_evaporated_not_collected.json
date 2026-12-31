@@ -1,0 +1,29 @@
+{
+  "id": "AW-M01FJ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "G. E. William, M. H. Mohamed, M. F. Fatouh",
+  "source": "https://doi.org/10.1016/j.energy.2015.06.125",
+  "publisher": "Energy90(2)1707–1720 (2015), publisher indexed abstract and conclusion",
+  "rights": "Elsevier rights not verified; citation and own calculations only.",
+  "access": "2026-12-31 ICT",
+  "evaporated_L_m2_day": [
+    2.32,
+    1.23
+  ],
+  "efficiency_pct": [
+    29.3,
+    17.76
+  ],
+  "relative_evap_gain": 0.8861788617886177,
+  "efficiency_pp": 11.54,
+  "cloth_natural_g_m2_day": [
+    910,
+    710,
+    840,
+    870
+  ],
+  "unweighted_natural_mean": 832.5,
+  "actual_collected_L": null,
+  "accepted": null
+}
