@@ -1,0 +1,22 @@
+{
+  "id": "AW-M03HQ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Zhenhui Chen, Jingsong Feng, Yanpeng Cui, Fang Wei, Leyang Guo, Daochuan Jiang, Yue Lin, Junjie Zhang, Yang Yang, Daolun Feng, Zhifu Liang",
+  "source": "https://pubmed.ncbi.nlm.nih.gov/41766169/",
+  "publisher": "Small 2026 22(24)e14936 doi:10.1002/smll.202514936",
+  "rights": "Factual paraphrase only; reuse license not established; no article text or figures reproduced.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "reported_uptake_g_per_g_hydrogel": 16.33,
+  "rh_percent": 90,
+  "reported_increase_percent": 322.02,
+  "conditional_comparator_g_g": 3.8694848585375095,
+  "reported_desorb_fraction": 0.8334,
+  "reported_desorb_temp_C": 40,
+  "reported_desorb_h": 2,
+  "conditional_released_g_per_g_hydrogel": 13.609422,
+  "conditional_not_released_g_per_g_hydrogel": 2.720578,
+  "reported_trial_days": 10,
+  "accepted": null
+}

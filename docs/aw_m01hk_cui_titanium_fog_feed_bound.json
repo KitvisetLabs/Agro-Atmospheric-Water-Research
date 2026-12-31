@@ -1,0 +1,27 @@
+{
+  "id": "AW-M01HK",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Hongtao Cui, Xiaolong Fang, Xiaowen Qi, Youfu Wang, He Wang, Chengdong Li",
+  "source": "https://www.sciencedirect.com/science/article/abs/pii/S2352940725002112",
+  "publisher": "Applied Materials Today 44 (2025)102792 doi:10.1016/j.apmt.2025.102792",
+  "rights": "Factual paraphrase only; reuse license not established; no article text or figures reproduced.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "reported_kg_m2_h": 6.2,
+  "reported_fog_feed_ml_h": 400,
+  "distance_cm": 15,
+  "first_drop_s": 48,
+  "reported_gain_percent": [
+    83.43,
+    110.17,
+    221.24
+  ],
+  "conditional_baselines": [
+    3.3800359810281853,
+    2.949992862920493,
+    1.9300211679741004
+  ],
+  "conditional_feed_only_area_bound_m2": 0.06451612903225806,
+  "accepted": null
+}

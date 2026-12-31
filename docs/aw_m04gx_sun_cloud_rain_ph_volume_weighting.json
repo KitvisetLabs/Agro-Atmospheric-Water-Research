@@ -1,0 +1,19 @@
+{
+  "id": "AW-M04GX",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "M Sun, Y Wang, T Wang, S Fan, W Wang, P Li, J Guo, Y Li",
+  "source": "https://ira.lib.polyu.edu.hk/handle/10397/6321?mode=simple",
+  "publisher": "JGR Atmospheres 115 D22303 (2010) doi:10.1029/2010JD014315",
+  "rights": "Repository version of record open access, AGU copyright2010; no reuse license verified, factual only.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "cloud_samples": 194,
+  "precip_events": 38,
+  "cloud_vwm_pH": 3.8,
+  "rain_vwm_pH": 4.35,
+  "conditional_h_activity_ratio": 3.548133892335755,
+  "reported_ammonium_cation_fraction": 0.698,
+  "conditional_remaining_cation_fraction": 0.302,
+  "accepted": null
+}

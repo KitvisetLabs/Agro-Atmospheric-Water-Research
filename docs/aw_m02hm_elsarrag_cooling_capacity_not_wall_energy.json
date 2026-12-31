@@ -1,0 +1,33 @@
+{
+  "id": "AW-M02HM",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Esam Elsarrag and Yousef Al Horr",
+  "source": "https://www.rexresearch.com/AirWellsLibrary/1Articles/ElserragXptlInvstgnWatRecovAtm.pdf#page=5",
+  "publisher": "CIBSE Technical Symposium 2011 primary paper pp4–5 (public mirror)",
+  "rights": "Factual paraphrase only; reuse license not established; no article text or figures reproduced.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "cooling_kw": 70,
+  "reported_l_h_per_kw": [
+    0.15,
+    0.68
+  ],
+  "reported_unit_l_h": [
+    10.5,
+    48
+  ],
+  "computed_unit_l_h": [
+    10.5,
+    47.6
+  ],
+  "reported_l_day_per_kw": 7.2,
+  "conditional_l_day": 504,
+  "conditional_hours_at_range": [
+    10.5,
+    48
+  ],
+  "separate_solar_evaporation_l_min_m2": 0.18,
+  "conditional_solar_evap_l_h_m2": 10.8,
+  "accepted": null
+}

@@ -1,0 +1,40 @@
+{
+  "id": "AW-G03IC",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Shashank Shekhar, Chwadaka Pohshna, Suyog Khose Balasaheb, Rajesh Chandra Verma",
+  "source": "https://www.sciencedirect.com/science/article/abs/pii/S1474706526000057",
+  "publisher": "Physics and Chemistry of the Earth 2026 104272 doi:10.1016/j.pce.2026.104272",
+  "rights": "Factual paraphrase only; reuse license not established; no article text or figures reproduced.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "reported_awd_water_saving": [
+    0.4,
+    0.45
+  ],
+  "reported_awd_yield_gain": [
+    0.28,
+    0.4
+  ],
+  "conditional_equal_grain_ratio_envelope": [
+    0.3928571428571429,
+    0.46875
+  ],
+  "reported_crop_wue_kg_ha_mm": [
+    14.47,
+    15.45
+  ],
+  "reported_field_wue_kg_ha_mm": [
+    5.43,
+    6.63
+  ],
+  "conditional_crop_kg_m3": [
+    1.447,
+    1.545
+  ],
+  "conditional_field_kg_m3": [
+    0.543,
+    0.663
+  ],
+  "accepted": null
+}

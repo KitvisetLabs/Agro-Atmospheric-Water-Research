@@ -1,0 +1,51 @@
+{
+  "id": "AW-G03ID",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Autsawin Saichuer, Viroj Ritruechai, Boonsong Lertratnapong, Thumrongsakd Pholbumrung",
+  "source": "https://nutrition.dld.go.th/images/research/research2561.pdf#page=189",
+  "publisher": "Thai DLD research report 2561 reg57(1)-0214-028 printed182 Table2 and bilingual pp176–177",
+  "rights": "Factual paraphrase only; reuse license not established; no article text or figures reproduced.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "annual_DM_kg_rai": [
+    [
+      1310,
+      1340,
+      1300
+    ],
+    [
+      860,
+      735.41,
+      850
+    ],
+    [
+      796.67,
+      580,
+      542.63
+    ]
+  ],
+  "printed_DM_kg_rai": [
+    1316.66,
+    815.14,
+    639.77
+  ],
+  "english_abstract_T2_kg_rai": 85.14,
+  "conditional_means_kg_rai": [
+    1316.6666666666667,
+    815.1366666666667,
+    639.7666666666667
+  ],
+  "conditional_T2_bilingual_gap_kg_rai": 730,
+  "thai_abstract_bulk_Mg_m3": [
+    3.03,
+    3.08,
+    3.16
+  ],
+  "english_abstract_bulk_Mg_m3": [
+    2.89,
+    2.94,
+    3.16
+  ],
+  "accepted": null
+}

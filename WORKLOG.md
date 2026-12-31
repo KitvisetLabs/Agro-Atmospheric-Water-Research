@@ -2349,3 +2349,12 @@ Four original machine evidence packets and two additional agricultural service p
 - [AW-M04GW](docs/AW_M04GW_THALMANN_FOG_WET_ION_FLUX_RATIO.md) — original_machine; Atmospheric Research 64 (2002)147–158 doi:10.1016/S0169-8095(02)00087-X; accepted null.
 - [AW-G03IA](docs/AW_G03IA_ISLAM_BORO_MATCHED_GRAIN_WATER_CONTROL.md) — special_applied_agriculture; Water Practice & Technology 2025 20(5):1131–1152 doi:10.2166/wpt.2025.071 indexed abstract and Tables4–5 text; author copy https://www.researchgate.net/publication/391553409_Optimizing_water_footprints_and_yield_sustainability_in_Boro_rice_through_alternate_wetting_and_intense_drying_a_climate-resilient_strategy_for_Bangladesh; accepted null.
 - [AW-G03IB](docs/AW_G03IB_ANTONIO_MEDINA_PANGOLA_MAIN_EFFECT_UNIT_RESIDUAL.md) — special_applied_agriculture; Ecosistemas y Recursos Agropecuarios 12(1) e4120 2025 doi:10.19136/era.a12n1.4120 Tables2–3 pp6–7; accepted null.
+
+### R188 — independent machine and applied agricultural source gates
+Four original machine evidence packets and two additional agricultural service packets, no duplication; each retains separate evidence and acceptance null. R163 correction and R179–R187 source contradictions remain historical and unresolved as documented. R188 preserves DLD bilingual Pangola yield and soil-density discrepancy.
+- [AW-M01HK](docs/AW_M01HK_CUI_TITANIUM_FOG_FEED_BOUND.md) — original_machine; Applied Materials Today 44 (2025)102792 doi:10.1016/j.apmt.2025.102792; accepted null.
+- [AW-M02HM](docs/AW_M02HM_ELSARRAG_COOLING_CAPACITY_NOT_WALL_ENERGY.md) — original_machine; CIBSE Technical Symposium 2011 primary paper pp4–5 (public mirror); accepted null.
+- [AW-M03HQ](docs/AW_M03HQ_CHEN_ZWITTERIONIC_HYDROGEL_RELEASE_DENOMINATOR.md) — original_machine; Small 2026 22(24)e14936 doi:10.1002/smll.202514936; accepted null.
+- [AW-M04GX](docs/AW_M04GX_SUN_CLOUD_RAIN_PH_VOLUME_WEIGHTING.md) — original_machine; JGR Atmospheres 115 D22303 (2010) doi:10.1029/2010JD014315; accepted null.
+- [AW-G03IC](docs/AW_G03IC_SHEKHAR_RICE_CROP_FIELD_WUE_DENOMINATORS.md) — special_applied_agriculture; Physics and Chemistry of the Earth 2026 104272 doi:10.1016/j.pce.2026.104272; accepted null.
+- [AW-G03ID](docs/AW_G03ID_SAICHUER_PANGOLA_DLD_BILINGUAL_YIELD_CONTROL.md) — special_applied_agriculture; Thai DLD research report 2561 reg57(1)-0214-028 printed182 Table2 and bilingual pp176–177; accepted null.
