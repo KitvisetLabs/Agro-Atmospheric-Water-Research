@@ -1786,3 +1786,12 @@ Four original machine evidence packets and two additional agricultural service p
 - [AW-M04FX](docs/AW_M04FX_FOG_QUALITY_SITE_SAMPLE_WEIGHTING.md) — original_machine; Atmospheric Research DOI10.1016/j.atmosres.2009.11.008 primary abstract/method snippets; accepted null.
 - [AW-G03GC](docs/AW_G03GC_RICE_AWD_METHANE_SERVICE_NOT_WATER_VOLUME.md) — special_applied_agriculture; Engineering Journal of Research and Development25(1), printed p63 §3.1 screenshot; journal abstract; accepted null.
 - [AW-G03GD](docs/AW_G03GD_PANGOLA_ERODED_SOIL_NONWATER_CONFOUND.md) — special_applied_agriculture; Journal of Agriculture of University of Puerto Rico, primary abstract PDF p1, manuscript submitted 1986; accepted null.
+
+### R163 — independent machine and applied agricultural source gates
+Four original machine evidence packets and two additional agricultural service packets, no duplication; each retains separate evidence and acceptance null.
+- [AW-M01GL](docs/AW_M01GL_FOG_TUNNEL_INCLINATION_PROJECTION_SCOPE.md) — original_machine; Applied Thermal Engineering181:115963 DOI10.1016/j.applthermaleng.2020.115963 author-affiliated abstract; accepted null.
+- [AW-M02GN](docs/AW_M02GN_CONDENSATE_PRELIMINARY_COST_RESIDUAL.md) — original_machine; ENSUS 2020 primary PDF Tables1–2 p7 and Table5 pp10–11; accepted null.
+- [AW-M03GR](docs/AW_M03GR_SOLAR_REGENERATION_DIRECTION_REVERSAL.md) — original_machine; Renewable Energy32:173–182 DOI10.1016/j.renene.2006.02.009 primary abstract/conclusion; accepted null.
+- [AW-M04FY](docs/AW_M04FY_SHANGHAI_FOG_ION_EQUIVALENT_BALANCE_SCOPE.md) — original_machine; Atmospheric Environment DOI10.1016/j.atmosenv.2011.04.036 indexed primary abstract; accepted null.
+- [AW-G03GE](docs/AW_G03GE_RICE_BIOCHAR_AWD_TOTAL_WATER_COST_BOUND.md) — special_applied_agriculture; Soil Science and Plant Nutrition66:235–246 DOI10.1080/00380768.2019.1706431 publisher-indexed primary excerpts Fig5 and methods; accepted null.
+- [AW-G03GF](docs/AW_G03GF_PANGOLA_CUT_HEIGHT_RAINFALL_CONFOUND.md) — special_applied_agriculture; Journal of Agriculture of University of Puerto Rico pp46–49, Table1 p47; accepted null.

@@ -1,0 +1,43 @@
+{
+  "id": "AW-M02GN",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Ermes, Maciel, Sahdo (2020)",
+  "source": "https://repositorio.ufsc.br/bitstream/handle/123456789/229635/ENSUS_2020_paper_158.pdf?isAllowed=y&sequence=1",
+  "publisher": "ENSUS 2020 primary PDF Tables1–2 p7 and Table5 pp10–11",
+  "rights": "Primary-source factual extraction only; exact reuse license unverified; no copied text or figures.",
+  "access": "2026-12-31 ICT",
+  "partition": "original_machine",
+  "counts": [
+    35,
+    7,
+    8,
+    3
+  ],
+  "late_l_h": [
+    3.05,
+    2.15,
+    1.95,
+    0.95
+  ],
+  "daily_hours": [
+    15,
+    15,
+    15,
+    21
+  ],
+  "modeled_daily_l": 2150.85,
+  "model_days": 22,
+  "modeled_month_l": 47318.7,
+  "capex_proposal_brl": 16771.1,
+  "reported_tariff_brl_m3": 25.3,
+  "reported_day_saving_brl": 30.3,
+  "reported_month_saving_brl": 1214.4,
+  "conditional_day_saving_brl": 54.416505,
+  "conditional_month_saving_brl": 1197.16311,
+  "conditional_payback_months": 14.009035076264587,
+  "actual_paid_savings": null,
+  "actual_eligible_l": null,
+  "actual_lcow": null,
+  "accepted": null
+}

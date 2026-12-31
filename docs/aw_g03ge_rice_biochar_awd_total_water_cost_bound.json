@@ -1,0 +1,27 @@
+{
+  "id": "AW-G03GE",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Sriphirom, Chidthaisong, Yagi, Tripetchkul, Towprayoon (2020)",
+  "source": "https://www.tandfonline.com/doi/pdf/10.1080/00380768.2019.1706431#page=9",
+  "publisher": "Soil Science and Plant Nutrition66:235–246 DOI10.1080/00380768.2019.1706431 publisher-indexed primary excerpts Fig5 and methods",
+  "rights": "Primary-source factual extraction only; exact reuse license unverified; no copied text or figures.",
+  "access": "2026-12-31 ICT",
+  "partition": "special_applied_agriculture",
+  "total_water_reduction": 0.0709,
+  "water_per_grain_reductions": [
+    0.038,
+    0.0816,
+    0.0602,
+    0.0286
+  ],
+  "symbolic_total_baseline_m3": 1000,
+  "symbolic_total_reduced_m3": 929.1,
+  "reported_pump_m3_h": 30,
+  "reported_electricity_thb_h": 4.5,
+  "conditional_thb_m3": 0.15,
+  "actual_irrigation_reduction_m3": null,
+  "actual_awg_l": null,
+  "actual_lcow": null,
+  "accepted": null
+}

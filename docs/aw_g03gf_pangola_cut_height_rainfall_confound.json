@@ -1,0 +1,31 @@
+{
+  "id": "AW-G03GF",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Caro-Costas and Vicente-Chandler",
+  "source": "https://revistas.upr.edu/index.php/jaupr/article/download/12112/9952/11748#page=2",
+  "publisher": "Journal of Agriculture of University of Puerto Rico pp46–49, Table1 p47",
+  "rights": "Primary-source factual extraction only; exact reuse license unverified; no copied text or figures.",
+  "access": "2026-12-31 ICT",
+  "partition": "special_applied_agriculture",
+  "crop": "Pangola",
+  "years": [
+    1958,
+    1959
+  ],
+  "rain_in": [
+    77.8,
+    60
+  ],
+  "rain_difference_mm": 452.12,
+  "high_green_lb_acre_year": 79750,
+  "low_green_lb_acre_year": 124134,
+  "high_dry_lb_acre_year": 19937,
+  "low_dry_lb_acre_year": 29296,
+  "green_increase": 0.5565391849529782,
+  "dry_increase": 0.4694287004062798,
+  "actual_irrigated_l": null,
+  "actual_awg_delivery": null,
+  "actual_lcow": null,
+  "accepted": null
+}

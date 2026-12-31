@@ -1,0 +1,26 @@
+{
+  "id": "AW-M04FY",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Li, Li, Yang, Wang, Chen, Collett (2011)",
+  "source": "https://www.sciencedirect.com/science/article/pii/S1352231011004146",
+  "publisher": "Atmospheric Environment DOI10.1016/j.atmosenv.2011.04.036 indexed primary abstract",
+  "rights": "Primary-source factual extraction only; exact reuse license unverified; no copied text or figures.",
+  "access": "2026-12-31 ICT",
+  "partition": "original_machine",
+  "samples": 26,
+  "ion_shares_percent": [
+    20,
+    17.1,
+    28.3,
+    14.4
+  ],
+  "four_sum": 79.8,
+  "remaining": 20.2,
+  "selected_anions_share": 37.1,
+  "selected_cations_share": 42.7,
+  "selected_difference_pp": 5.6,
+  "actual_full_charge_balance": null,
+  "actual_qualified_water": null,
+  "accepted": null
+}

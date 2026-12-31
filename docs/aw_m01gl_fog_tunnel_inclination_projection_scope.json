@@ -1,0 +1,19 @@
+{
+  "id": "AW-M01GL",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Ghosh, Patra, Singh, Ganguly, Sahu, Zhitomirsky, Puri (2020)",
+  "source": "https://experts.mcmaster.ca/scholarly-works/1925788",
+  "publisher": "Applied Thermal Engineering181:115963 DOI10.1016/j.applthermaleng.2020.115963 author-affiliated abstract",
+  "rights": "Primary-source factual extraction only; exact reuse license unverified; no copied text or figures.",
+  "access": "2026-12-31 ICT",
+  "partition": "original_machine",
+  "inclination_deg_from_vertical": 15,
+  "synthetic_plane_area_m2": 1,
+  "synthetic_vertical_flow_projection_m2": 0.25881904510252074,
+  "synthetic_horizontal_flow_projection_m2": 0.9659258262890683,
+  "actual_drained_l": null,
+  "actual_efficiency": null,
+  "actual_lcow": null,
+  "accepted": null
+}
