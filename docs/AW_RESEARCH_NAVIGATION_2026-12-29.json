@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "b3abf27b0ce191f94ac80d96978134a73de0233a",
-  "coverage": "873 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "cc9c4599dc1d7490335efe6b6d747a6f7eaa065f",
+  "coverage": "879 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -10492,6 +10492,84 @@
         "scripts/aw_g03fd_sotomayor_pangola_supplemental_event_depth.test.mjs"
       ],
       "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01FY",
+      "program": "AW-M01",
+      "document": "docs/AW_M01FY_FOG_PRINTED_COMPLEMENT.md",
+      "records": [
+        "docs/aw_m01fy_fog_printed_complement.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01fy_fog_printed_complement.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02GA",
+      "program": "AW-M02",
+      "document": "docs/AW_M02GA_CONDENSATE_DUTY_CLOCK.md",
+      "records": [
+        "docs/aw_m02ga_condensate_duty_clock.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02ga_condensate_duty_clock.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03GE",
+      "program": "AW-M03",
+      "document": "docs/AW_M03GE_DESICCANT_TRANSFER_NOT_RECOVERY.md",
+      "records": [
+        "docs/aw_m03ge_desiccant_transfer_not_recovery.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03ge_desiccant_transfer_not_recovery.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04FL",
+      "program": "AW-M04",
+      "document": "docs/AW_M04FL_FOG_ACID_EQUIVALENT_SCOPE.md",
+      "records": [
+        "docs/aw_m04fl_fog_acid_equivalent_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04fl_fog_acid_equivalent_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03FE",
+      "program": "AW-G03",
+      "document": "docs/AW_G03FE_THAI_RICE_RAINY_COST_CLOCK.md",
+      "records": [
+        "docs/aw_g03fe_thai_rice_rainy_cost_clock.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03fe_thai_rice_rainy_cost_clock.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03FF",
+      "program": "AW-G03",
+      "document": "docs/AW_G03FF_PANGOLA_K_YEAR_CONFOUNDER.md",
+      "records": [
+        "docs/aw_g03ff_pangola_k_year_confounder.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03ff_pangola_k_year_confounder.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
     }
   ],
   "record_index": [
@@ -28830,6 +28908,155 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01fy_fog_printed_complement.json",
+      "blob": "ca1a093f1641c35f78fcd0026b35bf1260a2d295",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "reported_efficiency",
+        "fold_reported",
+        "generated_L_h",
+        "formula",
+        "conditional_complement_L_h",
+        "conditional_collection_L_h",
+        "energy",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02ga_condensate_duty_clock.json",
+      "blob": "f8f7f1c20e6e7559ba6c15a2080e1aa01c5b0936",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "collected_L",
+        "observed_h",
+        "on_h",
+        "on_min",
+        "reported_running_L_h",
+        "reported_calendar_L_h",
+        "calendar_calculated_L_h",
+        "on_clock_quotient_L_h",
+        "weekly_extrapolated_L",
+        "actual_week_L",
+        "incremental_energy",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03ge_desiccant_transfer_not_recovery.json",
+      "blob": "cb816c56ba27998d9e4c0ca82d6b11f5ca3b273e",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "reported_concentration_bounds",
+        "sorption_fixture_kg",
+        "regeneration_fixture_kg",
+        "capture_fixture_fraction",
+        "collected_fixture_kg",
+        "actual_collected_kg",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04fl_fog_acid_equivalent_scope.json",
+      "blob": "8fcdc0f06d57bfc9a7638d86d51e30cdcfb32e8c",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "sample_months",
+        "sample_year",
+        "pH_bounds",
+        "organic_acid_equivalent_fraction",
+        "inorganic_complement",
+        "qualified_batch",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03fe_thai_rice_rainy_cost_clock.json",
+      "blob": "ccabc6296d5452688a470f45be5557ece6ba91a3",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "season",
+        "yield_t_ha",
+        "cost_USD_ha",
+        "benefit_USD_ha",
+        "reported_BC",
+        "profit_USD_ha",
+        "extra_events_t3_t4",
+        "water_volume",
+        "accepted_marginal_AWG",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03ff_pangola_k_year_confounder.json",
+      "blob": "244663afa607e92911c5950ed15b654f78b3c0b6",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "crop",
+        "years",
+        "dry_forage_kg_ha",
+        "cut_interval_d",
+        "K_kg_ha_year",
+        "mean_annual_rain_mm",
+        "actual_irrigation_L",
+        "accepted_marginal_AWG",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -31460,6 +31687,37 @@
     "scripts/aw_g03fc_sriphirom_complete_incomplete_awd_season.test.mjs": "76139f25cdcc13cba4d0b0996001cccdb6cb549b",
     "docs/aw_g03fd_sotomayor_pangola_supplemental_event_depth.json": "b2eb2950c83a25a31e1b02dc08b00d6a3246a958",
     "docs/AW_G03FD_SOTOMAYOR_PANGOLA_SUPPLEMENTAL_EVENT_DEPTH.md": "92b014f3e72dec3c27ebaef15afc4ed4fe300220",
-    "scripts/aw_g03fd_sotomayor_pangola_supplemental_event_depth.test.mjs": "040f9b24e2c4aa6a270c436ec74a2e0f253cfb81"
+    "scripts/aw_g03fd_sotomayor_pangola_supplemental_event_depth.test.mjs": "040f9b24e2c4aa6a270c436ec74a2e0f253cfb81",
+    "docs/aw_m01fy_fog_printed_complement.json": "ca1a093f1641c35f78fcd0026b35bf1260a2d295",
+    "docs/AW_M01FY_FOG_PRINTED_COMPLEMENT.md": "c106f08a9856526e5f8fd8e34fb8bb337a0f40ca",
+    "scripts/aw_m01fy_fog_printed_complement.test.mjs": "e156c4da16f37c255a9ad3e4db54ae3e450a6f6c",
+    "docs/aw_m02ga_condensate_duty_clock.json": "f8f7f1c20e6e7559ba6c15a2080e1aa01c5b0936",
+    "docs/AW_M02GA_CONDENSATE_DUTY_CLOCK.md": "1504769ae96b166983c1795c17913986b8f5c862",
+    "scripts/aw_m02ga_condensate_duty_clock.test.mjs": "452c53bb17c5234210a4cbb5518a6d6589f3f9a4",
+    "docs/aw_m03ge_desiccant_transfer_not_recovery.json": "cb816c56ba27998d9e4c0ca82d6b11f5ca3b273e",
+    "docs/AW_M03GE_DESICCANT_TRANSFER_NOT_RECOVERY.md": "233630890720ea75b4a4bfcd3953717001306fc9",
+    "scripts/aw_m03ge_desiccant_transfer_not_recovery.test.mjs": "3db50b4656a37030b933e10a1c9f7161b767a403",
+    "docs/aw_m04fl_fog_acid_equivalent_scope.json": "8fcdc0f06d57bfc9a7638d86d51e30cdcfb32e8c",
+    "docs/AW_M04FL_FOG_ACID_EQUIVALENT_SCOPE.md": "d20aaa634fd96b431a7994f94cbe03e959accd6a",
+    "scripts/aw_m04fl_fog_acid_equivalent_scope.test.mjs": "8f930b00a87ed9d885ec06e7291afcce07e01be6",
+    "docs/aw_g03fe_thai_rice_rainy_cost_clock.json": "ccabc6296d5452688a470f45be5557ece6ba91a3",
+    "docs/AW_G03FE_THAI_RICE_RAINY_COST_CLOCK.md": "cb69fdb6e37bae2c4a509159e0eb877c61c9de64",
+    "scripts/aw_g03fe_thai_rice_rainy_cost_clock.test.mjs": "7ca171e87b890ffc368b46a1eae55afbb9537ab2",
+    "docs/aw_g03ff_pangola_k_year_confounder.json": "244663afa607e92911c5950ed15b654f78b3c0b6",
+    "docs/AW_G03FF_PANGOLA_K_YEAR_CONFOUNDER.md": "2ad1c3ed786d9370fef04aec33079b302c163f12",
+    "scripts/aw_g03ff_pangola_k_year_confounder.test.mjs": "611111faca58ca303d2de635f0d09884bad35b3b"
+  },
+  "research_partition_r150": {
+    "original_machine": [
+      "AW-M01FY",
+      "AW-M02GA",
+      "AW-M03GE",
+      "AW-M04FL"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03FE",
+      "AW-G03FF"
+    ],
+    "rule": "Separate outputs/statuses; no dual counting or substitution. Original AW method and water evidence independent of additional applied AWG agricultural service."
   }
 }
