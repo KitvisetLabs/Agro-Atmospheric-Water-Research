@@ -1701,3 +1701,11 @@ All accessed 31 Dec 2026 ICT.
 - Minxia Shen et al.: https://doi.org/10.1016/j.scitotenv.2024.171775, Science of the Total Environment 925, 171775 (2024), author abstract. Factual paraphrase only; reuse license not established; no article text or figures reproduced.
 - Z. Xiao et al.: https://doi.org/10.1016/j.fcr.2025.110035, Field Crops Research 332, 110035 (2025), author abstract. Factual paraphrase only; reuse license not established; no article text or figures reproduced.
 - T. Wiyabot: https://li04.tci-thaijo.org/index.php/IJAT/article/download/5964/632/37161#page=3, International Journal of Agricultural Technology 14(3) 441–454 (2018), p443 methods and Fig1. Factual paraphrase only; reuse license not established; no article text or figures reproduced.
+
+### R194 sources
+- Zhao L., Wang X., Wang L., Chen S., Du G., Xu B., Ye H., Xin Q., Zhang Y. (2025): https://doi.org/10.1021/acssuschemeng.5c04889, ACS Sustainable Chemistry & Engineering 13:12252–12265. Factual paraphrase only; reuse license not established; no article text or figures reproduced.
+- Phairoj Homon, Preeda Chantawong, Joseph Khedari (2022): https://doi.org/10.18280/ijht.400205, International Journal of Heat and Technology 40:390–396. CC BY 4.0 according to publisher; factual paraphrase and original arithmetic only.
+- Longkun Zhou, Zhipeng Luo, Shuai Du, Wenjun Ying, Jiayun Wang (2025): https://doi.org/10.1016/j.energy.2025.138033, Energy 335:138033. Factual paraphrase only; reuse license not established; no article text or figures reproduced.
+- Hao-Ran Yu, Yan-Lin Zhang, Fang Cao, Zhu-Yu Zhao, Mei-Yi Fan, Xiao-Ying Yang (2023): https://doi.org/10.1016/j.apgeochem.2023.105721, Applied Geochemistry 155:105721. Factual paraphrase only; reuse license not established; no article text or figures reproduced.
+- Tai Hsing Hu, Chin Sung Wu, Wen Yen Ting, Tzu Che Lin (2025): https://doi.org/10.2166/ws.2025.104, Water Supply 25:1629–1643. CC BY 4.0 in article author manuscript; factual paraphrase.
+- José Dantas Gusmão Filho, Daniela Deitos Fries, Braulio Maia de Lana Sousa, Jailson Lara Fagundes, Alfredo Acosta Backes, Daniel Lucas Santos Dias, Sarita Socorro Campos Pinheiro, Fábio Andrade Teixeira (2020): https://doi.org/10.22319/rmcp.v11i1.4913, Revista Mexicana de Ciencias Pecuarias 11:38–52. Open-access source; specific license not established, factual paraphrase.

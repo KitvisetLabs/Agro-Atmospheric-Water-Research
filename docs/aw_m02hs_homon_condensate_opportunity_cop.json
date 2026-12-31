@@ -1,0 +1,30 @@
+{
+  "id": "AW-M02HS",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Phairoj Homon, Preeda Chantawong, Joseph Khedari (2022)",
+  "source": "https://doi.org/10.18280/ijht.400205",
+  "publisher": "International Journal of Heat and Technology 40:390–396",
+  "rights": "CC BY 4.0 according to publisher; factual paraphrase and original arithmetic only.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "cop": [
+    1.77,
+    1.81,
+    1.96
+  ],
+  "eer": [
+    6.04,
+    6.19,
+    6.7
+  ],
+  "printed_gain": [
+    2.42,
+    9.85
+  ],
+  "electricity_reduction_pct": 9.4,
+  "reservoir_L": 0.42,
+  "actual_collected_L": null,
+  "qualified_water": null,
+  "accepted": null
+}

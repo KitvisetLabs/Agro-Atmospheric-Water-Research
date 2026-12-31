@@ -2067,3 +2067,12 @@ Four original machine evidence packets and two additional agricultural service p
 - [AW-M04HC](docs/AW_M04HC_SHEN_CLOUD_AEROSOL_ACIDITY.md) — original_machine; Science of the Total Environment 925, 171775 (2024), author abstract; accepted null.
 - [AW-G03IM](docs/AW_G03IM_XIAO_RICE_WUE_RATIO_SCOPE.md) — special_applied_agriculture; Field Crops Research 332, 110035 (2025), author abstract; accepted null.
 - [AW-G03IN](docs/AW_G03IN_WIYABOT_PANGOLA_BED_WATER_UNKNOWN.md) — special_applied_agriculture; International Journal of Agricultural Technology 14(3) 441–454 (2018), p443 methods and Fig1; accepted null.
+
+### R194 — independent machine and applied agricultural source gates
+Four original machine evidence packets and two additional agricultural service packets, no duplication; each retains separate evidence and acceptance null. R163 correction and R179–R193 source contradictions remain historical and unresolved as documented.
+- [AW-M01HQ](docs/AW_M01HQ_ZHAO_PATTERNED_FOG_AREA_SCOPE.md) — original_machine; ACS Sustainable Chemistry & Engineering 13:12252–12265; accepted null.
+- [AW-M02HS](docs/AW_M02HS_HOMON_CONDENSATE_OPPORTUNITY_COP.md) — original_machine; International Journal of Heat and Technology 40:390–396; accepted null.
+- [AW-M03HW](docs/AW_M03HW_ZHOU_CURDLAN_PROJECTION_AREA.md) — original_machine; Energy 335:138033; accepted null.
+- [AW-M04HD](docs/AW_M04HD_YU_NITRATE_AEROSOL_PHASE.md) — original_machine; Applied Geochemistry 155:105721; accepted null.
+- [AW-G03IO](docs/AW_G03IO_HU_RICE_TOTAL_WATER_EQUAL_GRAIN.md) — special_applied_agriculture; Water Supply 25:1629–1643; accepted null.
+- [AW-G03IP](docs/AW_G03IP_GUSMAO_SURVENOLA_STRESS_EVENT_VOLUME.md) — special_applied_agriculture; Revista Mexicana de Ciencias Pecuarias 11:38–52; accepted null.

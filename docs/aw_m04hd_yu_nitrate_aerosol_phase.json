@@ -1,0 +1,26 @@
+{
+  "id": "AW-M04HD",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Hao-Ran Yu, Yan-Lin Zhang, Fang Cao, Zhu-Yu Zhao, Mei-Yi Fan, Xiao-Ying Yang (2023)",
+  "source": "https://doi.org/10.1016/j.apgeochem.2023.105721",
+  "publisher": "Applied Geochemistry 155:105721",
+  "rights": "Factual paraphrase only; reuse license not established; no article text or figures reproduced.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "fog_samples": 9,
+  "fog_interval_h": 12,
+  "pm_samples": 11,
+  "pm_interval_h": 24,
+  "PM_nitrate_ug_m3": [
+    10.4,
+    21.2
+  ],
+  "spread": [
+    8.6,
+    11
+  ],
+  "water_nitrate_mg_L": null,
+  "qualified_water": null,
+  "accepted": null
+}

@@ -1,0 +1,21 @@
+{
+  "id": "AW-G03IP",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "José Dantas Gusmão Filho, Daniela Deitos Fries, Braulio Maia de Lana Sousa, Jailson Lara Fagundes, Alfredo Acosta Backes, Daniel Lucas Santos Dias, Sarita Socorro Campos Pinheiro, Fábio Andrade Teixeira (2020)",
+  "source": "https://doi.org/10.22319/rmcp.v11i1.4913",
+  "publisher": "Revista Mexicana de Ciencias Pecuarias 11:38–52",
+  "rights": "Open-access source; specific license not established, factual paraphrase.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "cultivar": "Digitaria eriantha cv. Survenola",
+  "plot_m2": 5.2,
+  "n_plots": 16,
+  "established_area_m2": 90,
+  "event_mm": 5,
+  "stress_interval_days": 2,
+  "observational_days": 368,
+  "actual_event_count": null,
+  "actual_AWG_L": null,
+  "accepted": null
+}

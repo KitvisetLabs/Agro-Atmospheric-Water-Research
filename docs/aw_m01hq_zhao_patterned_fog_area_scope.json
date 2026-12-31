@@ -1,0 +1,19 @@
+{
+  "id": "AW-M01HQ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Zhao L., Wang X., Wang L., Chen S., Du G., Xu B., Ye H., Xin Q., Zhang Y. (2025)",
+  "source": "https://doi.org/10.1021/acssuschemeng.5c04889",
+  "publisher": "ACS Sustainable Chemistry & Engineering 13:12252–12265",
+  "rights": "Factual paraphrase only; reuse license not established; no article text or figures reproduced.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "rate_mg_cm2_h": 2462,
+  "ratio": 1.75,
+  "test_duration_h": 120,
+  "baseline_inferred": 1406.857142857143,
+  "rate_kg_m2_h": 24.62,
+  "field_duration": null,
+  "qualified_water": null,
+  "accepted": null
+}

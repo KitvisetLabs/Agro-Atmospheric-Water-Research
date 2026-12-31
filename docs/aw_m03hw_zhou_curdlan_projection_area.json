@@ -1,0 +1,25 @@
+{
+  "id": "AW-M03HW",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Longkun Zhou, Zhipeng Luo, Shuai Du, Wenjun Ying, Jiayun Wang (2025)",
+  "source": "https://doi.org/10.1016/j.energy.2025.138033",
+  "publisher": "Energy 335:138033",
+  "rights": "Factual paraphrase only; reuse license not established; no article text or figures reproduced.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "uptake_g_g": [
+    1.74,
+    3.01
+  ],
+  "RH_pct": [
+    30,
+    60
+  ],
+  "yield_L_m2_day": 2.33,
+  "device_side_m": 0.19,
+  "cycles": 2,
+  "actual_device_L": null,
+  "qualified_water": null,
+  "accepted": null
+}

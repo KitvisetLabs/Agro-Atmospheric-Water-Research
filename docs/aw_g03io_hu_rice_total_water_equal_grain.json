@@ -1,0 +1,24 @@
+{
+  "id": "AW-G03IO",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Tai Hsing Hu, Chin Sung Wu, Wen Yen Ting, Tzu Che Lin (2025)",
+  "source": "https://doi.org/10.2166/ws.2025.104",
+  "publisher": "Water Supply 25:1629–1643",
+  "rights": "CC BY 4.0 in article author manuscript; factual paraphrase.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "water_m3_ha": [
+    15670.9,
+    19245.2
+  ],
+  "grain_kg_ha": [
+    4795.8,
+    5546.2
+  ],
+  "reported_wue_gain_pct": 8.9,
+  "reported_yield_loss_pct": 13.4,
+  "water_denominator": "rainfall plus irrigation",
+  "actual_AWG_L": null,
+  "accepted": null
+}
