@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "645e3d9d98e208edb5e8313e349c2ed4618229f8",
-  "coverage": "1137 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "6eb0726d56d79a2abd73cd33b41e871e928021e2",
+  "coverage": "1143 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -13921,6 +13921,84 @@
       ],
       "scripts": [
         "scripts/aw_g03in_wiyabot_pangola_bed_water_unknown.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01HQ",
+      "program": "AW-M01",
+      "document": "docs/AW_M01HQ_ZHAO_PATTERNED_FOG_AREA_SCOPE.md",
+      "records": [
+        "docs/aw_m01hq_zhao_patterned_fog_area_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01hq_zhao_patterned_fog_area_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02HS",
+      "program": "AW-M02",
+      "document": "docs/AW_M02HS_HOMON_CONDENSATE_OPPORTUNITY_COP.md",
+      "records": [
+        "docs/aw_m02hs_homon_condensate_opportunity_cop.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02hs_homon_condensate_opportunity_cop.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03HW",
+      "program": "AW-M03",
+      "document": "docs/AW_M03HW_ZHOU_CURDLAN_PROJECTION_AREA.md",
+      "records": [
+        "docs/aw_m03hw_zhou_curdlan_projection_area.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03hw_zhou_curdlan_projection_area.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04HD",
+      "program": "AW-M04",
+      "document": "docs/AW_M04HD_YU_NITRATE_AEROSOL_PHASE.md",
+      "records": [
+        "docs/aw_m04hd_yu_nitrate_aerosol_phase.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04hd_yu_nitrate_aerosol_phase.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03IO",
+      "program": "AW-G03",
+      "document": "docs/AW_G03IO_HU_RICE_TOTAL_WATER_EQUAL_GRAIN.md",
+      "records": [
+        "docs/aw_g03io_hu_rice_total_water_equal_grain.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03io_hu_rice_total_water_equal_grain.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03IP",
+      "program": "AW-G03",
+      "document": "docs/AW_G03IP_GUSMAO_SURVENOLA_STRESS_EVENT_VOLUME.md",
+      "records": [
+        "docs/aw_g03ip_gusmao_survenola_stress_event_volume.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03ip_gusmao_survenola_stress_event_volume.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -38894,6 +38972,152 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01hq_zhao_patterned_fog_area_scope.json",
+      "blob": "8579bc045ccbea68b312bbffce05ea9556f86254",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "rate_mg_cm2_h",
+        "ratio",
+        "test_duration_h",
+        "baseline_inferred",
+        "rate_kg_m2_h",
+        "field_duration",
+        "qualified_water",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02hs_homon_condensate_opportunity_cop.json",
+      "blob": "7bbe02cd3b3163cd4b101e7e5aaf7bfd894cbedf",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "cop",
+        "eer",
+        "printed_gain",
+        "electricity_reduction_pct",
+        "reservoir_L",
+        "actual_collected_L",
+        "qualified_water",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03hw_zhou_curdlan_projection_area.json",
+      "blob": "3dafc22dcd53b99df0e70564c7b3c97cee1e7827",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "uptake_g_g",
+        "RH_pct",
+        "yield_L_m2_day",
+        "device_side_m",
+        "cycles",
+        "actual_device_L",
+        "qualified_water",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04hd_yu_nitrate_aerosol_phase.json",
+      "blob": "eece3bf8f37a254f354df7922d59e41daebc0b9a",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "fog_samples",
+        "fog_interval_h",
+        "pm_samples",
+        "pm_interval_h",
+        "PM_nitrate_ug_m3",
+        "spread",
+        "water_nitrate_mg_L",
+        "qualified_water",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03io_hu_rice_total_water_equal_grain.json",
+      "blob": "4e83b5884a75965c819b56cef0cc25e1ad55ce6f",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "water_m3_ha",
+        "grain_kg_ha",
+        "reported_wue_gain_pct",
+        "reported_yield_loss_pct",
+        "water_denominator",
+        "actual_AWG_L",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03ip_gusmao_survenola_stress_event_volume.json",
+      "blob": "49e31886b0bc31ccfe3f0bbce3b7de107664e69c",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "cultivar",
+        "plot_m2",
+        "n_plots",
+        "established_area_m2",
+        "event_mm",
+        "stress_interval_days",
+        "observational_days",
+        "actual_event_count",
+        "actual_AWG_L",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -42316,7 +42540,25 @@
     "scripts/aw_g03im_xiao_rice_wue_ratio_scope.test.mjs": "2b1de939e30eb7ac8c94374c1df3bde5c1a11eff",
     "docs/aw_g03in_wiyabot_pangola_bed_water_unknown.json": "10af6e8f4dfd973e6d0f3fdebe6596a28fe4c705",
     "docs/AW_G03IN_WIYABOT_PANGOLA_BED_WATER_UNKNOWN.md": "ae83ed7e96979a53074adcf49f5b711cf81a0c76",
-    "scripts/aw_g03in_wiyabot_pangola_bed_water_unknown.test.mjs": "4572278dd392f74e9904f8ae11a719ada21a6c40"
+    "scripts/aw_g03in_wiyabot_pangola_bed_water_unknown.test.mjs": "4572278dd392f74e9904f8ae11a719ada21a6c40",
+    "docs/aw_m01hq_zhao_patterned_fog_area_scope.json": "8579bc045ccbea68b312bbffce05ea9556f86254",
+    "docs/AW_M01HQ_ZHAO_PATTERNED_FOG_AREA_SCOPE.md": "266f70dc7c732146f1ad5ae246287a37df8b7c35",
+    "scripts/aw_m01hq_zhao_patterned_fog_area_scope.test.mjs": "58d9171e38d94dc25cde3f9df8696dd0005288a7",
+    "docs/aw_m02hs_homon_condensate_opportunity_cop.json": "7bbe02cd3b3163cd4b101e7e5aaf7bfd894cbedf",
+    "docs/AW_M02HS_HOMON_CONDENSATE_OPPORTUNITY_COP.md": "56afaaf5fff9d5d40409695bcd56966f1b9c86cc",
+    "scripts/aw_m02hs_homon_condensate_opportunity_cop.test.mjs": "b72681be76a7adbe08463c6ed7a62721394df366",
+    "docs/aw_m03hw_zhou_curdlan_projection_area.json": "3dafc22dcd53b99df0e70564c7b3c97cee1e7827",
+    "docs/AW_M03HW_ZHOU_CURDLAN_PROJECTION_AREA.md": "ca80dba1f0fac55d6617447bb16013fee2bccce4",
+    "scripts/aw_m03hw_zhou_curdlan_projection_area.test.mjs": "3c60bc298ea3775b989c210a5ef9314ada38e744",
+    "docs/aw_m04hd_yu_nitrate_aerosol_phase.json": "eece3bf8f37a254f354df7922d59e41daebc0b9a",
+    "docs/AW_M04HD_YU_NITRATE_AEROSOL_PHASE.md": "362c01cd505db06206ee6b3f696bc995e3a4a603",
+    "scripts/aw_m04hd_yu_nitrate_aerosol_phase.test.mjs": "d3010c7b2a329e7814e3eac51e35486ef5c98925",
+    "docs/aw_g03io_hu_rice_total_water_equal_grain.json": "4e83b5884a75965c819b56cef0cc25e1ad55ce6f",
+    "docs/AW_G03IO_HU_RICE_TOTAL_WATER_EQUAL_GRAIN.md": "ef8b300f2c8737e22abc376296d9213944bf04d1",
+    "scripts/aw_g03io_hu_rice_total_water_equal_grain.test.mjs": "c844a3323fe3f5924fe4bc3fbb1b7c60f5d43a26",
+    "docs/aw_g03ip_gusmao_survenola_stress_event_volume.json": "49e31886b0bc31ccfe3f0bbce3b7de107664e69c",
+    "docs/AW_G03IP_GUSMAO_SURVENOLA_STRESS_EVENT_VOLUME.md": "afb90ab837f2091ff9a126eea60e17ab0e14aca5",
+    "scripts/aw_g03ip_gusmao_survenola_stress_event_volume.test.mjs": "4a5019ed0b92ad6007fc670315685f0b8608d8af"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -42895,6 +43137,19 @@
     "special_applied_agriculture": [
       "AW-G03IM",
       "AW-G03IN"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r194": {
+    "original_machine": [
+      "AW-M01HQ",
+      "AW-M02HS",
+      "AW-M03HW",
+      "AW-M04HD"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03IO",
+      "AW-G03IP"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
