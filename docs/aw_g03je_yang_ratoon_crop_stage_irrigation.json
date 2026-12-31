@@ -1,0 +1,26 @@
+{
+  "id": "AW-G03JE",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Chen Yang, Huiping Wang, Yucheng Wang, Guodong Yang, Meng Zhang, Xiangning Wu, Bin Wang, Le Xu, Junming Tu, Jie Chen, Zheng Qi, Kehui Cui, Jianliang Huang, Shaobing Peng, Shen Yuan",
+  "source": "https://doi.org/10.1016/j.fcr.2025.110077",
+  "publisher": "Field Crops Research 110077 (2025), publisher abstract/conclusion and highlights",
+  "rights": "Factual paraphrase and original arithmetic only; reuse license not confirmed.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "main_irrigation_reduction": 0.761,
+  "ratoon_irrigation_reduction": 0.846,
+  "wp_gain": [
+    0.163,
+    1.4
+  ],
+  "ratoon_WDR_yield_reduction_range": [
+    0.161,
+    0.301
+  ],
+  "highlight_reduction": 0.231,
+  "conclusion_reduction": 0.226,
+  "matched_total_water": null,
+  "AWG_delivery": null,
+  "accepted": null
+}

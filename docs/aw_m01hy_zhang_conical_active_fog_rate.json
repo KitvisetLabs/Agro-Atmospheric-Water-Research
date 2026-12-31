@@ -1,0 +1,16 @@
+{
+  "id": "AW-M01HY",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Lei Zhang, Yongle Feng, Yikai Zhu, Yingqiao Yang, Yuechang Wang, Yuchao Bai, Bing Li, Jing Li, Chonglei Hao",
+  "source": "https://doi.org/10.1002/adfm.76181",
+  "publisher": "Advanced Functional Materials 36 (2026), publisher and CityU author abstract",
+  "rights": "Factual paraphrase and original arithmetic only; reuse license not confirmed.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "rate_g_m2_min": 350,
+  "increase_fraction": 0.66,
+  "wall_energy": null,
+  "field_flux": null,
+  "accepted": null
+}

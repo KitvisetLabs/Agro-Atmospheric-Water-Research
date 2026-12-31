@@ -1,0 +1,29 @@
+{
+  "id": "AW-M04HL",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Denise C. Napolitano, Dani Khoury, Alexandra J. Boris, Andrea L. Clements, Jeffrey L. Collett, Pierre Herckes",
+  "source": "https://doi.org/10.1016/j.atmosenv.2026.122209",
+  "publisher": "Atmospheric Environment 382:122209 (2026), publisher abstract and sample/results snippets",
+  "rights": "Factual paraphrase and original arithmetic only; reuse license not confirmed.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "events": 4,
+  "collected_samples": 19,
+  "carbon_isotope_measured": 17,
+  "event3_collected": 5,
+  "event3_insufficient": 2,
+  "delta13C_per_mille": [
+    -27.1,
+    -24.2
+  ],
+  "event_means": [
+    -26.2,
+    -26,
+    -24.8,
+    -25.2
+  ],
+  "pathogen_dose": null,
+  "volume_weights": null,
+  "accepted": null
+}

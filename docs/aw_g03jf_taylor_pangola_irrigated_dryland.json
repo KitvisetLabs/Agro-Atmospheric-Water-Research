@@ -1,0 +1,27 @@
+{
+  "id": "AW-G03JF",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "A. O. Taylor, J. A. Rowley, B. J. Hunt",
+  "source": "https://doi.org/10.1080/00288233.1976.10426758",
+  "publisher": "New Zealand Journal of Agricultural Research 19(2):127–133 (1976), Tables3–5 p129–130",
+  "rights": "Factual paraphrase and original arithmetic only; reuse license not confirmed.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "dry_kgDM_ha": [
+    7672,
+    8763,
+    6891
+  ],
+  "irrigated_kgDM_ha": [
+    11541,
+    15618,
+    7641
+  ],
+  "printed_dry_total": 23326,
+  "printed_irrigated_total": 34800,
+  "printed_year2_increment": 6855,
+  "printed_year2_percent": 78,
+  "irrigation_depth": null,
+  "accepted": null
+}

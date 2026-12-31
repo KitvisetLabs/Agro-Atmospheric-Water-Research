@@ -2475,3 +2475,12 @@ Four original machine evidence packets and two additional agricultural service p
 - [AW-M04HK](docs/AW_M04HK_EVANS_FOG_MICROBIAL_DENOMINATORS.md) — original_machine; Science of the Total Environment 1547–1556 (2019), §§2.4,3 and SRA SRP155760; accepted null.
 - [AW-G03JC](docs/AW_G03JC_TERCETE_RICE_IRRIGATION_IWP.md) — special_applied_agriculture; Water 18(23):2973 (2026), §§2.1,3.3,4; accepted null.
 - [AW-G03JD](docs/AW_G03JD_ALEXANDRE_PANGOLA_REGROWTH_DAY_BASIS.md) — special_applied_agriculture; Journal of Agriculture University of Puerto Rico 91(3–4):169–182 (2007), Table2 p175; accepted null.
+
+### R202 — independent machine and applied agricultural source gates
+Four original machine evidence packets and two additional agricultural service packets, no duplication; each retains separate evidence and acceptance null. R163 correction and R179–R201 discrepancies remain historical.
+- [AW-M01HY](docs/AW_M01HY_ZHANG_CONICAL_ACTIVE_FOG_RATE.md) — original_machine; Advanced Functional Materials 36 (2026), publisher and CityU author abstract; accepted null.
+- [AW-M02IA](docs/AW_M02IA_DHAMODHARAN_LOAD_VENTILATION_MODEL.md) — original_machine; Case Studies in Thermal Engineering 82:108086 (2026), indexed publisher abstract; accepted null.
+- [AW-M03IE](docs/AW_M03IE_KHALIFA_ALGINATE_TWO_BATCH_SCOPE.md) — original_machine; Polymers 18(23):2948 (2026), Tables8–10 and §results; accepted null.
+- [AW-M04HL](docs/AW_M04HL_NAPOLITANO_FOG_ISOTOPE_MISSINGNESS.md) — original_machine; Atmospheric Environment 382:122209 (2026), publisher abstract and sample/results snippets; accepted null.
+- [AW-G03JE](docs/AW_G03JE_YANG_RATOON_CROP_STAGE_IRRIGATION.md) — special_applied_agriculture; Field Crops Research 110077 (2025), publisher abstract/conclusion and highlights; accepted null.
+- [AW-G03JF](docs/AW_G03JF_TAYLOR_PANGOLA_IRRIGATED_DRYLAND.md) — special_applied_agriculture; New Zealand Journal of Agricultural Research 19(2):127–133 (1976), Tables3–5 p129–130; accepted null.

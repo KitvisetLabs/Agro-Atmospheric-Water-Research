@@ -1,0 +1,36 @@
+{
+  "id": "AW-M03IE",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Ashraf Khalifa, Nujud Badawi, Rahaf Mohammed Mustafa Bedaiwi, Hairul Islam Mohamed Ibrahim",
+  "source": "https://doi.org/10.3390/polym18232948",
+  "publisher": "Polymers 18(23):2948 (2026), Tables8–10 and §results",
+  "rights": "Publisher open access, selected facts and original arithmetic only.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "temperature_C": [
+    40,
+    50,
+    60,
+    70,
+    80,
+    90
+  ],
+  "yield_L_kg_cycle": [
+    0.38,
+    0.72,
+    1.19,
+    1.56,
+    0.712,
+    1.55
+  ],
+  "RH": 60,
+  "high_RH": 80,
+  "high_RH_equilibrium_gg": 1.41,
+  "two_batch_yield": 2.05,
+  "initial_gg": 0.982,
+  "final_gg": 0.946,
+  "cycles": 50,
+  "verified_raw_balance": null,
+  "accepted": null
+}

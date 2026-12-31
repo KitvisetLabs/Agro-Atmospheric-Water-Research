@@ -1,0 +1,34 @@
+{
+  "id": "AW-M02IA",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Palanisamy Dhamodharan, Thangamuthu Mohanraj, Santhoshkumar Annamalai, Rajendran Prabakaran, Gyu Sang Choi, Sung Chul Kim",
+  "source": "https://doi.org/10.1016/j.csite.2026.108086",
+  "publisher": "Case Studies in Thermal Engineering 82:108086 (2026), indexed publisher abstract",
+  "rights": "Publisher open access Creative Commons label; exact subtype unverified; facts only.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "training_points": 17500,
+  "model_cap_TR": [
+    25,
+    50
+  ],
+  "validation_TR": 33,
+  "latent_load": [
+    0.25,
+    0.35
+  ],
+  "ventilation": [
+    0.1,
+    0.25
+  ],
+  "condensate_gain": [
+    0.3,
+    0.33
+  ],
+  "analytic_error_upper": 0.1,
+  "rf_error_upper": 0.06,
+  "raw_data": null,
+  "wall_energy": null,
+  "accepted": null
+}
