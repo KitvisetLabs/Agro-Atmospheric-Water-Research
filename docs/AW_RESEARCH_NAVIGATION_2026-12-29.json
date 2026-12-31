@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "32029a7db5b5a1a003ec44363ca8b750fb4b9dfc",
-  "coverage": "1035 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "88189f7f307baf328e33aabb1d5768525729988f",
+  "coverage": "1041 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -12595,6 +12595,84 @@
       ],
       "scripts": [
         "scripts/aw_g03hf_parada_1962_mixed_pangola_n_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01GZ",
+      "program": "AW-M01",
+      "document": "docs/AW_M01GZ_ZHANG_SPINE_HARP_SCALE_SEPARATION.md",
+      "records": [
+        "docs/aw_m01gz_zhang_spine_harp_scale_separation.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01gz_zhang_spine_harp_scale_separation.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02HB",
+      "program": "AW-M02",
+      "document": "docs/AW_M02HB_ALI_CONDENSATE_REGRESSION_DOMAIN_CONTROL.md",
+      "records": [
+        "docs/aw_m02hb_ali_condensate_regression_domain_control.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02hb_ali_condensate_regression_domain_control.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03HF",
+      "program": "AW-M03",
+      "document": "docs/AW_M03HF_GOLDSWORTHY_SORPTION_HEAT_SCOPE.md",
+      "records": [
+        "docs/aw_m03hf_goldsworthy_sorption_heat_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03hf_goldsworthy_sorption_heat_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04GM",
+      "program": "AW-M04",
+      "document": "docs/AW_M04GM_HU_MODELED_CLOUD_PH_RATE_BOUNDARY.md",
+      "records": [
+        "docs/aw_m04gm_hu_modeled_cloud_ph_rate_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04gm_hu_modeled_cloud_ph_rate_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03HG",
+      "program": "AW-G03",
+      "document": "docs/AW_G03HG_MISHRA_RICE_SHALLOW_GROUNDWATER_SCOPE.md",
+      "records": [
+        "docs/aw_g03hg_mishra_rice_shallow_groundwater_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03hg_mishra_rice_shallow_groundwater_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03HH",
+      "program": "AW-G03",
+      "document": "docs/AW_G03HH_AYR_PANGOLA_MILK_STOCKING_DENOMINATORS.md",
+      "records": [
+        "docs/aw_g03hh_ayr_pangola_milk_stocking_denominators.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03hh_ayr_pangola_milk_stocking_denominators.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -35042,6 +35120,154 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01gz_zhang_spine_harp_scale_separation.json",
+      "blob": "d3e5832a6aabc59ef416bfece4705223ea41f943",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "source_single_fiber_increase_pct",
+        "source_system_rate_kg_m2_h",
+        "source_wind_limit_m_s",
+        "conditional_single_multiplier",
+        "synthetic_area_m2",
+        "conditional_kg_h",
+        "actual_system_baseline",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02hb_ali_condensate_regression_domain_control.json",
+      "blob": "942bcd24aab9aabd105a5d533bdc22c24ca3c818",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "source_train_sets",
+        "source_held_sets",
+        "source_observations",
+        "source_r2",
+        "source_coeff",
+        "synthetic_t_c",
+        "synthetic_h_pp",
+        "synthetic_elapsed_min",
+        "synthetic_raw_ml_per_ton",
+        "synthetic_nonnegative_guard_ml_per_ton",
+        "actual_prediction",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03hf_goldsworthy_sorption_heat_scope.json",
+      "blob": "11dee86942a2df63adbbf4429b1da2023843a586",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "source_temp_c",
+        "source_pressure_mbar",
+        "source_heat_factor",
+        "source_minimum_relative_uptake",
+        "synthetic_vaporization_kj_kg",
+        "conditional_sorption_heat_kj_kg",
+        "conditional_kwh_kg",
+        "actual_regeneration_kwh_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04gm_hu_modeled_cloud_ph_rate_boundary.json",
+      "blob": "f20fd515631db74d9551473083b21e8049a73ae1",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "source_modeled_ph_per_s",
+        "source_drop_min_um",
+        "synthetic_interval_s",
+        "conditional_ph_change",
+        "conditional_h_activity_ratio",
+        "actual_assay",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03hg_mishra_rice_shallow_groundwater_scope.json",
+      "blob": "f0a86c86b9e5963b3c684e560350e0aa86d0c54e",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "source_crop_yield_q_ha",
+        "source_wue_kg_ha_mm",
+        "source_groundwater_rel_increase_pct",
+        "conditional_yield_kg_ha",
+        "conditional_wue_kg_m3",
+        "synthetic_medium_groundwater_mm",
+        "synthetic_shallow_groundwater_mm",
+        "actual_awg_irrigation_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03hh_ayr_pangola_milk_stocking_denominators.json",
+      "blob": "a49c28f7724efdb3d1eeffe7f2497733b37abe0d",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "source_stocking_cows_ha",
+        "source_milk_l_ha",
+        "source_milk_l_cow",
+        "conditional_stocking_from_ratios",
+        "source_irrigation_interval_weeks",
+        "actual_irrigation_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -38158,7 +38384,25 @@
     "scripts/aw_g03he_tabbal_rice_water_input_productivity_scope.test.mjs": "6e11a850979e65f52b642d30fed4457d330c3d1b",
     "docs/aw_g03hf_parada_1962_mixed_pangola_n_boundary.json": "f3fceaac8431bd34ea3073f34a1b50c11d33f144",
     "docs/AW_G03HF_PARADA_1962_MIXED_PANGOLA_N_BOUNDARY.md": "72016c72c6e59b8b29fdf82fe1a9cb88b6d335d1",
-    "scripts/aw_g03hf_parada_1962_mixed_pangola_n_boundary.test.mjs": "7e7d02aeb6635cd11a2ac7bf2b83a5f890219c8e"
+    "scripts/aw_g03hf_parada_1962_mixed_pangola_n_boundary.test.mjs": "7e7d02aeb6635cd11a2ac7bf2b83a5f890219c8e",
+    "docs/aw_m01gz_zhang_spine_harp_scale_separation.json": "d3e5832a6aabc59ef416bfece4705223ea41f943",
+    "docs/AW_M01GZ_ZHANG_SPINE_HARP_SCALE_SEPARATION.md": "d3a8b3dff09d6b88e32f1313b477f7a9597b50d1",
+    "scripts/aw_m01gz_zhang_spine_harp_scale_separation.test.mjs": "65465fbf943d4eda73d4a068ba740d77e0befdc9",
+    "docs/aw_m02hb_ali_condensate_regression_domain_control.json": "942bcd24aab9aabd105a5d533bdc22c24ca3c818",
+    "docs/AW_M02HB_ALI_CONDENSATE_REGRESSION_DOMAIN_CONTROL.md": "4759ab9f209c5ddd8a8d1ee4fb9402923eddd065",
+    "scripts/aw_m02hb_ali_condensate_regression_domain_control.test.mjs": "985f51d92166f39503227690cdc87e97e458d977",
+    "docs/aw_m03hf_goldsworthy_sorption_heat_scope.json": "11dee86942a2df63adbbf4429b1da2023843a586",
+    "docs/AW_M03HF_GOLDSWORTHY_SORPTION_HEAT_SCOPE.md": "7fdd6d1b55485b1a8439c881599ec7573a3e5443",
+    "scripts/aw_m03hf_goldsworthy_sorption_heat_scope.test.mjs": "0b50aaf24658fdc549ab97c43ee441aa0ad8fd1f",
+    "docs/aw_m04gm_hu_modeled_cloud_ph_rate_boundary.json": "f20fd515631db74d9551473083b21e8049a73ae1",
+    "docs/AW_M04GM_HU_MODELED_CLOUD_PH_RATE_BOUNDARY.md": "42d6fb1303d358bbc1249f7e8d398324db026aa2",
+    "scripts/aw_m04gm_hu_modeled_cloud_ph_rate_boundary.test.mjs": "1f7b67690da6f1eb3eb2e1999acc320cb9d398c8",
+    "docs/aw_g03hg_mishra_rice_shallow_groundwater_scope.json": "f0a86c86b9e5963b3c684e560350e0aa86d0c54e",
+    "docs/AW_G03HG_MISHRA_RICE_SHALLOW_GROUNDWATER_SCOPE.md": "93402bed95aa367f21df72ae9c67ae8bf0622537",
+    "scripts/aw_g03hg_mishra_rice_shallow_groundwater_scope.test.mjs": "14ac8c37bf9c6499fa973c0903cebf6d6f0055d2",
+    "docs/aw_g03hh_ayr_pangola_milk_stocking_denominators.json": "a49c28f7724efdb3d1eeffe7f2497733b37abe0d",
+    "docs/AW_G03HH_AYR_PANGOLA_MILK_STOCKING_DENOMINATORS.md": "1963419d977d99dbda7da8313325755139c77e61",
+    "scripts/aw_g03hh_ayr_pangola_milk_stocking_denominators.test.mjs": "8ac48f14748a58b415b4d11321c03154746e2465"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -38516,6 +38760,19 @@
     "special_applied_agriculture": [
       "AW-G03HE",
       "AW-G03HF"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r177": {
+    "original_machine": [
+      "AW-M01GZ",
+      "AW-M02HB",
+      "AW-M03HF",
+      "AW-M04GM"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03HG",
+      "AW-G03HH"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
