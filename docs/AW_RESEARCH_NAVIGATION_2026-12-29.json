@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "90fea25de89333bc57f1becf9484932985c70c94",
-  "coverage": "921 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "9a5ffac95e9da8abb9401ed5250f20eb5973def9",
+  "coverage": "927 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -11113,6 +11113,84 @@
       ],
       "scripts": [
         "scripts/aw_g03ft_pangola_tdn_not_dry_harvest.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01GG",
+      "program": "AW-M01",
+      "document": "docs/AW_M01GG_ELECTROSTATIC_AREA_GAIN_COST_HOLD.md",
+      "records": [
+        "docs/aw_m01gg_electrostatic_area_gain_cost_hold.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01gg_electrostatic_area_gain_cost_hold.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02GI",
+      "program": "AW-M02",
+      "document": "docs/AW_M02GI_CONDENSATE_COMPETING_USE_DEMAND.md",
+      "records": [
+        "docs/aw_m02gi_condensate_competing_use_demand.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02gi_condensate_competing_use_demand.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03GM",
+      "program": "AW-M03",
+      "document": "docs/AW_M03GM_FLUIDIZED_REGENERATION_TEMPERATURE_BOUND.md",
+      "records": [
+        "docs/aw_m03gm_fluidized_regeneration_temperature_bound.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03gm_fluidized_regeneration_temperature_bound.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04FT",
+      "program": "AW-M04",
+      "document": "docs/AW_M04FT_FOG_ALKALINITY_SHARE_BOUND.md",
+      "records": [
+        "docs/aw_m04ft_fog_alkalinity_share_bound.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04ft_fog_alkalinity_share_bound.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03FU",
+      "program": "AW-G03",
+      "document": "docs/AW_G03FU_RICE_NURSERY_WATER_DEPTH_SCALE.md",
+      "records": [
+        "docs/aw_g03fu_rice_nursery_water_depth_scale.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03fu_rice_nursery_water_depth_scale.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03FV",
+      "program": "AW-G03",
+      "document": "docs/AW_G03FV_PANGOLA_FERTILITY_MARGIN_NOT_AWG.md",
+      "records": [
+        "docs/aw_g03fv_pangola_fertility_margin_not_awg.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03fv_pangola_fertility_margin_not_awg.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -30600,6 +30678,136 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01gg_electrostatic_area_gain_cost_hold.json",
+      "blob": "841ac460bb73a0740e414c901031a326329d1546",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "reported_area_rate_gain_fraction",
+        "assumed_SFC_efficiency",
+        "synthetic_base_capture_L",
+        "synthetic_base_cost",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02gi_condensate_competing_use_demand.json",
+      "blob": "608ed9bafb69643b8c7e4f959889cbbb6ebbf13b",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "units",
+        "estimated_capture_m3_month",
+        "combined_demand_fraction",
+        "annual_floor_cleaning_saving_BRL",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03gm_fluidized_regeneration_temperature_bound.json",
+      "blob": "290786745c9e0d9711d711735a43d42e272654be",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "regeneration_C",
+        "bed_incline_deg",
+        "synthetic_sink_C",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04ft_fog_alkalinity_share_bound.json",
+      "blob": "2280edeea14c2fb89e909149ad2a1696939c6a18",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "pH_min",
+        "pH_max",
+        "pH_VWM",
+        "total_ion_pct",
+        "neutralization_factors",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03fu_rice_nursery_water_depth_scale.json",
+      "blob": "40af87f984b247a66d7af076e76958c2df683c44",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "diameter_m",
+        "regimes",
+        "varieties",
+        "replicates",
+        "water_m3_rai",
+        "rai_m2",
+        "threshold_cm",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03fv_pangola_fertility_margin_not_awg.json",
+      "blob": "96fbb3e460c5fe51ca2b44f1f4b7db1555f5457e",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "DM_kg_rai_year",
+        "cuts",
+        "protein_pct",
+        "hay_gain_kg_rai_crop",
+        "profit_gain_THB_rai_crop",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -33374,7 +33582,25 @@
     "scripts/aw_g03fs_rice_pump_carbon_baseline.test.mjs": "5b378c49151818742dcfb87c50a9cc1997baa2f9",
     "docs/aw_g03ft_pangola_tdn_not_dry_harvest.json": "7a067a3b7151c70fe251087e491ee41f6f74f46f",
     "docs/AW_G03FT_PANGOLA_TDN_NOT_DRY_HARVEST.md": "09850316f669a266fe94c9cba9f93d095d821b7e",
-    "scripts/aw_g03ft_pangola_tdn_not_dry_harvest.test.mjs": "64e7bb13aff78eec20f052d42ea78b063d25def8"
+    "scripts/aw_g03ft_pangola_tdn_not_dry_harvest.test.mjs": "64e7bb13aff78eec20f052d42ea78b063d25def8",
+    "docs/aw_m01gg_electrostatic_area_gain_cost_hold.json": "841ac460bb73a0740e414c901031a326329d1546",
+    "docs/AW_M01GG_ELECTROSTATIC_AREA_GAIN_COST_HOLD.md": "dbc909a5fb7cf82f6776cf350820041990305d92",
+    "scripts/aw_m01gg_electrostatic_area_gain_cost_hold.test.mjs": "6e051042169331b6748461defa566f84431473b8",
+    "docs/aw_m02gi_condensate_competing_use_demand.json": "608ed9bafb69643b8c7e4f959889cbbb6ebbf13b",
+    "docs/AW_M02GI_CONDENSATE_COMPETING_USE_DEMAND.md": "7d1ac672f6e5c241b0c074fa470da378215cc9b1",
+    "scripts/aw_m02gi_condensate_competing_use_demand.test.mjs": "d0b47f42983e5621f9769e3bfdd6d7f1428e1b17",
+    "docs/aw_m03gm_fluidized_regeneration_temperature_bound.json": "290786745c9e0d9711d711735a43d42e272654be",
+    "docs/AW_M03GM_FLUIDIZED_REGENERATION_TEMPERATURE_BOUND.md": "3d1f2342c09e99fb8f28d8d3991ba3fc3eb4dcab",
+    "scripts/aw_m03gm_fluidized_regeneration_temperature_bound.test.mjs": "7ffa43d01311388f21083b9cdefb82288598a662",
+    "docs/aw_m04ft_fog_alkalinity_share_bound.json": "2280edeea14c2fb89e909149ad2a1696939c6a18",
+    "docs/AW_M04FT_FOG_ALKALINITY_SHARE_BOUND.md": "ae2b3cbbd7c731d8ffcceb2674e953891d4d5f80",
+    "scripts/aw_m04ft_fog_alkalinity_share_bound.test.mjs": "79a99b8b5932e441052ad9c87a3361653c956d86",
+    "docs/aw_g03fu_rice_nursery_water_depth_scale.json": "40af87f984b247a66d7af076e76958c2df683c44",
+    "docs/AW_G03FU_RICE_NURSERY_WATER_DEPTH_SCALE.md": "83cff4c7b09433cd766dd91e5559089c589c6d35",
+    "scripts/aw_g03fu_rice_nursery_water_depth_scale.test.mjs": "5722f0e39b495935c1acd4315091405fe24c68f2",
+    "docs/aw_g03fv_pangola_fertility_margin_not_awg.json": "96fbb3e460c5fe51ca2b44f1f4b7db1555f5457e",
+    "docs/AW_G03FV_PANGOLA_FERTILITY_MARGIN_NOT_AWG.md": "ad99a5f11a116c67a8d85b97334361b7b639dd36",
+    "scripts/aw_g03fv_pangola_fertility_margin_not_awg.test.mjs": "f0c6f767c3a77b92cb735bb15fc416cb1b97e951"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -33477,6 +33703,19 @@
     "special_applied_agriculture": [
       "AW-G03FS",
       "AW-G03FT"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r158": {
+    "original_machine": [
+      "AW-M01GG",
+      "AW-M02GI",
+      "AW-M03GM",
+      "AW-M04FT"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03FU",
+      "AW-G03FV"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
