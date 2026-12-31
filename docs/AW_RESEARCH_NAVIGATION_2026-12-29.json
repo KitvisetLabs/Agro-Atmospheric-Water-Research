@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "5428127dfd7d02175596cf408fcd1e8dfc12b2cf",
-  "coverage": "945 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "6b1c73c82eea4b0f2fe01c4ca80a7948e5597f64",
+  "coverage": "951 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -11425,6 +11425,84 @@
       ],
       "scripts": [
         "scripts/aw_g03gb_pangola_cut_interval_demand_confound.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01GK",
+      "program": "AW-M01",
+      "document": "docs/AW_M01GK_FOG_THIN_GRID_CLOGGING_MODEL_SCOPE.md",
+      "records": [
+        "docs/aw_m01gk_fog_thin_grid_clogging_model_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01gk_fog_thin_grid_clogging_model_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02GM",
+      "program": "AW-M02",
+      "document": "docs/AW_M02GM_CONDENSATE_PROTOTYPE_STORAGE_PV_NAMEPLATE.md",
+      "records": [
+        "docs/aw_m02gm_condensate_prototype_storage_pv_nameplate.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02gm_condensate_prototype_storage_pv_nameplate.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03GQ",
+      "program": "AW-M03",
+      "document": "docs/AW_M03GQ_DESICCANT_MULTILAYER_MARGINAL_FAN_COST.md",
+      "records": [
+        "docs/aw_m03gq_desiccant_multilayer_marginal_fan_cost.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03gq_desiccant_multilayer_marginal_fan_cost.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04FX",
+      "program": "AW-M04",
+      "document": "docs/AW_M04FX_FOG_QUALITY_SITE_SAMPLE_WEIGHTING.md",
+      "records": [
+        "docs/aw_m04fx_fog_quality_site_sample_weighting.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04fx_fog_quality_site_sample_weighting.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03GC",
+      "program": "AW-G03",
+      "document": "docs/AW_G03GC_RICE_AWD_METHANE_SERVICE_NOT_WATER_VOLUME.md",
+      "records": [
+        "docs/aw_g03gc_rice_awd_methane_service_not_water_volume.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03gc_rice_awd_methane_service_not_water_volume.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03GD",
+      "program": "AW-G03",
+      "document": "docs/AW_G03GD_PANGOLA_ERODED_SOIL_NONWATER_CONFOUND.md",
+      "records": [
+        "docs/aw_g03gd_pangola_eroded_soil_nonwater_confound.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03gd_pangola_eroded_soil_nonwater_confound.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -31479,6 +31557,172 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01gk_fog_thin_grid_clogging_model_scope.json",
+      "blob": "d8c75dfcf266172db58d18bee4a87d1d1bf5c660",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "model_velocity_m_s",
+        "diameter_um",
+        "spacing_mm",
+        "drain_assumed",
+        "synthetic_passing_ratio",
+        "synthetic_shade",
+        "synthetic_capture",
+        "synthetic_model_eff",
+        "synthetic_actual_drain",
+        "synthetic_net",
+        "actual_drain",
+        "actual_collected",
+        "actual_lcow",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02gm_condensate_prototype_storage_pv_nameplate.json",
+      "blob": "e4e4552a45ec7396c1fa4b2bafb942850649eb3b",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "panel_v",
+        "panel_a",
+        "nominal_panel_w",
+        "storage_l",
+        "synthetic_sun_h",
+        "synthetic_nameplate_wh",
+        "synthetic_inflow_l",
+        "synthetic_opening_l",
+        "synthetic_demand_l",
+        "synthetic_overflow_l",
+        "actual_pump_energy",
+        "actual_autonomy",
+        "actual_delivered_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03gq_desiccant_multilayer_marginal_fan_cost.json",
+      "blob": "a2a5108f6f8434d722e171970e57a05ba49a47e7",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "layers",
+        "synthetic_uptake_g",
+        "synthetic_energy_wh_layer",
+        "synthetic_four_kg",
+        "synthetic_eight_kg",
+        "synthetic_four_wh_g",
+        "synthetic_eight_wh_g",
+        "synthetic_marginal_wh_g",
+        "actual_adsorption",
+        "actual_recovered",
+        "actual_lcow",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04fx_fog_quality_site_sample_weighting.json",
+      "blob": "370ef51c146b836a094cbd9977b94d749a432e8b",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "sites",
+        "samples",
+        "sample_total",
+        "site_sample_weights",
+        "synthetic_fail_rates",
+        "synthetic_pooled_fail",
+        "synthetic_equal_site_fail",
+        "actual_fail_rates",
+        "cleared_water",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03gc_rice_awd_methane_service_not_water_volume.json",
+      "blob": "f9b915707fffbc6dc4f049eae4b800d559e25a1d",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "control_g_ch4_m2_crop",
+        "awd_g_ch4_m2_crop",
+        "relative_emission_reduction",
+        "avoided_kg_ch4_rai_crop",
+        "model_control_tg_year",
+        "model_awd_tg_year",
+        "model_reduction",
+        "actual_awg_l",
+        "actual_water_savings_l",
+        "matched_lcow",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03gd_pangola_eroded_soil_nonwater_confound.json",
+      "blob": "69adf703eeeb136b2546eb78965fef70db3435ec",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "reported_fertilized_subsoil_topsoil_ratio",
+        "synthetic_topsoil_dm_kg",
+        "synthetic_subsoil_dm_kg",
+        "synthetic_gap_kg",
+        "synthetic_relative_increase",
+        "actual_irrigated_l",
+        "actual_water_response",
+        "actual_marginal_awg_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -34325,7 +34569,25 @@
     "scripts/aw_g03ga_rice_rd41_water_and_root_service.test.mjs": "5f86b05ea445980d61cdca8904fba97b635f67e8",
     "docs/aw_g03gb_pangola_cut_interval_demand_confound.json": "6ebd58ecf33532ad256eae8d303ef513a6e04908",
     "docs/AW_G03GB_PANGOLA_CUT_INTERVAL_DEMAND_CONFOUND.md": "8c7c0fc50f660f0144a3035958b47c092d75bb85",
-    "scripts/aw_g03gb_pangola_cut_interval_demand_confound.test.mjs": "342d099f57cc007a1b2cba9e3c7a27d792482e43"
+    "scripts/aw_g03gb_pangola_cut_interval_demand_confound.test.mjs": "342d099f57cc007a1b2cba9e3c7a27d792482e43",
+    "docs/aw_m01gk_fog_thin_grid_clogging_model_scope.json": "d8c75dfcf266172db58d18bee4a87d1d1bf5c660",
+    "docs/AW_M01GK_FOG_THIN_GRID_CLOGGING_MODEL_SCOPE.md": "616eaf9428a8e6481ae3698e16b165458a9c4d4e",
+    "scripts/aw_m01gk_fog_thin_grid_clogging_model_scope.test.mjs": "a91168c801da64a0a428703e747ca4d2bc26d1e9",
+    "docs/aw_m02gm_condensate_prototype_storage_pv_nameplate.json": "e4e4552a45ec7396c1fa4b2bafb942850649eb3b",
+    "docs/AW_M02GM_CONDENSATE_PROTOTYPE_STORAGE_PV_NAMEPLATE.md": "878033101f5ff13707772f6c79213520530af528",
+    "scripts/aw_m02gm_condensate_prototype_storage_pv_nameplate.test.mjs": "9c42745f8e914b18c56eeee7a8aff47c5d4f7d97",
+    "docs/aw_m03gq_desiccant_multilayer_marginal_fan_cost.json": "a2a5108f6f8434d722e171970e57a05ba49a47e7",
+    "docs/AW_M03GQ_DESICCANT_MULTILAYER_MARGINAL_FAN_COST.md": "b0d7a3105e0a7d1fb9322bab81ff8992202ba6d7",
+    "scripts/aw_m03gq_desiccant_multilayer_marginal_fan_cost.test.mjs": "73b9ce756686cd69020b5271d96d79f503ad8bc9",
+    "docs/aw_m04fx_fog_quality_site_sample_weighting.json": "370ef51c146b836a094cbd9977b94d749a432e8b",
+    "docs/AW_M04FX_FOG_QUALITY_SITE_SAMPLE_WEIGHTING.md": "a27bc4d378267e054248b4b620008aa076ec8ed3",
+    "scripts/aw_m04fx_fog_quality_site_sample_weighting.test.mjs": "698f7d28371ad3258a3095c854d2a9bacb38023a",
+    "docs/aw_g03gc_rice_awd_methane_service_not_water_volume.json": "f9b915707fffbc6dc4f049eae4b800d559e25a1d",
+    "docs/AW_G03GC_RICE_AWD_METHANE_SERVICE_NOT_WATER_VOLUME.md": "ed0596ddca757fc10e7659038ed7ab14a008fbc9",
+    "scripts/aw_g03gc_rice_awd_methane_service_not_water_volume.test.mjs": "278ae1059b320d0b3595884c46d0fc0a60c02160",
+    "docs/aw_g03gd_pangola_eroded_soil_nonwater_confound.json": "69adf703eeeb136b2546eb78965fef70db3435ec",
+    "docs/AW_G03GD_PANGOLA_ERODED_SOIL_NONWATER_CONFOUND.md": "5980be136f211877847cf99c3d6ecec2dfe94b7a",
+    "scripts/aw_g03gd_pangola_eroded_soil_nonwater_confound.test.mjs": "ccad598e5b211bf87b246973ad096171672db012"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -34480,6 +34742,19 @@
     "special_applied_agriculture": [
       "AW-G03GA",
       "AW-G03GB"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r162": {
+    "original_machine": [
+      "AW-M01GK",
+      "AW-M02GM",
+      "AW-M03GQ",
+      "AW-M04FX"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03GC",
+      "AW-G03GD"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
