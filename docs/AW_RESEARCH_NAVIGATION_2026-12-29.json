@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "99747b914f85847c323b435b2f83db0913bfb7e4",
-  "coverage": "760 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "c89a57b14444a4852e664c7d8a60a3c084159959",
+  "coverage": "765 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -9134,6 +9134,66 @@
       ],
       "scripts": [
         "scripts/aw_g03ee_goto_paddy_standing_water_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01FC",
+      "program": "AW-M01",
+      "document": "docs/AW_M01FC_KUSHWAHA_WHEEL_SOLAR_WINDOW_SCOPE.md",
+      "records": [
+        "docs/aw_m01fc_kushwaha_wheel_solar_window_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01fc_kushwaha_wheel_solar_window_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02FE",
+      "program": "AW-M02",
+      "document": "docs/AW_M02FE_KUSHWAHA_WHEEL_AIR_WATER_COST_SCOPE.md",
+      "records": [
+        "docs/aw_m02fe_kushwaha_wheel_air_water_cost_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02fe_kushwaha_wheel_air_water_cost_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03FI",
+      "program": "AW-M03",
+      "document": "docs/AW_M03FI_AHMED_AC_REUSE_CAPACITY_DUTY_SCOPE.md",
+      "records": [
+        "docs/aw_m03fi_ahmed_ac_reuse_capacity_duty_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03fi_ahmed_ac_reuse_capacity_duty_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04EP",
+      "program": "AW-M04",
+      "document": "docs/AW_M04EP_ALEASAWI_AC_CONDENSATE_RANGE_GATE.md",
+      "records": [
+        "docs/aw_m04ep_aleasawi_ac_condensate_range_gate.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04ep_aleasawi_ac_condensate_range_gate.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03EF",
+      "program": "AW-G03",
+      "document": "docs/AW_G03EF_HOMMA_RICE_HEADING_DROUGHT_SCOPE.md",
+      "records": [
+        "docs/aw_g03ef_homma_rice_heading_drought_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03ef_homma_rice_heading_drought_scope.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -24631,6 +24691,140 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01fc_kushwaha_wheel_solar_window_scope.json",
+      "blob": "f86e483c27f8b0c8b0ca511cdac7a9c4f8c09201",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "experiment_days",
+        "reported_operating_hours",
+        "conditional_window_h",
+        "reported_selected_yield_L_day",
+        "conditional_window_mean_L_h",
+        "conditional_delta_percent",
+        "actual_weekly_total_L",
+        "actual_24h_yield_L",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02fe_kushwaha_wheel_air_water_cost_scope.json",
+      "blob": "3a3936f7c56fc462f2033eb9473dde4d4612970f",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "reported_base_humidity_ratio_g_per_kg_dry_air",
+        "reported_air_flow_kg_h",
+        "conditional_window_h",
+        "conditional_inlet_vapor_kg",
+        "reported_selected_L",
+        "conditional_apparent_yield_mass_fraction",
+        "reported_max_energy_efficiency",
+        "synthetic_cost_THB",
+        "synthetic_accepted_fraction",
+        "synthetic_qualified_L",
+        "synthetic_THB_L",
+        "actual_wall_SEC",
+        "actual_LCOW",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03fi_ahmed_ac_reuse_capacity_duty_scope.json",
+      "blob": "6e6a5a2fa5eb803cd07bd64d16d7c6d60463a17d",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "tested_refrigeration_tons",
+        "tested_condensate_L_h",
+        "conditional_L_h_per_refrigeration_ton",
+        "installed_counts",
+        "synthetic_all_on_L_h",
+        "reported_site_range_L_h",
+        "actual_joint_run_time_h",
+        "actual_incremental_energy",
+        "actual_qualified_irrigation_L",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04ep_aleasawi_ac_condensate_range_gate.json",
+      "blob": "bba760ac233499c77cee8cd59a6dabcbfce3cea9",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "study_sites",
+        "study_sample_window_h",
+        "reported_volume_range_L",
+        "conditional_window_rate_L_h",
+        "reported_Pb_mg_L",
+        "reported_Fe_mg_L",
+        "conditional_range_ratios",
+        "reported_p_values",
+        "test_alpha",
+        "actual_paired_extrema",
+        "actual_safe_water",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03ef_homma_rice_heading_drought_scope.json",
+      "blob": "67913a9a126e4a89b917d8804178d0d080c35a40",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "precipitation_years",
+        "reported_precipitation_mm",
+        "historical_reference_precip_mm",
+        "conditional_reference_difference_mm",
+        "conditional_reference_difference_L_rai",
+        "conditional_normal_fraction",
+        "reported_heading_delay_approx_d",
+        "pangola_historical_event_L_rai",
+        "synthetic_1mm_target_L",
+        "source_wheel_max_day_L",
+        "synthetic_source_day_equivalents",
+        "actual_deficit_L",
+        "actual_Thai_awg_field_L",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -26922,6 +27116,21 @@
     "scripts/aw_m04eo_elidrissi_nutrient_water_factor_scope.test.mjs": "228bb99a0e6af1fc53659b60907129382ee8586f",
     "docs/aw_g03ee_goto_paddy_standing_water_boundary.json": "e19641dccf933f24e3f989dab10a4ee9f2af77bc",
     "docs/AW_G03EE_GOTO_PADDY_STANDING_WATER_BOUNDARY.md": "39633f66e64aff92c5f8f7af3b392638aa411952",
-    "scripts/aw_g03ee_goto_paddy_standing_water_boundary.test.mjs": "8a080b09d25e4c0632905f1f1461a96c7ac3fcc3"
+    "scripts/aw_g03ee_goto_paddy_standing_water_boundary.test.mjs": "8a080b09d25e4c0632905f1f1461a96c7ac3fcc3",
+    "docs/aw_m01fc_kushwaha_wheel_solar_window_scope.json": "f86e483c27f8b0c8b0ca511cdac7a9c4f8c09201",
+    "docs/AW_M01FC_KUSHWAHA_WHEEL_SOLAR_WINDOW_SCOPE.md": "fd40644c77d51344de28279b0294218bdb3f6551",
+    "scripts/aw_m01fc_kushwaha_wheel_solar_window_scope.test.mjs": "db10026a33185c10cee29b76353b9d24ff3badeb",
+    "docs/aw_m02fe_kushwaha_wheel_air_water_cost_scope.json": "3a3936f7c56fc462f2033eb9473dde4d4612970f",
+    "docs/AW_M02FE_KUSHWAHA_WHEEL_AIR_WATER_COST_SCOPE.md": "eb02d4fc5141b651281c889783a9ed8f054ec027",
+    "scripts/aw_m02fe_kushwaha_wheel_air_water_cost_scope.test.mjs": "86115cfbea1f8901fb3eb467d63456be5d9da9c4",
+    "docs/aw_m03fi_ahmed_ac_reuse_capacity_duty_scope.json": "6e6a5a2fa5eb803cd07bd64d16d7c6d60463a17d",
+    "docs/AW_M03FI_AHMED_AC_REUSE_CAPACITY_DUTY_SCOPE.md": "ffba99f2384247148f39bf649cec07a75fde8361",
+    "scripts/aw_m03fi_ahmed_ac_reuse_capacity_duty_scope.test.mjs": "a4f6f9947ee3a58a737d74c796b9916ac5b320d1",
+    "docs/aw_m04ep_aleasawi_ac_condensate_range_gate.json": "bba760ac233499c77cee8cd59a6dabcbfce3cea9",
+    "docs/AW_M04EP_ALEASAWI_AC_CONDENSATE_RANGE_GATE.md": "e2198475d9f00dba7572f837e821795eebb45513",
+    "scripts/aw_m04ep_aleasawi_ac_condensate_range_gate.test.mjs": "2a8d227b24580b18b2dec172e71e329bfa928b5c",
+    "docs/aw_g03ef_homma_rice_heading_drought_scope.json": "67913a9a126e4a89b917d8804178d0d080c35a40",
+    "docs/AW_G03EF_HOMMA_RICE_HEADING_DROUGHT_SCOPE.md": "336a501e3051ef17afd996a686683f0871d7df5d",
+    "scripts/aw_g03ef_homma_rice_heading_drought_scope.test.mjs": "3c5d1a41382bc04bb55807c7362f54a68434c7cb"
   }
 }
