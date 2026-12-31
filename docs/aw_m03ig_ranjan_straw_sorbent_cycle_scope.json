@@ -1,0 +1,20 @@
+{
+  "id": "AW-M03IG",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Rahul Ranjan, Manraj Kaur, Himanshu Modi, Saurav Kumar, Prodyut Dhar",
+  "source": "https://doi.org/10.1016/j.jece.2026.124423",
+  "publisher": "Journal of Environmental Chemical Engineering 14(5):124423 (2026), publisher abstract/highlights",
+  "rights": "Factual paraphrase and original arithmetic only; reuse license not confirmed.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "uptake_g_g_at95rh": 2,
+  "cycle8_g_g": 1.99,
+  "loading_pct": 262,
+  "retention_proxy": 0.995,
+  "release_sun_pct": 51.7,
+  "release_simulated_pct": 76.5,
+  "release_gap_pp": 24.8,
+  "tank_l": null,
+  "accepted": null
+}

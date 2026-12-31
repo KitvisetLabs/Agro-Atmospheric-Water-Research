@@ -1,0 +1,22 @@
+{
+  "id": "AW-M04HN",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Pauline Nibert, Yi Wu, Muriel Joly, Pierre Amato et al.",
+  "source": "https://doi.org/10.5194/acp-26-6489-2026",
+  "publisher": "Atmospheric Chemistry and Physics 26:6489–6506 (2026), sections 3.2 and 3.5",
+  "rights": "Publisher open article; factual analysis only; exact license verify for reuse.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "cloud_samples": 26,
+  "trace_metals_target": 26,
+  "below_detection_count": 6,
+  "ca_start_umol_l": 62.3,
+  "ca_end_umol_l": 12.7,
+  "ca_decline_fraction": 0.7961476725521669,
+  "pb_max_nmol_l": 42.1,
+  "pb_mass_g_mol": 207.2,
+  "pb_ug_l": 8.72312,
+  "full_water_qualification": null,
+  "accepted": null
+}

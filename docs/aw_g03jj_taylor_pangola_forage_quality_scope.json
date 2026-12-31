@@ -1,0 +1,21 @@
+{
+  "id": "AW-G03JJ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "A. O. Taylor, R. M. Haslemore, M. N. McLeod",
+  "source": "https://doi.org/10.1080/00288233.1976.10420979",
+  "publisher": "New Zealand Journal of Agricultural Research 19(4):483–488 (1976), Table 1 p484",
+  "rights": "Factual paraphrase and original arithmetic only; reuse license not confirmed.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "leaf_single_pct": 95,
+  "leaf_season_pct": 85,
+  "leaf_dmd_pct": 71.3,
+  "stem_dmd_pct": 66.2,
+  "leaf_cp_pct": 15.3,
+  "stem_cp_pct": 10.8,
+  "conditional_single_cp_pct": 15.075,
+  "invalid_season_cp_proxy_pct": 14.625,
+  "actual_irrigation_dm_quality": null,
+  "accepted": null
+}

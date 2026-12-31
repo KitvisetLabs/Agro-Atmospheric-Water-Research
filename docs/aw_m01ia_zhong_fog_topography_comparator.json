@@ -1,0 +1,16 @@
+{
+  "id": "AW-M01IA",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Lieshuang Zhong, Hai Zhu, Yang Wu, Zhiguang Guo",
+  "source": "https://doi.org/10.1016/j.jcis.2018.04.061",
+  "publisher": "Journal of Colloid and Interface Science 525:234–242 (2018), publisher abstract",
+  "rights": "Factual paraphrase and original arithmetic only; reuse license not confirmed.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "bulgy_vs_pattern": 1.5,
+  "bulgy_vs_flat": 2.83,
+  "pattern_vs_flat": 1.8866666666666667,
+  "absolute_rate": null,
+  "accepted": null
+}

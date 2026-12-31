@@ -1,0 +1,31 @@
+{
+  "id": "AW-M02IC",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Delia S. Fainsan, Jerome A. Exito, Jose Niño D. Tabi, Jeremiah S. Fainsan et al.",
+  "source": "https://www.iaeng.org/publication/WCE2016/WCE2016_pp661-665.pdf#page=3",
+  "publisher": "World Congress on Engineering 2016 Vol II pp661–665, Table I",
+  "rights": "Factual paraphrase and original arithmetic only; reuse license not confirmed.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "ac_l_day": [
+    23.2,
+    22.8,
+    23.5,
+    23.6,
+    23.1
+  ],
+  "solar_l_day": [
+    23.5,
+    23.1,
+    23,
+    24,
+    22.9
+  ],
+  "ac_mean": 23.24,
+  "solar_mean": 23.3,
+  "difference_l_day": 0.06,
+  "relative_difference": 0.0025817555938038848,
+  "wall_kwh": null,
+  "accepted": null
+}

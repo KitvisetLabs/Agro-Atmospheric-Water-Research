@@ -2051,3 +2051,12 @@ Four original machine evidence packets and two additional agricultural service p
 - [AW-M04HM](docs/AW_M04HM_ADYANIS_POP_PHASE_MEDIAN_SCOPE.md) — original_machine; Environmental Science & Technology 60(18):13544–13554 (2026), publisher/author abstract; accepted null.
 - [AW-G03JG](docs/AW_G03JG_ZHANG_RATOON_HEAT_REVERSAL.md) — special_applied_agriculture; BMC Plant Biology 26:1316 (2026), abstract/results; accepted null.
 - [AW-G03JH](docs/AW_G03JH_TAYLOR_PANGOLA_COOL_SEASON_CONTINUATION.md) — special_applied_agriculture; New Zealand Journal of Agricultural Research 19(4):477–481 (1976), Table5 p480; accepted null.
+
+### R204 — independent machine and applied agricultural source gates
+Four original machine evidence packets and two additional agricultural service packets, no duplication; each retains separate evidence and acceptance null. R163 correction and R179–R203 discrepancies remain historical.
+- [AW-M01IA](docs/AW_M01IA_ZHONG_FOG_TOPOGRAPHY_COMPARATOR.md) — original_machine; Journal of Colloid and Interface Science 525:234–242 (2018), publisher abstract; accepted null.
+- [AW-M02IC](docs/AW_M02IC_FAINSAN_AC_SOLAR_MEAN_BOUNDARY.md) — original_machine; World Congress on Engineering 2016 Vol II pp661–665, Table I; accepted null.
+- [AW-M03IG](docs/AW_M03IG_RANJAN_STRAW_SORBENT_CYCLE_SCOPE.md) — original_machine; Journal of Environmental Chemical Engineering 14(5):124423 (2026), publisher abstract/highlights; accepted null.
+- [AW-M04HN](docs/AW_M04HN_NIBERT_CLOUD_CA_TIME_AND_METALS.md) — original_machine; Atmospheric Chemistry and Physics 26:6489–6506 (2026), sections 3.2 and 3.5; accepted null.
+- [AW-G03JI](docs/AW_G03JI_RAO_RICE_MATCHED_WATER_PRODUCTIVITY.md) — special_applied_agriculture; Resources 15(9):122 (2026), Tables 3,4,6; accepted null.
+- [AW-G03JJ](docs/AW_G03JJ_TAYLOR_PANGOLA_FORAGE_QUALITY_SCOPE.md) — special_applied_agriculture; New Zealand Journal of Agricultural Research 19(4):483–488 (1976), Table 1 p484; accepted null.
