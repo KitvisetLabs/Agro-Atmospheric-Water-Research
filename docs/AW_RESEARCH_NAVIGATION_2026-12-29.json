@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "a716c6f2216be6f41cea0363ed334aa235daa1ea",
-  "coverage": "1023 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "80b410e849f6bb1f91efe4b47de22cad9f3ccf8e",
+  "coverage": "1029 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -12439,6 +12439,84 @@
       ],
       "scripts": [
         "scripts/aw_g03hb_hendy_pangola_rain_season_interaction.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01GX",
+      "program": "AW-M01",
+      "document": "docs/AW_M01GX_GAO_WEAVE_PRIMARY_RATE_CITATION_RESIDUAL.md",
+      "records": [
+        "docs/aw_m01gx_gao_weave_primary_rate_citation_residual.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01gx_gao_weave_primary_rate_citation_residual.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02GZ",
+      "program": "AW-M02",
+      "document": "docs/AW_M02GZ_DHAMODHARAN_PRECOOL_CONDENSATE_SERVICE_SCOPE.md",
+      "records": [
+        "docs/aw_m02gz_dhamodharan_precool_condensate_service_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02gz_dhamodharan_precool_condensate_service_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03HD",
+      "program": "AW-M03",
+      "document": "docs/AW_M03HD_LOVIS_COATING_IDEAL_WATER_PRODUCTIVITY.md",
+      "records": [
+        "docs/aw_m03hd_lovis_coating_ideal_water_productivity.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03hd_lovis_coating_ideal_water_productivity.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04GK",
+      "program": "AW-M04",
+      "document": "docs/AW_M04GK_SCHELL_CLOUD_AGE_SIZE_REVERSAL.md",
+      "records": [
+        "docs/aw_m04gk_schell_cloud_age_size_reversal.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04gk_schell_cloud_age_size_reversal.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03HC",
+      "program": "AW-G03",
+      "document": "docs/AW_G03HC_REJESUS_RICE_PUMP_TIME_DISCHARGE_SCOPE.md",
+      "records": [
+        "docs/aw_g03hc_rejesus_rice_pump_time_discharge_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03hc_rejesus_rice_pump_time_discharge_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03HD",
+      "program": "AW-G03",
+      "document": "docs/AW_G03HD_PARADA_PANGOLA_LIVEWEIGHT_BEEF_SCOPE.md",
+      "records": [
+        "docs/aw_g03hd_parada_pangola_liveweight_beef_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03hd_parada_pangola_liveweight_beef_scope.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -34580,6 +34658,155 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01gx_gao_weave_primary_rate_citation_residual.json",
+      "blob": "0e6fd7eb00065bbe4cbecceff060c62213db76b9",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "primary_mg_cm2_h",
+        "later_citing_mg_cm2_h",
+        "source_difference_mg_cm2_h",
+        "conditional_rate_kg_m2_h",
+        "synthetic_area_cm2",
+        "conditional_sample_g_h",
+        "actual_field_rate",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02gz_dhamodharan_precool_condensate_service_scope.json",
+      "blob": "8177e76fee62ecde251b9286c14f2188537501e6",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "cooling_tr",
+        "condensate_l_h",
+        "conditional_l_h_per_tr",
+        "nominal_kw_per_tr",
+        "conditional_nominal_cooling_kw",
+        "ventilation_m3_h",
+        "control_volume_m3",
+        "conditional_ach",
+        "actual_electric_sec",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03hd_lovis_coating_ideal_water_productivity.json",
+      "blob": "7cab760d48697ed6df373803f2a5a26f3a3f3c64",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "ideal_l_kg_day",
+        "synthetic_sorbent_kg",
+        "conditional_ideal_l_day",
+        "synthetic_collected_fraction",
+        "synthetic_quality_fraction",
+        "conditional_qualified_l_day",
+        "actual_qualified_l_day",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04gk_schell_cloud_age_size_reversal.json",
+      "blob": "030766bf7d868854c51ad212401c9904189b28ce",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "collector_stages",
+        "synthetic_small_volume_share",
+        "synthetic_young_conc_mg_l",
+        "synthetic_aged_conc_mg_l",
+        "synthetic_young_pooled_mg_l",
+        "synthetic_aged_pooled_mg_l",
+        "actual_paired_assay",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03hc_rejesus_rice_pump_time_discharge_scope.json",
+      "blob": "4436bd4eb45599531330652a9f808f77387c7e91",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "source_time_reduction_fraction",
+        "synthetic_baseline_h",
+        "synthetic_awd_h",
+        "synthetic_baseline_l_h",
+        "synthetic_awd_l_h",
+        "synthetic_baseline_l",
+        "synthetic_awd_l",
+        "synthetic_changes_l",
+        "actual_irrigation_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03hd_parada_pangola_liveweight_beef_scope.json",
+      "blob": "fe62748f845f3e23684a3fd2f536929402154e5b",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "source_liveweight_gain_lb_ac",
+        "source_beef_lb_ac",
+        "conditional_product_ratio",
+        "source_stocking_steers_ac",
+        "source_finished_steers_ac_year",
+        "source_drafts",
+        "conditional_finished_per_draft_ac",
+        "actual_irrigation_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -37660,7 +37887,25 @@
     "scripts/aw_g03ha_quang_rice_block_drying_index_scope.test.mjs": "d962d5ae000b7adce9ee2c62b8a9d8bca3b61961",
     "docs/aw_g03hb_hendy_pangola_rain_season_interaction.json": "3a837a6e0b90b99598fc2d123110fc2d5d3fecb2",
     "docs/AW_G03HB_HENDY_PANGOLA_RAIN_SEASON_INTERACTION.md": "5fa70e10944de2e25fd29d8cedc8f6660dfb1873",
-    "scripts/aw_g03hb_hendy_pangola_rain_season_interaction.test.mjs": "c2dbf5a14e1c77a3959236cc47599b3ec2a67cf3"
+    "scripts/aw_g03hb_hendy_pangola_rain_season_interaction.test.mjs": "c2dbf5a14e1c77a3959236cc47599b3ec2a67cf3",
+    "docs/aw_m01gx_gao_weave_primary_rate_citation_residual.json": "0e6fd7eb00065bbe4cbecceff060c62213db76b9",
+    "docs/AW_M01GX_GAO_WEAVE_PRIMARY_RATE_CITATION_RESIDUAL.md": "f31576d2502f6809289ff08bf7cfbf10c1bd1aed",
+    "scripts/aw_m01gx_gao_weave_primary_rate_citation_residual.test.mjs": "814f6a596646de10f746ff8e744e01e0ed6723c6",
+    "docs/aw_m02gz_dhamodharan_precool_condensate_service_scope.json": "8177e76fee62ecde251b9286c14f2188537501e6",
+    "docs/AW_M02GZ_DHAMODHARAN_PRECOOL_CONDENSATE_SERVICE_SCOPE.md": "4f8e58becd58cd3562fc26ed6b16b77dc8d6b960",
+    "scripts/aw_m02gz_dhamodharan_precool_condensate_service_scope.test.mjs": "c5764bc914c0a39fe91a2d0d24ead58910d6fa9a",
+    "docs/aw_m03hd_lovis_coating_ideal_water_productivity.json": "7cab760d48697ed6df373803f2a5a26f3a3f3c64",
+    "docs/AW_M03HD_LOVIS_COATING_IDEAL_WATER_PRODUCTIVITY.md": "9c76b6b4fb05003f4f6eba519ffe0fb833dd300a",
+    "scripts/aw_m03hd_lovis_coating_ideal_water_productivity.test.mjs": "2a9752a561d86faddc4d1ea187dfaf0642119f6e",
+    "docs/aw_m04gk_schell_cloud_age_size_reversal.json": "030766bf7d868854c51ad212401c9904189b28ce",
+    "docs/AW_M04GK_SCHELL_CLOUD_AGE_SIZE_REVERSAL.md": "174aecf83413e3fd4abed75cf6a3302a065e37e8",
+    "scripts/aw_m04gk_schell_cloud_age_size_reversal.test.mjs": "5028a34ef42db251c97a3f85e7524a0d672844b0",
+    "docs/aw_g03hc_rejesus_rice_pump_time_discharge_scope.json": "4436bd4eb45599531330652a9f808f77387c7e91",
+    "docs/AW_G03HC_REJESUS_RICE_PUMP_TIME_DISCHARGE_SCOPE.md": "0570df9e64dbae424ea3e14af11be771e93f89d7",
+    "scripts/aw_g03hc_rejesus_rice_pump_time_discharge_scope.test.mjs": "03e94c868bfb2e138c84193b17513565f23c6a5a",
+    "docs/aw_g03hd_parada_pangola_liveweight_beef_scope.json": "fe62748f845f3e23684a3fd2f536929402154e5b",
+    "docs/AW_G03HD_PARADA_PANGOLA_LIVEWEIGHT_BEEF_SCOPE.md": "1ef527255d42d9319d95f78dd0c1b12610594b28",
+    "scripts/aw_g03hd_parada_pangola_liveweight_beef_scope.test.mjs": "0fb83920e78542b643175dbb1ddf3fc892922faf"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -37992,6 +38237,19 @@
     "special_applied_agriculture": [
       "AW-G03HA",
       "AW-G03HB"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r175": {
+    "original_machine": [
+      "AW-M01GX",
+      "AW-M02GZ",
+      "AW-M03HD",
+      "AW-M04GK"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03HC",
+      "AW-G03HD"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
