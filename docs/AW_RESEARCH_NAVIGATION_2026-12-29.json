@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "7cc1e14babc3a25dfff97902043b85df3dcc7432",
-  "coverage": "841 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "a1bb0244262427d25c914f381468934bb19ced1e",
+  "coverage": "846 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -10106,6 +10106,66 @@
       ],
       "scripts": [
         "scripts/aw_g03ev_sriphirom_kalasin_water_profit_baseline.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01FS",
+      "program": "AW-M01",
+      "document": "docs/AW_M01FS_CARRERA_GALTE_FIELD_CATCHMENT_SCOPE.md",
+      "records": [
+        "docs/aw_m01fs_carrera_galte_field_catchment_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01fs_carrera_galte_field_catchment_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02FU",
+      "program": "AW-M02",
+      "document": "docs/AW_M02FU_SOUZA_CAMPUS_CONDENSATE_PAYBACK_SCOPE.md",
+      "records": [
+        "docs/aw_m02fu_souza_campus_condensate_payback_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02fu_souza_campus_condensate_payback_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03FY",
+      "program": "AW-M03",
+      "document": "docs/AW_M03FY_SLEITI_CAPTURE_RELEASE_COLLECTION.md",
+      "records": [
+        "docs/aw_m03fy_sleiti_capture_release_collection.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03fy_sleiti_capture_release_collection.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04FF",
+      "program": "AW-M04",
+      "document": "docs/AW_M04FF_WANG_SEJILA_ION_LOAD_FOG_V_RAIN.md",
+      "records": [
+        "docs/aw_m04ff_wang_sejila_ion_load_fog_v_rain.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04ff_wang_sejila_ion_load_fog_v_rain.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03EW",
+      "program": "AW-G03",
+      "document": "docs/AW_G03EW_ISUWAN_RICE_SOIL_HETEROGENEOUS_DENOMINATOR.md",
+      "records": [
+        "docs/aw_g03ew_isuwan_rice_soil_heterogeneous_denominator.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03ew_isuwan_rice_soil_heterogeneous_denominator.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -27644,6 +27704,141 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01fs_carrera_galte_field_catchment_scope.json",
+      "blob": "6f27c395fe02a233886063817631767b3c81a757",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "source_scope",
+        "altitude_above_m",
+        "annual_rain_mm",
+        "annual_ET_mm",
+        "reported_collector_L_m2_day",
+        "reported_modelled_demand_share_pct",
+        "synthetic_demand_L",
+        "synthetic_supply_L",
+        "actual_qualified_crop_delivery",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02fu_souza_campus_condensate_payback_scope.json",
+      "blob": "f19c389544628e0459f68029ad10697f3e6be016",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "capital_BRL_2020",
+        "modelled_daily_m3",
+        "days_month",
+        "modelled_monthly_m3",
+        "saving_BRL_month",
+        "source_discounted_payback_months",
+        "conditional_simple_payback",
+        "conditional_avoided_BRL_m3",
+        "source_saving_share_pct",
+        "source_scenario_payback_endpoints",
+        "actual_field_LCOW",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03fy_sleiti_capture_release_collection.json",
+      "blob": "8cf88b5f5d9ae59bee0bfc41583da242d7761d8f",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "pdf",
+        "RH_pct",
+        "ambient_C",
+        "flux_W_m2",
+        "silica_g",
+        "captured_g",
+        "released_g",
+        "collected_g",
+        "conditional_capture_to_collected",
+        "conditional_release_to_collected",
+        "conditional_collected_g_kg",
+        "reported_abstract_daily_mL",
+        "actual_wall_energy",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04ff_wang_sejila_ion_load_fog_v_rain.json",
+      "blob": "133aa1ab015743a372dd26be3b3c4f7d618f02c3",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "start",
+        "end",
+        "elevation_m",
+        "measured_ions_count",
+        "dominant_cation",
+        "reported_fog_mean_cation_meq_L",
+        "reported_rain_mean_cation_meq_L",
+        "conditional_cation_ratio",
+        "synthetic_volume_fog_L",
+        "synthetic_volume_rain_L",
+        "synthetic_load_fog_meq",
+        "synthetic_load_rain_meq",
+        "actual_local_water_quality",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03ew_isuwan_rice_soil_heterogeneous_denominator.json",
+      "blob": "6869d6084979d4d1728ac88ab9cbd3ba16b7b234",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "rice",
+        "soil",
+        "reported_saving_pct",
+        "reported_WUE_improve_pct",
+        "synthetic_equal_baseline_L",
+        "synthetic_AWD_L",
+        "conditional_equal_baseline_saving_pct",
+        "actual_Pangola_or_AWG_L",
+        "accepted",
+        "publisher_url"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -30178,6 +30373,21 @@
     "scripts/aw_m04fe_xu_yangtze_fog_metal_share_not_concentration.test.mjs": "85feb6f5e240df310f96996d820187142825dec8",
     "docs/aw_g03ev_sriphirom_kalasin_water_profit_baseline.json": "5a381311d5f3553a4191a013dcfd97266110f22f",
     "docs/AW_G03EV_SRIPHIROM_KALASIN_WATER_PROFIT_BASELINE.md": "092630e6c0c878ed50bb5253dd3e478daa89d3bc",
-    "scripts/aw_g03ev_sriphirom_kalasin_water_profit_baseline.test.mjs": "428cfd3587cef4742cf9a0e25e70eb64eb891d46"
+    "scripts/aw_g03ev_sriphirom_kalasin_water_profit_baseline.test.mjs": "428cfd3587cef4742cf9a0e25e70eb64eb891d46",
+    "docs/aw_m01fs_carrera_galte_field_catchment_scope.json": "6f27c395fe02a233886063817631767b3c81a757",
+    "docs/AW_M01FS_CARRERA_GALTE_FIELD_CATCHMENT_SCOPE.md": "678d2d6179c098eaf449715fd816393211ff63c1",
+    "scripts/aw_m01fs_carrera_galte_field_catchment_scope.test.mjs": "4d342dc3ac731186d324a306ba50f25ab38f36c8",
+    "docs/aw_m02fu_souza_campus_condensate_payback_scope.json": "f19c389544628e0459f68029ad10697f3e6be016",
+    "docs/AW_M02FU_SOUZA_CAMPUS_CONDENSATE_PAYBACK_SCOPE.md": "52f55d310c2a873ab55f90c2cef46dfd75715a85",
+    "scripts/aw_m02fu_souza_campus_condensate_payback_scope.test.mjs": "59ae2b9f45d2303069d716a26b99d146643d4089",
+    "docs/aw_m03fy_sleiti_capture_release_collection.json": "8cf88b5f5d9ae59bee0bfc41583da242d7761d8f",
+    "docs/AW_M03FY_SLEITI_CAPTURE_RELEASE_COLLECTION.md": "c981b8042c234f85373f53669b715f0c53c8b402",
+    "scripts/aw_m03fy_sleiti_capture_release_collection.test.mjs": "93a283f77168b4fd41065a6550f73a3e8d94be61",
+    "docs/aw_m04ff_wang_sejila_ion_load_fog_v_rain.json": "133aa1ab015743a372dd26be3b3c4f7d618f02c3",
+    "docs/AW_M04FF_WANG_SEJILA_ION_LOAD_FOG_V_RAIN.md": "92c82fb3562803e4d59275ea3fe5f73115ffe3d1",
+    "scripts/aw_m04ff_wang_sejila_ion_load_fog_v_rain.test.mjs": "f593955429348ef8bdd9acbcdac3118f960e239e",
+    "docs/aw_g03ew_isuwan_rice_soil_heterogeneous_denominator.json": "6869d6084979d4d1728ac88ab9cbd3ba16b7b234",
+    "docs/AW_G03EW_ISUWAN_RICE_SOIL_HETEROGENEOUS_DENOMINATOR.md": "b3f44db44453ce1eff4f9790bddeed322e9d5250",
+    "scripts/aw_g03ew_isuwan_rice_soil_heterogeneous_denominator.test.mjs": "0d18e7de90e3643ecba139bd7f8d79291174628a"
   }
 }
