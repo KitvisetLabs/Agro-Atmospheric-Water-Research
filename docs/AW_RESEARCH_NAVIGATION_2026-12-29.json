@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "0d753ca8c7d65ef8b589e54879e81d61e6c8b89b",
-  "coverage": "1125 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "7ddbbf71b5187104efe43324239bebce4422b77a",
+  "coverage": "1131 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -13765,6 +13765,84 @@
       ],
       "scripts": [
         "scripts/aw_g03ij_chevallier_pangola_total_water_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01HO",
+      "program": "AW-M01",
+      "document": "docs/AW_M01HO_ZAREI_FOG_DEW_FEED_BOUND.md",
+      "records": [
+        "docs/aw_m01ho_zarei_fog_dew_feed_bound.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01ho_zarei_fog_dew_feed_bound.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02HQ",
+      "program": "AW-M02",
+      "document": "docs/AW_M02HQ_SUMERU_CONDENSATE_SUBCOOLING_BOUND.md",
+      "records": [
+        "docs/aw_m02hq_sumeru_condensate_subcooling_bound.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02hq_sumeru_condensate_subcooling_bound.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03HU",
+      "program": "AW-M03",
+      "document": "docs/AW_M03HU_YAN_LIGNIN_INTERLAYER_AREA.md",
+      "records": [
+        "docs/aw_m03hu_yan_lignin_interlayer_area.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03hu_yan_lignin_interlayer_area.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04HB",
+      "program": "AW-M04",
+      "document": "docs/AW_M04HB_SUN_CLOUD_WSOC_PHASE_DENOMINATORS.md",
+      "records": [
+        "docs/aw_m04hb_sun_cloud_wsoc_phase_denominators.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04hb_sun_cloud_wsoc_phase_denominators.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03IK",
+      "program": "AW-G03",
+      "document": "docs/AW_G03IK_CHANDRA_RICE_DAYS_NOT_VOLUME.md",
+      "records": [
+        "docs/aw_g03ik_chandra_rice_days_not_volume.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03ik_chandra_rice_days_not_volume.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03IL",
+      "program": "AW-G03",
+      "document": "docs/AW_G03IL_RODRIGUEZ_PANGOLA_RAINFALL_RESIDUAL.md",
+      "records": [
+        "docs/aw_g03il_rodriguez_pangola_rainfall_residual.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03il_rodriguez_pangola_rainfall_residual.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -38448,6 +38526,155 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01ho_zarei_fog_dew_feed_bound.json",
+      "blob": "30a4418fd1c207196bf41f07439ebf857695dade",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "dew_mg_cm2_h",
+        "fog_mg_cm2_h",
+        "dew_efficiency",
+        "fog_efficiency",
+        "local_flux",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02hq_sumeru_condensate_subcooling_bound.json",
+      "blob": "239c71de738417158957a5adb928b1566701f929",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "pdf",
+        "capacity_gain",
+        "power_reduction",
+        "cop_gain_printed",
+        "capacity_delta_w",
+        "outlet_temp_delta_c",
+        "discharge_delta_c",
+        "nominal_compressor_kw",
+        "actual_net_water_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03hu_yan_lignin_interlayer_area.json",
+      "blob": "f5a2a2097d609614ad26084f315b484ef5ac33ce",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "uptake_g_g",
+        "uptake_relative",
+        "thermal_efficiency",
+        "indoor_yield_ratio",
+        "outdoor_g",
+        "outdoor_cycles",
+        "outdoor_ml_m2",
+        "outdoor_gain",
+        "actual_local_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04hb_sun_cloud_wsoc_phase_denominators.json",
+      "blob": "d71c117d03fb23924d626db6b7c69c552418e238",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "dataset_doi",
+        "cloud_mg_c_l",
+        "aerosol_ug_c_m3",
+        "characteristic_molecules",
+        "synthetic_liquid_l",
+        "raw_dataset_retrieved",
+        "local_quality",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03ik_chandra_rice_days_not_volume.json",
+      "blob": "1e89b52ce4ec9ed55de8c6ad8a8118998bdcbe12",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "encourage_days",
+        "encourage_yield_kg_ha",
+        "n_days",
+        "n_yield",
+        "stream_days",
+        "stream_n",
+        "actual_water_volume",
+        "actual_awg_increment",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03il_rodriguez_pangola_rainfall_residual.json",
+      "blob": "55df2876d8f1029cf29c0e2670795f371ea85274",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "rain_y1_mm",
+        "rain_y2_mm",
+        "printed_totals_mm",
+        "printed_mean_mm",
+        "pangola_yields_kg_ha_year",
+        "printed_mean_yield",
+        "adjacent_estimate",
+        "actual_irrigation_mm",
+        "actual_awg_increment",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -41834,7 +42061,25 @@
     "scripts/aw_g03ii_wu_drip_rice_irrigation_match.test.mjs": "502b2c50eb3d6dbd23b4550e4c11c2fdb289788f",
     "docs/aw_g03ij_chevallier_pangola_total_water_scope.json": "d3f754a3534e6d2302766bf7247ee97343922fd4",
     "docs/AW_G03IJ_CHEVALLIER_PANGOLA_TOTAL_WATER_SCOPE.md": "a889224614079de6fa5649b451d7a2c113694d31",
-    "scripts/aw_g03ij_chevallier_pangola_total_water_scope.test.mjs": "d7ce89f65c528418d34ac13274b90acaab079b9a"
+    "scripts/aw_g03ij_chevallier_pangola_total_water_scope.test.mjs": "d7ce89f65c528418d34ac13274b90acaab079b9a",
+    "docs/aw_m01ho_zarei_fog_dew_feed_bound.json": "30a4418fd1c207196bf41f07439ebf857695dade",
+    "docs/AW_M01HO_ZAREI_FOG_DEW_FEED_BOUND.md": "d3f51f2eb2c3159aef93247f78c3312500a58c10",
+    "scripts/aw_m01ho_zarei_fog_dew_feed_bound.test.mjs": "fcd3e5681b620436f608bca63b40ef293f6f1171",
+    "docs/aw_m02hq_sumeru_condensate_subcooling_bound.json": "239c71de738417158957a5adb928b1566701f929",
+    "docs/AW_M02HQ_SUMERU_CONDENSATE_SUBCOOLING_BOUND.md": "7e6c1145697d7783da3b3e8b1133e8df2ae79c53",
+    "scripts/aw_m02hq_sumeru_condensate_subcooling_bound.test.mjs": "aa4697b2ad99dcdc7a8840779e14737fdafb0dc1",
+    "docs/aw_m03hu_yan_lignin_interlayer_area.json": "f5a2a2097d609614ad26084f315b484ef5ac33ce",
+    "docs/AW_M03HU_YAN_LIGNIN_INTERLAYER_AREA.md": "6d74ba4e9480efb62322bd2ee0fe3b9a1dfcd30f",
+    "scripts/aw_m03hu_yan_lignin_interlayer_area.test.mjs": "dd2274dceaaf3b0638b7b5a95c09fdc6d032a950",
+    "docs/aw_m04hb_sun_cloud_wsoc_phase_denominators.json": "d71c117d03fb23924d626db6b7c69c552418e238",
+    "docs/AW_M04HB_SUN_CLOUD_WSOC_PHASE_DENOMINATORS.md": "93580400e89eee2e2ee83ca4b7d56eff3aa3e4e2",
+    "scripts/aw_m04hb_sun_cloud_wsoc_phase_denominators.test.mjs": "6379767a03a72823961bc8eb1f127962b9f5ca5f",
+    "docs/aw_g03ik_chandra_rice_days_not_volume.json": "1e89b52ce4ec9ed55de8c6ad8a8118998bdcbe12",
+    "docs/AW_G03IK_CHANDRA_RICE_DAYS_NOT_VOLUME.md": "72f5e671702d40359c40b1d1143e0ed2c7618a46",
+    "scripts/aw_g03ik_chandra_rice_days_not_volume.test.mjs": "1da60ca88d6b502e9e0a99667b27fcbc8e7e32d2",
+    "docs/aw_g03il_rodriguez_pangola_rainfall_residual.json": "55df2876d8f1029cf29c0e2670795f371ea85274",
+    "docs/AW_G03IL_RODRIGUEZ_PANGOLA_RAINFALL_RESIDUAL.md": "956718c17f9e816f74ea5a485af916e99cf4ecde",
+    "scripts/aw_g03il_rodriguez_pangola_rainfall_residual.test.mjs": "eebfa7d12a737b836ec7b64fea997d45e3b50102"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -42387,6 +42632,19 @@
     "special_applied_agriculture": [
       "AW-G03II",
       "AW-G03IJ"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r192": {
+    "original_machine": [
+      "AW-M01HO",
+      "AW-M02HQ",
+      "AW-M03HU",
+      "AW-M04HB"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03IK",
+      "AW-G03IL"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
