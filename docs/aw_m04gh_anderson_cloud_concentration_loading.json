@@ -1,0 +1,33 @@
+{
+  "id": "AW-M04GH",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Anderson, Baumgardner, Mohnen and Bowser (1999)",
+  "source": "https://www.sciencedirect.com/science/article/abs/pii/S1352231099001934",
+  "publisher": "Atmospheric Environment primary abstract DOI 10.1016/S1352-2310(99)00193-4",
+  "rights": "Factual paraphrase only; reuse license not established; no article text or figures reproduced.",
+  "access": "2026-12-31 ICT",
+  "partition": "original_machine",
+  "sites": 3,
+  "years": [
+    1994,
+    1995,
+    1996,
+    1997
+  ],
+  "possible_site_year_cells": 12,
+  "synthetic_lwc_g_m3": [
+    0.1,
+    0.2
+  ],
+  "synthetic_ion_mg_l": [
+    10,
+    5
+  ],
+  "synthetic_air_loading_mg_m3": [
+    0.001,
+    0.001
+  ],
+  "actual_assay": null,
+  "accepted": null
+}

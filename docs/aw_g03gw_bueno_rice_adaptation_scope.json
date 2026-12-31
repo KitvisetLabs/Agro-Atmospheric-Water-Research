@@ -1,0 +1,33 @@
+{
+  "id": "AW-G03GW",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Bueno, Bucourt, Kobayashi, Inubushi and Lafarge (2010)",
+  "source": "https://www.sciencedirect.com/science/article/abs/pii/S0378377410002829",
+  "publisher": "Agricultural Water Management primary abstract DOI 10.1016/j.agwat.2010.08.015",
+  "rights": "Factual paraphrase only; reuse license not established; no article text or figures reproduced.",
+  "access": "2026-12-31 ICT",
+  "partition": "special_applied_agriculture",
+  "genotypes": 10,
+  "adapted": 2,
+  "threshold_kpa": -30,
+  "loss_pct_2006": [
+    9,
+    13
+  ],
+  "loss_pct_2008": [
+    6,
+    17
+  ],
+  "synthetic_reference_kg": 1000,
+  "synthetic_2006_kg": [
+    910,
+    870
+  ],
+  "synthetic_2008_kg": [
+    940,
+    830
+  ],
+  "irrigation_l": null,
+  "accepted": null
+}

@@ -1,0 +1,19 @@
+{
+  "id": "AW-M01GU",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Yu et al. (2021)",
+  "source": "https://www.jmst.org/EN/article/downloadArticleFile.do?attachType=PDF&id=29446#page=7",
+  "publisher": "JMST primary PDF, DOI 10.1016/j.jmst.2020.05.054; §2.3 and Fig.6/eq.7",
+  "rights": "Factual paraphrase only; reuse license not established; no article text or figures reproduced.",
+  "access": "2026-12-31 ICT",
+  "partition": "original_machine",
+  "rate_mg_h_cm2": 1432.7,
+  "sample_cm2": 9,
+  "humidifier_ml_h": 300,
+  "conditional_sample_g_h": 12.8943,
+  "conditional_ratio": 0.042981,
+  "actual_efficiency": null,
+  "installed_cost": null,
+  "accepted": null
+}

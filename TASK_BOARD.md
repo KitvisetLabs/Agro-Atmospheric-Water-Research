@@ -1763,3 +1763,12 @@ Four original machine evidence packets and two additional agricultural service p
 - [AW-M04GG](docs/AW_M04GG_FOG_DUPLICATE_SAMPLES_AND_PH_SCOPE.md) — original_machine; Atmospheric Environment 29(17):2235–2252, indexed publisher abstract; accepted null.
 - [AW-G03GU](docs/AW_G03GU_RICE_SANDY_LOAM_WATER_YIELD_TRADEOFF.md) — special_applied_agriculture; IJAT 9(6):1545–1560, Table4a and methods; accepted null.
 - [AW-G03GV](docs/AW_G03GV_PANGOLA_SEASONAL_FERTILIZER_SOURCE_CONFLICT.md) — special_applied_agriculture; INIAP thesis summary Spanish p53/English p56, metadata handle 41000/567; accepted null.
+
+### R172 — independent machine and applied agricultural source gates
+Four original machine evidence packets and two additional agricultural service packets, no duplication; each retains separate evidence and acceptance null.
+- [AW-M01GU](docs/AW_M01GU_YU_FOG_NET_SAMPLE_BOUNDARY.md) — original_machine; JMST primary PDF, DOI 10.1016/j.jmst.2020.05.054; §2.3 and Fig.6/eq.7; accepted null.
+- [AW-M02GW](docs/AW_M02GW_SENSOY_DEFROST_REUSE_BOUNDARY.md) — original_machine; Applied Thermal Engineering primary abstract DOI 10.1016/j.applthermaleng.2025.126315; accepted null.
+- [AW-M03HA](docs/AW_M03HA_VIVEKH_SORBENT_CYCLE_SCOPE.md) — original_machine; Applied Energy primary abstract DOI 10.1016/j.apenergy.2020.115428; accepted null.
+- [AW-M04GH](docs/AW_M04GH_ANDERSON_CLOUD_CONCENTRATION_LOADING.md) — original_machine; Atmospheric Environment primary abstract DOI 10.1016/S1352-2310(99)00193-4; accepted null.
+- [AW-G03GW](docs/AW_G03GW_BUENO_RICE_ADAPTATION_SCOPE.md) — special_applied_agriculture; Agricultural Water Management primary abstract DOI 10.1016/j.agwat.2010.08.015; accepted null.
+- [AW-G03GX](docs/AW_G03GX_JONES_PANGOLA_IRRIGATION_EXTRAPOLATION.md) — special_applied_agriculture; CSIRO Australian Journal of Experimental Agriculture primary abstract pp599–605; accepted null.

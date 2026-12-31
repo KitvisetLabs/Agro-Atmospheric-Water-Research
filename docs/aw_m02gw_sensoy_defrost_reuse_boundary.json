@@ -1,0 +1,20 @@
+{
+  "id": "AW-M02GW",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Şensoy et al. (2025)",
+  "source": "https://www.sciencedirect.com/science/article/abs/pii/S135943112500907X",
+  "publisher": "Applied Thermal Engineering primary abstract DOI 10.1016/j.applthermaleng.2025.126315",
+  "rights": "Factual paraphrase only; reuse license not established; no article text or figures reproduced.",
+  "access": "2026-12-31 ICT",
+  "partition": "original_machine",
+  "saving_pct": 29.52,
+  "maximum_cop": 3.1,
+  "synthetic_baseline_kwh": 100,
+  "synthetic_after_kwh": 70.48,
+  "synthetic_defrost_l": 5,
+  "synthetic_rehumidified_l": 5,
+  "net_l": 0,
+  "actual_net_l": null,
+  "accepted": null
+}

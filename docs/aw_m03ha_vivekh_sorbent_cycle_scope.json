@@ -1,0 +1,37 @@
+{
+  "id": "AW-M03HA",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Vivekh, Bui, Islam, Zaw and Chua (2020)",
+  "source": "https://www.sciencedirect.com/science/article/abs/pii/S0306261920309405",
+  "publisher": "Applied Energy primary abstract DOI 10.1016/j.apenergy.2020.115428",
+  "rights": "Factual paraphrase only; reuse license not established; no article text or figures reproduced.",
+  "access": "2026-12-31 ICT",
+  "partition": "original_machine",
+  "sorption_factor": [
+    4,
+    8
+  ],
+  "duration_min": [
+    15,
+    5
+  ],
+  "regeneration_c": [
+    40,
+    50
+  ],
+  "prior_regeneration_c": [
+    60,
+    80
+  ],
+  "synthetic_hour_counts": [
+    4,
+    12
+  ],
+  "synthetic_relative": [
+    1.3333333333333333,
+    2.6666666666666665
+  ],
+  "actual_yield": null,
+  "accepted": null
+}

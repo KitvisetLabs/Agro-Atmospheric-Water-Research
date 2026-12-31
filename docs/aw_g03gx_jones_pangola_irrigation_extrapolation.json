@@ -1,0 +1,27 @@
+{
+  "id": "AW-G03GX",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "R. J. Jones (1990)",
+  "source": "https://doi.org/10.1071/EA9900599",
+  "publisher": "CSIRO Australian Journal of Experimental Agriculture primary abstract pp599–605",
+  "rights": "Factual paraphrase only; reuse license not established; no article text or figures reproduced.",
+  "access": "2026-12-31 ICT",
+  "partition": "special_applied_agriculture",
+  "nitrogen_range_kg_ha_yr": [
+    90,
+    350
+  ],
+  "stocking_range_steers_ha": [
+    5.2,
+    12.6
+  ],
+  "modeled_unconstrained_gain_kg_ha_yr": 1266,
+  "modeled_unconstrained_n": 420,
+  "modeled_inrange_gain_kg_ha_yr": 1233,
+  "modeled_inrange_n": 350,
+  "modeled_gain_difference": 33,
+  "modeled_n_extrapolation": 70,
+  "actual_irrigation_l": null,
+  "accepted": null
+}
