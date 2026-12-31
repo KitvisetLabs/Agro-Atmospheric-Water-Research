@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "ed2a8404153465f08f2435a11d0fee5b16676efe",
-  "coverage": "1167 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "6f99f2260a350f1c36945bfa138119c1a1cdb987",
+  "coverage": "1173 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -14311,6 +14311,84 @@
       ],
       "scripts": [
         "scripts/aw_g03ix_luh_pangola_hsinhua_cut_count.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01HV",
+      "program": "AW-M01",
+      "document": "docs/AW_M01HV_ZENG_DUAL_GRADIENT_TEXTILE_RATE.md",
+      "records": [
+        "docs/aw_m01hv_zeng_dual_gradient_textile_rate.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01hv_zeng_dual_gradient_textile_rate.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02HX",
+      "program": "AW-M02",
+      "document": "docs/AW_M02HX_AHMED_BAHRAIN_MONTH_ROWS.md",
+      "records": [
+        "docs/aw_m02hx_ahmed_bahrain_month_rows.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02hx_ahmed_bahrain_month_rows.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03IB",
+      "program": "AW-M03",
+      "document": "docs/AW_M03IB_SCHWENG_SULFONATE_ENDPOINTS.md",
+      "records": [
+        "docs/aw_m03ib_schweng_sulfonate_endpoints.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03ib_schweng_sulfonate_endpoints.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04HI",
+      "program": "AW-M04",
+      "document": "docs/AW_M04HI_ECKARDT_NAMIB_EVENT_DENOMINATOR.md",
+      "records": [
+        "docs/aw_m04hi_eckardt_namib_event_denominator.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04hi_eckardt_namib_event_denominator.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03IY",
+      "program": "AW-G03",
+      "document": "docs/AW_G03IY_WANG_RICE_CRAB_WATER_PARTITIONS.md",
+      "records": [
+        "docs/aw_g03iy_wang_rice_crab_water_partitions.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03iy_wang_rice_crab_water_partitions.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03IZ",
+      "program": "AW-G03",
+      "document": "docs/AW_G03IZ_LUH_HWALIEN_FRESH_CUT_SCOPE.md",
+      "records": [
+        "docs/aw_g03iz_luh_hwalien_fresh_cut_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03iz_luh_hwalien_fresh_cut_scope.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -40008,6 +40086,148 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01hv_zeng_dual_gradient_textile_rate.json",
+      "blob": "83cbb980d5e21e09bad69534f786867823bbc5a2",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "rate_mg_cm2_h",
+        "converted_kg_m2_h",
+        "field_flux",
+        "wall_energy",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02hx_ahmed_bahrain_month_rows.json",
+      "blob": "2b6046d1ad048a78649f074f964fb54318ad74a5",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "months_2017",
+        "rows_2018_table1",
+        "oct_2018_table3",
+        "printed_mean",
+        "rated_TR",
+        "actual_runtime",
+        "wall_energy",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03ib_schweng_sulfonate_endpoints.json",
+      "blob": "50f93a2581856619a875dab4e30f55f98f66cd80",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "table2_90rh",
+        "abstract_90rh",
+        "kinetics_90rh",
+        "kinetics_hours",
+        "table2_30rh",
+        "cycles",
+        "cycle_rh",
+        "liquid_yield",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04hi_eckardt_namib_event_denominator.json",
+      "blob": "815fa3afa4b5c3c9e8f569ec896eb038f5f11f05",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "samples",
+        "events",
+        "prior_roof_samples",
+        "prior_rain_gauge_samples",
+        "study_interval",
+        "continuous",
+        "actual_qualified",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03iy_wang_rice_crab_water_partitions.json",
+      "blob": "d20ca30d4b8f6e8326c2cc8ee26a31b091936aa4",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "years",
+        "rice_reduction",
+        "crab_reduction",
+        "carbon_reduction",
+        "carbon_per_value_reduction",
+        "baseline_rice_fraction",
+        "local_AWG_supply",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03iz_luh_hwalien_fresh_cut_scope.json",
+      "blob": "6cdc753261301e29d3c6b19703f94d2d32c1f4d6",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "green_kg_ha",
+        "cuts",
+        "para_green_kg_ha",
+        "first_cut",
+        "last_cut",
+        "dry_matter",
+        "irrigation_depth",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -43520,7 +43740,25 @@
     "scripts/aw_g03iw_han_rice_crab_chain_baseline.test.mjs": "82911eb0ce8ebb6cd86186bb7069f15507aacb8f",
     "docs/aw_g03ix_luh_pangola_hsinhua_cut_count.json": "ba746940cd8bcabd1703d567954def9e8fc52ad4",
     "docs/AW_G03IX_LUH_PANGOLA_HSINHUA_CUT_COUNT.md": "d1cdeb452c16dc51539584133f603806b7bb4294",
-    "scripts/aw_g03ix_luh_pangola_hsinhua_cut_count.test.mjs": "db1cfe844d5b2eac8a7892f9a86b3d5e51b12309"
+    "scripts/aw_g03ix_luh_pangola_hsinhua_cut_count.test.mjs": "db1cfe844d5b2eac8a7892f9a86b3d5e51b12309",
+    "docs/aw_m01hv_zeng_dual_gradient_textile_rate.json": "83cbb980d5e21e09bad69534f786867823bbc5a2",
+    "docs/AW_M01HV_ZENG_DUAL_GRADIENT_TEXTILE_RATE.md": "de19ab78f87fd78594ba820c4ab95e54485feab2",
+    "scripts/aw_m01hv_zeng_dual_gradient_textile_rate.test.mjs": "aa0ba973b670d5eb5acbb6b07cb4b7e80d2993cc",
+    "docs/aw_m02hx_ahmed_bahrain_month_rows.json": "2b6046d1ad048a78649f074f964fb54318ad74a5",
+    "docs/AW_M02HX_AHMED_BAHRAIN_MONTH_ROWS.md": "d716388eee41f572df2e99846fbd4287a7052cbe",
+    "scripts/aw_m02hx_ahmed_bahrain_month_rows.test.mjs": "afffc7a50431272dc96794fc8d7a4e99f5c44913",
+    "docs/aw_m03ib_schweng_sulfonate_endpoints.json": "50f93a2581856619a875dab4e30f55f98f66cd80",
+    "docs/AW_M03IB_SCHWENG_SULFONATE_ENDPOINTS.md": "d715ac432a9f3c670ba960d9c488ade951669ed5",
+    "scripts/aw_m03ib_schweng_sulfonate_endpoints.test.mjs": "4b235a213d94b3adf49c7e71704aab640edcbd2a",
+    "docs/aw_m04hi_eckardt_namib_event_denominator.json": "815fa3afa4b5c3c9e8f569ec896eb038f5f11f05",
+    "docs/AW_M04HI_ECKARDT_NAMIB_EVENT_DENOMINATOR.md": "4516a0c26fd4390e7ca5b8e42567d990526a9de0",
+    "scripts/aw_m04hi_eckardt_namib_event_denominator.test.mjs": "a13dac8e3aa76c6afc7632b937ba6998a95532ea",
+    "docs/aw_g03iy_wang_rice_crab_water_partitions.json": "d20ca30d4b8f6e8326c2cc8ee26a31b091936aa4",
+    "docs/AW_G03IY_WANG_RICE_CRAB_WATER_PARTITIONS.md": "00cf4bd4566183e7e731b3ade37c3ec6dc5fc74e",
+    "scripts/aw_g03iy_wang_rice_crab_water_partitions.test.mjs": "ef43aae1cf4802edf15534c5780dd486f9984feb",
+    "docs/aw_g03iz_luh_hwalien_fresh_cut_scope.json": "6cdc753261301e29d3c6b19703f94d2d32c1f4d6",
+    "docs/AW_G03IZ_LUH_HWALIEN_FRESH_CUT_SCOPE.md": "332a974a08ea15d761c51381f4077a6813507d87",
+    "scripts/aw_g03iz_luh_hwalien_fresh_cut_scope.test.mjs": "e915b5f2d5423b0b3b1b00d1b0dd7ea894b57ce7"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -44164,6 +44402,19 @@
     "special_applied_agriculture": [
       "AW-G03IW",
       "AW-G03IX"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r199": {
+    "original_machine": [
+      "AW-M01HV",
+      "AW-M02HX",
+      "AW-M03IB",
+      "AW-M04HI"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03IY",
+      "AW-G03IZ"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
