@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "3bcdd1c16968fcc90ec6b763215f864d97847123",
-  "coverage": "1011 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "3a96dffc2ccce4b42f3c3e046dc9396bc8989981",
+  "coverage": "1017 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -12283,6 +12283,84 @@
       ],
       "scripts": [
         "scripts/aw_g03gx_jones_pangola_irrigation_extrapolation.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01GV",
+      "program": "AW-M01",
+      "document": "docs/AW_M01GV_NGUYEN_WAVE_BUMP_LAYER_DENOMINATOR.md",
+      "records": [
+        "docs/aw_m01gv_nguyen_wave_bump_layer_denominator.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01gv_nguyen_wave_bump_layer_denominator.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02GX",
+      "program": "AW-M02",
+      "document": "docs/AW_M02GX_KHAN_LATENT_CAPACITY_NOT_INPUT.md",
+      "records": [
+        "docs/aw_m02gx_khan_latent_capacity_not_input.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02gx_khan_latent_capacity_not_input.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03HB",
+      "program": "AW-M03",
+      "document": "docs/AW_M03HB_CHAI_SOLAR_DESICCANT_MOISTURE_SCOPE.md",
+      "records": [
+        "docs/aw_m03hb_chai_solar_desiccant_moisture_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03hb_chai_solar_desiccant_moisture_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04GI",
+      "program": "AW-M04",
+      "document": "docs/AW_M04GI_PLESSOW_CLOUD_LEAD_MEDIAN_SCOPE.md",
+      "records": [
+        "docs/aw_m04gi_plessow_cloud_lead_median_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04gi_plessow_cloud_lead_median_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03GY",
+      "program": "AW-G03",
+      "document": "docs/AW_G03GY_CHUONG_RICE_WATER_PRODUCTIVITY_RESIDUAL.md",
+      "records": [
+        "docs/aw_g03gy_chuong_rice_water_productivity_residual.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03gy_chuong_rice_water_productivity_residual.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03GZ",
+      "program": "AW-G03",
+      "document": "docs/AW_G03GZ_BLUNT_PANGOLA_STOCKING_AND_WATER_BOUNDARY.md",
+      "records": [
+        "docs/aw_g03gz_blunt_pangola_stocking_and_water_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03gz_blunt_pangola_stocking_and_water_boundary.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -34129,6 +34207,154 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01gv_nguyen_wave_bump_layer_denominator.json",
+      "blob": "234cd0f4cc5537cb89e5bea5ddab6df637621229",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "original_g_cm2_h",
+        "single_g_cm2_h",
+        "double_g_cm2_h",
+        "source_approx_increase_pct",
+        "computed_increase_pct",
+        "area_cm2",
+        "conditional_double_g_h",
+        "actual_field",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02gx_khan_latent_capacity_not_input.json",
+      "blob": "7dfcaf8b015b3e93bd6cc98a268a7c9b667a4601",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "condensate_l_h",
+        "rate_l_h_per_latent_kw",
+        "conditional_latent_kw",
+        "conditional_latent_kw_h_per_l",
+        "power_saving_pct",
+        "cooling_saving_pct",
+        "actual_electric_kwh_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03hb_chai_solar_desiccant_moisture_scope.json",
+      "blob": "b177a9e1b4c0bf0037e6973a1a6bf6e5915bb6fc",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "moisture_kg_per_kwh",
+        "conditional_kwh_per_kg",
+        "humidity_drop_g_per_kg_da",
+        "synthetic_da_kg",
+        "synthetic_water_removed_kg",
+        "synthetic_condense_fraction",
+        "synthetic_collected_kg",
+        "actual_wall_kwh_per_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04gi_plessow_cloud_lead_median_scope.json",
+      "blob": "5846d1d849865a078aa2644782dc97f6f06a37ae",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "pb_ug_l",
+        "pb_mg_l",
+        "lwc_mg_m3_median",
+        "pb_air_ng_m3_median",
+        "conditional_product_ng_m3",
+        "actual_paired_loading",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03gy_chuong_rice_water_productivity_residual.json",
+      "blob": "55b0d65c56ed3c97f644d1cea93126ec19734333",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "source_grain_t_ha",
+        "source_total_water_cm",
+        "source_average_cm",
+        "source_wue_kg_ha_cm",
+        "recomputed_total_kg_ha_cm",
+        "nt4_saving_total_pct",
+        "source_abstract_application_cm",
+        "source_methods_application_cm",
+        "actual_matched_awg_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03gz_blunt_pangola_stocking_and_water_boundary.json",
+      "blob": "3f35d165e867e9c574de2d783196ab50b2a6c009",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "intercept_kg_steer_yr",
+        "slope_kg_per_stocking_unit",
+        "stocking_steers_ha",
+        "conditional_steer_gain_kg_yr",
+        "conditional_area_gain_kg_ha_yr",
+        "source_max_kg_ha_yr",
+        "net_evap_target_mm",
+        "actual_irrigation_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -37173,7 +37399,25 @@
     "scripts/aw_g03gw_bueno_rice_adaptation_scope.test.mjs": "4c11692af8c71b1131bc8ff3b226c207cadc6102",
     "docs/aw_g03gx_jones_pangola_irrigation_extrapolation.json": "4ca0949fc51e3b86c701c6035ff955e7f407b98b",
     "docs/AW_G03GX_JONES_PANGOLA_IRRIGATION_EXTRAPOLATION.md": "d5cc361dfe1ebb381dd8e88a352abd6751fe2bb6",
-    "scripts/aw_g03gx_jones_pangola_irrigation_extrapolation.test.mjs": "6f174f1c14f8de8a29a7256479308db3f9267da1"
+    "scripts/aw_g03gx_jones_pangola_irrigation_extrapolation.test.mjs": "6f174f1c14f8de8a29a7256479308db3f9267da1",
+    "docs/aw_m01gv_nguyen_wave_bump_layer_denominator.json": "234cd0f4cc5537cb89e5bea5ddab6df637621229",
+    "docs/AW_M01GV_NGUYEN_WAVE_BUMP_LAYER_DENOMINATOR.md": "2b6d936781088603afeceb953afc4778e8ac91ee",
+    "scripts/aw_m01gv_nguyen_wave_bump_layer_denominator.test.mjs": "794a6717612fcdc43cde8e0868c2ab206c458d03",
+    "docs/aw_m02gx_khan_latent_capacity_not_input.json": "7dfcaf8b015b3e93bd6cc98a268a7c9b667a4601",
+    "docs/AW_M02GX_KHAN_LATENT_CAPACITY_NOT_INPUT.md": "c3a5ef046a9f7a0c4b32f94dfc46f798ed2cbd24",
+    "scripts/aw_m02gx_khan_latent_capacity_not_input.test.mjs": "f21046ad28b83503a9bc328c98c53dda232056e3",
+    "docs/aw_m03hb_chai_solar_desiccant_moisture_scope.json": "b177a9e1b4c0bf0037e6973a1a6bf6e5915bb6fc",
+    "docs/AW_M03HB_CHAI_SOLAR_DESICCANT_MOISTURE_SCOPE.md": "27950ea51d79510f35cd19974e739cc875c6a1dd",
+    "scripts/aw_m03hb_chai_solar_desiccant_moisture_scope.test.mjs": "be741698edd4afef6105c20b846e5addcdc3fd1b",
+    "docs/aw_m04gi_plessow_cloud_lead_median_scope.json": "5846d1d849865a078aa2644782dc97f6f06a37ae",
+    "docs/AW_M04GI_PLESSOW_CLOUD_LEAD_MEDIAN_SCOPE.md": "68203a52c06cdb57db9bde91430851a480204896",
+    "scripts/aw_m04gi_plessow_cloud_lead_median_scope.test.mjs": "a664fef27a8503db1f1fe80aafafead5da20dfeb",
+    "docs/aw_g03gy_chuong_rice_water_productivity_residual.json": "55b0d65c56ed3c97f644d1cea93126ec19734333",
+    "docs/AW_G03GY_CHUONG_RICE_WATER_PRODUCTIVITY_RESIDUAL.md": "0c81ad37ef7831efeb64f940a0102944caec13ac",
+    "scripts/aw_g03gy_chuong_rice_water_productivity_residual.test.mjs": "507039e91ade03ea84f0b6dd79e22512ef838ca1",
+    "docs/aw_g03gz_blunt_pangola_stocking_and_water_boundary.json": "3f35d165e867e9c574de2d783196ab50b2a6c009",
+    "docs/AW_G03GZ_BLUNT_PANGOLA_STOCKING_AND_WATER_BOUNDARY.md": "a5851d17fd002e9dfcf239dee659b062f93bfd65",
+    "scripts/aw_g03gz_blunt_pangola_stocking_and_water_boundary.test.mjs": "17826581df5423d10825289abb2b521785a6d20c"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -37479,6 +37723,19 @@
     "special_applied_agriculture": [
       "AW-G03GW",
       "AW-G03GX"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r173": {
+    "original_machine": [
+      "AW-M01GV",
+      "AW-M02GX",
+      "AW-M03HB",
+      "AW-M04GI"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03GY",
+      "AW-G03GZ"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
