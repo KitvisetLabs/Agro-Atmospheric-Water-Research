@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "96011eb2ab8426dd6cc7f3189babe7ea7ad5db24",
-  "coverage": "903 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "2a7bd92a468c7b7b25d7784c9722c8d62f79584c",
+  "coverage": "909 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -10879,6 +10879,84 @@
       ],
       "scripts": [
         "scripts/aw_g03fn_cp_pangola_split_n_confound.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01GD",
+      "program": "AW-M01",
+      "document": "docs/AW_M01GD_FOG_MAXIMUM_CAPEX_BOUND.md",
+      "records": [
+        "docs/aw_m01gd_fog_maximum_capex_bound.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01gd_fog_maximum_capex_bound.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02GF",
+      "program": "AW-M02",
+      "document": "docs/AW_M02GF_CONDENSATE_NO_TARIFF_BASELINE.md",
+      "records": [
+        "docs/aw_m02gf_condensate_no_tariff_baseline.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02gf_condensate_no_tariff_baseline.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03GJ",
+      "program": "AW-M03",
+      "document": "docs/AW_M03GJ_REGENERATOR_EVAPORATION_NOT_CONDENSATE.md",
+      "records": [
+        "docs/aw_m03gj_regenerator_evaporation_not_condensate.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03gj_regenerator_evaporation_not_condensate.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04FQ",
+      "program": "AW-M04",
+      "document": "docs/AW_M04FQ_CLOUD_FRACTION_SEQUENCING_NOT_CFU.md",
+      "records": [
+        "docs/aw_m04fq_cloud_fraction_sequencing_not_cfu.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04fq_cloud_fraction_sequencing_not_cfu.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03FO",
+      "program": "AW-G03",
+      "document": "docs/AW_G03FO_RICE_PLOT_WATER_VS_MARGINAL_SERVICE.md",
+      "records": [
+        "docs/aw_g03fo_rice_plot_water_vs_marginal_service.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03fo_rice_plot_water_vs_marginal_service.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03FP",
+      "program": "AW-G03",
+      "document": "docs/AW_G03FP_GIANT_PANGOLA_MOISTURE_CONFOUND.md",
+      "records": [
+        "docs/aw_g03fp_giant_pangola_moisture_confound.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03fp_giant_pangola_moisture_confound.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -29966,6 +30044,141 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01gd_fog_maximum_capex_bound.json",
+      "blob": "657cbd5902a10be873b93545765bbc8d2facd225",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "max_L_m2_day",
+        "implementation_estimate_UGX",
+        "synthetic_area_m2",
+        "synthetic_days",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02gf_condensate_no_tariff_baseline.json",
+      "blob": "e5b4c91951d74bc64c53ed23b6e48234e8b93a67",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "units",
+        "refrigeration_ton_total",
+        "measurement_minutes",
+        "reported_m3_month",
+        "utility_purchase_baseline",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03gj_regenerator_evaporation_not_condensate.json",
+      "blob": "4e1bf7732cdf9c146eea68894331a652e28bee9e",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "initial_solution_kg",
+        "initial_fraction",
+        "reported_max_final_fraction",
+        "test_hours",
+        "temperature_variation_C",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04fq_cloud_fraction_sequencing_not_cfu.json",
+      "blob": "b4bd4f6f88653437354341e439c2997c05846adb",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "ion_sets",
+        "ammonium_small_sets",
+        "sulfate_stage2_max_sets",
+        "LEfSe_per_category",
+        "genera_read_share_pct",
+        "SRA",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03fo_rice_plot_water_vs_marginal_service.json",
+      "blob": "512dc84e7ab1744a2c542d4e7ce369066c281f77",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "plot_m",
+        "levels",
+        "varieties",
+        "replicates",
+        "water_reduction_pct",
+        "wue_increase_pct",
+        "refill_below_cm",
+        "refill_above_cm",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03fp_giant_pangola_moisture_confound.json",
+      "blob": "a03d5927c26bf41ffba650fb86e6dbf24140cd71",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "giant_DM_kg_ha",
+        "rhodes_DM_kg_ha",
+        "harvests",
+        "N_kg_ha_cut",
+        "rai_per_ha",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -32686,7 +32899,25 @@
     "scripts/aw_g03fm_rice_free_channel_price_scope.test.mjs": "e08a64bd2a9ebdedb53561ecf76d642413e0ff7d",
     "docs/aw_g03fn_cp_pangola_split_n_confound.json": "60299b9e045d0b9bb2d99901493c2e7d7abf8f39",
     "docs/AW_G03FN_CP_PANGOLA_SPLIT_N_CONFOUND.md": "1ad48d568ffad497fd7f76d5bd8f533663804727",
-    "scripts/aw_g03fn_cp_pangola_split_n_confound.test.mjs": "8998351aea465b55dc92c697a027e0b7c90c9c21"
+    "scripts/aw_g03fn_cp_pangola_split_n_confound.test.mjs": "8998351aea465b55dc92c697a027e0b7c90c9c21",
+    "docs/aw_m01gd_fog_maximum_capex_bound.json": "657cbd5902a10be873b93545765bbc8d2facd225",
+    "docs/AW_M01GD_FOG_MAXIMUM_CAPEX_BOUND.md": "482cbfff0789dd1b80d08fcf65525715601e6748",
+    "scripts/aw_m01gd_fog_maximum_capex_bound.test.mjs": "7ef0b1284ef5f5200a3d6cdc88909e9ba3aa56d4",
+    "docs/aw_m02gf_condensate_no_tariff_baseline.json": "e5b4c91951d74bc64c53ed23b6e48234e8b93a67",
+    "docs/AW_M02GF_CONDENSATE_NO_TARIFF_BASELINE.md": "bad84e35d8b9e32b90f21d53ccb5bc69d2a47109",
+    "scripts/aw_m02gf_condensate_no_tariff_baseline.test.mjs": "f177b1a4c5b75a12231ad6b002f0548ad1bda879",
+    "docs/aw_m03gj_regenerator_evaporation_not_condensate.json": "4e1bf7732cdf9c146eea68894331a652e28bee9e",
+    "docs/AW_M03GJ_REGENERATOR_EVAPORATION_NOT_CONDENSATE.md": "224a3d0a01c47881816e4ae044bd39dc8be6b2c0",
+    "scripts/aw_m03gj_regenerator_evaporation_not_condensate.test.mjs": "4c9cdc1ea2abeaa3635d51469bd7f77afd4a4b76",
+    "docs/aw_m04fq_cloud_fraction_sequencing_not_cfu.json": "b4bd4f6f88653437354341e439c2997c05846adb",
+    "docs/AW_M04FQ_CLOUD_FRACTION_SEQUENCING_NOT_CFU.md": "c3f7e6ff22ccdc3683fe16cec4b8ed36bc8afd1e",
+    "scripts/aw_m04fq_cloud_fraction_sequencing_not_cfu.test.mjs": "8048f55f433e3975b7f17cfcef034081201f83e1",
+    "docs/aw_g03fo_rice_plot_water_vs_marginal_service.json": "512dc84e7ab1744a2c542d4e7ce369066c281f77",
+    "docs/AW_G03FO_RICE_PLOT_WATER_VS_MARGINAL_SERVICE.md": "61f52e7ecd1677600cbf5ae65c7df787af05264f",
+    "scripts/aw_g03fo_rice_plot_water_vs_marginal_service.test.mjs": "1e3755dfbb54f16c7faa6cdeccb2b0a232568186",
+    "docs/aw_g03fp_giant_pangola_moisture_confound.json": "a03d5927c26bf41ffba650fb86e6dbf24140cd71",
+    "docs/AW_G03FP_GIANT_PANGOLA_MOISTURE_CONFOUND.md": "843c273a22492136965c9798c389360d20e8742d",
+    "scripts/aw_g03fp_giant_pangola_moisture_confound.test.mjs": "17dc537d38f52f8031eee29eb2157d634d22fe39"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -32750,6 +32981,19 @@
     "special_applied_agriculture": [
       "AW-G03FM",
       "AW-G03FN"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r155": {
+    "original_machine": [
+      "AW-M01GD",
+      "AW-M02GF",
+      "AW-M03GJ",
+      "AW-M04FQ"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03FO",
+      "AW-G03FP"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
