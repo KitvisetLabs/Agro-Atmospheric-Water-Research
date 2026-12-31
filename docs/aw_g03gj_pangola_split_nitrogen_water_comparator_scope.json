@@ -1,0 +1,32 @@
+{
+  "id": "AW-G03GJ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Tudsri, Bumrung, Jingnay (1999)",
+  "source": "https://li01.tci-thaijo.org/index.php/anres/article/view/240446",
+  "publisher": "Agriculture and Natural Resources33(3):303–309 primary abstract",
+  "rights": "Publisher CC BY-NC-ND 4.0; factual abstraction and independent unit conversion only.",
+  "access": "2026-12-31 ICT",
+  "partition": "special_applied_agriculture",
+  "crop": "CP-Pangola CP-1",
+  "replications": 3,
+  "n_rates_kg_rai": [
+    0,
+    14,
+    18,
+    24
+  ],
+  "n_rates_kg_ha": [
+    0,
+    87.5,
+    112.5,
+    150
+  ],
+  "abstract_recommendation_kg_rai": 12,
+  "abstract_recommendation_kg_ha": 75,
+  "abstract_mature_days_gt": 45,
+  "actual_irrigation_l": null,
+  "actual_yield_response_numeric": null,
+  "actual_marginal_awg_l": null,
+  "accepted": null
+}

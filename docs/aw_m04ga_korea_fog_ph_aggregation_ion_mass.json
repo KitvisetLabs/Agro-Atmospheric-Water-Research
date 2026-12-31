@@ -1,0 +1,37 @@
+{
+  "id": "AW-M04GA",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Kim, Lee, Kim (2006)",
+  "source": "https://link.springer.com/article/10.1007/s10874-005-9004-8",
+  "publisher": "Journal of Atmospheric Chemistry55:13–29 DOI10.1007/s10874-005-9004-8 primary abstract",
+  "rights": "Primary-source factual extraction only; exact reuse license unverified; no copied text or figures.",
+  "access": "2026-12-31 ICT",
+  "partition": "original_machine",
+  "mean_ph": 5.2,
+  "ph_of_mean_h": 4.7,
+  "activity_proxy_ratio": 3.1622776601683795,
+  "ion_ueq_l": [
+    203.1,
+    128.1,
+    211.7
+  ],
+  "molar_g_mol": [
+    96.06,
+    62,
+    18.04
+  ],
+  "abs_charge": [
+    2,
+    1,
+    1
+  ],
+  "mass_mg_l": [
+    9.754893,
+    7.9422,
+    3.819068
+  ],
+  "actual_full_ion_balance": null,
+  "actual_quality_qualified": null,
+  "accepted": null
+}

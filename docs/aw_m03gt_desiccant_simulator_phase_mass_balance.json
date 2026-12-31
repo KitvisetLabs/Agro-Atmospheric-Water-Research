@@ -1,0 +1,22 @@
+{
+  "id": "AW-M03GT",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Techajunta, Chirarattananon, Exell (1999)",
+  "source": "https://www.sciencedirect.com/science/article/pii/S0960148198007769",
+  "publisher": "Renewable Energy17:549–568 DOI10.1016/S0960-1481(98)00776-9 primary indexed abstract",
+  "rights": "Primary-source factual extraction only; exact reuse license unverified; no copied text or figures.",
+  "access": "2026-12-31 ICT",
+  "partition": "original_machine",
+  "synthetic_adsorbed_kg": 0.12,
+  "synthetic_desorbed_kg": 0.1,
+  "synthetic_condenser_fraction": 0.7,
+  "synthetic_retained_liquid_kg": 0.07,
+  "synthetic_residual_bed_kg": 0.02,
+  "synthetic_uncondensed_vapor_kg": 0.03,
+  "synthetic_capture_fraction_of_uptake": 0.5833333333333334,
+  "actual_liquid_kg": null,
+  "actual_solar_heat_kwh": null,
+  "actual_lcow": null,
+  "accepted": null
+}

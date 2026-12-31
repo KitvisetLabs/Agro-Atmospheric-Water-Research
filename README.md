@@ -1806,3 +1806,12 @@ Four original machine evidence packets and two additional agricultural service p
 - [AW-M04FZ](docs/AW_M04FZ_FOG_SOIL_PH_MATRIX_NOT_QUALITY.md) — original_machine; Tellus B57(5):436–439 primary abstract DOI10.3402/tellusb.v57i5.16566; accepted null.
 - [AW-G03GG](docs/AW_G03GG_RICE_STUBBLE_AWD_WATER_PRODUCTIVITY_AGGREGATION.md) — special_applied_agriculture; Soil Science and Plant Nutrition65:203–207 DOI10.1080/00380768.2019.1579615 Table1 printed p206; accepted null.
 - [AW-G03GH](docs/AW_G03GH_PANGOLA_IRRIGATED_FORAGE_SPECIES_SCOPE.md) — special_applied_agriculture; Agronomy Journal51(2):111–113 primary publisher synopsis DOI10.2134/agronj1959.00021962005100020016x; accepted null.
+
+### R165 — independent machine and applied agricultural source gates
+Four original machine evidence packets and two additional agricultural service packets, no duplication; each retains separate evidence and acceptance null.
+- [AW-M01GN](docs/AW_M01GN_FOG_COLLECTOR_FLOW_DIRECTION_EFFICIENCY.md) — original_machine; Scientific Reports12:4658 DOI10.1038/s41598-022-08701-3 Figure10 primary PDF indexed; accepted null.
+- [AW-M02GP](docs/AW_M02GP_CONDENSATE_GAMMA_ZERO_AND_TIME_SCOPE.md) — original_machine; Applied Water Science16:220 DOI10.1007/s13201-026-02874-2 materials/methods and conclusions; accepted null.
+- [AW-M03GT](docs/AW_M03GT_DESICCANT_SIMULATOR_PHASE_MASS_BALANCE.md) — original_machine; Renewable Energy17:549–568 DOI10.1016/S0960-1481(98)00776-9 primary indexed abstract; accepted null.
+- [AW-M04GA](docs/AW_M04GA_KOREA_FOG_PH_AGGREGATION_ION_MASS.md) — original_machine; Journal of Atmospheric Chemistry55:13–29 DOI10.1007/s10874-005-9004-8 primary abstract; accepted null.
+- [AW-G03GI](docs/AW_G03GI_RICE_AWD_SEEDLING_AGE_WATER_SERVICE.md) — special_applied_agriculture; Paddy and Water Environment13:215–227 DOI10.1007/s10333-014-0423-5 primary abstract; accepted null.
+- [AW-G03GJ](docs/AW_G03GJ_PANGOLA_SPLIT_NITROGEN_WATER_COMPARATOR_SCOPE.md) — special_applied_agriculture; Agriculture and Natural Resources33(3):303–309 primary abstract; accepted null.

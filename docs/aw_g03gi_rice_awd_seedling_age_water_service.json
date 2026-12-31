@@ -1,0 +1,35 @@
+{
+  "id": "AW-G03GI",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Lampayan, Samoy-Pascual, Sibayan, Ella, Jayag, Cabangon, Bouman (2015)",
+  "source": "https://link.springer.com/article/10.1007/s10333-014-0423-5",
+  "publisher": "Paddy and Water Environment13:215–227 DOI10.1007/s10333-014-0423-5 primary abstract",
+  "rights": "Primary-source factual extraction only; exact reuse license unverified; no copied text or figures.",
+  "access": "2026-12-31 ICT",
+  "partition": "special_applied_agriculture",
+  "seasons": [
+    2010,
+    2011
+  ],
+  "threshold_cm_below": [
+    15,
+    25,
+    30
+  ],
+  "reduction_range": [
+    0.428,
+    0.537
+  ],
+  "synthetic_baseline_m3": 1000,
+  "synthetic_remaining_m3": [
+    572,
+    463
+  ],
+  "highest_yield_seedling_days": 21,
+  "older_seedling_days": 30,
+  "actual_irrigation_only_saving": null,
+  "actual_qualified_awg_l": null,
+  "actual_lcow": null,
+  "accepted": null
+}

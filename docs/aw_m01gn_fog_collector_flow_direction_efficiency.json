@@ -1,0 +1,24 @@
+{
+  "id": "AW-M01GN",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Kim, Kang, Moon, Jung (2022)",
+  "source": "https://www.nature.com/articles/s41598-022-08701-3.pdf#page=7",
+  "publisher": "Scientific Reports12:4658 DOI10.1038/s41598-022-08701-3 Figure10 primary PDF indexed",
+  "rights": "CC BY 4.0 publisher; factual extraction and original calculation only.",
+  "access": "2026-12-31 ICT",
+  "partition": "original_machine",
+  "bidirectional_eff_percent": 9.61,
+  "unidirectional_eff_percent": 10.05,
+  "delta_pp": 0.44,
+  "ratio": 1.045785639958377,
+  "synthetic_generated_l": 100,
+  "synthetic_capture_l": [
+    9.61,
+    10.05
+  ],
+  "actual_added_fan_energy": null,
+  "actual_qualified_l": null,
+  "actual_lcow": null,
+  "accepted": null
+}
