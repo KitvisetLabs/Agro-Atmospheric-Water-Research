@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "1873a33c58c81934f33a3bd4b02a90a74781d759",
-  "coverage": "1077 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "bfe6c7f55d656dee6e5d7d470513edf595894d45",
+  "coverage": "1083 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -13141,6 +13141,84 @@
       ],
       "scripts": [
         "scripts/aw_g03ht_martinez_sen_pangola_bilingual_yield_conflict.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01HG",
+      "program": "AW-M01",
+      "document": "docs/AW_M01HG_LI_KIRIGAMI_FOG_AREA_RATE.md",
+      "records": [
+        "docs/aw_m01hg_li_kirigami_fog_area_rate.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01hg_li_kirigami_fog_area_rate.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02HI",
+      "program": "AW-M02",
+      "document": "docs/AW_M02HI_DANLEY_CONDENSATE_DUTY_RATE_DISCREPANCY.md",
+      "records": [
+        "docs/aw_m02hi_danley_condensate_duty_rate_discrepancy.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02hi_danley_condensate_duty_rate_discrepancy.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03HM",
+      "program": "AW-M03",
+      "document": "docs/AW_M03HM_FATHIEH_STARCH_VAPOR_PORE_EFFECTIVENESS.md",
+      "records": [
+        "docs/aw_m03hm_fathieh_starch_vapor_pore_effectiveness.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03hm_fathieh_starch_vapor_pore_effectiveness.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04GT",
+      "program": "AW-M04",
+      "document": "docs/AW_M04GT_KHOURY_FOG_SITE_WEIGHTED_ION_CONTROL.md",
+      "records": [
+        "docs/aw_m04gt_khoury_fog_site_weighted_ion_control.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04gt_khoury_fog_site_weighted_ion_control.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03HU",
+      "program": "AW-G03",
+      "document": "docs/AW_G03HU_BASHIR_RICE_IRRIGATION_RAIN_DRAINAGE_BALANCE.md",
+      "records": [
+        "docs/aw_g03hu_bashir_rice_irrigation_rain_drainage_balance.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03hu_bashir_rice_irrigation_rain_drainage_balance.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03HV",
+      "program": "AW-G03",
+      "document": "docs/AW_G03HV_TEISSIER_PANGOLA_CUT_FERTILIZER_SCOPE.md",
+      "records": [
+        "docs/aw_g03hv_teissier_pangola_cut_fertilizer_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03hv_teissier_pangola_cut_fertilizer_scope.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -36624,6 +36702,152 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01hg_li_kirigami_fog_area_rate.json",
+      "blob": "024e2661ba7d73d3e2c84ae4e36a7d8618aacaff",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "rate_mg_cm2_h",
+        "conditional_kg_m2_h",
+        "synthetic_area_cm2",
+        "conditional_g_h",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02hi_danley_condensate_duty_rate_discrepancy.json",
+      "blob": "9e4b4378f08945c50cd5e7192a4a6cf6a8c005f7",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "tips",
+        "ml_tip",
+        "ml_tip_uncertainty",
+        "calendar_h",
+        "on_h",
+        "on_min",
+        "reported_l",
+        "reported_calendar_l_h",
+        "reported_calendar_uncertainty_abstract",
+        "reported_calendar_uncertainty_body",
+        "reported_on_l_h",
+        "computed_total_l",
+        "computed_calendar_l_h",
+        "computed_on_l_h",
+        "conditional_week_l",
+        "rate_implied_l_residual",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03hm_fathieh_starch_vapor_pore_effectiveness.json",
+      "blob": "bc39796ab2bc86aaa3a610334c9cf45a5780f861",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "particle_um",
+        "pore_A",
+        "reported_relative_improvement_percent",
+        "synthetic_baseline",
+        "conditional_effectiveness",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04gt_khoury_fog_site_weighted_ion_control.json",
+      "blob": "5c777257a32b7b6f86b58d61636feee9e0831ffd",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "sites",
+        "sample_count",
+        "site_mean_ueq_l",
+        "conditional_count_weighted_ueq_l",
+        "unweighted_site_mean_ueq_l",
+        "reported_2015_2017_ion_balance_ratio",
+        "reported_2018_2021_anion_deficiency",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03hu_bashir_rice_irrigation_rain_drainage_balance.json",
+      "blob": "a4e5259f2cb09e2407f7aefba1ac0006be13a912",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "years",
+        "I1",
+        "I2",
+        "ir_reduction_mm",
+        "ir_fraction",
+        "total_fraction",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03hv_teissier_pangola_cut_fertilizer_scope.json",
+      "blob": "002e5afa17f6edf3ecf764c920343c2a2947a632",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "cut_weeks",
+        "reported_best_cut_weeks",
+        "reported_fertilizer_kg_ha_year",
+        "reported_applications",
+        "conditional_kg_ha_application",
+        "conditional_cut_intervals_per_52week",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -39866,7 +40090,25 @@
     "scripts/aw_g03hs_icar2024_rice_field_total_water_productivity.test.mjs": "f7426231f4b61d8e059e004af1cbf3e3142b47a5",
     "docs/aw_g03ht_martinez_sen_pangola_bilingual_yield_conflict.json": "1f39ad6d6163488ec592c3401c6f480008c9a81c",
     "docs/AW_G03HT_MARTINEZ_SEN_PANGOLA_BILINGUAL_YIELD_CONFLICT.md": "f147122f3b5449b94ea8a075d756fb7c024b8cdf",
-    "scripts/aw_g03ht_martinez_sen_pangola_bilingual_yield_conflict.test.mjs": "c4327c2069b5e7b6ce6c996b543dae779683df1d"
+    "scripts/aw_g03ht_martinez_sen_pangola_bilingual_yield_conflict.test.mjs": "c4327c2069b5e7b6ce6c996b543dae779683df1d",
+    "docs/aw_m01hg_li_kirigami_fog_area_rate.json": "024e2661ba7d73d3e2c84ae4e36a7d8618aacaff",
+    "docs/AW_M01HG_LI_KIRIGAMI_FOG_AREA_RATE.md": "45b15a8358cd2a5b4c13dc7708a723bd83e5083c",
+    "scripts/aw_m01hg_li_kirigami_fog_area_rate.test.mjs": "1a59655cd8b5037c1bfd405f38ae632b9a05ed95",
+    "docs/aw_m02hi_danley_condensate_duty_rate_discrepancy.json": "9e4b4378f08945c50cd5e7192a4a6cf6a8c005f7",
+    "docs/AW_M02HI_DANLEY_CONDENSATE_DUTY_RATE_DISCREPANCY.md": "8cdf2ee9183d828f289d2b7f9b84c9865de00530",
+    "scripts/aw_m02hi_danley_condensate_duty_rate_discrepancy.test.mjs": "d5bb6c8ed16ab78da60c9f6abe47e0a5af1323b4",
+    "docs/aw_m03hm_fathieh_starch_vapor_pore_effectiveness.json": "bc39796ab2bc86aaa3a610334c9cf45a5780f861",
+    "docs/AW_M03HM_FATHIEH_STARCH_VAPOR_PORE_EFFECTIVENESS.md": "a1b1179c58d673e1ef6d0a7c14b63a2aa782238f",
+    "scripts/aw_m03hm_fathieh_starch_vapor_pore_effectiveness.test.mjs": "bda46ea2d27527db56005a3089b5ed5a6d1e119e",
+    "docs/aw_m04gt_khoury_fog_site_weighted_ion_control.json": "5c777257a32b7b6f86b58d61636feee9e0831ffd",
+    "docs/AW_M04GT_KHOURY_FOG_SITE_WEIGHTED_ION_CONTROL.md": "f53e49c6c4c7f5d8b0b1f2c638c3c9e6bd76427d",
+    "scripts/aw_m04gt_khoury_fog_site_weighted_ion_control.test.mjs": "07f92a1791e070066b197fcf0b65af40e6a87463",
+    "docs/aw_g03hu_bashir_rice_irrigation_rain_drainage_balance.json": "a4e5259f2cb09e2407f7aefba1ac0006be13a912",
+    "docs/AW_G03HU_BASHIR_RICE_IRRIGATION_RAIN_DRAINAGE_BALANCE.md": "60bbfbe12e82e40a2dbd0171981e5f0e1975eb7d",
+    "scripts/aw_g03hu_bashir_rice_irrigation_rain_drainage_balance.test.mjs": "11576dc77143f35048077a0f272aebcb2e4eb327",
+    "docs/aw_g03hv_teissier_pangola_cut_fertilizer_scope.json": "002e5afa17f6edf3ecf764c920343c2a2947a632",
+    "docs/AW_G03HV_TEISSIER_PANGOLA_CUT_FERTILIZER_SCOPE.md": "3555c0e0691922e60c05c94e077cdb02a66e076a",
+    "scripts/aw_g03hv_teissier_pangola_cut_fertilizer_scope.test.mjs": "c90fe880902c9614fee6f581cff3db741697ccaa"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -40315,6 +40557,19 @@
     "special_applied_agriculture": [
       "AW-G03HS",
       "AW-G03HT"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r184": {
+    "original_machine": [
+      "AW-M01HG",
+      "AW-M02HI",
+      "AW-M03HM",
+      "AW-M04GT"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03HU",
+      "AW-G03HV"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
