@@ -1,0 +1,19 @@
+{
+  "id": "AW-M01HA",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Xu, Feng, Song, Wang and Wang (2018)",
+  "source": "https://pubs.acs.org/doi/10.1021/acssuschemeng.8b03247",
+  "publisher": "ACS Sustainable Chemistry & Engineering primary indexed abstract DOI 10.1021/acssuschemeng.8b03247",
+  "rights": "Factual paraphrase only; reuse license not established; no article text or figures reproduced.",
+  "access": "2026-12-31 ICT",
+  "partition": "original_machine",
+  "source_rate_mg_cm2_h": 1043,
+  "conditional_rate_kg_m2_h": 10.43,
+  "synthetic_area_cm2": 20,
+  "conditional_g_h": 20.86,
+  "synthetic_quality_fraction": 0.5,
+  "conditional_qualified_g_h": 10.43,
+  "actual_material_release": null,
+  "accepted": null
+}

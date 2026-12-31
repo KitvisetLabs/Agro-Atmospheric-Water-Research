@@ -1,0 +1,22 @@
+{
+  "id": "AW-M04GN",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Menon, Saxena and Logie (2000)",
+  "source": "https://journals.ametsoc.org/view/journals/apme/39/6/1520-0450_2000_039_0887_chacds_2.0.co_2.xml",
+  "publisher": "Journal of Applied Meteorology primary indexed text DOI 10.1175/1520-0450(2000)039<0887:CHACDS>2.0.CO;2",
+  "rights": "Factual paraphrase only; reuse license not established; no article text or figures reproduced.",
+  "access": "2026-12-31 ICT",
+  "partition": "original_machine",
+  "source_field_ph_sd_approx": 0.02,
+  "source_probe_precision_ph": 0.01,
+  "synthetic_field_ph": 4,
+  "synthetic_storage_ph": 4.2,
+  "synthetic_activity_ratio": 0.6309573444801932,
+  "conditional_sd_activity_ratio": [
+    0.954992586021436,
+    1.0471285480508996
+  ],
+  "actual_storage_shift": null,
+  "accepted": null
+}

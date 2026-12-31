@@ -1,0 +1,29 @@
+{
+  "id": "AW-M02HC",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Torres-Rivero, Ugarte-Ollarves, Hernández-Chávez and Ben-Youseff (2018)",
+  "source": "https://www.ecorfan.org/republicofnicaragua/journal/vol4num6/ECORFAN_Journal_Republic_of_Nicaragua_V4_N6.pdf#page=41",
+  "publisher": "ECORFAN primary paper pp26–38, Tables1–2, p31",
+  "rights": "Factual paraphrase only; reuse license not established; no article text or figures reproduced.",
+  "access": "2026-12-31 ICT",
+  "partition": "original_machine",
+  "source_collected_l_day": [
+    15,
+    20
+  ],
+  "source_semester_use_l": [
+    65,
+    100
+  ],
+  "conditional_days": [
+    3.25,
+    6.666666666666667
+  ],
+  "source_group_rows": 5,
+  "source_practices_each": 5,
+  "source_solution_ml_per_practice": 5000,
+  "conditional_solution_l": 125,
+  "actual_qualified_substitution_l": null,
+  "accepted": null
+}

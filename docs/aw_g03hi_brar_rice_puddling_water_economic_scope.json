@@ -1,0 +1,31 @@
+{
+  "id": "AW-G03HI",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Brar et al. (2015)",
+  "source": "https://www.sciencedirect.com/science/article/abs/pii/S0378377415001432",
+  "publisher": "Agricultural Water Management primary section snippets DOI 10.1016/j.agwat.2015.04.018, Table5 values quoted",
+  "rights": "Factual paraphrase only; reuse license not established; no article text or figures reproduced.",
+  "access": "2026-12-31 ICT",
+  "partition": "special_applied_agriculture",
+  "source_irrigation_cm": [
+    131.7,
+    132.1,
+    143.6
+  ],
+  "conditional_irrigation_m3_ha": [
+    13170,
+    13210,
+    14360
+  ],
+  "conditional_less_cm": [
+    11.9,
+    11.5
+  ],
+  "conditional_less_pct": [
+    8.286908077994429,
+    8.008356545961004
+  ],
+  "actual_awg_supply_l": null,
+  "accepted": null
+}

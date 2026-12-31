@@ -1,0 +1,32 @@
+{
+  "id": "AW-M03HG",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Shimooka et al. (2007)",
+  "source": "https://www.jstage.jst.go.jp/article/jcej/advpub/0/advpub_07WE193/_pdf#page=3",
+  "publisher": "Journal of Chemical Engineering of Japan primary advanced PDF DOI 10.1252/jcej.07WE193 §1.3/Fig3",
+  "rights": "Factual paraphrase only; reuse license not established; no article text or figures reproduced.",
+  "access": "2026-12-31 ICT",
+  "partition": "original_machine",
+  "airflow_m3_h": [
+    27,
+    36,
+    44
+  ],
+  "source_phase_min": 5,
+  "conditional_phase_m3": [
+    2.25,
+    3,
+    3.6666666666666665
+  ],
+  "source_ads_cooling_k": 283,
+  "source_des_heat_k": [
+    313,
+    323
+  ],
+  "source_oa_g_kg_da": 16.4,
+  "source_ra_g_kg_da": 13.8,
+  "source_inlet_difference_g_kg": 2.6,
+  "actual_moisture_removed_kg": null,
+  "accepted": null
+}

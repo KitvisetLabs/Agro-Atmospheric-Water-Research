@@ -1923,3 +1923,12 @@ Four original machine evidence packets and two additional agricultural service p
 - [AW-M04GM](docs/AW_M04GM_HU_MODELED_CLOUD_PH_RATE_BOUNDARY.md) — original_machine; JGR Atmospheres primary model paper DOI 10.1029/2018JD029453 §3 Fig8; accepted null.
 - [AW-G03HG](docs/AW_G03HG_MISHRA_RICE_SHALLOW_GROUNDWATER_SCOPE.md) — special_applied_agriculture; Agricultural Water Management primary indexed abstract DOI 10.1016/0378-3774(90)90045-Z; accepted null.
 - [AW-G03HH](docs/AW_G03HH_AYR_PANGOLA_MILK_STOCKING_DENOMINATORS.md) — special_applied_agriculture; Primary departmental research report Table1 p220; accepted null.
+
+### R178 — independent machine and applied agricultural source gates
+Four original machine evidence packets and two additional agricultural service packets, no duplication; each retains separate evidence and acceptance null.
+- [AW-M01HA](docs/AW_M01HA_XU_CELLULOSE_CAPTURE_MATERIAL_RELEASE_SCOPE.md) — original_machine; ACS Sustainable Chemistry & Engineering primary indexed abstract DOI 10.1021/acssuschemeng.8b03247; accepted null.
+- [AW-M02HC](docs/AW_M02HC_TORRES_CANCUN_CONDENSATE_SERVICE_DEMAND_SCOPE.md) — original_machine; ECORFAN primary paper pp26–38, Tables1–2, p31; accepted null.
+- [AW-M03HG](docs/AW_M03HG_SHIMOOKA_DESICCANT_PHASE_AIR_VOLUME_SCOPE.md) — original_machine; Journal of Chemical Engineering of Japan primary advanced PDF DOI 10.1252/jcej.07WE193 §1.3/Fig3; accepted null.
+- [AW-M04GN](docs/AW_M04GN_MENON_FOG_PH_STORAGE_MEASUREMENT_SCOPE.md) — original_machine; Journal of Applied Meteorology primary indexed text DOI 10.1175/1520-0450(2000)039<0887:CHACDS>2.0.CO;2; accepted null.
+- [AW-G03HI](docs/AW_G03HI_BRAR_RICE_PUDDLING_WATER_ECONOMIC_SCOPE.md) — special_applied_agriculture; Agricultural Water Management primary section snippets DOI 10.1016/j.agwat.2015.04.018, Table5 values quoted; accepted null.
+- [AW-G03HJ](docs/AW_G03HJ_CHEN_PANGOLA_POT_DAILY_WATER_FRESH_DRY_SCOPE.md) — special_applied_agriculture; TLRI primary R&D annual report p58 irrigation treatment and grass yield; accepted null.

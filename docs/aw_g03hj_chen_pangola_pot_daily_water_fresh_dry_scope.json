@@ -1,0 +1,27 @@
+{
+  "id": "AW-G03HJ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "P. Y. Chen, Taiwan Livestock Research Institute",
+  "source": "https://wm.moa.gov.tw/files/tlri_eng/web_structure/184/A01_1.pdf#page=58",
+  "publisher": "TLRI primary R&D annual report p58 irrigation treatment and grass yield",
+  "rights": "Factual paraphrase only; reuse license not established; no article text or figures reproduced.",
+  "access": "2026-12-31 ICT",
+  "partition": "special_applied_agriculture",
+  "source_daily_ml_pot": [
+    600,
+    1000,
+    1200
+  ],
+  "source_fresh_g_pot": [
+    188.8,
+    338.5,
+    339
+  ],
+  "source_dry_g_pot_at_1000": 78.4,
+  "conditional_daily_reduction_pct": 16.666666666666664,
+  "conditional_fresh_ratio": 0.9985250737463127,
+  "conditional_dry_fraction": 0.23161004431314625,
+  "actual_field_l": null,
+  "accepted": null
+}
