@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "aa5eadc8e329013e5a174ca5ecba859ec5a8291e",
-  "coverage": "1149 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "7b63e227c8204deecd984a6c5313e92cc9ce30de",
+  "coverage": "1155 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -14077,6 +14077,84 @@
       ],
       "scripts": [
         "scripts/aw_g03ir_middleton_crop_cut_frequency_service.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01HS",
+      "program": "AW-M01",
+      "document": "docs/AW_M01HS_LUO_VENATION_FOG_RATE_SPREAD.md",
+      "records": [
+        "docs/aw_m01hs_luo_venation_fog_rate_spread.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01hs_luo_venation_fog_rate_spread.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02HU",
+      "program": "AW-M02",
+      "document": "docs/AW_M02HU_NETHAJI_CONDENSATE_SENSIBLE_VALUE.md",
+      "records": [
+        "docs/aw_m02hu_nethaji_condensate_sensible_value.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02hu_nethaji_condensate_sensible_value.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03HY",
+      "program": "AW-M03",
+      "document": "docs/AW_M03HY_CHEN_C2N_RELEASED_NOT_COLLECTED.md",
+      "records": [
+        "docs/aw_m03hy_chen_c2n_released_not_collected.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03hy_chen_c2n_released_not_collected.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04HF",
+      "program": "AW-M04",
+      "document": "docs/AW_M04HF_NAPOLITANO_FILTERED_ELEMENT_SCOPE.md",
+      "records": [
+        "docs/aw_m04hf_napolitano_filtered_element_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04hf_napolitano_filtered_element_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03IS",
+      "program": "AW-G03",
+      "document": "docs/AW_G03IS_ZENG_RICE_CONTROL_SAVING_SCOPE.md",
+      "records": [
+        "docs/aw_g03is_zeng_rice_control_saving_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03is_zeng_rice_control_saving_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03IT",
+      "program": "AW-G03",
+      "document": "docs/AW_G03IT_LADEIRA_IRRIGATION_FERTILIZER_INTERACTION.md",
+      "records": [
+        "docs/aw_g03it_ladeira_irrigation_fertilizer_interaction.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03it_ladeira_irrigation_fertilizer_interaction.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -39350,6 +39428,151 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01hs_luo_venation_fog_rate_spread.json",
+      "blob": "88c11f16b0d09042a0b5d3494a671f6f6ec60e67",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "rate_mg_cm2_h",
+        "spread_mg_cm2_h",
+        "area_synthetic_cm2",
+        "actual_qualified_L",
+        "wall_kWh",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02hu_nethaji_condensate_sensible_value.json",
+      "blob": "04b0e4299b8a788c5e5c019cd7fd7f18d1c3c5d9",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "cooling_capacity_kW",
+        "condensate_temp_C",
+        "reported_energy_saving_max_pct",
+        "synthetic_final_C",
+        "assumed_cp_kJ_kg_K",
+        "actual_wall_kWh",
+        "actual_qualified_L",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03hy_chen_c2n_released_not_collected.json",
+      "blob": "e5b91f439d1e7eb1a9ce3f1d5dc4dea9aa22022b",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "uptake_pct",
+        "adsorption_min",
+        "release_lower_pct",
+        "release_min",
+        "outdoor_release_L_kg_day",
+        "outdoor_days",
+        "actual_liquid_L",
+        "actual_wall_kWh",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04hf_napolitano_filtered_element_scope.json",
+      "blob": "2bee81321eb925fc5ab107c6b4589a0124e90694",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "events",
+        "collection_year",
+        "targeted_elements",
+        "quantified_elements",
+        "major_mass_pct",
+        "rho_liquid",
+        "p_liquid",
+        "rho_air",
+        "p_air",
+        "qualified_L",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03is_zeng_rice_control_saving_scope.json",
+      "blob": "64591ebdfdd5aef39fa5da1bb822f3412a450081",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "field_years",
+        "dry_saving_pct",
+        "wet_saving_pct",
+        "synthetic_baseline_L",
+        "actual_AWG_L",
+        "actual_equivalent_grain",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03it_ladeira_irrigation_fertilizer_interaction.json",
+      "blob": "cba3598839c55e126a908814cf3fee9b8c62ceb7",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "plot_dims_m",
+        "slope_pct",
+        "species_count",
+        "dry_aggregate_t_ha",
+        "treatment_order",
+        "pangola_only_water_response",
+        "actual_AWG_L",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -42808,7 +43031,25 @@
     "scripts/aw_g03iq_islam_rice_validation_fixed_input.test.mjs": "f63fc6f6fa152325e85e0e57a60de02fa1a62365",
     "docs/aw_g03ir_middleton_crop_cut_frequency_service.json": "02677ee95946cebebe80b0710bcf13422e43b4a8",
     "docs/AW_G03IR_MIDDLETON_CROP_CUT_FREQUENCY_SERVICE.md": "306b05c7cfc7b62031e3c46b48a2b7288ff5f63d",
-    "scripts/aw_g03ir_middleton_crop_cut_frequency_service.test.mjs": "77d16ef4f09e9ae2c89222f23beb695745def96a"
+    "scripts/aw_g03ir_middleton_crop_cut_frequency_service.test.mjs": "77d16ef4f09e9ae2c89222f23beb695745def96a",
+    "docs/aw_m01hs_luo_venation_fog_rate_spread.json": "88c11f16b0d09042a0b5d3494a671f6f6ec60e67",
+    "docs/AW_M01HS_LUO_VENATION_FOG_RATE_SPREAD.md": "fbbd959ae8439072bb00effb8e53196a6df970f7",
+    "scripts/aw_m01hs_luo_venation_fog_rate_spread.test.mjs": "884167864c1ffe6e64f9849403a9002ff753a024",
+    "docs/aw_m02hu_nethaji_condensate_sensible_value.json": "04b0e4299b8a788c5e5c019cd7fd7f18d1c3c5d9",
+    "docs/AW_M02HU_NETHAJI_CONDENSATE_SENSIBLE_VALUE.md": "a626cd4f00579eebeac47c9e2638e46ada216609",
+    "scripts/aw_m02hu_nethaji_condensate_sensible_value.test.mjs": "ff323f86819bcbe24adc62a6392f40226a8ca363",
+    "docs/aw_m03hy_chen_c2n_released_not_collected.json": "e5b91f439d1e7eb1a9ce3f1d5dc4dea9aa22022b",
+    "docs/AW_M03HY_CHEN_C2N_RELEASED_NOT_COLLECTED.md": "633721a40e01870600359470c9f930f40a1e0330",
+    "scripts/aw_m03hy_chen_c2n_released_not_collected.test.mjs": "96a664db3c0d2dc44286946d82dcfdca0eee548f",
+    "docs/aw_m04hf_napolitano_filtered_element_scope.json": "2bee81321eb925fc5ab107c6b4589a0124e90694",
+    "docs/AW_M04HF_NAPOLITANO_FILTERED_ELEMENT_SCOPE.md": "a83883dd77ba83c2d732c8f14a8d0fa100f1489e",
+    "scripts/aw_m04hf_napolitano_filtered_element_scope.test.mjs": "88e81ed57e32d06956e18aebb86bee476b9c8656",
+    "docs/aw_g03is_zeng_rice_control_saving_scope.json": "64591ebdfdd5aef39fa5da1bb822f3412a450081",
+    "docs/AW_G03IS_ZENG_RICE_CONTROL_SAVING_SCOPE.md": "fd92b12da50f10d38c969231440b085b72c4e103",
+    "scripts/aw_g03is_zeng_rice_control_saving_scope.test.mjs": "023e5d17f8dabdcc5e7abe0b4856004b0451abec",
+    "docs/aw_g03it_ladeira_irrigation_fertilizer_interaction.json": "cba3598839c55e126a908814cf3fee9b8c62ceb7",
+    "docs/AW_G03IT_LADEIRA_IRRIGATION_FERTILIZER_INTERACTION.md": "c67bec5ff761ef45511e042409718e9eba15c112",
+    "scripts/aw_g03it_ladeira_irrigation_fertilizer_interaction.test.mjs": "2aacb694319a282663bf71586be3f7b3df2ff8bd"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -43413,6 +43654,19 @@
     "special_applied_agriculture": [
       "AW-G03IQ",
       "AW-G03IR"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r196": {
+    "original_machine": [
+      "AW-M01HS",
+      "AW-M02HU",
+      "AW-M03HY",
+      "AW-M04HF"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03IS",
+      "AW-G03IT"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
