@@ -1,0 +1,20 @@
+{
+  "id": "AW-G03EP",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "A. Chidthaisong, N. Cha-un, B. Rossopa, C. Buddaboon, C. Kunuthai, P. Sriphirom, S. Towprayoon, T. Tokida, A. T. Padre, K. Minamikawa",
+  "source": "https://www.tandfonline.com/doi/full/10.1080/00380768.2017.1399044",
+  "publisher": "Soil Science and Plant Nutrition 64(1):31–38 (2018; online 2017), DOI 10.1080/00380768.2017.1399044, indexed publisher primary abstract",
+  "rights": "Exact redistribution terms unverified; facts and original calculations only.",
+  "access": "2026-12-31 ICT",
+  "crop_count": 5,
+  "dry_count": 3,
+  "wet_count": 2,
+  "AWD_total_water_reduction": 0.42,
+  "AWDS_total_water_reduction": 0.34,
+  "AWD_methane_reduction": 0.49,
+  "synthetic_CF_total_L": 100,
+  "local_irrigation_reduction": null,
+  "local_marginal_AWG_service": null,
+  "accepted": null
+}

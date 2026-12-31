@@ -1,0 +1,27 @@
+{
+  "id": "AW-M04EY",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Offir Inbar, Igal Gozlan, Stanislav Ratner, Yaron Aviv, Roman Sirota, Dror Avisar",
+  "source": "https://www.mdpi.com/2073-4441/12/10/2940",
+  "publisher": "Water 12(10):2940 (2020), DOI 10.3390/w12102940, Sections3.1.1,3.1.4,3.1.5",
+  "rights": "Open access publisher; exact license to be checked for redistribution, facts and calculations only.",
+  "access": "2026-12-31 ICT",
+  "total_samples": 64,
+  "nickel_exceedances": 7,
+  "nickel_above_LOQ": 23,
+  "nickel_max_ug_L": 677,
+  "SVOC_samples": 25,
+  "benzo_ug_L": [
+    0.67,
+    0.19
+  ],
+  "historic_IL_benzo_threshold_ug_L": 0.5,
+  "pH_samples": 47,
+  "pH_range": [
+    6.5,
+    7.9
+  ],
+  "qualified_water": null,
+  "accepted": null
+}

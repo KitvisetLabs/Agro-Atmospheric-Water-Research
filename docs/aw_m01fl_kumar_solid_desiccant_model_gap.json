@@ -1,0 +1,22 @@
+{
+  "id": "AW-M01FL",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Manoj Kumar, Avadhesh Yadav",
+  "source": "https://www.tandfonline.com/doi/full/10.1080/19397038.2016.1200692",
+  "publisher": "International Journal of Sustainable Engineering, DOI 10.1080/19397038.2016.1200692 (2016 online), publisher indexed primary abstract/conclusions",
+  "rights": "Exact redistribution license unverified; factual original arithmetic only.",
+  "access": "2026-12-31 ICT",
+  "experimental_ml_kg_day": [
+    160,
+    20,
+    35
+  ],
+  "modeled_silica_ml_kg_day": 600,
+  "modeled_silica_to_molecular": 10,
+  "modeled_silica_to_alumina": 21.42,
+  "predicted_R2": 0.8851,
+  "adjusted_R2": 0.999,
+  "local_harvest": null,
+  "accepted": null
+}

@@ -1468,3 +1468,11 @@ Next: metered energy and collection, matched surface/footprint and quality, pair
 - [AW-M03FQ](docs/AW_M03FQ_AL_FARAYEDHI_CDD_CHAMBER_BOUNDARY.md) — Desalination 349 (2014) 60–67, DOI 10.1016/j.desal.2014.05.002, publisher primary snippets; accepted null.
 - [AW-M04EX](docs/AW_M04EX_VALENTINI_CONDENSATE_MICROBIAL_BOUNDARY.md) — Biodiversidade 18(3) (2019), pp. 9, 13, 19–20; primary PDF Tables 5,11,12; accepted null.
 - [AW-G03EO](docs/AW_G03EO_RUENSUK_RICE_SEASON_AND_SOIL_BOUNDARY.md) — Agriculture and Natural Resources 55(1)119–130 (2021), DOI 10.34044/j.anres.2021.55.1.16, pp124,127,128; accepted null.
+
+### R137 — Measured/model harvest, avoided tariff, surface ratio, chemistry, Thai rice rainfall boundary
+- [AW-M01FL](docs/AW_M01FL_KUMAR_SOLID_DESICCANT_MODEL_GAP.md) — International Journal of Sustainable Engineering, DOI 10.1080/19397038.2016.1200692 (2016 online), publisher indexed primary abstract/conclusions; accepted null.
+- [AW-M02FN](docs/AW_M02FN_BOLINA_CONDENSATE_AVOIDED_TARIFF_SCOPE.md) — Revista Eletrônica de Educação da Faculdade Araguaia 12:14–27 (2017), Tables2–5 pp21–23; accepted null.
+- [AW-M03FR](docs/AW_M03FR_LUQIYANA_SURFACE_RATIO_BOUNDARY.md) — Environmental Progress & Sustainable Energy 45(3):e70294 (2026; online 31 Dec 2025), DOI 10.1002/ep.70294, publisher abstract; accepted null.
+- [AW-M04EY](docs/AW_M04EY_INBAR_CHEMISTRY_DENOMINATOR_SCOPE.md) — Water 12(10):2940 (2020), DOI 10.3390/w12102940, Sections3.1.1,3.1.4,3.1.5; accepted null.
+- [AW-G03EP](docs/AW_G03EP_CHIDTHAISONG_RICE_ACID_SULFATE_INPUT_BOUNDARY.md) — Soil Science and Plant Nutrition 64(1):31–38 (2018; online 2017), DOI 10.1080/00380768.2017.1399044, indexed publisher primary abstract; accepted null.
+- R136 AW-M04EX locator corrected: raw 2014 coliform is Table4 p13, not Table5; no previous numerical values or acceptance changed.
