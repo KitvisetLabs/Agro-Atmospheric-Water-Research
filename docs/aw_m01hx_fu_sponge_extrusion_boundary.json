@@ -1,0 +1,22 @@
+{
+  "id": "AW-M01HX",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Ye Fu, Shulun Ai, Zhiguang Guo, Weimin Liu",
+  "source": "https://doi.org/10.1016/j.jcis.2023.06.142",
+  "publisher": "Journal of Colloid and Interface Science 649:646–654 (2023), publisher abstract and methods excerpt",
+  "rights": "Factual paraphrase and original arithmetic only; reuse license not confirmed.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "relative_gain_percent": 185,
+  "blank_dimensions_mm": [
+    50,
+    60,
+    10
+  ],
+  "projected_face_cm2": 30,
+  "blank_volume_cm3": 30,
+  "absolute_yield": null,
+  "extrusion_energy": null,
+  "accepted": null
+}

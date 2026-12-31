@@ -1,0 +1,18 @@
+{
+  "id": "AW-M02HZ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Houston Hoss Anderson",
+  "source": "https://scholar.afit.edu/etd/8208/",
+  "publisher": "AFIT thesis AFIT-ENV-MS-25-M-081 (2025), author abstract",
+  "rights": "Repository marks distribution approved for public release; factual paraphrase only.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "avg_L_4h": 1.2,
+  "max_L_4h": 5,
+  "hours": 4,
+  "project_years": 3,
+  "annual_yield": null,
+  "wall_energy": null,
+  "accepted": null
+}

@@ -1,0 +1,22 @@
+{
+  "id": "AW-M03ID",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Ayda Naghavi, Fereshteh Raouf, Reza Ghasemzadeh",
+  "source": "https://doi.org/10.1007/s11356-026-38348-w",
+  "publisher": "Environmental Science and Pollution Research 33(42):18606–18627 (2026), author abstract indexed PubMed PMID43018883",
+  "rights": "Factual paraphrase and original arithmetic only; reuse license not confirmed.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "MOF801_gg": 0.247,
+  "MOF801_RH": 40,
+  "MOF801_C": 20,
+  "Al_fumarate_gg": 0.278,
+  "Al_fumarate_RH": 80,
+  "Al_fumarate_C": 25,
+  "regeneration_C_approx": 80,
+  "field_months": 4,
+  "measured_liquid": null,
+  "measured_total_energy": null,
+  "accepted": null
+}

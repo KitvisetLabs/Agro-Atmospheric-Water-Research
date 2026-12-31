@@ -1,0 +1,28 @@
+{
+  "id": "AW-G03JD",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Gisèle Alexandre, Gilles Aumont, Ode Coppry, Jérome Fleury, Hary Archimède",
+  "source": "https://www.doc-developpement-durable.org/file/Culture/Culture-fourrages/Digitaria/Age%20of%20regrowth%20of%20irrigated%20Digitaria%20decumbens%20pastures.pdf#page=7",
+  "publisher": "Journal of Agriculture University of Puerto Rico 91(3–4):169–182 (2007), Table2 p175",
+  "rights": "Factual paraphrase and original arithmetic only; reuse license not confirmed.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "regrowth_days": [
+    21,
+    35
+  ],
+  "herbage_kgDM_ha": [
+    2948,
+    4935
+  ],
+  "reported_daily": [
+    140,
+    141
+  ],
+  "dry_season_daily": 108,
+  "intermediate_season_daily": 172,
+  "water_depth": null,
+  "irrigated_both": true,
+  "accepted": null
+}

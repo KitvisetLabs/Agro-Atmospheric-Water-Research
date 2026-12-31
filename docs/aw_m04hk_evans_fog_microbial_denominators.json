@@ -1,0 +1,20 @@
+{
+  "id": "AW-M04HK",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Sarah E. Evans, M. Elias Dueker, J. Robert Logan, Kathleen C. Weathers",
+  "source": "https://doi.org/10.1016/j.scitotenv.2018.08.045",
+  "publisher": "Science of the Total Environment 1547–1556 (2019), §§2.4,3 and SRA SRP155760",
+  "rights": "Publisher CC open access label; exact subtype not verified; facts only.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "Namib_events": 4,
+  "Namib_bacterial_OTUs": 545,
+  "Namib_fungal_OTUs": 168,
+  "Maine_events": 8,
+  "Maine_bacterial_OTUs": 474,
+  "Maine_fungal_OTUs": null,
+  "pathogenicity": null,
+  "CFU_per_L": null,
+  "accepted": null
+}

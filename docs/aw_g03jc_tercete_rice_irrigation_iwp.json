@@ -1,0 +1,21 @@
+{
+  "id": "AW-G03JC",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Gustavo Tercete, Brenno Tondato, Rodrigo Filev Maia, Aydin Enez, John Hornbuckle",
+  "source": "https://doi.org/10.3390/w18232973",
+  "publisher": "Water 18(23):2973 (2026), §§2.1,3.3,4",
+  "rights": "Publisher open access, selected facts and independent arithmetic only.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "AR_ML_ha": 10.6,
+  "CF_ML_ha": 13,
+  "reported_saving": 0.184,
+  "yield_gain": 0.055,
+  "IWP_AR_t_ML": 1.45,
+  "IWP_CF_t_ML": 1.12,
+  "ET_relative_gain": 0.065,
+  "deep_perc_reduction": 0.532,
+  "AWG_delivery": null,
+  "accepted": null
+}
