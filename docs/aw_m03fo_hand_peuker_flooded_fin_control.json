@@ -1,0 +1,21 @@
+{
+  "id": "AW-M03FO",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Carson T. Hand, Steffen Peuker",
+  "source": "https://doi.org/10.1016/j.heliyon.2019.e02752",
+  "publisher": "Heliyon5 e02752 (2019), author abstract archived PubMed31720480 and indexed primary PDF",
+  "rights": "Creative Commons variant not independently confirmed; selected factual calculation only.",
+  "access": "2026-12-31 ICT",
+  "finned_rotation_peak_L_kWh": 0.249,
+  "finned_tilt_peak_L_kWh": 0.221,
+  "PTFE_peak_L_kWh": 0.319,
+  "unfilled_fins_L_kWh": 0.203,
+  "filled_fins_L_kWh": 0.026,
+  "relative_drop": 0.8719211822660099,
+  "unfilled_SEC": 4.926108374384236,
+  "filled_SEC": 38.46153846153846,
+  "sec_multiplier": 7.807692307692308,
+  "actual_daily_L": null,
+  "accepted": null
+}

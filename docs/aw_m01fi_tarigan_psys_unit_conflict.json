@@ -1,0 +1,40 @@
+{
+  "id": "AW-M01FI",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Ben V. Tarigan, Yohanes V. Gere, Muhamad Jafri, Defmit B. N. Riwu, Dominggus G. H. Adoe",
+  "source": "https://doi.org/10.24127/armatur.v4i1.3432",
+  "publisher": "Armatur4(1)87–95 (2023), Table1 printed91; https://scholar.ummetro.ac.id/index.php/armatur/article/download/3432/1566",
+  "rights": "CC BY4.0 https://creativecommons.org/licenses/by/4.0/; facts and original arithmetic.",
+  "access": "2026-12-31 ICT",
+  "v_m_s": [
+    0.27,
+    0.52,
+    0.97
+  ],
+  "yield_ml_h": [
+    2.917,
+    3.334,
+    4.584
+  ],
+  "power_W": 67.4,
+  "reported_psys": [
+    0.043,
+    0.049,
+    0.068
+  ],
+  "actual_dimensional_ml_Wh": [
+    0.043278931750741836,
+    0.04946587537091988,
+    0.06801186943620177
+  ],
+  "conditional_sec_kWh_L": [
+    23.105930750771343,
+    20.215956808638275,
+    14.703315881326356
+  ],
+  "prose_peak": 4.484,
+  "conclusion_alt_velocity": 0.54,
+  "actual_wall_energy": null,
+  "accepted": null
+}

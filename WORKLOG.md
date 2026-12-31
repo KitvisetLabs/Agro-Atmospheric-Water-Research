@@ -1887,3 +1887,10 @@ Next: metered energy and collection, matched surface/footprint and quality, pair
 - [AW-M03FN](docs/AW_M03FN_JAFRI_HEATER_POWER_LABEL_SCOPE.md) — Jurnal Polimesin21(3)285–291 (2023) publisher abstract; accepted null.
 - [AW-M04EU](docs/AW_M04EU_ALIPOUR_CITY_SCALE_AND_MICROBIAL_GATE.md) — Desalination and Water Treatment53(7)1834–1839 (2015), publisher PDF pp1835/1838/1839 https://www.deswater.com/DWT_articles/TDWT_I_53_7_J/TDWT_A_870724/TDWT_A_870724_O.pdf; accepted null.
 - [AW-G03EL](docs/AW_G03EL_BLUNT_PANGOLA_MOISTURE_RESPONSE.md) — Australian Journal of Experimental Agriculture and Animal Husbandry18(95)825–833 (1978), publisher abstract; accepted null.
+
+### R134 — airflow yield units, PCM cost scope, flooded fins, condensate quality conflict and Pangola leaf-stage index
+- [AW-M01FI](docs/AW_M01FI_TARIGAN_PSYS_UNIT_CONFLICT.md) — Armatur4(1)87–95 (2023), Table1 printed91; https://scholar.ummetro.ac.id/index.php/armatur/article/download/3432/1566; accepted null.
+- [AW-M02FK](docs/AW_M02FK_AGRAWAL_PCM_YIELD_COST_BOUNDARY.md) — Solar Energy Materials and Solar Cells269 112764 (2024), publisher abstract and snippets; accepted null.
+- [AW-M03FO](docs/AW_M03FO_HAND_PEUKER_FLOODED_FIN_CONTROL.md) — Heliyon5 e02752 (2019), author abstract archived PubMed31720480 and indexed primary PDF; accepted null.
+- [AW-M04EV](docs/AW_M04EV_NOUTCHA_CONDENSATE_TABLE_MASS_CONFLICT.md) — Advances in Applied Science Research7(6)45–48 (2016), publisher-hosted original Table3; accepted null.
+- [AW-G03EM](docs/AW_G03EM_BLUNT_JONES_PANGOLA_LEAF_STRESS_GATE.md) — Australian Journal of Experimental Agriculture and Animal Husbandry20(106)556–560 (1980), CSIRO publisher abstract; accepted null.

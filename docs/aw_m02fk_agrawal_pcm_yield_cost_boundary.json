@@ -1,0 +1,23 @@
+{
+  "id": "AW-M02FK",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Anshu Agrawal, Amit Kumar",
+  "source": "https://doi.org/10.1016/j.solmat.2024.112764",
+  "publisher": "Solar Energy Materials and Solar Cells269 112764 (2024), publisher abstract and snippets",
+  "rights": "Elsevier rights unverified; citation and factual own calculations only.",
+  "access": "2026-12-31 ICT",
+  "peak_L_day": 4.1,
+  "collector_m2": 4.86,
+  "silica_kg": 20,
+  "conditional_L_m2_day": 0.8436213991769546,
+  "conditional_L_kg_day": 0.205,
+  "nominal_USD_L": 0.12,
+  "conditional_day_USD": 0.49199999999999994,
+  "payback_months": 25,
+  "energy_payback_months": 55,
+  "synthetic_qualified_fraction": 0.5,
+  "synthetic_qualified_USD_L": 0.24,
+  "actual_lcow": null,
+  "accepted": null
+}

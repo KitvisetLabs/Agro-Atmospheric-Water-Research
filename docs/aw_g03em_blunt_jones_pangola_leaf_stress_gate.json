@@ -1,0 +1,42 @@
+{
+  "id": "AW-G03EM",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "C. G. Blunt, R. J. Jones",
+  "source": "https://doi.org/10.1071/EA9800556",
+  "publisher": "Australian Journal of Experimental Agriculture and Animal Husbandry20(106)556–560 (1980), CSIRO publisher abstract",
+  "rights": "CSIRO copyright; factual paraphrase and original synthetic arithmetic only.",
+  "access": "2026-12-31 ICT",
+  "source_net_pan_Ep_zero_mm": 201,
+  "source_vegetative_reproductive_LDR_ratio": [
+    3,
+    5
+  ],
+  "synthetic_Ep_mm": [
+    0,
+    100,
+    200,
+    201,
+    220
+  ],
+  "synthetic_index_M_mm": [
+    201,
+    101,
+    1,
+    0,
+    0
+  ],
+  "synthetic_index_fraction": [
+    1,
+    0.5024875621890548,
+    0.004975124378109453,
+    0,
+    0
+  ],
+  "trial_periods": 2,
+  "period_months": 3,
+  "distinct_N_rates": 4,
+  "actual_soil_water_L": null,
+  "actual_irrigation_L": null,
+  "accepted": null
+}

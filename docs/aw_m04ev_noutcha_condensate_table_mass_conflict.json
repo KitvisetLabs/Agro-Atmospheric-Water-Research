@@ -1,0 +1,28 @@
+{
+  "id": "AW-M04EV",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "M. Aline E. Noutcha, Oramabo Damiete, Mathew Johnny Jr., Oparanozie Ngozi, Chinwendum U. Ezera, Samuel N. Okiwelu",
+  "source": "https://www.primescholars.com/articles/quantity-and-quality-of-water-condensate-from-air-conditioners-and-its-potential-uses-at-the-university-of-port-harcourt-nigeria.pdf#page=2",
+  "publisher": "Advances in Applied Science Research7(6)45–48 (2016), publisher-hosted original Table3",
+  "rights": "No DOI/rights verified; selected factual citation only.",
+  "access": "2026-12-31 ICT",
+  "sample_columns": 7,
+  "printed_historical_threshold_CFU_ml": 500,
+  "bacterial_CFU_ml": [
+    360,
+    400,
+    4400,
+    1500,
+    2200,
+    1700,
+    2400
+  ],
+  "above_threshold_count": 5,
+  "above_fraction": 0.7142857142857143,
+  "sample_I_TDS_mg_L": 18.2,
+  "sample_I_chloride_mg_L": 129.4,
+  "conditional_chloride_tds_ratio": 7.10989010989011,
+  "qualified_lot": null,
+  "accepted": null
+}
