@@ -1,0 +1,23 @@
+{
+  "id": "AW-G03FP",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Sayan Tudsri and Pensri Sornprasit (1988)",
+  "source": "https://li01.tci-thaijo.org/index.php/anres/article/view/242330",
+  "publisher": "Agriculture and Natural Resources 22(1):37–44 abstract",
+  "rights": "CC BY-NC-ND 4.0 publisher label; independent factual arithmetic only, not redistribution or adapted article.",
+  "access": "2026-12-31 ICT",
+  "partition": "special_applied_agriculture",
+  "giant_DM_kg_ha": 15269,
+  "rhodes_DM_kg_ha": 22049,
+  "harvests": 6,
+  "N_kg_ha_cut": [
+    0,
+    30,
+    60,
+    90,
+    120
+  ],
+  "rai_per_ha": 6.25,
+  "accepted": null
+}

@@ -1,0 +1,17 @@
+{
+  "id": "AW-M02GF",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Maria Carolina Duarte Marques Soares, Gilberto Dias de Souza Júnior, Simone Rosa da Silva (2021)",
+  "source": "https://doi.org/10.33448/rsd-v10i16.23372",
+  "publisher": "Research Society and Development, abstract and rights",
+  "rights": "CC BY 4.0 publisher label; new calculations, no copied article.",
+  "access": "2026-12-31 ICT",
+  "partition": "original_machine",
+  "units": 10,
+  "refrigeration_ton_total": 310.5,
+  "measurement_minutes": 2,
+  "reported_m3_month": 223.18,
+  "utility_purchase_baseline": false,
+  "accepted": null
+}

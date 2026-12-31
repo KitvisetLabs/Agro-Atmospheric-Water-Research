@@ -2050,3 +2050,12 @@ Four original machine evidence packets and two additional agricultural service p
 - [AW-M04FP](docs/AW_M04FP_FOG_FOUR_SITE_DILUTION.md) — original_machine; Aerosol Air Quality Research 16:618–631 DOI 10.4209/aaqr.2015.03.0154; primary abstract and conclusions; accepted null.
 - [AW-G03FM](docs/AW_G03FM_RICE_FREE_CHANNEL_PRICE_SCOPE.md) — special_applied_agriculture; Science Engineering and Health Studies 19:25030004 DOI 10.69598/sehs.19.25030004, §§2.1–2.2 and abstract; accepted null.
 - [AW-G03FN](docs/AW_G03FN_CP_PANGOLA_SPLIT_N_CONFOUND.md) — special_applied_agriculture; Agriculture and Natural Resources 33(4):515–521, Table1 p517; accepted null.
+
+### R155 — independent machine and applied agricultural source gates
+Four original machine evidence packets and two additional agricultural service packets, no duplication; each retains separate evidence and acceptance null.
+- [AW-M01GD](docs/AW_M01GD_FOG_MAXIMUM_CAPEX_BOUND.md) — original_machine; Busitema University dissertation indexed abstract; accepted null.
+- [AW-M02GF](docs/AW_M02GF_CONDENSATE_NO_TARIFF_BASELINE.md) — original_machine; Research Society and Development, abstract and rights; accepted null.
+- [AW-M03GJ](docs/AW_M03GJ_REGENERATOR_EVAPORATION_NOT_CONDENSATE.md) — original_machine; Energy 36:3992–4001 abstract and indexed methods; accepted null.
+- [AW-M04FQ](docs/AW_M04FQ_CLOUD_FRACTION_SEQUENCING_NOT_CFU.md) — original_machine; Aerosol and Air Quality Research 18:1–14, Fig.3 and sequencing methods indexed; accepted null.
+- [AW-G03FO](docs/AW_G03FO_RICE_PLOT_WATER_VS_MARGINAL_SERVICE.md) — special_applied_agriculture; Agriculture and Natural Resources 58:603–616 DOI10.34044/j.anres.2024.58.5.07, p605/p607/Fig2 p613; accepted null.
+- [AW-G03FP](docs/AW_G03FP_GIANT_PANGOLA_MOISTURE_CONFOUND.md) — special_applied_agriculture; Agriculture and Natural Resources 22(1):37–44 abstract; accepted null.

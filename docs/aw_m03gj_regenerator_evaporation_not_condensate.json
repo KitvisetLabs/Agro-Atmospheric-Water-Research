@@ -1,0 +1,17 @@
+{
+  "id": "AW-M03GJ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "A.S. Alosaimy and Ahmed M. Hamed (2011)",
+  "source": "https://doi.org/10.1016/j.energy.2011.05.002",
+  "publisher": "Energy 36:3992–4001 abstract and indexed methods",
+  "rights": "Primary-source factual extraction only; exact reuse license unverified; no copied text or figures.",
+  "access": "2026-12-31 ICT",
+  "partition": "original_machine",
+  "initial_solution_kg": 2,
+  "initial_fraction": 0.3,
+  "reported_max_final_fraction": 0.5,
+  "test_hours": 5,
+  "temperature_variation_C": 5,
+  "accepted": null
+}

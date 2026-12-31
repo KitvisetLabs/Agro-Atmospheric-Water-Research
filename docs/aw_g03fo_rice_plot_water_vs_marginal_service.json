@@ -1,0 +1,23 @@
+{
+  "id": "AW-G03FO",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Bounsuan Phomvongsa, Supawadee Kaewrahun, Raywat Chairat (2024)",
+  "source": "https://li01.tci-thaijo.org/index.php/anres/article/download/266209/179679/1074116",
+  "publisher": "Agriculture and Natural Resources 58:603–616 DOI10.34044/j.anres.2024.58.5.07, p605/p607/Fig2 p613",
+  "rights": "CC BY-NC-ND 4.0 publisher label; independent factual arithmetic only, not redistribution or adapted article.",
+  "access": "2026-12-31 ICT",
+  "partition": "special_applied_agriculture",
+  "plot_m": [
+    3,
+    5
+  ],
+  "levels": 2,
+  "varieties": 2,
+  "replicates": 4,
+  "water_reduction_pct": 27.83,
+  "wue_increase_pct": 31.43,
+  "refill_below_cm": 25,
+  "refill_above_cm": 5,
+  "accepted": null
+}

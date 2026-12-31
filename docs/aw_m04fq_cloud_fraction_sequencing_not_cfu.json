@@ -1,0 +1,21 @@
+{
+  "id": "AW-M04FQ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Chao Zhu et al. (2018)",
+  "source": "https://doi.org/10.4209/aaqr.2016.11.0493",
+  "publisher": "Aerosol and Air Quality Research 18:1–14, Fig.3 and sequencing methods indexed",
+  "rights": "Primary-source factual extraction only; exact reuse license unverified; no copied text or figures.",
+  "access": "2026-12-31 ICT",
+  "partition": "original_machine",
+  "ion_sets": 17,
+  "ammonium_small_sets": 16,
+  "sulfate_stage2_max_sets": 12,
+  "LEfSe_per_category": 10,
+  "genera_read_share_pct": [
+    34.9,
+    34
+  ],
+  "SRA": "SRX2191488",
+  "accepted": null
+}
