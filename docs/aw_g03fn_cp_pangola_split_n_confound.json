@@ -1,0 +1,22 @@
+{
+  "id": "AW-G03FN",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Tusdri, Pachanawan, Bumrung and Jengnay (1999)",
+  "source": "https://li01.tci-thaijo.org/index.php/anres/article/download/240404/163953/824507#page=3",
+  "publisher": "Agriculture and Natural Resources 33(4):515–521, Table1 p517",
+  "rights": "CC BY-NC-ND 4.0 from journal landing page https://li01.tci-thaijo.org/index.php/anres/article/view/240404; factual arithmetic.",
+  "access": "2026-12-31 ICT",
+  "partition": "special_applied_agriculture",
+  "crop": "CP-Pangola CP-1",
+  "blocks": 3,
+  "N_sources": 2,
+  "application_treatments": 7,
+  "subplot_area_m2": 6,
+  "N18_two_split_DM60_kg_rai": 763,
+  "N18_one_DM60_kg_rai": 601,
+  "N18_split_gain_pct": 26.955074875207984,
+  "actual_irrigation_L": null,
+  "actual_marginal_AWG_L": null,
+  "accepted": null
+}

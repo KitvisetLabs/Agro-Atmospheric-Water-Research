@@ -1,0 +1,21 @@
+{
+  "id": "AW-M01GC",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Charles Darwin Foundation (project year-one report)",
+  "source": "https://www.darwinfoundation.org/en/news/stories/update-report-year-one-harvesting-water-isabela-galapagos/",
+  "publisher": "Isabela Island Harvesting Water field project primary report",
+  "rights": "CDF all rights reserved; factual figures and independent calculations only.",
+  "access": "2026-12-31 ICT",
+  "partition": "original_machine",
+  "candidate_sites": 12,
+  "installed_collectors": 3,
+  "prototype_area_m2": 1,
+  "large_area_m2": 80,
+  "prototype_vessel_L": 20,
+  "reported_scaled_max_L_day": 1600,
+  "reported_month_daily_L": 1326.67,
+  "reported_month_total_L": 39800.1,
+  "actual_full_scale_daily_L": null,
+  "accepted": null
+}

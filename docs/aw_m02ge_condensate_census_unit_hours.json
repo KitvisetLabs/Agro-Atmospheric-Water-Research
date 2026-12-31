@@ -1,0 +1,54 @@
+{
+  "id": "AW-M02GE",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Al-Qaisi, Ali and Mahdi (2020)",
+  "source": "https://iopscience.iop.org/article/10.1088/1757-899X/737/1/012177/pdf#page=3",
+  "publisher": "IOP Conf Ser Mater Sci Eng 737:012177 DOI 10.1088/1757-899X/737/1/012177, Table1 pp3–4",
+  "rights": "CC BY 3.0 https://creativecommons.org/licenses/by/3.0/; independent arithmetic; no copied table.",
+  "access": "2026-12-31 ICT",
+  "partition": "original_machine",
+  "building_counts": [
+    84,
+    21,
+    20,
+    36,
+    1,
+    1,
+    1
+  ],
+  "units_per_building": [
+    3,
+    2,
+    2,
+    1,
+    1,
+    1,
+    1
+  ],
+  "runtime_hours": [
+    12,
+    12,
+    12,
+    12,
+    4,
+    4,
+    12
+  ],
+  "row_volumes_L": [
+    6048,
+    1008,
+    960,
+    864,
+    8,
+    8,
+    24
+  ],
+  "printed_units": 370,
+  "calculated_units": 373,
+  "calculated_unit_hours": 4460,
+  "printed_total_L": 8920,
+  "assumed_demand_L_d": 81200,
+  "actual_metered_aggregate_L": null,
+  "accepted": null
+}

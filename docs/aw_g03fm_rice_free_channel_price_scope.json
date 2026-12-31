@@ -1,0 +1,21 @@
+{
+  "id": "AW-G03FM",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Isuwan, Sirirotjanaput, Chobtang and Promchan (2025)",
+  "source": "https://li01.tci-thaijo.org/index.php/sehs/article/download/261520/181206/1128809#page=4",
+  "publisher": "Science Engineering and Health Studies 19:25030004 DOI 10.69598/sehs.19.25030004, §§2.1–2.2 and abstract",
+  "rights": "CC BY-NC-ND 4.0 https://creativecommons.org/licenses/by-nc-nd/4.0/; factual arithmetic.",
+  "access": "2026-12-31 ICT",
+  "partition": "special_applied_agriculture",
+  "paired_farms": 10,
+  "plots_per_farm": 2,
+  "reported_yield_gain": 0.3271,
+  "reported_net_profit_gain_THB_ha": 12935,
+  "conditional_THB_rai": 2069.6,
+  "reported_channel_cash_tariff": "free of charge",
+  "actual_avoided_water_cost_THB": null,
+  "actual_water_L": null,
+  "actual_AWG_L": null,
+  "accepted": null
+}

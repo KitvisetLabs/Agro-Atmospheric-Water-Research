@@ -2041,3 +2041,12 @@ Four original machine research packets plus two additional agricultural AWG pack
 - [AW-M04FO](docs/AW_M04FO_FOG_DEW_SULFATE_RATIO.md) — original_machine; Aerosol Air Quality Research 18:26–36 DOI 10.4209/aaqr.2017.01.0033, abstract and Table1; accepted null.
 - [AW-G03FK](docs/AW_G03FK_THAI_DRY_RICE_IRRIGATION_COST_SCOPE.md) — special_applied_agriculture; Agriculture and Natural Resources 57:437–446 DOI 10.34044/j.anres.2023.57.3.09, Tables5–6 p444; accepted null.
 - [AW-G03FL](docs/AW_G03FL_PANGOLA_FARM_NUTRIENT_YIELD_SCOPE.md) — special_applied_agriculture; Journal of Agriculture 25(1):47–57, Tables2–4 pp51–54; accepted null.
+
+### R154 — independent machine and applied agricultural source gates
+Four original machine evidence packets and two additional agricultural service packets, no duplication; each retains separate evidence and acceptance null.
+- [AW-M01GC](docs/AW_M01GC_FOG_PROTOTYPE_TO_INSTALLED_SCALE.md) — original_machine; Isabela Island Harvesting Water field project primary report; accepted null.
+- [AW-M02GE](docs/AW_M02GE_CONDENSATE_CENSUS_UNIT_HOURS.md) — original_machine; IOP Conf Ser Mater Sci Eng 737:012177 DOI 10.1088/1757-899X/737/1/012177, Table1 pp3–4; accepted null.
+- [AW-M03GI](docs/AW_M03GI_DESICCANT_EFFECTIVENESS_SCOPE.md) — original_machine; Energy 35:5192–5201 DOI 10.1016/j.energy.2010.07.047; indexed publisher and author abstract https://ideas.repec.org/a/eee/energy/v35y2010i12p5192-5201.html; accepted null.
+- [AW-M04FP](docs/AW_M04FP_FOG_FOUR_SITE_DILUTION.md) — original_machine; Aerosol Air Quality Research 16:618–631 DOI 10.4209/aaqr.2015.03.0154; primary abstract and conclusions; accepted null.
+- [AW-G03FM](docs/AW_G03FM_RICE_FREE_CHANNEL_PRICE_SCOPE.md) — special_applied_agriculture; Science Engineering and Health Studies 19:25030004 DOI 10.69598/sehs.19.25030004, §§2.1–2.2 and abstract; accepted null.
+- [AW-G03FN](docs/AW_G03FN_CP_PANGOLA_SPLIT_N_CONFOUND.md) — special_applied_agriculture; Agriculture and Natural Resources 33(4):515–521, Table1 p517; accepted null.

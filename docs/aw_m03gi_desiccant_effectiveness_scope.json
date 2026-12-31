@@ -1,0 +1,17 @@
+{
+  "id": "AW-M03GI",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Kabeel (2010)",
+  "source": "https://www.sciencedirect.com/science/article/pii/S0360544210004226",
+  "publisher": "Energy 35:5192–5201 DOI 10.1016/j.energy.2010.07.047; indexed publisher and author abstract https://ideas.repec.org/a/eee/energy/v35y2010i12p5192-5201.html",
+  "rights": "Primary-source factual extraction only; exact reuse license unverified; no copied text or figures.",
+  "access": "2026-12-31 ICT",
+  "partition": "original_machine",
+  "dehumidification_effectiveness": 0.87,
+  "humidification_effectiveness": 0.92,
+  "air_mass_flow_kg_s": 0.022,
+  "conditional_serial_product": 0.8004,
+  "actual_water_recovery": null,
+  "accepted": null
+}

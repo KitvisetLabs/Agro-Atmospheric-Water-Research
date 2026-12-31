@@ -1,0 +1,26 @@
+{
+  "id": "AW-M04FP",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Simon et al. (2016)",
+  "source": "https://aaqr.org/articles/aaqr-15-03-simts-0154.pdf#page=1",
+  "publisher": "Aerosol Air Quality Research 16:618–631 DOI 10.4209/aaqr.2015.03.0154; primary abstract and conclusions",
+  "rights": "Primary-source factual extraction only; exact reuse license unverified; no copied text or figures.",
+  "access": "2026-12-31 ICT",
+  "partition": "original_machine",
+  "sites": 4,
+  "site_altitude_m": [
+    48,
+    1150,
+    1650,
+    2862
+  ],
+  "pH_bounds": [
+    2.27,
+    5.95
+  ],
+  "major_ion_equivalent_share_lower_bound": 0.85,
+  "conditional_activity_ratio": 4786.300923226385,
+  "qualified_batch": null,
+  "accepted": null
+}
