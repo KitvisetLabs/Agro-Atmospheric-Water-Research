@@ -1,0 +1,17 @@
+{
+  "id": "AW-G03FV",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Noppawan Chomchai et al. (DLD report 2553, 2010)",
+  "source": "https://nutrition.dld.go.th/images/research/research2553.pdf#page=140",
+  "publisher": "Thai DLD Animal Nutrition annual research report, project 50(1)-0214-044, English abstract",
+  "rights": "Primary-source factual extraction only; exact reuse license unverified; no copied text or figures.",
+  "access": "2026-12-31 ICT",
+  "partition": "special_applied_agriculture",
+  "DM_kg_rai_year": 5671,
+  "cuts": 7,
+  "protein_pct": 7.9,
+  "hay_gain_kg_rai_crop": 67.2,
+  "profit_gain_THB_rai_crop": 101.7,
+  "accepted": null
+}

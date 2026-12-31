@@ -1,0 +1,28 @@
+{
+  "id": "AW-G03FU",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Bounsuan Phomvongsa, Supawadee Kaewrahun, Raywat Chairat (2024)",
+  "source": "https://li01.tci-thaijo.org/index.php/agkasetkaj/article/download/261950/178960/1053619",
+  "publisher": "Khon Kaen Agriculture Journal 52(5):1021–1038 DOI10.14456/kaj.2024.74, Methods/Table6 p1033",
+  "rights": "CC BY-NC-ND 4.0 publisher label; factual calculations only, no adapted article.",
+  "access": "2026-12-31 ICT",
+  "partition": "special_applied_agriculture",
+  "diameter_m": 0.8,
+  "regimes": 4,
+  "varieties": 2,
+  "replicates": 4,
+  "water_m3_rai": [
+    2184,
+    1502,
+    1462,
+    1256
+  ],
+  "rai_m2": 1600,
+  "threshold_cm": [
+    15,
+    25,
+    35
+  ],
+  "accepted": null
+}

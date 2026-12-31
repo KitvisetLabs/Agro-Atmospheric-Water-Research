@@ -1,0 +1,16 @@
+{
+  "id": "AW-M01GG",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Cruzat and Jerez-Hanckes (2018)",
+  "source": "https://doi.org/10.1016/j.elstat.2018.10.009",
+  "publisher": "Journal of Electrostatics 96:128–133, abstract/Table2 discussion indexed",
+  "rights": "Primary-source factual extraction only; exact reuse license unverified; no copied text or figures.",
+  "access": "2026-12-31 ICT",
+  "partition": "original_machine",
+  "reported_area_rate_gain_fraction": 0.6,
+  "assumed_SFC_efficiency": 0.2,
+  "synthetic_base_capture_L": 10,
+  "synthetic_base_cost": 10,
+  "accepted": null
+}

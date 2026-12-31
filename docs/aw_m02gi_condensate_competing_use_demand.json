@@ -1,0 +1,16 @@
+{
+  "id": "AW-M02GI",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Amanda Rafaely Monte do Prado, Anna Elis Paz Soares, Simone Rosa da Silva (2020)",
+  "source": "https://doi.org/10.17271/2318847286520202588",
+  "publisher": "National Journal of City Management 8(65), abstract and license",
+  "rights": "CC BY 4.0 publisher label; factual calculations only, no copied text.",
+  "access": "2026-12-31 ICT",
+  "partition": "original_machine",
+  "units": 124,
+  "estimated_capture_m3_month": 32.56,
+  "combined_demand_fraction": 0.74,
+  "annual_floor_cleaning_saving_BRL": 1500,
+  "accepted": null
+}

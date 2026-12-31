@@ -1637,3 +1637,12 @@ Four original machine evidence packets and two additional agricultural service p
 - [AW-M04FS](docs/AW_M04FS_FOG_SULFUR_SPECIATION_LOAD.md) — original_machine; Atmospheric Chemistry and Physics 16:437–453 abstract; accepted null.
 - [AW-G03FS](docs/AW_G03FS_RICE_PUMP_CARBON_BASELINE.md) — special_applied_agriculture; Sustainability 18(10):5097 §§2.4,3.3, Fig5; accepted null.
 - [AW-G03FT](docs/AW_G03FT_PANGOLA_TDN_NOT_DRY_HARVEST.md) — special_applied_agriculture; Journal of Agriculture of University of Puerto Rico, pp195–198 Tables2–3; accepted null.
+
+### R158 — independent machine and applied agricultural source gates
+Four original machine evidence packets and two additional agricultural service packets, no duplication; each retains separate evidence and acceptance null.
+- [AW-M01GG](docs/AW_M01GG_ELECTROSTATIC_AREA_GAIN_COST_HOLD.md) — original_machine; Journal of Electrostatics 96:128–133, abstract/Table2 discussion indexed; accepted null.
+- [AW-M02GI](docs/AW_M02GI_CONDENSATE_COMPETING_USE_DEMAND.md) — original_machine; National Journal of City Management 8(65), abstract and license; accepted null.
+- [AW-M03GM](docs/AW_M03GM_FLUIDIZED_REGENERATION_TEMPERATURE_BOUND.md) — original_machine; Renewable Energy 30:1913–1921, indexed primary abstract; accepted null.
+- [AW-M04FT](docs/AW_M04FT_FOG_ALKALINITY_SHARE_BOUND.md) — original_machine; Environmental Monitoring and Assessment 133:435–445, DOI10.1007/s10661-006-9598-6, abstract; accepted null.
+- [AW-G03FU](docs/AW_G03FU_RICE_NURSERY_WATER_DEPTH_SCALE.md) — special_applied_agriculture; Khon Kaen Agriculture Journal 52(5):1021–1038 DOI10.14456/kaj.2024.74, Methods/Table6 p1033; accepted null.
+- [AW-G03FV](docs/AW_G03FV_PANGOLA_FERTILITY_MARGIN_NOT_AWG.md) — special_applied_agriculture; Thai DLD Animal Nutrition annual research report, project 50(1)-0214-044, English abstract; accepted null.

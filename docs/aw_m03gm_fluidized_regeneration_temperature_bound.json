@@ -1,0 +1,15 @@
+{
+  "id": "AW-M03GM",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Ahmed M. Hamed (2005)",
+  "source": "https://doi.org/10.1016/j.renene.2005.01.001",
+  "publisher": "Renewable Energy 30:1913–1921, indexed primary abstract",
+  "rights": "Primary-source factual extraction only; exact reuse license unverified; no copied text or figures.",
+  "access": "2026-12-31 ICT",
+  "partition": "original_machine",
+  "regeneration_C": 90,
+  "bed_incline_deg": 45,
+  "synthetic_sink_C": 25,
+  "accepted": null
+}

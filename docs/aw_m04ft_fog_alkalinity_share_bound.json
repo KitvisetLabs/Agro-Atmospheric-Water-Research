@@ -1,0 +1,25 @@
+{
+  "id": "AW-M04FT",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Anita Lakhani, Ravinder Singh Parmar, Gur Sumiran Satsangi, Satya Prakash (2007)",
+  "source": "https://pubmed.ncbi.nlm.nih.gov/17294279/",
+  "publisher": "Environmental Monitoring and Assessment 133:435–445, DOI10.1007/s10661-006-9598-6, abstract",
+  "rights": "Primary-source factual extraction only; exact reuse license unverified; no copied text or figures.",
+  "access": "2026-12-31 ICT",
+  "partition": "original_machine",
+  "pH_min": 7,
+  "pH_max": 7.6,
+  "pH_VWM": 7.2,
+  "total_ion_pct": [
+    40,
+    28,
+    16
+  ],
+  "neutralization_factors": [
+    1.4,
+    0.28,
+    0.12
+  ],
+  "accepted": null
+}
