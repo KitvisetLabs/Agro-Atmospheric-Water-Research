@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "6f1e72d54f478bee4e2fc0c4926dcdb898e5910a",
-  "coverage": "1191 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "dcdb58005e6b71bfb116652b106f5d8a15abc699",
+  "coverage": "1197 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -14623,6 +14623,84 @@
       ],
       "scripts": [
         "scripts/aw_g03jf_taylor_pangola_irrigated_dryland.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01HZ",
+      "program": "AW-M01",
+      "document": "docs/AW_M01HZ_WANG_ORIGAMI_FOG_RATE_SCOPE.md",
+      "records": [
+        "docs/aw_m01hz_wang_origami_fog_rate_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01hz_wang_origami_fog_rate_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02IB",
+      "program": "AW-M02",
+      "document": "docs/AW_M02IB_KUMAR_TEC_ENERGY_COST_BOUNDARY.md",
+      "records": [
+        "docs/aw_m02ib_kumar_tec_energy_cost_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02ib_kumar_tec_energy_cost_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03IF",
+      "program": "AW-M03",
+      "document": "docs/AW_M03IF_VU_GELATIN_DESORPTION_VS_COLLECTION.md",
+      "records": [
+        "docs/aw_m03if_vu_gelatin_desorption_vs_collection.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03if_vu_gelatin_desorption_vs_collection.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04HM",
+      "program": "AW-M04",
+      "document": "docs/AW_M04HM_ADYANIS_POP_PHASE_MEDIAN_SCOPE.md",
+      "records": [
+        "docs/aw_m04hm_adyanis_pop_phase_median_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04hm_adyanis_pop_phase_median_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03JG",
+      "program": "AW-G03",
+      "document": "docs/AW_G03JG_ZHANG_RATOON_HEAT_REVERSAL.md",
+      "records": [
+        "docs/aw_g03jg_zhang_ratoon_heat_reversal.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03jg_zhang_ratoon_heat_reversal.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03JH",
+      "program": "AW-G03",
+      "document": "docs/AW_G03JH_TAYLOR_PANGOLA_COOL_SEASON_CONTINUATION.md",
+      "records": [
+        "docs/aw_g03jh_taylor_pangola_cool_season_continuation.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03jh_taylor_pangola_cool_season_continuation.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -40902,6 +40980,148 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01hz_wang_origami_fog_rate_scope.json",
+      "blob": "d99ed5857b9458212138b317ce8bce33e9d69da1",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "rate_g_cm2_min",
+        "fold_original",
+        "field_flux",
+        "area_basis",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02ib_kumar_tec_energy_cost_boundary.json",
+      "blob": "e7df2517fea593c203aee6d34de2cd900eb2e140",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "rate_mL_h_lower_bound",
+        "temperature_C",
+        "RH_percent",
+        "reported_SEC_kWh_L",
+        "reported_cost_USD_L",
+        "reported_electricity_cost",
+        "reported_system_cost_USD",
+        "full_wall_scope",
+        "qualified_LCOW",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03if_vu_gelatin_desorption_vs_collection.json",
+      "blob": "fca73c777bd6a25279dd0589ed45dc8a430e3d38",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "uptake_gg",
+        "RH_percent",
+        "desorption_L_m2_day",
+        "supplement",
+        "material_loading",
+        "actual_liquid",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04hm_adyanis_pop_phase_median_scope.json",
+      "blob": "29993860473d765f7f0af65cad2e787231751622",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "year",
+        "particle_median_pg_L",
+        "aqueous_median_pg_L",
+        "particle_max_pg_L",
+        "aqueous_max_pg_L",
+        "paired_total_median",
+        "qualified_water",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03jg_zhang_ratoon_heat_reversal.json",
+      "blob": "e06626edbd96d48cec5d85ca453a2a094dfa666d",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "normal_years",
+        "extreme_year",
+        "T3_normal_ratoon_yield_gain",
+        "T3_normal_ratoon_WUE_gain",
+        "T3_hot_ratoon_yield_loss",
+        "T3_hot_ratoon_WUE_loss",
+        "water_denominator_matched",
+        "AWG_service",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03jh_taylor_pangola_cool_season_continuation.json",
+      "blob": "2709ce1ff8efb795d8070c932efc4e27aeae433f",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "new_cool_season_kgDM_ha",
+        "prior_warm_season_kgDM_ha",
+        "printed_annual_total",
+        "cool_supplementary_water",
+        "cool_plots",
+        "irrigation_volume",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -44486,7 +44706,25 @@
     "scripts/aw_g03je_yang_ratoon_crop_stage_irrigation.test.mjs": "be4f2fde58d05c77c9e81995a006d9c20e179255",
     "docs/aw_g03jf_taylor_pangola_irrigated_dryland.json": "9fcf6579c5acd17c479e4b6f5e1d47dd43d8842a",
     "docs/AW_G03JF_TAYLOR_PANGOLA_IRRIGATED_DRYLAND.md": "9073c3ea69a026c0c5e75706a6cbb4d176bc778c",
-    "scripts/aw_g03jf_taylor_pangola_irrigated_dryland.test.mjs": "14f919abd59360036e375bb8e69f1b8e4124f1f9"
+    "scripts/aw_g03jf_taylor_pangola_irrigated_dryland.test.mjs": "14f919abd59360036e375bb8e69f1b8e4124f1f9",
+    "docs/aw_m01hz_wang_origami_fog_rate_scope.json": "d99ed5857b9458212138b317ce8bce33e9d69da1",
+    "docs/AW_M01HZ_WANG_ORIGAMI_FOG_RATE_SCOPE.md": "2d38ba9d2945413b950c0daac51fafa287d16b0f",
+    "scripts/aw_m01hz_wang_origami_fog_rate_scope.test.mjs": "e2ed3efadc0ce1b80937e0842cf830ba4e0180de",
+    "docs/aw_m02ib_kumar_tec_energy_cost_boundary.json": "e7df2517fea593c203aee6d34de2cd900eb2e140",
+    "docs/AW_M02IB_KUMAR_TEC_ENERGY_COST_BOUNDARY.md": "b36bfbb39251fb2edcc05f2be7cc2eab0bfdcb2a",
+    "scripts/aw_m02ib_kumar_tec_energy_cost_boundary.test.mjs": "57bc503dbe15f539265a8dcc86f1e00195c2c26b",
+    "docs/aw_m03if_vu_gelatin_desorption_vs_collection.json": "fca73c777bd6a25279dd0589ed45dc8a430e3d38",
+    "docs/AW_M03IF_VU_GELATIN_DESORPTION_VS_COLLECTION.md": "f294650e520dfdcf21324400691b51b85dc3ef36",
+    "scripts/aw_m03if_vu_gelatin_desorption_vs_collection.test.mjs": "a3df532a3b417f6989e2640ee4146f4b9668fa11",
+    "docs/aw_m04hm_adyanis_pop_phase_median_scope.json": "29993860473d765f7f0af65cad2e787231751622",
+    "docs/AW_M04HM_ADYANIS_POP_PHASE_MEDIAN_SCOPE.md": "fde7184d151aa7edc36d0152d0e6f6a889b33665",
+    "scripts/aw_m04hm_adyanis_pop_phase_median_scope.test.mjs": "c3dd7ec6fe6a58855c211309b6885ac966cea420",
+    "docs/aw_g03jg_zhang_ratoon_heat_reversal.json": "e06626edbd96d48cec5d85ca453a2a094dfa666d",
+    "docs/AW_G03JG_ZHANG_RATOON_HEAT_REVERSAL.md": "4697de825e523893458128c3d944924c09cfa9e1",
+    "scripts/aw_g03jg_zhang_ratoon_heat_reversal.test.mjs": "01b9962acd657ddc9aa5158bdc3d95db0bbb3886",
+    "docs/aw_g03jh_taylor_pangola_cool_season_continuation.json": "2709ce1ff8efb795d8070c932efc4e27aeae433f",
+    "docs/AW_G03JH_TAYLOR_PANGOLA_COOL_SEASON_CONTINUATION.md": "be03c92997422a42fe14fdb3dbf3f5908f92cd47",
+    "scripts/aw_g03jh_taylor_pangola_cool_season_continuation.test.mjs": "ca871706cf5c04c6afd6bab52afc8bfac09f5ab4"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -45182,6 +45420,19 @@
     "special_applied_agriculture": [
       "AW-G03JE",
       "AW-G03JF"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r203": {
+    "original_machine": [
+      "AW-M01HZ",
+      "AW-M02IB",
+      "AW-M03IF",
+      "AW-M04HM"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03JG",
+      "AW-G03JH"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
