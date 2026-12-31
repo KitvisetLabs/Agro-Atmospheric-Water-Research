@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "dcdb58005e6b71bfb116652b106f5d8a15abc699",
-  "coverage": "1197 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "3013cc971eceff6867ee3bdeda3b4fb24ff475d7",
+  "coverage": "1203 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -14701,6 +14701,84 @@
       ],
       "scripts": [
         "scripts/aw_g03jh_taylor_pangola_cool_season_continuation.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01IA",
+      "program": "AW-M01",
+      "document": "docs/AW_M01IA_ZHONG_FOG_TOPOGRAPHY_COMPARATOR.md",
+      "records": [
+        "docs/aw_m01ia_zhong_fog_topography_comparator.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01ia_zhong_fog_topography_comparator.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02IC",
+      "program": "AW-M02",
+      "document": "docs/AW_M02IC_FAINSAN_AC_SOLAR_MEAN_BOUNDARY.md",
+      "records": [
+        "docs/aw_m02ic_fainsan_ac_solar_mean_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02ic_fainsan_ac_solar_mean_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03IG",
+      "program": "AW-M03",
+      "document": "docs/AW_M03IG_RANJAN_STRAW_SORBENT_CYCLE_SCOPE.md",
+      "records": [
+        "docs/aw_m03ig_ranjan_straw_sorbent_cycle_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03ig_ranjan_straw_sorbent_cycle_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04HN",
+      "program": "AW-M04",
+      "document": "docs/AW_M04HN_NIBERT_CLOUD_CA_TIME_AND_METALS.md",
+      "records": [
+        "docs/aw_m04hn_nibert_cloud_ca_time_and_metals.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04hn_nibert_cloud_ca_time_and_metals.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03JI",
+      "program": "AW-G03",
+      "document": "docs/AW_G03JI_RAO_RICE_MATCHED_WATER_PRODUCTIVITY.md",
+      "records": [
+        "docs/aw_g03ji_rao_rice_matched_water_productivity.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03ji_rao_rice_matched_water_productivity.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03JJ",
+      "program": "AW-G03",
+      "document": "docs/AW_G03JJ_TAYLOR_PANGOLA_FORAGE_QUALITY_SCOPE.md",
+      "records": [
+        "docs/aw_g03jj_taylor_pangola_forage_quality_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03jj_taylor_pangola_forage_quality_scope.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -41122,6 +41200,158 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01ia_zhong_fog_topography_comparator.json",
+      "blob": "200cf245e51aa660d7e56995c310b1101a253164",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "bulgy_vs_pattern",
+        "bulgy_vs_flat",
+        "pattern_vs_flat",
+        "absolute_rate",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02ic_fainsan_ac_solar_mean_boundary.json",
+      "blob": "ee4e789a11fe747cc5e5dee0c25444617c67a9a8",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "ac_l_day",
+        "solar_l_day",
+        "ac_mean",
+        "solar_mean",
+        "difference_l_day",
+        "relative_difference",
+        "wall_kwh",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03ig_ranjan_straw_sorbent_cycle_scope.json",
+      "blob": "9979041fe064bc142b3666603fff8adac212a71f",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "uptake_g_g_at95rh",
+        "cycle8_g_g",
+        "loading_pct",
+        "retention_proxy",
+        "release_sun_pct",
+        "release_simulated_pct",
+        "release_gap_pp",
+        "tank_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04hn_nibert_cloud_ca_time_and_metals.json",
+      "blob": "bfa8a7cbd51895ec43d9f1696ae29e0f563b2aa0",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "cloud_samples",
+        "trace_metals_target",
+        "below_detection_count",
+        "ca_start_umol_l",
+        "ca_end_umol_l",
+        "ca_decline_fraction",
+        "pb_max_nmol_l",
+        "pb_mass_g_mol",
+        "pb_ug_l",
+        "full_water_qualification",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03ji_rao_rice_matched_water_productivity.json",
+      "blob": "93a0c6acb7f83ccc0b511e874e545a7c33123354",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "season",
+        "n_pairs",
+        "nf_water_m3_acre",
+        "cf_water_m3_acre",
+        "nf_yield_kg_acre",
+        "cf_yield_kg_acre",
+        "water_saving_fraction",
+        "nf_ratio",
+        "cf_ratio",
+        "ratio_gain",
+        "printed_gain_pct",
+        "actual_awg_delivery",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03jj_taylor_pangola_forage_quality_scope.json",
+      "blob": "c457b7924f630b10d461bb8767c59d45fb4b088c",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "leaf_single_pct",
+        "leaf_season_pct",
+        "leaf_dmd_pct",
+        "stem_dmd_pct",
+        "leaf_cp_pct",
+        "stem_cp_pct",
+        "conditional_single_cp_pct",
+        "invalid_season_cp_proxy_pct",
+        "actual_irrigation_dm_quality",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -44724,7 +44954,25 @@
     "scripts/aw_g03jg_zhang_ratoon_heat_reversal.test.mjs": "01b9962acd657ddc9aa5158bdc3d95db0bbb3886",
     "docs/aw_g03jh_taylor_pangola_cool_season_continuation.json": "2709ce1ff8efb795d8070c932efc4e27aeae433f",
     "docs/AW_G03JH_TAYLOR_PANGOLA_COOL_SEASON_CONTINUATION.md": "be03c92997422a42fe14fdb3dbf3f5908f92cd47",
-    "scripts/aw_g03jh_taylor_pangola_cool_season_continuation.test.mjs": "ca871706cf5c04c6afd6bab52afc8bfac09f5ab4"
+    "scripts/aw_g03jh_taylor_pangola_cool_season_continuation.test.mjs": "ca871706cf5c04c6afd6bab52afc8bfac09f5ab4",
+    "docs/aw_m01ia_zhong_fog_topography_comparator.json": "200cf245e51aa660d7e56995c310b1101a253164",
+    "docs/AW_M01IA_ZHONG_FOG_TOPOGRAPHY_COMPARATOR.md": "0bcd93fc6bfb2c861e394393cfe65dad4ad10073",
+    "scripts/aw_m01ia_zhong_fog_topography_comparator.test.mjs": "c2e9660354bb7740c68de994b0323b5c83889d32",
+    "docs/aw_m02ic_fainsan_ac_solar_mean_boundary.json": "ee4e789a11fe747cc5e5dee0c25444617c67a9a8",
+    "docs/AW_M02IC_FAINSAN_AC_SOLAR_MEAN_BOUNDARY.md": "a8cedc48a4211c324d2b3686ed11205a9d16fe2e",
+    "scripts/aw_m02ic_fainsan_ac_solar_mean_boundary.test.mjs": "44ac3e4639dfaa88f76bccfb9d1213ff15c8a870",
+    "docs/aw_m03ig_ranjan_straw_sorbent_cycle_scope.json": "9979041fe064bc142b3666603fff8adac212a71f",
+    "docs/AW_M03IG_RANJAN_STRAW_SORBENT_CYCLE_SCOPE.md": "42ed4f793d92e23406f3611e6052800671406702",
+    "scripts/aw_m03ig_ranjan_straw_sorbent_cycle_scope.test.mjs": "b632b8a448ed62b3b8ff2385f10cfa273081f58c",
+    "docs/aw_m04hn_nibert_cloud_ca_time_and_metals.json": "bfa8a7cbd51895ec43d9f1696ae29e0f563b2aa0",
+    "docs/AW_M04HN_NIBERT_CLOUD_CA_TIME_AND_METALS.md": "a91ce21516abb15ec7c661e98712ea86da854cb7",
+    "scripts/aw_m04hn_nibert_cloud_ca_time_and_metals.test.mjs": "836ba460c12fab9416c920b36e32cedf1808bb5f",
+    "docs/aw_g03ji_rao_rice_matched_water_productivity.json": "93a0c6acb7f83ccc0b511e874e545a7c33123354",
+    "docs/AW_G03JI_RAO_RICE_MATCHED_WATER_PRODUCTIVITY.md": "c5118b15357c61ff37b4fd71ea2e9f60771144f2",
+    "scripts/aw_g03ji_rao_rice_matched_water_productivity.test.mjs": "33de0ad302c435054d22889134891127fa02799d",
+    "docs/aw_g03jj_taylor_pangola_forage_quality_scope.json": "c457b7924f630b10d461bb8767c59d45fb4b088c",
+    "docs/AW_G03JJ_TAYLOR_PANGOLA_FORAGE_QUALITY_SCOPE.md": "21597251c1dcda849262ce90174066bf94302244",
+    "scripts/aw_g03jj_taylor_pangola_forage_quality_scope.test.mjs": "3e482afbff404dd9a231492b3cffc59dc1c0b7c5"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -45433,6 +45681,19 @@
     "special_applied_agriculture": [
       "AW-G03JG",
       "AW-G03JH"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r204": {
+    "original_machine": [
+      "AW-M01IA",
+      "AW-M02IC",
+      "AW-M03IG",
+      "AW-M04HN"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03JI",
+      "AW-G03JJ"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
