@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "233f0faf7cd94bc98ed33187f1130ca4de377d0b",
-  "coverage": "939 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "5428127dfd7d02175596cf408fcd1e8dfc12b2cf",
+  "coverage": "945 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -11347,6 +11347,84 @@
       ],
       "scripts": [
         "scripts/aw_g03fz_pangola_depth_target_not_metered_irrigation.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01GJ",
+      "program": "AW-M01",
+      "document": "docs/AW_M01GJ_FOG_CLOG_DEPOSITION_DRAINAGE_SCOPE.md",
+      "records": [
+        "docs/aw_m01gj_fog_clog_deposition_drainage_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01gj_fog_clog_deposition_drainage_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02GL",
+      "program": "AW-M02",
+      "document": "docs/AW_M02GL_CONDENSATE_MEAN_ROUNDING_TIME_SCOPE.md",
+      "records": [
+        "docs/aw_m02gl_condensate_mean_rounding_time_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02gl_condensate_mean_rounding_time_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03GP",
+      "program": "AW-M03",
+      "document": "docs/AW_M03GP_ROTARY_DESICCANT_UPTAKE_GEOMETRIC_SCOPE.md",
+      "records": [
+        "docs/aw_m03gp_rotary_desiccant_uptake_geometric_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03gp_rotary_desiccant_uptake_geometric_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04FW",
+      "program": "AW-M04",
+      "document": "docs/AW_M04FW_FOG_RAIN_CONCENTRATION_DEPOSITION_DISTINCTION.md",
+      "records": [
+        "docs/aw_m04fw_fog_rain_concentration_deposition_distinction.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04fw_fog_rain_concentration_deposition_distinction.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03GA",
+      "program": "AW-G03",
+      "document": "docs/AW_G03GA_RICE_RD41_WATER_AND_ROOT_SERVICE.md",
+      "records": [
+        "docs/aw_g03ga_rice_rd41_water_and_root_service.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03ga_rice_rd41_water_and_root_service.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03GB",
+      "program": "AW-G03",
+      "document": "docs/AW_G03GB_PANGOLA_CUT_INTERVAL_DEMAND_CONFOUND.md",
+      "records": [
+        "docs/aw_g03gb_pangola_cut_interval_demand_confound.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03gb_pangola_cut_interval_demand_confound.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -31223,6 +31301,184 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01gj_fog_clog_deposition_drainage_scope.json",
+      "blob": "331d62ea508ac25b60200717b069e9ecdc07b589",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "doi",
+        "model_fog_diameter_um",
+        "model_velocity_m_s",
+        "st_boundary",
+        "synthetic_st",
+        "synthetic_deposition",
+        "synthetic_aero",
+        "synthetic_drain",
+        "synthetic_net",
+        "actual_drainage",
+        "actual_collected",
+        "actual_lcow",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02gl_condensate_mean_rounding_time_scope.json",
+      "blob": "331f9ff6083ad71ea5a46b2b531a01e9a1da5be5",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "doi",
+        "mean_l_h",
+        "min_hour_mean",
+        "max_hour_mean",
+        "operating_hours",
+        "operating_days",
+        "reported_daily_l",
+        "reported_monthly_l",
+        "unrounded_daily_l",
+        "unrounded_month_l",
+        "reported_month_residual_l",
+        "actual_monthly_delivery",
+        "wall_kwh",
+        "accepted_cost",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03gp_rotary_desiccant_uptake_geometric_scope.json",
+      "blob": "aa64ba2540ad85d1b41eaaa0e1c6ba771593eaaa",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "diameter_m",
+        "thickness_m",
+        "slots",
+        "uptake_kg_h",
+        "face_m2",
+        "envelope_m3",
+        "face_normalized_kg_m2_h",
+        "envelope_normalized_kg_m3_h",
+        "actual_recovered_liquid",
+        "heat_kwh",
+        "whole_cycle_kwh_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04fw_fog_rain_concentration_deposition_distinction.json",
+      "blob": "fa5f56adc694320d6ada3d25ca3de7c60669f75c",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "campaign_days",
+        "fog_ion_share_percent",
+        "rain_ion_share_percent",
+        "fog_rain_mean_equivalent_concentration_ratio",
+        "wet_occult_nutrient_input_ratio",
+        "synthetic_equal_species_volume_ratio",
+        "positive_flux_mg_m2_s",
+        "negative_flux_mg_m2_s",
+        "positive_flux_kg_m2_h",
+        "negative_flux_kg_m2_h",
+        "actual_collectable_water",
+        "actual_cleared_water",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03ga_rice_rd41_water_and_root_service.json",
+      "blob": "6f04646f98ffa51b970b9da05b93bb0cb2b4e65e",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "site",
+        "crop",
+        "control_flood_cm",
+        "T2_reflood_cm",
+        "T3_reflood_cm",
+        "AWD_trigger_below_cm",
+        "T2_water_reduction",
+        "T3_water_reduction",
+        "wet_root_km_ha",
+        "remaining_fraction",
+        "root_ratio",
+        "actual_qualified_awg_l",
+        "actual_marginal_delivery",
+        "matched_cost",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03gb_pangola_cut_interval_demand_confound.json",
+      "blob": "6ebd58ecf33532ad256eae8d303ef513a6e04908",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "crop",
+        "replications",
+        "cut_height_in",
+        "cut_intervals_days",
+        "dry_forage_lb_acre_year",
+        "ratio",
+        "all_treatment_green_lb_acre_year",
+        "all_treatment_dry_lb_acre_year",
+        "reported_dm_percent",
+        "ratio_of_means_dm_percent",
+        "actual_irrigated_l",
+        "actual_awg_delivery",
+        "matched_lcow",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -34051,7 +34307,25 @@
     "scripts/aw_g03fy_rice_resource_subsidy_denominator.test.mjs": "b6e65dc3b431e7a6f9648ae48a47479bae1ed403",
     "docs/aw_g03fz_pangola_depth_target_not_metered_irrigation.json": "134e00e393f528c20fa035d7c08a64cb946e5ddc",
     "docs/AW_G03FZ_PANGOLA_DEPTH_TARGET_NOT_METERED_IRRIGATION.md": "50f00382346f76226e92b1530e3f32bc3094454e",
-    "scripts/aw_g03fz_pangola_depth_target_not_metered_irrigation.test.mjs": "591fd8e643c0cdb147e55573bf7f5167ccbccafd"
+    "scripts/aw_g03fz_pangola_depth_target_not_metered_irrigation.test.mjs": "591fd8e643c0cdb147e55573bf7f5167ccbccafd",
+    "docs/aw_m01gj_fog_clog_deposition_drainage_scope.json": "331d62ea508ac25b60200717b069e9ecdc07b589",
+    "docs/AW_M01GJ_FOG_CLOG_DEPOSITION_DRAINAGE_SCOPE.md": "e0a27c6b6bc26a5cbc21708eac8eafebf1b63267",
+    "scripts/aw_m01gj_fog_clog_deposition_drainage_scope.test.mjs": "3dea9eaf79e2729a3a25e62e3ab05bdb04e61617",
+    "docs/aw_m02gl_condensate_mean_rounding_time_scope.json": "331f9ff6083ad71ea5a46b2b531a01e9a1da5be5",
+    "docs/AW_M02GL_CONDENSATE_MEAN_ROUNDING_TIME_SCOPE.md": "5325b315e7d1478c422392592aa12a5db4a39f42",
+    "scripts/aw_m02gl_condensate_mean_rounding_time_scope.test.mjs": "2905940e405a96d64db892e364bd0d9e85bf5ff2",
+    "docs/aw_m03gp_rotary_desiccant_uptake_geometric_scope.json": "aa64ba2540ad85d1b41eaaa0e1c6ba771593eaaa",
+    "docs/AW_M03GP_ROTARY_DESICCANT_UPTAKE_GEOMETRIC_SCOPE.md": "0e0db5aa84d899e3c98d6adffc46f26bb6cecdde",
+    "scripts/aw_m03gp_rotary_desiccant_uptake_geometric_scope.test.mjs": "9b11546892ea359a926f8bf766f2505daf99d131",
+    "docs/aw_m04fw_fog_rain_concentration_deposition_distinction.json": "fa5f56adc694320d6ada3d25ca3de7c60669f75c",
+    "docs/AW_M04FW_FOG_RAIN_CONCENTRATION_DEPOSITION_DISTINCTION.md": "c6bda73fb8ba8c6d2f11a1a350aaa821975fe49a",
+    "scripts/aw_m04fw_fog_rain_concentration_deposition_distinction.test.mjs": "8bbab4241803bf1de68a289815fd758b2b6d5b64",
+    "docs/aw_g03ga_rice_rd41_water_and_root_service.json": "6f04646f98ffa51b970b9da05b93bb0cb2b4e65e",
+    "docs/AW_G03GA_RICE_RD41_WATER_AND_ROOT_SERVICE.md": "d1d87f2d6b5b5184fdd2d89fa65f4f8b45283bfd",
+    "scripts/aw_g03ga_rice_rd41_water_and_root_service.test.mjs": "5f86b05ea445980d61cdca8904fba97b635f67e8",
+    "docs/aw_g03gb_pangola_cut_interval_demand_confound.json": "6ebd58ecf33532ad256eae8d303ef513a6e04908",
+    "docs/AW_G03GB_PANGOLA_CUT_INTERVAL_DEMAND_CONFOUND.md": "8c7c0fc50f660f0144a3035958b47c092d75bb85",
+    "scripts/aw_g03gb_pangola_cut_interval_demand_confound.test.mjs": "342d099f57cc007a1b2cba9e3c7a27d792482e43"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -34193,6 +34467,19 @@
     "special_applied_agriculture": [
       "AW-G03FY",
       "AW-G03FZ"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r161": {
+    "original_machine": [
+      "AW-M01GJ",
+      "AW-M02GL",
+      "AW-M03GP",
+      "AW-M04FW"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03GA",
+      "AW-G03GB"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
