@@ -1,0 +1,19 @@
+{
+  "id": "AW-M03FS",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "A. M. Ashour, S. A. Ali, S. A. Kadhim, L. A. Al-Haddad, A. H. Askar, F. L. Rashid, R. Sathyamurthy",
+  "source": "https://www.sciencedirect.com/science/article/pii/S194439862500195X",
+  "publisher": "Desalination and Water Treatment 322:101179 (2025), DOI 10.1016/j.dwt.2025.101179, indexed publisher abstract and Eq21",
+  "rights": "Publisher open access Creative Commons, subtype unverified; data on request; facts and arithmetic only.",
+  "access": "2026-12-31 ICT",
+  "modeled_constant_V": 12,
+  "modeled_cold_humid_g_h": 50,
+  "modeled_hot_dry_g_h": 20,
+  "reported_variable_efficiency_gain": 0.3,
+  "synthetic_air_kg_h": 100,
+  "synthetic_inlet_humidity_ratio": 0.02,
+  "synthetic_outlet_humidity_ratio": 0.01,
+  "actual_wall_SEC": null,
+  "accepted": null
+}

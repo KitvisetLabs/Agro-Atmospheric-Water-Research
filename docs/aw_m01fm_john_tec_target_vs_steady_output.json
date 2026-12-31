@@ -1,0 +1,18 @@
+{
+  "id": "AW-M01FM",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Joel John, Hamza Ramzan Zafar, Jobin Francis, Alan James, Manoj G. Tharian, James Mathew",
+  "source": "https://www.sciencedirect.com/science/article/pii/S2214785321059460",
+  "publisher": "Materials Today: Proceedings 56(5)2563–2567 (2022), DOI 10.1016/j.matpr.2021.09.149, publisher primary abstract and results snippets",
+  "rights": "Exact redistribution license unverified; facts and original calculations only.",
+  "access": "2026-12-31 ICT",
+  "design_target_L": 2,
+  "design_target_h": 12,
+  "steady_ml": 4,
+  "steady_min": 10,
+  "first_drop_min": 11,
+  "stabilization_min": 30,
+  "local_harvest": null,
+  "accepted": null
+}

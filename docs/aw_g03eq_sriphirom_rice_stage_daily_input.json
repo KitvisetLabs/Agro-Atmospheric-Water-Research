@@ -1,0 +1,44 @@
+{
+  "id": "AW-G03EQ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Patikorn Sriphirom, Amnat Chidthaisong, Sirintornthep Towprayoon",
+  "source": "https://www.aidic.it/cet/18/63/024.pdf",
+  "publisher": "Chemical Engineering Transactions 63:139–144 (2018), DOI 10.3303/CET1863024, §2.4 Table1 p141",
+  "rights": "PDF copyright AIDIC Servizi S.r.l. 2018; exact redistribution permission not verified; facts and arithmetic only.",
+  "access": "2026-12-31 ICT",
+  "stages": [
+    "land prep",
+    "transplant",
+    "tillering",
+    "booting/flowering",
+    "grain formation",
+    "maturity",
+    "transplant through harvest",
+    "land prep through harvest"
+  ],
+  "CF_mm_day": [
+    6.84,
+    7.57,
+    9.84,
+    13.29,
+    12.71,
+    1.79,
+    9.1,
+    8.65
+  ],
+  "AWD_mm_day": [
+    6.81,
+    7.64,
+    8,
+    12.96,
+    12.54,
+    1.78,
+    8.36,
+    8
+  ],
+  "wet_cycles": 1,
+  "dry_cycles": 5,
+  "local_qualified_increment": null,
+  "accepted": null
+}

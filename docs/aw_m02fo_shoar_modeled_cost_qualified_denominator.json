@@ -1,0 +1,21 @@
+{
+  "id": "AW-M02FO",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "H. Moosavi Shoar, R. Kouhikamali",
+  "source": "https://www.sciencedirect.com/science/article/pii/S2666202724001824",
+  "publisher": "International Journal of Thermofluids 23:100740 (2024), DOI 10.1016/j.ijft.2024.100740, publisher abstract",
+  "rights": "Publisher open access Creative Commons; exact subtype not verified, data on request; facts and arithmetic only.",
+  "access": "2026-12-31 ICT",
+  "modeled_USD_L": 0.23,
+  "modeled_RH_pct": 80,
+  "synthetic_gross_L": 100,
+  "synthetic_qualified_fractions": [
+    1,
+    0.8,
+    0.5,
+    0
+  ],
+  "actual_LCOW": null,
+  "accepted": null
+}

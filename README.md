@@ -1579,3 +1579,10 @@ Next: metered energy and collection, matched surface/footprint and quality, pair
 - [AW-M04EY](docs/AW_M04EY_INBAR_CHEMISTRY_DENOMINATOR_SCOPE.md) — Water 12(10):2940 (2020), DOI 10.3390/w12102940, Sections3.1.1,3.1.4,3.1.5; accepted null.
 - [AW-G03EP](docs/AW_G03EP_CHIDTHAISONG_RICE_ACID_SULFATE_INPUT_BOUNDARY.md) — Soil Science and Plant Nutrition 64(1):31–38 (2018; online 2017), DOI 10.1080/00380768.2017.1399044, indexed publisher primary abstract; accepted null.
 - R136 AW-M04EX locator corrected: raw 2014 coliform is Table4 p13, not Table5; no previous numerical values or acceptance changed.
+
+### R138 — Target vs steady yield, cost qualification, climate model, wet-coil DNA and rice stage input
+- [AW-M01FM](docs/AW_M01FM_JOHN_TEC_TARGET_VS_STEADY_OUTPUT.md) — Materials Today: Proceedings 56(5)2563–2567 (2022), DOI 10.1016/j.matpr.2021.09.149, publisher primary abstract and results snippets; accepted null.
+- [AW-M02FO](docs/AW_M02FO_SHOAR_MODELED_COST_QUALIFIED_DENOMINATOR.md) — International Journal of Thermofluids 23:100740 (2024), DOI 10.1016/j.ijft.2024.100740, publisher abstract; accepted null.
+- [AW-M03FS](docs/AW_M03FS_ASHOUR_MODELED_VOLTAGE_CLIMATE_BOUNDARY.md) — Desalination and Water Treatment 322:101179 (2025), DOI 10.1016/j.dwt.2025.101179, indexed publisher abstract and Eq21; accepted null.
+- [AW-M04EZ](docs/AW_M04EZ_WU_WET_COIL_DNA_NOT_VIABILITY.md) — Atmospheric Environment 144:257–265 (2016), DOI 10.1016/j.atmosenv.2016.09.004, publisher primary abstract; accepted null.
+- [AW-G03EQ](docs/AW_G03EQ_SRIPHIROM_RICE_STAGE_DAILY_INPUT.md) — Chemical Engineering Transactions 63:139–144 (2018), DOI 10.3303/CET1863024, §2.4 Table1 p141; accepted null.

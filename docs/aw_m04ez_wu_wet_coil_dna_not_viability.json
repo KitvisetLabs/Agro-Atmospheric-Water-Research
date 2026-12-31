@@ -1,0 +1,28 @@
+{
+  "id": "AW-M04EZ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Yan Wu, Ailu Chen, Irvan Luhung, Elliott T. Gall, Qingliang Cao, Victor Wei-Chung Chang, William W. Nazaroff",
+  "source": "https://www.sciencedirect.com/science/article/pii/S135223101630704X",
+  "publisher": "Atmospheric Environment 144:257–265 (2016), DOI 10.1016/j.atmosenv.2016.09.004, publisher primary abstract",
+  "rights": "Exact redistribution license unverified; factual original arithmetic only.",
+  "access": "2026-12-31 ICT",
+  "dry_deposition_fraction": [
+    0.14,
+    0.18,
+    0.22
+  ],
+  "wet_deposition_fraction": [
+    0.51,
+    0.5,
+    0.68
+  ],
+  "analytes": [
+    "total DNA",
+    "bacterial DNA",
+    "fungal DNA"
+  ],
+  "viable_pathogen_count": null,
+  "qualified_water": null,
+  "accepted": null
+}
