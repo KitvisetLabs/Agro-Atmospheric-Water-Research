@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "bd9e0bf2825b13960432996f3ee4346fa443b7ca",
-  "coverage": "867 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "b3abf27b0ce191f94ac80d96978134a73de0233a",
+  "coverage": "873 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -10418,6 +10418,78 @@
       ],
       "scripts": [
         "scripts/aw_g03fb_deutschmann_pangola_regrowth_irrigation_gap.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01FX",
+      "program": "AW-M01",
+      "document": "docs/AW_M01FX_MONCUQUET_FLOW_VERSUS_EFFICIENCY.md",
+      "records": [
+        "docs/aw_m01fx_moncuquet_flow_versus_efficiency.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01fx_moncuquet_flow_versus_efficiency.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02FZ",
+      "program": "AW-M02",
+      "document": "docs/AW_M02FZ_CARVALHO_BRASILIA_MODEL_NOT_METER.md",
+      "records": [
+        "docs/aw_m02fz_carvalho_brasilia_model_not_meter.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02fz_carvalho_brasilia_model_not_meter.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03GD",
+      "program": "AW-M03",
+      "document": "docs/AW_M03GD_GAD_SOLAR_FAN_ANCILLARY_SCOPE.md",
+      "records": [
+        "docs/aw_m03gd_gad_solar_fan_ancillary_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03gd_gad_solar_fan_ancillary_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04FK",
+      "program": "AW-M04",
+      "document": "docs/AW_M04FK_NIEBERDING_FOG_EVENT_SAMPLE_INDEPENDENCE.md",
+      "records": [
+        "docs/aw_m04fk_nieberding_fog_event_sample_independence.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04fk_nieberding_fog_event_sample_independence.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03FC",
+      "program": "AW-G03",
+      "document": "docs/AW_G03FC_SRIPHIROM_COMPLETE_INCOMPLETE_AWD_SEASON.md",
+      "records": [
+        "docs/aw_g03fc_sriphirom_complete_incomplete_awd_season.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03fc_sriphirom_complete_incomplete_awd_season.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03FD",
+      "program": "AW-G03",
+      "document": "docs/AW_G03FD_SOTOMAYOR_PANGOLA_SUPPLEMENTAL_EVENT_DEPTH.md",
+      "records": [
+        "docs/aw_g03fd_sotomayor_pangola_supplemental_event_depth.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03fd_sotomayor_pangola_supplemental_event_depth.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -28612,6 +28684,152 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01fx_moncuquet_flow_versus_efficiency.json",
+      "blob": "8c1a1ef45af2ead2b12e8e363379dbe7f1e8439b",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "source_scope",
+        "synthetic_incoming_L_m2_h",
+        "synthetic_collected_L_m2_h",
+        "synthetic_efficiency",
+        "actual_local_capture",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02fz_carvalho_brasilia_model_not_meter.json",
+      "blob": "eed5c9d5e0f9f9dc1d6de5f88424601e0b215280",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "TR",
+        "assumed_load_fraction",
+        "source_factor_L_h_TR",
+        "source_table_L_h",
+        "conditional_model_total_L_h",
+        "actual_metered_L_h",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03gd_gad_solar_fan_ancillary_scope.json",
+      "blob": "b281664c3950c04aff96e6e347269bd63ccd5a3b",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "source_recorded_L_m2_day",
+        "reported_efficiency_above_pct",
+        "source_night_fans",
+        "synthetic_area_m2",
+        "synthetic_gross_L_day",
+        "synthetic_qualified_fraction",
+        "synthetic_eligible_L_day",
+        "synthetic_cost_units_day",
+        "synthetic_gross_cost",
+        "synthetic_eligible_cost",
+        "actual_wall_energy",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04fk_nieberding_fog_event_sample_independence.json",
+      "blob": "37b5885b7a66a07ab7b6206eba815e31cac7ccf0",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "pdf",
+        "samples",
+        "major_events",
+        "hours_lower_bound",
+        "event_median_pH",
+        "reported_acidic_sample_pct",
+        "conditional_sample_event_ratio",
+        "conditional_activity_ratio",
+        "actual_local_assay",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03fc_sriphirom_complete_incomplete_awd_season.json",
+      "blob": "3a63d61ae9ad7ad5781c5a57e95c9c49f6dadd52",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "site",
+        "incomplete_wet",
+        "complete_dry",
+        "synthetic_base_L",
+        "synthetic_irrigation_L",
+        "actual_AWG_service",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03fd_sotomayor_pangola_supplemental_event_depth.json",
+      "blob": "b2eb2950c83a25a31e1b02dc08b00d6a3246a958",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "site",
+        "species",
+        "experimental_years",
+        "nominal_compare_harvest_days",
+        "source_Pangola_optimum_harvest_count",
+        "source_Pangola_average_days",
+        "source_max_event_inch",
+        "conditional_mm",
+        "conditional_L_rai",
+        "reported_optimum_green_ton_acre_year",
+        "reported_optimum_DM_ton_acre_year",
+        "conditional_DM_fraction",
+        "actual_event_count_irrigation",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -31224,6 +31442,24 @@
     "scripts/aw_g03fa_stuart_forced_awd_baseline_confound.test.mjs": "8c087cf46445c1dbb9931bcc6b4eba7f78d8086a",
     "docs/aw_g03fb_deutschmann_pangola_regrowth_irrigation_gap.json": "86b6cba8687e2a993eb3ad60acec45f8a1251149",
     "docs/AW_G03FB_DEUTSCHMANN_PANGOLA_REGROWTH_IRRIGATION_GAP.md": "848b5dc082de99bcf097c1ad0e1943fa116cf623",
-    "scripts/aw_g03fb_deutschmann_pangola_regrowth_irrigation_gap.test.mjs": "41580bc6d7e2b12ddd6e4b9d0714595986fda5c8"
+    "scripts/aw_g03fb_deutschmann_pangola_regrowth_irrigation_gap.test.mjs": "41580bc6d7e2b12ddd6e4b9d0714595986fda5c8",
+    "docs/aw_m01fx_moncuquet_flow_versus_efficiency.json": "8c1a1ef45af2ead2b12e8e363379dbe7f1e8439b",
+    "docs/AW_M01FX_MONCUQUET_FLOW_VERSUS_EFFICIENCY.md": "cc21f81a7f5c1bbe7e3e2f0c63f75430d194dffc",
+    "scripts/aw_m01fx_moncuquet_flow_versus_efficiency.test.mjs": "ad7eaff957da48339e241e8700dd7f5072dca26a",
+    "docs/aw_m02fz_carvalho_brasilia_model_not_meter.json": "eed5c9d5e0f9f9dc1d6de5f88424601e0b215280",
+    "docs/AW_M02FZ_CARVALHO_BRASILIA_MODEL_NOT_METER.md": "2367ba158361d18a8332a879e14e675078543b42",
+    "scripts/aw_m02fz_carvalho_brasilia_model_not_meter.test.mjs": "72306594fd7d47af8dbeb5028ea33cbd185bdd66",
+    "docs/aw_m03gd_gad_solar_fan_ancillary_scope.json": "b281664c3950c04aff96e6e347269bd63ccd5a3b",
+    "docs/AW_M03GD_GAD_SOLAR_FAN_ANCILLARY_SCOPE.md": "6059751158d2bb3a3e989c62463c2af66ca06615",
+    "scripts/aw_m03gd_gad_solar_fan_ancillary_scope.test.mjs": "2d0f0abd199d2e837e73c446bc23f2b95ec6edde",
+    "docs/aw_m04fk_nieberding_fog_event_sample_independence.json": "37b5885b7a66a07ab7b6206eba815e31cac7ccf0",
+    "docs/AW_M04FK_NIEBERDING_FOG_EVENT_SAMPLE_INDEPENDENCE.md": "408ede36243209551f88b20d7dbd35643f23e4fc",
+    "scripts/aw_m04fk_nieberding_fog_event_sample_independence.test.mjs": "0e502489b53c8d42d94a0ac70119fdc82e3ce501",
+    "docs/aw_g03fc_sriphirom_complete_incomplete_awd_season.json": "3a63d61ae9ad7ad5781c5a57e95c9c49f6dadd52",
+    "docs/AW_G03FC_SRIPHIROM_COMPLETE_INCOMPLETE_AWD_SEASON.md": "d04cd9e1760681ed17ba3fd8098fa088167a0151",
+    "scripts/aw_g03fc_sriphirom_complete_incomplete_awd_season.test.mjs": "76139f25cdcc13cba4d0b0996001cccdb6cb549b",
+    "docs/aw_g03fd_sotomayor_pangola_supplemental_event_depth.json": "b2eb2950c83a25a31e1b02dc08b00d6a3246a958",
+    "docs/AW_G03FD_SOTOMAYOR_PANGOLA_SUPPLEMENTAL_EVENT_DEPTH.md": "92b014f3e72dec3c27ebaef15afc4ed4fe300220",
+    "scripts/aw_g03fd_sotomayor_pangola_supplemental_event_depth.test.mjs": "040f9b24e2c4aa6a270c436ec74a2e0f253cfb81"
   }
 }
