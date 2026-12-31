@@ -1846,3 +1846,12 @@ Next: separate released vapor, qualified liquid condensate, soil moisture stock,
 - [AW-G03EF](docs/AW_G03EF_HOMMA_RICE_HEADING_DROUGHT_SCOPE.md) — homma rice heading drought scope; source-scope, acceptance held.
 
 Next: matched water and energy windows, incremental reuse vs standalone generation, sample quality, then measured crop-stage deficit and actual delivered LCOW. Five acceptance fields null.
+
+## R129 — tropical compressor location effects and rice blue/green water accounting (2026-12-31 ICT)
+- [AW-M01FD](docs/AW_M01FD_DJAFAR_SITE_WINDOW_WATER_SCOPE.md) — djafar site window water scope; source-scope, acceptance held.
+- [AW-M02FF](docs/AW_M02FF_DJAFAR_COST_WINDOW_BOUNDARY_SCOPE.md) — djafar cost window boundary scope; source-scope, acceptance held.
+- [AW-M03FJ](docs/AW_M03FJ_DJAFAR_FROST_HUMIDITY_PROXY_SCOPE.md) — djafar frost humidity proxy scope; source-scope, acceptance held.
+- [AW-M04EQ](docs/AW_M04EQ_MONTILLO_CONDENSATE_TREATMENT_REPEAT_SCOPE.md) — montillo condensate treatment repeat scope; source-scope, acceptance held.
+- [AW-G03EG](docs/AW_G03EG_PERRET_RICE_BLUE_GREEN_CYCLE_SCOPE.md) — perret rice blue green cycle scope; source-scope, acceptance held.
+
+Next: matched source time, frost/retention balance, actual electrical and water quality readings; separate modeled rice supply from metered crop deficit and acceptable delivered water. Five acceptance fields null.

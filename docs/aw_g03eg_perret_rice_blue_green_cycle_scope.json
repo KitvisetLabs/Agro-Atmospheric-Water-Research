@@ -1,0 +1,57 @@
+{
+  "id": "AW-G03EG",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Sylvain-Roger Perret, Kwansirinapa Thanawong, Claudine Basset-Mens, Rattanawan Mungkung",
+  "source": "https://doi.org/10.1684/agr.2013.0663",
+  "publisher": "Cahiers Agricultures 22(5),369–377 (2013), publisher indexed PDF Table1 p372 and Table3 p374",
+  "rights": "No open license confirmed on PDF excerpt; citation and selected facts/own calculations only.",
+  "access": "2026-12-31 ICT",
+  "study_year": 2010,
+  "study_system_count": 45,
+  "reported_average_cycle_days": 120,
+  "systems": [
+    "rainfed wet",
+    "irrigated wet",
+    "irrigated dry"
+  ],
+  "selected_median_total_m3_ha": [
+    6285,
+    7026,
+    7256
+  ],
+  "selected_median_green_m3_ha": [
+    6285,
+    6285,
+    1172
+  ],
+  "selected_median_blue_m3_ha": [
+    0.25,
+    740.539,
+    6084
+  ],
+  "conditional_closure_residual_m3_ha": [
+    -0.25,
+    0.46100000000001273,
+    0
+  ],
+  "conditional_blue_L_rai": [
+    40,
+    118486.23999999999,
+    973440
+  ],
+  "conditional_blue_mean_L_rai_d": [
+    0.3333333333333333,
+    987.3853333333333,
+    8112
+  ],
+  "conditional_blue_share": [
+    0.00003977724741447892,
+    0.10539980074010817,
+    0.8384785005512679
+  ],
+  "historical_pangola_event_L_rai": 64000,
+  "actual_metered_Thai_irrigation_L": null,
+  "actual_crops_awg_deficit_L": null,
+  "accepted": null
+}

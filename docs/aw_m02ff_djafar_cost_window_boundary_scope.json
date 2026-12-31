@@ -1,0 +1,39 @@
+{
+  "id": "AW-M02FF",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Zuryati Djafar, Jailani Ahmad Thufail, Sofia Nadila, Dianti Utamidewi, Mustofa, Wahyu Haryadi Piarah",
+  "source": "https://doi.org/10.18280/ijht.430121",
+  "publisher": "International Journal of Heat and Technology 43(1),202–208 (2025), publisher HTML sections 3.1,4 and Figures 6–11",
+  "rights": "Publisher CC BY4.0; selected factual quantities and original calculations only.",
+  "access": "2026-12-31 ICT",
+  "source_yield_L_window": [
+    0.073,
+    0.01,
+    0.028
+  ],
+  "synthetic_energy_kWh_window": [
+    0.15,
+    0.15,
+    0.15
+  ],
+  "synthetic_SEC_kWh_L": [
+    2.0547945205479454,
+    15,
+    5.357142857142857
+  ],
+  "synthetic_tariff_THB_kWh": 4,
+  "synthetic_accepted_fraction": [
+    0.9,
+    0.5,
+    0.8
+  ],
+  "synthetic_cost_THB_qualified_L": [
+    9.132420091324201,
+    120,
+    26.78571428571428
+  ],
+  "actual_wall_energy_kWh": null,
+  "actual_LCOW": null,
+  "accepted": null
+}

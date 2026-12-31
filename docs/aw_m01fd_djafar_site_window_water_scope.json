@@ -1,0 +1,34 @@
+{
+  "id": "AW-M01FD",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Zuryati Djafar, Jailani Ahmad Thufail, Sofia Nadila, Dianti Utamidewi, Mustofa, Wahyu Haryadi Piarah",
+  "source": "https://doi.org/10.18280/ijht.430121",
+  "publisher": "International Journal of Heat and Technology 43(1),202–208 (2025), publisher HTML sections 3.1,4 and Figures 6–11",
+  "rights": "Publisher CC BY4.0; selected factual quantities and original calculations only.",
+  "access": "2026-12-31 ICT",
+  "source_window_minutes": 60,
+  "reported_site_labels": [
+    "lab",
+    "rooftop",
+    "courtyard"
+  ],
+  "reported_site_mL_window": [
+    73,
+    10,
+    28
+  ],
+  "conditional_outside_to_lab_fraction": [
+    0.136986301369863,
+    0.3835616438356164
+  ],
+  "synthetic_daily_runtime_h": 8,
+  "synthetic_unchanged_window_L_day": [
+    0.584,
+    0.08,
+    0.224
+  ],
+  "actual_calendar_daily_yield": null,
+  "actual_site_repeat_uncertainty": null,
+  "accepted": null
+}

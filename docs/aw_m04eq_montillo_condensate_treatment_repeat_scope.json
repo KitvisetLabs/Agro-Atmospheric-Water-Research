@@ -1,0 +1,21 @@
+{
+  "id": "AW-M04EQ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Miguel A. Montillo-Balderas, Sahidel E. Gómez-Mora, Rosa M. Woo-Garcia, Mireya S. Ovando-Rocha, Felipe Caballero-Briones, Francisco López-Huerta, Raúl Júarez-Aguirre",
+  "source": "https://doi.org/10.1088/1755-1315/1524/1/012016",
+  "publisher": "IOP Conference Series: Earth and Environmental Science 1524,012016 (2025), indexed publisher PDF pp4,7–8",
+  "rights": "CC BY4.0 in publisher PDF; selected facts and calculations only.",
+  "access": "2026-12-31 ICT",
+  "study_plants_per_group": 10,
+  "study_groups": 2,
+  "study_months": 13,
+  "conditional_plant_month_slots": 260,
+  "reported_max_soil_pH_diff": 0.04,
+  "reported_max_soil_temp_diff_C": 0.4,
+  "conditional_hydrogen_activity_ratio": 1.096478196143185,
+  "actual_water_assay": null,
+  "actual_independent_outcome_n": null,
+  "actual_crop_clearance": null,
+  "accepted": null
+}

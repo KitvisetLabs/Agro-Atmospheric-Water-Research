@@ -1198,3 +1198,9 @@ All accessed 31 Dec 2026 ICT.
 - Nada Abdulrahman F. Al-Easawi, Beadaa Abdalqadir Mahdii, Yaaroub Faleh Al Fatlawy, [Iraqi Journal of Science 67(8),4236–4251 (2026), publisher abstract](https://doi.org/10.24996/ijs.2026.67.8.7); CC BY-NC4.0, article reference with factual quantities/own analysis only.
 - Koki Homma, Takeshi Horie, Tatsuhiko Shiraiwa, Suda Sripodok, Nopporn Supapoj, [Field Crops Research 88(1),11–19 (2004), indexed publisher preview](https://doi.org/10.1016/j.fcr.2003.08.010); No open reuse license confirmed; selected factual values and original arithmetic only.
 All accessed 31 Dec 2026 ICT.
+
+## R129 sources
+- Zuryati Djafar, Jailani Ahmad Thufail, Sofia Nadila, Dianti Utamidewi, Mustofa, Wahyu Haryadi Piarah, [International Journal of Heat and Technology 43(1),202–208 (2025), publisher HTML sections 3.1,4 and Figures 6–11](https://doi.org/10.18280/ijht.430121); Publisher CC BY4.0; selected factual quantities and original calculations only.
+- Miguel A. Montillo-Balderas, Sahidel E. Gómez-Mora, Rosa M. Woo-Garcia, Mireya S. Ovando-Rocha, Felipe Caballero-Briones, Francisco López-Huerta, Raúl Júarez-Aguirre, [IOP Conference Series: Earth and Environmental Science 1524,012016 (2025), indexed publisher PDF pp4,7–8](https://doi.org/10.1088/1755-1315/1524/1/012016); CC BY4.0 in publisher PDF; selected facts and calculations only.
+- Sylvain-Roger Perret, Kwansirinapa Thanawong, Claudine Basset-Mens, Rattanawan Mungkung, [Cahiers Agricultures 22(5),369–377 (2013), publisher indexed PDF Table1 p372 and Table3 p374](https://doi.org/10.1684/agr.2013.0663); No open license confirmed on PDF excerpt; citation and selected facts/own calculations only.
+All accessed 31 Dec 2026 ICT.
