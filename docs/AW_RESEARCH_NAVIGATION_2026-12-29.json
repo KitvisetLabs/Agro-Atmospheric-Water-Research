@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "c89a57b14444a4852e664c7d8a60a3c084159959",
-  "coverage": "765 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "46f0109279870f87fde8f9bd7fb7d1aa7f24b872",
+  "coverage": "770 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -9194,6 +9194,66 @@
       ],
       "scripts": [
         "scripts/aw_g03ef_homma_rice_heading_drought_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01FD",
+      "program": "AW-M01",
+      "document": "docs/AW_M01FD_DJAFAR_SITE_WINDOW_WATER_SCOPE.md",
+      "records": [
+        "docs/aw_m01fd_djafar_site_window_water_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01fd_djafar_site_window_water_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02FF",
+      "program": "AW-M02",
+      "document": "docs/AW_M02FF_DJAFAR_COST_WINDOW_BOUNDARY_SCOPE.md",
+      "records": [
+        "docs/aw_m02ff_djafar_cost_window_boundary_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02ff_djafar_cost_window_boundary_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03FJ",
+      "program": "AW-M03",
+      "document": "docs/AW_M03FJ_DJAFAR_FROST_HUMIDITY_PROXY_SCOPE.md",
+      "records": [
+        "docs/aw_m03fj_djafar_frost_humidity_proxy_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03fj_djafar_frost_humidity_proxy_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04EQ",
+      "program": "AW-M04",
+      "document": "docs/AW_M04EQ_MONTILLO_CONDENSATE_TREATMENT_REPEAT_SCOPE.md",
+      "records": [
+        "docs/aw_m04eq_montillo_condensate_treatment_repeat_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04eq_montillo_condensate_treatment_repeat_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03EG",
+      "program": "AW-G03",
+      "document": "docs/AW_G03EG_PERRET_RICE_BLUE_GREEN_CYCLE_SCOPE.md",
+      "records": [
+        "docs/aw_g03eg_perret_rice_blue_green_cycle_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03eg_perret_rice_blue_green_cycle_scope.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -24825,6 +24885,133 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01fd_djafar_site_window_water_scope.json",
+      "blob": "f089dc39b9a2f229e327587328e1f8f7b789f048",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "source_window_minutes",
+        "reported_site_labels",
+        "reported_site_mL_window",
+        "conditional_outside_to_lab_fraction",
+        "synthetic_daily_runtime_h",
+        "synthetic_unchanged_window_L_day",
+        "actual_calendar_daily_yield",
+        "actual_site_repeat_uncertainty",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02ff_djafar_cost_window_boundary_scope.json",
+      "blob": "efbef0527ad01f753a120148ae388f03d3606a8f",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "source_yield_L_window",
+        "synthetic_energy_kWh_window",
+        "synthetic_SEC_kWh_L",
+        "synthetic_tariff_THB_kWh",
+        "synthetic_accepted_fraction",
+        "synthetic_cost_THB_qualified_L",
+        "actual_wall_energy_kWh",
+        "actual_LCOW",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03fj_djafar_frost_humidity_proxy_scope.json",
+      "blob": "03cb5b5df380add35256a92b621e7f10d4a08512",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "reported_evaporator_temp_C",
+        "reported_condensate_mL",
+        "reported_RH_percent",
+        "conditional_proxy_mL_per_RH_point",
+        "conditional_proxy_mL_per_RH_fraction",
+        "actual_frost_melt_L",
+        "actual_equal_humidity_effect",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04eq_montillo_condensate_treatment_repeat_scope.json",
+      "blob": "bad1951a45cf923bd056473494f1fb71f575c0df",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "study_plants_per_group",
+        "study_groups",
+        "study_months",
+        "conditional_plant_month_slots",
+        "reported_max_soil_pH_diff",
+        "reported_max_soil_temp_diff_C",
+        "conditional_hydrogen_activity_ratio",
+        "actual_water_assay",
+        "actual_independent_outcome_n",
+        "actual_crop_clearance",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03eg_perret_rice_blue_green_cycle_scope.json",
+      "blob": "c6c5b6ee675100d64c8e30d1b9a77d18c38c9f3b",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "study_year",
+        "study_system_count",
+        "reported_average_cycle_days",
+        "systems",
+        "selected_median_total_m3_ha",
+        "selected_median_green_m3_ha",
+        "selected_median_blue_m3_ha",
+        "conditional_closure_residual_m3_ha",
+        "conditional_blue_L_rai",
+        "conditional_blue_mean_L_rai_d",
+        "conditional_blue_share",
+        "historical_pangola_event_L_rai",
+        "actual_metered_Thai_irrigation_L",
+        "actual_crops_awg_deficit_L",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -27131,6 +27318,21 @@
     "scripts/aw_m04ep_aleasawi_ac_condensate_range_gate.test.mjs": "2a8d227b24580b18b2dec172e71e329bfa928b5c",
     "docs/aw_g03ef_homma_rice_heading_drought_scope.json": "67913a9a126e4a89b917d8804178d0d080c35a40",
     "docs/AW_G03EF_HOMMA_RICE_HEADING_DROUGHT_SCOPE.md": "336a501e3051ef17afd996a686683f0871d7df5d",
-    "scripts/aw_g03ef_homma_rice_heading_drought_scope.test.mjs": "3c5d1a41382bc04bb55807c7362f54a68434c7cb"
+    "scripts/aw_g03ef_homma_rice_heading_drought_scope.test.mjs": "3c5d1a41382bc04bb55807c7362f54a68434c7cb",
+    "docs/aw_m01fd_djafar_site_window_water_scope.json": "f089dc39b9a2f229e327587328e1f8f7b789f048",
+    "docs/AW_M01FD_DJAFAR_SITE_WINDOW_WATER_SCOPE.md": "9d73415c83157ef10945ed039e12e525575ee224",
+    "scripts/aw_m01fd_djafar_site_window_water_scope.test.mjs": "de73c37f4c63dc44d69c12a28e40920f0e21b438",
+    "docs/aw_m02ff_djafar_cost_window_boundary_scope.json": "efbef0527ad01f753a120148ae388f03d3606a8f",
+    "docs/AW_M02FF_DJAFAR_COST_WINDOW_BOUNDARY_SCOPE.md": "0aed49a72cb8c00e1ce36df2b157a3be14197fa2",
+    "scripts/aw_m02ff_djafar_cost_window_boundary_scope.test.mjs": "18ced47f7f64024773faecb7fab03952f8895e99",
+    "docs/aw_m03fj_djafar_frost_humidity_proxy_scope.json": "03cb5b5df380add35256a92b621e7f10d4a08512",
+    "docs/AW_M03FJ_DJAFAR_FROST_HUMIDITY_PROXY_SCOPE.md": "cc9b3ae8ce1ed19759a299617468bde3887f4e00",
+    "scripts/aw_m03fj_djafar_frost_humidity_proxy_scope.test.mjs": "e52e4cffc32bac207421ddfed8f02ac2c7a56280",
+    "docs/aw_m04eq_montillo_condensate_treatment_repeat_scope.json": "bad1951a45cf923bd056473494f1fb71f575c0df",
+    "docs/AW_M04EQ_MONTILLO_CONDENSATE_TREATMENT_REPEAT_SCOPE.md": "6269aac06a77bb97672ac33c131802636bac5238",
+    "scripts/aw_m04eq_montillo_condensate_treatment_repeat_scope.test.mjs": "4c626e9234ee2b38ce32a6252689f66af9bda43c",
+    "docs/aw_g03eg_perret_rice_blue_green_cycle_scope.json": "c6c5b6ee675100d64c8e30d1b9a77d18c38c9f3b",
+    "docs/AW_G03EG_PERRET_RICE_BLUE_GREEN_CYCLE_SCOPE.md": "252d4bb67bc3d7b2b25cf4239492854606853611",
+    "scripts/aw_g03eg_perret_rice_blue_green_cycle_scope.test.mjs": "aff953b6636a6253b10f76d9f6c3880059aa238d"
   }
 }
