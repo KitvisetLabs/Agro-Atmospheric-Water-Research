@@ -1,0 +1,80 @@
+{
+  "id": "AW-G03HU",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Moneesa Bashir et al.",
+  "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13369150/pdf/#page=8",
+  "publisher": "Scientific Reports 2026 16:22210 doi:10.1038/s41598-026-53265-1 Table4 p8",
+  "rights": "CC BY-NC-ND4.0 article; factual values and independent arithmetic only; no adapted article or figures.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "years": [
+    2021,
+    2022
+  ],
+  "I1": {
+    "ir": [
+      2610,
+      2850
+    ],
+    "rain": [
+      476.3,
+      420.8
+    ],
+    "total": [
+      3086.3,
+      3270.8
+    ],
+    "etc": [
+      923.1,
+      984.9
+    ],
+    "ds": [
+      48.5,
+      50
+    ],
+    "drain": [
+      2114.7,
+      2235.9
+    ]
+  },
+  "I2": {
+    "ir": [
+      804,
+      828
+    ],
+    "rain": [
+      476.3,
+      420.8
+    ],
+    "total": [
+      1280.3,
+      1248.8
+    ],
+    "etc": [
+      561.3,
+      624.5
+    ],
+    "ds": [
+      41.1,
+      41.4
+    ],
+    "drain": [
+      677.9,
+      582.9
+    ]
+  },
+  "ir_reduction_mm": [
+    1806,
+    2022
+  ],
+  "ir_fraction": [
+    0.6919540229885057,
+    0.7094736842105264
+  ],
+  "total_fraction": [
+    0.5851667044681333,
+    0.6181973829032652
+  ],
+  "accepted": null
+}

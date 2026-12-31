@@ -1,0 +1,22 @@
+{
+  "id": "AW-G03HV",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Jacques Teissier",
+  "source": "https://static1.squarespace.com/static/5bb88ab5aadd347e10f9c704/t/5bcf0eb871c10b8fc62b8833/1540296387206/CFCS_1970_Vol.%2B8%2BSanto%2BDomingo%2BDominican%2BRepublic.pdf#page=36",
+  "publisher": "CFCS 1970 Vol VIII printed p24 bilingual research summary",
+  "rights": "Factual paraphrase only; reuse license not established; no article text or figures reproduced.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "cut_weeks": [
+    4,
+    6,
+    8
+  ],
+  "reported_best_cut_weeks": 6,
+  "reported_fertilizer_kg_ha_year": 1700,
+  "reported_applications": 6,
+  "conditional_kg_ha_application": 283.3333333333333,
+  "conditional_cut_intervals_per_52week": 8.666666666666666,
+  "accepted": null
+}

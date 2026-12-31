@@ -1871,3 +1871,12 @@ Four original machine evidence packets and two additional agricultural service p
 - [AW-M04GS](docs/AW_M04GS_GE_DONGHAI_FOG_SIZE_PH_AND_ION_BALANCE.md) — original_machine; Frontiers in Environmental Science, four Donghai winter2020 events, Table1 and section3; accepted null.
 - [AW-G03HS](docs/AW_G03HS_ICAR2024_RICE_FIELD_TOTAL_WATER_PRODUCTIVITY.md) — special_applied_agriculture; Annual Report 2024 p51 Table10, Mendhasal research farm kharif; accepted null.
 - [AW-G03HT](docs/AW_G03HT_MARTINEZ_SEN_PANGOLA_BILINGUAL_YIELD_CONFLICT.md) — special_applied_agriculture; Caribbean Food Crops Society 1970 vol8 p26 (PDF p38), distinct morphology study from prior grazing trial; accepted null.
+
+### R184 — independent machine and applied agricultural source gates
+Four original machine evidence packets and two additional agricultural service packets, no duplication; each retains separate evidence and acceptance null. R163 correction and R179–R183 source contradictions remain historical and unresolved as documented. Danley R184 preserves reported versus recomputed on-time rate and abstract/body uncertainty conflict.
+- [AW-M01HG](docs/AW_M01HG_LI_KIRIGAMI_FOG_AREA_RATE.md) — original_machine; Chemical Engineering Journal 2026 doi:10.1016/j.cej.2026.174564; accepted null.
+- [AW-M02HI](docs/AW_M02HI_DANLEY_CONDENSATE_DUTY_RATE_DISCREPANCY.md) — original_machine; ASEE Southeast 2014, results/discussion pp4–5; accepted null.
+- [AW-M03HM](docs/AW_M03HM_FATHIEH_STARCH_VAPOR_PORE_EFFECTIVENESS.md) — original_machine; ACS Sustainable Chem Eng 2016 4(3) 1262–1273; author thesis https://harvest.usask.ca/server/api/core/bitstreams/90b771e5-2f82-4a4f-9d7e-2f58129bbd39/content#page=169; accepted null.
+- [AW-M04GT](docs/AW_M04GT_KHOURY_FOG_SITE_WEIGHTED_ION_CONTROL.md) — original_machine; Air 2024 2(3) 229–246 doi:10.3390/air2030014 §2.2, §3.2.1–2; accepted null.
+- [AW-G03HU](docs/AW_G03HU_BASHIR_RICE_IRRIGATION_RAIN_DRAINAGE_BALANCE.md) — special_applied_agriculture; Scientific Reports 2026 16:22210 doi:10.1038/s41598-026-53265-1 Table4 p8; accepted null.
+- [AW-G03HV](docs/AW_G03HV_TEISSIER_PANGOLA_CUT_FERTILIZER_SCOPE.md) — special_applied_agriculture; CFCS 1970 Vol VIII printed p24 bilingual research summary; accepted null.

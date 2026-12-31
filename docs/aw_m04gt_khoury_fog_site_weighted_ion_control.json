@@ -1,0 +1,37 @@
+{
+  "id": "AW-M04GT",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Dani Khoury, Maurice Millet, Yasmine Jabali, Thomas Weissenberger, Olivier Delhomme",
+  "source": "https://www.mdpi.com/2813-4168/2/3/14",
+  "publisher": "Air 2024 2(3) 229–246 doi:10.3390/air2030014 §2.2, §3.2.1–2",
+  "rights": "CC BY4.0 article, https://creativecommons.org/licenses/by/4.0/ ; factual derived arithmetic, no supplement imported.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "sites": [
+    "Strasbourg",
+    "Geispolsheim",
+    "Cronenbourg",
+    "Erstein"
+  ],
+  "sample_count": [
+    3,
+    23,
+    5,
+    11
+  ],
+  "site_mean_ueq_l": [
+    1952.4,
+    1493.7,
+    1923.6,
+    1338.3
+  ],
+  "conditional_count_weighted_ueq_l": 1536.9428571428573,
+  "unweighted_site_mean_ueq_l": 1677,
+  "reported_2015_2017_ion_balance_ratio": [
+    0.8,
+    1.5
+  ],
+  "reported_2018_2021_anion_deficiency": true,
+  "accepted": null
+}

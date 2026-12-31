@@ -1,0 +1,31 @@
+{
+  "id": "AW-M03HM",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Farhad Fathieh, Leila Dehabadi, Lee D. Wilson, Robert W. Besant, Richard W. Evitts, Carey J. Simonson",
+  "source": "https://pubs.acs.org/doi/abs/10.1021/acssuschemeng.5b01301",
+  "publisher": "ACS Sustainable Chem Eng 2016 4(3) 1262–1273; author thesis https://harvest.usask.ca/server/api/core/bitstreams/90b771e5-2f82-4a4f-9d7e-2f58129bbd39/content#page=169",
+  "rights": "ACS copyright 2016; author thesis reproduces with permission, not transferable; factual paraphrase only.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "particle_um": [
+    15,
+    13,
+    55
+  ],
+  "pore_A": [
+    46,
+    62,
+    77
+  ],
+  "reported_relative_improvement_percent": [
+    2,
+    13
+  ],
+  "synthetic_baseline": 0.6,
+  "conditional_effectiveness": [
+    0.612,
+    0.678
+  ],
+  "accepted": null
+}
