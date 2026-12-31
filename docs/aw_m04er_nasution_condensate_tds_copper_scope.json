@@ -1,0 +1,21 @@
+{
+  "id": "AW-M04ER",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Henry Nasution, Nurul Hanim Aubaidellah",
+  "source": "https://doi.org/10.22441/ijimeam.v6i2.23744",
+  "publisher": "International Journal of Innovation in Mechanical Engineering and Advanced Materials 6(2),101–106 (2024), publisher abstract",
+  "rights": "CC BY-SA4.0 publisher; selected facts and original calculations only.",
+  "access": "2026-12-31 ICT",
+  "reported_units": 243,
+  "reported_max_L_day": 4781,
+  "reported_annual_estimate_L": 1721160,
+  "conditional_annual_days_equivalent": 360,
+  "conditional_unit_day_L": 19.674897119341562,
+  "reported_TDS_mg_L": 1,
+  "reported_Cu_mg_L": 1.1,
+  "conditional_Cu_minus_TDS_mg_L": 0.1,
+  "actual_paired_analyte_scope": null,
+  "actual_qualified_crop_L": null,
+  "accepted": null
+}

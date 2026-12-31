@@ -1518,3 +1518,12 @@ Next: matched water and energy windows, incremental reuse vs standalone generati
 - [AW-G03EG](docs/AW_G03EG_PERRET_RICE_BLUE_GREEN_CYCLE_SCOPE.md) — perret rice blue green cycle scope; source-scope, acceptance held.
 
 Next: matched source time, frost/retention balance, actual electrical and water quality readings; separate modeled rice supply from metered crop deficit and acceptable delivered water. Five acceptance fields null.
+
+## R130 — Thai solar prototype, TEC collection and Pangola soil-water deficit (2026-12-31 ICT)
+- [AW-M01FE](docs/AW_M01FE_UTTASILP_CHAINGMAI_PV_DAY_SCOPE.md) — uttasilp chaingmai pv day scope; source-scope, acceptance held.
+- [AW-M02FG](docs/AW_M02FG_DJAFAR_COPPER_FAN_EFFICIENCY_SCOPE.md) — djafar copper fan efficiency scope; source-scope, acceptance held.
+- [AW-M03FK](docs/AW_M03FK_IRFAN_HYDROPHOBIC_AREA_EFFICIENCY_CONTROL.md) — irfan hydrophobic area efficiency control; source-scope, acceptance held.
+- [AW-M04ER](docs/AW_M04ER_NASUTION_CONDENSATE_TDS_COPPER_SCOPE.md) — nasution condensate tds copper scope; source-scope, acceptance held.
+- [AW-G03EH](docs/AW_G03EH_BYAM_PANGOLA_SOIL_DEFICIT_BOUNDARY.md) — byam pangola soil deficit boundary; source-scope, acceptance held.
+
+Next: metered energy and collection, matched surface/footprint and quality, paired analytical sampling, crop-specific actual soil water balance. Five acceptance fields null.

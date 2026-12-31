@@ -1204,3 +1204,11 @@ All accessed 31 Dec 2026 ICT.
 - Miguel A. Montillo-Balderas, Sahidel E. Gómez-Mora, Rosa M. Woo-Garcia, Mireya S. Ovando-Rocha, Felipe Caballero-Briones, Francisco López-Huerta, Raúl Júarez-Aguirre, [IOP Conference Series: Earth and Environmental Science 1524,012016 (2025), indexed publisher PDF pp4,7–8](https://doi.org/10.1088/1755-1315/1524/1/012016); CC BY4.0 in publisher PDF; selected facts and calculations only.
 - Sylvain-Roger Perret, Kwansirinapa Thanawong, Claudine Basset-Mens, Rattanawan Mungkung, [Cahiers Agricultures 22(5),369–377 (2013), publisher indexed PDF Table1 p372 and Table3 p374](https://doi.org/10.1684/agr.2013.0663); No open license confirmed on PDF excerpt; citation and selected facts/own calculations only.
 All accessed 31 Dec 2026 ICT.
+
+## R130 sources
+- Chana Uttasilp, Nopporn Patcharaprakiti, Teerasak Somsak, Jutturit Thongpron, [Japanese Journal of Applied Physics 57,08RH05 (2018), publisher abstract and PDF first page](https://doi.org/10.7567/JJAP.57.08RH05); Copyright Japan Society of Applied Physics; no open license, citation and factual quantities with original arithmetic only, no source content redistribution.
+- Zuryati Djafar, A. A. Abdullah, A. Sakka, F. Mahmuddin, S. Klara, N. Rauf, Mustofa, K. Anwar, W. H. Piarah, [Journal of Physics: Conference Series 2972(1),012039 (2025), indexed publisher PDF pp8–9](https://doi.org/10.1088/1742-6596/2972/1/012039); CC BY4.0 publication; selected facts and original calculations only.
+- Abdillah Irfan, Andre Kurniawan, Arwizet K, Yolli Fernanda, [Jurnal Vokasi Mekanika 7(2),258–266 (2025), publisher article and indexed PDF abstract](https://doi.org/10.24036/vomek.v7i2.843); CC BY4.0 publisher; citation/selected factual values and own analysis.
+- Henry Nasution, Nurul Hanim Aubaidellah, [International Journal of Innovation in Mechanical Engineering and Advanced Materials 6(2),101–106 (2024), publisher abstract](https://doi.org/10.22441/ijimeam.v6i2.23744); CC BY-SA4.0 publisher; selected facts and original calculations only.
+- L. Byam, F. A. Gumbs, [Agronomy Journal 67(3),365–369 (1975), indexed publisher abstract](https://doi.org/10.2134/agronj1975.00021962006700030021x); Copyright American Society of Agronomy; citation and selected facts/own calculations only.
+All accessed 31 Dec 2026 ICT.

@@ -1,0 +1,35 @@
+{
+  "id": "AW-M01FE",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Chana Uttasilp, Nopporn Patcharaprakiti, Teerasak Somsak, Jutturit Thongpron",
+  "source": "https://doi.org/10.7567/JJAP.57.08RH05",
+  "publisher": "Japanese Journal of Applied Physics 57,08RH05 (2018), publisher abstract and PDF first page",
+  "rights": "Copyright Japan Society of Applied Physics; no open license, citation and factual quantities with original arithmetic only, no source content redistribution.",
+  "access": "2026-12-31 ICT",
+  "study_site": "RMUTL Doi Saket Chiang Mai",
+  "reported_preliminary_L_day_approx": 1,
+  "source_T_C_range": [
+    10,
+    30
+  ],
+  "source_RH_percent_range": [
+    60,
+    80
+  ],
+  "reported_PV_nameplate_W": 50,
+  "reported_battery_Ah": 80,
+  "conditional_nameplate_W_per_reported_L_day": 50,
+  "synthetic_full_power_h": [
+    4,
+    8
+  ],
+  "synthetic_PV_energy_kWh": [
+    0.2,
+    0.4
+  ],
+  "actual_battery_voltage": null,
+  "actual_day_energy_kWh": null,
+  "actual_captured_time_series": null,
+  "accepted": null
+}

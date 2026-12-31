@@ -1,0 +1,47 @@
+{
+  "id": "AW-M02FG",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Zuryati Djafar, A. A. Abdullah, A. Sakka, F. Mahmuddin, S. Klara, N. Rauf, Mustofa, K. Anwar, W. H. Piarah",
+  "source": "https://doi.org/10.1088/1742-6596/2972/1/012039",
+  "publisher": "Journal of Physics: Conference Series 2972(1),012039 (2025), indexed publisher PDF pp8–9",
+  "rights": "CC BY4.0 publication; selected facts and original calculations only.",
+  "access": "2026-12-31 ICT",
+  "reported_window_h": 4,
+  "reported_configuration_names": [
+    "single inlet",
+    "single no inlet",
+    "double inlet",
+    "double no inlet"
+  ],
+  "reported_water_mL": [
+    6,
+    3,
+    8,
+    4
+  ],
+  "conditional_rate_mL_h": [
+    1.5,
+    0.75,
+    2,
+    1
+  ],
+  "reported_abstract_eff_percent": 3.873,
+  "reported_double_inlet_eff_percent": 2.165,
+  "conditional_eff_difference_pp": 1.7080000000000002,
+  "conditional_water_ratio_inlet": [
+    2,
+    2
+  ],
+  "actual_full_wall_energy": null,
+  "actual_lcow": null,
+  "accepted": null,
+  "synthetic_energy_inlet_over_no": [
+    1.25,
+    2.25
+  ],
+  "synthetic_sec_ratio": [
+    0.625,
+    1.125
+  ]
+}

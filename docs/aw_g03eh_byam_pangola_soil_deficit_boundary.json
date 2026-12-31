@@ -1,0 +1,39 @@
+{
+  "id": "AW-G03EH",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "L. Byam, F. A. Gumbs",
+  "source": "https://doi.org/10.2134/agronj1975.00021962006700030021x",
+  "publisher": "Agronomy Journal 67(3),365–369 (1975), indexed publisher abstract",
+  "rights": "Copyright American Society of Agronomy; citation and selected facts/own calculations only.",
+  "access": "2026-12-31 ICT",
+  "study_location": "Trinidad Piarco fine sand/fine sandy loam",
+  "study_deficit_cm": [
+    1.25,
+    2.5,
+    3.5
+  ],
+  "study_soil_depth_cm": 30,
+  "conditional_vwc_deficit_fraction": [
+    0.041666666666666664,
+    0.08333333333333333,
+    0.11666666666666667
+  ],
+  "conditional_recharge_L_rai": [
+    20000,
+    40000,
+    56000
+  ],
+  "study_reported_dry_max_deficit_cm": 3.75,
+  "conditional_dry_max_recharge_L_rai": 60000,
+  "historical_thai_pangola_pumped_event_L_rai": 64000,
+  "source_thai_preliminary_AWG_L_day": 1,
+  "synthetic_source_day_equivalents": [
+    20000,
+    40000,
+    56000
+  ],
+  "actual_Thai_deficit": null,
+  "actual_field_delivery_L": null,
+  "accepted": null
+}

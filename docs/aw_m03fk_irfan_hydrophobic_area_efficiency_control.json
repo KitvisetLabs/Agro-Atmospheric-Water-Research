@@ -1,0 +1,23 @@
+{
+  "id": "AW-M03FK",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Abdillah Irfan, Andre Kurniawan, Arwizet K, Yolli Fernanda",
+  "source": "https://doi.org/10.24036/vomek.v7i2.843",
+  "publisher": "Jurnal Vokasi Mekanika 7(2),258–266 (2025), publisher article and indexed PDF abstract",
+  "rights": "CC BY4.0 publisher; citation/selected factual values and own analysis.",
+  "access": "2026-12-31 ICT",
+  "reported_surface_area_cm2": 7,
+  "reported_output_mL_h": 7.1,
+  "reported_output_increment_mL_h": 0.6,
+  "conditional_comparator_mL_h": 6.5,
+  "conditional_output_relative_gain": 0.0923076923076923,
+  "reported_efficiency_percent": 67.9,
+  "reported_efficiency_improvement_percent_ambiguous": 10.5,
+  "conditional_comparator_eff_if_pp": 57.400000000000006,
+  "conditional_comparator_eff_if_relative": 61.447963800904986,
+  "synthetic_area_normalized_mL_h_m2": 10142.857142857143,
+  "actual_effective_device_area_m2": null,
+  "actual_wall_SEC": null,
+  "accepted": null
+}
