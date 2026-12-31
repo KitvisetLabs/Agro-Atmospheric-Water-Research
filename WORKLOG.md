@@ -1878,3 +1878,5 @@ Next: metered energy and collection, matched surface/footprint and quality, pair
 - [AW-M03FM](docs/AW_M03FM_JOSHI_HEATSINK_AREA_RELATIVE_SCOPE.md) — Energy Procedia109 161–166 (2017), publisher indexed abstract; accepted null.
 - [AW-M04ET](docs/AW_M04ET_SEGUELA_LOW_EC_HPC_CENSOR_GATE.md) — Water Conservation Science and Engineering5 215–234 (2020), Tables4–5 p224, https://d-nb.info/1223972755/34#page=10; accepted null.
 - [AW-G03EJ](docs/AW_G03EJ_PERRET_SAM_CHUK_SUPPLY_SCALE.md) — Cahiers Agricultures22 385–392 (2013), Tables1–2 printed388 https://revues.cirad.fr/index.php/cahiers-agricultures/article/download/31045/30805/31280#page=4; accepted null.
+
+- [AW-G03EK](docs/AW_G03EK_MARGINAL_ELIGIBLE_FIELD_DELIVERY.md) supplemental marginal eligible delivery: 0/4/8 baseline vs 4/6/8 with same gross AWG8L; synthetic only.

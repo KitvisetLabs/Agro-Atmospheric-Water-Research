@@ -1,0 +1,341 @@
+{
+  "id": "AW-G03EK",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "synthetic_scope",
+  "access": "2026-12-31 ICT",
+  "source": "https://www.fao.org/aquastat/en/data-analysis/irrig-water-use/irrig-water-requirement/",
+  "prior_commit": "d7f8e777c7a29d6519a252e572ddf4b670a41eaa",
+  "prior_path": "docs/AW_M04T_STORAGE_CHRONOLOGY_2026-12-29.md",
+  "prior_blob": "b00641e24a453c7aefe459b479ddf4a65c897b13",
+  "demand_L": [
+    0,
+    4,
+    0,
+    4
+  ],
+  "eligible_awg_L": [
+    4,
+    0,
+    4,
+    0
+  ],
+  "initial_stock_L": 0,
+  "cap_after_demand_L": 2,
+  "energy_units": 8,
+  "cases": [
+    {
+      "baseline_inflow_L": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "baseline_rows": [
+        {
+          "day": 1,
+          "opening": 0,
+          "inflow": 0,
+          "demand": 0,
+          "served": 0,
+          "shortage": 0,
+          "spill": 0,
+          "end": 0
+        },
+        {
+          "day": 2,
+          "opening": 0,
+          "inflow": 0,
+          "demand": 4,
+          "served": 0,
+          "shortage": 4,
+          "spill": 0,
+          "end": 0
+        },
+        {
+          "day": 3,
+          "opening": 0,
+          "inflow": 0,
+          "demand": 0,
+          "served": 0,
+          "shortage": 0,
+          "spill": 0,
+          "end": 0
+        },
+        {
+          "day": 4,
+          "opening": 0,
+          "inflow": 0,
+          "demand": 4,
+          "served": 0,
+          "shortage": 4,
+          "spill": 0,
+          "end": 0
+        }
+      ],
+      "with_aw_rows": [
+        {
+          "day": 1,
+          "opening": 0,
+          "inflow": 4,
+          "demand": 0,
+          "served": 0,
+          "shortage": 0,
+          "spill": 2,
+          "end": 2
+        },
+        {
+          "day": 2,
+          "opening": 2,
+          "inflow": 0,
+          "demand": 4,
+          "served": 2,
+          "shortage": 2,
+          "spill": 0,
+          "end": 0
+        },
+        {
+          "day": 3,
+          "opening": 0,
+          "inflow": 4,
+          "demand": 0,
+          "served": 0,
+          "shortage": 0,
+          "spill": 2,
+          "end": 2
+        },
+        {
+          "day": 4,
+          "opening": 2,
+          "inflow": 0,
+          "demand": 4,
+          "served": 2,
+          "shortage": 2,
+          "spill": 0,
+          "end": 0
+        }
+      ],
+      "baseline_served_L": 0,
+      "with_aw_served_L": 4,
+      "incremental_L": 4,
+      "gross_energy_units_per_L": 1,
+      "incremental_energy_units_per_L": 2
+    },
+    {
+      "baseline_inflow_L": [
+        0,
+        4,
+        0,
+        0
+      ],
+      "baseline_rows": [
+        {
+          "day": 1,
+          "opening": 0,
+          "inflow": 0,
+          "demand": 0,
+          "served": 0,
+          "shortage": 0,
+          "spill": 0,
+          "end": 0
+        },
+        {
+          "day": 2,
+          "opening": 0,
+          "inflow": 4,
+          "demand": 4,
+          "served": 4,
+          "shortage": 0,
+          "spill": 0,
+          "end": 0
+        },
+        {
+          "day": 3,
+          "opening": 0,
+          "inflow": 0,
+          "demand": 0,
+          "served": 0,
+          "shortage": 0,
+          "spill": 0,
+          "end": 0
+        },
+        {
+          "day": 4,
+          "opening": 0,
+          "inflow": 0,
+          "demand": 4,
+          "served": 0,
+          "shortage": 4,
+          "spill": 0,
+          "end": 0
+        }
+      ],
+      "with_aw_rows": [
+        {
+          "day": 1,
+          "opening": 0,
+          "inflow": 4,
+          "demand": 0,
+          "served": 0,
+          "shortage": 0,
+          "spill": 2,
+          "end": 2
+        },
+        {
+          "day": 2,
+          "opening": 2,
+          "inflow": 4,
+          "demand": 4,
+          "served": 4,
+          "shortage": 0,
+          "spill": 0,
+          "end": 2
+        },
+        {
+          "day": 3,
+          "opening": 2,
+          "inflow": 4,
+          "demand": 0,
+          "served": 0,
+          "shortage": 0,
+          "spill": 4,
+          "end": 2
+        },
+        {
+          "day": 4,
+          "opening": 2,
+          "inflow": 0,
+          "demand": 4,
+          "served": 2,
+          "shortage": 2,
+          "spill": 0,
+          "end": 0
+        }
+      ],
+      "baseline_served_L": 4,
+      "with_aw_served_L": 6,
+      "incremental_L": 2,
+      "gross_energy_units_per_L": 1,
+      "incremental_energy_units_per_L": 4
+    },
+    {
+      "baseline_inflow_L": [
+        0,
+        4,
+        0,
+        4
+      ],
+      "baseline_rows": [
+        {
+          "day": 1,
+          "opening": 0,
+          "inflow": 0,
+          "demand": 0,
+          "served": 0,
+          "shortage": 0,
+          "spill": 0,
+          "end": 0
+        },
+        {
+          "day": 2,
+          "opening": 0,
+          "inflow": 4,
+          "demand": 4,
+          "served": 4,
+          "shortage": 0,
+          "spill": 0,
+          "end": 0
+        },
+        {
+          "day": 3,
+          "opening": 0,
+          "inflow": 0,
+          "demand": 0,
+          "served": 0,
+          "shortage": 0,
+          "spill": 0,
+          "end": 0
+        },
+        {
+          "day": 4,
+          "opening": 0,
+          "inflow": 4,
+          "demand": 4,
+          "served": 4,
+          "shortage": 0,
+          "spill": 0,
+          "end": 0
+        }
+      ],
+      "with_aw_rows": [
+        {
+          "day": 1,
+          "opening": 0,
+          "inflow": 4,
+          "demand": 0,
+          "served": 0,
+          "shortage": 0,
+          "spill": 2,
+          "end": 2
+        },
+        {
+          "day": 2,
+          "opening": 2,
+          "inflow": 4,
+          "demand": 4,
+          "served": 4,
+          "shortage": 0,
+          "spill": 0,
+          "end": 2
+        },
+        {
+          "day": 3,
+          "opening": 2,
+          "inflow": 4,
+          "demand": 0,
+          "served": 0,
+          "shortage": 0,
+          "spill": 4,
+          "end": 2
+        },
+        {
+          "day": 4,
+          "opening": 2,
+          "inflow": 4,
+          "demand": 4,
+          "served": 4,
+          "shortage": 0,
+          "spill": 0,
+          "end": 2
+        }
+      ],
+      "baseline_served_L": 8,
+      "with_aw_served_L": 8,
+      "incremental_L": 0,
+      "gross_energy_units_per_L": 1,
+      "incremental_energy_units_per_L": null
+    }
+  ],
+  "actual_delivery_L": null,
+  "actual_quality": null,
+  "actual_lcow": null,
+  "avoided_cost": null,
+  "station_candidates": [
+    {
+      "name": "Nang Rong",
+      "wmo": "48436",
+      "lat": 14.6309722,
+      "lon": 102.7213611
+    },
+    {
+      "name": "Satuek Buriram airport",
+      "wmo": "48437",
+      "lat": 15.22575,
+      "lon": 103.2480833
+    }
+  ],
+  "station_register": "https://www.tmd.go.th/media/ServicePages/20251120_tmd_127stations.pdf#page=5",
+  "hourly_catalog": "https://www.ncei.noaa.gov/products/global-historical-climatology-network-hourly",
+  "hourly_station_list_access": "attempted, inaccessible in source browser; no station match or hourly rows verified",
+  "nasa_power": "https://power.larc.nasa.gov/docs/methodology/",
+  "accepted": null
+}
