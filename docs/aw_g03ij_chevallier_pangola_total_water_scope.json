@@ -1,0 +1,25 @@
+{
+  "id": "AW-G03IJ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "T. Chevallier; E. Blanchart; C. Girardin; A. Mariotti; A. Albrecht; C. Feller",
+  "source": "https://horizon.documentation.ird.fr/exl-doc/pleins_textes/pleins_textes_7/b_fdi_57-58/010023845.pdf#page=3",
+  "publisher": "Applied Soil Ecology 16 (2001), p13 §2.2 and abstract",
+  "rights": "Factual paraphrase only; reuse license not established; no article text or figures reproduced.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "combined_water_mm_month": 120,
+  "crop_yield_t_dm_ha_year": 25,
+  "yield_basis": "personal communication quoted by authors",
+  "area_ha": 0.4,
+  "annual_rain_climatology_mm": 1400,
+  "c_stock": [
+    31,
+    37
+  ],
+  "c_gain_crop": 11,
+  "c_loss_prior": 5,
+  "actual_irrigation_mm": null,
+  "actual_awg_increment": null,
+  "accepted": null
+}

@@ -1,0 +1,20 @@
+{
+  "id": "AW-M04HA",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "L. Giulianelli; S. Gilardoni; L. Tarozzi; M. Rinaldi; S. Decesari; C. Carbone; M. C. Facchini; S. Fuzzi",
+  "source": "https://doi.org/10.1016/j.atmosenv.2014.08.080",
+  "publisher": "Atmospheric Environment 98 (2014), abstract publisher/author indexed",
+  "rights": "Factual paraphrase only; reuse license not established; no article text or figures reproduced.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "major_ion_fraction": 0.86,
+  "organic_solute_mass_fraction": 0.25,
+  "insoluble_carbon_fraction": [
+    0.46,
+    0.56
+  ],
+  "filter_period_years": 4,
+  "local_quality": null,
+  "accepted": null
+}

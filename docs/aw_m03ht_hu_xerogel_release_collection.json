@@ -1,0 +1,21 @@
+{
+  "id": "AW-M03HT",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Yi Hu; Yu Chen; Jianing Xu; Wanli Cheng; Yi Lu; Guangping Han; Orlando J. Rojas",
+  "source": "https://doi.org/10.1021/acsnano.5c03322",
+  "publisher": "ACS Nano 19 (2025), Fig5 outdoor cycle",
+  "rights": "Factual paraphrase only; reuse license not established; no article text or figures reproduced.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "fulltext": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13102321/",
+  "dry_g": 3.5,
+  "sorbed_g": 6.57,
+  "released_g": 5.67,
+  "collected_g": 4.1,
+  "sorption_h": 12,
+  "release_h": 5,
+  "printed_recovery": 0.623,
+  "actual_qualified_water": null,
+  "accepted": null
+}

@@ -1,0 +1,22 @@
+{
+  "id": "AW-G03II",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Chin Sung Wu et al.",
+  "source": "https://doi.org/10.2166/wpt.2026.596",
+  "publisher": "Water Practice & Technology (2026), publisher indexed article abstract/results",
+  "rights": "Factual paraphrase only; reuse license not established; no article text or figures reproduced.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "di_irrig_m3_ha": 9775.6,
+  "cf_irrig_m3_ha": 16509.6,
+  "di_wue_kg_m3": 0.285,
+  "cf_wue_kg_m3": 0.2,
+  "period_wue_gain": [
+    0.278,
+    0.546
+  ],
+  "wue_treatment_significant": false,
+  "actual_awg_increment": null,
+  "accepted": null
+}

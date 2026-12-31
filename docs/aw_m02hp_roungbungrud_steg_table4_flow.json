@@ -1,0 +1,41 @@
+{
+  "id": "AW-M02HP",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Kittipong Roungbungrud; Preeda Chantawong; Joseph Khedari",
+  "source": "https://doi.org/10.18280/ijht.400311",
+  "publisher": "International Journal of Heat and Technology 40(3), pp737–742 (2022), Tables4–5 and section3.2",
+  "rights": "Factual paraphrase only; reuse license not established; no article text or figures reproduced.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "separate_g_min": [
+    11.22,
+    11.25,
+    11.23
+  ],
+  "series_g_min": [
+    16.67,
+    10.2,
+    11.25
+  ],
+  "conventional_g_min": [
+    15.05,
+    14.1,
+    14.35
+  ],
+  "printed_mean_g_min": 11.56,
+  "test_h": 3,
+  "cop": [
+    1.81,
+    1.87,
+    1.88
+  ],
+  "abstract_module_mv": [
+    200,
+    250
+  ],
+  "body_peak_v": 373.8,
+  "body_series_v": 500,
+  "actual_net_water": null,
+  "accepted": null
+}

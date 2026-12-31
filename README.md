@@ -2040,3 +2040,12 @@ Four original machine evidence packets and two additional agricultural service p
 - [AW-M04GZ](docs/AW_M04GZ_UEHARA_CANOPY_CHEMISTRY_DISTINCT.md) — original_machine; Arctic Antarctic and Alpine Research 47(2), pp389–399 (2015), Table1/results; accepted null.
 - [AW-G03IG](docs/AW_G03IG_JANG_RICE_CROSS_TREATMENT_GUARD.md) — special_applied_agriculture; Agriculture Ecosystems & Environment 405 (2026), abstract; accepted null.
 - [AW-G03IH](docs/AW_G03IH_BRYAN_PANGOLA_RAINFED_FACTORIAL.md) — special_applied_agriculture; Australian Journal of Experimental Agriculture 5(19) pp433–441 (1965), CSIRO publisher preview; accepted null.
+
+### R191 — independent machine and applied agricultural source gates
+Four original machine evidence packets and two additional agricultural service packets, no duplication; each retains separate evidence and acceptance null. R163 correction and R179–R190 source contradictions remain historical and unresolved as documented.
+- [AW-M01HN](docs/AW_M01HN_KNAPCZYK_HARP_MATCHED_RATE.md) — original_machine; MRS Communications (2026), Fig3/results; accepted null.
+- [AW-M02HP](docs/AW_M02HP_ROUNGBUNGRUD_STEG_TABLE4_FLOW.md) — original_machine; International Journal of Heat and Technology 40(3), pp737–742 (2022), Tables4–5 and section3.2; accepted null.
+- [AW-M03HT](docs/AW_M03HT_HU_XEROGEL_RELEASE_COLLECTION.md) — original_machine; ACS Nano 19 (2025), Fig5 outdoor cycle; accepted null.
+- [AW-M04HA](docs/AW_M04HA_GIULIANELLI_FOG_DISSOLVED_SUSPENDED.md) — original_machine; Atmospheric Environment 98 (2014), abstract publisher/author indexed; accepted null.
+- [AW-G03II](docs/AW_G03II_WU_DRIP_RICE_IRRIGATION_MATCH.md) — special_applied_agriculture; Water Practice & Technology (2026), publisher indexed article abstract/results; accepted null.
+- [AW-G03IJ](docs/AW_G03IJ_CHEVALLIER_PANGOLA_TOTAL_WATER_SCOPE.md) — special_applied_agriculture; Applied Soil Ecology 16 (2001), p13 §2.2 and abstract; accepted null.

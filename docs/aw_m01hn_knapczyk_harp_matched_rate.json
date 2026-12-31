@@ -1,0 +1,18 @@
+{
+  "id": "AW-M01HN",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Joanna Knapczyk-Korczak; Maciej Dołęga; Urszula Stachewicz",
+  "source": "https://doi.org/10.1557/s43579-026-01069-9",
+  "publisher": "MRS Communications (2026), Fig3/results",
+  "rights": "CC BY 4.0 article; factual paraphrase, no figures reproduced.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "hybrid_g_cm2_h": 1.1,
+  "tpu_g_cm2_h": 0.71,
+  "printed_gain": 0.56,
+  "hybrid_hysteresis_deg": 9.8,
+  "tpu_hysteresis_deg": 19.73,
+  "local_flux": null,
+  "accepted": null
+}
