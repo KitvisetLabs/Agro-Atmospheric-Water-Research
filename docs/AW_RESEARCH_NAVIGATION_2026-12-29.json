@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "bfe6c7f55d656dee6e5d7d470513edf595894d45",
-  "coverage": "1083 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "12d8fe35266d5d161d271154fddd97e7965d077d",
+  "coverage": "1089 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -13219,6 +13219,84 @@
       ],
       "scripts": [
         "scripts/aw_g03hv_teissier_pangola_cut_fertilizer_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01HH",
+      "program": "AW-M01",
+      "document": "docs/AW_M01HH_ZHAO_LIU_TOPOLOGICAL_FOG_RATE.md",
+      "records": [
+        "docs/aw_m01hh_zhao_liu_topological_fog_rate.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01hh_zhao_liu_topological_fog_rate.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02HJ",
+      "program": "AW-M02",
+      "document": "docs/AW_M02HJ_PHUKAN_CONDENSATE_TABLE3_ROW_DISCREPANCY.md",
+      "records": [
+        "docs/aw_m02hj_phukan_condensate_table3_row_discrepancy.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02hj_phukan_condensate_table3_row_discrepancy.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03HN",
+      "program": "AW-M03",
+      "document": "docs/AW_M03HN_ALABI_FLAX_STARCH_CYCLIC_EFFECTIVENESS.md",
+      "records": [
+        "docs/aw_m03hn_alabi_flax_starch_cyclic_effectiveness.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03hn_alabi_flax_starch_cyclic_effectiveness.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04GU",
+      "program": "AW-M04",
+      "document": "docs/AW_M04GU_MICHNA_FOG_DEPOSITION_EXPOSURE_DENOMINATOR.md",
+      "records": [
+        "docs/aw_m04gu_michna_fog_deposition_exposure_denominator.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04gu_michna_fog_deposition_exposure_denominator.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03HW",
+      "program": "AW-G03",
+      "document": "docs/AW_G03HW_BO_AWD_AREA_PAIRED_DENOMINATOR.md",
+      "records": [
+        "docs/aw_g03hw_bo_awd_area_paired_denominator.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03hw_bo_awd_area_paired_denominator.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03HX",
+      "program": "AW-G03",
+      "document": "docs/AW_G03HX_QUEENSLAND1962_PANGOLA_STOCKING_SCOPE.md",
+      "records": [
+        "docs/aw_g03hx_queensland1962_pangola_stocking_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03hx_queensland1962_pangola_stocking_scope.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -36848,6 +36926,152 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01hh_zhao_liu_topological_fog_rate.json",
+      "blob": "29b7f1b47cd70d53484247a1170b0288b85deafa",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "rate_mg_cm2_h",
+        "channel_um",
+        "conditional_kg_m2_h",
+        "synthetic_area_cm2",
+        "conditional_g_h",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02hj_phukan_condensate_table3_row_discrepancy.json",
+      "blob": "32490da0949254e3240ba2d6ed706090a3a958e2",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "columns",
+        "rates_l_h",
+        "interval_h",
+        "printed_total_l",
+        "printed_average_l_h",
+        "conditional_row_total_l",
+        "conditional_row_average_l_h",
+        "residual_l",
+        "conditional_measured_gain_fraction",
+        "printed_total_gain_fraction",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03hn_alabi_flax_starch_cyclic_effectiveness.json",
+      "blob": "e20b2f0d2bdd2abd24a42455a340dc2634f8d03c",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "flax_cyclic_pct",
+        "starch_cyclic_pct",
+        "flax_single_pct",
+        "starch_single_pct",
+        "cyclic_diff_pp",
+        "cyclic_relative",
+        "single_diff_pp",
+        "swelling_percent",
+        "swelling_ratio",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04gu_michna_fog_deposition_exposure_denominator.json",
+      "blob": "ffda91cd5af831b89d6cb8aeb68af51e70d17b90",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "estimated_high_site_kg_n_ha_y",
+        "rain_kg_n_ha_y",
+        "conditional_fog_rain_fraction",
+        "fog_hours",
+        "sample_possible_fraction",
+        "conditional_sample_hours",
+        "conditional_pooled_fraction",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03hw_bo_awd_area_paired_denominator.json",
+      "blob": "e11db69bb826323bb4e36ace4e63c05b3f6fd0fd",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "paired_observations",
+        "studies",
+        "conditional_pairs_per_study",
+        "modeled_area_fraction",
+        "synthetic_area_ha",
+        "conditional_area_ha",
+        "not_established_fraction",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03hx_queensland1962_pangola_stocking_scope.json",
+      "blob": "0b833cea35a4afaeda248d649fa4483f94411b89",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "acres_per_beast",
+        "beast_per_acre",
+        "ha_per_acre",
+        "conditional_beast_per_ha",
+        "pangola_stand_loss_reported",
+        "centro_poor_reported",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -40108,7 +40332,25 @@
     "scripts/aw_g03hu_bashir_rice_irrigation_rain_drainage_balance.test.mjs": "11576dc77143f35048077a0f272aebcb2e4eb327",
     "docs/aw_g03hv_teissier_pangola_cut_fertilizer_scope.json": "002e5afa17f6edf3ecf764c920343c2a2947a632",
     "docs/AW_G03HV_TEISSIER_PANGOLA_CUT_FERTILIZER_SCOPE.md": "3555c0e0691922e60c05c94e077cdb02a66e076a",
-    "scripts/aw_g03hv_teissier_pangola_cut_fertilizer_scope.test.mjs": "c90fe880902c9614fee6f581cff3db741697ccaa"
+    "scripts/aw_g03hv_teissier_pangola_cut_fertilizer_scope.test.mjs": "c90fe880902c9614fee6f581cff3db741697ccaa",
+    "docs/aw_m01hh_zhao_liu_topological_fog_rate.json": "29b7f1b47cd70d53484247a1170b0288b85deafa",
+    "docs/AW_M01HH_ZHAO_LIU_TOPOLOGICAL_FOG_RATE.md": "ef61bf4e59607a7daf15b6e20f229681ff09aa82",
+    "scripts/aw_m01hh_zhao_liu_topological_fog_rate.test.mjs": "a647344f16d52b82a736396aaf80e1bba468642f",
+    "docs/aw_m02hj_phukan_condensate_table3_row_discrepancy.json": "32490da0949254e3240ba2d6ed706090a3a958e2",
+    "docs/AW_M02HJ_PHUKAN_CONDENSATE_TABLE3_ROW_DISCREPANCY.md": "c674d2ac342a612c719c95103cbc7277d4db5db2",
+    "scripts/aw_m02hj_phukan_condensate_table3_row_discrepancy.test.mjs": "93fc8a6467ce5f5f7335ccf1ae9267a3556dc690",
+    "docs/aw_m03hn_alabi_flax_starch_cyclic_effectiveness.json": "e20b2f0d2bdd2abd24a42455a340dc2634f8d03c",
+    "docs/AW_M03HN_ALABI_FLAX_STARCH_CYCLIC_EFFECTIVENESS.md": "431a79450674065c664bc7cc48c1056915bc8146",
+    "scripts/aw_m03hn_alabi_flax_starch_cyclic_effectiveness.test.mjs": "64f78e13215eaa6a5d4adca40d65a62d90ae3d97",
+    "docs/aw_m04gu_michna_fog_deposition_exposure_denominator.json": "ffda91cd5af831b89d6cb8aeb68af51e70d17b90",
+    "docs/AW_M04GU_MICHNA_FOG_DEPOSITION_EXPOSURE_DENOMINATOR.md": "49d0a88480cecfd5a89db6c1980393be62de8a45",
+    "scripts/aw_m04gu_michna_fog_deposition_exposure_denominator.test.mjs": "ccfd19ccb3fe72d554faadd6f31f01e5aed196d7",
+    "docs/aw_g03hw_bo_awd_area_paired_denominator.json": "e11db69bb826323bb4e36ace4e63c05b3f6fd0fd",
+    "docs/AW_G03HW_BO_AWD_AREA_PAIRED_DENOMINATOR.md": "6f1f1169fa1194204e0cb610e088faa48f69377c",
+    "scripts/aw_g03hw_bo_awd_area_paired_denominator.test.mjs": "ec90085bed9a9744b99d557f32e93ecb8c6f174c",
+    "docs/aw_g03hx_queensland1962_pangola_stocking_scope.json": "0b833cea35a4afaeda248d649fa4483f94411b89",
+    "docs/AW_G03HX_QUEENSLAND1962_PANGOLA_STOCKING_SCOPE.md": "f4a2308b2d731f9d735853b3b0f20b2d268466cb",
+    "scripts/aw_g03hx_queensland1962_pangola_stocking_scope.test.mjs": "7422fca7e3bb40cab6e17fb1a0164414492a53c9"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -40570,6 +40812,19 @@
     "special_applied_agriculture": [
       "AW-G03HU",
       "AW-G03HV"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r185": {
+    "original_machine": [
+      "AW-M01HH",
+      "AW-M02HJ",
+      "AW-M03HN",
+      "AW-M04GU"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03HW",
+      "AW-G03HX"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
