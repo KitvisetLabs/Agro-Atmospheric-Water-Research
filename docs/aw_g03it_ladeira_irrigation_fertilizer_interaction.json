@@ -1,0 +1,32 @@
+{
+  "id": "AW-G03IT",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Nércio Pereira Ladeira, Dwane J Sykes, Alberto Daker, José Alberto Gomide (1966)",
+  "source": "https://revistaceres.ufv.br/ceres/article/view/6477",
+  "publisher": "Revista Ceres 13(74):105–116",
+  "rights": "Publisher indexed CC BY4.0; factual paraphrase, no original figures.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "plot_dims_m": [
+    6,
+    4.5
+  ],
+  "slope_pct": 20,
+  "species_count": 3,
+  "dry_aggregate_t_ha": [
+    5.4,
+    6.7,
+    7.1,
+    9.9
+  ],
+  "treatment_order": [
+    "control",
+    "irrigation",
+    "fertilizer",
+    "both"
+  ],
+  "pangola_only_water_response": null,
+  "actual_AWG_L": null,
+  "accepted": null
+}

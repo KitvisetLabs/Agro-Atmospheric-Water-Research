@@ -1,0 +1,25 @@
+{
+  "id": "AW-M04HF",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Denise C. Napolitano, Dani Khoury, Alexandra J. Boris, Andrea L. Clements, Jeffrey L. Collett, Pierre Herckes (2026)",
+  "source": "https://doi.org/10.1016/j.atmosenv.2026.122327",
+  "publisher": "Atmospheric Environment 384:122327",
+  "rights": "Factual paraphrase only; reuse license not established, no source text or images reproduced.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "events": 4,
+  "collection_year": 2015,
+  "targeted_elements": 21,
+  "quantified_elements": 19,
+  "major_mass_pct": [
+    94,
+    98
+  ],
+  "rho_liquid": -0.44,
+  "p_liquid": 0.057,
+  "rho_air": 0.24,
+  "p_air": 0.318,
+  "qualified_L": null,
+  "accepted": null
+}

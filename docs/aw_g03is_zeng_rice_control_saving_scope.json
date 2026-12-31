@@ -1,0 +1,24 @@
+{
+  "id": "AW-G03IS",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Yuan-Fu Zeng, Ching-Tien Chen, Gwo-Fong Lin (2023)",
+  "source": "https://doi.org/10.1016/j.agwat.2023.108216",
+  "publisher": "Agricultural Water Management 280:108216",
+  "rights": "Open access Creative Commons subtype not reconfirmed; publisher states raw data cannot be shared; factual paraphrase.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "field_years": 4,
+  "dry_saving_pct": [
+    2.9,
+    6.5
+  ],
+  "wet_saving_pct": [
+    8.8,
+    19.3
+  ],
+  "synthetic_baseline_L": 1000,
+  "actual_AWG_L": null,
+  "actual_equivalent_grain": null,
+  "accepted": null
+}

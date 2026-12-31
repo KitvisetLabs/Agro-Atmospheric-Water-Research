@@ -2421,3 +2421,12 @@ Four original machine evidence packets and two additional agricultural service p
 - [AW-M04HE](docs/AW_M04HE_XU_INTERSTITIAL_NITRATE_RATE.md) — original_machine; Environmental Science & Technology 58:22298–22311; accepted null.
 - [AW-G03IQ](docs/AW_G03IQ_ISLAM_RICE_VALIDATION_FIXED_INPUT.md) — special_applied_agriculture; Journal of Water and Climate Change jwc2026391; accepted null.
 - [AW-G03IR](docs/AW_G03IR_MIDDLETON_CROP_CUT_FREQUENCY_SERVICE.md) — special_applied_agriculture; Tropical Grasslands 16:112–117; accepted null.
+
+### R196 — independent machine and applied agricultural source gates
+Four original machine evidence packets and two additional agricultural service packets, no duplication; each retains separate evidence and acceptance null. R163 correction and R179–R195 source contradictions remain historical and unresolved as documented.
+- [AW-M01HS](docs/AW_M01HS_LUO_VENATION_FOG_RATE_SPREAD.md) — original_machine; Journal of Colloid and Interface Science 693:137653; accepted null.
+- [AW-M02HU](docs/AW_M02HU_NETHAJI_CONDENSATE_SENSIBLE_VALUE.md) — original_machine; International Journal of Refrigeration 104:95–102; accepted null.
+- [AW-M03HY](docs/AW_M03HY_CHEN_C2N_RELEASED_NOT_COLLECTED.md) — original_machine; Water Research 306:126587; accepted null.
+- [AW-M04HF](docs/AW_M04HF_NAPOLITANO_FILTERED_ELEMENT_SCOPE.md) — original_machine; Atmospheric Environment 384:122327; accepted null.
+- [AW-G03IS](docs/AW_G03IS_ZENG_RICE_CONTROL_SAVING_SCOPE.md) — special_applied_agriculture; Agricultural Water Management 280:108216; accepted null.
+- [AW-G03IT](docs/AW_G03IT_LADEIRA_IRRIGATION_FERTILIZER_INTERACTION.md) — special_applied_agriculture; Revista Ceres 13(74):105–116; accepted null.

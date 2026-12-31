@@ -1,0 +1,23 @@
+{
+  "id": "AW-M03HY",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Muning Chen, Xin Lu, Xin Li, Jing Wang, Yatao Zhang, Yong Wang (2026)",
+  "source": "https://doi.org/10.1016/j.watres.2026.126587",
+  "publisher": "Water Research 306:126587",
+  "rights": "Factual paraphrase only; reuse license not established, no source text or images reproduced.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "uptake_pct": 90,
+  "adsorption_min": 55,
+  "release_lower_pct": 99,
+  "release_min": 15,
+  "outdoor_release_L_kg_day": [
+    0.775,
+    0.91
+  ],
+  "outdoor_days": 3,
+  "actual_liquid_L": null,
+  "actual_wall_kWh": null,
+  "accepted": null
+}

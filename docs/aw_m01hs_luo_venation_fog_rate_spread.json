@@ -1,0 +1,17 @@
+{
+  "id": "AW-M01HS",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Jiaxin Luo, Jiacheng Wang, Zhaoyu Chen, Ruduan Yuan, Chong Cheng, Guanfeng Xue, Jinshuai Wang, Kaixin Wang, Wanyuan Shi, Juanxiu Xiao, Kuan Sun, Meng Li (2025)",
+  "source": "https://doi.org/10.1016/j.jcis.2025.137653",
+  "publisher": "Journal of Colloid and Interface Science 693:137653",
+  "rights": "Factual paraphrase only; reuse license not established, no source text or images reproduced.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "rate_mg_cm2_h": 1033,
+  "spread_mg_cm2_h": 28.2,
+  "area_synthetic_cm2": 10,
+  "actual_qualified_L": null,
+  "wall_kWh": null,
+  "accepted": null
+}

@@ -1,0 +1,22 @@
+{
+  "id": "AW-M02HU",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "N. Nethaji, Tharves Mohideen, Mouriya Nethaji (2019)",
+  "source": "https://doi.org/10.1016/j.ijrefrig.2019.05.005",
+  "publisher": "International Journal of Refrigeration 104:95–102",
+  "rights": "Factual paraphrase only; reuse license not established, no source text or images reproduced.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "cooling_capacity_kW": 5,
+  "condensate_temp_C": [
+    10,
+    15
+  ],
+  "reported_energy_saving_max_pct": 8,
+  "synthetic_final_C": 25,
+  "assumed_cp_kJ_kg_K": 4.18,
+  "actual_wall_kWh": null,
+  "actual_qualified_L": null,
+  "accepted": null
+}
