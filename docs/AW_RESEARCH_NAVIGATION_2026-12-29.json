@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "f83678c6a2ad0dd0398e0a78a0fab391d263d88b",
-  "coverage": "1119 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "0d753ca8c7d65ef8b589e54879e81d61e6c8b89b",
+  "coverage": "1125 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -13687,6 +13687,84 @@
       ],
       "scripts": [
         "scripts/aw_g03ih_bryan_pangola_rainfed_factorial.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01HN",
+      "program": "AW-M01",
+      "document": "docs/AW_M01HN_KNAPCZYK_HARP_MATCHED_RATE.md",
+      "records": [
+        "docs/aw_m01hn_knapczyk_harp_matched_rate.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01hn_knapczyk_harp_matched_rate.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02HP",
+      "program": "AW-M02",
+      "document": "docs/AW_M02HP_ROUNGBUNGRUD_STEG_TABLE4_FLOW.md",
+      "records": [
+        "docs/aw_m02hp_roungbungrud_steg_table4_flow.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02hp_roungbungrud_steg_table4_flow.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03HT",
+      "program": "AW-M03",
+      "document": "docs/AW_M03HT_HU_XEROGEL_RELEASE_COLLECTION.md",
+      "records": [
+        "docs/aw_m03ht_hu_xerogel_release_collection.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03ht_hu_xerogel_release_collection.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04HA",
+      "program": "AW-M04",
+      "document": "docs/AW_M04HA_GIULIANELLI_FOG_DISSOLVED_SUSPENDED.md",
+      "records": [
+        "docs/aw_m04ha_giulianelli_fog_dissolved_suspended.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04ha_giulianelli_fog_dissolved_suspended.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03II",
+      "program": "AW-G03",
+      "document": "docs/AW_G03II_WU_DRIP_RICE_IRRIGATION_MATCH.md",
+      "records": [
+        "docs/aw_g03ii_wu_drip_rice_irrigation_match.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03ii_wu_drip_rice_irrigation_match.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03IJ",
+      "program": "AW-G03",
+      "document": "docs/AW_G03IJ_CHEVALLIER_PANGOLA_TOTAL_WATER_SCOPE.md",
+      "records": [
+        "docs/aw_g03ij_chevallier_pangola_total_water_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03ij_chevallier_pangola_total_water_scope.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -38221,6 +38299,155 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01hn_knapczyk_harp_matched_rate.json",
+      "blob": "674e28509cb0f7d7bcda9ab5daf6594b29cc17f4",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "hybrid_g_cm2_h",
+        "tpu_g_cm2_h",
+        "printed_gain",
+        "hybrid_hysteresis_deg",
+        "tpu_hysteresis_deg",
+        "local_flux",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02hp_roungbungrud_steg_table4_flow.json",
+      "blob": "3ab26fa3abda7a6395ac6b0f5e35017f73a179a9",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "separate_g_min",
+        "series_g_min",
+        "conventional_g_min",
+        "printed_mean_g_min",
+        "test_h",
+        "cop",
+        "abstract_module_mv",
+        "body_peak_v",
+        "body_series_v",
+        "actual_net_water",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03ht_hu_xerogel_release_collection.json",
+      "blob": "c7888131aa32949118442233f65d0eb7cde03f84",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "fulltext",
+        "dry_g",
+        "sorbed_g",
+        "released_g",
+        "collected_g",
+        "sorption_h",
+        "release_h",
+        "printed_recovery",
+        "actual_qualified_water",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04ha_giulianelli_fog_dissolved_suspended.json",
+      "blob": "33f062d6ed37a5700cba8210d6e5b4f4a6d9818e",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "major_ion_fraction",
+        "organic_solute_mass_fraction",
+        "insoluble_carbon_fraction",
+        "filter_period_years",
+        "local_quality",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03ii_wu_drip_rice_irrigation_match.json",
+      "blob": "9732b99a160c4fb3ff034b636abd954c49ff363e",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "di_irrig_m3_ha",
+        "cf_irrig_m3_ha",
+        "di_wue_kg_m3",
+        "cf_wue_kg_m3",
+        "period_wue_gain",
+        "wue_treatment_significant",
+        "actual_awg_increment",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03ij_chevallier_pangola_total_water_scope.json",
+      "blob": "d3f754a3534e6d2302766bf7247ee97343922fd4",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "combined_water_mm_month",
+        "crop_yield_t_dm_ha_year",
+        "yield_basis",
+        "area_ha",
+        "annual_rain_climatology_mm",
+        "c_stock",
+        "c_gain_crop",
+        "c_loss_prior",
+        "actual_irrigation_mm",
+        "actual_awg_increment",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -41589,7 +41816,25 @@
     "scripts/aw_g03ig_jang_rice_cross_treatment_guard.test.mjs": "7035dae82e59506728130194de87f2112ca62554",
     "docs/aw_g03ih_bryan_pangola_rainfed_factorial.json": "70dce62faf420b017cee94abfa0f9ae056e06590",
     "docs/AW_G03IH_BRYAN_PANGOLA_RAINFED_FACTORIAL.md": "0ee630acda534820fbb0cf741dc81d45361ed5ea",
-    "scripts/aw_g03ih_bryan_pangola_rainfed_factorial.test.mjs": "a71c0425ba7add74f7489931916a1769acf06b43"
+    "scripts/aw_g03ih_bryan_pangola_rainfed_factorial.test.mjs": "a71c0425ba7add74f7489931916a1769acf06b43",
+    "docs/aw_m01hn_knapczyk_harp_matched_rate.json": "674e28509cb0f7d7bcda9ab5daf6594b29cc17f4",
+    "docs/AW_M01HN_KNAPCZYK_HARP_MATCHED_RATE.md": "f8f06898e8c79f4405a3b86d65bb5ae91559f3a4",
+    "scripts/aw_m01hn_knapczyk_harp_matched_rate.test.mjs": "7ca1830e715b0755abcaae42928b9ce531487b91",
+    "docs/aw_m02hp_roungbungrud_steg_table4_flow.json": "3ab26fa3abda7a6395ac6b0f5e35017f73a179a9",
+    "docs/AW_M02HP_ROUNGBUNGRUD_STEG_TABLE4_FLOW.md": "c6a0f91954b2731d0debda7009abb0275409b821",
+    "scripts/aw_m02hp_roungbungrud_steg_table4_flow.test.mjs": "9936e690c95e7deff2a9a40ba87da3559a109d9a",
+    "docs/aw_m03ht_hu_xerogel_release_collection.json": "c7888131aa32949118442233f65d0eb7cde03f84",
+    "docs/AW_M03HT_HU_XEROGEL_RELEASE_COLLECTION.md": "822240956302ccaf54fe68bb5b497fe358085813",
+    "scripts/aw_m03ht_hu_xerogel_release_collection.test.mjs": "344a2edf7eb0f03037a21907abe11f5bc4443eb1",
+    "docs/aw_m04ha_giulianelli_fog_dissolved_suspended.json": "33f062d6ed37a5700cba8210d6e5b4f4a6d9818e",
+    "docs/AW_M04HA_GIULIANELLI_FOG_DISSOLVED_SUSPENDED.md": "9f05b5f4f43ba736722c493cbf00b3b9e6e16b65",
+    "scripts/aw_m04ha_giulianelli_fog_dissolved_suspended.test.mjs": "241ca45edb72ffeb86b851c0a3323cab5fa0db29",
+    "docs/aw_g03ii_wu_drip_rice_irrigation_match.json": "9732b99a160c4fb3ff034b636abd954c49ff363e",
+    "docs/AW_G03II_WU_DRIP_RICE_IRRIGATION_MATCH.md": "78fb2f2b6a951c8871b66f5c93b105ef1a2e9677",
+    "scripts/aw_g03ii_wu_drip_rice_irrigation_match.test.mjs": "502b2c50eb3d6dbd23b4550e4c11c2fdb289788f",
+    "docs/aw_g03ij_chevallier_pangola_total_water_scope.json": "d3f754a3534e6d2302766bf7247ee97343922fd4",
+    "docs/AW_G03IJ_CHEVALLIER_PANGOLA_TOTAL_WATER_SCOPE.md": "a889224614079de6fa5649b451d7a2c113694d31",
+    "scripts/aw_g03ij_chevallier_pangola_total_water_scope.test.mjs": "d7ce89f65c528418d34ac13274b90acaab079b9a"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -42129,6 +42374,19 @@
     "special_applied_agriculture": [
       "AW-G03IG",
       "AW-G03IH"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r191": {
+    "original_machine": [
+      "AW-M01HN",
+      "AW-M02HP",
+      "AW-M03HT",
+      "AW-M04HA"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03II",
+      "AW-G03IJ"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
