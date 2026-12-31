@@ -1,0 +1,22 @@
+{
+  "id": "AW-M04GE",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Koichi Watanabe, Yutaka Ishizaka, Chisato Takenaka (2001)",
+  "source": "https://doi.org/10.1016/S1352-2310(00)00358-7",
+  "publisher": "Atmospheric Environment 35:645–655, indexed publisher abstract and summary",
+  "rights": "Factual source-scope analysis only; redistribution license unverified; no article or figure copied.",
+  "access": "2026-12-31 ICT",
+  "partition": "original_machine",
+  "pH_range": [
+    3.8,
+    5
+  ],
+  "peroxide_max_uM": 6.2,
+  "peroxide_min": null,
+  "peroxide_min_censored": true,
+  "hydrogen_activity_ratio": 15.848931924611133,
+  "synthetic_all_h2o2_mg_l": 0.21089114,
+  "actual_h2o2_mg_l": null,
+  "accepted": null
+}

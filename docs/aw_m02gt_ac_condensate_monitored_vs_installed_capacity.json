@@ -1,0 +1,20 @@
+{
+  "id": "AW-M02GT",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Ailton Drumond da Silveira (2026)",
+  "source": "https://repositorio.ifmg.edu.br/items/5b101cb7-8121-4d2e-8549-905c3186839c/full",
+  "publisher": "IFMG Bambuí dissertation repository indexed metadata and author abstract, 2026-02-12",
+  "rights": "Factual source-scope analysis only; redistribution license unverified; no article or figure copied.",
+  "access": "2026-12-31 ICT",
+  "partition": "original_machine",
+  "monitored_l_h": 10.2,
+  "total_estimated_l_h": 49.42,
+  "total_installed_btu_h": 593000,
+  "monitored_over_estimated": 0.2063941723998381,
+  "estimate_per_1000_btu_h": 0.0833389544688027,
+  "synthetic_8h_monitored_l": 81.6,
+  "synthetic_8h_estimated_l": 395.36,
+  "actual_annual_l": null,
+  "accepted": null
+}

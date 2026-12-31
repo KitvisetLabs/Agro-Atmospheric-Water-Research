@@ -1736,3 +1736,12 @@ Four original machine evidence packets and two additional agricultural service p
 - [AW-M04GD](docs/AW_M04GD_CLOUD_SE_SPECIATION_ACIDITY_LAB_SCOPE.md) — original_machine; Atmospheric Research 276:106253; indexed publisher abstract and methods excerpt; accepted null.
 - [AW-G03GO](docs/AW_G03GO_RICE_STRAW_FLOODING_STATIC_STORAGE_SCOPE.md) — special_applied_agriculture; Kasetsart J. Nat. Sci. 33:295–302, methods and discussion p.297; accepted null.
 - [AW-G03GP](docs/AW_G03GP_PANGOLA_POT_FIELD_WATER_CONFOUNDING.md) — special_applied_agriculture; J. Agriculture Univ. Puerto Rico 64(1):9–27; printed pp11–12,20, DOI 10.46429/jaupr.v64i1.10243; accepted null.
+
+### R169 — independent machine and applied agricultural source gates
+Four original machine evidence packets and two additional agricultural service packets, no duplication; each retains separate evidence and acceptance null.
+- [AW-M01GR](docs/AW_M01GR_FOG_JANUS_TIME_FLUX_NON_EQUIVALENCE.md) — original_machine; ACS Omega 10:23421–23426, abstract and conclusion; accepted null.
+- [AW-M02GT](docs/AW_M02GT_AC_CONDENSATE_MONITORED_VS_INSTALLED_CAPACITY.md) — original_machine; IFMG Bambuí dissertation repository indexed metadata and author abstract, 2026-02-12; accepted null.
+- [AW-M03GX](docs/AW_M03GX_DESICCANT_FILM_AREA_AND_RESISTANCE_SCOPE.md) — original_machine; Transactions JSRAE DOI 10.11322/tjsrae.19-10DC_OA, §2.1.3 and summary; accepted null.
+- [AW-M04GE](docs/AW_M04GE_CLOUD_PEROXIDE_CENSORING_ACTIVITY_RANGE.md) — original_machine; Atmospheric Environment 35:645–655, indexed publisher abstract and summary; accepted null.
+- [AW-G03GQ](docs/AW_G03GQ_RICE_METERED_IRRIGATION_VS_RAIN_DENOMINATOR.md) — special_applied_agriculture; IJAT 17(3):1171–1182, Tables1,4–6 pp1175–1177; methods p1174; accepted null.
+- [AW-G03GR](docs/AW_G03GR_PANGOLA_DRY_SEASON_IRRIGATION_EVENT_VS_RAIN_VOLUME.md) — special_applied_agriculture; J. Agriculture Univ. Puerto Rico 62(4):389–398, procedure p390; accepted null.

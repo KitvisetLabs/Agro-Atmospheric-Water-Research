@@ -1,0 +1,21 @@
+{
+  "id": "AW-M01GR",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Xue Gao, Chaoshen Li (publisher spelling), Chengbin Shen (2025)",
+  "source": "https://doi.org/10.1021/acsomega.5c01849",
+  "publisher": "ACS Omega 10:23421–23426, abstract and conclusion",
+  "rights": "CC BY-NC-ND 4.0 stated by publisher; factual independent analyses only; no article/figure copied.",
+  "access": "2026-12-31 ICT",
+  "partition": "original_machine",
+  "spinning_minutes": 5,
+  "contact_angle_difference_deg": 141,
+  "flux_ratio": 2.1,
+  "janus_absorption_ms": 2,
+  "hydrophilic_min_ms": 5,
+  "minimum_time_ratio": 2.5,
+  "synthetic_baseline_l": 2,
+  "synthetic_janus_l": 4.2,
+  "actual_field_l": null,
+  "accepted": null
+}

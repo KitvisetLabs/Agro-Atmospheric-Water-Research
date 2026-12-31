@@ -1,0 +1,29 @@
+{
+  "id": "AW-G03GQ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "B. Wiangsamut (2021)",
+  "source": "https://li04.tci-thaijo.org/index.php/IJAT/article/download/6110/713/37376#page=6",
+  "publisher": "IJAT 17(3):1171–1182, Tables1,4–6 pp1175–1177; methods p1174",
+  "rights": "CC BY-NC-ND 4.0 stated by publisher; factual independent analyses only; no article/figure copied.",
+  "access": "2026-12-31 ICT",
+  "partition": "special_applied_agriculture",
+  "cf12_irrigation_m3_ha": 13390,
+  "awd10_12_irrigation_m3_ha": 7623,
+  "cf25_irrigation_m3_ha": 13094,
+  "rain_m3_ha": 14872,
+  "cf12_yield_kg_ha": 7830,
+  "awd10_12_yield_kg_ha": 8430,
+  "irrigation_saving_fraction": 0.4306945481702763,
+  "synthetic_combined_input_saving": 0.20405491472648785,
+  "cf25_recomputed_saving": 0.022106049290515295,
+  "cf25_printed_pct": -2,
+  "conditional_l_kg": 904.270462633452,
+  "reported_l_kg": 905,
+  "table_letters": [
+    "a",
+    "ab"
+  ],
+  "actual_AWG_delivery": null,
+  "accepted": null
+}

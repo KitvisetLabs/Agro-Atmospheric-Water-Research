@@ -1,0 +1,30 @@
+{
+  "id": "AW-G03GR",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "R. Gutierrez-Vargas, J.A. Arroyo-Aguilu, A. Ramirez-Ortiz (1978)",
+  "source": "https://revistas.upr.edu/index.php/jaupr/article/download/10350/8678#page=2",
+  "publisher": "J. Agriculture Univ. Puerto Rico 62(4):389–398, procedure p390",
+  "rights": "Factual source-scope analysis only; redistribution license unverified; no article or figure copied.",
+  "access": "2026-12-31 ICT",
+  "partition": "special_applied_agriculture",
+  "source_annual_avg_rain_cm": 112,
+  "plot_ha": 0.4,
+  "nominal_annual_rain_m3_plot": 4480,
+  "approx_irrigation_interval_days": 14,
+  "harvest_age_days": [
+    30,
+    45,
+    60
+  ],
+  "synthetic_event_counts": [
+    2,
+    3,
+    4
+  ],
+  "hay_dm_fraction": 0.9,
+  "synthetic_hay_wet_kg": 100,
+  "synthetic_hay_dm_kg": 90,
+  "actual_crop_irrigation_m3": null,
+  "accepted": null
+}
