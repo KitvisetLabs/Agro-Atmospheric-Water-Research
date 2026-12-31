@@ -1732,3 +1732,12 @@ Four original machine evidence packets and two additional agricultural service p
 - [AW-M04FR](docs/AW_M04FR_NEUTRAL_FOG_ION_BALANCE_NOT_CLEARANCE.md) — original_machine; Atmosphere 13(3):497 §§2.2,3.4,3.7; accepted null.
 - [AW-G03FQ](docs/AW_G03FQ_RICE_IRRIGATION_VS_CONSUMPTIVE_DENOMINATOR.md) — special_applied_agriculture; Scientific Reports 15:39660, abstract and phase2 methods; accepted null.
 - [AW-G03FR](docs/AW_G03FR_PANGOLA_RAINFALL_SEASONAL_CONFOUND.md) — special_applied_agriculture; Journal of Agriculture of University of Puerto Rico, p107 Fig2 discussion; accepted null.
+
+### R157 — independent machine and applied agricultural source gates
+Four original machine evidence packets and two additional agricultural service packets, no duplication; each retains separate evidence and acceptance null.
+- [AW-M01GF](docs/AW_M01GF_FOG_MESH_RANGE_COST_BREAK_EVEN.md) — original_machine; Journal of the Textile Institute indexed abstract, Politecnico di Milano research portal; accepted null.
+- [AW-M02GH](docs/AW_M02GH_CONDENSATE_OPERATING_DAY_DENOMINATOR.md) — original_machine; FUMEC dissertation, weekly Tables 04–08 (full PDF in repository); accepted null.
+- [AW-M03GL](docs/AW_M03GL_PACKED_BED_AIR_GRADIENT_BOUND.md) — original_machine; Renewable Energy 27:525–541 indexed abstract/experimental snippet; accepted null.
+- [AW-M04FS](docs/AW_M04FS_FOG_SULFUR_SPECIATION_LOAD.md) — original_machine; Atmospheric Chemistry and Physics 16:437–453 abstract; accepted null.
+- [AW-G03FS](docs/AW_G03FS_RICE_PUMP_CARBON_BASELINE.md) — special_applied_agriculture; Sustainability 18(10):5097 §§2.4,3.3, Fig5; accepted null.
+- [AW-G03FT](docs/AW_G03FT_PANGOLA_TDN_NOT_DRY_HARVEST.md) — special_applied_agriculture; Journal of Agriculture of University of Puerto Rico, pp195–198 Tables2–3; accepted null.

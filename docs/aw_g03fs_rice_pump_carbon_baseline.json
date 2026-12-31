@@ -1,0 +1,17 @@
+{
+  "id": "AW-G03FS",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Chaitat Bokird et al. (2026)",
+  "source": "https://doi.org/10.3390/su18105097",
+  "publisher": "Sustainability 18(10):5097 §§2.4,3.3, Fig5",
+  "rights": "MDPI primary OA policy CC BY; independent factual arithmetic only.",
+  "access": "2026-12-31 ICT",
+  "partition": "special_applied_agriculture",
+  "pump_irrigation_tCO2e_t": 0.289,
+  "gravity_irrigation_tCO2e_t": 0.06,
+  "pump_wet2021_total": 1.333,
+  "gravity_wet2021_total": 1.129,
+  "pump_factor_kgCO2e_m3": 0.051,
+  "accepted": null
+}

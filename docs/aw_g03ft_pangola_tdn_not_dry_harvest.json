@@ -1,0 +1,20 @@
+{
+  "id": "AW-G03FT",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "L. Rivera-Brenes, A. Rodriguez-Carbera, H. Cestero (1967)",
+  "source": "https://revistas.upr.edu/index.php/jaupr/article/download/11235/9486#page=4",
+  "publisher": "Journal of Agriculture of University of Puerto Rico, pp195–198 Tables2–3",
+  "rights": "Primary-source factual extraction only; exact reuse license unverified; no copied text or figures.",
+  "access": "2026-12-31 ICT",
+  "partition": "special_applied_agriculture",
+  "trial_days": 613,
+  "common_TDN_lb_acre": 12643.75,
+  "giant_TDN_lb_acre": 8914.5,
+  "signal_TDN_lb_acre": 12355.5,
+  "rain_in": [
+    48.4,
+    77.35
+  ],
+  "accepted": null
+}

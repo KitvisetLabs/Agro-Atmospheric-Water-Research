@@ -1,0 +1,20 @@
+{
+  "id": "AW-M04FS",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "A. J. Boris et al. (2016)",
+  "source": "https://doi.org/10.5194/acp-16-437-2016",
+  "publisher": "Atmospheric Chemistry and Physics 16:437–453 abstract",
+  "rights": "Copernicus primary article; factual calculations only, no copied figures.",
+  "access": "2026-12-31 ICT",
+  "partition": "original_machine",
+  "sulfate_uM": 730,
+  "S_IV_uM": 2.36,
+  "nitrate_uM": 1260,
+  "ammonium_uM": 2220,
+  "pH_range": [
+    3.48,
+    5
+  ],
+  "accepted": null
+}

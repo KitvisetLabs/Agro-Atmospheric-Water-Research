@@ -1,0 +1,20 @@
+{
+  "id": "AW-M02GH",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Marcos Antonio Mendes Ribas (2017)",
+  "source": "https://repositorio.fumec.br/xmlui/handle/123456789/962",
+  "publisher": "FUMEC dissertation, weekly Tables 04–08 (full PDF in repository)",
+  "rights": "Primary-source factual extraction only; exact reuse license unverified; no copied text or figures.",
+  "access": "2026-12-31 ICT",
+  "partition": "original_machine",
+  "units": 16,
+  "rated_capacity_BTU_h": 732000,
+  "week3_L": 1106.1,
+  "week3_days": 5,
+  "week6_L": 710.4,
+  "week6_days": 3,
+  "week7_L": 213.2,
+  "week7_days": 5,
+  "accepted": null
+}

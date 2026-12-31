@@ -1,0 +1,17 @@
+{
+  "id": "AW-M03GL",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Ahmed M. Hamed (2002)",
+  "source": "https://doi.org/10.1016/S0960-1481(01)00112-4",
+  "publisher": "Renewable Energy 27:525–541 indexed abstract/experimental snippet",
+  "rights": "Primary-source factual extraction only; exact reuse license unverified; no copied text or figures.",
+  "access": "2026-12-31 ICT",
+  "partition": "original_machine",
+  "reported_air_moisture_g_kg": [
+    11,
+    11.5
+  ],
+  "synthetic_air_kg": 100,
+  "accepted": null
+}

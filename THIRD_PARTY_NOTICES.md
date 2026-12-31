@@ -1405,3 +1405,11 @@ All accessed 31 Dec 2026 ICT.
 - Kamrun Nahar et al. (2022): https://doi.org/10.3390/atmos13030497, Atmosphere 13(3):497 §§2.2,3.4,3.7. MDPI journal open-access CC BY policy; factual calculations, no copied figure or article.
 - Bittawat Wichaidist et al. (2025): https://doi.org/10.1038/s41598-025-23184-8, Scientific Reports 15:39660, abstract and phase2 methods. Primary-source factual extraction only; exact reuse license unverified; no copied text or figures.
 - Rubén Caro-Costas, Fernando Abruña, José Vicente-Chandler (1972): https://revistas.upr.edu/index.php/jaupr/article/download/10854/9160#page=4, Journal of Agriculture of University of Puerto Rico, p107 Fig2 discussion. Primary-source factual extraction only; exact reuse license unverified; no copied text or figures.
+
+### R157 sources
+- Maria Giovanna Di Bitonto et al. (2024): https://doi.org/10.1080/00405000.2024.2370990, Journal of the Textile Institute indexed abstract, Politecnico di Milano research portal. Primary-source factual extraction only; exact reuse license unverified; no copied text or figures.
+- Marcos Antonio Mendes Ribas (2017): https://repositorio.fumec.br/xmlui/handle/123456789/962, FUMEC dissertation, weekly Tables 04–08 (full PDF in repository). Primary-source factual extraction only; exact reuse license unverified; no copied text or figures.
+- Ahmed M. Hamed (2002): https://doi.org/10.1016/S0960-1481(01)00112-4, Renewable Energy 27:525–541 indexed abstract/experimental snippet. Primary-source factual extraction only; exact reuse license unverified; no copied text or figures.
+- A. J. Boris et al. (2016): https://doi.org/10.5194/acp-16-437-2016, Atmospheric Chemistry and Physics 16:437–453 abstract. Copernicus primary article; factual calculations only, no copied figures.
+- Chaitat Bokird et al. (2026): https://doi.org/10.3390/su18105097, Sustainability 18(10):5097 §§2.4,3.3, Fig5. MDPI primary OA policy CC BY; independent factual arithmetic only.
+- L. Rivera-Brenes, A. Rodriguez-Carbera, H. Cestero (1967): https://revistas.upr.edu/index.php/jaupr/article/download/11235/9486#page=4, Journal of Agriculture of University of Puerto Rico, pp195–198 Tables2–3. Primary-source factual extraction only; exact reuse license unverified; no copied text or figures.

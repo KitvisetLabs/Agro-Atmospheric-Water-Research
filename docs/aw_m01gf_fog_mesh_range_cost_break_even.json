@@ -1,0 +1,25 @@
+{
+  "id": "AW-M01GF",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Maria Giovanna Di Bitonto et al. (2024)",
+  "source": "https://doi.org/10.1080/00405000.2024.2370990",
+  "publisher": "Journal of the Textile Institute indexed abstract, Politecnico di Milano research portal",
+  "rights": "Primary-source factual extraction only; exact reuse license unverified; no copied text or figures.",
+  "access": "2026-12-31 ICT",
+  "partition": "original_machine",
+  "eff_2D_pct": [
+    1.6,
+    3.1
+  ],
+  "eff_3D_pct": [
+    4.9,
+    7.7
+  ],
+  "permeability_L_m2_s": [
+    5000,
+    10000
+  ],
+  "pressure_test_Pa": 80,
+  "accepted": null
+}
