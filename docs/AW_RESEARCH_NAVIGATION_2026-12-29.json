@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "3d483de4e5b14f5308a4df40cc59de44310d0ef4",
-  "coverage": "725 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "2cb71bd7372ef0466e0bf3c7a99ed134233913f7",
+  "coverage": "730 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -8714,6 +8714,66 @@
       ],
       "scripts": [
         "scripts/aw_g03dx_hassan_mini_tec_fabrication_currency_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01EV",
+      "program": "AW-M01",
+      "document": "docs/AW_M01EV_MATZEN_SILICA_GEL_FOOTPRINT_SCOPE.md",
+      "records": [
+        "docs/aw_m01ev_matzen_silica_gel_footprint_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01ev_matzen_silica_gel_footprint_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02EX",
+      "program": "AW-M02",
+      "document": "docs/AW_M02EX_MATZEN_ELECTRIC_SOLAR_BOUNDARY.md",
+      "records": [
+        "docs/aw_m02ex_matzen_electric_solar_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02ex_matzen_electric_solar_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03FB",
+      "program": "AW-M03",
+      "document": "docs/AW_M03FB_MATZEN_CYCLE_DAY_EDITION_SCOPE.md",
+      "records": [
+        "docs/aw_m03fb_matzen_cycle_day_edition_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03fb_matzen_cycle_day_edition_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04EI",
+      "program": "AW-M04",
+      "document": "docs/AW_M04EI_MATZEN_CONDENSED_QUALIFICATION_SCOPE.md",
+      "records": [
+        "docs/aw_m04ei_matzen_condensed_qualification_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04ei_matzen_condensed_qualification_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03DY",
+      "program": "AW-G03",
+      "document": "docs/AW_G03DY_PANGOLA_RICE_AWG_DEMAND_BOUNDARIES.md",
+      "records": [
+        "docs/aw_g03dy_pangola_rice_awg_demand_boundaries.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03dy_pangola_rice_awg_demand_boundaries.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -23263,6 +23323,132 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01ev_matzen_silica_gel_footprint_scope.json",
+      "blob": "fbba7eeb7a05e7668c58fe3461ac2d7789a9aa18",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "reported_cycles",
+        "reported_footprint_m2",
+        "reported_peak_by_climate_L_m2_day",
+        "reported_peak_cycle",
+        "conditional_L_per_device_day",
+        "artificial_solar",
+        "actual_outdoor_yield",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02ex_matzen_electric_solar_boundary.json",
+      "blob": "6fdca5a59dcc360ee521a79697e1ad359e137acf",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "reported_electric_Wh_L_range",
+        "reported_solar_L_kWh_range",
+        "conditional_electric_kWh_L_range",
+        "conditional_solar_kWh_L_range",
+        "paired_cycle_full_energy",
+        "actual_lcow",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03fb_matzen_cycle_day_edition_scope.json",
+      "blob": "f0dce80eaa035652ba01763dce9382780e8e37be",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "preprint_source",
+        "preprint_access",
+        "reported_preprint_L_m2_cycle_range",
+        "reported_journal_L_m2_day_range",
+        "reported_cycle_h_range",
+        "synthetic_1_cycle_L_m2_to_day",
+        "observed_same_cycle_conversion",
+        "independent_study_count",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04ei_matzen_condensed_qualification_scope.json",
+      "blob": "1a7743711bad599782d38bd8c4f377c10be3b238",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "reported_desorbed_g_kg_cycle_range",
+        "reported_condensed_g_kg_cycle_range",
+        "reported_condensation_efficiency_pct_range",
+        "synthetic_nominal_sorbent_kg",
+        "conditional_condensed_g_per_device_cycle",
+        "actual_qualified_plant_water_L",
+        "actual_potability",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03dy_pangola_rice_awg_demand_boundaries.json",
+      "blob": "6d7ce91a445c3c79ada70ab8ceaf230b00dcfd01",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "crop_sources",
+        "pangola_event_m3_rai",
+        "pangola_typical_cycle_events",
+        "pangola_cycle_day_range",
+        "conditional_pangola_cycle_L_rai",
+        "conditional_pangola_cycle_avg_L_rai_day",
+        "rice_treatment_plot_apportioned_m3_ha",
+        "rice_treatment_mean_m3_ha",
+        "rice_AWD_pct_saving",
+        "rice_AWD_L_rai",
+        "rice_AWD_cycle_days",
+        "conditional_rice_AWD_L_rai_day",
+        "synthetic_best_lab_raw_L_m2_day",
+        "conditional_pangola_area_days_per_rai_event",
+        "conditional_rice_area_days_rai",
+        "actual_local_demand",
+        "actual_qualified_supply",
+        "actual_lcow",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -25449,6 +25635,21 @@
     "scripts/aw_m04eh_hassan_mini_tec_quality_date_scope.test.mjs": "e4259247577dd77b2653df83d7b238dba9b5dad3",
     "docs/AW_G03DX_HASSAN_MINI_TEC_FABRICATION_CURRENCY_SCOPE.md": "8e8b2b411a75c7f70727e641d9a1963b43520d7b",
     "docs/aw_g03dx_hassan_mini_tec_fabrication_currency_scope.json": "09c70f05fa251fcf7a8d47f7ac6ffbd085733f47",
-    "scripts/aw_g03dx_hassan_mini_tec_fabrication_currency_scope.test.mjs": "d550a610ad17526777596b42f13fdd24573fc880"
+    "scripts/aw_g03dx_hassan_mini_tec_fabrication_currency_scope.test.mjs": "d550a610ad17526777596b42f13fdd24573fc880",
+    "docs/AW_M01EV_MATZEN_SILICA_GEL_FOOTPRINT_SCOPE.md": "cd97930aae00efba36fa07802a6735ba545cf6b1",
+    "docs/aw_m01ev_matzen_silica_gel_footprint_scope.json": "fbba7eeb7a05e7668c58fe3461ac2d7789a9aa18",
+    "scripts/aw_m01ev_matzen_silica_gel_footprint_scope.test.mjs": "3a99fadc87fb80d7059e5c350d05a4add40b21da",
+    "docs/AW_M02EX_MATZEN_ELECTRIC_SOLAR_BOUNDARY.md": "268c6d338cb4c7106897e377f480fffd4ccd2766",
+    "docs/aw_m02ex_matzen_electric_solar_boundary.json": "6fdca5a59dcc360ee521a79697e1ad359e137acf",
+    "scripts/aw_m02ex_matzen_electric_solar_boundary.test.mjs": "51d4663aa44aa4d0dc650f3a7c3fcca9b87a8cb1",
+    "docs/AW_M03FB_MATZEN_CYCLE_DAY_EDITION_SCOPE.md": "ace4eedd6ece81241e64189e8a995bdf75cc9236",
+    "docs/aw_m03fb_matzen_cycle_day_edition_scope.json": "f0dce80eaa035652ba01763dce9382780e8e37be",
+    "scripts/aw_m03fb_matzen_cycle_day_edition_scope.test.mjs": "bb931e75e9165decdcccbccc16393a30997cc868",
+    "docs/AW_M04EI_MATZEN_CONDENSED_QUALIFICATION_SCOPE.md": "f79a9f839b17240d87574fdce1200d32aeb738f5",
+    "docs/aw_m04ei_matzen_condensed_qualification_scope.json": "1a7743711bad599782d38bd8c4f377c10be3b238",
+    "scripts/aw_m04ei_matzen_condensed_qualification_scope.test.mjs": "e104ab89ec0ce5f06fb71b42cae603b455ecf63b",
+    "docs/AW_G03DY_PANGOLA_RICE_AWG_DEMAND_BOUNDARIES.md": "3c8840f7c4747a4a268ee6102599c8513a0a712a",
+    "docs/aw_g03dy_pangola_rice_awg_demand_boundaries.json": "6d7ce91a445c3c79ada70ab8ceaf230b00dcfd01",
+    "scripts/aw_g03dy_pangola_rice_awg_demand_boundaries.test.mjs": "7b289c592af553bffb94fa982d384c46af2d0c72"
   }
 }
