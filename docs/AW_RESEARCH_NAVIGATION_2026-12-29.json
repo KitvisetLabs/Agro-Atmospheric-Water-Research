@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "1bcf640fe55adefa844ef4a5925839e100d01c81",
-  "coverage": "885 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "4e16d73464811cc58bfdbbf115bd66d81010460a",
+  "coverage": "891 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -10645,6 +10645,84 @@
       ],
       "scripts": [
         "scripts/aw_g03fh_pangola_grazing_rain_unit.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01GA",
+      "program": "AW-M01",
+      "document": "docs/AW_M01GA_PARAMO_MIXED_PRECIPITATION.md",
+      "records": [
+        "docs/aw_m01ga_paramo_mixed_precipitation.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01ga_paramo_mixed_precipitation.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02GC",
+      "program": "AW-M02",
+      "document": "docs/AW_M02GC_CONDENSATE_REUSE_COMPETITION.md",
+      "records": [
+        "docs/aw_m02gc_condensate_reuse_competition.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02gc_condensate_reuse_competition.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03GG",
+      "program": "AW-M03",
+      "document": "docs/AW_M03GG_TWIN_COLUMN_CYCLE_ACCOUNTING.md",
+      "records": [
+        "docs/aw_m03gg_twin_column_cycle_accounting.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03gg_twin_column_cycle_accounting.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04FN",
+      "program": "AW-M04",
+      "document": "docs/AW_M04FN_FOG_ION_LOAD_CONCENTRATION.md",
+      "records": [
+        "docs/aw_m04fn_fog_ion_load_concentration.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04fn_fog_ion_load_concentration.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03FI",
+      "program": "AW-G03",
+      "document": "docs/AW_G03FI_THAI_AWD_INTENTION_NOT_SERVICE.md",
+      "records": [
+        "docs/aw_g03fi_thai_awd_intention_not_service.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03fi_thai_awd_intention_not_service.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03FJ",
+      "program": "AW-G03",
+      "document": "docs/AW_G03FJ_THAI_PANGOLA_SPRINKLER_CLOCK.md",
+      "records": [
+        "docs/aw_g03fj_thai_pangola_sprinkler_clock.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03fj_thai_pangola_sprinkler_clock.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -29278,6 +29356,160 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01ga_paramo_mixed_precipitation.json",
+      "blob": "f995f4168c75bcbe79e5423461ceec4378f48443",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "installed",
+        "metered",
+        "observation_days",
+        "interval_h",
+        "gross_range_L_m2_d",
+        "estimated_fog_range_mm_d",
+        "potential_meter_days",
+        "actual_paired_count",
+        "actual_pure_fog_tank_L",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02gc_condensate_reuse_competition.json",
+      "blob": "841efcd7f92c18f3ea3c6670bba815cdb0405adf",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "ambient_C",
+        "cooling_capacity_gain",
+        "power_change",
+        "reported_EER_gain",
+        "calculated_EER_gain",
+        "fixture_gross_L",
+        "fixture_reused_L",
+        "fixture_residual_L",
+        "actual_water_balance_L",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03gg_twin_column_cycle_accounting.json",
+      "blob": "eab49792168ff39e8c60fce47246b66a91b5675d",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "reported_columns",
+        "concept_window_h",
+        "fixture_cycle_h",
+        "fixture_phases_per_window",
+        "fixture_kg_per_completed_column_cycle",
+        "fixture_completed_cycles_per_column",
+        "fixture_total_kg",
+        "actual_collected_kg",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04fn_fog_ion_load_concentration.json",
+      "blob": "6491e2c52a9d0d452cf261ba429955abc1004013",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "event_count",
+        "pH",
+        "dominant_ion_share_lower_bound",
+        "fixture_ion_load_mg_air_m3",
+        "fixture_liquid_L_air_m3",
+        "fixture_concentration_mg_L",
+        "accepted_water_quality",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03fi_thai_awd_intention_not_service.json",
+      "blob": "12c8539399b374083d25e74dd2363a37574947f4",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "GAP_farm_owners",
+        "non_GAP_farm_owners",
+        "total_farm_owners",
+        "fixture_awg_eligible_L_if_measured",
+        "actual_adopters",
+        "actual_metered_savings_L",
+        "actual_marginal_AWG_L",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03fj_thai_pangola_sprinkler_clock.json",
+      "blob": "45cd3fc0481d03afcf53b5a21356e9a6b7a7dac3",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "blocks",
+        "treatments",
+        "subplot_m2",
+        "nominal_interval_d",
+        "nominal_min_per_event",
+        "harvest_days",
+        "fixture_event_counts",
+        "fixture_total_min",
+        "first_dry_kg_subplot",
+        "first_dry_kg_rai",
+        "actual_irrigation_L",
+        "actual_marginal_AWG_L",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -31944,7 +32176,25 @@
     "scripts/aw_g03fg_thai_watershed_footprint_scope.test.mjs": "26200a3181c0ccf61733167f84f1a430f861f3de",
     "docs/aw_g03fh_pangola_grazing_rain_unit.json": "b72b3c8f4df782d4d502be1363d4dcbb0643403e",
     "docs/AW_G03FH_PANGOLA_GRAZING_RAIN_UNIT.md": "9b2cfcde16858d4a0aa08daf1c199ec14fe04d2b",
-    "scripts/aw_g03fh_pangola_grazing_rain_unit.test.mjs": "efab4132ea75993a489bef671737ae7583fd17a9"
+    "scripts/aw_g03fh_pangola_grazing_rain_unit.test.mjs": "efab4132ea75993a489bef671737ae7583fd17a9",
+    "docs/aw_m01ga_paramo_mixed_precipitation.json": "f995f4168c75bcbe79e5423461ceec4378f48443",
+    "docs/AW_M01GA_PARAMO_MIXED_PRECIPITATION.md": "073fcdf278feb6af56572949d6cbb00b65a9d426",
+    "scripts/aw_m01ga_paramo_mixed_precipitation.test.mjs": "e8019dfaf529d1a71b2847cd098ae84aef443bb0",
+    "docs/aw_m02gc_condensate_reuse_competition.json": "841efcd7f92c18f3ea3c6670bba815cdb0405adf",
+    "docs/AW_M02GC_CONDENSATE_REUSE_COMPETITION.md": "4569094e8b7ab0cc7496e5099c23786989e89bda",
+    "scripts/aw_m02gc_condensate_reuse_competition.test.mjs": "05b914a8546e917a59ebbed93438688038c02617",
+    "docs/aw_m03gg_twin_column_cycle_accounting.json": "eab49792168ff39e8c60fce47246b66a91b5675d",
+    "docs/AW_M03GG_TWIN_COLUMN_CYCLE_ACCOUNTING.md": "f42ddb4d52d921e6f8e4f1244cc30a8e55296e41",
+    "scripts/aw_m03gg_twin_column_cycle_accounting.test.mjs": "7fb25c8b5f60ecd9d9bee8bd7dabc5beb1964645",
+    "docs/aw_m04fn_fog_ion_load_concentration.json": "6491e2c52a9d0d452cf261ba429955abc1004013",
+    "docs/AW_M04FN_FOG_ION_LOAD_CONCENTRATION.md": "60961a8c66ea16e16b3ad18d7b4b107a4e4b377a",
+    "scripts/aw_m04fn_fog_ion_load_concentration.test.mjs": "59b5b65f5b94eae2ace4a6d9c4352dd10141e2d6",
+    "docs/aw_g03fi_thai_awd_intention_not_service.json": "12c8539399b374083d25e74dd2363a37574947f4",
+    "docs/AW_G03FI_THAI_AWD_INTENTION_NOT_SERVICE.md": "2822cedc41504326bff7ef4e29fbfc18845ebe0c",
+    "scripts/aw_g03fi_thai_awd_intention_not_service.test.mjs": "cae4064f89f79f047230a4fccfed9943617f7464",
+    "docs/aw_g03fj_thai_pangola_sprinkler_clock.json": "45cd3fc0481d03afcf53b5a21356e9a6b7a7dac3",
+    "docs/AW_G03FJ_THAI_PANGOLA_SPRINKLER_CLOCK.md": "7e409f24ae18d1edbb4da9886b9617b0f50c331a",
+    "scripts/aw_g03fj_thai_pangola_sprinkler_clock.test.mjs": "b058f8c592b7a0d7f9853aaa102c5206e236f4a2"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -31969,6 +32219,19 @@
     "special_applied_agriculture": [
       "AW-G03FG",
       "AW-G03FH"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r152": {
+    "original_machine": [
+      "AW-M01GA",
+      "AW-M02GC",
+      "AW-M03GG",
+      "AW-M04FN"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03FI",
+      "AW-G03FJ"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
