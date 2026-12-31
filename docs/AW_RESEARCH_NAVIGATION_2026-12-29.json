@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "98dca7443340cae1279dd0090761f048eff04861",
-  "coverage": "856 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "1e31cc637f178652ae08fc5700d91747a7e2297a",
+  "coverage": "861 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -10286,6 +10286,66 @@
       ],
       "scripts": [
         "scripts/aw_g03ey_pattani_rice_yield_unit_water_hold.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01FV",
+      "program": "AW-M01",
+      "document": "docs/AW_M01FV_OLIVIER_CAPE_COLUMBINE_UNIT_HOLD.md",
+      "records": [
+        "docs/aw_m01fv_olivier_cape_columbine_unit_hold.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01fv_olivier_cape_columbine_unit_hold.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02FX",
+      "program": "AW-M02",
+      "document": "docs/AW_M02FX_MELO_HOSPITAL_RECOVERY_THEORETICAL_V_ACTUAL.md",
+      "records": [
+        "docs/aw_m02fx_melo_hospital_recovery_theoretical_v_actual.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02fx_melo_hospital_recovery_theoretical_v_actual.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03GB",
+      "program": "AW-M03",
+      "document": "docs/AW_M03GB_FATHY_FOLDABLE_RANGE_SERVICE_COST.md",
+      "records": [
+        "docs/aw_m03gb_fathy_foldable_range_service_cost.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03gb_fathy_foldable_range_service_cost.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04FI",
+      "program": "AW-M04",
+      "document": "docs/AW_M04FI_LIANG_TAIWAN_FOG_ACID_ACTIVITY_SCOPE.md",
+      "records": [
+        "docs/aw_m04fi_liang_taiwan_fog_acid_activity_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04fi_liang_taiwan_fog_acid_activity_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03EZ",
+      "program": "AW-G03",
+      "document": "docs/AW_G03EZ_MAELAO_RICE_BLUE_VS_TOTAL_WATER_FOOTPRINT.md",
+      "records": [
+        "docs/aw_g03ez_maelao_rice_blue_vs_total_water_footprint.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03ez_maelao_rice_blue_vs_total_water_footprint.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -28207,6 +28267,131 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01fv_olivier_cape_columbine_unit_hold.json",
+      "blob": "6a3c0552452c4ff1f5db8cec1354573346303489",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "pdf",
+        "days",
+        "wet_days",
+        "fog_days",
+        "gross_L",
+        "fog_L",
+        "rain_L",
+        "conditional_fog_fraction",
+        "conditional_L_per_day",
+        "reported_L_m2_day",
+        "source_correction_factor",
+        "actual_corrected_yield",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02fx_melo_hospital_recovery_theoretical_v_actual.json",
+      "blob": "593eee2554d864d18162869e082673ac05a00a9e",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "modelled_daily_L",
+        "days",
+        "modelled_m3",
+        "conditional_m3",
+        "reported_highest_partial_collection_m3",
+        "reported_potential_demand_coverage_pct",
+        "actual_matching_period_fraction",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03gb_fathy_foldable_range_service_cost.json",
+      "blob": "4cdbc7580e125d22ae8d38eafef8c981b5f5c126",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "measured_g_day",
+        "conditional_high_low_ratio",
+        "synthetic_cost_units_day",
+        "synthetic_cost_per_g",
+        "synthetic_demand_g",
+        "synthetic_served_g",
+        "synthetic_unserved_g",
+        "actual_life_cost",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04fi_liang_taiwan_fog_acid_activity_scope.json",
+      "blob": "2e2e431dd1afae94345d3e292eab8e96f0ce5d8a",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "primary_abstract_mirror",
+        "foggy_days",
+        "fog_hours",
+        "reported_duration_pct",
+        "median_pH_fog",
+        "median_pH_rain",
+        "conditional_H_activity_ratio",
+        "bulk_NH4_kgN_ha_year",
+        "total_inorganic_N_kgN_ha_year",
+        "actual_local_clearance",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03ez_maelao_rice_blue_vs_total_water_footprint.json",
+      "blob": "40e2387d27ffefe349858210b379b259c4d9f21d",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "AWD",
+        "CF",
+        "abstract_green_AWD",
+        "english_abstract_green_CF",
+        "conditional_total_reduction_pct",
+        "conditional_blue_increase_pct",
+        "conditional_blue_m3_rai",
+        "actual_AWG_delivery",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -30786,6 +30971,21 @@
     "scripts/aw_m04fh_igawa_mist_ion_estimation_not_bulk_assay.test.mjs": "600712422dca705ee33517dfb208eb590e0976aa",
     "docs/aw_g03ey_pattani_rice_yield_unit_water_hold.json": "9d1c5def075ad5c4a51c69347ce98ffa70e00fb0",
     "docs/AW_G03EY_PATTANI_RICE_YIELD_UNIT_WATER_HOLD.md": "6fa77901675d196afdec42f82c065a07d327f662",
-    "scripts/aw_g03ey_pattani_rice_yield_unit_water_hold.test.mjs": "b288c2d194ddc07f4ab0e4f6f56fd93743ad0f43"
+    "scripts/aw_g03ey_pattani_rice_yield_unit_water_hold.test.mjs": "b288c2d194ddc07f4ab0e4f6f56fd93743ad0f43",
+    "docs/aw_m01fv_olivier_cape_columbine_unit_hold.json": "6a3c0552452c4ff1f5db8cec1354573346303489",
+    "docs/AW_M01FV_OLIVIER_CAPE_COLUMBINE_UNIT_HOLD.md": "8ed03cb1c6c87adb63db04a59aab58f327990efe",
+    "scripts/aw_m01fv_olivier_cape_columbine_unit_hold.test.mjs": "7f13ae2e7e4d672066726039826169dd590f811e",
+    "docs/aw_m02fx_melo_hospital_recovery_theoretical_v_actual.json": "593eee2554d864d18162869e082673ac05a00a9e",
+    "docs/AW_M02FX_MELO_HOSPITAL_RECOVERY_THEORETICAL_V_ACTUAL.md": "b2ce54a2a361ee49bf4724e988d4b04dc1dabe9a",
+    "scripts/aw_m02fx_melo_hospital_recovery_theoretical_v_actual.test.mjs": "aa3eac8f8288bf7df357dc040c2dd989c655daa1",
+    "docs/aw_m03gb_fathy_foldable_range_service_cost.json": "4cdbc7580e125d22ae8d38eafef8c981b5f5c126",
+    "docs/AW_M03GB_FATHY_FOLDABLE_RANGE_SERVICE_COST.md": "c3c2ac0f4c515efe95aa31813e96510ee19fdd92",
+    "scripts/aw_m03gb_fathy_foldable_range_service_cost.test.mjs": "0f507d12297066bbedaa3c7ce6b0c4fd605b0091",
+    "docs/aw_m04fi_liang_taiwan_fog_acid_activity_scope.json": "2e2e431dd1afae94345d3e292eab8e96f0ce5d8a",
+    "docs/AW_M04FI_LIANG_TAIWAN_FOG_ACID_ACTIVITY_SCOPE.md": "80132bc6a2435f0f14c6c348ba8e261784e631d2",
+    "scripts/aw_m04fi_liang_taiwan_fog_acid_activity_scope.test.mjs": "72d479ba02f2f67cd49809ccee5fce1aacd14a16",
+    "docs/aw_g03ez_maelao_rice_blue_vs_total_water_footprint.json": "40e2387d27ffefe349858210b379b259c4d9f21d",
+    "docs/AW_G03EZ_MAELAO_RICE_BLUE_VS_TOTAL_WATER_FOOTPRINT.md": "dbf034aec58deb95a798d0f96ef95708f3587af2",
+    "scripts/aw_g03ez_maelao_rice_blue_vs_total_water_footprint.test.mjs": "a84ac57ac8a20e7fb7e756e3effaf2e9b0453d4f"
   }
 }
