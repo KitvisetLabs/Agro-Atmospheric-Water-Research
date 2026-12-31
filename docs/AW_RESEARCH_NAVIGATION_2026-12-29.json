@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "3219fd2d93d42bbf298817055baf2361caaaf29a",
-  "coverage": "851 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "98dca7443340cae1279dd0090761f048eff04861",
+  "coverage": "856 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -10226,6 +10226,66 @@
       ],
       "scripts": [
         "scripts/aw_g03ex_suntornchai_rice_absolute_and_relative_savings.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M01FU",
+      "program": "AW-M01",
+      "document": "docs/AW_M01FU_WANG_OYAMA_RAIN_CONTAMINATION_SCOPE.md",
+      "records": [
+        "docs/aw_m01fu_wang_oyama_rain_contamination_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01fu_wang_oyama_rain_contamination_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M02FW",
+      "program": "AW-M02",
+      "document": "docs/AW_M02FW_MAGRINI_HVAC_DEMAND_INTERACTION.md",
+      "records": [
+        "docs/aw_m02fw_magrini_hvac_demand_interaction.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02fw_magrini_hvac_demand_interaction.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M03GA",
+      "program": "AW-M03",
+      "document": "docs/AW_M03GA_ESSA_SOLAR_STILL_MODIFIER_COMMON_BASELINE.md",
+      "records": [
+        "docs/aw_m03ga_essa_solar_still_modifier_common_baseline.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03ga_essa_solar_still_modifier_common_baseline.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-M04FH",
+      "program": "AW-M04",
+      "document": "docs/AW_M04FH_IGAWA_MIST_ION_ESTIMATION_NOT_BULK_ASSAY.md",
+      "records": [
+        "docs/aw_m04fh_igawa_mist_ion_estimation_not_bulk_assay.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04fh_igawa_mist_ion_estimation_not_bulk_assay.test.mjs"
+      ],
+      "link_basis": "explicit document references"
+    },
+    {
+      "id": "AW-G03EY",
+      "program": "AW-G03",
+      "document": "docs/AW_G03EY_PATTANI_RICE_YIELD_UNIT_WATER_HOLD.md",
+      "records": [
+        "docs/aw_g03ey_pattani_rice_yield_unit_water_hold.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03ey_pattani_rice_yield_unit_water_hold.test.mjs"
       ],
       "link_basis": "explicit document references"
     }
@@ -28025,6 +28085,128 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01fu_wang_oyama_rain_contamination_scope.json",
+      "blob": "dd71296c36661a3847b265a98ba51c85a5f01661",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "reported_average_rain_fraction",
+        "synthetic_mixed_L",
+        "synthetic_rain_L",
+        "synthetic_nonrain_L",
+        "synthetic_gross_over_nonrain",
+        "actual_fog_only_L",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02fw_magrini_hvac_demand_interaction.json",
+      "blob": "80674551e121bfd96ce1365f94874f5837ea3674",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "modelled_design_m3_day",
+        "reported_design_share_pct",
+        "conditional_nominal_m3_day",
+        "modelled_annual_average_share_above_pct",
+        "reported_management_pct",
+        "synthetic_original_demand",
+        "synthetic_remaining_demand",
+        "synthetic_capture",
+        "synthetic_remaining_external",
+        "synthetic_capture_share_of_new_demand",
+        "actual_LCOW",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03ga_essa_solar_still_modifier_common_baseline.json",
+      "blob": "1cff3a9ffcc6c3444899b67a45083ee5641877b2",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "source_productivity_improvement_pct",
+        "synthetic_base_L",
+        "synthetic_modified_L",
+        "conditional_gravel_vs_fin_gain_pct",
+        "actual_collected_L",
+        "actual_lifetime",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04fh_igawa_mist_ion_estimation_not_bulk_assay.json",
+      "blob": "14f3f841e70d9f3732ea22bb0239d5a8dc1b8f8a",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "estimated_ion_eq_L",
+        "estimated_pH",
+        "conditional_ion_meq_L",
+        "synthetic_mist_L",
+        "synthetic_ion_eq",
+        "synthetic_final_L",
+        "synthetic_final_eq_L",
+        "actual_collector_assay",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03ey_pattani_rice_yield_unit_water_hold.json",
+      "blob": "9d1c5def075ad5c4a51c69347ce98ffa70e00fb0",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "site",
+        "season",
+        "rai_per_practice",
+        "cultivars",
+        "Thai_AWD_kg_rai",
+        "Thai_FP_kg_rai",
+        "conditional_yield_gain_pct",
+        "English_FP_unit",
+        "reported_abstract_profit_or_outcome_pct",
+        "measured_irrigation_volume",
+        "actual_AWG_delivery",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -30589,6 +30771,21 @@
     "scripts/aw_m04fg_khoury_lebanon_event_sample_ion_scope.test.mjs": "40e280b16ac6c6906c29b6292a2dd9b50d37d9df",
     "docs/aw_g03ex_suntornchai_rice_absolute_and_relative_savings.json": "0eee539b07218884f9cd67fe0257619825e405b3",
     "docs/AW_G03EX_SUNTORNCHAI_RICE_ABSOLUTE_AND_RELATIVE_SAVINGS.md": "5008baf91b76c5ee1ba8f95b25deec70e9e74043",
-    "scripts/aw_g03ex_suntornchai_rice_absolute_and_relative_savings.test.mjs": "547055c2b2f2f3f793ffa41902798c9abb5e46fe"
+    "scripts/aw_g03ex_suntornchai_rice_absolute_and_relative_savings.test.mjs": "547055c2b2f2f3f793ffa41902798c9abb5e46fe",
+    "docs/aw_m01fu_wang_oyama_rain_contamination_scope.json": "dd71296c36661a3847b265a98ba51c85a5f01661",
+    "docs/AW_M01FU_WANG_OYAMA_RAIN_CONTAMINATION_SCOPE.md": "1d16f57c480d3b6b76156765a7be34779676443e",
+    "scripts/aw_m01fu_wang_oyama_rain_contamination_scope.test.mjs": "3508af4befafd2d6168fff66d1f07e6815b396f6",
+    "docs/aw_m02fw_magrini_hvac_demand_interaction.json": "80674551e121bfd96ce1365f94874f5837ea3674",
+    "docs/AW_M02FW_MAGRINI_HVAC_DEMAND_INTERACTION.md": "6f83ad90041dc527689e8672dc26a51d99ee9808",
+    "scripts/aw_m02fw_magrini_hvac_demand_interaction.test.mjs": "346168ab924b7e6b11939b7572c50fc801b96c18",
+    "docs/aw_m03ga_essa_solar_still_modifier_common_baseline.json": "1cff3a9ffcc6c3444899b67a45083ee5641877b2",
+    "docs/AW_M03GA_ESSA_SOLAR_STILL_MODIFIER_COMMON_BASELINE.md": "97e37b2c361839cc4ef10409edf173341ccf70f9",
+    "scripts/aw_m03ga_essa_solar_still_modifier_common_baseline.test.mjs": "d762319b6fd509b3f3561b2ef9c8e7c93e2c548d",
+    "docs/aw_m04fh_igawa_mist_ion_estimation_not_bulk_assay.json": "14f3f841e70d9f3732ea22bb0239d5a8dc1b8f8a",
+    "docs/AW_M04FH_IGAWA_MIST_ION_ESTIMATION_NOT_BULK_ASSAY.md": "b75156ea6119668646880d901a28b3f7af033281",
+    "scripts/aw_m04fh_igawa_mist_ion_estimation_not_bulk_assay.test.mjs": "600712422dca705ee33517dfb208eb590e0976aa",
+    "docs/aw_g03ey_pattani_rice_yield_unit_water_hold.json": "9d1c5def075ad5c4a51c69347ce98ffa70e00fb0",
+    "docs/AW_G03EY_PATTANI_RICE_YIELD_UNIT_WATER_HOLD.md": "6fa77901675d196afdec42f82c065a07d327f662",
+    "scripts/aw_g03ey_pattani_rice_yield_unit_water_hold.test.mjs": "b288c2d194ddc07f4ab0e4f6f56fd93743ad0f43"
   }
 }
