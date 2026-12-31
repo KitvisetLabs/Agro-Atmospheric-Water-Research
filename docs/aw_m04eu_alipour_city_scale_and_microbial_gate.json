@@ -1,0 +1,45 @@
+{
+  "id": "AW-M04EU",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Vali Alipour, Amir Hossein Mahvi, Leila Rezaei",
+  "source": "https://doi.org/10.1080/19443994.2013.870724",
+  "publisher": "Desalination and Water Treatment53(7)1834–1839 (2015), publisher PDF pp1835/1838/1839 https://www.deswater.com/DWT_articles/TDWT_I_53_7_J/TDWT_A_870724/TDWT_A_870724_O.pdf",
+  "rights": "PDF says all rights reserved; facts and original arithmetic only.",
+  "access": "2026-12-31 ICT",
+  "method_clusters": [
+    14,
+    16,
+    17,
+    19
+  ],
+  "table_clusters": [
+    14,
+    15,
+    17,
+    19
+  ],
+  "reported_n": 66,
+  "table_n": 65,
+  "legionella_reported_pct": 22,
+  "conditional_count": 14.52,
+  "assumed_units": [
+    140000,
+    280000
+  ],
+  "mean_L_unit_day": 36,
+  "derived_m3_day": [
+    5040,
+    10080
+  ],
+  "printed_m3_day": [
+    50400,
+    100800
+  ],
+  "scale_ratios": [
+    10,
+    10
+  ],
+  "qualified_water": null,
+  "accepted": null
+}

@@ -1228,3 +1228,10 @@ All accessed 31 Dec 2026 ICT.
 - S. R. Perret, P. Saringkarn, D. Jourdain, M. S. Babel: https://doi.org/10.1684/agr.2013.0660, Cahiers Agricultures22 385–392 (2013), Tables1–2 printed388 https://revues.cirad.fr/index.php/cahiers-agricultures/article/download/31045/30805/31280#page=4. Article redistribution rights not verified; factual citation and own computations.
 
 - AW-G03EK: FAO AQUASTAT https://www.fao.org/aquastat/en/data-analysis/irrig-water-use/irrig-water-requirement/; TMD register https://www.tmd.go.th/media/ServicePages/20251120_tmd_127stations.pdf#page=5; NOAA GHCNh https://www.ncei.noaa.gov/products/global-historical-climatology-network-hourly; NASA POWER https://power.larc.nasa.gov/docs/methodology/. Citation only, no data copied.
+
+### R133 sources
+- Maria D. C. Suparlan, Muhamad Jafri, Ben Vasco Tarigan: https://doi.org/10.35508/ljtmu.v10i02.13275, LONTAR Jurnal Teknik Mesin Undana 10(2)8–14 (2023) publisher abstract. CC BY-NC-ND4.0 https://creativecommons.org/licenses/by-nc-nd/4.0/; factual citation only.
+- S. Srivastava, A. Yadav: https://doi.org/10.1016/j.solener.2018.03.089, Solar Energy169 302–315 (2018) publisher indexed abstract. Elsevier rights not verified; factual citation only.
+- Muhamad Jafri, Ben Vasco Tarigan, Hairman Sahrudin Lanae: https://doi.org/10.30811/jpl.v21i3.3364, Jurnal Polimesin21(3)285–291 (2023) publisher abstract. CC BY-SA4.0 https://creativecommons.org/licenses/by-sa/4.0/; original factual commentary only.
+- Vali Alipour, Amir Hossein Mahvi, Leila Rezaei: https://doi.org/10.1080/19443994.2013.870724, Desalination and Water Treatment53(7)1834–1839 (2015), publisher PDF pp1835/1838/1839 https://www.deswater.com/DWT_articles/TDWT_I_53_7_J/TDWT_A_870724/TDWT_A_870724_O.pdf. PDF says all rights reserved; facts and original arithmetic only.
+- C. G. Blunt, K. P. Haydock: https://doi.org/10.1071/EA9780825, Australian Journal of Experimental Agriculture and Animal Husbandry18(95)825–833 (1978), publisher abstract. CSIRO copyright; facts and original calculations only.

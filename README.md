@@ -1543,3 +1543,10 @@ Next: metered energy and collection, matched surface/footprint and quality, pair
 - [AW-G03EJ](docs/AW_G03EJ_PERRET_SAM_CHUK_SUPPLY_SCALE.md) — Cahiers Agricultures22 385–392 (2013), Tables1–2 printed388 https://revues.cirad.fr/index.php/cahiers-agricultures/article/download/31045/30805/31280#page=4; accepted null.
 
 - [AW-G03EK](docs/AW_G03EK_MARGINAL_ELIGIBLE_FIELD_DELIVERY.md) supplemental marginal eligible delivery: 0/4/8 baseline vs 4/6/8 with same gross AWG8L; synthetic only.
+
+### R133 — partition capture, reflector costs, heating denominator, microbial and crop soil-water boundary
+- [AW-M01FH](docs/AW_M01FH_SUPARLAN_PARTITION_DAY_SCOPE.md) — LONTAR Jurnal Teknik Mesin Undana 10(2)8–14 (2023) publisher abstract; accepted null.
+- [AW-M02FJ](docs/AW_M02FJ_SRIVASTAVA_REFLECTOR_COST_SCOPE.md) — Solar Energy169 302–315 (2018) publisher indexed abstract; accepted null.
+- [AW-M03FN](docs/AW_M03FN_JAFRI_HEATER_POWER_LABEL_SCOPE.md) — Jurnal Polimesin21(3)285–291 (2023) publisher abstract; accepted null.
+- [AW-M04EU](docs/AW_M04EU_ALIPOUR_CITY_SCALE_AND_MICROBIAL_GATE.md) — Desalination and Water Treatment53(7)1834–1839 (2015), publisher PDF pp1835/1838/1839 https://www.deswater.com/DWT_articles/TDWT_I_53_7_J/TDWT_A_870724/TDWT_A_870724_O.pdf; accepted null.
+- [AW-G03EL](docs/AW_G03EL_BLUNT_PANGOLA_MOISTURE_RESPONSE.md) — Australian Journal of Experimental Agriculture and Animal Husbandry18(95)825–833 (1978), publisher abstract; accepted null.

@@ -1,0 +1,39 @@
+{
+  "id": "AW-M02FJ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "S. Srivastava, A. Yadav",
+  "source": "https://doi.org/10.1016/j.solener.2018.03.089",
+  "publisher": "Solar Energy169 302–315 (2018) publisher indexed abstract",
+  "rights": "Elsevier rights not verified; factual citation only.",
+  "access": "2026-12-31 ICT",
+  "daily_peak_ml": [
+    90,
+    115,
+    73
+  ],
+  "regen_min": [
+    330,
+    270,
+    270
+  ],
+  "reflector_m2": 1.54,
+  "conditional_regen_ml_h": [
+    16.363636363636363,
+    25.555555555555557,
+    16.22222222222222
+  ],
+  "conditional_reflector_ml_m2_day": [
+    58.44155844155844,
+    74.67532467532467,
+    47.4025974025974
+  ],
+  "reported_annual_cost_USD": [
+    0.71,
+    0.53,
+    0.86
+  ],
+  "annual_cost_denominator": null,
+  "actual_lcow": null,
+  "accepted": null
+}

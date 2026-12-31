@@ -1,0 +1,39 @@
+{
+  "id": "AW-G03EL",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "C. G. Blunt, K. P. Haydock",
+  "source": "https://doi.org/10.1071/EA9780825",
+  "publisher": "Australian Journal of Experimental Agriculture and Animal Husbandry18(95)825–833 (1978), publisher abstract",
+  "rights": "CSIRO copyright; facts and original calculations only.",
+  "access": "2026-12-31 ICT",
+  "dry_season_months": 5,
+  "year1_irrigations": [
+    5,
+    7,
+    13
+  ],
+  "year1_available_moisture_mm": [
+    78,
+    107,
+    148
+  ],
+  "dry_yield_kg_ha": [
+    3100,
+    5200
+  ],
+  "yield_gain": 0.6774193548387097,
+  "moisture_stock_difference_mm": 29,
+  "conditional_stock_equivalent_L_rai": 46400,
+  "year1_dm_difference_kg_rai": 336,
+  "year2_available_moisture_mm": [
+    61,
+    141
+  ],
+  "year2_irrigations": [
+    4,
+    12
+  ],
+  "actual_irrigation_L": null,
+  "accepted": null
+}

@@ -1,0 +1,35 @@
+{
+  "id": "AW-M01FH",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Maria D. C. Suparlan, Muhamad Jafri, Ben Vasco Tarigan",
+  "source": "https://doi.org/10.35508/ljtmu.v10i02.13275",
+  "publisher": "LONTAR Jurnal Teknik Mesin Undana 10(2)8–14 (2023) publisher abstract",
+  "rights": "CC BY-NC-ND4.0 https://creativecommons.org/licenses/by-nc-nd/4.0/; factual citation only.",
+  "access": "2026-12-31 ICT",
+  "window_h": 24,
+  "ml": [
+    16,
+    12
+  ],
+  "temp_C_max": [
+    36.75,
+    39.5
+  ],
+  "RH_pct": [
+    66.3,
+    65.4
+  ],
+  "COP_reported": [
+    0.230769,
+    0.02
+  ],
+  "hourly_mean_ml": [
+    0.6666666666666666,
+    0.5
+  ],
+  "yield_gain": 0.33333333333333326,
+  "COP_ratio": 11.53845,
+  "actual_wall_kWh": null,
+  "accepted": null
+}

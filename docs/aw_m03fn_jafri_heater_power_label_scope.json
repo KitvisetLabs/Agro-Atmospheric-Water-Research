@@ -1,0 +1,24 @@
+{
+  "id": "AW-M03FN",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Muhamad Jafri, Ben Vasco Tarigan, Hairman Sahrudin Lanae",
+  "source": "https://doi.org/10.30811/jpl.v21i3.3364",
+  "publisher": "Jurnal Polimesin21(3)285–291 (2023) publisher abstract",
+  "rights": "CC BY-SA4.0 https://creativecommons.org/licenses/by-sa/4.0/; original factual commentary only.",
+  "access": "2026-12-31 ICT",
+  "heater_W": [
+    0.484,
+    0.964,
+    1.702
+  ],
+  "max_yield_heater_W_rounded": 0.48,
+  "max_ml_h": 1.166,
+  "reported_max_specific_ml_Wh": 0.0084,
+  "conditional_implied_system_W": 138.8095238095238,
+  "conditional_heater_only_ml_Wh": 2.409090909090909,
+  "reported_COP_best_heater_W": 0.946,
+  "label_delta_W": 0.018000000000000016,
+  "paired_metric_verified": null,
+  "accepted": null
+}
