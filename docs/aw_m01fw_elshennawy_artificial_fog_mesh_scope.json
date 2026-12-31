@@ -1,0 +1,31 @@
+{
+  "id": "AW-M01FW",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Abdullah A. Elshennawy, Magdy Y. Abdelaal, Ahmed M. Hamed, Mohamed M. Awad",
+  "source": "https://doi.org/10.1007/s11269-023-03644-4",
+  "publisher": "Water Resources Management 37 (2023), 6107–6126, Table2 p6118",
+  "rights": "Open access publisher; exact license variant unverified; facts and original calculations only.",
+  "access": "2026-12-31 ICT",
+  "pdf": "https://link.springer.com/content/pdf/10.1007/s11269-023-03644-4.pdf",
+  "test_minutes": 9,
+  "balance_sensitivity_g": 1,
+  "shade_pct": [
+    52.8,
+    60.1,
+    64.7
+  ],
+  "collected_g": [
+    42,
+    38,
+    33
+  ],
+  "conditional_g_min": [
+    4.666666666666667,
+    4.222222222222222,
+    3.6666666666666665
+  ],
+  "conditional_peak_vs_last": 1.2727272727272727,
+  "actual_atmospheric_supply": null,
+  "accepted": null
+}

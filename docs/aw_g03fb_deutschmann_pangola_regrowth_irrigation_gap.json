@@ -1,0 +1,28 @@
+{
+  "id": "AW-G03FB",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Kanitta Deutschmann, Chirawat Phatsara, Choke Sorachakula, Therdchai Vearasilp, Wirapon Phunphiphat, Anusorn Cherdthong, Katrin Gerlach, Karl-Heinz Südekum",
+  "source": "https://doi.org/10.1080/1828051X.2017.1293478",
+  "publisher": "Italian Journal of Animal Science 16(3) (2017), 521–529",
+  "rights": "Primary-source factual extraction only; exact reuse license unverified; no copied text or figures.",
+  "access": "2026-12-31 ICT",
+  "site": "Lampang Animal Nutrition Research and Development Centre",
+  "harvest_regrowth_days": 45,
+  "reported_sprinkler_interval_days": [
+    3,
+    5
+  ],
+  "synthetic_events_excluding_opening": [
+    9,
+    15
+  ],
+  "synthetic_L_per_event": 100,
+  "synthetic_total_L": [
+    900,
+    1500
+  ],
+  "actual_water_L_per_event": null,
+  "actual_Pangola_AWG_L": null,
+  "accepted": null
+}

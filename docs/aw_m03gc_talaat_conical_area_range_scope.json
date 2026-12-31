@@ -1,0 +1,27 @@
+{
+  "id": "AW-M03GC",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "M.A. Talaat, M.M. Awad, E.B. Zeidan, A.M. Hamed",
+  "source": "https://doi.org/10.1016/j.renene.2017.12.050",
+  "publisher": "Renewable Energy 119 (2018), 662–674",
+  "rights": "Primary-source factual extraction only; exact reuse license unverified; no copied text or figures.",
+  "access": "2026-12-31 ICT",
+  "primary_abstract_mirror": "https://ideas.repec.org/a/eee/renene/v119y2018icp662-674.html",
+  "reported_kg_m2_day": [
+    0.3295,
+    0.631
+  ],
+  "conditional_high_low_ratio": 1.9150227617602427,
+  "synthetic_service_kg_m2_day": 0.5,
+  "synthetic_served": [
+    0.3295,
+    0.5
+  ],
+  "synthetic_cost_per_eligible_kg": [
+    3.0349013657056143,
+    2
+  ],
+  "actual_aperture_area": null,
+  "accepted": null
+}

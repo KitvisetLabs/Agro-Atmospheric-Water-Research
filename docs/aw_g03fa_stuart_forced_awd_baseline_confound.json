@@ -1,0 +1,30 @@
+{
+  "id": "AW-G03FA",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Alexander M. Stuart, Anny Ruth P. Pame, Duangporn Vithoonjith, Ladda Viriyangkura, Julmanee Pithuncharunlap, Nisa Meesang, Prarthana Suksiri, Grant R. Singleton, Rubenito M. Lampayan",
+  "source": "https://doi.org/10.1016/j.fcr.2017.02.005",
+  "publisher": "Field Crops Research 220 (2018), 78–87",
+  "rights": "Primary-source factual extraction only; exact reuse license unverified; no copied text or figures.",
+  "access": "2026-12-31 ICT",
+  "seasons": 3,
+  "large_scale_sites": 8,
+  "large_scale_area_ha": [
+    160,
+    800
+  ],
+  "reported_CROP_fertilizer_reduction_pct": [
+    50,
+    64
+  ],
+  "reported_mean_net_income_gain_pct": 26,
+  "reported_DS_net_gain_pct": [
+    29,
+    46
+  ],
+  "forced_AWD_all_dry_treatments": true,
+  "synthetic_fp_income": 100,
+  "synthetic_CROP_income": 126,
+  "actual_isolated_AWD_water_L": null,
+  "accepted": null
+}

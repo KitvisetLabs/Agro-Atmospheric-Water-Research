@@ -1986,3 +1986,11 @@ Next: metered energy and collection, matched surface/footprint and quality, pair
 - [AW-M03GB](docs/AW_M03GB_FATHY_FOLDABLE_RANGE_SERVICE_COST.md) — Renewable Energy 162 (2020), 1462–1489; accepted null.
 - [AW-M04FI](docs/AW_M04FI_LIANG_TAIWAN_FOG_ACID_ACTIVITY_SCOPE.md) — Journal of Environmental Quality 38(2) (2009), 627–636; accepted null.
 - [AW-G03EZ](docs/AW_G03EZ_MAELAO_RICE_BLUE_VS_TOTAL_WATER_FOOTPRINT.md) — 11th THAICID National Symposium, Mae Lao Pathum Thani1 2019 dry season, Table2 printed p118; accepted null.
+
+### R148 — Artificial fog controls, cooling recovery, sorption area, pollutant load, Thai rice and Pangola schedules
+- [AW-M01FW](docs/AW_M01FW_ELSHENNAWY_ARTIFICIAL_FOG_MESH_SCOPE.md) — Water Resources Management 37 (2023), 6107–6126, Table2 p6118; accepted null.
+- [AW-M02FY](docs/AW_M02FY_DHAMODHARAN_CONDENSATE_CAPACITY_SCOPE.md) — Thermal Science and Engineering Progress 59 (2025), 103255; accepted null.
+- [AW-M03GC](docs/AW_M03GC_TALAAT_CONICAL_AREA_RANGE_SCOPE.md) — Renewable Energy 119 (2018), 662–674; accepted null.
+- [AW-M04FJ](docs/AW_M04FJ_IGAWA_FOG_DEPOLLUTION_LOAD_NOT_DILUTION.md) — Environmental Science & Technology 32(11) (1998), 1566–1572; accepted null.
+- [AW-G03FA](docs/AW_G03FA_STUART_FORCED_AWD_BASELINE_CONFOUND.md) — Field Crops Research 220 (2018), 78–87; accepted null.
+- [AW-G03FB](docs/AW_G03FB_DEUTSCHMANN_PANGOLA_REGROWTH_IRRIGATION_GAP.md) — Italian Journal of Animal Science 16(3) (2017), 521–529; accepted null.

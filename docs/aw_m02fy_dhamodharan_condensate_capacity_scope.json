@@ -1,0 +1,36 @@
+{
+  "id": "AW-M02FY",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Palanisamy Dhamodharan, A.K. Bakthavatsalam, Rajendran Prabakaran, Gyu Sang Choi, Sung Chul Kim",
+  "source": "https://doi.org/10.1016/j.tsep.2025.103255",
+  "publisher": "Thermal Science and Engineering Progress 59 (2025), 103255",
+  "rights": "Primary-source factual extraction only; exact reuse license unverified; no copied text or figures.",
+  "access": "2026-12-31 ICT",
+  "split_TR": 1.5,
+  "split_L_h": [
+    0.8,
+    1.1
+  ],
+  "packaged_TR": 88,
+  "packaged_L_h": 34,
+  "cold_storage_TR": 5000,
+  "cold_storage_L": [
+    180,
+    195
+  ],
+  "cold_storage_time_scope": null,
+  "conditional_split_L_h_TR": [
+    0.5333333333333333,
+    0.7333333333333334
+  ],
+  "conditional_pack_L_h_TR": 0.38636363636363635,
+  "reuse_stream_L_h": 7.5,
+  "reported_energy_saving_USD_y": [
+    40,
+    99,
+    32
+  ],
+  "actual_field_LCOW": null,
+  "accepted": null
+}

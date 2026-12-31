@@ -1,0 +1,21 @@
+{
+  "id": "AW-M04FJ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Manabu Igawa, Yasushi Tsutsumi, Takashi Mori, Hiroshi Okochi",
+  "source": "https://doi.org/10.1021/es970213x",
+  "publisher": "Environmental Science & Technology 32(11) (1998), 1566–1572",
+  "rights": "Primary-source factual extraction only; exact reuse license unverified; no copied text or figures.",
+  "access": "2026-12-31 ICT",
+  "source_nitrogen_deposition_relation": "comparable fog and rain",
+  "synthetic_fog_L": 1,
+  "synthetic_rain_L": 10,
+  "synthetic_fog_mg_L": 10,
+  "synthetic_rain_mg_L": 1,
+  "synthetic_load_mg": [
+    10,
+    10
+  ],
+  "actual_local_water_quality": null,
+  "accepted": null
+}
