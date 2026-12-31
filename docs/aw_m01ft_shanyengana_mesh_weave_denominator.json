@@ -1,0 +1,36 @@
+{
+  "id": "AW-M01FT",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "E.S. Shanyengana, R.D. Sanderson, M.K. Seely, R.S. Schemenauer",
+  "source": "https://doi.org/10.2166/aqua.2003.0023",
+  "publisher": "Journal of Water Supply: Research and Technology-Aqua 52(3) (2003), 237–241",
+  "rights": "Primary-source factual extraction only; exact reuse license unverified; no copied text or figures.",
+  "access": "2026-12-31 ICT",
+  "pdf": "https://the-eis.com/elibrary/sites/default/files/downloads/literature/Testing%20greenhouse%20shade%20nets%20in%20collection%20of%20fog%20for%20water%20supply_2003.pdf",
+  "figure": 4,
+  "n": 4,
+  "raschel_mL_m2_day": 1235,
+  "shade_pct": [
+    40,
+    60,
+    90
+  ],
+  "relative_pct": [
+    93,
+    72,
+    35
+  ],
+  "conditional_mL_m2_day": [
+    1148.55,
+    889.1999999999999,
+    432.25
+  ],
+  "figure5_mean_relative_pct": 96,
+  "figure5_relative_range_pct": [
+    50,
+    164
+  ],
+  "actual_field": null,
+  "accepted": null
+}

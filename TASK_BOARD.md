@@ -1525,3 +1525,10 @@ Next: metered energy and collection, matched surface/footprint and quality, pair
 - [AW-M03FY](docs/AW_M03FY_SLEITI_CAPTURE_RELEASE_COLLECTION.md) — Separation and Purification Technology 257 (2021), 117921; Table 2 experiment 1 and conclusion; accepted null.
 - [AW-M04FF](docs/AW_M04FF_WANG_SEJILA_ION_LOAD_FOG_V_RAIN.md) — Environmental Pollution 253 (2019), 560–568; accepted null.
 - [AW-G03EW](docs/AW_G03EW_ISUWAN_RICE_SOIL_HETEROGENEOUS_DENOMINATOR.md) — Science, Engineering and Health Studies 16 (2022), 22030010; accepted null.
+
+### R145 — Mesh shade scope, AC ratio, solar gel, event/sample quality and rice savings denominators
+- [AW-M01FT](docs/AW_M01FT_SHANYENGANA_MESH_WEAVE_DENOMINATOR.md) — Journal of Water Supply: Research and Technology-Aqua 52(3) (2003), 237–241; accepted null.
+- [AW-M02FV](docs/AW_M02FV_CHEN_CONDENSATE_PRECOOLER_RATIO_AGGREGATION.md) — Energy Reports 12 (2024), 4004–4015; accepted null.
+- [AW-M03FZ](docs/AW_M03FZ_KUMAR_THREE_DAY_SOLAR_GEL_SCOPE.md) — Materials Today: Proceedings 45(9) (2021), 7881–7884; accepted null.
+- [AW-M04FG](docs/AW_M04FG_KHOURY_LEBANON_EVENT_SAMPLE_ION_SCOPE.md) — Atmospheric Pollution Research 15 (2024), 101958; accepted null.
+- [AW-G03EX](docs/AW_G03EX_SUNTORNCHAI_RICE_ABSOLUTE_AND_RELATIVE_SAVINGS.md) — Khon Kaen Agriculture Journal 49(5) (2021), 1259–1267, p1262 Figure1; accepted null.

@@ -1,0 +1,19 @@
+{
+  "id": "AW-M03FZ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "P. Manoj Kumar, S. Arunthathi, S. Jeevan Prasanth, T. Aswin, A. Anish Antony, Deepak Daniel, D. Mohankumar, P. Nikhil Babu",
+  "source": "https://doi.org/10.1016/j.matpr.2020.12.506",
+  "publisher": "Materials Today: Proceedings 45(9) (2021), 7881–7884",
+  "rights": "Primary-source factual extraction only; exact reuse license unverified; no copied text or figures.",
+  "access": "2026-12-31 ICT",
+  "site": "Coimbatore",
+  "test_days": 3,
+  "gross_L_day": 0.98,
+  "reported_mL_kg_day": 98,
+  "average_radiation_W_m2": 780,
+  "conditional_implied_silica_kg": 10,
+  "conditional_three_day_L": 2.94,
+  "actual_power_and_lifetime": null,
+  "accepted": null
+}

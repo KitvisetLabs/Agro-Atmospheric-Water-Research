@@ -1,0 +1,43 @@
+{
+  "id": "AW-M04FG",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Dani Khoury, Maurice Millet, Thomas Weissenberger, Olivier Delhomme, Yasmine Jabali",
+  "source": "https://doi.org/10.1016/j.apr.2023.101958",
+  "publisher": "Atmospheric Pollution Research 15 (2024), 101958",
+  "rights": "Primary-source factual extraction only; exact reuse license unverified; no copied text or figures.",
+  "access": "2026-12-31 ICT",
+  "abstract_mirror": "https://hero.epa.gov/reference/12011139/",
+  "reported_events": 14,
+  "site_sample_counts": [
+    5,
+    5,
+    1,
+    4
+  ],
+  "sample_sum": 15,
+  "pH_range": [
+    6.5,
+    7.8
+  ],
+  "EC_uS_cm": [
+    53.3,
+    2210
+  ],
+  "Zn_ug_L": [
+    137.6,
+    349.7
+  ],
+  "Ni_ug_L": [
+    38.2,
+    585.5
+  ],
+  "TIC_site_uEq_L": [
+    3106.9,
+    4112.2,
+    4972.4,
+    5969.1
+  ],
+  "actual_AWG_assays": null,
+  "accepted": null
+}

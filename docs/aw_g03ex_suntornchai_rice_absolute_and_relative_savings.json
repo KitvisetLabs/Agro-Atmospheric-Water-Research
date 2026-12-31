@@ -1,0 +1,49 @@
+{
+  "id": "AW-G03EX",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Sujira Suntornchai, Khakhanang Ratananikom, Chanakan Prom-u-thai, Ayut Kongpun",
+  "source": "https://doi.org/10.14456/kaj.2021.112",
+  "publisher": "Khon Kaen Agriculture Journal 49(5) (2021), 1259–1267, p1262 Figure1",
+  "rights": "Primary-source factual extraction only; exact reuse license unverified; no copied text or figures.",
+  "access": "2026-12-31 ICT",
+  "pdf": "https://li01.tci-thaijo.org/index.php/agkasetkaj/article/download/252588/172816/#page=1",
+  "site": "Yang Talat, Kalasin",
+  "crop": "Chainat 1",
+  "soil": [
+    "clay",
+    "loam",
+    "loamy sand"
+  ],
+  "CF_m3_rai": [
+    1440,
+    1508.6,
+    1760
+  ],
+  "AWD_m3_rai": [
+    736.5,
+    718,
+    912.1
+  ],
+  "computed_savings_m3_rai": [
+    703.5,
+    790.6,
+    847.9
+  ],
+  "computed_saving_pct": [
+    48.854166666666664,
+    52.40620442794645,
+    48.17613636363636
+  ],
+  "reported_abstract_savings": [
+    703,
+    791,
+    848
+  ],
+  "average_yield_kg_rai_AWD_CF": [
+    458.3,
+    468.8
+  ],
+  "actual_AWG_delivery": null,
+  "accepted": null
+}

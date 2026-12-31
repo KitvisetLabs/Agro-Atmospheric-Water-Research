@@ -1,0 +1,18 @@
+{
+  "id": "AW-M02FV",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Xiaoyu Chen, Yiting Liang, Linjian Yin, Haifeng Cheng",
+  "source": "https://doi.org/10.1016/j.egyr.2024.10.007",
+  "publisher": "Energy Reports 12 (2024), 4004–4015",
+  "rights": "Publisher open access CC label; exact variant unverified; factual calculations only.",
+  "access": "2026-12-31 ICT",
+  "reported_cooling_gain_pct": 3.2,
+  "reported_power_decrease_pct": 3,
+  "reported_EER_improvement_pct": 6.8,
+  "conditional_ratio_of_averages": 1.0639175257731959,
+  "conditional_EER_gain_pct": 6.391752577319587,
+  "actual_return_water_L": null,
+  "actual_AWG_cost": null,
+  "accepted": null
+}
