@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "7f752239daeb0fb9731daff50bc664bad2244734",
-  "coverage": "1101 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "a70cedcb62f7ca0c31aeed40fe7ea683e53feb44",
+  "coverage": "1107 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -13453,6 +13453,84 @@
       ],
       "scripts": [
         "scripts/aw_g03ib_antonio_medina_pangola_main_effect_unit_residual.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01HK",
+      "program": "AW-M01",
+      "document": "docs/AW_M01HK_CUI_TITANIUM_FOG_FEED_BOUND.md",
+      "records": [
+        "docs/aw_m01hk_cui_titanium_fog_feed_bound.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01hk_cui_titanium_fog_feed_bound.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02HM",
+      "program": "AW-M02",
+      "document": "docs/AW_M02HM_ELSARRAG_COOLING_CAPACITY_NOT_WALL_ENERGY.md",
+      "records": [
+        "docs/aw_m02hm_elsarrag_cooling_capacity_not_wall_energy.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02hm_elsarrag_cooling_capacity_not_wall_energy.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03HQ",
+      "program": "AW-M03",
+      "document": "docs/AW_M03HQ_CHEN_ZWITTERIONIC_HYDROGEL_RELEASE_DENOMINATOR.md",
+      "records": [
+        "docs/aw_m03hq_chen_zwitterionic_hydrogel_release_denominator.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03hq_chen_zwitterionic_hydrogel_release_denominator.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04GX",
+      "program": "AW-M04",
+      "document": "docs/AW_M04GX_SUN_CLOUD_RAIN_PH_VOLUME_WEIGHTING.md",
+      "records": [
+        "docs/aw_m04gx_sun_cloud_rain_ph_volume_weighting.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04gx_sun_cloud_rain_ph_volume_weighting.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03IC",
+      "program": "AW-G03",
+      "document": "docs/AW_G03IC_SHEKHAR_RICE_CROP_FIELD_WUE_DENOMINATORS.md",
+      "records": [
+        "docs/aw_g03ic_shekhar_rice_crop_field_wue_denominators.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03ic_shekhar_rice_crop_field_wue_denominators.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03ID",
+      "program": "AW-G03",
+      "document": "docs/AW_G03ID_SAICHUER_PANGOLA_DLD_BILINGUAL_YIELD_CONTROL.md",
+      "records": [
+        "docs/aw_g03id_saichuer_pangola_dld_bilingual_yield_control.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03id_saichuer_pangola_dld_bilingual_yield_control.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -37535,6 +37613,155 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01hk_cui_titanium_fog_feed_bound.json",
+      "blob": "474a7b95fccb7216c2407a0dd5dda2ab72e815a3",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "reported_kg_m2_h",
+        "reported_fog_feed_ml_h",
+        "distance_cm",
+        "first_drop_s",
+        "reported_gain_percent",
+        "conditional_baselines",
+        "conditional_feed_only_area_bound_m2",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02hm_elsarrag_cooling_capacity_not_wall_energy.json",
+      "blob": "9229ca6ef8449eff10ff870b3ff4c0ffc156ee39",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "cooling_kw",
+        "reported_l_h_per_kw",
+        "reported_unit_l_h",
+        "computed_unit_l_h",
+        "reported_l_day_per_kw",
+        "conditional_l_day",
+        "conditional_hours_at_range",
+        "separate_solar_evaporation_l_min_m2",
+        "conditional_solar_evap_l_h_m2",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03hq_chen_zwitterionic_hydrogel_release_denominator.json",
+      "blob": "426f1e8847c4b60961b743e8b78e942dd12e094a",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "reported_uptake_g_per_g_hydrogel",
+        "rh_percent",
+        "reported_increase_percent",
+        "conditional_comparator_g_g",
+        "reported_desorb_fraction",
+        "reported_desorb_temp_C",
+        "reported_desorb_h",
+        "conditional_released_g_per_g_hydrogel",
+        "conditional_not_released_g_per_g_hydrogel",
+        "reported_trial_days",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04gx_sun_cloud_rain_ph_volume_weighting.json",
+      "blob": "6ec8bc5f6a2eccf63d0b3ae1b906533a6c5a94b9",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "cloud_samples",
+        "precip_events",
+        "cloud_vwm_pH",
+        "rain_vwm_pH",
+        "conditional_h_activity_ratio",
+        "reported_ammonium_cation_fraction",
+        "conditional_remaining_cation_fraction",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03ic_shekhar_rice_crop_field_wue_denominators.json",
+      "blob": "f7aba4d5cc20d6f795ec5b60beca5b4fbc2dd4a3",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "reported_awd_water_saving",
+        "reported_awd_yield_gain",
+        "conditional_equal_grain_ratio_envelope",
+        "reported_crop_wue_kg_ha_mm",
+        "reported_field_wue_kg_ha_mm",
+        "conditional_crop_kg_m3",
+        "conditional_field_kg_m3",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03id_saichuer_pangola_dld_bilingual_yield_control.json",
+      "blob": "62d60bc22f91dad9c7d39b8f269e2bd8a92a17c4",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "annual_DM_kg_rai",
+        "printed_DM_kg_rai",
+        "english_abstract_T2_kg_rai",
+        "conditional_means_kg_rai",
+        "conditional_T2_bilingual_gap_kg_rai",
+        "thai_abstract_bulk_Mg_m3",
+        "english_abstract_bulk_Mg_m3",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -40849,7 +41076,25 @@
     "scripts/aw_g03ia_islam_boro_matched_grain_water_control.test.mjs": "9b34a90084a4b5793355e5d8dba247b259246f8e",
     "docs/aw_g03ib_antonio_medina_pangola_main_effect_unit_residual.json": "a99a2e43b6f7f6390250a8cb8fd9d56e359517c0",
     "docs/AW_G03IB_ANTONIO_MEDINA_PANGOLA_MAIN_EFFECT_UNIT_RESIDUAL.md": "8cd947389130eb37c47f298ecea273ab23579995",
-    "scripts/aw_g03ib_antonio_medina_pangola_main_effect_unit_residual.test.mjs": "b6db266b29eb4abf5a0610e3202398df6de25fbc"
+    "scripts/aw_g03ib_antonio_medina_pangola_main_effect_unit_residual.test.mjs": "b6db266b29eb4abf5a0610e3202398df6de25fbc",
+    "docs/aw_m01hk_cui_titanium_fog_feed_bound.json": "474a7b95fccb7216c2407a0dd5dda2ab72e815a3",
+    "docs/AW_M01HK_CUI_TITANIUM_FOG_FEED_BOUND.md": "dabdc9e878151da58b23ee35ea5b647f2e0317ba",
+    "scripts/aw_m01hk_cui_titanium_fog_feed_bound.test.mjs": "19f0b88d4832f956daff679bf06ba99793a76e15",
+    "docs/aw_m02hm_elsarrag_cooling_capacity_not_wall_energy.json": "9229ca6ef8449eff10ff870b3ff4c0ffc156ee39",
+    "docs/AW_M02HM_ELSARRAG_COOLING_CAPACITY_NOT_WALL_ENERGY.md": "eaa3c38b230bb03283e114586150a3da35878ff3",
+    "scripts/aw_m02hm_elsarrag_cooling_capacity_not_wall_energy.test.mjs": "c746903dcb42315e2e0c92dbe027dfaceac525e1",
+    "docs/aw_m03hq_chen_zwitterionic_hydrogel_release_denominator.json": "426f1e8847c4b60961b743e8b78e942dd12e094a",
+    "docs/AW_M03HQ_CHEN_ZWITTERIONIC_HYDROGEL_RELEASE_DENOMINATOR.md": "adcd0e629d8be86822ebe4975c7dde3a06348ff9",
+    "scripts/aw_m03hq_chen_zwitterionic_hydrogel_release_denominator.test.mjs": "740eded331b3b65d041e036e176edf0ef1ab1773",
+    "docs/aw_m04gx_sun_cloud_rain_ph_volume_weighting.json": "6ec8bc5f6a2eccf63d0b3ae1b906533a6c5a94b9",
+    "docs/AW_M04GX_SUN_CLOUD_RAIN_PH_VOLUME_WEIGHTING.md": "a21c0633c892361e99c5f9bc1fe4734366a2c813",
+    "scripts/aw_m04gx_sun_cloud_rain_ph_volume_weighting.test.mjs": "f33cb9ac881ce36192859c099d9d82dead99ff54",
+    "docs/aw_g03ic_shekhar_rice_crop_field_wue_denominators.json": "f7aba4d5cc20d6f795ec5b60beca5b4fbc2dd4a3",
+    "docs/AW_G03IC_SHEKHAR_RICE_CROP_FIELD_WUE_DENOMINATORS.md": "d996876ce15afac4a3a418ddf3ad5bc05d965f68",
+    "scripts/aw_g03ic_shekhar_rice_crop_field_wue_denominators.test.mjs": "00cc892dbc2d25111f1e893d1780f26b8756c8c3",
+    "docs/aw_g03id_saichuer_pangola_dld_bilingual_yield_control.json": "62d60bc22f91dad9c7d39b8f269e2bd8a92a17c4",
+    "docs/AW_G03ID_SAICHUER_PANGOLA_DLD_BILINGUAL_YIELD_CONTROL.md": "72d1c4dd45005528c00ed1c2363fae5b9eb713c8",
+    "scripts/aw_g03id_saichuer_pangola_dld_bilingual_yield_control.test.mjs": "4971024024812a31b2aafe8514d7b26abb0a4ec6"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -41350,6 +41595,19 @@
     "special_applied_agriculture": [
       "AW-G03IA",
       "AW-G03IB"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r188": {
+    "original_machine": [
+      "AW-M01HK",
+      "AW-M02HM",
+      "AW-M03HQ",
+      "AW-M04GX"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03IC",
+      "AW-G03ID"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
