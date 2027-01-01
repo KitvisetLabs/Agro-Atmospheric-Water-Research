@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "22d30af7b0d189880166f17a174343c8bfaf415c",
-  "coverage": "1227 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "edcadd5dc3634e7c2d33741ecf3fbd40dd137ff8",
+  "coverage": "1233 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -15091,6 +15091,84 @@
       ],
       "scripts": [
         "scripts/aw_g03jr_luh_pangola_legume_persistence_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01IF",
+      "program": "AW-M01",
+      "document": "docs/AW_M01IF_ZHOU_COPPER_FOAM_DURABILITY_SCOPE.md",
+      "records": [
+        "docs/aw_m01if_zhou_copper_foam_durability_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01if_zhou_copper_foam_durability_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02IH",
+      "program": "AW-M02",
+      "document": "docs/AW_M02IH_ARDIANSYAH_COP_YIELD_DIVERGENCE.md",
+      "records": [
+        "docs/aw_m02ih_ardiansyah_cop_yield_divergence.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02ih_ardiansyah_cop_yield_divergence.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03IL",
+      "program": "AW-M03",
+      "document": "docs/AW_M03IL_LU_FOAMED_HYDROGEL_RELEASE_DISCREPANCY.md",
+      "records": [
+        "docs/aw_m03il_lu_foamed_hydrogel_release_discrepancy.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03il_lu_foamed_hydrogel_release_discrepancy.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04HS",
+      "program": "AW-M04",
+      "document": "docs/AW_M04HS_ALI_DELHI_SAMPLE_CAMPAIGN_SCOPE.md",
+      "records": [
+        "docs/aw_m04hs_ali_delhi_sample_campaign_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04hs_ali_delhi_sample_campaign_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03JS",
+      "program": "AW-G03",
+      "document": "docs/AW_G03JS_TANACHOTE_RICE_MULTI_INTERVENTION_SCOPE.md",
+      "records": [
+        "docs/aw_g03js_tanachote_rice_multi_intervention_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03js_tanachote_rice_multi_intervention_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03JT",
+      "program": "AW-G03",
+      "document": "docs/AW_G03JT_TIERNEY_PANGOLA_WET_HEATH_DRAINAGE_SCOPE.md",
+      "records": [
+        "docs/aw_g03jt_tierney_pangola_wet_heath_drainage_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03jt_tierney_pangola_wet_heath_drainage_scope.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -42268,6 +42346,162 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01if_zhou_copper_foam_durability_scope.json",
+      "blob": "7ef5deab0ca1bebe89a6f455bd1bd5a34bbb4063",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "enhancement_pct_approx",
+        "conditional_increment_ratio",
+        "conditional_of_baseline_ratio",
+        "uv_test_hours",
+        "qualified_annual_yield",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02ih_ardiansyah_cop_yield_divergence.json",
+      "blob": "2701aa8b324c7224191472dc80e187a2ab6d7e18",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "design_cop",
+        "actual_cop_avg",
+        "design_l_h",
+        "actual_l_day",
+        "reported_avg_l_h",
+        "measured_peak_l_h",
+        "actual_l_h",
+        "cop_ratio",
+        "yield_ratio",
+        "actual_wall_sec",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03il_lu_foamed_hydrogel_release_discrepancy.json",
+      "blob": "61f219f678915890a143fcf4817381e59ce7bacc",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "initial_uptake_g_g",
+        "released_g_g",
+        "reported_release_pct",
+        "conditional_release_pct",
+        "residual_pp",
+        "aux_kwh",
+        "solar_kwh",
+        "water_l",
+        "total_sec",
+        "aux_sec",
+        "qualified_cost",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04hs_ali_delhi_sample_campaign_scope.json",
+      "blob": "cb7e75add8cf2b04a2aad948624775a676028914",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "winter_sample_counts",
+        "total_samples",
+        "last_two_share",
+        "sample_airflow_m3_min",
+        "conditional_m3_h",
+        "qualified_water",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03js_tanachote_rice_multi_intervention_scope.json",
+      "blob": "e9cc8c2b2619c1de4c1b1a71c4a238fd8a23f0bb",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "farms",
+        "ghg_monitoring_farms",
+        "dp_ch4_co2e_t_ha",
+        "fp_ch4_co2e_t_ha",
+        "dp_n2o_co2e_t_ha",
+        "fp_n2o_co2e_t_ha",
+        "dp_yield_t_ha",
+        "fp_yield_t_ha",
+        "dp_total",
+        "fp_total",
+        "conditional_yield_scaled_reduction",
+        "actual_irrigation_m3",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03jt_tierney_pangola_wet_heath_drainage_scope.json",
+      "blob": "91d2ca326db50f04bc0090c90959070c466b21d4",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "observed_wet_period_rain_mm",
+        "reported_mean_multiple",
+        "conditional_mean_rain_mm",
+        "intended_n_kg_ha",
+        "actual_n_kg_ha",
+        "application_fraction",
+        "highest_stock_kg_dm_ha",
+        "lowest_stock_kg_dm_ha",
+        "cross_scope_ratio",
+        "actual_irrigation_m3",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -45960,7 +46194,25 @@
     "scripts/aw_g03jq_panomjan_rice_area_yield_baseline_scope.test.mjs": "43eb96bdecae39612ca76977d13f7ac7ce7a42a8",
     "docs/aw_g03jr_luh_pangola_legume_persistence_scope.json": "ec4d8c820758a4b1bdc651f9e8e9c49e42c14a52",
     "docs/AW_G03JR_LUH_PANGOLA_LEGUME_PERSISTENCE_SCOPE.md": "df7939a08f66ab3fafee148ef3200384694f9b41",
-    "scripts/aw_g03jr_luh_pangola_legume_persistence_scope.test.mjs": "778aa767ee31bce36891550173344c43f3b1af43"
+    "scripts/aw_g03jr_luh_pangola_legume_persistence_scope.test.mjs": "778aa767ee31bce36891550173344c43f3b1af43",
+    "docs/aw_m01if_zhou_copper_foam_durability_scope.json": "7ef5deab0ca1bebe89a6f455bd1bd5a34bbb4063",
+    "docs/AW_M01IF_ZHOU_COPPER_FOAM_DURABILITY_SCOPE.md": "cd5e7810eb967315dc8da971aa9504e655b6b500",
+    "scripts/aw_m01if_zhou_copper_foam_durability_scope.test.mjs": "313eaec267fc6e26f4586c04d32276d65ff25ebb",
+    "docs/aw_m02ih_ardiansyah_cop_yield_divergence.json": "2701aa8b324c7224191472dc80e187a2ab6d7e18",
+    "docs/AW_M02IH_ARDIANSYAH_COP_YIELD_DIVERGENCE.md": "5fb1604b295af26de5aa3f0fdaf11a1e1482a702",
+    "scripts/aw_m02ih_ardiansyah_cop_yield_divergence.test.mjs": "03f98630764e2f560ddae1018205de9c75d5befc",
+    "docs/aw_m03il_lu_foamed_hydrogel_release_discrepancy.json": "61f219f678915890a143fcf4817381e59ce7bacc",
+    "docs/AW_M03IL_LU_FOAMED_HYDROGEL_RELEASE_DISCREPANCY.md": "40d4a49f1e3f7f6b3d534ec24c72a2f6ef27abc8",
+    "scripts/aw_m03il_lu_foamed_hydrogel_release_discrepancy.test.mjs": "c5ffbc6b22b3e09971c855a99055cacd196c6926",
+    "docs/aw_m04hs_ali_delhi_sample_campaign_scope.json": "cb7e75add8cf2b04a2aad948624775a676028914",
+    "docs/AW_M04HS_ALI_DELHI_SAMPLE_CAMPAIGN_SCOPE.md": "cd31841e9e917013df59eb83d7fe65c2524ccfe9",
+    "scripts/aw_m04hs_ali_delhi_sample_campaign_scope.test.mjs": "250319f59caa62704ad300c70764b6b1f497daff",
+    "docs/aw_g03js_tanachote_rice_multi_intervention_scope.json": "e9cc8c2b2619c1de4c1b1a71c4a238fd8a23f0bb",
+    "docs/AW_G03JS_TANACHOTE_RICE_MULTI_INTERVENTION_SCOPE.md": "139b3f6b2eb7820875efc0194f671a8da2d9acba",
+    "scripts/aw_g03js_tanachote_rice_multi_intervention_scope.test.mjs": "d1b88d706eaa91738719d96fbb51f5d4416bc2a0",
+    "docs/aw_g03jt_tierney_pangola_wet_heath_drainage_scope.json": "91d2ca326db50f04bc0090c90959070c466b21d4",
+    "docs/AW_G03JT_TIERNEY_PANGOLA_WET_HEATH_DRAINAGE_SCOPE.md": "c7d2af9acd35d1c8ea9bf977d188ac737a680b68",
+    "scripts/aw_g03jt_tierney_pangola_wet_heath_drainage_scope.test.mjs": "f588d12369716c0812e9a63c4fb11081f59ef0ff"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -46739,6 +46991,19 @@
     "special_applied_agriculture": [
       "AW-G03JQ",
       "AW-G03JR"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r209": {
+    "original_machine": [
+      "AW-M01IF",
+      "AW-M02IH",
+      "AW-M03IL",
+      "AW-M04HS"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03JS",
+      "AW-G03JT"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
