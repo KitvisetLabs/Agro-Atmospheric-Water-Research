@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "dffb0369b6dfe584ea25e8c80b363ef51ff5eba9",
-  "coverage": "1287 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "0fb7c1e5efba16dc49c406f180de095ba267cad8",
+  "coverage": "1293 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -15871,6 +15871,84 @@
       ],
       "scripts": [
         "scripts/aw_g03kl_teitzel_pangola_seasonal_rain_site_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01IP",
+      "program": "AW-M01",
+      "document": "docs/AW_M01IP_ZHOU_SPIRAL_ARRAY_AND_PINNING_SCOPE.md",
+      "records": [
+        "docs/aw_m01ip_zhou_spiral_array_and_pinning_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01ip_zhou_spiral_array_and_pinning_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02IR",
+      "program": "AW-M02",
+      "document": "docs/AW_M02IR_GUTIERREZ_TEC_SAMPLE_CHRONOLOGY_DISCREPANCY.md",
+      "records": [
+        "docs/aw_m02ir_gutierrez_tec_sample_chronology_discrepancy.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02ir_gutierrez_tec_sample_chronology_discrepancy.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03IV",
+      "program": "AW-M03",
+      "document": "docs/AW_M03IV_WANG_TEXTILE_CYCLE_MASS_BASIS.md",
+      "records": [
+        "docs/aw_m03iv_wang_textile_cycle_mass_basis.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03iv_wang_textile_cycle_mass_basis.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04IC",
+      "program": "AW-M04",
+      "document": "docs/AW_M04IC_SAIKH_AIRBORNE_MICROBE_DENOMINATOR_SCOPE.md",
+      "records": [
+        "docs/aw_m04ic_saikh_airborne_microbe_denominator_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04ic_saikh_airborne_microbe_denominator_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03KM",
+      "program": "AW-G03",
+      "document": "docs/AW_G03KM_HAEFELE_RICE_STRESS_TRIAL_DENOMINATORS.md",
+      "records": [
+        "docs/aw_g03km_haefele_rice_stress_trial_denominators.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03km_haefele_rice_stress_trial_denominators.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03KN",
+      "program": "AW-G03",
+      "document": "docs/AW_G03KN_DUNSMORE_PANGOLA_DRAINAGE_AND_ROTATION_CONTEXT.md",
+      "records": [
+        "docs/aw_g03kn_dunsmore_pangola_drainage_and_rotation_context.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03kn_dunsmore_pangola_drainage_and_rotation_context.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -44545,6 +44623,170 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01ip_zhou_spiral_array_and_pinning_scope.json",
+      "blob": "8de5d3d6fe74596d8d6e03363cdf5ffec342d767",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "reported_g_cm2_h",
+        "normalized_kg_m2_h",
+        "reported_pinning_mg",
+        "conditional_reduction",
+        "array_side_count",
+        "array_count",
+        "array_g_h",
+        "conditional_g_h_per_rod",
+        "conditional_matched_equivalent_cm2",
+        "actual_projected_area_cm2",
+        "actual_field_tank_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02ir_gutierrez_tec_sample_chronology_discrepancy.json",
+      "blob": "197bfe92d976748c377e8a341a9125a0a7cf5467",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "gross_ml",
+        "reported_rows",
+        "interval_s",
+        "table_elapsed_s",
+        "conditional_span_s",
+        "conditional_rate_ml_h",
+        "conditional_table_span_residual_s",
+        "actual_raw_trace",
+        "actual_wall_kwh_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03iv_wang_textile_cycle_mass_basis.json",
+      "blob": "ac582b65654f2f78f27c2d3ee36586ffa3b62ade",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "rh_pct",
+        "uptake_g_g",
+        "daily_g",
+        "daily_g_g",
+        "conditional_mass_g",
+        "conditional_daily_vs_equilibrium_60",
+        "actual_cycle_count",
+        "actual_wall_energy",
+        "actual_qualified_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04ic_saikh_airborne_microbe_denominator_scope.json",
+      "blob": "4504add21885bb13c6195666f57b609e296bdea6",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "mean_prefog_cells_1e5_m3",
+        "mean_fog_cells_1e5_m3",
+        "mean_postfog_cells_1e5_m3",
+        "conditional_fog_vs_pre_pct",
+        "conditional_post_vs_fog_pct",
+        "typical_morning_1e5_m3",
+        "foggy_morning_1e5_m3",
+        "conditional_morning_ratio",
+        "actual_water_cells_ml",
+        "actual_viability",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03km_haefele_rice_stress_trial_denominators.json",
+      "blob": "840ae7fcd1a5c5014da5543b95a2338f32b97ff9",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "sites",
+        "rainfed_trials",
+        "substantial_stress_trials",
+        "stress_fraction",
+        "pk_observations",
+        "pk_significant",
+        "pk_fraction",
+        "annual_mean_rain_mm",
+        "conditional_annual_rain_l_rai",
+        "actual_crop_deficit_l",
+        "actual_awg_effect",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03kn_dunsmore_pangola_drainage_and_rotation_context.json",
+      "blob": "c4f7b95f9042de044074890cbf86be768c07305d",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "regional_mean_annual_rain_in",
+        "regional_rain_mm",
+        "conditional_rain_equiv_l_rai",
+        "initial_planted_acres",
+        "trial_acres",
+        "paddocks",
+        "conditional_mean_acres",
+        "grazed_days",
+        "rest_days",
+        "conditional_cycle_days",
+        "actual_effective_rain_l",
+        "actual_awg_crop_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -48417,7 +48659,25 @@
     "scripts/aw_g03kk_khunthasuvon_rice_irrigation_nutrient_interaction.test.mjs": "92bfcf041118875bdac1ba2a04ef7c18804b815f",
     "docs/aw_g03kl_teitzel_pangola_seasonal_rain_site_scope.json": "4589a7f81dc8a5510d71d2ee2aba712d73810937",
     "docs/AW_G03KL_TEITZEL_PANGOLA_SEASONAL_RAIN_SITE_SCOPE.md": "071570fcc04dba4bafdd1b954203feb905321885",
-    "scripts/aw_g03kl_teitzel_pangola_seasonal_rain_site_scope.test.mjs": "d6a2b5d4f0d6e71f7ae778992a6d89fad6d27cd4"
+    "scripts/aw_g03kl_teitzel_pangola_seasonal_rain_site_scope.test.mjs": "d6a2b5d4f0d6e71f7ae778992a6d89fad6d27cd4",
+    "docs/aw_m01ip_zhou_spiral_array_and_pinning_scope.json": "8de5d3d6fe74596d8d6e03363cdf5ffec342d767",
+    "docs/AW_M01IP_ZHOU_SPIRAL_ARRAY_AND_PINNING_SCOPE.md": "cc87593ef01dc3ac0c770bdceb65f53301f55b1a",
+    "scripts/aw_m01ip_zhou_spiral_array_and_pinning_scope.test.mjs": "5b935208f9046233fd23be0ea887c856e5012a5d",
+    "docs/aw_m02ir_gutierrez_tec_sample_chronology_discrepancy.json": "197bfe92d976748c377e8a341a9125a0a7cf5467",
+    "docs/AW_M02IR_GUTIERREZ_TEC_SAMPLE_CHRONOLOGY_DISCREPANCY.md": "d97031adbeff93460cfa18f7c80ea992fd0faeed",
+    "scripts/aw_m02ir_gutierrez_tec_sample_chronology_discrepancy.test.mjs": "f9429c65a2c6fbb62129fb33335a6d14a5043775",
+    "docs/aw_m03iv_wang_textile_cycle_mass_basis.json": "ac582b65654f2f78f27c2d3ee36586ffa3b62ade",
+    "docs/AW_M03IV_WANG_TEXTILE_CYCLE_MASS_BASIS.md": "e78336237b3638686ce5f2053f7458ea4fd7fcfa",
+    "scripts/aw_m03iv_wang_textile_cycle_mass_basis.test.mjs": "b002e775e2cebddd80453955608244c716fbdaf8",
+    "docs/aw_m04ic_saikh_airborne_microbe_denominator_scope.json": "4504add21885bb13c6195666f57b609e296bdea6",
+    "docs/AW_M04IC_SAIKH_AIRBORNE_MICROBE_DENOMINATOR_SCOPE.md": "469cf65fb44c0d8fe44e60aaad8c5fa6965038d4",
+    "scripts/aw_m04ic_saikh_airborne_microbe_denominator_scope.test.mjs": "655bcce1217335751ae0a500c3ffa6593d6a58e1",
+    "docs/aw_g03km_haefele_rice_stress_trial_denominators.json": "840ae7fcd1a5c5014da5543b95a2338f32b97ff9",
+    "docs/AW_G03KM_HAEFELE_RICE_STRESS_TRIAL_DENOMINATORS.md": "a9c840cccea1d6f1f41ef6d5b9fdc666c4d1934c",
+    "scripts/aw_g03km_haefele_rice_stress_trial_denominators.test.mjs": "2dc2d25a83525638351ba4bfd37b416b3026b6e8",
+    "docs/aw_g03kn_dunsmore_pangola_drainage_and_rotation_context.json": "c4f7b95f9042de044074890cbf86be768c07305d",
+    "docs/AW_G03KN_DUNSMORE_PANGOLA_DRAINAGE_AND_ROTATION_CONTEXT.md": "5620f0f2e28bfa37f30a6c48a4a8d42b92f9bb5a",
+    "scripts/aw_g03kn_dunsmore_pangola_drainage_and_rotation_context.test.mjs": "52b8a28dd347cafd31f09efc0417ab00ba0e3a2f"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -49326,6 +49586,19 @@
     "special_applied_agriculture": [
       "AW-G03KK",
       "AW-G03KL"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r219": {
+    "original_machine": [
+      "AW-M01IP",
+      "AW-M02IR",
+      "AW-M03IV",
+      "AW-M04IC"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03KM",
+      "AW-G03KN"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
