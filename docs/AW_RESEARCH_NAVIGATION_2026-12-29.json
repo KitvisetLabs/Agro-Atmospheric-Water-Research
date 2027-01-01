@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "1832a4039b103562debd12c1ef902b211b4a3236",
-  "coverage": "1569 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "4227c83464128ecabcae04920ece4b40dde051ee",
+  "coverage": "1575 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -19537,6 +19537,84 @@
       ],
       "scripts": [
         "scripts/aw_g03ob_queensland_emerald_lucerne_not_pangola.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01KK",
+      "program": "AW-M01",
+      "document": "docs/AW_M01KK_CARTER_FALDA_PHASE_AREA_DENOMINATOR.md",
+      "records": [
+        "docs/aw_m01kk_carter_falda_phase_area_denominator.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01kk_carter_falda_phase_area_denominator.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02KM",
+      "program": "AW-M02",
+      "document": "docs/AW_M02KM_SWANSON_RECIRCULATION_OUTPUT_ACCOUNTING.md",
+      "records": [
+        "docs/aw_m02km_swanson_recirculation_output_accounting.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02km_swanson_recirculation_output_accounting.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03KQ",
+      "program": "AW-M03",
+      "document": "docs/AW_M03KQ_TSYMERMAN_SECONDARY_CAPTURE_SCOPE.md",
+      "records": [
+        "docs/aw_m03kq_tsymerman_secondary_capture_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03kq_tsymerman_secondary_capture_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04JX",
+      "program": "AW-M04",
+      "document": "docs/AW_M04JX_LAMMEL_VOSGES_ACIDITY_COMPONENT_SCOPE.md",
+      "records": [
+        "docs/aw_m04jx_lammel_vosges_acidity_component_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04jx_lammel_vosges_acidity_component_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03OC",
+      "program": "AW-G03",
+      "document": "docs/AW_G03OC_TALUKDER_RICE_ARSENIC_IRRIGATION_SCOPE.md",
+      "records": [
+        "docs/aw_g03oc_talukder_rice_arsenic_irrigation_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03oc_talukder_rice_arsenic_irrigation_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03OD",
+      "program": "AW-G03",
+      "document": "docs/AW_G03OD_QUEENSLAND_URANNAH_PROPOSAL_AREA_SCOPE.md",
+      "records": [
+        "docs/aw_g03od_queensland_urannah_proposal_area_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03od_queensland_urannah_proposal_area_scope.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -55893,6 +55971,180 @@
         "actual_lcow"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01kk_carter_falda_phase_area_denominator.json",
+      "blob": "73549d2fe5fbf403a6373e0c37f0a112f9972ffd",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "reported_before_l_day",
+        "reported_after_l_day",
+        "added_collectors",
+        "added_m2_each",
+        "conditional_increment_l_m2_day",
+        "reported_initial_collectors",
+        "reported_intro_total_collectors",
+        "conditional_phase_sum",
+        "actual_matched_increment",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02km_swanson_recirculation_output_accounting.json",
+      "blob": "7726be356bf2e817f93071b866a9d244649ef54c",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "synthetic_new_condensate_l",
+        "synthetic_to_bath_l",
+        "synthetic_bath_opening_l",
+        "synthetic_bath_closing_l",
+        "conditional_external_output_l",
+        "actual_product_volume",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03kq_tsymerman_secondary_capture_scope.json",
+      "blob": "297d361cb6dbaa8bcb3161bbe1afeed28e14a8ba",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "synthetic_primary_g",
+        "synthetic_vented_g",
+        "synthetic_secondary_fraction",
+        "conditional_secondary_g",
+        "conditional_combined_g",
+        "conditional_remaining_g",
+        "actual_secondary_yield",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04jx_lammel_vosges_acidity_component_scope.json",
+      "blob": "0cefd47f77d73eeaae8f182026912a1df04ef9e8",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "author_abstract_archive",
+        "source_event_hours",
+        "source_ph_range",
+        "conditional_max_min_H_activity_ratio",
+        "source_avg_organic_acidity_fraction",
+        "conditional_complement",
+        "actual_titratable_acidity",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03oc_talukder_rice_arsenic_irrigation_scope.json",
+      "blob": "c34683d68e5bd8445cfbaf47674d98c5ac342d54",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "source_grain_as_ppm",
+        "source_straw_as_ppm",
+        "conditional_ratio_grain",
+        "conditional_ratio_straw",
+        "source_boro_irrigation_reduction_pct",
+        "source_aman_irrigation_reduction_pct",
+        "actual_as_water_concentration",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03od_queensland_urannah_proposal_area_scope.json",
+      "blob": "ebaf0e825e330bf0b7a7d78235b35a5ba203d300",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "source_potential_acres_upper",
+        "m2_acre",
+        "conditional_area_rai",
+        "scope_crop_list",
+        "actual_pangola_area_rai",
+        "actual_rice_area_rai",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -60611,7 +60863,25 @@
     "scripts/aw_g03oa_chakravorty_rice_rct_price_baseline.test.mjs": "7fdecc9b55bfc2afd4d5a4b7fbbd9da98976fa4c",
     "docs/aw_g03ob_queensland_emerald_lucerne_not_pangola.json": "f825c4d5fd32efa498fb59e9ddacdca24d814fd4",
     "docs/AW_G03OB_QUEENSLAND_EMERALD_LUCERNE_NOT_PANGOLA.md": "95e2331d08655f2cf7837f9ab7015ff6c5a70923",
-    "scripts/aw_g03ob_queensland_emerald_lucerne_not_pangola.test.mjs": "dc6c292c0bd0fbb4817fefa03c7468fb22e1d4f3"
+    "scripts/aw_g03ob_queensland_emerald_lucerne_not_pangola.test.mjs": "dc6c292c0bd0fbb4817fefa03c7468fb22e1d4f3",
+    "docs/aw_m01kk_carter_falda_phase_area_denominator.json": "73549d2fe5fbf403a6373e0c37f0a112f9972ffd",
+    "docs/AW_M01KK_CARTER_FALDA_PHASE_AREA_DENOMINATOR.md": "7af1c3415c3f058bf1a0c09dc4461669ea83a7b3",
+    "scripts/aw_m01kk_carter_falda_phase_area_denominator.test.mjs": "ad71fc4330ab94b88ec66944e772d0728febb322",
+    "docs/aw_m02km_swanson_recirculation_output_accounting.json": "7726be356bf2e817f93071b866a9d244649ef54c",
+    "docs/AW_M02KM_SWANSON_RECIRCULATION_OUTPUT_ACCOUNTING.md": "273585672828d12e322724b7bc364e6154d490ed",
+    "scripts/aw_m02km_swanson_recirculation_output_accounting.test.mjs": "5483869a8c9c9a9361b2ef41d723799c3e2ea91e",
+    "docs/aw_m03kq_tsymerman_secondary_capture_scope.json": "297d361cb6dbaa8bcb3161bbe1afeed28e14a8ba",
+    "docs/AW_M03KQ_TSYMERMAN_SECONDARY_CAPTURE_SCOPE.md": "2b55ac736420244525e299b3f797dda9939946f7",
+    "scripts/aw_m03kq_tsymerman_secondary_capture_scope.test.mjs": "62cb2db846d8b27887a1c09596f55a361e90c9a0",
+    "docs/aw_m04jx_lammel_vosges_acidity_component_scope.json": "0cefd47f77d73eeaae8f182026912a1df04ef9e8",
+    "docs/AW_M04JX_LAMMEL_VOSGES_ACIDITY_COMPONENT_SCOPE.md": "4fe644c43eb6fd9c3c6c4c3b1ce99b66864fa4f5",
+    "scripts/aw_m04jx_lammel_vosges_acidity_component_scope.test.mjs": "1c3e5214f7c961ca385159730097784be23f204a",
+    "docs/aw_g03oc_talukder_rice_arsenic_irrigation_scope.json": "c34683d68e5bd8445cfbaf47674d98c5ac342d54",
+    "docs/AW_G03OC_TALUKDER_RICE_ARSENIC_IRRIGATION_SCOPE.md": "82c4647b174ba36dfad0b158791ad0065f32bded",
+    "scripts/aw_g03oc_talukder_rice_arsenic_irrigation_scope.test.mjs": "2f47c520a77b36bc0d897fd256a551ad2bc66682",
+    "docs/aw_g03od_queensland_urannah_proposal_area_scope.json": "ebaf0e825e330bf0b7a7d78235b35a5ba203d300",
+    "docs/AW_G03OD_QUEENSLAND_URANNAH_PROPOSAL_AREA_SCOPE.md": "ace2bf85a5e6f8692366c1e50e70d901182a9297",
+    "scripts/aw_g03od_queensland_urannah_proposal_area_scope.test.mjs": "9b684c6af53244100d1ba84940e1c8dbc00f5fac"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -62162,6 +62432,19 @@
     "special_applied_agriculture": [
       "AW-G03OA",
       "AW-G03OB"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r266": {
+    "original_machine": [
+      "AW-M01KK",
+      "AW-M02KM",
+      "AW-M03KQ",
+      "AW-M04JX"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03OC",
+      "AW-G03OD"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
