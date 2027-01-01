@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "2525f64366d75d7a9fda0ae1488f4b6ab8fa4161",
-  "coverage": "1275 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "231ef1e9c367c3e685a82d58e67af9802ce950c7",
+  "coverage": "1281 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -15715,6 +15715,84 @@
       ],
       "scripts": [
         "scripts/aw_g03kh_laredo_pangola_initial_regrowth_water_equivalent.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01IN",
+      "program": "AW-M01",
+      "document": "docs/AW_M01IN_WANG_DROPLET_JUMPING_RELATIVE_BOUND.md",
+      "records": [
+        "docs/aw_m01in_wang_droplet_jumping_relative_bound.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01in_wang_droplet_jumping_relative_bound.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02IP",
+      "program": "AW-M02",
+      "document": "docs/AW_M02IP_CHAVEZ_PELTIER_ENERGY_UNIT_AMBIGUITY.md",
+      "records": [
+        "docs/aw_m02ip_chavez_peltier_energy_unit_ambiguity.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02ip_chavez_peltier_energy_unit_ambiguity.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03IT",
+      "program": "AW-M03",
+      "document": "docs/AW_M03IT_WANG_MULTICYCLE_AREAL_MASS_CROSSCHECK.md",
+      "records": [
+        "docs/aw_m03it_wang_multicycle_areal_mass_crosscheck.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03it_wang_multicycle_areal_mass_crosscheck.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04IA",
+      "program": "AW-M04",
+      "document": "docs/AW_M04IA_BREUER_FOG_ALIQUOT_TIME_HETEROGENEITY.md",
+      "records": [
+        "docs/aw_m04ia_breuer_fog_aliquot_time_heterogeneity.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04ia_breuer_fog_aliquot_time_heterogeneity.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03KI",
+      "program": "AW-G03",
+      "document": "docs/AW_G03KI_BOLING_RICE_YIELD_GAP_MODEL_SCOPE.md",
+      "records": [
+        "docs/aw_g03ki_boling_rice_yield_gap_model_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03ki_boling_rice_yield_gap_model_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03KJ",
+      "program": "AW-G03",
+      "document": "docs/AW_G03KJ_VARELA_PANGOLA_ESTABLISHMENT_DENSITY_CONFOUND.md",
+      "records": [
+        "docs/aw_g03kj_varela_pangola_establishment_density_confound.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03kj_varela_pangola_establishment_density_confound.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -44087,6 +44165,156 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01in_wang_droplet_jumping_relative_bound.json",
+      "blob": "2f8425039f5642804c3d3f20df00b28971b99fcb",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "reported_improvement_times_lower",
+        "strict_lower",
+        "scenario_control_ml",
+        "scenario_conservative_ratio_bound_ml",
+        "scenario_increment_lower_ml",
+        "actual_control_ml",
+        "actual_device_yield_ml",
+        "actual_wall_kwh_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02ip_chavez_peltier_energy_unit_ambiguity.json",
+      "blob": "6c0dae973c7f493d198e984741e9a4338d0885a2",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "hours",
+        "reported_wh",
+        "gross_ml",
+        "conditional_wh_per_ml",
+        "conditional_if_values_average_w_kwh_l",
+        "table_header_ratio_unit",
+        "actual_wall_kwh_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03it_wang_multicycle_areal_mass_crosscheck.json",
+      "blob": "17d2015af06dc72a85b5fb42194f4ffd2b9d48f7",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "reported_g_g_day",
+        "reported_l_m2_day",
+        "conditional_mass_kg_m2",
+        "conditional_10m2_l_day",
+        "conditional_10m2_mass_kg",
+        "simulated_c",
+        "actual_field_l",
+        "actual_qualified_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04ia_breuer_fog_aliquot_time_heterogeneity.json",
+      "blob": "a3c23699aaf651d9bbb9915ebdcbdf30de331752",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "aliquot_ml",
+        "median_seconds",
+        "conditional_median_collect_ml_h",
+        "traditional_interval_min",
+        "conditional_frequency_ratio",
+        "event_median_seconds",
+        "event_median_wind_m_s",
+        "conditional_advective_m",
+        "actual_bulk_delivered_water_l",
+        "potability",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03ki_boling_rice_yield_gap_model_scope.json",
+      "blob": "16093c96f9bc792508f1ed532e0c6dbaf26e89cc",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "modeled_gap_mg_ha",
+        "modeled_n_gap_mg_ha",
+        "modeled_water_gap_mg_ha",
+        "conditional_residual_mg_ha",
+        "water_gap_kg_rai",
+        "overall_gap_kg_rai",
+        "n_gap_kg_rai",
+        "actual_deficit_l",
+        "actual_awg_marginal_kg_rai",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03kj_varela_pangola_establishment_density_confound.json",
+      "blob": "f2b09564a4c1889600fb895ecc2690ed8a4a156b",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "square_spacing_m",
+        "conditional_positions_m2",
+        "conditional_positions_rai",
+        "density_ratio",
+        "actual_surviving_plants",
+        "actual_crop_irrigation_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -47923,7 +48151,25 @@
     "scripts/aw_g03kg_miyagawa_rice_supplemental_area_and_yield_scope.test.mjs": "ee36fcfa633df83cfa3956fe40d76f632e2c8077",
     "docs/aw_g03kh_laredo_pangola_initial_regrowth_water_equivalent.json": "9473c9f7e4785902dd1baeb2041fd49bd5218f0f",
     "docs/AW_G03KH_LAREDO_PANGOLA_INITIAL_REGROWTH_WATER_EQUIVALENT.md": "ae3847f3f35b352c65d5e534dcfbbe8323b2a78e",
-    "scripts/aw_g03kh_laredo_pangola_initial_regrowth_water_equivalent.test.mjs": "c4fc6359ae1c142e340c855bedb93606470e955f"
+    "scripts/aw_g03kh_laredo_pangola_initial_regrowth_water_equivalent.test.mjs": "c4fc6359ae1c142e340c855bedb93606470e955f",
+    "docs/aw_m01in_wang_droplet_jumping_relative_bound.json": "2f8425039f5642804c3d3f20df00b28971b99fcb",
+    "docs/AW_M01IN_WANG_DROPLET_JUMPING_RELATIVE_BOUND.md": "1bd8c08d2bf3e673cdcc5daa906dffe907c52a24",
+    "scripts/aw_m01in_wang_droplet_jumping_relative_bound.test.mjs": "100ba6bc256afcb3ab313a8bbafe74f40e42c797",
+    "docs/aw_m02ip_chavez_peltier_energy_unit_ambiguity.json": "6c0dae973c7f493d198e984741e9a4338d0885a2",
+    "docs/AW_M02IP_CHAVEZ_PELTIER_ENERGY_UNIT_AMBIGUITY.md": "9ab28f9fb39b1fa5666ccc935f7205433440ea61",
+    "scripts/aw_m02ip_chavez_peltier_energy_unit_ambiguity.test.mjs": "6151bf9c836fdd6505d5deef00761cdc1bbcf320",
+    "docs/aw_m03it_wang_multicycle_areal_mass_crosscheck.json": "17d2015af06dc72a85b5fb42194f4ffd2b9d48f7",
+    "docs/AW_M03IT_WANG_MULTICYCLE_AREAL_MASS_CROSSCHECK.md": "15097baaab65771f85d1d4b536f0ee78e31eefc2",
+    "scripts/aw_m03it_wang_multicycle_areal_mass_crosscheck.test.mjs": "87ef3f1b115b4e3df3a882493da395747871295a",
+    "docs/aw_m04ia_breuer_fog_aliquot_time_heterogeneity.json": "a3c23699aaf651d9bbb9915ebdcbdf30de331752",
+    "docs/AW_M04IA_BREUER_FOG_ALIQUOT_TIME_HETEROGENEITY.md": "aa1f49efc1cf3d93d4248e43c926f1f92d4f099b",
+    "scripts/aw_m04ia_breuer_fog_aliquot_time_heterogeneity.test.mjs": "129d06ca7266c9326bb32ea0070caa5a4b3a8b69",
+    "docs/aw_g03ki_boling_rice_yield_gap_model_scope.json": "16093c96f9bc792508f1ed532e0c6dbaf26e89cc",
+    "docs/AW_G03KI_BOLING_RICE_YIELD_GAP_MODEL_SCOPE.md": "c5f228a6bc2995672e4e9cb23b1ef116487bc1ee",
+    "scripts/aw_g03ki_boling_rice_yield_gap_model_scope.test.mjs": "bfcf3f3d633e4b0175e19e922882066470123e38",
+    "docs/aw_g03kj_varela_pangola_establishment_density_confound.json": "f2b09564a4c1889600fb895ecc2690ed8a4a156b",
+    "docs/AW_G03KJ_VARELA_PANGOLA_ESTABLISHMENT_DENSITY_CONFOUND.md": "5c246fd9740bca117786d7f80346083dee79cbe1",
+    "scripts/aw_g03kj_varela_pangola_establishment_density_confound.test.mjs": "2187a570e0e67eb9c29c58bc692334b665eea2bf"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -48806,6 +49052,19 @@
     "special_applied_agriculture": [
       "AW-G03KG",
       "AW-G03KH"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r217": {
+    "original_machine": [
+      "AW-M01IN",
+      "AW-M02IP",
+      "AW-M03IT",
+      "AW-M04IA"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03KI",
+      "AW-G03KJ"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
