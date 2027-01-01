@@ -2735,3 +2735,12 @@ Four original machine source packets and two additional agricultural service pac
 - [AW-M04KK](docs/AW_M04KK_KANG_NANJING_LOG_PH_SPREAD.md) — original_machine; Acta Meteorologica Sinica 2017 DOI10.11676/qxxb2017.022 author abstract; accepted null.
 - [AW-G03PC](docs/AW_G03PC_RAHMAN_RICE_GRAIN_FRACTION_WATER_QUALITY_CONTROL.md) — special_applied_agriculture; Chemosphere 2007 DOI10.1016/j.chemosphere.2007.05.044 author abstract; accepted null.
 - [AW-G03PD](docs/AW_G03PD_WHITNEY_PANGOLA_FOLIAGE_SAMPLING_CONTROL.md) — special_applied_agriculture; University Hawaii Agricultural Experiment Station author abstract compilation, Agronomy Journal 1974 66:334–336 DOI10.2134/agronj1974.00021962006600020044x; accepted null.
+
+### R280 — independent machine and applied agricultural source gates
+Four original machine source packets and two additional agricultural service packets; separate evidence and acceptance null. R163/R226 corrections, G03EK, owner ethics links and historical discrepancy holds retained. R271 Rosenthal/Burkard unresolved; R272/R273 Suau original laboratory report inaccessible; R276 Chou Table3/prose and Rivera acre/cuerda scope held unchanged; R279 Rahman grain fraction prose/numeric contradiction retained.
+- [AW-M01KY](docs/AW_M01KY_GABRIEL_GRUNOW_ZERO_VS_FOGDRIP_EVENTS.md) — original_machine; Atmospheric Research 87 (2008) 338–351 DOI10.1016/j.atmosres.2007.11.014 Table1 printed p342; accepted null.
+- [AW-M02LA](docs/AW_M02LA_ANDERSON_DISPENSING_SERVICE_AUXILIARY_COST.md) — original_machine; US7272947B2 inventor disclosure Figs17–21, lines describing separate heat pump & UV; accepted null.
+- [AW-M03LE](docs/AW_M03LE_ELLSWORTH_CLAIM_UPTAKE_WINDOW_DENOMINATOR.md) — original_machine; US20110232485A1 claim2 2011-09-29; accepted null.
+- [AW-M04KL](docs/AW_M04KL_POLKOWSKA_AIRCRAFT_CLOUD_ANALYTE_PANEL_SCOPE.md) — original_machine; J Environmental Quality 43 (2014) 328–337 DOI10.2134/jeq2013.05.0172 author abstract; accepted null.
+- [AW-G03PE](docs/AW_G03PE_GARNIER_RICE_TIME_RESOLVED_ARSENIC_SCOPE.md) — special_applied_agriculture; Science of the Total Environment 408 (2010) 4185–4193 DOI10.1016/j.scitotenv.2010.05.019 author abstract; accepted null.
+- [AW-G03PF](docs/AW_G03PF_WHITNEY_GREEN_MIXED_PANGOLA_YIELD_DENOMINATOR.md) — special_applied_agriculture; Hawaii Agricultural Experiment Station author abstract compilation; Agronomy Journal 1969 61:741–746; accepted null.

@@ -1,0 +1,35 @@
+{
+  "id": "AW-M03LE",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Joseph Ellsworth",
+  "source": "https://patents.google.com/patent/US20110232485A1/en",
+  "publisher": "US20110232485A1 claim2 2011-09-29",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-02 ICT",
+  "partition": "original_machine",
+  "claim_first_hour_weight_fraction": [
+    0.2,
+    0.7
+  ],
+  "claim_ten_hour_weight_fraction": [
+    1.2,
+    3.5
+  ],
+  "conditional_dry_sheet_kg": 2,
+  "conditional_1h_uptake_kg": [
+    0.4,
+    1.4
+  ],
+  "conditional_10h_uptake_kg": [
+    2.4,
+    7
+  ],
+  "actual_recovery_kg": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

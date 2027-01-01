@@ -1,0 +1,28 @@
+{
+  "id": "AW-M04KL",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Ż Polkowska, M Błaś, D Lech and J Namieśnik",
+  "source": "https://pubmed.ncbi.nlm.nih.gov/25602567/",
+  "publisher": "J Environmental Quality 43 (2014) 328–337 DOI10.2134/jeq2013.05.0172 author abstract",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-02 ICT",
+  "partition": "original_machine",
+  "cloud_classes": [
+    "cumulus",
+    "stratus",
+    "stratocumulus"
+  ],
+  "named_anion_n": 5,
+  "named_cation_n": 6,
+  "synthetic_samples_per_class": 2,
+  "conditional_named_ion_slots": 66,
+  "trace_metal_count": null,
+  "actual_laboratory_sample_count": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}
