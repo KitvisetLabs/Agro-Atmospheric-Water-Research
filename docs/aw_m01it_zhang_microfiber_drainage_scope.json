@@ -1,0 +1,20 @@
+{
+  "id": "AW-M01IT",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Qiuting Zhang, Gaojian Lin, Jie Yin",
+  "source": "https://pubs.rsc.org/en/content/getauthorversionpdf/c8sm01688g#page=13",
+  "publisher": "Soft Matter 14 (2018), 8276–8283, DOI:10.1039/C8SM01688G, author manuscript §3.4 Fig6",
+  "rights": "Copyrighted primary publication; factual citation and independent arithmetic only; no source figures, tables, or article prose reproduced.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "duration_min": 5,
+  "coated_horizontal_lower_ul": 134,
+  "coated_tilted_ul": 320,
+  "conditional_ratio_upper": 2.388059701492537,
+  "source_reported_increase_pct": 158,
+  "conditional_increase_upper_pct": 138.8059701492537,
+  "tilt_deg": 5,
+  "actual_area_yield": null,
+  "accepted": null
+}

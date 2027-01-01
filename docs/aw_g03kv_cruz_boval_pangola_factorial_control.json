@@ -1,0 +1,27 @@
+{
+  "id": "AW-G03KV",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "P. Cruz, M. Boval",
+  "source": "https://uknowledge.uky.edu/igc/19/6/1/",
+  "publisher": "International Grassland Congress XIX, 2001, ID06-01; methods II/figure2 from authors' proceedings text",
+  "rights": "Archived primary research; reuse license unverified; factual paraphrase and calculation only.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "experiments": 2,
+  "pangola_experiment_year": 1996,
+  "regrowth_days": [
+    14,
+    21,
+    28
+  ],
+  "nitrogen_levels": 2,
+  "water_levels": 2,
+  "conditional_combinations": 12,
+  "measurements_per_species_date_treatment": 9,
+  "conditional_pet_mm_day": 5,
+  "conditional_pet_l_rai_day": 8000,
+  "actual_pangola_awg_water": null,
+  "accepted": null,
+  "primary_text_mirror": "https://www.academia.edu/145346905/Nitrogen_or_water_limitation_to_grassland_growth_during_a_moderate_dry_season_in_the_humid_tropics"
+}

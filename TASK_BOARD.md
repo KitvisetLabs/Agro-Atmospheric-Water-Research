@@ -2222,3 +2222,12 @@ Four original machine evidence packets and two additional agricultural service p
 - [AW-M04IF](docs/AW_M04IF_HERCKES_RADIATION_FOG_IONS.md) — original_machine; Water, Air, and Soil Pollution 181 (2007),65–75, DOI:10.1007/s11270-006-9276-x; accepted null.
 - [AW-G03KS](docs/AW_G03KS_ISUWAN_RICE_POT_VISUAL_CONTROL.md) — special_applied_agriculture; Journal of Agri. Research & Extension 40(3) (2023), 34–42, Table 3 printed p39; accepted null.
 - [AW-G03KT](docs/AW_G03KT_KHUAMANGKORN_PANGOLA_SEASON_SERVICE.md) — special_applied_agriculture; Thailand DLD Annual Research Report 2008 pp128–143, Saraburi field-survey and adoption study; accepted null.
+
+### R223 — independent machine and applied agricultural source gates
+Four original machine evidence packets and two additional agricultural service packets, no duplication; each retains separate evidence and acceptance null. R163 correction and historical discrepancies remain.
+- [AW-M01IT](docs/AW_M01IT_ZHANG_MICROFIBER_DRAINAGE_SCOPE.md) — original_machine; Soft Matter 14 (2018), 8276–8283, DOI:10.1039/C8SM01688G, author manuscript §3.4 Fig6; accepted null.
+- [AW-M02IV](docs/AW_M02IV_KHOLODKOV_SOLAR_COOLING_EFFICIENCY.md) — original_machine; Eastern-European Journal of Enterprise Technologies 3(8) (2018), 41–51 DOI:10.15587/1729-4061.2018.133643; accepted null.
+- [AW-M03IZ](docs/AW_M03IZ_LIU_HYBRID_SORPTION_RELEASE.md) — original_machine; Small 21 (2025), e09128, DOI:10.1002/smll.202509128; accepted null.
+- [AW-M04IG](docs/AW_M04IG_MOORE_LOW_LWC_SAMPLING_BOUND.md) — original_machine; Atmospheric Environment 38 (2004),1403–1415, DOI:10.1016/j.atmosenv.2003.12.014; accepted null.
+- [AW-G03KU](docs/AW_G03KU_CHAENGSPUI_RICEBERRY_RAIN_SPLIT.md) — special_applied_agriculture; Royal Irrigation Department organic Riceberry trial 2015–16, Phitsanulok, Table3 p6; accepted null.
+- [AW-G03KV](docs/AW_G03KV_CRUZ_BOVAL_PANGOLA_FACTORIAL_CONTROL.md) — special_applied_agriculture; International Grassland Congress XIX, 2001, ID06-01; methods II/figure2 from authors' proceedings text; accepted null.

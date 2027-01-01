@@ -1,0 +1,20 @@
+{
+  "id": "AW-M03IZ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Yue Liu, Ye Tian, Wenqing Cao, Shuaiheng Zhao, Yingqi Qiu, Weishi Wang, Lin Feng",
+  "source": "https://onlinelibrary.wiley.com/doi/10.1002/smll.202509128?af=R",
+  "publisher": "Small 21 (2025), e09128, DOI:10.1002/smll.202509128",
+  "rights": "Copyrighted primary publication; factual citation and independent arithmetic only; no source figures, tables, or article prose reproduced.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "uptake_30rh_g_g": 1.14,
+  "uptake_fraction_38rh": 0.9,
+  "uptake_hours_38rh": 4,
+  "desorption_fraction": 0.9,
+  "desorption_minutes": 30,
+  "conditional_released_g_g": 1.026,
+  "daily_l_kg": 6.74,
+  "actual_water_cost": null,
+  "accepted": null
+}

@@ -1,0 +1,18 @@
+{
+  "id": "AW-M02IV",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Andrey Kholodkov, Eugeniy Osadchuk, Alexandr Titlov, Irina Boshkova, Nataliya Zhihareva",
+  "source": "https://journals.uran.ua/eejet/article/view/133643",
+  "publisher": "Eastern-European Journal of Enterprise Technologies 3(8) (2018), 41–51 DOI:10.15587/1729-4061.2018.133643",
+  "rights": "CC BY 4.0 source; factual citation and independent arithmetic only.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "reported_base_efficiency_pct": 18,
+  "reported_prospective_efficiency_pct": 36,
+  "delta_percentage_points": 18,
+  "conditional_efficiency_ratio": 2,
+  "conditional_energy_ratio": 0.5,
+  "actual_liter_sec": null,
+  "accepted": null
+}
