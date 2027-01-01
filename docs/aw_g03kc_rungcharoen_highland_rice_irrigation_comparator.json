@@ -1,0 +1,37 @@
+{
+  "id": "AW-G03KC",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Janjira Rungcharoen, Siripong Hungsprueg, Suthat Pleumpanya, Nuttaya Suriyawong, Sathit Mitharn, Sirode Prakunhungsit and Boonlue Kachenchart",
+  "source": "https://www.tropentag.de/2016/abstracts/links/Rungcharoen_jqsnHFYO.pdf#page=1",
+  "publisher": "Tropentag 2016 Vienna, primary conference abstract, Chiang Mai 2014–15",
+  "rights": "Factual paraphrase and original arithmetic only; reuse license not confirmed.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "years": [
+    2014,
+    2015
+  ],
+  "nonflood_irrig_m3_ha": [
+    4504,
+    9015
+  ],
+  "flood_irrig_m3_ha": [
+    6947,
+    20462
+  ],
+  "nonflood_yield_kg_ha": [
+    3925,
+    4581
+  ],
+  "flood_yield_kg_ha": [
+    3600,
+    4147
+  ],
+  "ratio_irrig": [
+    0.6483374118324456,
+    0.4405727690352849
+  ],
+  "actual_awg_l": null,
+  "accepted": null
+}

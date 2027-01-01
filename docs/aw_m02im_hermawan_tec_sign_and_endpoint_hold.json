@@ -1,0 +1,30 @@
+{
+  "id": "AW-M02IM",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Irwan Hermawan",
+  "source": "https://repository.mercubuana.ac.id/93797/",
+  "publisher": "Universitas Mercu Buana Jakarta S1 thesis (2025), public author abstract",
+  "rights": "Factual paraphrase and original arithmetic only; reuse license not confirmed.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "min_ml": 5.1,
+  "max_ml": 13.9,
+  "reported_h": 1,
+  "reported_cop": [
+    -0.85,
+    -0.79
+  ],
+  "specific_ml_h_w_low": 0.119,
+  "specific_ml_h_w_high": [
+    0.167,
+    0.168
+  ],
+  "conditional_low_kwh_l": 8.403361344537815,
+  "conditional_high_kwh_l": [
+    5.952380952380952,
+    5.988023952095808
+  ],
+  "full_wall": null,
+  "accepted": null
+}

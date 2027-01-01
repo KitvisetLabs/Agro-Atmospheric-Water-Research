@@ -1,0 +1,23 @@
+{
+  "id": "AW-G03KD",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "J. Vélez Santiago, in Oscar D. Ramirez (report lead), University of Puerto Rico Agricultural Experiment Station",
+  "source": "https://www.ars.usda.gov/ARSUserFiles/60460000/S9documents/minutes/S9TCM_1980.pdf#page=50",
+  "publisher": "S-9 Technical Committee 1980 report, New Crops Research in Puerto Rico July 1979–June1980, Table4",
+  "rights": "Factual paraphrase and original arithmetic only; reuse license not confirmed.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "period_years": 1.5,
+  "harvest_intervals": 3,
+  "fertilizer_rates": 3,
+  "pangola_green_kg_ha_y": 105510,
+  "pangola_dm_pct": 25.74,
+  "pangola_dry_kg_ha_y": 24461,
+  "pangola_cp_kg_ha_y": 2840,
+  "transvala_dry_kg_ha_y": 31699,
+  "conditional_product_dry": 27158.274,
+  "conditional_product_residual": 2697.274,
+  "water_applied_l": null,
+  "accepted": null
+}

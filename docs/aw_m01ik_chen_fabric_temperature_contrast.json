@@ -1,0 +1,16 @@
+{
+  "id": "AW-M01IK",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Yinjie Chen, Yating Ji, Xiaoyan Li, Jie Wang, Chengcheng Li, Longlong Zeng, Chuan Zeng, Chengjian Yao and Zaisheng Cai",
+  "source": "https://doi.org/10.1016/j.cej.2025.161525",
+  "publisher": "Chemical Engineering Journal 510:161525 (2025), publisher indexed author abstract",
+  "rights": "Factual paraphrase and original arithmetic only; reuse license not confirmed.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "rate_25_mg_cm2_h": 1857.3,
+  "rate_20_mg_cm2_h": 2098.3,
+  "rate_ratio": 1.1297582512248965,
+  "field_area": null,
+  "accepted": null
+}

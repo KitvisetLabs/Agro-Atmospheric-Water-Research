@@ -1,0 +1,25 @@
+{
+  "id": "AW-M04HX",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Motoki Sasakawa and Mitsuo Uematsu",
+  "source": "https://doi.org/10.1016/j.atmosenv.2004.11.039",
+  "publisher": "Atmospheric Environment 39(7):1357–1362 (2005), publisher abstract/preview",
+  "rights": "Factual paraphrase and original arithmetic only; reuse license not confirmed.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "campaign_years": [
+    1998,
+    1999,
+    2000,
+    2001
+  ],
+  "reported_nonsea_max_pct": 54,
+  "cation_anion_slope": 0.97,
+  "r_squared": 0.997,
+  "synthetic_anion_ueq_l": 100,
+  "synthetic_cation_ueq_l": 97,
+  "synthetic_residual_ueq_l": 3,
+  "actual_crop_qualified": null,
+  "accepted": null
+}

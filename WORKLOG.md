@@ -2583,3 +2583,12 @@ Four original machine evidence packets and two additional agricultural service p
 - [AW-M04HW](docs/AW_M04HW_ADZUHATA_ION_BALANCED_SELECTION_SCOPE.md) — original_machine; Analytical Sciences 17(1):71–76 (2001), Table1 p72 and Methods; accepted null.
 - [AW-G03KA](docs/AW_G03KA_NONAY_RICE_THREE_SEASON_TOTAL_INPUT.md) — special_applied_agriculture; Agriculture and Natural Resources 59:590311 (2025), p12 Fig6A and text; accepted null.
 - [AW-G03KB](docs/AW_G03KB_ESQUEDA_PANGOLA_WEED_BASELINE_CONFOUND.md) — special_applied_agriculture; Agronomía Mesoamericana 18(1):1–10 (2007), Cuadro7 p7 and methods; accepted null.
+
+### R214 — independent machine and applied agricultural source gates
+Four original machine evidence packets and two additional agricultural service packets, no duplication; each retains separate evidence and acceptance null. R163 correction and historical discrepancies remain.
+- [AW-M01IK](docs/AW_M01IK_CHEN_FABRIC_TEMPERATURE_CONTRAST.md) — original_machine; Chemical Engineering Journal 510:161525 (2025), publisher indexed author abstract; accepted null.
+- [AW-M02IM](docs/AW_M02IM_HERMAWAN_TEC_SIGN_AND_ENDPOINT_HOLD.md) — original_machine; Universitas Mercu Buana Jakarta S1 thesis (2025), public author abstract; accepted null.
+- [AW-M03IQ](docs/AW_M03IQ_DONG_HYDROGEL_RELEASE_CONDITIONAL.md) — original_machine; ACS Applied Polymer Materials 6(17):10193–10201 (2024), publisher indexed author abstract; accepted null.
+- [AW-M04HX](docs/AW_M04HX_SASAKAWA_CHARGE_BALANCE_NONSAFETY.md) — original_machine; Atmospheric Environment 39(7):1357–1362 (2005), publisher abstract/preview; accepted null.
+- [AW-G03KC](docs/AW_G03KC_RUNGCHAROEN_HIGHLAND_RICE_IRRIGATION_COMPARATOR.md) — special_applied_agriculture; Tropentag 2016 Vienna, primary conference abstract, Chiang Mai 2014–15; accepted null.
+- [AW-G03KD](docs/AW_G03KD_VELEZ_PANGOLA_WEIGHTED_MASS_SCOPE.md) — special_applied_agriculture; S-9 Technical Committee 1980 report, New Crops Research in Puerto Rico July 1979–June1980, Table4; accepted null.
