@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "2a4ec66c6a4f715242f9036123a8cdaad3830541",
-  "coverage": "1515 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "65f19ec3f6d1345c9487e074352a8caa77369ef4",
+  "coverage": "1521 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -18835,6 +18835,84 @@
       ],
       "scripts": [
         "scripts/aw_g03nj_ayr_pangola_irrigation_n_confound_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01KB",
+      "program": "AW-M01",
+      "document": "docs/AW_M01KB_NAMIB_FOG_EVENT_ANNUAL_SCOPE.md",
+      "records": [
+        "docs/aw_m01kb_namib_fog_event_annual_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01kb_namib_fog_event_annual_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02KD",
+      "program": "AW-M02",
+      "document": "docs/AW_M02KD_CECCATO_SIMULATED_TANK_TRANSFER_BOUNDARY.md",
+      "records": [
+        "docs/aw_m02kd_ceccato_simulated_tank_transfer_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02kd_ceccato_simulated_tank_transfer_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03KH",
+      "program": "AW-M03",
+      "document": "docs/AW_M03KH_ZHONG_THESIS_MULTISCALE_HEAT_RECOVERY_SCOPE.md",
+      "records": [
+        "docs/aw_m03kh_zhong_thesis_multiscale_heat_recovery_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03kh_zhong_thesis_multiscale_heat_recovery_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04JO",
+      "program": "AW-M04",
+      "document": "docs/AW_M04JO_WALDMAN_ACID_FOG_PH_ACTIVITY_SCOPE.md",
+      "records": [
+        "docs/aw_m04jo_waldman_acid_fog_ph_activity_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04jo_waldman_acid_fog_ph_activity_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03NK",
+      "program": "AW-G03",
+      "document": "docs/AW_G03NK_GHONEIM_RICE_TABLE8_WATER_DISCREPANCY.md",
+      "records": [
+        "docs/aw_g03nk_ghoneim_rice_table8_water_discrepancy.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03nk_ghoneim_rice_table8_water_discrepancy.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03NL",
+      "program": "AW-G03",
+      "document": "docs/AW_G03NL_CHEN_PANGOLA_DIGESTATE_N_AND_QUALITY_SCOPE.md",
+      "records": [
+        "docs/aw_g03nl_chen_pangola_digestate_n_and_quality_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03nl_chen_pangola_digestate_n_and_quality_scope.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -53590,6 +53668,193 @@
         "actual_lcow"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01kb_namib_fog_event_annual_scope.json",
+      "blob": "e53cd21f34dd9e623944623076bca6e72d56d5fc",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "source_annual_order_l_m2_day",
+        "source_event_daily_peak_l_m2_day",
+        "conditional_peak_to_order_ratio",
+        "conditional_365_day_order_l_m2",
+        "conditional_365_day_peak_misuse_l_m2",
+        "source_inland_extent_km",
+        "actual_annual_l_m2",
+        "actual_operational_project_l",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02kd_ceccato_simulated_tank_transfer_boundary.json",
+      "blob": "2795e31832807f4b2d618f50871988a592ef29b8",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "simulation_only",
+        "simulated_rover_tank_l",
+        "simulated_dump_l_s",
+        "conditional_dump_time_s",
+        "conditional_dump_rate_l_h",
+        "real_dehumidifier_output_l",
+        "real_awg_sec",
+        "training_results_in_scope",
+        "water_energy_gaussian_unbounded",
+        "actual_field_transfer_l",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03kh_zhong_thesis_multiscale_heat_recovery_scope.json",
+      "blob": "6a95d7cb7630393e4c00ba45c4baf5103540af28",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "source_dual_stage_count",
+        "source_heat_reuse_from_stage1_to_stage2",
+        "source_single_pore_observation",
+        "related_existing_research",
+        "synthetic_stage_demand_units",
+        "synthetic_reusable_heat_units",
+        "synthetic_no_recovery_input_units",
+        "synthetic_with_recovery_input_units",
+        "synthetic_thermal_input_reduction_fraction",
+        "measured_stage_heat_kwh",
+        "measured_water_l",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04jo_waldman_acid_fog_ph_activity_scope.json",
+      "blob": "fd96624e29155141ecd5ebd79d1495d9925480be",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "source_sites",
+        "source_ph_range",
+        "conditional_h_activity_ratio",
+        "conditional_h_activity_molar_proxy",
+        "actual_buffering_capacity",
+        "actual_treatment_dose",
+        "actual_tank_ph",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03nk_ghoneim_rice_table8_water_discrepancy.json",
+      "blob": "0ebd774a818d3e84ca3c37f3fb258bf423073801",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "season_year",
+        "w1_water_m3_ha",
+        "w2_water_m3_ha",
+        "source_w2_saved_percent",
+        "recomputed_w2_saved_percent",
+        "conditional_residual_pp",
+        "conditional_w2_saving_l_rai",
+        "source_w2_mean_yield_reduction_percent",
+        "source_w4_water_m3_ha",
+        "source_w4_mean_yield_reduction_percent",
+        "table_visual_verified",
+        "actual_local_demand_l",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03nl_chen_pangola_digestate_n_and_quality_scope.json",
+      "blob": "2168489d76cdb18b9183fe1f634737d25de36d90",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "crop_species",
+        "duration_years",
+        "source_cycle_weeks",
+        "source_soil_n_initial_percent",
+        "source_soil_n_pangola_final_percent",
+        "source_soil_n_nilegrass_final_percent",
+        "conditional_soil_n_ratios",
+        "pangola_apparent_n_recovery_percent",
+        "nilegrass_apparent_n_recovery_percent",
+        "source_pangola_winter_plant_nitrate_n_exceeded_ppm",
+        "source_plant_nitrate_not_water",
+        "actual_water_nutrient_loading",
+        "actual_qualified_irrigation_l",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -58146,7 +58411,25 @@
     "scripts/aw_g03ni_wu_double_rice_season_reversal_scope.test.mjs": "4804d314928e6eafb08f2b3564d72c712ad92d9d",
     "docs/aw_g03nj_ayr_pangola_irrigation_n_confound_scope.json": "abe44446b1396b42fa808b61be3e146e7946b8b5",
     "docs/AW_G03NJ_AYR_PANGOLA_IRRIGATION_N_CONFOUND_SCOPE.md": "8c4b4bf7cc387577a6c8efa6b22a18b3b7b15c50",
-    "scripts/aw_g03nj_ayr_pangola_irrigation_n_confound_scope.test.mjs": "e2c7c1fb806d3dd4fe1fad220c316c92db5ba271"
+    "scripts/aw_g03nj_ayr_pangola_irrigation_n_confound_scope.test.mjs": "e2c7c1fb806d3dd4fe1fad220c316c92db5ba271",
+    "docs/aw_m01kb_namib_fog_event_annual_scope.json": "e53cd21f34dd9e623944623076bca6e72d56d5fc",
+    "docs/AW_M01KB_NAMIB_FOG_EVENT_ANNUAL_SCOPE.md": "a551f45e910fe75318fbedf4a4954a41c4aef894",
+    "scripts/aw_m01kb_namib_fog_event_annual_scope.test.mjs": "cf7b3e9e94fa2aa87d96b4a8ed5417fe6265ff76",
+    "docs/aw_m02kd_ceccato_simulated_tank_transfer_boundary.json": "2795e31832807f4b2d618f50871988a592ef29b8",
+    "docs/AW_M02KD_CECCATO_SIMULATED_TANK_TRANSFER_BOUNDARY.md": "3992cd8866d94d5c8aeeb836b42719e9615f1520",
+    "scripts/aw_m02kd_ceccato_simulated_tank_transfer_boundary.test.mjs": "81120c0555c198da98441b6153f5fd1f9e04b488",
+    "docs/aw_m03kh_zhong_thesis_multiscale_heat_recovery_scope.json": "6a95d7cb7630393e4c00ba45c4baf5103540af28",
+    "docs/AW_M03KH_ZHONG_THESIS_MULTISCALE_HEAT_RECOVERY_SCOPE.md": "6fc8e2bca89cafdd207d8f3e1ff39f5a3b2dda58",
+    "scripts/aw_m03kh_zhong_thesis_multiscale_heat_recovery_scope.test.mjs": "489f72d5514f07528f25f21458cebfbd55b23024",
+    "docs/aw_m04jo_waldman_acid_fog_ph_activity_scope.json": "fd96624e29155141ecd5ebd79d1495d9925480be",
+    "docs/AW_M04JO_WALDMAN_ACID_FOG_PH_ACTIVITY_SCOPE.md": "a8d39be137fa01c305ee5100b863d47a8f5fe026",
+    "scripts/aw_m04jo_waldman_acid_fog_ph_activity_scope.test.mjs": "91dfe84f246b4cf58a1085613bcefc812da42626",
+    "docs/aw_g03nk_ghoneim_rice_table8_water_discrepancy.json": "0ebd774a818d3e84ca3c37f3fb258bf423073801",
+    "docs/AW_G03NK_GHONEIM_RICE_TABLE8_WATER_DISCREPANCY.md": "c2ee3c6d6f7ee43be9ed21ae8d44fbe4261b6d86",
+    "scripts/aw_g03nk_ghoneim_rice_table8_water_discrepancy.test.mjs": "2724d91f48f3f44d5288cae67479fcbc6d74a0cf",
+    "docs/aw_g03nl_chen_pangola_digestate_n_and_quality_scope.json": "2168489d76cdb18b9183fe1f634737d25de36d90",
+    "docs/AW_G03NL_CHEN_PANGOLA_DIGESTATE_N_AND_QUALITY_SCOPE.md": "b63bb65f13e6f4ace58ca4782d5b35e7cc949b00",
+    "scripts/aw_g03nl_chen_pangola_digestate_n_and_quality_scope.test.mjs": "5b7e1ba508c766fe4debe7dc6215622078c91351"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -59580,6 +59863,19 @@
     "special_applied_agriculture": [
       "AW-G03NI",
       "AW-G03NJ"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r257": {
+    "original_machine": [
+      "AW-M01KB",
+      "AW-M02KD",
+      "AW-M03KH",
+      "AW-M04JO"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03NK",
+      "AW-G03NL"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
