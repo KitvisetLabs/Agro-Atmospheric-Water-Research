@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "625b1fedc89203e110c3addbc3ce28449e536a23",
-  "coverage": "1209 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "33f4dc52842db72695f9ca2828ae20396bbe5713",
+  "coverage": "1215 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -14857,6 +14857,84 @@
       ],
       "scripts": [
         "scripts/aw_g03jl_standley_pangola_invalidated_comparison.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01IC",
+      "program": "AW-M01",
+      "document": "docs/AW_M01IC_DAMAK_FOG_ENERGY_ORIGIN_BOUNDARY.md",
+      "records": [
+        "docs/aw_m01ic_damak_fog_energy_origin_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01ic_damak_fog_energy_origin_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02IE",
+      "program": "AW-M02",
+      "document": "docs/AW_M02IE_SURYANINGSIH_TEC_DAY_POWER_SCOPE.md",
+      "records": [
+        "docs/aw_m02ie_suryaningsih_tec_day_power_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02ie_suryaningsih_tec_day_power_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03II",
+      "program": "AW-M03",
+      "document": "docs/AW_M03II_WANG_ISLAND_SORBENT_DEVICE_CYCLE.md",
+      "records": [
+        "docs/aw_m03ii_wang_island_sorbent_device_cycle.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03ii_wang_island_sorbent_device_cycle.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04HP",
+      "program": "AW-M04",
+      "document": "docs/AW_M04HP_ASIF_FOG_MOLAR_EQUIVALENT_DISCREPANCY.md",
+      "records": [
+        "docs/aw_m04hp_asif_fog_molar_equivalent_discrepancy.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04hp_asif_fog_molar_equivalent_discrepancy.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03JM",
+      "program": "AW-G03",
+      "document": "docs/AW_G03JM_SIRIVADHANABHAKDI_RICE_TDS_YIELD_GATE.md",
+      "records": [
+        "docs/aw_g03jm_sirivadhanabhakdi_rice_tds_yield_gate.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03jm_sirivadhanabhakdi_rice_tds_yield_gate.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03JN",
+      "program": "AW-G03",
+      "document": "docs/AW_G03JN_STANDLEY_SILKWOOD_DISTINCT_SITE_SEASON.md",
+      "records": [
+        "docs/aw_g03jn_standley_silkwood_distinct_site_season.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03jn_standley_silkwood_distinct_site_season.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -41580,6 +41658,162 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01ic_damak_fog_energy_origin_boundary.json",
+      "blob": "82b894e3c1ac5c249c53e96750f0c947fbe49e31",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "mesh_width_m",
+        "mesh_height_m",
+        "ion_power_w_approx",
+        "output_g_h_lower",
+        "humidifier_l_h_max",
+        "ion_power_area_w_m2",
+        "conditional_ion_only_kwh_m3_upper",
+        "net_air_volume",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02ie_suryaningsih_tec_day_power_scope.json",
+      "blob": "75b3a906da0e19556110c270e924f7a6fbd828c3",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "tec_w",
+        "water_l_h",
+        "feed_l_h",
+        "reported_cr",
+        "predicted_sun_h",
+        "table2_day_l",
+        "table2_w",
+        "reported_kj_l",
+        "conditional_sec",
+        "conditional_8h_l",
+        "conditional_24h_l",
+        "qualified_wall_sec",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03ii_wang_island_sorbent_device_cycle.json",
+      "blob": "2092a576f5b662ea7a6001daaa8d42264780138f",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "sorbent_kg",
+        "collected_kg_cycle",
+        "adsorption_temp_c",
+        "rh_pct",
+        "thermal_efficiency",
+        "output_mass_per_sorbent_cycle",
+        "conditional_kg_per_cycle_hour",
+        "actual_cycle_hours",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04hp_asif_fog_molar_equivalent_discrepancy.json",
+      "blob": "57cc9346025f1336ddc25b4cf270490433e21fc0",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "collected_n",
+        "figure3_n",
+        "sulfate_ppm",
+        "nitrate_ppm",
+        "sulfate_g_mol",
+        "nitrate_g_mol",
+        "author_labeled_molar_ratio",
+        "ratio_of_means_molar",
+        "ratio_of_means_equivalent",
+        "nh4_measured",
+        "qualification",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03jm_sirivadhanabhakdi_rice_tds_yield_gate.json",
+      "blob": "ee5b983c05feeeb8a5bab7f6a2ac9ce3579f713c",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "normal_tds_ppm",
+        "high_tds_ppm",
+        "intrusion_tds_ppm",
+        "germination_pct",
+        "yield_decline_pct",
+        "harvest_index",
+        "germination_delta_pp",
+        "relative_yield_ratios",
+        "actual_awg_delivery",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03jn_standley_silkwood_distinct_site_season.json",
+      "blob": "b8d9f03da2e5ecec1edf4ed39a1bb6562cc661f3",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "pangola_1974_kg_dm_ha",
+        "pangola_1975_kg_dm_ha",
+        "reported_totals",
+        "ratio",
+        "may_nov_rain_mm",
+        "actual_irrigation_m3",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -45218,7 +45452,25 @@
     "scripts/aw_g03jk_songtoasrisakul_rice_poster_yield_scope.test.mjs": "04e678215d98addcf1feb43bff3cce7a2fe2996e",
     "docs/aw_g03jl_standley_pangola_invalidated_comparison.json": "5436eb54bbd13caf135923ad70e9dfd56f798c49",
     "docs/AW_G03JL_STANDLEY_PANGOLA_INVALIDATED_COMPARISON.md": "4043195c469e628b9bb78420b455f406a821a434",
-    "scripts/aw_g03jl_standley_pangola_invalidated_comparison.test.mjs": "25f1e6dc9ba4b62f7f5d236588df4f6a4e5b69d4"
+    "scripts/aw_g03jl_standley_pangola_invalidated_comparison.test.mjs": "25f1e6dc9ba4b62f7f5d236588df4f6a4e5b69d4",
+    "docs/aw_m01ic_damak_fog_energy_origin_boundary.json": "82b894e3c1ac5c249c53e96750f0c947fbe49e31",
+    "docs/AW_M01IC_DAMAK_FOG_ENERGY_ORIGIN_BOUNDARY.md": "b7bcf6cd85d575f0c7924c99bd436a50df5740bd",
+    "scripts/aw_m01ic_damak_fog_energy_origin_boundary.test.mjs": "d5008780139eeda02049e6d6ff287aa1b4146343",
+    "docs/aw_m02ie_suryaningsih_tec_day_power_scope.json": "75b3a906da0e19556110c270e924f7a6fbd828c3",
+    "docs/AW_M02IE_SURYANINGSIH_TEC_DAY_POWER_SCOPE.md": "d89b2af3647741fac08d97861fd00e8f2b55957d",
+    "scripts/aw_m02ie_suryaningsih_tec_day_power_scope.test.mjs": "6da597cfb1d45449e49a1a3520a254be1c546c2e",
+    "docs/aw_m03ii_wang_island_sorbent_device_cycle.json": "2092a576f5b662ea7a6001daaa8d42264780138f",
+    "docs/AW_M03II_WANG_ISLAND_SORBENT_DEVICE_CYCLE.md": "5ed9f693e48423fc93a5296312f263bfa05f0c70",
+    "scripts/aw_m03ii_wang_island_sorbent_device_cycle.test.mjs": "53271672e9d8c8a6757e1e6e2351a633f7a21174",
+    "docs/aw_m04hp_asif_fog_molar_equivalent_discrepancy.json": "57cc9346025f1336ddc25b4cf270490433e21fc0",
+    "docs/AW_M04HP_ASIF_FOG_MOLAR_EQUIVALENT_DISCREPANCY.md": "b04173130e90cdd0ebd549371bc769148b17bc0f",
+    "scripts/aw_m04hp_asif_fog_molar_equivalent_discrepancy.test.mjs": "8ba191959d4f5ed1d40443576d1040bd0e0bbd5a",
+    "docs/aw_g03jm_sirivadhanabhakdi_rice_tds_yield_gate.json": "ee5b983c05feeeb8a5bab7f6a2ac9ce3579f713c",
+    "docs/AW_G03JM_SIRIVADHANABHAKDI_RICE_TDS_YIELD_GATE.md": "2ffd3f8110dea87216e3cf32707f14f44599e5aa",
+    "scripts/aw_g03jm_sirivadhanabhakdi_rice_tds_yield_gate.test.mjs": "dfc892a631d7d8ca024be33fd07347c5d18e6783",
+    "docs/aw_g03jn_standley_silkwood_distinct_site_season.json": "b8d9f03da2e5ecec1edf4ed39a1bb6562cc661f3",
+    "docs/AW_G03JN_STANDLEY_SILKWOOD_DISTINCT_SITE_SEASON.md": "1e695f0735d468b7f6ee98cc129168869ee6efdf",
+    "scripts/aw_g03jn_standley_silkwood_distinct_site_season.test.mjs": "a0ebdf64795ee4ad5c7300ac0874ca17d4050f1e"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -45960,5 +46212,18 @@
     "source_commit": "6ba046cb961ad4fc75829ab272e9cb65b049cc94",
     "corrected_commit": "625b1fedc89203e110c3addbc3ce28449e536a23",
     "reason": "UTC Jan 1 2027 access; previous inherited Dec31 date wrong; no arithmetic change"
+  },
+  "research_partition_r206": {
+    "original_machine": [
+      "AW-M01IC",
+      "AW-M02IE",
+      "AW-M03II",
+      "AW-M04HP"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03JM",
+      "AW-G03JN"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
 }
