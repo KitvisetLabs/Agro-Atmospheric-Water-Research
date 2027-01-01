@@ -1,0 +1,28 @@
+{
+  "id": "AW-G03ON",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "T. E. Michell, W. W. Bryan, T. R. Evans (1972)",
+  "source": "https://www.tropicalgrasslands.info/public/journals/4/Historic/Tropical%20Grasslands%20Journal%20archive/titles%20only/early%20vol%20pdfs/Vol%206%20No%203/Vol%206%5B3%5D%20Paper%203%20Michell.pdf#page=1",
+  "publisher": "Tropical Grasslands 6(3)177–190 original budget model",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-02 ICT",
+  "partition": "special_applied_agriculture",
+  "assumed_block_ha": 607,
+  "grazing_fraction": 0.9,
+  "conditional_grazing_ha": 546.3,
+  "source_rounded_grazing_ha": 546,
+  "model_irr_pct": [
+    2.8,
+    4.5,
+    2.6
+  ],
+  "conditional_difference_lowN_highN_pp": 1.9,
+  "actual_water_investment_return": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

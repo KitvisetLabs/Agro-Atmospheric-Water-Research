@@ -3098,3 +3098,12 @@ Four original machine source packets and two additional agricultural service pac
 - [AW-M04KB](docs/AW_M04KB_Straub_sampling_and_chemistry_denominator.md) — original_machine; Atmospheric Environment; accepted null.
 - [AW-G03OK](docs/AW_G03OK_Lineberger_channel_arsenic_denominator.md) — special_applied_agriculture; Journal of Environmental Quality DOI10.2134/jeq2013.05.0191; accepted null.
 - [AW-G03OL](docs/AW_G03OL_Mullik_pangola_rain_irrigation_window.md) — special_applied_agriculture; Majalah Ilmiah Peternakan 11(1), methods p18; accepted null.
+
+### R271 — independent machine and applied agricultural source gates
+Four original machine source packets and two additional agricultural service packets; separate evidence and acceptance null. Prior R163/R226 corrections, owner ethics links, R254 Buu, R257 Ghoneim, R258 Khan, R260 Sheng/Morshed, R261 Riverside/Paul, R262 Queensland, R263 Oliver, R264 Rahman/Bulbul, R265 Chakravorty, R266 Talukder/Falda, R267 Faridpur, R268 Bennett holds retained; R270 Tojquia construction and Mullik separate water windows retained; new Rosenthal power unit and Burkard indexed ratio unresolved.
+- [AW-M01KP](docs/AW_M01KP_Villasante_Peru_collector_spread.md) — original_machine; IDESIA 40(2), Table2 printed p80; accepted null.
+- [AW-M02KR](docs/AW_M02KR_Rosenthal_power_unit_discrepancy.md) — original_machine; US5857344A patent description; accepted null.
+- [AW-M03KV](docs/AW_M03KV_Becze_capacity_efficiency_denominator.md) — original_machine; US9039816B2 patent; accepted null.
+- [AW-M04KC](docs/AW_M04KC_Burkard_fog_ammonium_ratio_discrepancy.md) — original_machine; University of Bern SNF project final report Table3.3 printed p18; accepted null.
+- [AW-G03OM](docs/AW_G03OM_Neumann_rice_arsenic_partition_scope.md) — special_applied_agriculture; Environmental Science & Technology DOI10.1021/es102635d; accepted null.
+- [AW-G03ON](docs/AW_G03ON_Michell_pangola_capital_return_boundary.md) — special_applied_agriculture; Tropical Grasslands 6(3)177–190 original budget model; accepted null.

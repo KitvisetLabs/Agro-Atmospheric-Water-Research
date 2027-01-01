@@ -1,0 +1,21 @@
+{
+  "id": "AW-G03OM",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Rebecca B. Neumann, Allison P. St. Vincent, Linda C. Roberts, A. Borhan M. Badruzzaman, M. Ashraf Ali, Charles F. Harvey (2011)",
+  "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3995004/",
+  "publisher": "Environmental Science & Technology DOI10.1021/es102635d",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-02 ICT",
+  "partition": "special_applied_agriculture",
+  "approx_soil_mg_kg": 10,
+  "approx_porewater_mg_l": 0.01,
+  "conditional_partition_l_kg": 1000,
+  "actual_local_arsenic_removal": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}
