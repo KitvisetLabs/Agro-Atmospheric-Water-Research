@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "8131d9693fdb3f3061f53507ff2633b9654b5a6f",
-  "coverage": "1455 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "9c1f18e203b4a4929c76dc6a8d11f088f1c1bf85",
+  "coverage": "1461 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -18055,6 +18055,84 @@
       ],
       "scripts": [
         "scripts/aw_g03mp_rees_minson_pangola_sulphur_service.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01JR",
+      "program": "AW-M01",
+      "document": "docs/AW_M01JR_MEJIA_FOG_COST_SCOPE.md",
+      "records": [
+        "docs/aw_m01jr_mejia_fog_cost_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01jr_mejia_fog_cost_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02JT",
+      "program": "AW-M02",
+      "document": "docs/AW_M02JT_CHAVEZ_PELTIER_MAX_SCOPE.md",
+      "records": [
+        "docs/aw_m02jt_chavez_peltier_max_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02jt_chavez_peltier_max_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03JX",
+      "program": "AW-M03",
+      "document": "docs/AW_M03JX_WANG_SEMIOPEN_CYCLE_SCOPE.md",
+      "records": [
+        "docs/aw_m03jx_wang_semiopen_cycle_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03jx_wang_semiopen_cycle_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04JE",
+      "program": "AW-M04",
+      "document": "docs/AW_M04JE_KHOURY_LEBANON_ORGANIC_SCOPE.md",
+      "records": [
+        "docs/aw_m04je_khoury_lebanon_organic_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04je_khoury_lebanon_organic_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03MQ",
+      "program": "AW-G03",
+      "document": "docs/AW_G03MQ_SAHA_BORO_SURVEY_WP_SCOPE.md",
+      "records": [
+        "docs/aw_g03mq_saha_boro_survey_wp_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03mq_saha_boro_survey_wp_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03MR",
+      "program": "AW-G03",
+      "document": "docs/AW_G03MR_NESTEL_PANGOLA_FARM_OUTPUT_SCOPE.md",
+      "records": [
+        "docs/aw_g03mr_nestel_pangola_farm_output_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03mr_nestel_pangola_farm_output_scope.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -51099,6 +51177,168 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01jr_mejia_fog_cost_scope.json",
+      "blob": "73713cceadf2aac025f43662cebbbd5cfa74e62d",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "collector_count",
+        "reservoir_count",
+        "cost_usd_m3",
+        "tree_l_day",
+        "years",
+        "reported_cost_usd_tree",
+        "conditional_days",
+        "conditional_cost_usd_tree",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02jt_chavez_peltier_max_scope.json",
+      "blob": "803a06559b8079a331a8ed1e14e30b29e4389e49",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "max_ml",
+        "estimated_hours",
+        "rh_pct",
+        "pictured_cells",
+        "conditional_ml_h",
+        "conditional_ml_cell_h",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03jx_wang_semiopen_cycle_scope.json",
+      "blob": "4628e3339df900896cc5ffcfc7b0b8eaab5520fb",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "sorbent_kg",
+        "rh_pct",
+        "sorption_kg",
+        "desorption_c",
+        "desorption_kg",
+        "reported_kwh_kg",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04je_khoury_lebanon_organic_scope.json",
+      "blob": "df196c80f7943665ac5658b61459d2b6a284c846",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "cohort_year",
+        "phenols_acids_approx_pct",
+        "hydrophobic_upper_exclusive_pct",
+        "conditional_fraction_ratio_lower_at_point",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03mq_saha_boro_survey_wp_scope.json",
+      "blob": "a529a42c754fa021144ae103046f40ed9880207d",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "n_awd",
+        "n_conventional",
+        "wp_awd_kg_m3",
+        "wp_cf_kg_m3",
+        "source_wp_gain_pct",
+        "savings_m3_ha_range",
+        "rai_per_ha",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03mr_nestel_pangola_farm_output_scope.json",
+      "blob": "3fb89aedc1a55dfdaa1efe1329ea3fdd860d57e9",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "observed_years",
+        "unimproved_est_lb_acre",
+        "pangola_est_lb_acre",
+        "kg_per_lb",
+        "ha_per_acre",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -55475,7 +55715,25 @@
     "scripts/aw_g03mo_rana_rice_water_footprint_ponding.test.mjs": "7805901bbaa78199bcd1ad3f79c374d521261e7b",
     "docs/aw_g03mp_rees_minson_pangola_sulphur_service.json": "470da3830fec41c962d4ebb7e6de02792f3e5c8d",
     "docs/AW_G03MP_REES_MINSON_PANGOLA_SULPHUR_SERVICE.md": "7b781f3cd471b59eca20760dabd089c91845c42e",
-    "scripts/aw_g03mp_rees_minson_pangola_sulphur_service.test.mjs": "c3d338b196dcd31d0a2f3cfde886b40c2ff2b76e"
+    "scripts/aw_g03mp_rees_minson_pangola_sulphur_service.test.mjs": "c3d338b196dcd31d0a2f3cfde886b40c2ff2b76e",
+    "docs/aw_m01jr_mejia_fog_cost_scope.json": "73713cceadf2aac025f43662cebbbd5cfa74e62d",
+    "docs/AW_M01JR_MEJIA_FOG_COST_SCOPE.md": "dcae992ad540d50d65e2771b7abab6204c789a03",
+    "scripts/aw_m01jr_mejia_fog_cost_scope.test.mjs": "91d4f1596ab2cb60e90511447183e35e024293ee",
+    "docs/aw_m02jt_chavez_peltier_max_scope.json": "803a06559b8079a331a8ed1e14e30b29e4389e49",
+    "docs/AW_M02JT_CHAVEZ_PELTIER_MAX_SCOPE.md": "0b5b3842f0d7bf0235155806839cfd94123f7a4b",
+    "scripts/aw_m02jt_chavez_peltier_max_scope.test.mjs": "376178194283be756338557f8f41f3909a45baab",
+    "docs/aw_m03jx_wang_semiopen_cycle_scope.json": "4628e3339df900896cc5ffcfc7b0b8eaab5520fb",
+    "docs/AW_M03JX_WANG_SEMIOPEN_CYCLE_SCOPE.md": "04bd90c521a54e63589cc7e342088a356ba18480",
+    "scripts/aw_m03jx_wang_semiopen_cycle_scope.test.mjs": "1e1507bfaaf6a96f0a2781a906573f84d07e31d0",
+    "docs/aw_m04je_khoury_lebanon_organic_scope.json": "df196c80f7943665ac5658b61459d2b6a284c846",
+    "docs/AW_M04JE_KHOURY_LEBANON_ORGANIC_SCOPE.md": "60db1af3e4d04c9f9581427929776abfbdbba578",
+    "scripts/aw_m04je_khoury_lebanon_organic_scope.test.mjs": "665a18c3f9921f459b2fbae5307f1b0d63fa5c26",
+    "docs/aw_g03mq_saha_boro_survey_wp_scope.json": "a529a42c754fa021144ae103046f40ed9880207d",
+    "docs/AW_G03MQ_SAHA_BORO_SURVEY_WP_SCOPE.md": "e6abb59eee4481f5eae59baf3fcbee07498990e6",
+    "scripts/aw_g03mq_saha_boro_survey_wp_scope.test.mjs": "57d847c916077c80f58f5f688f487c066ed1d162",
+    "docs/aw_g03mr_nestel_pangola_farm_output_scope.json": "3fb89aedc1a55dfdaa1efe1329ea3fdd860d57e9",
+    "docs/AW_G03MR_NESTEL_PANGOLA_FARM_OUTPUT_SCOPE.md": "b64421faeb90713992ea873bf2e9ce870c3c45e3",
+    "scripts/aw_g03mr_nestel_pangola_farm_output_scope.test.mjs": "97c8dc30f5ad5cf1d5abbb4dca1f6f51fa54e635"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -56779,6 +57037,19 @@
     "special_applied_agriculture": [
       "AW-G03MO",
       "AW-G03MP"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r247": {
+    "original_machine": [
+      "AW-M01JR",
+      "AW-M02JT",
+      "AW-M03JX",
+      "AW-M04JE"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03MQ",
+      "AW-G03MR"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
