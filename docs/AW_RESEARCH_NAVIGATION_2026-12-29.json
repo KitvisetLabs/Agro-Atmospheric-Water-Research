@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "6ba046cb961ad4fc75829ab272e9cb65b049cc94",
+  "snapshot_commit": "625b1fedc89203e110c3addbc3ce28449e536a23",
   "coverage": "1209 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
@@ -41433,7 +41433,7 @@
     },
     {
       "path": "docs/aw_m01ib_rajaram_fog_combined_gain_scope.json",
-      "blob": "379aed37ec15cc4b9f2e0bde24e8e8f8ab1e7b2d",
+      "blob": "0e565dd378a1db145fd045c711d688c5f2c8aadc",
       "top_level_fields": [
         "id",
         "owner",
@@ -41456,7 +41456,7 @@
     },
     {
       "path": "docs/aw_m02id_pontious_two_prototype_matching.json",
-      "blob": "576578d8f7b39367cc0580af1eca85df44d9e532",
+      "blob": "e8623ed39f42cacc3af5d3b80f0167d01d899fcf",
       "top_level_fields": [
         "id",
         "owner",
@@ -41482,7 +41482,7 @@
     },
     {
       "path": "docs/aw_m03ih_wang_hollow_fiber_humidity_scope.json",
-      "blob": "af6189d4b90fd445c236050c785bbfc5ecec95c0",
+      "blob": "caf6ccdaeae55ed4c3040d2fd601035c1fec0ec1",
       "top_level_fields": [
         "id",
         "owner",
@@ -41508,7 +41508,7 @@
     },
     {
       "path": "docs/aw_m04ho_cao_fog_chemistry_timescale_scope.json",
-      "blob": "fd6ffc0db9588da9ce95c4f6043cfe1a7f287ffc",
+      "blob": "3d6a688deeecc45d804dc5dd4382eac38e882576",
       "top_level_fields": [
         "id",
         "owner",
@@ -41531,7 +41531,7 @@
     },
     {
       "path": "docs/aw_g03jk_songtoasrisakul_rice_poster_yield_scope.json",
-      "blob": "789a8a01c08e68c7479cd6c7034e5a8d5cab9889",
+      "blob": "0957f9cdfead84168f4066a3acd79aa074a23052",
       "top_level_fields": [
         "id",
         "owner",
@@ -41557,7 +41557,7 @@
     },
     {
       "path": "docs/aw_g03jl_standley_pangola_invalidated_comparison.json",
-      "blob": "fcbf69760891e004143bf9ece0be3b6877e8bd6f",
+      "blob": "5436eb54bbd13caf135923ad70e9dfd56f798c49",
       "top_level_fields": [
         "id",
         "owner",
@@ -45201,22 +45201,22 @@
     "docs/aw_g03jj_taylor_pangola_forage_quality_scope.json": "c457b7924f630b10d461bb8767c59d45fb4b088c",
     "docs/AW_G03JJ_TAYLOR_PANGOLA_FORAGE_QUALITY_SCOPE.md": "21597251c1dcda849262ce90174066bf94302244",
     "scripts/aw_g03jj_taylor_pangola_forage_quality_scope.test.mjs": "3e482afbff404dd9a231492b3cffc59dc1c0b7c5",
-    "docs/aw_m01ib_rajaram_fog_combined_gain_scope.json": "379aed37ec15cc4b9f2e0bde24e8e8f8ab1e7b2d",
+    "docs/aw_m01ib_rajaram_fog_combined_gain_scope.json": "0e565dd378a1db145fd045c711d688c5f2c8aadc",
     "docs/AW_M01IB_RAJARAM_FOG_COMBINED_GAIN_SCOPE.md": "bdce7ae900407db48e5959349ea630713a697128",
     "scripts/aw_m01ib_rajaram_fog_combined_gain_scope.test.mjs": "aebde342cb8e75cb213151480ccceb6d577c37ae",
-    "docs/aw_m02id_pontious_two_prototype_matching.json": "576578d8f7b39367cc0580af1eca85df44d9e532",
+    "docs/aw_m02id_pontious_two_prototype_matching.json": "e8623ed39f42cacc3af5d3b80f0167d01d899fcf",
     "docs/AW_M02ID_PONTIOUS_TWO_PROTOTYPE_MATCHING.md": "e21006802df8ddeeaf7a67405a6b3a98f36eb11c",
     "scripts/aw_m02id_pontious_two_prototype_matching.test.mjs": "fb5bedcc2b2909630ad1d64f89b97a5d14199bd7",
-    "docs/aw_m03ih_wang_hollow_fiber_humidity_scope.json": "af6189d4b90fd445c236050c785bbfc5ecec95c0",
+    "docs/aw_m03ih_wang_hollow_fiber_humidity_scope.json": "caf6ccdaeae55ed4c3040d2fd601035c1fec0ec1",
     "docs/AW_M03IH_WANG_HOLLOW_FIBER_HUMIDITY_SCOPE.md": "d631d3c8203a5963c0b566ea24e9e561e69d0dae",
     "scripts/aw_m03ih_wang_hollow_fiber_humidity_scope.test.mjs": "32171f0ac54d135caf33b3da560f292343c6bb4f",
-    "docs/aw_m04ho_cao_fog_chemistry_timescale_scope.json": "fd6ffc0db9588da9ce95c4f6043cfe1a7f287ffc",
+    "docs/aw_m04ho_cao_fog_chemistry_timescale_scope.json": "3d6a688deeecc45d804dc5dd4382eac38e882576",
     "docs/AW_M04HO_CAO_FOG_CHEMISTRY_TIMESCALE_SCOPE.md": "1fb88b14d0113ba003ef96caa2973e1073ecb96c",
     "scripts/aw_m04ho_cao_fog_chemistry_timescale_scope.test.mjs": "84c1b5c802b9a61fa654553ad5fc813633932ebf",
-    "docs/aw_g03jk_songtoasrisakul_rice_poster_yield_scope.json": "789a8a01c08e68c7479cd6c7034e5a8d5cab9889",
+    "docs/aw_g03jk_songtoasrisakul_rice_poster_yield_scope.json": "0957f9cdfead84168f4066a3acd79aa074a23052",
     "docs/AW_G03JK_SONGTOASRISAKUL_RICE_POSTER_YIELD_SCOPE.md": "0a6612bae39e6b1905217ad645b44692c5236a14",
     "scripts/aw_g03jk_songtoasrisakul_rice_poster_yield_scope.test.mjs": "04e678215d98addcf1feb43bff3cce7a2fe2996e",
-    "docs/aw_g03jl_standley_pangola_invalidated_comparison.json": "fcbf69760891e004143bf9ece0be3b6877e8bd6f",
+    "docs/aw_g03jl_standley_pangola_invalidated_comparison.json": "5436eb54bbd13caf135923ad70e9dfd56f798c49",
     "docs/AW_G03JL_STANDLEY_PANGOLA_INVALIDATED_COMPARISON.md": "4043195c469e628b9bb78420b455f406a821a434",
     "scripts/aw_g03jl_standley_pangola_invalidated_comparison.test.mjs": "25f1e6dc9ba4b62f7f5d236588df4f6a4e5b69d4"
   },
@@ -45955,5 +45955,10 @@
       "AW-G03JL"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "r205_access_date_correction": {
+    "source_commit": "6ba046cb961ad4fc75829ab272e9cb65b049cc94",
+    "corrected_commit": "625b1fedc89203e110c3addbc3ce28449e536a23",
+    "reason": "UTC Jan 1 2027 access; previous inherited Dec31 date wrong; no arithmetic change"
   }
 }
