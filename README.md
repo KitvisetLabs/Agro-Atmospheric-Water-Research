@@ -2682,3 +2682,12 @@ Four original machine source packets and two additional agricultural service pac
 - [AW-M04JR](docs/AW_M04JR_MUNGER_URBAN_FOG_LEAD_LOWER_BOUND.md) — original_machine; Caltech author repository DOI10.1029/JC088iC09p05109; accepted null.
 - [AW-G03NQ](docs/AW_G03NQ_MORSHED_2010_RICE_YIELD_WATER_DISCREPANCY.md) — special_applied_agriculture; Bangladesh Agricultural University thesis abstract and Table4.3/4.4; accepted null.
 - [AW-G03NR](docs/AW_G03NR_LIU_PANGOLA_AGRIVOLTAIC_YIELD_SCOPE.md) — special_applied_agriculture; Taiwan TLRI Livestock Research 56(4):294–302 official indexed abstract; accepted null.
+
+### R261 — independent machine and applied agricultural source gates
+Four original machine source packets and two additional agricultural service packets; separate evidence and acceptance null. Prior R163/R226 corrections, owner ethics links, R254 Buu, R257 Ghoneim, R258 Khan and R260 Sheng/Morshed holds remain. New Riverside sulfate and Paul rice denominator discrepancies held pending visual verification.
+- [AW-M01KF](docs/AW_M01KF_PADRE_HURTADO_RESERVOIR_SERVICE_BOUND.md) — original_machine; FogQuest operational history; accepted null.
+- [AW-M02KH](docs/AW_M02KH_FAQIH_PATENT_MODEL_DAILY_ENVELOPE.md) — original_machine; US patent publication US20020046569A1, Table2 indexed model; accepted null.
+- [AW-M03KL](docs/AW_M03KL_MICHEL_RECIRCULATION_THROUGHPUT_NOT_CAPTURE.md) — original_machine; US patent US4285702A inventor disclosure; accepted null.
+- [AW-M04JS](docs/AW_M04JS_MUNGER_RIVERSIDE_SULFATE_EQUIVALENT_DISCREPANCY.md) — original_machine; Caltech thesis ch6 p118; related DOI10.1016/0957-1272(90)90025-P; accepted null.
+- [AW-G03NS](docs/AW_G03NS_PAUL_BRRI_RICE_SAVING_DENOMINATORS.md) — special_applied_agriculture; Bangladesh Rice J17(1–2) Table2 p36 DOI10.3329/brj.v17i1-2.20899; accepted null.
+- [AW-G03NT](docs/AW_G03NT_CHEN_PANGOLA_MIXED_SWARD_SEASONAL_SCOPE.md) — special_applied_agriculture; Taiwan TLRI official indexed abstract, record1388; accepted null.

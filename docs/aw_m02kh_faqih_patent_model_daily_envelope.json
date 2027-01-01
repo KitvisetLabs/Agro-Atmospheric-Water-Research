@@ -1,0 +1,23 @@
+{
+  "id": "AW-M02KH",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Abdul-Rahman Abdul-Kader M. Faqih (2002 application)",
+  "source": "https://patents.google.com/patent/US20020046569A1/en",
+  "publisher": "US patent publication US20020046569A1, Table2 indexed model",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-02 ICT",
+  "partition": "original_machine",
+  "predicted_peak_ml_h": 1743,
+  "peak_condition_c": 35,
+  "peak_condition_rh_pct": 95,
+  "conditional_peak_l_h": 1.743,
+  "conditional_peak_l_24h": 41.832,
+  "actual_hours_at_peak": null,
+  "actual_wall_energy": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "potability": null,
+  "actual_lcow": null
+}
