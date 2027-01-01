@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "0e9b65cb161016a1ede178e684c047f5a445e441",
-  "coverage": "1425 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "a3c21b976fd2735d540f5a8ea652ada2f806895c",
+  "coverage": "1431 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -17665,6 +17665,84 @@
       ],
       "scripts": [
         "scripts/aw_g03mf_pangola_hay_drying_service_denominator.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01JM",
+      "program": "AW-M01",
+      "document": "docs/AW_M01JM_eritrea_fog_intensity_denominator.md",
+      "records": [
+        "docs/aw_m01jm_eritrea_fog_intensity_denominator.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01jm_eritrea_fog_intensity_denominator.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02JO",
+      "program": "AW-M02",
+      "document": "docs/AW_M02JO_cordoba_tec_final_trial_pooled_sec.md",
+      "records": [
+        "docs/aw_m02jo_cordoba_tec_final_trial_pooled_sec.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02jo_cordoba_tec_final_trial_pooled_sec.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03JS",
+      "program": "AW-M03",
+      "document": "docs/AW_M03JS_jses_silica_screening_versus_collected_water.md",
+      "records": [
+        "docs/aw_m03js_jses_silica_screening_versus_collected_water.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03js_jses_silica_screening_versus_collected_water.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04IZ",
+      "program": "AW-M04",
+      "document": "docs/AW_M04IZ_taiwan_cloud_pop_phase_separation.md",
+      "records": [
+        "docs/aw_m04iz_taiwan_cloud_pop_phase_separation.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04iz_taiwan_cloud_pop_phase_separation.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03MG",
+      "program": "AW-G03",
+      "document": "docs/AW_G03MG_cambodia_yield_gap_not_water_only.md",
+      "records": [
+        "docs/aw_g03mg_cambodia_yield_gap_not_water_only.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03mg_cambodia_yield_gap_not_water_only.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03MH",
+      "program": "AW-G03",
+      "document": "docs/AW_G03MH_pangola_yabucoa_service_and_gross_returns.md",
+      "records": [
+        "docs/aw_g03mh_pangola_yabucoa_service_and_gross_returns.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03mh_pangola_yabucoa_service_and_gross_returns.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -49940,6 +50018,168 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01jm_eritrea_fog_intensity_denominator.json",
+      "blob": "ef7dc86a3170b0c0a9533edd66fbd60de7f4a24e",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "reported_lfc_count",
+        "low_l_m2_day",
+        "high_printed_l",
+        "hypothetical_high_same_unit_ratio_bounds",
+        "high_denominator_confirmed",
+        "annual_service_l",
+        "local_accepted_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02jo_cordoba_tec_final_trial_pooled_sec.json",
+      "blob": "129498f74c69b28581b89a156d33e16f32de5a00",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "hours",
+        "energy_wh",
+        "yield_ml",
+        "reported_power_w",
+        "pooled_hours",
+        "pooled_wh",
+        "pooled_ml",
+        "pooled_sec_kwh_l",
+        "best_trial_sec_kwh_l",
+        "reported_sec_wh_ml",
+        "best_trial_rh_pct",
+        "best_trial_prose_rh_pct",
+        "table7_best_duration_h",
+        "table6_best_duration_h",
+        "local_accepted_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03js_jses_silica_screening_versus_collected_water.json",
+      "blob": "ce56f3003eecbf42d16f7f698d7b044aa946b94f",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "silica_types",
+        "exposure_h",
+        "regeneration_h",
+        "test_period_days",
+        "total_cycle_h",
+        "conditional_exposure_h",
+        "conditional_regeneration_h",
+        "selected_mass_kg",
+        "actual_condensate_l",
+        "local_accepted_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04iz_taiwan_cloud_pop_phase_separation.json",
+      "blob": "0d91c09a8a28a8a7f8595f3e00066b0a596f96a7",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "sample_volume_l",
+        "volume_ratio",
+        "pcddf_particle_fraction",
+        "conditional_other_fraction",
+        "pcb_dissolved_fraction_gt",
+        "phase_total_exhaustive_confirmed",
+        "water_quality_pass",
+        "local_accepted_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03mg_cambodia_yield_gap_not_water_only.json",
+      "blob": "5568a1ae03de40655a10f4d30c8d29c197574375",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "field_year_n",
+        "provinces_n",
+        "actual_yield_mg_ha",
+        "fraction_simulated_potential",
+        "conditional_simulated_potential_mg_ha",
+        "conditional_gap_mg_ha",
+        "reported_nonaromatic_premium_pct",
+        "rounded_endpoint_premium_pct",
+        "actual_marginal_awg_yield",
+        "actual_delivery_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03mh_pangola_yabucoa_service_and_gross_returns.json",
+      "blob": "48a9210b27c7d6b3445ecad50ee13e0e37b2bc4e",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "pangola_capacity_head_acre",
+        "guinea_kudzu_capacity_head_acre",
+        "pangola_gross_usd_acre_by_year",
+        "guinea_kudzu_gross_usd_acre_by_year",
+        "pangola_two_year_gross_usd_acre",
+        "guinea_kudzu_two_year_gross_usd_acre",
+        "conditional_gross_difference_usd_acre",
+        "capacity_ratio",
+        "crop_irrigation_l",
+        "actual_delivery_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -54226,7 +54466,25 @@
     "scripts/aw_g03me_cambodia_rice_marginal_elasticity.test.mjs": "658829f8b81f1da978e22e34f2f70b799f65578e",
     "docs/aw_g03mf_pangola_hay_drying_service_denominator.json": "ac48344a7e3dfe8e2e40e970d180ea379dc2c866",
     "docs/AW_G03MF_pangola_hay_drying_service_denominator.md": "45fb08eafeace4142b64a5a45683856ab05c8722",
-    "scripts/aw_g03mf_pangola_hay_drying_service_denominator.test.mjs": "a411909ea3cf3d632395ab0f23f0d48b47958dc5"
+    "scripts/aw_g03mf_pangola_hay_drying_service_denominator.test.mjs": "a411909ea3cf3d632395ab0f23f0d48b47958dc5",
+    "docs/aw_m01jm_eritrea_fog_intensity_denominator.json": "ef7dc86a3170b0c0a9533edd66fbd60de7f4a24e",
+    "docs/AW_M01JM_eritrea_fog_intensity_denominator.md": "c1a72011119279af3d912be28594c528257be8bc",
+    "scripts/aw_m01jm_eritrea_fog_intensity_denominator.test.mjs": "c92d309fc44e5644db703c7631b8053251e4dad2",
+    "docs/aw_m02jo_cordoba_tec_final_trial_pooled_sec.json": "129498f74c69b28581b89a156d33e16f32de5a00",
+    "docs/AW_M02JO_cordoba_tec_final_trial_pooled_sec.md": "1948cb3f802240cef55d54fd3836479eb6549271",
+    "scripts/aw_m02jo_cordoba_tec_final_trial_pooled_sec.test.mjs": "6305f1982f737a41bd0ab09d9a712d17fd08cf79",
+    "docs/aw_m03js_jses_silica_screening_versus_collected_water.json": "ce56f3003eecbf42d16f7f698d7b044aa946b94f",
+    "docs/AW_M03JS_jses_silica_screening_versus_collected_water.md": "3213ab453d139feda26872e1cbef77786bb7ab17",
+    "scripts/aw_m03js_jses_silica_screening_versus_collected_water.test.mjs": "d927aa8b46de58476b3649dc4ed794df4e26288b",
+    "docs/aw_m04iz_taiwan_cloud_pop_phase_separation.json": "0d91c09a8a28a8a7f8595f3e00066b0a596f96a7",
+    "docs/AW_M04IZ_taiwan_cloud_pop_phase_separation.md": "86bf802349dbb89853ab9e2fabb8bd653db751c0",
+    "scripts/aw_m04iz_taiwan_cloud_pop_phase_separation.test.mjs": "67ce7700dc18b4f0fe57ace3ee4f5b1ea232c7bb",
+    "docs/aw_g03mg_cambodia_yield_gap_not_water_only.json": "5568a1ae03de40655a10f4d30c8d29c197574375",
+    "docs/AW_G03MG_cambodia_yield_gap_not_water_only.md": "fd44a2e1acaa3822342e8693c8e6b15d67e45317",
+    "scripts/aw_g03mg_cambodia_yield_gap_not_water_only.test.mjs": "159edfbfb25cb26f243697fe0d7dbc0015e1541b",
+    "docs/aw_g03mh_pangola_yabucoa_service_and_gross_returns.json": "48a9210b27c7d6b3445ecad50ee13e0e37b2bc4e",
+    "docs/AW_G03MH_pangola_yabucoa_service_and_gross_returns.md": "58f568a15bf3c22f0104d7390dead617a17f91e5",
+    "scripts/aw_g03mh_pangola_yabucoa_service_and_gross_returns.test.mjs": "ac8a6db3626ee3061d0fea685d8020b1d31f50a2"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -55465,6 +55723,19 @@
     "special_applied_agriculture": [
       "AW-G03ME",
       "AW-G03MF"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r242": {
+    "original_machine": [
+      "AW-M01JM",
+      "AW-M02JO",
+      "AW-M03JS",
+      "AW-M04IZ"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03MG",
+      "AW-G03MH"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
