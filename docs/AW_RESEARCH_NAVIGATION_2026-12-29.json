@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "5699c568afea041ce219dbc4ef5baf41aa15ce9c",
-  "coverage": "1527 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "80e302ecd3711f1b18828c0ef85941d8f778f4bd",
+  "coverage": "1533 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -18991,6 +18991,84 @@
       ],
       "scripts": [
         "scripts/aw_g03nn_chen_pangola_alfalfa_irrigation_confound.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01KD",
+      "program": "AW-M01",
+      "document": "docs/AW_M01KD_ECUADOR_PILOT_MIXED_PRECIPITATION.md",
+      "records": [
+        "docs/aw_m01kd_ecuador_pilot_mixed_precipitation.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01kd_ecuador_pilot_mixed_precipitation.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02KF",
+      "program": "AW-M02",
+      "document": "docs/AW_M02KF_RINCON_PUNO_DESIGN_AVAILABILITY_BOUND.md",
+      "records": [
+        "docs/aw_m02kf_rincon_puno_design_availability_bound.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02kf_rincon_puno_design_availability_bound.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03KJ",
+      "program": "AW-M03",
+      "document": "docs/AW_M03KJ_GANDHIDASAN_ABSORBER_INVENTORY_CONTROL.md",
+      "records": [
+        "docs/aw_m03kj_gandhidasan_absorber_inventory_control.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03kj_gandhidasan_absorber_inventory_control.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04JQ",
+      "program": "AW-M04",
+      "document": "docs/AW_M04JQ_MUIR_FORMALDEHYDE_RANGE_SCOPE.md",
+      "records": [
+        "docs/aw_m04jq_muir_formaldehyde_range_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04jq_muir_formaldehyde_range_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03NO",
+      "program": "AW-G03",
+      "document": "docs/AW_G03NO_PHILRICE_2014_REPORT_RAINFALL_DENOMINATOR.md",
+      "records": [
+        "docs/aw_g03no_philrice_2014_report_rainfall_denominator.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03no_philrice_2014_report_rainfall_denominator.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03NP",
+      "program": "AW-G03",
+      "document": "docs/AW_G03NP_QUEENSLAND_IRRIGATED_PANGOLA_OUTPUT_SCOPE.md",
+      "records": [
+        "docs/aw_g03np_queensland_irrigated_pangola_output_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03np_queensland_irrigated_pangola_output_scope.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -54110,6 +54188,187 @@
         "actual_lcow"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01kd_ecuador_pilot_mixed_precipitation.json",
+      "blob": "346ed7c19ec0f6e0ec952563df2d121a6896a8cb",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "machalilla_units",
+        "celica_units",
+        "pululahua_units",
+        "total_pilot_units",
+        "calendar_windows_inclusive_months",
+        "conditional_nominal_collector_months",
+        "actual_complete_collector_months",
+        "fog_only_water",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02kf_rincon_puno_design_availability_bound.json",
+      "blob": "f0006e1fc45096138b16ed0c3327b6419fc32d2d",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "design_l_day",
+        "conditional_days_year",
+        "conditional_full_design_l_year",
+        "adsorption_support_months",
+        "conditional_support_days",
+        "conditional_support_period_l",
+        "conditional_remaining_days",
+        "conditional_remaining_l",
+        "actual_operating_days",
+        "wall_energy",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03kj_gandhidasan_absorber_inventory_control.json",
+      "blob": "7d2614e19274ce4a97b46164391abe897598ca72",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "absorber_model_only",
+        "synthetic_start_water_kg",
+        "synthetic_absorbed_kg",
+        "synthetic_end_water_kg",
+        "synthetic_regenerated_kg",
+        "synthetic_loss_kg",
+        "synthetic_remaining_water_kg",
+        "synthetic_absorption_fraction_collected",
+        "actual_tank_water_kg",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04jq_muir_formaldehyde_range_scope.json",
+      "blob": "19f1ddc52fb14f8dbe0d5c2244eff077ba674b75",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "median_ph",
+        "formaldehyde_mg_l",
+        "conditional_range_ratio",
+        "synthetic_water_l",
+        "conditional_formaldehyde_mass_mg",
+        "formic_median_microN",
+        "acetic_median_microN",
+        "actual_total_formaldehyde",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03no_philrice_2014_report_rainfall_denominator.json",
+      "blob": "6ec9bb882079b86e602c8270e44c9f2270002b44",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "dry_cf_i_mm",
+        "dry_awd_i_mm",
+        "dry_difference_mm",
+        "dry_relative_saving",
+        "dry_conditional_difference_l_rai",
+        "wet_cf_i_mm",
+        "wet_awd_i_mm",
+        "wet_cf_total_mm",
+        "wet_awd_total_mm",
+        "wet_i_relative_saving",
+        "wet_total_relative_saving",
+        "actual_local_crop_requirement",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03np_queensland_irrigated_pangola_output_scope.json",
+      "blob": "d1f0e1385af5474a58d1315c0bec91682b65ec82",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "north_cows_per_ha",
+        "north_milk_l_ha",
+        "north_conditional_milk_l_per_stocking_rate",
+        "southeast_cows_per_ha",
+        "southeast_pangola_ha",
+        "southeast_milk_l_ha",
+        "southeast_conditional_area_milk_l",
+        "actual_irrigation_l",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -58702,7 +58961,25 @@
     "scripts/aw_g03nm_liang_rice_controlled_irrigation_denominator.test.mjs": "82f5f2c43b0f44c6b74ff236ff52b56e032f897c",
     "docs/aw_g03nn_chen_pangola_alfalfa_irrigation_confound.json": "bb425f3bc6cc4134259843d39a006c1cd0412a82",
     "docs/AW_G03NN_CHEN_PANGOLA_ALFALFA_IRRIGATION_CONFOUND.md": "cc24fddf6b6e0185a95f631571711e09c13693a4",
-    "scripts/aw_g03nn_chen_pangola_alfalfa_irrigation_confound.test.mjs": "976b2b872151f24eda25caa3d94377a6125aefda"
+    "scripts/aw_g03nn_chen_pangola_alfalfa_irrigation_confound.test.mjs": "976b2b872151f24eda25caa3d94377a6125aefda",
+    "docs/aw_m01kd_ecuador_pilot_mixed_precipitation.json": "346ed7c19ec0f6e0ec952563df2d121a6896a8cb",
+    "docs/AW_M01KD_ECUADOR_PILOT_MIXED_PRECIPITATION.md": "5ac3bf45b9b8d8c46d9e821efd47fc3b0d297601",
+    "scripts/aw_m01kd_ecuador_pilot_mixed_precipitation.test.mjs": "d61463616dea2b8413f6515a3c986653fcbb8091",
+    "docs/aw_m02kf_rincon_puno_design_availability_bound.json": "f0006e1fc45096138b16ed0c3327b6419fc32d2d",
+    "docs/AW_M02KF_RINCON_PUNO_DESIGN_AVAILABILITY_BOUND.md": "a97807686b78eef4312e9146fc02e92cfe2464e2",
+    "scripts/aw_m02kf_rincon_puno_design_availability_bound.test.mjs": "030fd34021dd54cf3269697f6deced96ee76e0ef",
+    "docs/aw_m03kj_gandhidasan_absorber_inventory_control.json": "7d2614e19274ce4a97b46164391abe897598ca72",
+    "docs/AW_M03KJ_GANDHIDASAN_ABSORBER_INVENTORY_CONTROL.md": "79ea0951008644ffaf8aa8287c4ecbe3d2e70959",
+    "scripts/aw_m03kj_gandhidasan_absorber_inventory_control.test.mjs": "85741174de4a9ba86a37a48eefe758f9ba3d7817",
+    "docs/aw_m04jq_muir_formaldehyde_range_scope.json": "19f1ddc52fb14f8dbe0d5c2244eff077ba674b75",
+    "docs/AW_M04JQ_MUIR_FORMALDEHYDE_RANGE_SCOPE.md": "95161e182b8ef72510fe9c806e22c5ae0303320e",
+    "scripts/aw_m04jq_muir_formaldehyde_range_scope.test.mjs": "e449961f735f1e1d8281e9c46d538299bdbfe190",
+    "docs/aw_g03no_philrice_2014_report_rainfall_denominator.json": "6ec9bb882079b86e602c8270e44c9f2270002b44",
+    "docs/AW_G03NO_PHILRICE_2014_REPORT_RAINFALL_DENOMINATOR.md": "a646152a72e493eb8b813a0ff484c58f5f34fda7",
+    "scripts/aw_g03no_philrice_2014_report_rainfall_denominator.test.mjs": "45abcd643b644935cc1c5d0071fb0ef473124fe0",
+    "docs/aw_g03np_queensland_irrigated_pangola_output_scope.json": "d1f0e1385af5474a58d1315c0bec91682b65ec82",
+    "docs/AW_G03NP_QUEENSLAND_IRRIGATED_PANGOLA_OUTPUT_SCOPE.md": "ccad72efcedc2fd92b1c2eb2b9fea0940d610342",
+    "scripts/aw_g03np_queensland_irrigated_pangola_output_scope.test.mjs": "28c14e3d59c9c676a49e8956ce8b49239723325a"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -60162,6 +60439,19 @@
     "special_applied_agriculture": [
       "AW-G03NM",
       "AW-G03NN"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r259": {
+    "original_machine": [
+      "AW-M01KD",
+      "AW-M02KF",
+      "AW-M03KJ",
+      "AW-M04JQ"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03NO",
+      "AW-G03NP"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
