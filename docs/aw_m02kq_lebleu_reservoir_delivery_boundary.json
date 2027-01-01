@@ -1,0 +1,31 @@
+{
+  "id": "AW-M02KQ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Terry L. LeBleu and Francis C. Forsberg (1997)",
+  "source": "https://patents.google.com/patent/US5669221A/en",
+  "publisher": "US5669221A claim 1(h)",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-02 ICT",
+  "partition": "original_machine",
+  "claimed_capacity_l": [
+    1,
+    10
+  ],
+  "claimed_min_pumpable_fraction": 0.9,
+  "conditional_min_pumpable_l": [
+    0.9,
+    9
+  ],
+  "conditional_max_remaining_l": [
+    0.1,
+    1
+  ],
+  "actual_collection_rate": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

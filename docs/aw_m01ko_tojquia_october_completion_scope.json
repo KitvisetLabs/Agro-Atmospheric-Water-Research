@@ -1,0 +1,30 @@
+{
+  "id": "AW-M01KO",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "FogQuest field team (10 October 2018)",
+  "source": "https://www.fogquest.org/latest-news/test",
+  "publisher": "FogQuest project update",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-02 ICT",
+  "partition": "original_machine",
+  "planned": 5,
+  "construction_reported": 2,
+  "progress_fraction": 0.4,
+  "remaining": 3,
+  "projected_l_each_day": [
+    200,
+    400
+  ],
+  "projected_all_five_l_day": [
+    1000,
+    2000
+  ],
+  "actual_flow": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

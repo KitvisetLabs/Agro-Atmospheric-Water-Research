@@ -2763,3 +2763,12 @@ Four original machine source packets and two additional agricultural service pac
 - [AW-M04KA](docs/AW_M04KA_Millet_fog_sulfate_equivalent_scope.md) — original_machine; Environmental Pollution DOI10.1016/S0269-7491(96)00064-4; accepted null.
 - [AW-G03OI](docs/AW_G03OI_Polizzotto_rice_arsenic_transport_scope.md) — special_applied_agriculture; Environmental Pollution; accepted null.
 - [AW-G03OJ](docs/AW_G03OJ_Jamaica_ministry_irrigation_trial_scope.md) — special_applied_agriculture; Ministry Paper 19, Livestock Research; accepted null.
+
+### R270 — independent machine and applied agricultural source gates
+Four original machine source packets and two additional agricultural service packets; separate evidence and acceptance null. Prior R163/R226 corrections, owner ethics links, R254 Buu, R257 Ghoneim, R258 Khan, R260 Sheng/Morshed, R261 Riverside/Paul, R262 Queensland, R263 Oliver, R264 Rahman/Bulbul, R265 Chakravorty, R266 Talukder/Falda, R267 Faridpur, R268 Bennett holds remain; R269 Tojquia planned versus subsequently reported construction distinguished.
+- [AW-M01KO](docs/AW_M01KO_Tojquia_october_completion_scope.md) — original_machine; FogQuest project update; accepted null.
+- [AW-M02KQ](docs/AW_M02KQ_LeBleu_reservoir_delivery_boundary.md) — original_machine; US5669221A claim 1(h); accepted null.
+- [AW-M03KU](docs/AW_M03KU_Conrad_regenerable_desiccant_boundary.md) — original_machine; US6251172B1 patent; accepted null.
+- [AW-M04KB](docs/AW_M04KB_Straub_sampling_and_chemistry_denominator.md) — original_machine; Atmospheric Environment; accepted null.
+- [AW-G03OK](docs/AW_G03OK_Lineberger_channel_arsenic_denominator.md) — special_applied_agriculture; Journal of Environmental Quality DOI10.2134/jeq2013.05.0191; accepted null.
+- [AW-G03OL](docs/AW_G03OL_Mullik_pangola_rain_irrigation_window.md) — special_applied_agriculture; Majalah Ilmiah Peternakan 11(1), methods p18; accepted null.

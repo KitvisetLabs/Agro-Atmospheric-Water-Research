@@ -1,0 +1,29 @@
+{
+  "id": "AW-M04KB",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Derek J. Straub, James W. Hutchings, Pierre Herckes (2012)",
+  "source": "https://doi.org/10.1016/j.atmosenv.2011.11.014",
+  "publisher": "Atmospheric Environment",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-02 ICT",
+  "partition": "original_machine",
+  "events": 41,
+  "radiation_fog": 33,
+  "other_events": 8,
+  "radiation_fraction": 0.8048780487804879,
+  "mean_sample_ml": 27,
+  "mean_duration_h": 3.75,
+  "ratio_of_means_ml_h": 7.2,
+  "doc_subset_range_mgc_l": [
+    2.2,
+    22.6
+  ],
+  "doc_sample_count": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}
