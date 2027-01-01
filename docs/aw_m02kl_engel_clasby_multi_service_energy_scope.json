@@ -1,0 +1,28 @@
+{
+  "id": "AW-M02KL",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Daniel R. Engel and Matthew E. Clasby Jr. (1993)",
+  "source": "https://patents.google.com/patent/US5259203A/en",
+  "publisher": "US patent US5259203A description",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-02 ICT",
+  "partition": "original_machine",
+  "synthetic_water_l": 4,
+  "synthetic_whole_kwh": 2,
+  "synthetic_conditioning_kwh": [
+    0,
+    0.6
+  ],
+  "conditional_water_kwh_l": [
+    0.5,
+    0.35
+  ],
+  "actual_service_allocation": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

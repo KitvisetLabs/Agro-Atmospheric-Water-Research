@@ -1,0 +1,30 @@
+{
+  "id": "AW-M01KJ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "FogQuest and Simon Berkowicz (historical project 2002–2010)",
+  "source": "https://cms.fogquest.org/projects/pending-projects/israel/",
+  "publisher": "FogQuest historical evaluation update 2009",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-02 ICT",
+  "partition": "original_machine",
+  "dew_nights_reported_more_than": 200,
+  "fog_occurrences_approx_upper": 50,
+  "synthetic_same_days_dew": 201,
+  "synthetic_same_days_fog": 50,
+  "synthetic_overlap_range": [
+    0,
+    50
+  ],
+  "conditional_union_range": [
+    201,
+    251
+  ],
+  "actual_harvest_volume": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

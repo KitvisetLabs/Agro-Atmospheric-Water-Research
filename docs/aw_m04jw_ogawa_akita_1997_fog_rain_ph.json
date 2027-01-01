@@ -1,0 +1,37 @@
+{
+  "id": "AW-M04JW",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Nobuaki Ogawa, Ryoei Kikuchi, Tomoko Okamura, Masahiro Kajikawa, Tetsuya Adzuhata, Yoshihiro Iwata and Toru Ozeki (1999)",
+  "source": "https://www.jstage.jst.go.jp/article/ijsmer1993/7/2/7_2_282/_pdf#page=4",
+  "publisher": "Int J Soc Mater Eng Resources 7(2),282–295 p285 Fig3 text",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-02 ICT",
+  "partition": "original_machine",
+  "fog_mean_ph": 4.07,
+  "rain_mean_ph": [
+    4.9,
+    4.8
+  ],
+  "conditional_activity_ratio": [
+    6.760829753919817,
+    5.370317963702527
+  ],
+  "min_ph": [
+    3.56,
+    4.45,
+    4.31
+  ],
+  "sampling_sites": [
+    "Mokkodake",
+    "Akita",
+    "Onuma"
+  ],
+  "actual_acidity_load": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

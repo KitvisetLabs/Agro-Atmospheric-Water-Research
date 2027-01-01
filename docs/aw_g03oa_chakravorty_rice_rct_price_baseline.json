@@ -1,0 +1,33 @@
+{
+  "id": "AW-G03OA",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Ujjayant Chakravorty, Manzoor H Dar, Kyle Emerick (2020)",
+  "source": "https://doi.org/10.23846/DPW1IE108",
+  "publisher": "3ie Impact Evaluation Report108 Table5 p18 and §7.1",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-02 ICT",
+  "partition": "special_applied_agriculture",
+  "source_pdf": "https://www.3ieimpact.org/sites/default/files/2020-03/IE108-DPW1.1081-Bangladesh-AWD.pdf#page=28",
+  "level_cm_base": 2.32,
+  "dry_control_fraction": 0.45,
+  "level_effect_cm": [
+    0.119,
+    -0.544
+  ],
+  "dry_effect_fraction": [
+    -0.012,
+    0.096
+  ],
+  "conditional_combined_level_cm": -0.425,
+  "conditional_combined_dry_fraction": 0.084,
+  "conditional_relative_level_pct": -18.31896551724138,
+  "conditional_relative_dry_pct": 18.666666666666668,
+  "actual_irrigation_withdrawal_l": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

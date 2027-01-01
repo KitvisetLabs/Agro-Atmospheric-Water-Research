@@ -3044,3 +3044,12 @@ Four original machine source packets and two additional agricultural service pac
 - [AW-M04JV](docs/AW_M04JV_TAKEUCHI_DEW_PH_SUMMARY_SCOPE.md) — original_machine; Bulletin of the Chemical Society of Japan 75(4), 757–764 publisher abstract; accepted null.
 - [AW-G03NY](docs/AW_G03NY_RAHMAN_BULBUL_CONFLICTING_WATER_TABLES.md) — special_applied_agriculture; Agriculture, Forestry and Fisheries 3(2),86–92; Tables 4–5 via author article mirror; accepted null.
 - [AW-G03NZ](docs/AW_G03NZ_FRANZMANN_PANGOLA_PEST_CONFOUND.md) — special_applied_agriculture; Queensland Journal of Agricultural and Animal Sciences 30(1),85–89 p86–87; accepted null.
+
+### R265 — independent machine and applied agricultural source gates
+Four original machine source packets and two additional agricultural service packets; separate evidence and acceptance null. Prior R163/R226 corrections, owner ethics links, R254 Buu, R257 Ghoneim, R258 Khan, R260 Sheng/Morshed, R261 Riverside/Paul, R262 Queensland, R263 Oliver and R264 Rahman/Bulbul holds remain.
+- [AW-M01KJ](docs/AW_M01KJ_FOGQUEST_HISTORICAL_ISRAEL_EVENT_OVERLAP.md) — original_machine; FogQuest historical evaluation update 2009; accepted null.
+- [AW-M02KL](docs/AW_M02KL_ENGEL_CLASBY_MULTI_SERVICE_ENERGY_SCOPE.md) — original_machine; US patent US5259203A description; accepted null.
+- [AW-M03KP](docs/AW_M03KP_SPLETZER_CALLOW_FOUR_PHASE_BALANCE.md) — original_machine; US patent US6511525B2 description; accepted null.
+- [AW-M04JW](docs/AW_M04JW_OGAWA_AKITA_1997_FOG_RAIN_PH.md) — original_machine; Int J Soc Mater Eng Resources 7(2),282–295 p285 Fig3 text; accepted null.
+- [AW-G03OA](docs/AW_G03OA_CHAKRAVORTY_RICE_RCT_PRICE_BASELINE.md) — special_applied_agriculture; 3ie Impact Evaluation Report108 Table5 p18 and §7.1; accepted null.
+- [AW-G03OB](docs/AW_G03OB_QUEENSLAND_EMERALD_LUCERNE_NOT_PANGOLA.md) — special_applied_agriculture; 1970–1971 annual report p28 pasture section; accepted null.
