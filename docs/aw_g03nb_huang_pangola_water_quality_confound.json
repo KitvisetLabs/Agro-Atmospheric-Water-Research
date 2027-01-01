@@ -1,0 +1,27 @@
+{
+  "id": "AW-G03NB",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "黃憲榮、許晉賓、陳芳男、王治華 (2007)",
+  "source": "https://www.tlri.gov.tw/view.php?id=1504&print=Y&subtheme=&theme=livestock_research",
+  "publisher": "Taiwan Livestock Research 40(2):129–139, Ministry of Agriculture abstract",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "treatment_n_kg_ha_year": [
+    400,
+    800
+  ],
+  "soil_depth_cm": [
+    0,
+    15
+  ],
+  "soil_cu_mg_kg": 28.5,
+  "soil_zn_mg_kg": 89.6,
+  "reported_harvest_interval_weeks": 8,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

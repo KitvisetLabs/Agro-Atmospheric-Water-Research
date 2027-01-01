@@ -1,0 +1,21 @@
+{
+  "id": "AW-M03KC",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Yan Li, Chaoyang Guo, Yujie Tuo, Zihui Wang, Wen Cui (online 2026; volume 2027)",
+  "source": "https://doi.org/10.1016/j.desal.2026.120982",
+  "publisher": "Desalination article120982, indexed primary abstract",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "initial_rate_ratio": 1.77,
+  "solar_absorption_pct": 98.8,
+  "desorption_eff_pct": 82,
+  "outdoor_l_m2_day": 2.99,
+  "stipulated_area_m2": 2,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

@@ -2601,3 +2601,12 @@ Four original machine evidence packets and two additional agricultural service p
 - [AW-M04JI](docs/AW_M04JI_ROMPP_FOG_HALOACETATE_SCOPE.md) — original_machine; Environmental Science & Technology 35(7):1294–1298, author abstract PMID11348059; accepted null.
 - [AW-G03MY](docs/AW_G03MY_WU_RICE_IRRIGATION_COST_SCOPE.md) — special_applied_agriculture; Frontiers in Plant Science 17, §3.7 and §2.3.3; accepted null.
 - [AW-G03MZ](docs/AW_G03MZ_CHANG_PANGOLA_EROSION_SCOPE.md) — special_applied_agriculture; Taiwan Livestock Research 22(2):67–74, Ministry of Agriculture abstract; accepted null.
+
+### R252 — independent machine and applied agricultural source gates
+Four original machine evidence packets and two additional agricultural service packets, no duplication; separate evidence and acceptance null. R163/R226 corrections and all owner ethical links remain.
+- [AW-M01JW](docs/AW_M01JW_HAJJA_MAINTENANCE_LIFETIME_SCOPE.md) — original_machine; FogQuest Hajja/Mabijan field project documentation; accepted null.
+- [AW-M02JY](docs/AW_M02JY_ALKEYYAM_MODEL_ENERGY_FLOW_SCOPE.md) — original_machine; International Journal of Energy Research 45(11):16400–16417, model abstract; accepted null.
+- [AW-M03KC](docs/AW_M03KC_LI_XEROGEL_FIELD_RATE_SCOPE.md) — original_machine; Desalination article120982, indexed primary abstract; accepted null.
+- [AW-M04JJ](docs/AW_M04JJ_LAWSON_CANOPY_MERCURY_SCOPE.md) — original_machine; Journal of Environmental Monitoring 5(4):578–583, author abstract PMID12948231; accepted null.
+- [AW-G03NA](docs/AW_G03NA_CHEN_RICE_WATER_CONFOUND_SCOPE.md) — special_applied_agriculture; Biochar 8:79, abstract and §2.4.1; accepted null.
+- [AW-G03NB](docs/AW_G03NB_HUANG_PANGOLA_WATER_QUALITY_CONFOUND.md) — special_applied_agriculture; Taiwan Livestock Research 40(2):129–139, Ministry of Agriculture abstract; accepted null.

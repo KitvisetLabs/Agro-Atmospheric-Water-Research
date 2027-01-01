@@ -1,0 +1,34 @@
+{
+  "id": "AW-G03NA",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Hongyang Chen, Guangyan Liu, Yang Sun, Fuzheng Gong, Daocai Chi, Qi Wu (2026)",
+  "source": "https://doi.org/10.1007/s42773-026-00602-2",
+  "publisher": "Biochar 8:79, abstract and §2.4.1",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "years": [
+    2020,
+    2021
+  ],
+  "awd_water_reduction_pct": [
+    14.17,
+    15.56
+  ],
+  "awd_yield_gain_pct": [
+    2.23,
+    5.11
+  ],
+  "nlb_under_awd_water_reduction_pct": [
+    6.81,
+    12.37
+  ],
+  "replicates": 3,
+  "treatments": 4,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

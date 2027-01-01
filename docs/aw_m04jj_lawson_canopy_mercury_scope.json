@@ -1,0 +1,22 @@
+{
+  "id": "AW-M04JJ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Sean T Lawson, Timothy D Scherbatskoy, Elizabeth G Malcolm, Gerald J Keeler (2003)",
+  "source": "https://doi.org/10.1039/b210125d",
+  "publisher": "Journal of Environmental Monitoring 5(4):578–583, author abstract PMID12948231",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "cloud_only_events": 6,
+  "paired_events": 4,
+  "throughfall_hg_ratio": 2.3,
+  "cloud_hg_deposition_ug_m2": 7.4,
+  "cloud_water_mm_h": 0.42,
+  "reported_spread_mm_h": 0.12,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

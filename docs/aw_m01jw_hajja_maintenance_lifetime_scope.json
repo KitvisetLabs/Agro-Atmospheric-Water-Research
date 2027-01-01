@@ -1,0 +1,23 @@
+{
+  "id": "AW-M01JW",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "FogQuest / ICS-Yemen assessment (2003–2009 updates)",
+  "source": "https://cms.fogquest.org/projects/past-projects/yemen-hajjamabijan/",
+  "publisher": "FogQuest Hajja/Mabijan field project documentation",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "best_sfc_l_m2_d": 4.5,
+  "conditional_lfc_m2": 40,
+  "installed_lfc_count": 25,
+  "projected_l_day": 4500,
+  "paired_tank_l": 1000,
+  "estimated_pair_l_day": 360,
+  "report_2009_functioning": false,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

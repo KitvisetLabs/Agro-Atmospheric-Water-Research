@@ -1,0 +1,35 @@
+{
+  "id": "AW-M02JY",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Ibrahim Al Keyyam, Moh'd Al-Nimr, Saud Khashan, Ashraf Keewan (2021)",
+  "source": "https://doi.org/10.1002/er.6888",
+  "publisher": "International Journal of Energy Research 45(11):16400–16417, model abstract",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "irradiance_kw_m2": [
+    0.6,
+    0.8,
+    1
+  ],
+  "air_mass_kg_s": [
+    1.6,
+    2.8,
+    3.8
+  ],
+  "production_l_h": [
+    13.37,
+    20.12,
+    26.28
+  ],
+  "electrical_wh_l_range": [
+    225,
+    315
+  ],
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "potability": null,
+  "actual_lcow": null
+}
