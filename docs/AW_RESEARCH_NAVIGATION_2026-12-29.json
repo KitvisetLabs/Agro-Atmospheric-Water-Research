@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "ad0ed6d13bd671546e592f583d98e89c9f1f3b66",
-  "coverage": "1551 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "0260c175b09be0d4ba67b0484bfcdf4c18d28695",
+  "coverage": "1557 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -19303,6 +19303,84 @@
       ],
       "scripts": [
         "scripts/aw_g03nv_queensland_1972_73_pangola_heifer_endpoint_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01KH",
+      "program": "AW-M01",
+      "document": "docs/AW_M01KH_FOGQUEST_ZUQUALA_PENDING_SERVICE.md",
+      "records": [
+        "docs/aw_m01kh_fogquest_zuquala_pending_service.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01kh_fogquest_zuquala_pending_service.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02KJ",
+      "program": "AW-M02",
+      "document": "docs/AW_M02KJ_SEOANE_AIRFLOW_MASS_BOUND.md",
+      "records": [
+        "docs/aw_m02kj_seoane_airflow_mass_bound.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02kj_seoane_airflow_mass_bound.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03KN",
+      "program": "AW-M03",
+      "document": "docs/AW_M03KN_BULANG_SILICA_LOADING_VERSUS_DELIVERY.md",
+      "records": [
+        "docs/aw_m03kn_bulang_silica_loading_versus_delivery.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03kn_bulang_silica_loading_versus_delivery.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04JU",
+      "program": "AW-M04",
+      "document": "docs/AW_M04JU_IGAWA_FOG_THROUGHFALL_POLLUTANT_DENOMINATOR.md",
+      "records": [
+        "docs/aw_m04ju_igawa_fog_throughfall_pollutant_denominator.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04ju_igawa_fog_throughfall_pollutant_denominator.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03NW",
+      "program": "AW-G03",
+      "document": "docs/AW_G03NW_OLIVER_BORO_TABLE4_WATER_SCOPE.md",
+      "records": [
+        "docs/aw_g03nw_oliver_boro_table4_water_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03nw_oliver_boro_table4_water_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03NX",
+      "program": "AW-G03",
+      "document": "docs/AW_G03NX_QUEENSLAND_PARADA_IRRIGATED_STOCKING_CONFOUND.md",
+      "records": [
+        "docs/aw_g03nx_queensland_parada_irrigated_stocking_confound.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03nx_queensland_parada_irrigated_stocking_confound.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -55147,6 +55225,174 @@
         "actual_lcow"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01kh_fogquest_zuquala_pending_service.json",
+      "blob": "76cdbfed8de7d26981c93850c499b17b0a6171c8",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "residents_approx",
+        "synthetic_l_person_day",
+        "synthetic_service_l_day",
+        "actual_collector_yield",
+        "additional_farm_users",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02kj_seoane_airflow_mass_bound.json",
+      "blob": "9f70f1047d406e84726e27f2927ed739fc00f7a1",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "air_cfm_per_fan",
+        "m3_per_ft3",
+        "synthetic_extracted_g_m3",
+        "conditional_kg_h",
+        "actual_removed_g_m3",
+        "actual_watt",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03kn_bulang_silica_loading_versus_delivery.json",
+      "blob": "2d49a0d92bc0547c45b9ca9b3350da4f066001f3",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "source_g_water_per_100g_gel_max",
+        "source_rh_boundary_pct",
+        "synthetic_gel_kg",
+        "conditional_loaded_kg",
+        "synthetic_recovery_fraction",
+        "conditional_product_kg",
+        "actual_cycle_water",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04ju_igawa_fog_throughfall_pollutant_denominator.json",
+      "blob": "49e785b03559b8bc251d7059fbd789cad8f6c49e",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "summit_height_m",
+        "fog_duration_fraction",
+        "conditional_hours_365d",
+        "source_throughfall_to_rain_water_approx",
+        "synthetic_deposition_ratio",
+        "conditional_concentration_ratio",
+        "actual_concentration_ratio",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03nw_oliver_boro_table4_water_scope.json",
+      "blob": "1b2d7f2cc27b40e58e2606ac18b45894251077c2",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "t1_cm",
+        "t2_cm",
+        "means_cm",
+        "grain_kg_ha",
+        "reported_wue_kg_ha_cm",
+        "mean_saving_cm",
+        "conditional_rai_l",
+        "abstract_reported_saving_cm",
+        "plot_area_m2",
+        "plots",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03nx_queensland_parada_irrigated_stocking_confound.json",
+      "blob": "4a98baabaaf4a114a659e1e87478295fe0717b30",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "n_kg_ha",
+        "stocking_breeders_ha",
+        "calving_pct",
+        "conditional_pp_drop",
+        "carcass_kg_ha",
+        "actual_crop_kg_ha",
+        "actual_irrigation_l_ha",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -59811,7 +60057,25 @@
     "scripts/aw_g03nu_maniruzzaman_rice_rain_input_scope.test.mjs": "39d950c4ebf4f8cf8c08e5a74054c31f6e2e9870",
     "docs/aw_g03nv_queensland_1972_73_pangola_heifer_endpoint_scope.json": "e17cf95c9bba0701a0e64ed59074b31d0f926f92",
     "docs/AW_G03NV_QUEENSLAND_1972_73_PANGOLA_HEIFER_ENDPOINT_SCOPE.md": "8868000f4714dd7797b168611606d539a698d5c9",
-    "scripts/aw_g03nv_queensland_1972_73_pangola_heifer_endpoint_scope.test.mjs": "4fb1107fa6a8d08e08b4b8efdfebccd7df221b87"
+    "scripts/aw_g03nv_queensland_1972_73_pangola_heifer_endpoint_scope.test.mjs": "4fb1107fa6a8d08e08b4b8efdfebccd7df221b87",
+    "docs/aw_m01kh_fogquest_zuquala_pending_service.json": "76cdbfed8de7d26981c93850c499b17b0a6171c8",
+    "docs/AW_M01KH_FOGQUEST_ZUQUALA_PENDING_SERVICE.md": "905bda930302d12f6f371260714d9403e4e89ca6",
+    "scripts/aw_m01kh_fogquest_zuquala_pending_service.test.mjs": "f82de1681dd96449aa9425e91c020a2020b22d7f",
+    "docs/aw_m02kj_seoane_airflow_mass_bound.json": "9f70f1047d406e84726e27f2927ed739fc00f7a1",
+    "docs/AW_M02KJ_SEOANE_AIRFLOW_MASS_BOUND.md": "ea3df23d4a5438582252e0b5c6d93d0ddd2a4e26",
+    "scripts/aw_m02kj_seoane_airflow_mass_bound.test.mjs": "ed2b1183cb3c616b877c8734191ae888b4200618",
+    "docs/aw_m03kn_bulang_silica_loading_versus_delivery.json": "2d49a0d92bc0547c45b9ca9b3350da4f066001f3",
+    "docs/AW_M03KN_BULANG_SILICA_LOADING_VERSUS_DELIVERY.md": "f5f9f2f62ab81b6193c147f58137558d50ab61d8",
+    "scripts/aw_m03kn_bulang_silica_loading_versus_delivery.test.mjs": "3fe5ac311acabfe5172d701486829a246adf2650",
+    "docs/aw_m04ju_igawa_fog_throughfall_pollutant_denominator.json": "49e785b03559b8bc251d7059fbd789cad8f6c49e",
+    "docs/AW_M04JU_IGAWA_FOG_THROUGHFALL_POLLUTANT_DENOMINATOR.md": "375fb61b1b0b19e69ce7d53d61e74a37826073a6",
+    "scripts/aw_m04ju_igawa_fog_throughfall_pollutant_denominator.test.mjs": "65ed29c1c53c642c63e5dd1f18943f230ad49bb1",
+    "docs/aw_g03nw_oliver_boro_table4_water_scope.json": "1b2d7f2cc27b40e58e2606ac18b45894251077c2",
+    "docs/AW_G03NW_OLIVER_BORO_TABLE4_WATER_SCOPE.md": "a4cfedc297a9ec116ccce6acc0f45a1369abf09f",
+    "scripts/aw_g03nw_oliver_boro_table4_water_scope.test.mjs": "b4ce2ec77655e61a08828c69a66167ead887406a",
+    "docs/aw_g03nx_queensland_parada_irrigated_stocking_confound.json": "4a98baabaaf4a114a659e1e87478295fe0717b30",
+    "docs/AW_G03NX_QUEENSLAND_PARADA_IRRIGATED_STOCKING_CONFOUND.md": "4b8789b0a21a421fb4b8f58c485ce9541123bc07",
+    "scripts/aw_g03nx_queensland_parada_irrigated_stocking_confound.test.mjs": "7c405a63cc54102cef0ede5aa9004df96644a470"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -61323,6 +61587,19 @@
     "special_applied_agriculture": [
       "AW-G03NU",
       "AW-G03NV"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r263": {
+    "original_machine": [
+      "AW-M01KH",
+      "AW-M02KJ",
+      "AW-M03KN",
+      "AW-M04JU"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03NW",
+      "AW-G03NX"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
