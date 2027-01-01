@@ -2708,3 +2708,12 @@ Four original machine source packets and two additional agricultural service pac
 - [AW-M04KH](docs/AW_M04KH_MAZZOLENI_2010_MOLECULAR_SCOPE.md) — original_machine; Environmental Science & Technology 44 (2010)3690–3697 DOI10.1021/es903409k; accepted null.
 - [AW-G03OW](docs/AW_G03OW_CHOU_2016_RICE_IRRIGATION_TABLE_DISCREPANCY.md) — special_applied_agriculture; Crop Science 56 (2016)422–431 DOI10.2135/cropsci2015.04.0233 Table3 visually verified p429; accepted null.
 - [AW-G03OX](docs/AW_G03OX_RIVERA_1961_LAJAS_SEASONAL_HAY_BASIS.md) — special_applied_agriculture; J Agric Univ Puerto Rico 45(3)123–146 primary abstract; accepted null.
+
+### R277 — independent machine and applied agricultural source gates
+Four original machine source packets and two additional agricultural service packets; separate evidence and acceptance null. R163/R226 corrections, G03EK, owner ethics links and historical discrepancy holds retained. R271 Rosenthal/Burkard unresolved; R272/R273 Suau original laboratory report inaccessible; R276 Chou Table3/prose and Rivera acre/cuerda scope held unchanged.
+- [AW-M01KV](docs/AW_M01KV_BRESCI_2001_WAKE_SCALE.md) — original_machine; 2001 Fog and Fog Collection pp251–254, abstract/methods; accepted null.
+- [AW-M02KX](docs/AW_M02KX_ZAKRYK_2000_RECIRCULATION_FLOW_BOUNDARY.md) — original_machine; US6029461A claims7–9,12–16; accepted null.
+- [AW-M03LB](docs/AW_M03LB_YAGHI_2024_PATENT_ENERGY_SOURCE_RESIDUAL.md) — original_machine; US12000122B2 example Mojave Desert supplemental energy account; accepted null.
+- [AW-M04KI](docs/AW_M04KI_INGRAHAM_2001_ISOTOPE_SOURCE_SCOPE.md) — original_machine; 2001 Fog and Fog Collection p370 Table1; accepted null.
+- [AW-G03OY](docs/AW_G03OY_CHOU_2014_RICE_TRANSFER_SCOPE.md) — special_applied_agriculture; Agronomy Journal 106 (2014)945–951 DOI10.2134/agronj13.0497; accepted null.
+- [AW-G03OZ](docs/AW_G03OZ_RIVERA_YABUCOA_PASTURE_SYSTEM_SCOPE.md) — special_applied_agriculture; J Agric Univ Puerto Rico 38(2)96–104 DOI10.46429/jaupr.v38i2.12710, article abstract mirror; accepted null.

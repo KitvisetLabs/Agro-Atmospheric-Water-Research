@@ -1,0 +1,27 @@
+{
+  "id": "AW-G03OY",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Mon-Lin Chou et al.",
+  "source": "https://acsess.onlinelibrary.wiley.com/doi/10.2134/agronj13.0497",
+  "publisher": "Agronomy Journal 106 (2014)945–951 DOI10.2134/agronj13.0497",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-02 ICT",
+  "partition": "special_applied_agriculture",
+  "reported_groundwater_as_min_ug_l": 32.9,
+  "reported_groundwater_as_max_ug_l": 175.7,
+  "conditional_range_ratio": 5.340425531914893,
+  "conditional_1000l_loading_mg": [
+    32.9,
+    175.7
+  ],
+  "reported_root_shoot_tf_upper_bound": 0.05,
+  "actual_grain_as": null,
+  "same_research_region": "Chianan Plain Taiwan, same author lineage as R276 but distinct source; no independent cohort claim.",
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}
