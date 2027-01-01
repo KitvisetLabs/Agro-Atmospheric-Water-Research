@@ -1,0 +1,21 @@
+{
+  "id": "AW-G03LN",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Ajay Sharma and Nanjappa Ashwath",
+  "source": "https://doi.org/10.1016/j.desal.2005.04.094",
+  "publisher": "Desalination 187:361–374 (2006), abstract",
+  "rights": "Citation and independently derived factual arithmetic only; redistribution rights unverified.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "study_ha": 2,
+  "systems": 7,
+  "reported_irrigation": 180,
+  "printed_unit": "mm/ha/y",
+  "conditional_if_depth_l_rai_y": 288000,
+  "conditional_if_depth_l_rai_day": 789.0410958904109,
+  "actual_plot_volume_l": null,
+  "actual_pangola_crop_demand": null,
+  "qualified_water": null,
+  "accepted": null
+}

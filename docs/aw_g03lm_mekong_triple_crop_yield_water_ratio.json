@@ -1,0 +1,21 @@
+{
+  "id": "AW-G03LM",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Hironori Arai, Yasukazu Hosen, Nguyen Huu Chiem and Kazuyuki Inubushi",
+  "source": "https://doi.org/10.1080/00380768.2021.1929463",
+  "publisher": "Soil Science and Plant Nutrition 67(4):493–506 (2021), author abstract",
+  "rights": "Citation and independently derived factual arithmetic only; redistribution rights unverified.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "years": 5,
+  "cropping_seasons": 15,
+  "yield_relative_increase": 0.089,
+  "irrigation_relative_reduction": 0.43,
+  "conditional_yield_normalized": 1.089,
+  "conditional_irrigation_normalized": 0.57,
+  "conditional_productivity_ratio": 1.9105263157894739,
+  "actual_l_kg": null,
+  "local_awg_delivery": null,
+  "accepted": null
+}

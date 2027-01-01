@@ -1,0 +1,26 @@
+{
+  "id": "AW-M04IP",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "K. Watanabe, H. Honoki, H. Yamada, M. Aoki, Y. Saito, K. Iwatake, S. Mori and Y. Uehara",
+  "source": "https://meetingorganizer.copernicus.org/FOGDEW2010/FOGDEW2010-84-1.pdf#page=2",
+  "publisher": "FOGDEW 2010, Table1 and methods",
+  "rights": "Citation and independently derived factual arithmetic only; redistribution rights unverified.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "samples_2004": 7,
+  "samples_2008": 4,
+  "nss_sulfate_2004_ueq_l": [
+    35,
+    65
+  ],
+  "nss_sulfate_2008_ueq_l": [
+    138,
+    293
+  ],
+  "min_between_range_gap": 73,
+  "conditional_endpoint_ratio": 2.123076923076923,
+  "weighted_mean_ratio": null,
+  "local_tank": null,
+  "accepted": null
+}

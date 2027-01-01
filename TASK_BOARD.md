@@ -2303,3 +2303,12 @@ Four original machine evidence packets and two additional agricultural service p
 - [AW-M04IO](docs/AW_M04IO_DELHI_FOG_RAIN_ION_SCOPE.md) — original_machine; Asian Journal of Atmospheric Environment 16:2021092 (2022), posted Nov2023; accepted null.
 - [AW-G03LK](docs/AW_G03LK_KU_RICE_CATCH_CAN_SCOPE.md) — special_applied_agriculture; Drought-Tolerant Rice Research in Thailand Chapter1, line-source sprinkler and screening methodology; accepted null.
 - [AW-G03LL](docs/AW_G03LL_JONES_PANGOLA_FLOOD_IRRIGATION_YIELD_SCOPE.md) — special_applied_agriculture; Tropical Grasslands 40 (2006) pp1–13, methods p2 and results p3; accepted null.
+
+### R232 — independent machine and applied agricultural source gates
+Four original machine evidence packets and two additional agricultural service packets, no duplication; separate evidence and acceptance null. R163/R226 corrections and all owner ethical links remain.
+- [AW-M01JC](docs/AW_M01JC_MARZOL_FOG_PEAK_VS_SEASON.md) — original_machine; Atmospheric Research 64:239–250 (2002), publisher abstract; accepted null.
+- [AW-M02JE](docs/AW_M02JE_HASANUDDIN_TEC_FAN_RATES.md) — original_machine; Universitas Hasanuddin 2023 undergraduate thesis repository abstract; accepted null.
+- [AW-M03JI](docs/AW_M03JI_KALLENBERGER_BULK_CYCLE_SCOPE.md) — original_machine; Communications Chemistry 1:28 (2018), Fig3 and cycling §Results; accepted null.
+- [AW-M04IP](docs/AW_M04IP_TATEYAMA_SULFATE_RANGE_SCOPE.md) — original_machine; FOGDEW 2010, Table1 and methods; accepted null.
+- [AW-G03LM](docs/AW_G03LM_MEKONG_TRIPLE_CROP_YIELD_WATER_RATIO.md) — special_applied_agriculture; Soil Science and Plant Nutrition 67(4):493–506 (2021), author abstract; accepted null.
+- [AW-G03LN](docs/AW_G03LN_SHARMA_PANGOLA_EFFLUENT_DEPTH_SCOPE.md) — special_applied_agriculture; Desalination 187:361–374 (2006), abstract; accepted null.

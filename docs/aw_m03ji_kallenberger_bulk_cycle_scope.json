@@ -1,0 +1,22 @@
+{
+  "id": "AW-M03JI",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Paul A. Kallenberger and Michael Fröba",
+  "source": "https://www.nature.com/articles/s42004-018-0028-9.pdf#page=4",
+  "publisher": "Communications Chemistry 1:28 (2018), Fig3 and cycling §Results",
+  "rights": "CC BY 4.0; attribution and independent arithmetic only.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "bulk_density_g_cm3": 0.66,
+  "one_cycle_uptake_g_g": 1,
+  "conditional_kg_m3": 660,
+  "repeated_uptake_wt_fraction": 0.75,
+  "conditional_repeated_kg_m3": 495,
+  "hydration_hold_h": 12,
+  "desorption_hold_h": 12,
+  "equilibration_h": 2,
+  "minimum_h_before_ramps": 26,
+  "actual_liquid_kg": null,
+  "accepted": null
+}

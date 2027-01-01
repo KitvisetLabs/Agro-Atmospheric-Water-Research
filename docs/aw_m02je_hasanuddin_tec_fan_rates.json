@@ -1,0 +1,23 @@
+{
+  "id": "AW-M02JE",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Aswin Ashar Abdullah",
+  "source": "https://repository.unhas.ac.id/id/eprint/25675/index.html",
+  "publisher": "Universitas Hasanuddin 2023 undergraduate thesis repository abstract",
+  "rights": "Citation and independently derived factual arithmetic only; redistribution rights unverified.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "double_fan_ml_h": 2,
+  "single_fan_ml_h": 1.5,
+  "with_inlet_ml_h": 2,
+  "without_inlet_ml_h": 1,
+  "coastal_max_ml_h": 4.5,
+  "coastal_rh_pct": 81.099,
+  "double_single_ratio": 1.3333333333333333,
+  "inlet_no_inlet_ratio": 2,
+  "conditional_coastal_24h_ml": 108,
+  "matched_energy": null,
+  "actual_day_ml": null,
+  "accepted": null
+}

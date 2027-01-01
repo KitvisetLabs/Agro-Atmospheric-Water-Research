@@ -1,0 +1,20 @@
+{
+  "id": "AW-M01JC",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Maria Victoria Marzol Jaén",
+  "source": "https://doi.org/10.1016/S0169-8095(02)00095-9",
+  "publisher": "Atmospheric Research 64:239–250 (2002), publisher abstract",
+  "rights": "Citation and independently derived factual arithmetic only; redistribution rights unverified.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "high_alt_winter_spring_l_m2_day": 4,
+  "low_alt_summer_autumn_l_m2_day_gt": 5,
+  "peak_day_l_m2": 51,
+  "peak_hour_l_m2": 3.6,
+  "unpaired_peak_day_vs_season_ratio": 12.75,
+  "conditional_peak_hour_24h": 86.4,
+  "actual_peak_hour_duration": null,
+  "local_supply": null,
+  "accepted": null
+}
