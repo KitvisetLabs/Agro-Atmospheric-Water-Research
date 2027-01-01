@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "f5258d5611a906d7dc345352b14fffc52e7b0d2e",
-  "coverage": "1611 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "3c4798529f66a88c826892d76a6bcb5c48487a3e",
+  "coverage": "1617 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -20083,6 +20083,84 @@
       ],
       "scripts": [
         "scripts/aw_g03op_standley_pangola_drainage_cohort_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01KR",
+      "program": "AW-M01",
+      "document": "docs/AW_M01KR_CERECEDA_1998_SEASON_DENOMINATOR.md",
+      "records": [
+        "docs/aw_m01kr_cereceda_1998_season_denominator.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01kr_cereceda_1998_season_denominator.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02KT",
+      "program": "AW-M02",
+      "document": "docs/AW_M02KT_MORGAN_2005_MIXED_SUPPLY.md",
+      "records": [
+        "docs/aw_m02kt_morgan_2005_mixed_supply.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02kt_morgan_2005_mixed_supply.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03KX",
+      "program": "AW-M03",
+      "document": "docs/AW_M03KX_MCGRAIL_2023_DUAL_CAPTURE_WATER_BOUNDARY.md",
+      "records": [
+        "docs/aw_m03kx_mcgrail_2023_dual_capture_water_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03kx_mcgrail_2023_dual_capture_water_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04KE",
+      "program": "AW-M04",
+      "document": "docs/AW_M04KE_BLAS_2008_CLOUD_CHEMISTRY_SUAAU_VISUAL.md",
+      "records": [
+        "docs/aw_m04ke_blas_2008_cloud_chemistry_suaau_visual.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04ke_blas_2008_cloud_chemistry_suaau_visual.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03OQ",
+      "program": "AW-G03",
+      "document": "docs/AW_G03OQ_DITTMAR_2007_PADDY_SOIL_HETEROGENEITY.md",
+      "records": [
+        "docs/aw_g03oq_dittmar_2007_paddy_soil_heterogeneity.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03oq_dittmar_2007_paddy_soil_heterogeneity.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03OR",
+      "program": "AW-G03",
+      "document": "docs/AW_G03OR_CARO_COSTAS_1965_RAINFALL_NOT_DEMAND.md",
+      "records": [
+        "docs/aw_g03or_caro_costas_1965_rainfall_not_demand.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03or_caro_costas_1965_rainfall_not_demand.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -57661,6 +57739,196 @@
         "actual_lcow"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01kr_cereceda_1998_season_denominator.json",
+      "blob": "980de4381e71bb02738ce95288d5b88a8a6e066e",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "dhofar_daily_l_m2",
+        "dhofar_season_months",
+        "dhofar_reported_annual_l_m2",
+        "annualized_naive_l_m2",
+        "conditional_whole_year_daily_l_m2",
+        "cohort",
+        "local_yield",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02kt_morgan_2005_mixed_supply.json",
+      "blob": "879c66e1fcd22aef10ce63caac41afa06a98851f",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "synthetic_dispensed_l",
+        "synthetic_external_l",
+        "synthetic_opening_l",
+        "synthetic_closing_l",
+        "synthetic_loss_l",
+        "synthetic_atmospheric_l",
+        "synthetic_kwh",
+        "synthetic_gross_kwh_l",
+        "synthetic_atmospheric_kwh_l",
+        "actual_atmospheric_fraction",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03kx_mcgrail_2023_dual_capture_water_boundary.json",
+      "blob": "12337c7b6f06f102aa842ce412b7a254c0fc54c8",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "synthetic_incoming_water_kg",
+        "synthetic_post_water_bed_kg",
+        "synthetic_post_co2_bed_kg",
+        "synthetic_net_air_removal_kg",
+        "synthetic_captured_first_bed_kg",
+        "synthetic_co2_bed_release_kg",
+        "actual_liquid_delivery_kg",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04ke_blas_2008_cloud_chemistry_suaau_visual.json",
+      "blob": "f73f720419472436a6195ef66da6d834dc16c8a2",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "cloud_h_initial_umol_l",
+        "cloud_h_later_umol_l",
+        "rain_h_initial_umol_l",
+        "rain_h_later_min_umol_l",
+        "rain_h_later_max_umol_l",
+        "cloud_h_decline_fraction",
+        "conditional_rain_h_decline_fraction",
+        "visual_followup",
+        "suau_printed_methods_page",
+        "suau_printed_results_page",
+        "suau_figure5_printed_page",
+        "suau_methods_rate_l_m2_day",
+        "suau_results_rate_l_m2_day",
+        "suau_methods_issue",
+        "suau_fig5_site_heading",
+        "suau_prose_site",
+        "suau_raw_report_verified",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03oq_dittmar_2007_paddy_soil_heterogeneity.json",
+      "blob": "f9aa55317fcd41894b7793451002900c8ec4ba4e",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "paddy_fields_at_site",
+        "topsoil_depth_cm",
+        "topsoil_as_min_mg_kg",
+        "topsoil_as_max_mg_kg",
+        "topsoil_range_ratio",
+        "topsoil_range_difference_mg_kg",
+        "same_campaign",
+        "actual_soil_mass_kg",
+        "actual_soil_as_stock",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03or_caro_costas_1965_rainfall_not_demand.json",
+      "blob": "23484b87361ebc8c8c485046925944cd981dff35",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "rainfall_in_year",
+        "rainfall_mm_year",
+        "conditional_gross_rain_l_rai_year",
+        "conditional_gross_rain_l_rai_day",
+        "study_years",
+        "source_mixed_species_gain_lb_acre_year",
+        "actual_pangola_only_water_requirement",
+        "publisher_access",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -62505,7 +62773,25 @@
     "scripts/aw_g03oo_roberts_rice_arsenic_residual_scope.test.mjs": "ed29aa049a371a3a49013aad4cd67fe63a67ae86",
     "docs/aw_g03op_standley_pangola_drainage_cohort_boundary.json": "1c9a34046486640569152816c51285cdcd1125a4",
     "docs/AW_G03OP_Standley_pangola_drainage_cohort_boundary.md": "e449294e4661b4f5d41f3f54e888e558c9cc50bd",
-    "scripts/aw_g03op_standley_pangola_drainage_cohort_boundary.test.mjs": "f49d3d9be9fc8e2c7bb06c907966a9ca81fee76a"
+    "scripts/aw_g03op_standley_pangola_drainage_cohort_boundary.test.mjs": "f49d3d9be9fc8e2c7bb06c907966a9ca81fee76a",
+    "docs/aw_m01kr_cereceda_1998_season_denominator.json": "980de4381e71bb02738ce95288d5b88a8a6e066e",
+    "docs/AW_M01KR_CERECEDA_1998_SEASON_DENOMINATOR.md": "88c9389b3c8f6d8faa5bb196abe260701d5e34ea",
+    "scripts/aw_m01kr_cereceda_1998_season_denominator.test.mjs": "d50ca0e33a2da9a86b2b753a9dde067a83baa249",
+    "docs/aw_m02kt_morgan_2005_mixed_supply.json": "879c66e1fcd22aef10ce63caac41afa06a98851f",
+    "docs/AW_M02KT_MORGAN_2005_MIXED_SUPPLY.md": "3618f4f71eb2a1e82c73621b371a8b4b89a3f4c6",
+    "scripts/aw_m02kt_morgan_2005_mixed_supply.test.mjs": "da9740a61ff29a17a47d67ca6cb50f3b063ba310",
+    "docs/aw_m03kx_mcgrail_2023_dual_capture_water_boundary.json": "12337c7b6f06f102aa842ce412b7a254c0fc54c8",
+    "docs/AW_M03KX_MCGRAIL_2023_DUAL_CAPTURE_WATER_BOUNDARY.md": "d5ac66818b478f44551ea519ec6e7cf9193084ba",
+    "scripts/aw_m03kx_mcgrail_2023_dual_capture_water_boundary.test.mjs": "1bb79d2297f4a078157057936a6f35ac66b0b1f8",
+    "docs/aw_m04ke_blas_2008_cloud_chemistry_suaau_visual.json": "f73f720419472436a6195ef66da6d834dc16c8a2",
+    "docs/AW_M04KE_BLAS_2008_CLOUD_CHEMISTRY_SUAAU_VISUAL.md": "dc110ca24fca4fdcff5ac107cd8a8c3a086bae6a",
+    "scripts/aw_m04ke_blas_2008_cloud_chemistry_suaau_visual.test.mjs": "af371e70a3ca5291a259dc7378233320da3be5e1",
+    "docs/aw_g03oq_dittmar_2007_paddy_soil_heterogeneity.json": "f9aa55317fcd41894b7793451002900c8ec4ba4e",
+    "docs/AW_G03OQ_DITTMAR_2007_PADDY_SOIL_HETEROGENEITY.md": "cb7986ea59d66a4f3f8a74006ad55785d9238e9d",
+    "scripts/aw_g03oq_dittmar_2007_paddy_soil_heterogeneity.test.mjs": "f3e4705ea2b9b9e3468b5b8d9e1af228636f0acd",
+    "docs/aw_g03or_caro_costas_1965_rainfall_not_demand.json": "23484b87361ebc8c8c485046925944cd981dff35",
+    "docs/AW_G03OR_CARO_COSTAS_1965_RAINFALL_NOT_DEMAND.md": "ed5beda3541b7113644661a94c8389abc62aec0b",
+    "scripts/aw_g03or_caro_costas_1965_rainfall_not_demand.test.mjs": "b930a4a8d69bbcae90afc5777a87fbf5201fb729"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -64147,6 +64433,19 @@
     "special_applied_agriculture": [
       "AW-G03OO",
       "AW-G03OP"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r273": {
+    "original_machine": [
+      "AW-M01KR",
+      "AW-M02KT",
+      "AW-M03KX",
+      "AW-M04KE"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03OQ",
+      "AW-G03OR"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
