@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "7543480944e3348aff2ee2d171ada7b609ab1fbf",
-  "coverage": "1659 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "c52ac9df1b60f692691a2f1a2ef804c74ffbe928",
+  "coverage": "1665 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -20707,6 +20707,84 @@
       ],
       "scripts": [
         "scripts/aw_g03pf_whitney_green_mixed_pangola_yield_denominator.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01KZ",
+      "program": "AW-M01",
+      "document": "docs/AW_M01KZ_KEIM_VERA_FOG_CLASS_COLLECTION_SHARE.md",
+      "records": [
+        "docs/aw_m01kz_keim_vera_fog_class_collection_share.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01kz_keim_vera_fog_class_collection_share.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02LB",
+      "program": "AW-M02",
+      "document": "docs/AW_M02LB_PAUTZ_MIXED_FEED_ATMOSPHERIC_ORIGIN_BOUNDARY.md",
+      "records": [
+        "docs/aw_m02lb_pautz_mixed_feed_atmospheric_origin_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02lb_pautz_mixed_feed_atmospheric_origin_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03LF",
+      "program": "AW-M03",
+      "document": "docs/AW_M03LF_KAPUSTIN_KUO_MODELED_THERMAL_LIFT_COMPARATOR.md",
+      "records": [
+        "docs/aw_m03lf_kapustin_kuo_modeled_thermal_lift_comparator.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03lf_kapustin_kuo_modeled_thermal_lift_comparator.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04KM",
+      "program": "AW-M04",
+      "document": "docs/AW_M04KM_YANG_NANJING_ION_EQUIVALENT_PARTIAL_BALANCE.md",
+      "records": [
+        "docs/aw_m04km_yang_nanjing_ion_equivalent_partial_balance.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04km_yang_nanjing_ion_equivalent_partial_balance.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03PG",
+      "program": "AW-G03",
+      "document": "docs/AW_G03PG_BHATTACHARYA_RICE_VARIETY_TRANSLOCATION_BOUNDARY.md",
+      "records": [
+        "docs/aw_g03pg_bhattacharya_rice_variety_translocation_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03pg_bhattacharya_rice_variety_translocation_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03PH",
+      "program": "AW-G03",
+      "document": "docs/AW_G03PH_LUH_HSINHUA_FRESH_VS_DRY_MATTER_DENOMINATOR.md",
+      "records": [
+        "docs/aw_g03ph_luh_hsinhua_fresh_vs_dry_matter_denominator.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03ph_luh_hsinhua_fresh_vs_dry_matter_denominator.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -59735,6 +59813,181 @@
         "actual_lcow"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01kz_keim_vera_fog_class_collection_share.json",
+      "blob": "5a66abcd2ded2e840fd73e997243d11e202e24bf",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "event_shares_percent",
+        "monthly_water_shares_percent",
+        "conditional_normalized_advective",
+        "conditional_normalized_orographic",
+        "conditional_relative_index",
+        "actual_matched_event_l",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02lb_pautz_mixed_feed_atmospheric_origin_boundary.json",
+      "blob": "a164be3090b8fbf0ca3f54c39ce9c747d547847a",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "synthetic_initial_atmospheric_l",
+        "synthetic_evaporated_external_feed_l",
+        "synthetic_gross_condensate_l",
+        "conditional_atmospheric_min_l",
+        "conditional_atmospheric_max_l",
+        "actual_source_fraction",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03lf_kapustin_kuo_modeled_thermal_lift_comparator.json",
+      "blob": "8754d4116928f16869087a77c1e92799335fe60e",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "model_mof_isotherm_step_rh",
+        "model_desorption_c",
+        "model_condensation_c",
+        "conditional_temperature_lift_k",
+        "measured_cop",
+        "measured_kwh_l",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04km_yang_nanjing_ion_equivalent_partial_balance.json",
+      "blob": "26bbd9b2020cea899918a460ab3b1d2a52c8f0ab",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "fog_samples",
+        "fog_events",
+        "source_tic_meq_l",
+        "three_ion_meq_l",
+        "conditional_sum_meq_l",
+        "conditional_residual_meq_l",
+        "conditional_fraction",
+        "actual_charge_balance",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03pg_bhattacharya_rice_variety_translocation_boundary.json",
+      "blob": "509f44190b7c4229c54906e6e6ba837540042fd4",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "irrigation_total_as_mg_l_range",
+        "synthetic_l",
+        "conditional_total_as_input_mg_range",
+        "high_yield_variety_translocation",
+        "local_variety_translocation",
+        "conditional_min_gap",
+        "actual_local_crop_uptake",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03ph_luh_hsinhua_fresh_vs_dry_matter_denominator.json",
+      "blob": "dbd211d513b92afa82c853e023c41029a77eafe2",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "same_n_kg_ha",
+        "height_cm",
+        "fresh_kg_ha_day",
+        "dm_kg_ha_day",
+        "conditional_dm_fractions",
+        "recovery_days",
+        "cuttings",
+        "visual_table_access",
+        "crude_protein_unit_held",
+        "actual_irrigation_l",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -64723,7 +64976,25 @@
     "scripts/aw_g03pe_garnier_rice_time_resolved_arsenic_scope.test.mjs": "61835657e0ee548a4c037081048e79ecd8fb7dab",
     "docs/aw_g03pf_whitney_green_mixed_pangola_yield_denominator.json": "1132e7a4ba042e0a6b9f64734f19caeb5f8776bd",
     "docs/AW_G03PF_WHITNEY_GREEN_MIXED_PANGOLA_YIELD_DENOMINATOR.md": "4cb8c86bbe570a62d52131e25fe983d57984cae6",
-    "scripts/aw_g03pf_whitney_green_mixed_pangola_yield_denominator.test.mjs": "3070afa7bb3fb4db2a19757b5a1a67d8deb36a63"
+    "scripts/aw_g03pf_whitney_green_mixed_pangola_yield_denominator.test.mjs": "3070afa7bb3fb4db2a19757b5a1a67d8deb36a63",
+    "docs/aw_m01kz_keim_vera_fog_class_collection_share.json": "5a66abcd2ded2e840fd73e997243d11e202e24bf",
+    "docs/AW_M01KZ_KEIM_VERA_FOG_CLASS_COLLECTION_SHARE.md": "93bc8a07d32a0714b50960b4e1a5cd0f69fc1c0d",
+    "scripts/aw_m01kz_keim_vera_fog_class_collection_share.test.mjs": "86ddbbe735a52a7d0d77523ef894081e9f01a4c7",
+    "docs/aw_m02lb_pautz_mixed_feed_atmospheric_origin_boundary.json": "a164be3090b8fbf0ca3f54c39ce9c747d547847a",
+    "docs/AW_M02LB_PAUTZ_MIXED_FEED_ATMOSPHERIC_ORIGIN_BOUNDARY.md": "7c2e719cb32493e15ef5ebf3faeeb65096fc0baa",
+    "scripts/aw_m02lb_pautz_mixed_feed_atmospheric_origin_boundary.test.mjs": "7d6b46a17239f7e761ce74b28db26d0737037f67",
+    "docs/aw_m03lf_kapustin_kuo_modeled_thermal_lift_comparator.json": "8754d4116928f16869087a77c1e92799335fe60e",
+    "docs/AW_M03LF_KAPUSTIN_KUO_MODELED_THERMAL_LIFT_COMPARATOR.md": "9bc7daf7d2625af54bf18e6d024ccb75e7a14d98",
+    "scripts/aw_m03lf_kapustin_kuo_modeled_thermal_lift_comparator.test.mjs": "aa48ab283ebc4491186fe7a890aa9271b3fc9003",
+    "docs/aw_m04km_yang_nanjing_ion_equivalent_partial_balance.json": "26bbd9b2020cea899918a460ab3b1d2a52c8f0ab",
+    "docs/AW_M04KM_YANG_NANJING_ION_EQUIVALENT_PARTIAL_BALANCE.md": "af54b4938a0a821bd37cbf20e75c488f9e4df088",
+    "scripts/aw_m04km_yang_nanjing_ion_equivalent_partial_balance.test.mjs": "34f73945d32492010fe72443f337efbcd20460ad",
+    "docs/aw_g03pg_bhattacharya_rice_variety_translocation_boundary.json": "509f44190b7c4229c54906e6e6ba837540042fd4",
+    "docs/AW_G03PG_BHATTACHARYA_RICE_VARIETY_TRANSLOCATION_BOUNDARY.md": "e1b21143e77ed551ad5f65afb9de85e6fddccb40",
+    "scripts/aw_g03pg_bhattacharya_rice_variety_translocation_boundary.test.mjs": "e120776a050e91cd772cbc85de9b03111f739d9a",
+    "docs/aw_g03ph_luh_hsinhua_fresh_vs_dry_matter_denominator.json": "dbd211d513b92afa82c853e023c41029a77eafe2",
+    "docs/AW_G03PH_LUH_HSINHUA_FRESH_VS_DRY_MATTER_DENOMINATOR.md": "a771427ac4d979a35c4a05f1c6d0a3e97c3b4e7e",
+    "scripts/aw_g03ph_luh_hsinhua_fresh_vs_dry_matter_denominator.test.mjs": "eda878ba6763958f5a9f2a684e9f9ef7d9c2b998"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -66469,6 +66740,19 @@
     "special_applied_agriculture": [
       "AW-G03PE",
       "AW-G03PF"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r281": {
+    "original_machine": [
+      "AW-M01KZ",
+      "AW-M02LB",
+      "AW-M03LF",
+      "AW-M04KM"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03PG",
+      "AW-G03PH"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
