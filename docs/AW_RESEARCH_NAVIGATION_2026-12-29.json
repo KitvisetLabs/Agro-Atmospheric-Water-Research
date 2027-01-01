@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "22ab7143fc662ba8f995deb29ac9c96334477d55",
-  "coverage": "1671 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "513933a36cb4f51b977d52e93e4e762358a276b0",
+  "coverage": "1677 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -20863,6 +20863,84 @@
       ],
       "scripts": [
         "scripts/aw_g03pj_whitney_mixture_cutting_window_control.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01LB",
+      "program": "AW-M01",
+      "document": "docs/AW_M01LB_Field_Wind_Pooled_Ratio.md",
+      "records": [
+        "docs/aw_m01lb_field_wind_pooled_ratio.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01lb_field_wind_pooled_ratio.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02LD",
+      "program": "AW-M02",
+      "document": "docs/AW_M02LD_Mixed_Tank_Source_Attribution.md",
+      "records": [
+        "docs/aw_m02ld_mixed_tank_source_attribution.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02ld_mixed_tank_source_attribution.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03LH",
+      "program": "AW-M03",
+      "document": "docs/AW_M03LH_Sorbent_Cycling_Release_Boundary.md",
+      "records": [
+        "docs/aw_m03lh_sorbent_cycling_release_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03lh_sorbent_cycling_release_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04KO",
+      "program": "AW-M04",
+      "document": "docs/AW_M04KO_Fog_Concentration_Volume_Weighting.md",
+      "records": [
+        "docs/aw_m04ko_fog_concentration_volume_weighting.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04ko_fog_concentration_volume_weighting.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03PK",
+      "program": "AW-G03",
+      "document": "docs/AW_G03PK_Rice_Irrigation_Arsenic_Soil_Scope.md",
+      "records": [
+        "docs/aw_g03pk_rice_irrigation_arsenic_soil_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03pk_rice_irrigation_arsenic_soil_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03PL",
+      "program": "AW-G03",
+      "document": "docs/AW_G03PL_Pangola_Irrigation_Nutrient_Identity.md",
+      "records": [
+        "docs/aw_g03pl_pangola_irrigation_nutrient_identity.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03pl_pangola_irrigation_nutrient_identity.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -60247,6 +60325,182 @@
         "actual_lcow"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01lb_field_wind_pooled_ratio.json",
+      "blob": "9f03f8323a683e490983399a02beea99e7506270",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "counts",
+        "ratios",
+        "n",
+        "printed_pooled",
+        "weighted",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02ld_mixed_tank_source_attribution.json",
+      "blob": "a51e831ac4f0919e8ab1b2339d44be090bc22224",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "opening",
+        "mains",
+        "awg",
+        "rain",
+        "closing",
+        "delivered",
+        "awg_attribution_min",
+        "awg_attribution_max",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03lh_sorbent_cycling_release_boundary.json",
+      "blob": "54b974b41a77cacdb41b1209f3fc81b44555aa0a",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "uptake_ratio",
+        "release_efficiency",
+        "fictional_dry_kg",
+        "conditional_release_kg",
+        "fictional_cycles",
+        "conditional_total_kg",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04ko_fog_concentration_volume_weighting.json",
+      "blob": "3486da3c3a83bd47ca507575f2517e1a273fbfc6",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "fictional_l",
+        "fictional_concentration",
+        "pooled",
+        "unweighted",
+        "high_class_mass_fraction",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03pk_rice_irrigation_arsenic_soil_scope.json",
+      "blob": "9c78d4ca1ba3834a06a97441620cf080c0c800a7",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "groundwater_ug_l",
+        "soil_depth_cm",
+        "exposed_mean_mg_kg",
+        "exposed_sd",
+        "exposed_n",
+        "control_mean_mg_kg",
+        "control_sd",
+        "control_n",
+        "conditional_ratio",
+        "conditional_difference",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03pl_pangola_irrigation_nutrient_identity.json",
+      "blob": "7867b668435610366127307e0fe3d9e34c14e846",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "n",
+        "ec_ms_cm",
+        "total_n_mg_l",
+        "ammonium_n_mg_l",
+        "cu_mg_l",
+        "zn_mg_l",
+        "fictional_l",
+        "cu_g",
+        "zn_g",
+        "nitrogen_range_hold",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -65271,7 +65525,25 @@
     "scripts/aw_g03pi_bogdan_schenk_grain_mass_concentration_decoupling.test.mjs": "dc4e8f411053d55a2412a66b4a4663a8453c5c5a",
     "docs/aw_g03pj_whitney_mixture_cutting_window_control.json": "48f408ac326a53e9bbfe44c4c5967d25aa14f2d0",
     "docs/AW_G03PJ_WHITNEY_MIXTURE_CUTTING_WINDOW_CONTROL.md": "f7e88885f3215204eb38534e376741654c76f5f6",
-    "scripts/aw_g03pj_whitney_mixture_cutting_window_control.test.mjs": "5a58f3ce266a99108034d409a2434d3b1b44c6fc"
+    "scripts/aw_g03pj_whitney_mixture_cutting_window_control.test.mjs": "5a58f3ce266a99108034d409a2434d3b1b44c6fc",
+    "docs/aw_m01lb_field_wind_pooled_ratio.json": "9f03f8323a683e490983399a02beea99e7506270",
+    "docs/AW_M01LB_Field_Wind_Pooled_Ratio.md": "0fff16b325c94a558a1689da8ad23a9d0707ddbf",
+    "scripts/aw_m01lb_field_wind_pooled_ratio.test.mjs": "612b1d62e4e2e306464f89b498bfdfb5f33d76db",
+    "docs/aw_m02ld_mixed_tank_source_attribution.json": "a51e831ac4f0919e8ab1b2339d44be090bc22224",
+    "docs/AW_M02LD_Mixed_Tank_Source_Attribution.md": "a41a8479532aa6ef38b8e43408eec4db64fc863f",
+    "scripts/aw_m02ld_mixed_tank_source_attribution.test.mjs": "a848bf2f034a754a419f1f5ea1a11626c4b123a7",
+    "docs/aw_m03lh_sorbent_cycling_release_boundary.json": "54b974b41a77cacdb41b1209f3fc81b44555aa0a",
+    "docs/AW_M03LH_Sorbent_Cycling_Release_Boundary.md": "d8ff2834809cc2d88899d25f69e52e81e3ccdf48",
+    "scripts/aw_m03lh_sorbent_cycling_release_boundary.test.mjs": "e4cd9482575bb6e8445468eb7c919260f43a569e",
+    "docs/aw_m04ko_fog_concentration_volume_weighting.json": "3486da3c3a83bd47ca507575f2517e1a273fbfc6",
+    "docs/AW_M04KO_Fog_Concentration_Volume_Weighting.md": "12b47fa2915296ca84db40c135459f8d88083906",
+    "scripts/aw_m04ko_fog_concentration_volume_weighting.test.mjs": "6ad1b5a4d5c10d0b9befe05a13cd18348bee00dc",
+    "docs/aw_g03pk_rice_irrigation_arsenic_soil_scope.json": "9c78d4ca1ba3834a06a97441620cf080c0c800a7",
+    "docs/AW_G03PK_Rice_Irrigation_Arsenic_Soil_Scope.md": "d773d48c20662bbb8dc55ccbb86a502760dd03ae",
+    "scripts/aw_g03pk_rice_irrigation_arsenic_soil_scope.test.mjs": "a1d7de88c448d7c7f49b3b2b83bb112ce4e64bdb",
+    "docs/aw_g03pl_pangola_irrigation_nutrient_identity.json": "7867b668435610366127307e0fe3d9e34c14e846",
+    "docs/AW_G03PL_Pangola_Irrigation_Nutrient_Identity.md": "c822ebd0614b674ed5840ab19fc00a13be687de4",
+    "scripts/aw_g03pl_pangola_irrigation_nutrient_identity.test.mjs": "dfc9e64478d7990394354941a59f4a84cdc60ed3"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -67043,6 +67315,19 @@
     "special_applied_agriculture": [
       "AW-G03PI",
       "AW-G03PJ"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r283": {
+    "original_machine": [
+      "AW-M01LB",
+      "AW-M02LD",
+      "AW-M03LH",
+      "AW-M04KO"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03PK",
+      "AW-G03PL"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
