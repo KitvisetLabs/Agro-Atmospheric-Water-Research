@@ -1,3 +1,7 @@
+## Owner ethical methodology — breath, restraint and autonomy
+
+[AW application](docs/OWNER_PARAMI_BREATH_RESTRAINT_AUTONOMY_2027-01-01.md) · [canonical owner source](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/6ec8b03a1b4c277658fea4e40bb7bc42df782090/research/integration/OWNER_PARAMI_BREATH_RESTRAINT_AUTONOMY_2027-01-01.md). Voluntary reflection only; preserve autonomy, non-harm, and dignity. No supernatural reward or hierarchy, and no access conditions based on beliefs.
+
 ## Owner ethical research methodology — non-harm, restraint, dignity
 
 [Project application](docs/OWNER_PARAMI_RESTRAINT_PEACE_2027-01-01.md) · [canonical owner directive](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/c836823e9d6772368793f6f49d9f98dc301a221c/research/integration/OWNER_PARAMI_RESTRAINT_PEACE_2027-01-01.md). Ethical reflection guides evidence handling; no supernatural retaliation, ranking, coercion, or scientific acceptance by belief.

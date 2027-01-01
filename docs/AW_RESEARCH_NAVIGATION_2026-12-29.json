@@ -51181,5 +51181,11 @@
       "AW-G03KZ"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "owner_ethics_breath_autonomy": {
+    "path": "docs/OWNER_PARAMI_BREATH_RESTRAINT_AUTONOMY_2027-01-01.md",
+    "source": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/6ec8b03a1b4c277658fea4e40bb7bc42df782090/research/integration/OWNER_PARAMI_BREATH_RESTRAINT_AUTONOMY_2027-01-01.md",
+    "source_blob": "c684992023fa280b29cbef277fa3568acf5f894c",
+    "scope": "ethical method only; no supernatural reward/rank or acceptance"
   }
 }

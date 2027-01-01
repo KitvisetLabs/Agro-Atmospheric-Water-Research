@@ -1,0 +1,5 @@
+# Owner ethical research methodology: breath, restraint, autonomy
+
+Research-owner: Kanutsanan Pongpanna
+
+[Canonical owner source](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/6ec8b03a1b4c277658fea4e40bb7bc42df782090/research/integration/OWNER_PARAMI_BREATH_RESTRAINT_AUTONOMY_2027-01-01.md) (blob `c684992023fa280b29cbef277fa3568acf5f894c`). This is an additive ethical directive, not a physical mechanism or experimental validation. Voluntary contemplative practice may support reflection; never require it as a condition of water access, participation, compensation, employment or status. Respect autonomy, non-harm, restraint, dignity, safety, and the right to decline or withdraw. No supernatural reward, ranking, coercion or retaliation. Evidence quality, negative controls, correction of errors, metered water and independent chemical/microbial checks remain decisive. Preserve independent A machine and B agricultural research credit. No actual quality, crop delivery, potability or LCOW established.
