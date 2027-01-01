@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "511b1d62f7be3d26e9ef57b625713b4111af0355",
-  "coverage": "1437 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "09059547ab123584a7124ec7494dd6ea1c7a256c",
+  "coverage": "1443 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -17821,6 +17821,84 @@
       ],
       "scripts": [
         "scripts/aw_g03mj_suzuki_pangola_hay_service_energy.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01JO",
+      "program": "AW-M01",
+      "document": "docs/AW_M01JO_JIMENEZ_ATIQUIPA_MONTH_WEIGHTING.md",
+      "records": [
+        "docs/aw_m01jo_jimenez_atiquipa_month_weighting.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01jo_jimenez_atiquipa_month_weighting.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02JQ",
+      "program": "AW-M02",
+      "document": "docs/AW_M02JQ_ANDRANGO_LLOA_DAY_NIGHT_PROTOTYPE.md",
+      "records": [
+        "docs/aw_m02jq_andrango_lloa_day_night_prototype.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02jq_andrango_lloa_day_night_prototype.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03JU",
+      "program": "AW-M03",
+      "document": "docs/AW_M03JU_CAS_MPC_CYCLE_TIMING_SCOPE.md",
+      "records": [
+        "docs/aw_m03ju_cas_mpc_cycle_timing_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03ju_cas_mpc_cycle_timing_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04JB",
+      "program": "AW-M04",
+      "document": "docs/AW_M04JB_ZHU_NANJING_SAMPLE_VOLUME_AND_ION_LOAD.md",
+      "records": [
+        "docs/aw_m04jb_zhu_nanjing_sample_volume_and_ion_load.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04jb_zhu_nanjing_sample_volume_and_ion_load.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03MK",
+      "program": "AW-G03",
+      "document": "docs/AW_G03MK_SAMOY_PASCUAL_RICE_AWD_DEPTH_SCOPE.md",
+      "records": [
+        "docs/aw_g03mk_samoy_pascual_rice_awd_depth_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03mk_samoy_pascual_rice_awd_depth_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03ML",
+      "program": "AW-G03",
+      "document": "docs/AW_G03ML_FANCHONE_PANGOLA_REGROWTH_SERVICE.md",
+      "records": [
+        "docs/aw_g03ml_fanchone_pangola_regrowth_service.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03ml_fanchone_pangola_regrowth_service.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -50413,6 +50491,151 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01jo_jimenez_atiquipa_month_weighting.json",
+      "blob": "05bff607b4b7f000e58820ccc56fe44e3daf9699",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "monthly_daily_l_m2",
+        "calendar_days",
+        "authors_average_l_m2_d",
+        "collector_count",
+        "each_area_m2",
+        "conditional_area_m2",
+        "qualified_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02jq_andrango_lloa_day_night_prototype.json",
+      "blob": "54d83e35bcf45964293c4df553a4bfe29db823d5",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "night_ml",
+        "day_ml",
+        "hours_per_run",
+        "printed_eq9_ml",
+        "printed_eq9_hours",
+        "conditional_night_ml_h",
+        "conditional_day_ml_h",
+        "qualified_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03ju_cas_mpc_cycle_timing_scope.json",
+      "blob": "d745b5d9ba02ccb0a3a67d8f0a58bc0f291270f8",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "isotherm_types",
+        "optimization_modes",
+        "max_cycle_end_difference_s",
+        "reported_max_efficiency_gain_pp",
+        "conditional_cycle_end_difference_h",
+        "model_mode_grid",
+        "wall_kwh",
+        "qualified_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04jb_zhu_nanjing_sample_volume_and_ion_load.json",
+      "blob": "42ee37f60ed60949615a6568234d126a57032abd",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "stage_ml_by_group",
+        "stage_total_ml",
+        "group3_small_tic_mg_l",
+        "conditional_group3_small_ion_mg",
+        "qualified_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03mk_samoy_pascual_rice_awd_depth_scope.json",
+      "blob": "61289e495642c75b47076cc02b31827213d5c79e",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "seasons",
+        "treatments",
+        "awd_depth_relative_soil_cm",
+        "conditional_depth_span_cm",
+        "rai_m2",
+        "conditional_surface_slab_l",
+        "actual_irrigation_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03ml_fanchone_pangola_regrowth_service.json",
+      "blob": "06d8259f10d81c475d7d96f1986c375e09520199",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "regrowth_days",
+        "distinct_rams",
+        "periods_per_experiment",
+        "period_days",
+        "indoor_pasture_omi_ratio",
+        "indoor_omd_lower_report_pct",
+        "conditional_omi_ratio_of_ratios",
+        "irrigation_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -54735,7 +54958,25 @@
     "scripts/aw_g03mi_cambodia_rice_irrigation_access_coefficients.test.mjs": "2dbdc6ad22583f519d289770c6daeaa02620ffac",
     "docs/aw_g03mj_suzuki_pangola_hay_service_energy.json": "1951dcf77900435af02272f95b015b19efb705c8",
     "docs/AW_G03MJ_SUZUKI_PANGOLA_HAY_SERVICE_ENERGY.md": "208065c4919d4f8c026dfe1b3bb89c5cfcca66b2",
-    "scripts/aw_g03mj_suzuki_pangola_hay_service_energy.test.mjs": "b02254ee5b862fc0bc61b17549b3142f3c8052ec"
+    "scripts/aw_g03mj_suzuki_pangola_hay_service_energy.test.mjs": "b02254ee5b862fc0bc61b17549b3142f3c8052ec",
+    "docs/aw_m01jo_jimenez_atiquipa_month_weighting.json": "05bff607b4b7f000e58820ccc56fe44e3daf9699",
+    "docs/AW_M01JO_JIMENEZ_ATIQUIPA_MONTH_WEIGHTING.md": "3347d8f1de16784b43323512ec5a3e5153645041",
+    "scripts/aw_m01jo_jimenez_atiquipa_month_weighting.test.mjs": "bd859631928f33dc4757d685518ced3c5bb75e21",
+    "docs/aw_m02jq_andrango_lloa_day_night_prototype.json": "54d83e35bcf45964293c4df553a4bfe29db823d5",
+    "docs/AW_M02JQ_ANDRANGO_LLOA_DAY_NIGHT_PROTOTYPE.md": "9e9cad538e852604087a12f9abe1cac880b84831",
+    "scripts/aw_m02jq_andrango_lloa_day_night_prototype.test.mjs": "352f76faa2d011ecd4d3297a9bd392b047857595",
+    "docs/aw_m03ju_cas_mpc_cycle_timing_scope.json": "d745b5d9ba02ccb0a3a67d8f0a58bc0f291270f8",
+    "docs/AW_M03JU_CAS_MPC_CYCLE_TIMING_SCOPE.md": "12160852d326fcba2b748e23ed51afa313daf852",
+    "scripts/aw_m03ju_cas_mpc_cycle_timing_scope.test.mjs": "f42f3c14d52f0e474590c5af7cfd55e42fd2a8e8",
+    "docs/aw_m04jb_zhu_nanjing_sample_volume_and_ion_load.json": "42ee37f60ed60949615a6568234d126a57032abd",
+    "docs/AW_M04JB_ZHU_NANJING_SAMPLE_VOLUME_AND_ION_LOAD.md": "6fac412334e4f7d7661093f471d54cc64c731369",
+    "scripts/aw_m04jb_zhu_nanjing_sample_volume_and_ion_load.test.mjs": "86f9a2feb110b09729b0fcad8b7bcdb2782ac40a",
+    "docs/aw_g03mk_samoy_pascual_rice_awd_depth_scope.json": "61289e495642c75b47076cc02b31827213d5c79e",
+    "docs/AW_G03MK_SAMOY_PASCUAL_RICE_AWD_DEPTH_SCOPE.md": "8f2e77b5c125c8406d062f3777aed0063dfef3a4",
+    "scripts/aw_g03mk_samoy_pascual_rice_awd_depth_scope.test.mjs": "40e6c08a866d7b0754777c487a034bf82041ab53",
+    "docs/aw_g03ml_fanchone_pangola_regrowth_service.json": "06d8259f10d81c475d7d96f1986c375e09520199",
+    "docs/AW_G03ML_FANCHONE_PANGOLA_REGROWTH_SERVICE.md": "62523ee70b6ec13554efea94e659124ae104f099",
+    "scripts/aw_g03ml_fanchone_pangola_regrowth_service.test.mjs": "497db19f03aaca6b64f06e65dc5d89d66deab22e"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -56000,6 +56241,19 @@
     "special_applied_agriculture": [
       "AW-G03MI",
       "AW-G03MJ"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r244": {
+    "original_machine": [
+      "AW-M01JO",
+      "AW-M02JQ",
+      "AW-M03JU",
+      "AW-M04JB"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03MK",
+      "AW-G03ML"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
