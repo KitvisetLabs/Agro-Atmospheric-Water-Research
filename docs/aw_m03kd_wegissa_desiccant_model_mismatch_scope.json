@@ -1,0 +1,29 @@
+{
+  "id": "AW-M03KD",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Wegissa Gudeta",
+  "source": "https://etd.aau.edu.et/items/f148b5fd-d9bd-4fc9-8d36-8876e7f76c91",
+  "publisher": "Addis Ababa University thermal engineering thesis, 14 May 2019, URI18289, repository abstract",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "experimental_days": 1,
+  "observed_surface_condensation": true,
+  "numerical_experiment_agreement": false,
+  "model_predicted_l": null,
+  "observed_collected_l": null,
+  "model_error_l": null,
+  "demonstration_site": "Adama wind farm electrical station, Ethiopia; device, not weather monitoring",
+  "potential_low_yield_causes": [
+    "air leakage",
+    "low atmospheric humidity",
+    "low solar radiation"
+  ],
+  "causes_confirmed": false,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

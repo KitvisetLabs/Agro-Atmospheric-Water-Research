@@ -2492,3 +2492,12 @@ Four original machine evidence packets and two additional agricultural service p
 - [AW-M04JJ](docs/AW_M04JJ_LAWSON_CANOPY_MERCURY_SCOPE.md) — original_machine; Journal of Environmental Monitoring 5(4):578–583, author abstract PMID12948231; accepted null.
 - [AW-G03NA](docs/AW_G03NA_CHEN_RICE_WATER_CONFOUND_SCOPE.md) — special_applied_agriculture; Biochar 8:79, abstract and §2.4.1; accepted null.
 - [AW-G03NB](docs/AW_G03NB_HUANG_PANGOLA_WATER_QUALITY_CONFOUND.md) — special_applied_agriculture; Taiwan Livestock Research 40(2):129–139, Ministry of Agriculture abstract; accepted null.
+
+### R253 — independent machine and applied agricultural source gates
+Four original machine evidence packets and two additional agricultural service packets, no duplication; separate evidence and acceptance null. R163/R226 corrections and all owner ethical links remain. M02 thesis provenance overlaps an earlier related fin paper and is not an independent replicate.
+- [AW-M01JX](docs/AW_M01JX_CHAINPUR_FOG_PILOT_PROJECTION_SCOPE.md) — original_machine; FogQuest project report, 23 April 2018; accepted null.
+- [AW-M02JZ](docs/AW_M02JZ_HAND_THESIS_COMPRESSION_TEC_ENERGY_SCOPE.md) — original_machine; Cal Poly MS thesis, June 2019, DOI10.15368/theses.2019.64, abstract; accepted null.
+- [AW-M03KD](docs/AW_M03KD_WEGISSA_DESICCANT_MODEL_MISMATCH_SCOPE.md) — original_machine; Addis Ababa University thermal engineering thesis, 14 May 2019, URI18289, repository abstract; accepted null.
+- [AW-M04JK](docs/AW_M04JK_ZHANG_DAVIS_DISSOLVED_N_MEDIAN_SCOPE.md) — original_machine; Atmospheric Environment 35(32):5629–5643 (2001), DOI10.1016/S1352-2310(01)00337-5, Table2 summary and author abstract archived EPA HERO2473724; accepted null.
+- [AW-G03NC](docs/AW_G03NC_KAUR_RICE_FIRST_IRRIGATION_SCOPE.md) — special_applied_agriculture; Irrigation and Drainage 74(3):1051–1068 (2025), Wiley author abstract; accepted null.
+- [AW-G03ND](docs/AW_G03ND_CHANG_PANGOLA_HAY_MOISTURE_DENOMINATOR_SCOPE.md) — special_applied_agriculture; Taiwan Livestock Research 33(4):339–351, Ministry of Agriculture abstract; accepted null.

@@ -1,0 +1,47 @@
+{
+  "id": "AW-G03ND",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "張定偉 (Chang, 2000)",
+  "source": "https://www.tlri.gov.tw/view.php?id=1734&subtheme=&theme=livestock_research",
+  "publisher": "Taiwan Livestock Research 33(4):339–351, Ministry of Agriculture abstract",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "cuts": 2,
+  "storage_months": 6,
+  "initial_moisture_groups_percent": [
+    [
+      15,
+      20
+    ],
+    [
+      21,
+      25
+    ],
+    [
+      26,
+      30
+    ]
+  ],
+  "reported_moisture_decrease_first": [
+    7.4,
+    9.6,
+    14.3
+  ],
+  "reported_moisture_decrease_second": [
+    4.1,
+    10.8,
+    18.9
+  ],
+  "first_high_minus_low": 6.9,
+  "second_high_minus_low": 14.8,
+  "endpoint_basis": "abstract reports percentage reductions; percentage-point vs relative definition not resolved",
+  "actual_water_removed_kg": null,
+  "actual_field_irrigation_l": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

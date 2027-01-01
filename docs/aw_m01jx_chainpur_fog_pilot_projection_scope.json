@@ -1,0 +1,32 @@
+{
+  "id": "AW-M01JX",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "FogQuest / NACCFL / Chainpur SFACL",
+  "source": "https://www.fogquest.org/latest-news/new-projects-in-nepal",
+  "publisher": "FogQuest project report, 23 April 2018",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "pilot_collectors": 2,
+  "each_m2": 1,
+  "planned_max_m2": 200,
+  "source_rate_l_day": [
+    5,
+    6
+  ],
+  "conditional_rate_basis": "per m2 inferred from author projection; not explicitly stated",
+  "fog_months": 4,
+  "convention_days": 120,
+  "projected_l": [
+    120000,
+    144000
+  ],
+  "target_people": 200,
+  "actual_full_installation": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

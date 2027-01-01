@@ -1,0 +1,27 @@
+{
+  "id": "AW-M02JZ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Carson T. Hand",
+  "source": "https://digitalcommons.calpoly.edu/theses/2009/",
+  "publisher": "Cal Poly MS thesis, June 2019, DOI10.15368/theses.2019.64, abstract",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "compression_max_l_kwh": 1.25,
+  "tec_max_l_kwh": 0.32,
+  "conditional_sec_kwh_l": [
+    0.8,
+    3.125
+  ],
+  "conditional_ratio": 3.90625,
+  "comparison": "approximate prototype maxima, no matched simultaneous operating pair",
+  "related_existing_study": "AW-M03FO Hand and Peuker Heliyon fin flooding; related author/prototype lineage, not independent replication",
+  "wall_meter_boundary": null,
+  "actual_daily_l": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

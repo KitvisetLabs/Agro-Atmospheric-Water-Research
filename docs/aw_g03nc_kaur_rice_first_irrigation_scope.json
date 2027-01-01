@@ -1,0 +1,38 @@
+{
+  "id": "AW-G03NC",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Diljeet Kaur, Angrej Singh, Vinay Kumar Sindhu, Kanwar Barjinder Singh",
+  "source": "https://doi.org/10.1002/ird.3070",
+  "publisher": "Irrigation and Drainage 74(3):1051–1068 (2025), Wiley author abstract",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "study_years": 2,
+  "first_irrigation_das": [
+    7,
+    14
+  ],
+  "saved_water_mm": 59,
+  "saved_deep_drainage_mm": 107,
+  "water_saved_percent": 5,
+  "drainage_reduction_percent": 9,
+  "l_per_rai_per_mm": 1600,
+  "conditional_water_saved_l_rai": 94400,
+  "conditional_drainage_delta_l_rai": 171200,
+  "subsequent_ratio": [
+    1.75,
+    2
+  ],
+  "reported_subsequent_irrigation_saving_percent": 17,
+  "cost_reduction_usd_ha": [
+    30.2,
+    43.8
+  ],
+  "actual_awg_increment_l": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

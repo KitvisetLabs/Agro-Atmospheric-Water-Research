@@ -1,0 +1,28 @@
+{
+  "id": "AW-M04JK",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Q Zhang and C Anastasio",
+  "source": "https://www.sciencedirect.com/science/article/pii/S1352231001003375",
+  "publisher": "Atmospheric Environment 35(32):5629–5643 (2001), DOI10.1016/S1352-2310(01)00337-5, Table2 summary and author abstract archived EPA HERO2473724",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "median_tdn_umol_n_l": 2370,
+  "median_don_umol_n_l": 303,
+  "reported_median_don_percent": 16,
+  "don_range_umol_n_l": [
+    120,
+    1630
+  ],
+  "n_molar_mass_g_mol": 14.0067,
+  "conditional_tdn_mg_n_l": 33.195879,
+  "conditional_don_mg_n_l": 4.2440301,
+  "ratio_of_medians_percent": 12.784810126582277,
+  "actual_treatment_removal": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "potability": null,
+  "actual_lcow": null
+}
