@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "51a7979c29faf8d95168903ec391d8c81bd115c1",
-  "coverage": "1401 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "fa9a1fbdbb2b4f7ce66d0d4bf7545460dcce133f",
+  "coverage": "1407 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -17353,6 +17353,84 @@
       ],
       "scripts": [
         "scripts/aw_g03lx_jones_pangola_dry_moist_site_composition.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01JI",
+      "program": "AW-M01",
+      "document": "docs/AW_M01JI_CERRO_ORARA_FOG_FIELD_VS_PROJECTED_SERVICE.md",
+      "records": [
+        "docs/aw_m01ji_cerro_orara_fog_field_vs_projected_service.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01ji_cerro_orara_fog_field_vs_projected_service.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02JK",
+      "program": "AW-M02",
+      "document": "docs/AW_M02JK_GUNAWAN_TEC_AIR_MASS_VS_WATER_LOOP.md",
+      "records": [
+        "docs/aw_m02jk_gunawan_tec_air_mass_vs_water_loop.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02jk_gunawan_tec_air_mass_vs_water_loop.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03JO",
+      "program": "AW-M03",
+      "document": "docs/AW_M03JO_DAS_RADIATION_YIELD_EFFICIENCY_REVERSAL.md",
+      "records": [
+        "docs/aw_m03jo_das_radiation_yield_efficiency_reversal.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03jo_das_radiation_yield_efficiency_reversal.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04IV",
+      "program": "AW-M04",
+      "document": "docs/AW_M04IV_BIRDWELL_FOG_ORGANIC_CARBON_UNIDENTIFIED_SCOPE.md",
+      "records": [
+        "docs/aw_m04iv_birdwell_fog_organic_carbon_unidentified_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04iv_birdwell_fog_organic_carbon_unidentified_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03LY",
+      "program": "AW-G03",
+      "document": "docs/AW_G03LY_SOT_RICE_SOIL_COLUMN_TABLE3_SCOPE.md",
+      "records": [
+        "docs/aw_g03ly_sot_rice_soil_column_table3_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03ly_sot_rice_soil_column_table3_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03LZ",
+      "program": "AW-G03",
+      "document": "docs/AW_G03LZ_WILSON_PANGOLA_PASTURE_WATER_COMPETING_SERVICE.md",
+      "records": [
+        "docs/aw_g03lz_wilson_pangola_pasture_water_competing_service.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03lz_wilson_pangola_pasture_water_competing_service.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -49005,6 +49083,160 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01ji_cerro_orara_fog_field_vs_projected_service.json",
+      "blob": "553aee2fa78184af8f3aedfedc343ca2319109cf",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "site_elevation_m",
+        "observation_year",
+        "complete_period_months",
+        "reported_mean_l_m2_day",
+        "reported_days_above_25",
+        "threshold_l_m2_day",
+        "strict_lower_sum_l_m2",
+        "proposed_surface_m2",
+        "conditional_output_l_day",
+        "actual_operational_project",
+        "actual_delivered_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02jk_gunawan_tec_air_mass_vs_water_loop.json",
+      "blob": "c898cdd7ddcc50c87a95caf27b9de3fa8434ad46",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "output_ml_h",
+        "rh_pct",
+        "air_mass_kg_s",
+        "water_loop_mass_kg_s",
+        "air_mass_kg_h",
+        "water_loop_mass_kg_h",
+        "conditional_output_g_per_kg_air",
+        "conditional_water_loop_ratio",
+        "actual_water_capture_fraction",
+        "actual_wall_energy_kwh",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03jo_das_radiation_yield_efficiency_reversal.json",
+      "blob": "dae554b8e08fcc818bedca3e5430895682b509d3",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "solar_concentrator_m2",
+        "beam_w_m2",
+        "collector_ml_kg_day",
+        "reported_system_efficiency_pct",
+        "relative_low_to_high_yield",
+        "relative_low_to_high_beam",
+        "relative_low_to_high_efficiency",
+        "actual_qualified_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04iv_birdwell_fog_organic_carbon_unidentified_scope.json",
+      "blob": "c9a49dc9868a9661077b56fde9ad1bdfa7dc5dcd",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "toc_range_mg_l",
+        "typical_sample_toc_range_mg_l",
+        "unidentified_organic_carbon_fraction_typical_lower_exclusive",
+        "stipulated_sample_toc_mg_l",
+        "conditional_unidentified_lower_exclusive_mg_l",
+        "actual_identified_species_mass_mg_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03ly_sot_rice_soil_column_table3_scope.json",
+      "blob": "ad1b9bfdb97d07a05311bd11ca04bbae6ee79d1b",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "table_irrigation_mm",
+        "prose_irrigation_mm",
+        "table_grain_kg_ha",
+        "table_wue_kg_m3",
+        "ratio_of_means_wue_kg_m3",
+        "table_yield_loss_fraction_vs_t1",
+        "prose_yield_loss_fraction_vs_t1",
+        "prose_t1_wue_kg_m3",
+        "actual_local_irrigation_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03lz_wilson_pangola_pasture_water_competing_service.json",
+      "blob": "7764bc80b951e21401e44bb2483ada284e646a58",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "wet_dry_freewater_lb_cow_day",
+        "wet_dry_feedwater_lb_cow_day",
+        "wet_dry_total_lb_cow_day",
+        "relative_increase_total",
+        "free_share",
+        "relative_freewater",
+        "actual_crop_irrigation_l",
+        "actual_livestock_service_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -53219,7 +53451,25 @@
     "scripts/aw_g03lw_oh_korea_rice_water_denominator.test.mjs": "b0da0c7c72818a95e5789c0a2e72be7030d351a5",
     "docs/aw_g03lx_jones_pangola_dry_moist_site_composition.json": "1c6e0486e8b948427cb560d2dcc7f1f4805cf21d",
     "docs/AW_G03LX_JONES_PANGOLA_DRY_MOIST_SITE_COMPOSITION.md": "f916c43c7147217f3648e764229211075a0c543a",
-    "scripts/aw_g03lx_jones_pangola_dry_moist_site_composition.test.mjs": "29cab459eb8a77fed8331044e9edf3b3a2d9a74c"
+    "scripts/aw_g03lx_jones_pangola_dry_moist_site_composition.test.mjs": "29cab459eb8a77fed8331044e9edf3b3a2d9a74c",
+    "docs/aw_m01ji_cerro_orara_fog_field_vs_projected_service.json": "553aee2fa78184af8f3aedfedc343ca2319109cf",
+    "docs/AW_M01JI_CERRO_ORARA_FOG_FIELD_VS_PROJECTED_SERVICE.md": "a0898aa56a7c9c3cbfc305dbc799e24dda985694",
+    "scripts/aw_m01ji_cerro_orara_fog_field_vs_projected_service.test.mjs": "8fa01791f00f24ebd1254ff982f7ea1239337107",
+    "docs/aw_m02jk_gunawan_tec_air_mass_vs_water_loop.json": "c898cdd7ddcc50c87a95caf27b9de3fa8434ad46",
+    "docs/AW_M02JK_GUNAWAN_TEC_AIR_MASS_VS_WATER_LOOP.md": "6ef18f726d476bc6efc1304ad33ebe141d101720",
+    "scripts/aw_m02jk_gunawan_tec_air_mass_vs_water_loop.test.mjs": "4dba067f26f8ad661e8b2c4830718d6614953bff",
+    "docs/aw_m03jo_das_radiation_yield_efficiency_reversal.json": "dae554b8e08fcc818bedca3e5430895682b509d3",
+    "docs/AW_M03JO_DAS_RADIATION_YIELD_EFFICIENCY_REVERSAL.md": "f8f14782d7967e2acd6cecc878807b09400cee3c",
+    "scripts/aw_m03jo_das_radiation_yield_efficiency_reversal.test.mjs": "d54fed94b0eeb3f81964fb7dae4ea6b6cee65033",
+    "docs/aw_m04iv_birdwell_fog_organic_carbon_unidentified_scope.json": "c9a49dc9868a9661077b56fde9ad1bdfa7dc5dcd",
+    "docs/AW_M04IV_BIRDWELL_FOG_ORGANIC_CARBON_UNIDENTIFIED_SCOPE.md": "f453cf79a86f33aa4a482d6a4d00102abe52c9d9",
+    "scripts/aw_m04iv_birdwell_fog_organic_carbon_unidentified_scope.test.mjs": "972e51fc64379e914e7d236387a9dbfd86c678c6",
+    "docs/aw_g03ly_sot_rice_soil_column_table3_scope.json": "ad1b9bfdb97d07a05311bd11ca04bbae6ee79d1b",
+    "docs/AW_G03LY_SOT_RICE_SOIL_COLUMN_TABLE3_SCOPE.md": "c64599c6c51fcf48555239c0b79e4a059806e608",
+    "scripts/aw_g03ly_sot_rice_soil_column_table3_scope.test.mjs": "8bdeb235e4fdee403b45d1cf12151ee0337b9b13",
+    "docs/aw_g03lz_wilson_pangola_pasture_water_competing_service.json": "7764bc80b951e21401e44bb2483ada284e646a58",
+    "docs/AW_G03LZ_WILSON_PANGOLA_PASTURE_WATER_COMPETING_SERVICE.md": "c010d7bbe45a58a42f43bf8f751f191a4beacc05",
+    "scripts/aw_g03lz_wilson_pangola_pasture_water_competing_service.test.mjs": "78ccea3265f27ead6d4efa2bd3955b8603ca8940"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -54406,6 +54656,19 @@
     "special_applied_agriculture": [
       "AW-G03LW",
       "AW-G03LX"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r238": {
+    "original_machine": [
+      "AW-M01JI",
+      "AW-M02JK",
+      "AW-M03JO",
+      "AW-M04IV"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03LY",
+      "AW-G03LZ"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
