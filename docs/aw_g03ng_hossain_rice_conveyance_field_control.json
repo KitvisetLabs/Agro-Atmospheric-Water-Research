@@ -1,0 +1,39 @@
+{
+  "id": "AW-G03NG",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "M B Hossain, D Roy, P L C Paul, M T Islam",
+  "source": "https://www.banglajol.info/index.php/BRJ/article/view/30625/20568#page=1",
+  "publisher": "Bangladesh Rice Journal 20(1):17–22 (2016), full primary PDF text",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "distance_m": [
+    33,
+    65,
+    100
+  ],
+  "conveyance_loss_l_s_per_100m": [
+    6.1,
+    0.5
+  ],
+  "ratio_reduction_from_rounded": 0.9180327868852459,
+  "reported_conveyance_loss_reduction_percent": 91.6,
+  "reported_awd_only_field_saving_percent": 20.2,
+  "reported_combined_saving_percent": 42,
+  "source_water_productivity_kg_m3": [
+    0.35,
+    0.65
+  ],
+  "conditional_productivity_ratio": 1.8571428571428574,
+  "conditional_water_l_kg": [
+    2857.1428571428573,
+    1538.4615384615383
+  ],
+  "actual_local_pipe_loss": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

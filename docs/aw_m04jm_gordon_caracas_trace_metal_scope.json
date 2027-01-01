@@ -1,0 +1,32 @@
+{
+  "id": "AW-M04JM",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "C A Gordon, R Herrera, T C Hutchinson",
+  "source": "https://doi.org/10.1016/1352-2310(94)90108-2",
+  "publisher": "Atmospheric Environment 28(2):323–334 (1994), indexed publisher abstract",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "locations": 2,
+  "seasons": "wet and dry 1989–1990",
+  "source_max_pb_mg_l": 0.27,
+  "source_max_zn_mg_l": 1.03,
+  "conditional_ug_l": [
+    270,
+    1030
+  ],
+  "mean_ph_range": [
+    4.6,
+    5
+  ],
+  "min_ph": 3.7,
+  "max_fog_precip_ion_concentration_ratio": 20,
+  "paired_metal_sample_identity": null,
+  "actual_tank_treatment_removal": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

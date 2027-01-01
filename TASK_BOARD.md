@@ -2510,3 +2510,12 @@ Four original machine evidence packets and two additional agricultural service p
 - [AW-M04JL](docs/AW_M04JL_FUZZI_NEVALPA_FOG_AIR_ION_SCOPE.md) — original_machine; Atmospheric Environment 30(2):201–213 (1996), indexed publisher abstract; accepted null.
 - [AW-G03NE](docs/AW_G03NE_NATARAJAN_RICE_DEMONSTRATION_WATER_SCOPE.md) — special_applied_agriculture; Journal of Experimental Agriculture International 47(1):451–460, 2025 abstract; accepted null.
 - [AW-G03NF](docs/AW_G03NF_BUU_PANGOLA_PF_BAR_DISCREPANCY_SCOPE.md) — special_applied_agriculture; Taiwan Livestock Research 29(2):123–128 (1996), indexed official abstract; EU JRC LISFLOOD annex10 conversion definition; accepted null.
+
+### R255 — independent machine and applied agricultural source gates
+Four original machine evidence packets and two additional agricultural service packets; separate evidence and acceptance null. R163/R226 corrections and all owner ethical links remain. Buu official indexed abstract rechecked; full methods/tables not retrieved, discrepancy remains held and no setpoint. Independent Hsinchu age and crop-yield evidence adds a confound control. M03 thesis related lineage, not an independent replication.
+- [AW-M01JZ](docs/AW_M01JZ_ATITLAN_PILOT_SCALE_AND_CONTINUITY.md) — original_machine; FogQuest field evaluation updates 2003–2009; accepted null.
+- [AW-M02KB](docs/AW_M02KB_HABEEBULLAH_EVAPORATOR_MONTHLY_MODEL_SCOPE.md) — original_machine; Desalination 237(1–3):330–345 (2009), publisher indexed abstract; accepted null.
+- [AW-M03KF](docs/AW_M03KF_WILSON_THESIS_ACTIVE_PASSIVE_LIFETIME_SCOPE.md) — original_machine; MIT PhD thesis September 2024, handle1721.1/158311, indexed author abstract; accepted null.
+- [AW-M04JM](docs/AW_M04JM_GORDON_CARACAS_TRACE_METAL_SCOPE.md) — original_machine; Atmospheric Environment 28(2):323–334 (1994), indexed publisher abstract; accepted null.
+- [AW-G03NG](docs/AW_G03NG_HOSSAIN_RICE_CONVEYANCE_FIELD_CONTROL.md) — special_applied_agriculture; Bangladesh Rice Journal 20(1):17–22 (2016), full primary PDF text; accepted null.
+- [AW-G03NH](docs/AW_G03NH_LIAO_PANGOLA_AGE_CONTROL_BUU_METHOD_HOLD.md) — special_applied_agriculture; Taiwan National Science Council project report, Hsinchu 1997 field sampling, primary methods printed p5 (PDF page5); accepted null.

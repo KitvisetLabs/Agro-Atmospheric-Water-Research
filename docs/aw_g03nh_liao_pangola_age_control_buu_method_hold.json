@@ -1,0 +1,60 @@
+{
+  "id": "AW-G03NH",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "廖成康 / 施意敏",
+  "source": "https://kmweb.moa.gov.tw/redirect_files.php?id=8773#page=5",
+  "publisher": "Taiwan National Science Council project report, Hsinchu 1997 field sampling, primary methods printed p5 (PDF page5)",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "plot_area_m2": 30,
+  "replicates": 4,
+  "genotype": "Pangola A254",
+  "spring_age_weeks": [
+    4,
+    5,
+    8
+  ],
+  "spring_dry_yield_kg_m2": [
+    0.21,
+    0.33,
+    0.77
+  ],
+  "conditional_dry_yield_kg_rai": [
+    336,
+    528,
+    1232
+  ],
+  "summer_age_weeks": [
+    4,
+    8
+  ],
+  "summer_dry_yield_kg_m2": [
+    0.21,
+    0.72
+  ],
+  "conditional_summer_kg_rai": [
+    336,
+    1152
+  ],
+  "buu_source": "https://www.tlri.gov.tw/view.php?id=1910&subtheme=&theme=livestock_research",
+  "buu_primary_abstract_reverified": true,
+  "buu_full_methods_retrieved": false,
+  "buu_full_table_retrieved": false,
+  "buu_pf_standard_kpa": [
+    4.914967784650889,
+    12.345840889571273
+  ],
+  "buu_printed_magnitude_kpa": [
+    6.5,
+    16.5
+  ],
+  "actual_setpoint": null,
+  "actual_irrigation_l": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "potability": null,
+  "actual_lcow": null
+}
