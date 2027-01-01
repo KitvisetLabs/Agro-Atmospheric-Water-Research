@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "6e1e378b4bd3ba9e8ef6eaf20a7defc1d30e00fb",
-  "coverage": "1311 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "9cd1d3c71af146a7aefbcbee6f7644bfd49bbb62",
+  "coverage": "1317 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -16183,6 +16183,84 @@
       ],
       "scripts": [
         "scripts/aw_g03kt_khuamangkorn_pangola_season_service.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01IT",
+      "program": "AW-M01",
+      "document": "docs/AW_M01IT_ZHANG_MICROFIBER_DRAINAGE_SCOPE.md",
+      "records": [
+        "docs/aw_m01it_zhang_microfiber_drainage_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01it_zhang_microfiber_drainage_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02IV",
+      "program": "AW-M02",
+      "document": "docs/AW_M02IV_KHOLODKOV_SOLAR_COOLING_EFFICIENCY.md",
+      "records": [
+        "docs/aw_m02iv_kholodkov_solar_cooling_efficiency.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02iv_kholodkov_solar_cooling_efficiency.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03IZ",
+      "program": "AW-M03",
+      "document": "docs/AW_M03IZ_LIU_HYBRID_SORPTION_RELEASE.md",
+      "records": [
+        "docs/aw_m03iz_liu_hybrid_sorption_release.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03iz_liu_hybrid_sorption_release.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04IG",
+      "program": "AW-M04",
+      "document": "docs/AW_M04IG_MOORE_LOW_LWC_SAMPLING_BOUND.md",
+      "records": [
+        "docs/aw_m04ig_moore_low_lwc_sampling_bound.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04ig_moore_low_lwc_sampling_bound.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03KU",
+      "program": "AW-G03",
+      "document": "docs/AW_G03KU_CHAENGSPUI_RICEBERRY_RAIN_SPLIT.md",
+      "records": [
+        "docs/aw_g03ku_chaengspui_riceberry_rain_split.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03ku_chaengspui_riceberry_rain_split.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03KV",
+      "program": "AW-G03",
+      "document": "docs/AW_G03KV_CRUZ_BOVAL_PANGOLA_FACTORIAL_CONTROL.md",
+      "records": [
+        "docs/aw_g03kv_cruz_boval_pangola_factorial_control.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03kv_cruz_boval_pangola_factorial_control.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -45466,6 +45544,160 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01it_zhang_microfiber_drainage_scope.json",
+      "blob": "506e98970dabdb9f7589d73018d2c63e4e831bef",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "duration_min",
+        "coated_horizontal_lower_ul",
+        "coated_tilted_ul",
+        "conditional_ratio_upper",
+        "source_reported_increase_pct",
+        "conditional_increase_upper_pct",
+        "tilt_deg",
+        "actual_area_yield",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02iv_kholodkov_solar_cooling_efficiency.json",
+      "blob": "1de93c215e3c3243813eb6ba1d72f393ca9aa0ca",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "reported_base_efficiency_pct",
+        "reported_prospective_efficiency_pct",
+        "delta_percentage_points",
+        "conditional_efficiency_ratio",
+        "conditional_energy_ratio",
+        "actual_liter_sec",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03iz_liu_hybrid_sorption_release.json",
+      "blob": "81e6ae61fc6f4317275ef5735e717447d6800030",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "uptake_30rh_g_g",
+        "uptake_fraction_38rh",
+        "uptake_hours_38rh",
+        "desorption_fraction",
+        "desorption_minutes",
+        "conditional_released_g_g",
+        "daily_l_kg",
+        "actual_water_cost",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04ig_moore_low_lwc_sampling_bound.json",
+      "blob": "2e5137c9f2a49e8e5925f7a19e90da29d45630d0",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "low_lwc_threshold_g_m3",
+        "threshold_mg_m3",
+        "conditional_air_m3_per_kg_at_threshold",
+        "sampling_stage_hours",
+        "sampling_caltech_hours",
+        "actual_tank_recovery",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03ku_chaengspui_riceberry_rain_split.json",
+      "blob": "18864492a00927b34bcb4d55ea9710bbd29f696e",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "rain_mm",
+        "wl_irrigation_mm",
+        "wl_total_mm",
+        "awd_total_mm",
+        "sri_irrigation_visual_mm",
+        "sri_irrigation_ocr_mm",
+        "sri_total_mm",
+        "irrigation_saved_mm",
+        "irrigation_saved_l_rai",
+        "irrigation_saved_pct",
+        "total_saved_pct",
+        "actual_awg_service",
+        "accepted",
+        "awd_irrigation_mm"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03kv_cruz_boval_pangola_factorial_control.json",
+      "blob": "ba2e0e8aa54d3fbfe21ac0f64833c67103c24a46",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "experiments",
+        "pangola_experiment_year",
+        "regrowth_days",
+        "nitrogen_levels",
+        "water_levels",
+        "conditional_combinations",
+        "measurements_per_species_date_treatment",
+        "conditional_pet_mm_day",
+        "conditional_pet_l_rai_day",
+        "actual_pangola_awg_water",
+        "accepted",
+        "primary_text_mirror"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -49410,7 +49642,25 @@
     "scripts/aw_g03ks_isuwan_rice_pot_visual_control.test.mjs": "debde927863a66ee86388dd14e1ed2dbd64d20d8",
     "docs/aw_g03kt_khuamangkorn_pangola_season_service.json": "9fbea15eeac9f89be7c4a91c44adf93bdb18dffd",
     "docs/AW_G03KT_KHUAMANGKORN_PANGOLA_SEASON_SERVICE.md": "a771605504133e63716c35fb74dfa0b61d1deb41",
-    "scripts/aw_g03kt_khuamangkorn_pangola_season_service.test.mjs": "650edfc7bd2a7f547537273624fecf29116abec1"
+    "scripts/aw_g03kt_khuamangkorn_pangola_season_service.test.mjs": "650edfc7bd2a7f547537273624fecf29116abec1",
+    "docs/aw_m01it_zhang_microfiber_drainage_scope.json": "506e98970dabdb9f7589d73018d2c63e4e831bef",
+    "docs/AW_M01IT_ZHANG_MICROFIBER_DRAINAGE_SCOPE.md": "bf9730fb1f89970d077c45f97f59daf82ddc1cf6",
+    "scripts/aw_m01it_zhang_microfiber_drainage_scope.test.mjs": "11171b35bfab914b24bc053b099a56557bddbe63",
+    "docs/aw_m02iv_kholodkov_solar_cooling_efficiency.json": "1de93c215e3c3243813eb6ba1d72f393ca9aa0ca",
+    "docs/AW_M02IV_KHOLODKOV_SOLAR_COOLING_EFFICIENCY.md": "2e0f8ad47e6fa6eada9ec966167a0a400b23467c",
+    "scripts/aw_m02iv_kholodkov_solar_cooling_efficiency.test.mjs": "a008ad60d1ecb84d10ba14364f785bf50ce8fd3e",
+    "docs/aw_m03iz_liu_hybrid_sorption_release.json": "81e6ae61fc6f4317275ef5735e717447d6800030",
+    "docs/AW_M03IZ_LIU_HYBRID_SORPTION_RELEASE.md": "37d34e3d5b307b16dfdf9b9518f5433d2eb36268",
+    "scripts/aw_m03iz_liu_hybrid_sorption_release.test.mjs": "9048848022a98d7d9b0171c823bdb44245f39395",
+    "docs/aw_m04ig_moore_low_lwc_sampling_bound.json": "2e5137c9f2a49e8e5925f7a19e90da29d45630d0",
+    "docs/AW_M04IG_MOORE_LOW_LWC_SAMPLING_BOUND.md": "205782e9d927107699e861ad691cf881473ca4b2",
+    "scripts/aw_m04ig_moore_low_lwc_sampling_bound.test.mjs": "81fad216fa777ec5e43b02db82a0c3d193807070",
+    "docs/aw_g03ku_chaengspui_riceberry_rain_split.json": "18864492a00927b34bcb4d55ea9710bbd29f696e",
+    "docs/AW_G03KU_CHAENGSPUI_RICEBERRY_RAIN_SPLIT.md": "fadce06c5af76e1e15ba95c756d44d086fd4c65b",
+    "scripts/aw_g03ku_chaengspui_riceberry_rain_split.test.mjs": "1d5b118b41bc7255508654ea57f07842a4352945",
+    "docs/aw_g03kv_cruz_boval_pangola_factorial_control.json": "ba2e0e8aa54d3fbfe21ac0f64833c67103c24a46",
+    "docs/AW_G03KV_CRUZ_BOVAL_PANGOLA_FACTORIAL_CONTROL.md": "b230d50bce84ee75339fbf7cb0590a46399ac541",
+    "scripts/aw_g03kv_cruz_boval_pangola_factorial_control.test.mjs": "e4fb86c6df8e5b2b2db18d61c91ae6a251a30b37"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -50371,6 +50621,19 @@
     "special_applied_agriculture": [
       "AW-G03KS",
       "AW-G03KT"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r223": {
+    "original_machine": [
+      "AW-M01IT",
+      "AW-M02IV",
+      "AW-M03IZ",
+      "AW-M04IG"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03KU",
+      "AW-G03KV"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
