@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "cc70af3daee4bdf360693582c02279f2ca3386ca",
-  "coverage": "1365 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "710d08539089f40f218367731f64afb714b6f990",
+  "coverage": "1371 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -16885,6 +16885,84 @@
       ],
       "scripts": [
         "scripts/aw_g03ll_jones_pangola_flood_irrigation_yield_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01JC",
+      "program": "AW-M01",
+      "document": "docs/AW_M01JC_MARZOL_FOG_PEAK_VS_SEASON.md",
+      "records": [
+        "docs/aw_m01jc_marzol_fog_peak_vs_season.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01jc_marzol_fog_peak_vs_season.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02JE",
+      "program": "AW-M02",
+      "document": "docs/AW_M02JE_HASANUDDIN_TEC_FAN_RATES.md",
+      "records": [
+        "docs/aw_m02je_hasanuddin_tec_fan_rates.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02je_hasanuddin_tec_fan_rates.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03JI",
+      "program": "AW-M03",
+      "document": "docs/AW_M03JI_KALLENBERGER_BULK_CYCLE_SCOPE.md",
+      "records": [
+        "docs/aw_m03ji_kallenberger_bulk_cycle_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03ji_kallenberger_bulk_cycle_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04IP",
+      "program": "AW-M04",
+      "document": "docs/AW_M04IP_TATEYAMA_SULFATE_RANGE_SCOPE.md",
+      "records": [
+        "docs/aw_m04ip_tateyama_sulfate_range_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04ip_tateyama_sulfate_range_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03LM",
+      "program": "AW-G03",
+      "document": "docs/AW_G03LM_MEKONG_TRIPLE_CROP_YIELD_WATER_RATIO.md",
+      "records": [
+        "docs/aw_g03lm_mekong_triple_crop_yield_water_ratio.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03lm_mekong_triple_crop_yield_water_ratio.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03LN",
+      "program": "AW-G03",
+      "document": "docs/AW_G03LN_SHARMA_PANGOLA_EFFLUENT_DEPTH_SCOPE.md",
+      "records": [
+        "docs/aw_g03ln_sharma_pangola_effluent_depth_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03ln_sharma_pangola_effluent_depth_scope.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -47583,6 +47661,163 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01jc_marzol_fog_peak_vs_season.json",
+      "blob": "2325cacc33f7674949866105d5c7036d8014d563",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "high_alt_winter_spring_l_m2_day",
+        "low_alt_summer_autumn_l_m2_day_gt",
+        "peak_day_l_m2",
+        "peak_hour_l_m2",
+        "unpaired_peak_day_vs_season_ratio",
+        "conditional_peak_hour_24h",
+        "actual_peak_hour_duration",
+        "local_supply",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02je_hasanuddin_tec_fan_rates.json",
+      "blob": "5d0776ddd76df1adf67e0dae398e4ab355d89fd1",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "double_fan_ml_h",
+        "single_fan_ml_h",
+        "with_inlet_ml_h",
+        "without_inlet_ml_h",
+        "coastal_max_ml_h",
+        "coastal_rh_pct",
+        "double_single_ratio",
+        "inlet_no_inlet_ratio",
+        "conditional_coastal_24h_ml",
+        "matched_energy",
+        "actual_day_ml",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03ji_kallenberger_bulk_cycle_scope.json",
+      "blob": "286db07bbe033c19c3d85a335ced1417343709c1",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "bulk_density_g_cm3",
+        "one_cycle_uptake_g_g",
+        "conditional_kg_m3",
+        "repeated_uptake_wt_fraction",
+        "conditional_repeated_kg_m3",
+        "hydration_hold_h",
+        "desorption_hold_h",
+        "equilibration_h",
+        "minimum_h_before_ramps",
+        "actual_liquid_kg",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04ip_tateyama_sulfate_range_scope.json",
+      "blob": "1881e8d904f5d5d8cbcfb8483b0f0c093ce61e26",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "samples_2004",
+        "samples_2008",
+        "nss_sulfate_2004_ueq_l",
+        "nss_sulfate_2008_ueq_l",
+        "min_between_range_gap",
+        "conditional_endpoint_ratio",
+        "weighted_mean_ratio",
+        "local_tank",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03lm_mekong_triple_crop_yield_water_ratio.json",
+      "blob": "31672996a1586900029a7e93cbc16e7498e63a87",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "years",
+        "cropping_seasons",
+        "yield_relative_increase",
+        "irrigation_relative_reduction",
+        "conditional_yield_normalized",
+        "conditional_irrigation_normalized",
+        "conditional_productivity_ratio",
+        "actual_l_kg",
+        "local_awg_delivery",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03ln_sharma_pangola_effluent_depth_scope.json",
+      "blob": "036f03872fefc72cf5fb84a00bf389f5cb44f5fc",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "study_ha",
+        "systems",
+        "reported_irrigation",
+        "printed_unit",
+        "conditional_if_depth_l_rai_y",
+        "conditional_if_depth_l_rai_day",
+        "actual_plot_volume_l",
+        "actual_pangola_crop_demand",
+        "qualified_water",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -51689,7 +51924,25 @@
     "scripts/aw_g03lk_ku_rice_catch_can_scope.test.mjs": "1a256cea4da58541617cd66ef48d8161d2e51f89",
     "docs/aw_g03ll_jones_pangola_flood_irrigation_yield_scope.json": "6a1b368338d60dd946734c60c3702b9e30800044",
     "docs/AW_G03LL_JONES_PANGOLA_FLOOD_IRRIGATION_YIELD_SCOPE.md": "debc7fef52790add454e99711a0962d689c67140",
-    "scripts/aw_g03ll_jones_pangola_flood_irrigation_yield_scope.test.mjs": "0fd04fe7e64f97103c5cb53558dcfc650dda8613"
+    "scripts/aw_g03ll_jones_pangola_flood_irrigation_yield_scope.test.mjs": "0fd04fe7e64f97103c5cb53558dcfc650dda8613",
+    "docs/aw_m01jc_marzol_fog_peak_vs_season.json": "2325cacc33f7674949866105d5c7036d8014d563",
+    "docs/AW_M01JC_MARZOL_FOG_PEAK_VS_SEASON.md": "9257135d4feb682ff1d86c5f9bc0db2f88c35306",
+    "scripts/aw_m01jc_marzol_fog_peak_vs_season.test.mjs": "38cbb8809ad08799ae919542e84477fe3c223566",
+    "docs/aw_m02je_hasanuddin_tec_fan_rates.json": "5d0776ddd76df1adf67e0dae398e4ab355d89fd1",
+    "docs/AW_M02JE_HASANUDDIN_TEC_FAN_RATES.md": "51bd8b1dfd262c204ba20b388ae732769f01931c",
+    "scripts/aw_m02je_hasanuddin_tec_fan_rates.test.mjs": "3bcf3695e878cca2d35e4f6b84cfea74ec1e9331",
+    "docs/aw_m03ji_kallenberger_bulk_cycle_scope.json": "286db07bbe033c19c3d85a335ced1417343709c1",
+    "docs/AW_M03JI_KALLENBERGER_BULK_CYCLE_SCOPE.md": "69bd19a3705ee30ac83d1568f08b5bd4a60c3844",
+    "scripts/aw_m03ji_kallenberger_bulk_cycle_scope.test.mjs": "a9f7d426da5c70d6ac93f3e72714f57cbfba1db7",
+    "docs/aw_m04ip_tateyama_sulfate_range_scope.json": "1881e8d904f5d5d8cbcfb8483b0f0c093ce61e26",
+    "docs/AW_M04IP_TATEYAMA_SULFATE_RANGE_SCOPE.md": "aeea830faf44d528b96ac1198a93cb076043fa1e",
+    "scripts/aw_m04ip_tateyama_sulfate_range_scope.test.mjs": "542c8dce894caf0e3146d7ed4b8a237c69f030ec",
+    "docs/aw_g03lm_mekong_triple_crop_yield_water_ratio.json": "31672996a1586900029a7e93cbc16e7498e63a87",
+    "docs/AW_G03LM_MEKONG_TRIPLE_CROP_YIELD_WATER_RATIO.md": "8e6a803c2076997c3195be059ee1f9b20236a426",
+    "scripts/aw_g03lm_mekong_triple_crop_yield_water_ratio.test.mjs": "390550a4090e19fecb92b0b7dad67b5bdee2dcc7",
+    "docs/aw_g03ln_sharma_pangola_effluent_depth_scope.json": "036f03872fefc72cf5fb84a00bf389f5cb44f5fc",
+    "docs/AW_G03LN_SHARMA_PANGOLA_EFFLUENT_DEPTH_SCOPE.md": "5fe882947e0ed8dd98a41745bb4c0b8c6c2018c3",
+    "scripts/aw_g03ln_sharma_pangola_effluent_depth_scope.test.mjs": "bf8211ab4772823b830380a7b3deb754994864f8"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -52798,6 +53051,19 @@
     "special_applied_agriculture": [
       "AW-G03LK",
       "AW-G03LL"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r232": {
+    "original_machine": [
+      "AW-M01JC",
+      "AW-M02JE",
+      "AW-M03JI",
+      "AW-M04IP"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03LM",
+      "AW-G03LN"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
