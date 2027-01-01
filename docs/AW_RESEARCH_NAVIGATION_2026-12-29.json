@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "bb4f9177c26d7dd64dbdc07de867f2b5987efce2",
-  "coverage": "1473 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "978c6c7121f85268f645a863c988234cfc05cb3d",
+  "coverage": "1479 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -18289,6 +18289,84 @@
       ],
       "scripts": [
         "scripts/aw_g03mv_chen_pangola_water_n_confound.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01JU",
+      "program": "AW-M01",
+      "document": "docs/AW_M01JU_FALDA_VERDE_PHASE_SCOPE.md",
+      "records": [
+        "docs/aw_m01ju_falda_verde_phase_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01ju_falda_verde_phase_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02JW",
+      "program": "AW-M02",
+      "document": "docs/AW_M02JW_OVIEDO_PRECOOL_ENERGY_SCOPE.md",
+      "records": [
+        "docs/aw_m02jw_oviedo_precool_energy_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02jw_oviedo_precool_energy_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03KA",
+      "program": "AW-M03",
+      "document": "docs/AW_M03KA_HUANG_HYDROGEL_SCOPE.md",
+      "records": [
+        "docs/aw_m03ka_huang_hydrogel_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03ka_huang_hydrogel_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04JH",
+      "program": "AW-M04",
+      "document": "docs/AW_M04JH_CHERIF_FILTERED_TOTAL_SCOPE.md",
+      "records": [
+        "docs/aw_m04jh_cherif_filtered_total_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04jh_cherif_filtered_total_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03MW",
+      "program": "AW-G03",
+      "document": "docs/AW_G03MW_OPOKU_RICE_GENOTYPE_IWP_SCOPE.md",
+      "records": [
+        "docs/aw_g03mw_opoku_rice_genotype_iwp_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03mw_opoku_rice_genotype_iwp_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03MX",
+      "program": "AW-G03",
+      "document": "docs/AW_G03MX_GUYANA_PANGOLA_DRY_SERVICE_SCOPE.md",
+      "records": [
+        "docs/aw_g03mx_guyana_pangola_dry_service_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03mx_guyana_pangola_dry_service_scope.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -51813,6 +51891,170 @@
         "actual_lcow"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01ju_falda_verde_phase_scope.json",
+      "blob": "5ee49fd04aadcbe1f1b5b5f8f55949c184fedcd4",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "initial_collectors",
+        "initial_area_each_m2",
+        "initial_rate_l_m2_day",
+        "initial_expected_l_day",
+        "reported_2007_count",
+        "reported_2007_l_day",
+        "planned_additional",
+        "projected_l_day",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02jw_oviedo_precool_energy_scope.json",
+      "blob": "6b0f97fc495f06abf731bef4c6f1c2f8a12bceed",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "condensate_ml",
+        "rh_pct",
+        "cool_hours",
+        "condense_hours",
+        "cool_kwh",
+        "condense_kwh",
+        "tariff_cop_kwh",
+        "printed_cost_cop",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03ka_huang_hydrogel_scope.json",
+      "blob": "624fa996879dabb3881bdaffde510e1f30c5e0b0",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "rh_pct",
+        "sorption_g_g",
+        "release_pct",
+        "release_min",
+        "release_c",
+        "evap_enthalpy_j_g",
+        "field_g_g_day",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04jh_cherif_filtered_total_scope.json",
+      "blob": "b1894185c866d40dd8a359b46ccf2799cedb5e65",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "sample_count",
+        "filter_um",
+        "scoped_total_fraction",
+        "stipulated_soluble_ug_l",
+        "stipulated_total_ug_l",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03mw_opoku_rice_genotype_iwp_scope.json",
+      "blob": "5253762359b5476a9e3b06e77308b1ae0d12a59e",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "genotypes",
+        "cf_iwp_kg_m3",
+        "awd_iwp_kg_m3",
+        "reported_irrigation_reduction_pct",
+        "field_season_count",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03mx_guyana_pangola_dry_service_scope.json",
+      "blob": "fa689205e4fc606eaefaf752ef8fea96839042a4",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "established_acres_approx",
+        "dry_rainless_months",
+        "irrigation_facilities",
+        "improved_animals_acre_approx",
+        "natural_acres_per_animal_range",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -56243,7 +56485,25 @@
     "scripts/aw_g03mu_dou_rice_theoretical_yield_scope.test.mjs": "8e60494f7e51581a2542cad819b8386c63be03c1",
     "docs/aw_g03mv_chen_pangola_water_n_confound.json": "5ed0603466cf3d83d60bf6ab9c353b7f5537e181",
     "docs/AW_G03MV_CHEN_PANGOLA_WATER_N_CONFOUND.md": "aabccf0c0d28e3f9c2916600075b9b24c9e41f2e",
-    "scripts/aw_g03mv_chen_pangola_water_n_confound.test.mjs": "ab517f82700453cd08ba9ed648ab022678ba9b53"
+    "scripts/aw_g03mv_chen_pangola_water_n_confound.test.mjs": "ab517f82700453cd08ba9ed648ab022678ba9b53",
+    "docs/aw_m01ju_falda_verde_phase_scope.json": "5ee49fd04aadcbe1f1b5b5f8f55949c184fedcd4",
+    "docs/AW_M01JU_FALDA_VERDE_PHASE_SCOPE.md": "b699c10c2e2fd594333c4e42e77f3d0657465f34",
+    "scripts/aw_m01ju_falda_verde_phase_scope.test.mjs": "a160992709959dc009d021a208bfd3064bdfa02b",
+    "docs/aw_m02jw_oviedo_precool_energy_scope.json": "6b0f97fc495f06abf731bef4c6f1c2f8a12bceed",
+    "docs/AW_M02JW_OVIEDO_PRECOOL_ENERGY_SCOPE.md": "8c2dd9117e2fa986c38be764447a927f13459f21",
+    "scripts/aw_m02jw_oviedo_precool_energy_scope.test.mjs": "853efcc1457a61b8f970179f737e39ef858dabea",
+    "docs/aw_m03ka_huang_hydrogel_scope.json": "624fa996879dabb3881bdaffde510e1f30c5e0b0",
+    "docs/AW_M03KA_HUANG_HYDROGEL_SCOPE.md": "b6d2d497091d2217fc37a7702d33ecea3ebaf64d",
+    "scripts/aw_m03ka_huang_hydrogel_scope.test.mjs": "8e5386d3124a6cfd50dcbef02faf7af861a01508",
+    "docs/aw_m04jh_cherif_filtered_total_scope.json": "b1894185c866d40dd8a359b46ccf2799cedb5e65",
+    "docs/AW_M04JH_CHERIF_FILTERED_TOTAL_SCOPE.md": "a45ebc2c80197ad020e0e51f82a1dbfa1975feed",
+    "scripts/aw_m04jh_cherif_filtered_total_scope.test.mjs": "155fac7cb5f8c6220b6b688159bf4b0a040c27f1",
+    "docs/aw_g03mw_opoku_rice_genotype_iwp_scope.json": "5253762359b5476a9e3b06e77308b1ae0d12a59e",
+    "docs/AW_G03MW_OPOKU_RICE_GENOTYPE_IWP_SCOPE.md": "f7ed819acdce15d9161aa56a7920b9620667d09f",
+    "scripts/aw_g03mw_opoku_rice_genotype_iwp_scope.test.mjs": "af2438b01a792a25af9871d600605d4c7d6a6b1e",
+    "docs/aw_g03mx_guyana_pangola_dry_service_scope.json": "fa689205e4fc606eaefaf752ef8fea96839042a4",
+    "docs/AW_G03MX_GUYANA_PANGOLA_DRY_SERVICE_SCOPE.md": "8253dd0acd3dcd25fd9fcafcbff0d0890eb11dd0",
+    "scripts/aw_g03mx_guyana_pangola_dry_service_scope.test.mjs": "04a387f682a299022951a54b8e58f9b5842099bc"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -57586,6 +57846,19 @@
     "special_applied_agriculture": [
       "AW-G03MU",
       "AW-G03MV"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r250": {
+    "original_machine": [
+      "AW-M01JU",
+      "AW-M02JW",
+      "AW-M03KA",
+      "AW-M04JH"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03MW",
+      "AW-G03MX"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
