@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "898d702adf77ad59528a957973d5b8c06ef68b13",
-  "coverage": "1689 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "0c6addd70f475322160084ae07f39b257df47e4d",
+  "coverage": "1695 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -21097,6 +21097,84 @@
       ],
       "scripts": [
         "scripts/aw_g03pp_pangola_rainfed_cohort_coverage.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01LE",
+      "program": "AW-M01",
+      "document": "docs/AW_M01LE_Mejia_Visual_Annual_Rate_Scope.md",
+      "records": [
+        "docs/aw_m01le_mejia_visual_annual_rate_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01le_mejia_visual_annual_rate_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02LG",
+      "program": "AW-M02",
+      "document": "docs/AW_M02LG_Coproduct_Export_Energy_Boundary.md",
+      "records": [
+        "docs/aw_m02lg_coproduct_export_energy_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02lg_coproduct_export_energy_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03LK",
+      "program": "AW-M03",
+      "document": "docs/AW_M03LK_Composite_Capacity_Transition_Tradeoff.md",
+      "records": [
+        "docs/aw_m03lk_composite_capacity_transition_tradeoff.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03lk_composite_capacity_transition_tradeoff.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04KR",
+      "program": "AW-M04",
+      "document": "docs/AW_M04KR_Organic_Compound_Maximum_Scope.md",
+      "records": [
+        "docs/aw_m04kr_organic_compound_maximum_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04kr_organic_compound_maximum_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03PQ",
+      "program": "AW-G03",
+      "document": "docs/AW_G03PQ_Rice_Tissue_Concentration_Range_Scope.md",
+      "records": [
+        "docs/aw_g03pq_rice_tissue_concentration_range_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03pq_rice_tissue_concentration_range_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03PR",
+      "program": "AW-G03",
+      "document": "docs/AW_G03PR_Pangola_Weed_Competition_Density_Control.md",
+      "records": [
+        "docs/aw_g03pr_pangola_weed_competition_density_control.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03pr_pangola_weed_competition_density_control.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -61027,6 +61105,176 @@
         "actual_lcow"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01le_mejia_visual_annual_rate_scope.json",
+      "blob": "3cea6ae57f86df3f173fe3c6728b9e8480c2197b",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "cuchillas_selected_annual_rates_l_m2_day",
+        "printed_mean",
+        "ocr_error_1997",
+        "mean_ratio_to_min",
+        "prueba2_1997_visual",
+        "prueba2_1997_ocr",
+        "design_source_rate",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02lg_coproduct_export_energy_boundary.json",
+      "blob": "f4023e48ee6f20b4fe752dde2cc0ec6bb9373807",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "fictional_generation_kwh",
+        "fictional_awg_consumption_kwh",
+        "fictional_other_kwh",
+        "fictional_export_kwh",
+        "fictional_raw_l",
+        "direct_machine_kwh_l",
+        "gross_generation_kwh_l",
+        "after_export_kwh_l",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03lk_composite_capacity_transition_tradeoff.json",
+      "blob": "2f72ab1af2b448dacd3dee472770ad4641531e6b",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "capacity_control_l_kg_day",
+        "capacity_composite_l_kg_day",
+        "lcst_control_c",
+        "lcst_composite_c",
+        "conditional_uplift_pct",
+        "transition_difference_c",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04kr_organic_compound_maximum_scope.json",
+      "blob": "248a7e876cc66a2d7d22540ac660f334ba65c44c",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "riverside_formaldehyde_max_umol_l",
+        "stratus_formaldehyde_umol_l",
+        "formaldehyde_g_mol",
+        "conditional_max_mg_l",
+        "conditional_stratus_mg_l",
+        "ratio_vs_stratus_high",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03pq_rice_tissue_concentration_range_scope.json",
+      "blob": "2336d5d7cb18c02d642acee4e767816e5e9407d1",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "grain_as_ug_g",
+        "straw_as_ug_g",
+        "conditional_unpaired_ratio_min",
+        "conditional_unpaired_ratio_max",
+        "paired_actual",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03pr_pangola_weed_competition_density_control.json",
+      "blob": "d3b714150808879174fef758482edb7f35c73dc3",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "sampling_area_m2",
+        "untreated_count_mean",
+        "manual_count_mean",
+        "conditional_manual_density_ha",
+        "conditional_untreated_density_ha",
+        "relative_manual_reduction_pct",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -66105,7 +66353,25 @@
     "scripts/aw_g03po_rice_residual_season_outcome_sign_hold.test.mjs": "950f43688fe56a56b21af1b80f543af99ab37c62",
     "docs/aw_g03pp_pangola_rainfed_cohort_coverage.json": "c1f5509aeac0bee8bcae2409b5feddbea686d98e",
     "docs/AW_G03PP_Pangola_Rainfed_Cohort_Coverage.md": "280f4156d75b6d4b7adb8198fc7b08b6f9cb2008",
-    "scripts/aw_g03pp_pangola_rainfed_cohort_coverage.test.mjs": "1b569f4ba92b2beda9d155a3b85c00b5c55ab180"
+    "scripts/aw_g03pp_pangola_rainfed_cohort_coverage.test.mjs": "1b569f4ba92b2beda9d155a3b85c00b5c55ab180",
+    "docs/aw_m01le_mejia_visual_annual_rate_scope.json": "3cea6ae57f86df3f173fe3c6728b9e8480c2197b",
+    "docs/AW_M01LE_Mejia_Visual_Annual_Rate_Scope.md": "9caaacbad07b0d6c053baec63012600a60a9a5d0",
+    "scripts/aw_m01le_mejia_visual_annual_rate_scope.test.mjs": "c6ec86dabbfe4097d38738062f394fc737f5a0e5",
+    "docs/aw_m02lg_coproduct_export_energy_boundary.json": "f4023e48ee6f20b4fe752dde2cc0ec6bb9373807",
+    "docs/AW_M02LG_Coproduct_Export_Energy_Boundary.md": "6ec69ab3ef44b228b3b38add89de746565497e27",
+    "scripts/aw_m02lg_coproduct_export_energy_boundary.test.mjs": "58c0a87d4486f96c059e391ed1683545a4254316",
+    "docs/aw_m03lk_composite_capacity_transition_tradeoff.json": "2f72ab1af2b448dacd3dee472770ad4641531e6b",
+    "docs/AW_M03LK_Composite_Capacity_Transition_Tradeoff.md": "55645c3755d2e5256e0180fdf0db9dff7efb4a62",
+    "scripts/aw_m03lk_composite_capacity_transition_tradeoff.test.mjs": "a8acfe65d28e8c6741c1d8d8bdca0aca61cb831d",
+    "docs/aw_m04kr_organic_compound_maximum_scope.json": "248a7e876cc66a2d7d22540ac660f334ba65c44c",
+    "docs/AW_M04KR_Organic_Compound_Maximum_Scope.md": "a7030867936dca52cc5c419656fc180275a5b6b6",
+    "scripts/aw_m04kr_organic_compound_maximum_scope.test.mjs": "7d93b582b174541bc9d07b2183c3c921871a82bf",
+    "docs/aw_g03pq_rice_tissue_concentration_range_scope.json": "2336d5d7cb18c02d642acee4e767816e5e9407d1",
+    "docs/AW_G03PQ_Rice_Tissue_Concentration_Range_Scope.md": "398d2adb09fab151430518c9ba876bae2a330219",
+    "scripts/aw_g03pq_rice_tissue_concentration_range_scope.test.mjs": "14371bb84b272ef585494cbc9388dedda57c0a1e",
+    "docs/aw_g03pr_pangola_weed_competition_density_control.json": "d3b714150808879174fef758482edb7f35c73dc3",
+    "docs/AW_G03PR_Pangola_Weed_Competition_Density_Control.md": "542648021f856c5f9c2adb1e9b525af84cb0c8f7",
+    "scripts/aw_g03pr_pangola_weed_competition_density_control.test.mjs": "33b6ae5c68212ea5bdc260e20c0b27a7cc738ca7"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -67916,6 +68182,19 @@
     "special_applied_agriculture": [
       "AW-G03PO",
       "AW-G03PP"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r286": {
+    "original_machine": [
+      "AW-M01LE",
+      "AW-M02LG",
+      "AW-M03LK",
+      "AW-M04KR"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03PQ",
+      "AW-G03PR"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
