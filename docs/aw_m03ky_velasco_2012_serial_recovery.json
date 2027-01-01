@@ -1,0 +1,28 @@
+{
+  "id": "AW-M03KY",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Francisco Javier Velasco Valcke",
+  "source": "https://patents.google.com/patent/WO2012172525A2/en",
+  "publisher": "WO2012172525A2 claim 1, distinct family 46940744",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-02 ICT",
+  "partition": "original_machine",
+  "synthetic_adsorbed_kg": 10,
+  "synthetic_released_kg": 8,
+  "synthetic_condensed_kg": 6,
+  "synthetic_recovered_kg": 5,
+  "synthetic_recovery_fraction": 0.5,
+  "synthetic_stage_fractions": [
+    0.8,
+    0.75,
+    0.8333333333333334
+  ],
+  "actual_sorbent_recovery": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

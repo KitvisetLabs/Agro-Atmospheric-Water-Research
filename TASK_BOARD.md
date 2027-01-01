@@ -2681,3 +2681,12 @@ Four original machine source packets and two additional agricultural service pac
 - [AW-M04KE](docs/AW_M04KE_BLAS_2008_CLOUD_CHEMISTRY_SUAAU_VISUAL.md) — original_machine; Atmospheric Research 87 (2008) 224–231, indexed primary abstract; accepted null.
 - [AW-G03OQ](docs/AW_G03OQ_DITTMAR_2007_PADDY_SOIL_HETEROGENEITY.md) — special_applied_agriculture; Environmental Science & Technology 41 (2007) 5967–5972 DOI10.1021/es0702972; accepted null.
 - [AW-G03OR](docs/AW_G03OR_CARO_COSTAS_1965_RAINFALL_NOT_DEMAND.md) — special_applied_agriculture; J Agric Univ Puerto Rico 49(1) 99–111 DOI10.46429/jaupr.v49i1.13012, primary article abstract mirror; accepted null.
+
+### R274 — independent machine and applied agricultural source gates
+Four original machine source packets and two additional agricultural service packets; separate evidence and acceptance null. Prior R163/R226 corrections, owner ethics links, R254 Buu, R257 Ghoneim, R258 Khan, R260 Sheng/Morshed, R261 Riverside/Paul, R262 Queensland, R263 Oliver, R264 Rahman/Bulbul, R265 Chakravorty, R266 Talukder/Falda, R267 Faridpur, R268 Bennett, R270 and R271 discrepancy holds retained; R272/R273 Suau original laboratory report not accessible, visual findings retained.
+- [AW-M01KS](docs/AW_M01KS_GARCIA_2004_ATITLAN_PAIRED_SITE.md) — original_machine; Author-hosted 2004 field report Table 1; accepted null.
+- [AW-M02KU](docs/AW_M02KU_DEARBORN_2024_AUXILIARY_ENERGY_BOUNDARY.md) — original_machine; US12054923B1 background and summary; accepted null.
+- [AW-M03KY](docs/AW_M03KY_VELASCO_2012_SERIAL_RECOVERY.md) — original_machine; WO2012172525A2 claim 1, distinct family 46940744; accepted null.
+- [AW-M04KF](docs/AW_M04KF_CAPE_2015_OROGRAPHIC_CHEMISTRY_SCOPE.md) — original_machine; Atmospheric Research 153 (2015) 335–347 DOI10.1016/j.atmosres.2014.09.003 author accepted manuscript conclusions; accepted null.
+- [AW-G03OS](docs/AW_G03OS_DITTMAR_2010_SOIL_STOCK_BALANCE.md) — special_applied_agriculture; Environmental Science & Technology 44 (2010) 2925–2931 DOI10.1021/es903117r; accepted null.
+- [AW-G03OT](docs/AW_G03OT_CARO_COSTAS_1972_GRAZING_DENOMINATOR.md) — special_applied_agriculture; J Agric Univ Puerto Rico 56(3) 219–222 DOI10.46429/jaupr.v56i3.10827 hosted primary abstract; accepted null.

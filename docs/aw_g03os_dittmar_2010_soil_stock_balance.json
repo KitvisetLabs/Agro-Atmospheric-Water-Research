@@ -1,0 +1,28 @@
+{
+  "id": "AW-G03OS",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Jessica Dittmar et al.",
+  "source": "https://pubmed.ncbi.nlm.nih.gov/20235529/",
+  "publisher": "Environmental Science & Technology 44 (2010) 2925–2931 DOI10.1021/es903117r",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-02 ICT",
+  "partition": "special_applied_agriculture",
+  "as_input_kg_ha_year": 4.4,
+  "as_accumulation_kg_ha_year": 2.4,
+  "as_loss_kg_ha_year": 2,
+  "conditional_retained_fraction": 0.5454545454545454,
+  "monsoon_loss_range_kg_ha_year": [
+    1.05,
+    2.1
+  ],
+  "percolation_loss_up_to_kg_ha_year": 0.95,
+  "actual_permanent_removal": null,
+  "same_study_lineage": "Sreenagar historical field research same team as R272/R273, not independent site evidence",
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}
