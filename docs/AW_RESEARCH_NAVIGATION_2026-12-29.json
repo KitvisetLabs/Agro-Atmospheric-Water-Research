@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "a39166d08f4139fb81b2d14313fc5be5f63fc2d0",
-  "coverage": "1563 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "1832a4039b103562debd12c1ef902b211b4a3236",
+  "coverage": "1569 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -19459,6 +19459,84 @@
       ],
       "scripts": [
         "scripts/aw_g03nz_franzmann_pangola_pest_confound.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01KJ",
+      "program": "AW-M01",
+      "document": "docs/AW_M01KJ_FOGQUEST_HISTORICAL_ISRAEL_EVENT_OVERLAP.md",
+      "records": [
+        "docs/aw_m01kj_fogquest_historical_israel_event_overlap.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01kj_fogquest_historical_israel_event_overlap.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02KL",
+      "program": "AW-M02",
+      "document": "docs/AW_M02KL_ENGEL_CLASBY_MULTI_SERVICE_ENERGY_SCOPE.md",
+      "records": [
+        "docs/aw_m02kl_engel_clasby_multi_service_energy_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02kl_engel_clasby_multi_service_energy_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03KP",
+      "program": "AW-M03",
+      "document": "docs/AW_M03KP_SPLETZER_CALLOW_FOUR_PHASE_BALANCE.md",
+      "records": [
+        "docs/aw_m03kp_spletzer_callow_four_phase_balance.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03kp_spletzer_callow_four_phase_balance.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04JW",
+      "program": "AW-M04",
+      "document": "docs/AW_M04JW_OGAWA_AKITA_1997_FOG_RAIN_PH.md",
+      "records": [
+        "docs/aw_m04jw_ogawa_akita_1997_fog_rain_ph.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04jw_ogawa_akita_1997_fog_rain_ph.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03OA",
+      "program": "AW-G03",
+      "document": "docs/AW_G03OA_CHAKRAVORTY_RICE_RCT_PRICE_BASELINE.md",
+      "records": [
+        "docs/aw_g03oa_chakravorty_rice_rct_price_baseline.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03oa_chakravorty_rice_rct_price_baseline.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03OB",
+      "program": "AW-G03",
+      "document": "docs/AW_G03OB_QUEENSLAND_EMERALD_LUCERNE_NOT_PANGOLA.md",
+      "records": [
+        "docs/aw_g03ob_queensland_emerald_lucerne_not_pangola.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03ob_queensland_emerald_lucerne_not_pangola.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -55641,6 +55719,180 @@
         "actual_lcow"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01kj_fogquest_historical_israel_event_overlap.json",
+      "blob": "ac77b8c1cde0ec66e467cc3a911c24b6648281fa",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "dew_nights_reported_more_than",
+        "fog_occurrences_approx_upper",
+        "synthetic_same_days_dew",
+        "synthetic_same_days_fog",
+        "synthetic_overlap_range",
+        "conditional_union_range",
+        "actual_harvest_volume",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02kl_engel_clasby_multi_service_energy_scope.json",
+      "blob": "4228e2b3b8a14d6566e33747b37316b9618e5851",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "synthetic_water_l",
+        "synthetic_whole_kwh",
+        "synthetic_conditioning_kwh",
+        "conditional_water_kwh_l",
+        "actual_service_allocation",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03kp_spletzer_callow_four_phase_balance.json",
+      "blob": "164f1c6e79fe47b8ccb886be18aecb7c3d900694",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "source_phase_count",
+        "synthetic_adsorbed_g",
+        "synthetic_desorption_fraction",
+        "synthetic_condensation_fraction",
+        "conditional_collected_g",
+        "conditional_not_collected_g",
+        "actual_cycle_mass",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04jw_ogawa_akita_1997_fog_rain_ph.json",
+      "blob": "7af18bdf01a00841eaa91fcb2707106919b76e67",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "fog_mean_ph",
+        "rain_mean_ph",
+        "conditional_activity_ratio",
+        "min_ph",
+        "sampling_sites",
+        "actual_acidity_load",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03oa_chakravorty_rice_rct_price_baseline.json",
+      "blob": "e473b28f655db47e501948f32a6f3c3f24da04f1",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "source_pdf",
+        "level_cm_base",
+        "dry_control_fraction",
+        "level_effect_cm",
+        "dry_effect_fraction",
+        "conditional_combined_level_cm",
+        "conditional_combined_dry_fraction",
+        "conditional_relative_level_pct",
+        "conditional_relative_dry_pct",
+        "actual_irrigation_withdrawal_l",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03ob_queensland_emerald_lucerne_not_pangola.json",
+      "blob": "f825c4d5fd32efa498fb59e9ddacdca24d814fd4",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "lucerne_irrigation_inches",
+        "lucerne_rain_inches",
+        "mm_per_inch",
+        "conditional_total_mm",
+        "conditional_lucerne_rai_l",
+        "pangola_irrigation_mm",
+        "pangola_yield_kg_ha",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -60341,7 +60593,25 @@
     "scripts/aw_g03ny_rahman_bulbul_conflicting_water_tables.test.mjs": "982237cf40b513813d13a64ae69fce6c481dd615",
     "docs/aw_g03nz_franzmann_pangola_pest_confound.json": "e8d768ac2f4f3283ad9a13118d42dd53a1da5e26",
     "docs/AW_G03NZ_FRANZMANN_PANGOLA_PEST_CONFOUND.md": "55dc67a644f43e01fea4953ea8146f2441dc8440",
-    "scripts/aw_g03nz_franzmann_pangola_pest_confound.test.mjs": "88596ed2f2c770f1ced66ca210fbb4fb2d521508"
+    "scripts/aw_g03nz_franzmann_pangola_pest_confound.test.mjs": "88596ed2f2c770f1ced66ca210fbb4fb2d521508",
+    "docs/aw_m01kj_fogquest_historical_israel_event_overlap.json": "ac77b8c1cde0ec66e467cc3a911c24b6648281fa",
+    "docs/AW_M01KJ_FOGQUEST_HISTORICAL_ISRAEL_EVENT_OVERLAP.md": "ccbef2d349cb2880bead2f76a3221dbc6c837b2a",
+    "scripts/aw_m01kj_fogquest_historical_israel_event_overlap.test.mjs": "528fab94d00a3856e33a84e5c0a76472d6395f59",
+    "docs/aw_m02kl_engel_clasby_multi_service_energy_scope.json": "4228e2b3b8a14d6566e33747b37316b9618e5851",
+    "docs/AW_M02KL_ENGEL_CLASBY_MULTI_SERVICE_ENERGY_SCOPE.md": "b2d6bdfe940c43f05dcfc9ddf698984010f9f490",
+    "scripts/aw_m02kl_engel_clasby_multi_service_energy_scope.test.mjs": "39fbe9a1acb3a38aaaeb4ddb0d1303f398fb13d5",
+    "docs/aw_m03kp_spletzer_callow_four_phase_balance.json": "164f1c6e79fe47b8ccb886be18aecb7c3d900694",
+    "docs/AW_M03KP_SPLETZER_CALLOW_FOUR_PHASE_BALANCE.md": "6b6abc90d8926b70c1a38de0c2e62041b8523334",
+    "scripts/aw_m03kp_spletzer_callow_four_phase_balance.test.mjs": "780f5480d25949491078406713b27109b8da1452",
+    "docs/aw_m04jw_ogawa_akita_1997_fog_rain_ph.json": "7af18bdf01a00841eaa91fcb2707106919b76e67",
+    "docs/AW_M04JW_OGAWA_AKITA_1997_FOG_RAIN_PH.md": "57b5ddc5025f9b7d4c95c1dc315fb1a8b309a176",
+    "scripts/aw_m04jw_ogawa_akita_1997_fog_rain_ph.test.mjs": "37423d1e09313dcab6184dc52698078f6c3bc94d",
+    "docs/aw_g03oa_chakravorty_rice_rct_price_baseline.json": "e473b28f655db47e501948f32a6f3c3f24da04f1",
+    "docs/AW_G03OA_CHAKRAVORTY_RICE_RCT_PRICE_BASELINE.md": "f0724fd785d0bf62ce8b99a20ded14c256dd8035",
+    "scripts/aw_g03oa_chakravorty_rice_rct_price_baseline.test.mjs": "7fdecc9b55bfc2afd4d5a4b7fbbd9da98976fa4c",
+    "docs/aw_g03ob_queensland_emerald_lucerne_not_pangola.json": "f825c4d5fd32efa498fb59e9ddacdca24d814fd4",
+    "docs/AW_G03OB_QUEENSLAND_EMERALD_LUCERNE_NOT_PANGOLA.md": "95e2331d08655f2cf7837f9ab7015ff6c5a70923",
+    "scripts/aw_g03ob_queensland_emerald_lucerne_not_pangola.test.mjs": "dc6c292c0bd0fbb4817fefa03c7468fb22e1d4f3"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -61879,6 +62149,19 @@
     "special_applied_agriculture": [
       "AW-G03NY",
       "AW-G03NZ"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r265": {
+    "original_machine": [
+      "AW-M01KJ",
+      "AW-M02KL",
+      "AW-M03KP",
+      "AW-M04JW"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03OA",
+      "AW-G03OB"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
