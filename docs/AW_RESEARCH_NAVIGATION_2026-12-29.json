@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "8cfe85e5f78dea35aa4cbacab68e440582fc2111",
-  "coverage": "1419 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "0e9b65cb161016a1ede178e684c047f5a445e441",
+  "coverage": "1425 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -17587,6 +17587,84 @@
       ],
       "scripts": [
         "scripts/aw_g03md_pangola_conrad_seasonal_model_service.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01JL",
+      "program": "AW-M01",
+      "document": "docs/AW_M01JL_tojquia_fog_maintenance_fund_denominator.md",
+      "records": [
+        "docs/aw_m01jl_tojquia_fog_maintenance_fund_denominator.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01jl_tojquia_fog_maintenance_fund_denominator.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02JN",
+      "program": "AW-M02",
+      "document": "docs/AW_M02JN_juliaca_tec_daily_energy_gap.md",
+      "records": [
+        "docs/aw_m02jn_juliaca_tec_daily_energy_gap.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02jn_juliaca_tec_daily_energy_gap.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03JR",
+      "program": "AW-M03",
+      "document": "docs/AW_M03JR_rotatable_silica_annualization_cost.md",
+      "records": [
+        "docs/aw_m03jr_rotatable_silica_annualization_cost.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03jr_rotatable_silica_annualization_cost.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04IY",
+      "program": "AW-M04",
+      "document": "docs/AW_M04IY_fuji_peroxide_ph_range_scope.md",
+      "records": [
+        "docs/aw_m04iy_fuji_peroxide_ph_range_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04iy_fuji_peroxide_ph_range_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03ME",
+      "program": "AW-G03",
+      "document": "docs/AW_G03ME_cambodia_rice_marginal_elasticity.md",
+      "records": [
+        "docs/aw_g03me_cambodia_rice_marginal_elasticity.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03me_cambodia_rice_marginal_elasticity.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03MF",
+      "program": "AW-G03",
+      "document": "docs/AW_G03MF_pangola_hay_drying_service_denominator.md",
+      "records": [
+        "docs/aw_g03mf_pangola_hay_drying_service_denominator.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03mf_pangola_hay_drying_service_denominator.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -49704,6 +49782,164 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01jl_tojquia_fog_maintenance_fund_denominator.json",
+      "blob": "906f5b3e051f8f88814835778b5f8e86eb431437",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "collectors",
+        "area_m2",
+        "reported_dry_l_day",
+        "derived_l_m2_day",
+        "derived_l_collector_day",
+        "maintenance_fee_gtq_per_2mo",
+        "conditional_annual_fee_gtq",
+        "actual_annual_water_l",
+        "fund_collection_total",
+        "local_accepted_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02jn_juliaca_tec_daily_energy_gap.json",
+      "blob": "43f494d5604dfac7a7ed03a5428528f036eb53ca",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "daily_ml",
+        "daily_l",
+        "calendar_ml_h",
+        "conditional_30day_l",
+        "wall_energy_kwh",
+        "conditional_sec_if_one_kwh_day",
+        "local_accepted_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03jr_rotatable_silica_annualization_cost.json",
+      "blob": "66ffda31e6733abb6824fe77285090bebde9ba5c",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "max_g_m2_day",
+        "conditional_year_days",
+        "conditional_year_kg_m2",
+        "scenario_productive_days",
+        "conditional_180day_kg_m2",
+        "reported_cost_usd_kg",
+        "conditional_cost_if_same_annual_numerator",
+        "observed_year_kg",
+        "local_accepted_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04iy_fuji_peroxide_ph_range_scope.json",
+      "blob": "59ed7fcda0396fe8701870a7a0eadacee6cd75a6",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "ph_range",
+        "peroxide_umol_l_range",
+        "h_activity_ratio",
+        "peroxide_endpoint_ratio",
+        "sites_alt_m",
+        "alt_difference_m",
+        "raw_samples_only",
+        "local_accepted_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03me_cambodia_rice_marginal_elasticity.json",
+      "blob": "d03a9a622fa2ef610c187cb7ec43cb9c86bfab6f",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "abstract_wet_elasticity",
+        "conclusion_wet_elasticity",
+        "dry_conditional_elasticity",
+        "hypothetical_input_factor",
+        "wet_output_factor",
+        "dry_output_factor",
+        "actual_delivery_l",
+        "actual_marginal_yield_kg",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03mf_pangola_hay_drying_service_denominator.json",
+      "blob": "ac48344a7e3dfe8e2e40e970d180ea379dc2c866",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "sun_hours",
+        "electric_hours",
+        "hour_ratio",
+        "hours_saved",
+        "reported_final_moisture_pct_lt",
+        "reported_fresh_t",
+        "methods",
+        "per_method_t",
+        "cuts",
+        "replicates",
+        "design_implied_fresh_t",
+        "warehouse_5mo_declines_pct",
+        "measured_water_removed_l",
+        "qualified_local_water_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -53972,7 +54208,25 @@
     "scripts/aw_g03mc_rice_transpiration_denominator_rallos.test.mjs": "997e6d4991ddb998eaaacd4eae738e0ac9525a8f",
     "docs/aw_g03md_pangola_conrad_seasonal_model_service.json": "ba1d3a05b3decf6bc7c792142a764b0a2b8b4d92",
     "docs/AW_G03MD_pangola_conrad_seasonal_model_service.md": "916c93f38a025e0569aca66abc695193c43989ef",
-    "scripts/aw_g03md_pangola_conrad_seasonal_model_service.test.mjs": "3198817de60f180bf5433f5e6963532f0c684f1f"
+    "scripts/aw_g03md_pangola_conrad_seasonal_model_service.test.mjs": "3198817de60f180bf5433f5e6963532f0c684f1f",
+    "docs/aw_m01jl_tojquia_fog_maintenance_fund_denominator.json": "906f5b3e051f8f88814835778b5f8e86eb431437",
+    "docs/AW_M01JL_tojquia_fog_maintenance_fund_denominator.md": "0d8660cbb0068abf8367f006f3ba32ea3172892b",
+    "scripts/aw_m01jl_tojquia_fog_maintenance_fund_denominator.test.mjs": "dc7961eb493eda222770011b75f08fab393d171f",
+    "docs/aw_m02jn_juliaca_tec_daily_energy_gap.json": "43f494d5604dfac7a7ed03a5428528f036eb53ca",
+    "docs/AW_M02JN_juliaca_tec_daily_energy_gap.md": "be73fc9450fe66aa9b09e0a4303d2353dd6352df",
+    "scripts/aw_m02jn_juliaca_tec_daily_energy_gap.test.mjs": "2caf1c885a69445c3bb838b2b764fe8822dedd5b",
+    "docs/aw_m03jr_rotatable_silica_annualization_cost.json": "66ffda31e6733abb6824fe77285090bebde9ba5c",
+    "docs/AW_M03JR_rotatable_silica_annualization_cost.md": "d9533e6f2ffd49064f8605761b9dc2fd180f027a",
+    "scripts/aw_m03jr_rotatable_silica_annualization_cost.test.mjs": "dbdd850af096e3f8dad3893da65d71fac7da7de8",
+    "docs/aw_m04iy_fuji_peroxide_ph_range_scope.json": "59ed7fcda0396fe8701870a7a0eadacee6cd75a6",
+    "docs/AW_M04IY_fuji_peroxide_ph_range_scope.md": "d2b4bbb4f909bf8ee77598e7bf9e0ede2d220268",
+    "scripts/aw_m04iy_fuji_peroxide_ph_range_scope.test.mjs": "aa3f60e5f302415585a02cc2f17c410e1f379cde",
+    "docs/aw_g03me_cambodia_rice_marginal_elasticity.json": "d03a9a622fa2ef610c187cb7ec43cb9c86bfab6f",
+    "docs/AW_G03ME_cambodia_rice_marginal_elasticity.md": "fdeed67df66177c209cae84a21aaa55a934cadce",
+    "scripts/aw_g03me_cambodia_rice_marginal_elasticity.test.mjs": "658829f8b81f1da978e22e34f2f70b799f65578e",
+    "docs/aw_g03mf_pangola_hay_drying_service_denominator.json": "ac48344a7e3dfe8e2e40e970d180ea379dc2c866",
+    "docs/AW_G03MF_pangola_hay_drying_service_denominator.md": "45fb08eafeace4142b64a5a45683856ab05c8722",
+    "scripts/aw_g03mf_pangola_hay_drying_service_denominator.test.mjs": "a411909ea3cf3d632395ab0f23f0d48b47958dc5"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -55198,6 +55452,19 @@
     "special_applied_agriculture": [
       "AW-G03MC",
       "AW-G03MD"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r241": {
+    "original_machine": [
+      "AW-M01JL",
+      "AW-M02JN",
+      "AW-M03JR",
+      "AW-M04IY"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03ME",
+      "AW-G03MF"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
