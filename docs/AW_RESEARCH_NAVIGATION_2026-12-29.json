@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "eaef130d1f4b204b2f384b98ccb5d9efc7d391b1",
-  "coverage": "1647 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "33336df9f906cccc43623a7967d0eb6ec9dfa3a2",
+  "coverage": "1653 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -20551,6 +20551,84 @@
       ],
       "scripts": [
         "scripts/aw_g03pb_whitney_1969_pangola_rainfall_confound.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01KX",
+      "program": "AW-M01",
+      "document": "docs/AW_M01KX_GEA_BABATI_PROJECTED_ANNUAL_VS_MISTY_DAY.md",
+      "records": [
+        "docs/aw_m01kx_gea_babati_projected_annual_vs_misty_day.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01kx_gea_babati_projected_annual_vs_misty_day.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02KZ",
+      "program": "AW-M02",
+      "document": "docs/AW_M02KZ_OTANICAR_CONDENSER_AUXILIARY_ENERGY_BOUNDARY.md",
+      "records": [
+        "docs/aw_m02kz_otanicar_condenser_auxiliary_energy_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02kz_otanicar_condenser_auxiliary_energy_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03LD",
+      "program": "AW-M03",
+      "document": "docs/AW_M03LD_LEHKY_LAB_YIELD_VS_THEORETICAL_CEILING.md",
+      "records": [
+        "docs/aw_m03ld_lehky_lab_yield_vs_theoretical_ceiling.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03ld_lehky_lab_yield_vs_theoretical_ceiling.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04KK",
+      "program": "AW-M04",
+      "document": "docs/AW_M04KK_KANG_NANJING_LOG_PH_SPREAD.md",
+      "records": [
+        "docs/aw_m04kk_kang_nanjing_log_ph_spread.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04kk_kang_nanjing_log_ph_spread.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03PC",
+      "program": "AW-G03",
+      "document": "docs/AW_G03PC_RAHMAN_RICE_GRAIN_FRACTION_WATER_QUALITY_CONTROL.md",
+      "records": [
+        "docs/aw_g03pc_rahman_rice_grain_fraction_water_quality_control.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03pc_rahman_rice_grain_fraction_water_quality_control.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03PD",
+      "program": "AW-G03",
+      "document": "docs/AW_G03PD_WHITNEY_PANGOLA_FOLIAGE_SAMPLING_CONTROL.md",
+      "records": [
+        "docs/aw_g03pd_whitney_pangola_foliage_sampling_control.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03pd_whitney_pangola_foliage_sampling_control.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -59226,6 +59304,182 @@
         "actual_lcow"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01kx_gea_babati_projected_annual_vs_misty_day.json",
+      "blob": "5325fb2ec93beebfb31af30f9f77a072018c0f1a",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "area_m2",
+        "projected_annual_m3",
+        "misty_day_l",
+        "conditional_misty_days",
+        "conditional_calendar_l_m2_day",
+        "measured_annual_l",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02kz_otanicar_condenser_auxiliary_energy_boundary.json",
+      "blob": "9e0c551f44a09f247754414dc832137bf64f5dcc",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "synthetic_compressor_kwh",
+        "synthetic_fans_kwh",
+        "synthetic_raw_l",
+        "synthetic_rejected_l",
+        "synthetic_component_kwh_l",
+        "synthetic_full_boundary_eligible_kwh_l",
+        "actual_wall_energy_kwh",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03ld_lehky_lab_yield_vs_theoretical_ceiling.json",
+      "blob": "9549049978acddbad26aa5c33630bf6eb53c5558",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "author_theory_l_10h",
+        "author_lab_l_10h",
+        "conditional_ratio",
+        "conditional_gap_l",
+        "actual_matched_energy",
+        "actual_matched_area",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04kk_kang_nanjing_log_ph_spread.json",
+      "blob": "e77f01148e14d455b3884c5e4b3dc6f43edaf38f",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "ph_range",
+        "delta_ph",
+        "activity_ratio",
+        "events",
+        "water_sample_stage",
+        "cohort_independent_of_other_nanjing_reports",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03pc_rahman_rice_grain_fraction_water_quality_control.json",
+      "blob": "2ee4d1a4f72aec8a9d16a8125f9f3b51194c6048",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "irrigation_as_mg_l",
+        "reported_plusminus_mg_l",
+        "water_sample_n",
+        "synthetic_l",
+        "conditional_input_as_mg",
+        "dhan28_brown_parboiled_mg_kg_dw",
+        "dhan28_brown_nonparboiled_mg_kg_dw",
+        "same_fraction_ratio",
+        "source_wording_conflict",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03pd_whitney_pangola_foliage_sampling_control.json",
+      "blob": "5524aa95cf4a287c2436d90046d04986b0dd2bf4",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "sample_square_cm",
+        "sample_area_m2",
+        "readings_min",
+        "source_sample_counts_2cm",
+        "source_sample_count_3cm",
+        "source_r_squared",
+        "synthetic_plot_n",
+        "synthetic_minutes_2cm",
+        "synthetic_minutes_3cm",
+        "species_slope_equal",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -64178,7 +64432,25 @@
     "scripts/aw_g03pa_hsu_2012_rice_grain_concentration_scope.test.mjs": "c97ab1248d739ae1fee401713e2a2f8b6332a0b7",
     "docs/aw_g03pb_whitney_1969_pangola_rainfall_confound.json": "85786231060ff1142dfdf764f7b47a135d9d68ac",
     "docs/AW_G03PB_WHITNEY_1969_PANGOLA_RAINFALL_CONFOUND.md": "29bb4a98c771607e38b590bd95cfbfa7a1251fc2",
-    "scripts/aw_g03pb_whitney_1969_pangola_rainfall_confound.test.mjs": "a85f24a1a93eea75f60716a2d9dc31e1139962df"
+    "scripts/aw_g03pb_whitney_1969_pangola_rainfall_confound.test.mjs": "a85f24a1a93eea75f60716a2d9dc31e1139962df",
+    "docs/aw_m01kx_gea_babati_projected_annual_vs_misty_day.json": "5325fb2ec93beebfb31af30f9f77a072018c0f1a",
+    "docs/AW_M01KX_GEA_BABATI_PROJECTED_ANNUAL_VS_MISTY_DAY.md": "9bbbfaa243c8361e1475369a8f52d1534fe29dfa",
+    "scripts/aw_m01kx_gea_babati_projected_annual_vs_misty_day.test.mjs": "33a39e0ac7cc8e1543e26c92f9aea74f187d5621",
+    "docs/aw_m02kz_otanicar_condenser_auxiliary_energy_boundary.json": "9e0c551f44a09f247754414dc832137bf64f5dcc",
+    "docs/AW_M02KZ_OTANICAR_CONDENSER_AUXILIARY_ENERGY_BOUNDARY.md": "90e0dbbbde345b3aa209958b66a2ec915e5d17a5",
+    "scripts/aw_m02kz_otanicar_condenser_auxiliary_energy_boundary.test.mjs": "0aed119a3ad8c5179085e820b6a09db63fc01048",
+    "docs/aw_m03ld_lehky_lab_yield_vs_theoretical_ceiling.json": "9549049978acddbad26aa5c33630bf6eb53c5558",
+    "docs/AW_M03LD_LEHKY_LAB_YIELD_VS_THEORETICAL_CEILING.md": "434fb76b19fbea381be7c360554deb60545d564f",
+    "scripts/aw_m03ld_lehky_lab_yield_vs_theoretical_ceiling.test.mjs": "35a20d0f6d4a085a6b4a53f221962f88d217c711",
+    "docs/aw_m04kk_kang_nanjing_log_ph_spread.json": "e77f01148e14d455b3884c5e4b3dc6f43edaf38f",
+    "docs/AW_M04KK_KANG_NANJING_LOG_PH_SPREAD.md": "9ae28c71dab826b50876d85ffa7cb49b1594a001",
+    "scripts/aw_m04kk_kang_nanjing_log_ph_spread.test.mjs": "d546ffcb71e5065bf9dd9ba713d829c300fa9b44",
+    "docs/aw_g03pc_rahman_rice_grain_fraction_water_quality_control.json": "2ee4d1a4f72aec8a9d16a8125f9f3b51194c6048",
+    "docs/AW_G03PC_RAHMAN_RICE_GRAIN_FRACTION_WATER_QUALITY_CONTROL.md": "8385f051e34d1f5dbb3504e60f54314da65d1edf",
+    "scripts/aw_g03pc_rahman_rice_grain_fraction_water_quality_control.test.mjs": "2e0640d1c5ec31832e715fcb52fefa2092ddec9f",
+    "docs/aw_g03pd_whitney_pangola_foliage_sampling_control.json": "5524aa95cf4a287c2436d90046d04986b0dd2bf4",
+    "docs/AW_G03PD_WHITNEY_PANGOLA_FOLIAGE_SAMPLING_CONTROL.md": "86b392a0fd51dc234807aba81860c6c943e8cf83",
+    "scripts/aw_g03pd_whitney_pangola_foliage_sampling_control.test.mjs": "478dda9e3e9a4d0ee97136fa8273d52620d3f1b0"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -65898,6 +66170,19 @@
     "special_applied_agriculture": [
       "AW-G03PA",
       "AW-G03PB"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r279": {
+    "original_machine": [
+      "AW-M01KX",
+      "AW-M02KZ",
+      "AW-M03LD",
+      "AW-M04KK"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03PC",
+      "AW-G03PD"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
