@@ -1,0 +1,33 @@
+{
+  "id": "AW-G03KN",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "J. R. Dunsmore, C. B. Ong",
+  "source": "https://www.tropicalgrasslands.info/public/journals/4/Historic/Tropical%20Grasslands%20Journal%20archive/titles%20only/early%20vol%20pdfs/Vol%203%20No%202/Vol%203%5B2%5D%204%20Dunsmore%20117-121.pdf#page=2",
+  "publisher": "Tropical Grasslands 3(2):117–121 (1969), primary pp117–118",
+  "rights": "Reuse license not confirmed; facts and original arithmetic only.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "regional_mean_annual_rain_in": [
+    120,
+    160
+  ],
+  "regional_rain_mm": [
+    3048,
+    4064
+  ],
+  "conditional_rain_equiv_l_rai": [
+    4876800,
+    6502400
+  ],
+  "initial_planted_acres": 13,
+  "trial_acres": 8,
+  "paddocks": 4,
+  "conditional_mean_acres": 2,
+  "grazed_days": 15,
+  "rest_days": 45,
+  "conditional_cycle_days": 60,
+  "actual_effective_rain_l": null,
+  "actual_awg_crop_l": null,
+  "accepted": null
+}

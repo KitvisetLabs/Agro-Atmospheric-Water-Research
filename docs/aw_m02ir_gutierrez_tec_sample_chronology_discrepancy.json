@@ -1,0 +1,36 @@
+{
+  "id": "AW-M02IR",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Yair Alejandro Gutiérrez Álvarez, Roy López Sesenes, Outmane Oubram, Hugo Albeiro Saldarriaga Noroña",
+  "source": "https://doi.org/10.65011/prismaods.v5.i3.300",
+  "publisher": "Prisma ODS 5(3):433–453 (2026), primary PDF Tables4–5 pp447–450 https://prismaods.latindes.org/index.php/pods/article/download/300/525",
+  "rights": "CC BY 4.0, factual paraphrase and own arithmetic only.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "gross_ml": [
+    15,
+    14
+  ],
+  "reported_rows": [
+    720,
+    720
+  ],
+  "interval_s": 4,
+  "table_elapsed_s": [
+    3550,
+    3577
+  ],
+  "conditional_span_s": 2876,
+  "conditional_rate_ml_h": [
+    15.211267605633802,
+    14.090019569471623
+  ],
+  "conditional_table_span_residual_s": [
+    674,
+    701
+  ],
+  "actual_raw_trace": null,
+  "actual_wall_kwh_l": null,
+  "accepted": null
+}

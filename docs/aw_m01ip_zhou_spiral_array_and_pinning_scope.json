@@ -1,0 +1,26 @@
+{
+  "id": "AW-M01IP",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Xiuchao Zhou, Xiangqian Liu, Yuzhang Xu, Jinxia Huang, Zhiguang Guo",
+  "source": "https://doi.org/10.1021/acsami.6c11445",
+  "publisher": "ACS Applied Materials & Interfaces 18(35):48417–48427 (2026), publisher author abstract, PMID42674463",
+  "rights": "Reuse license not confirmed; facts and original arithmetic only.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "reported_g_cm2_h": 4.14,
+  "normalized_kg_m2_h": 41.4,
+  "reported_pinning_mg": [
+    56,
+    21
+  ],
+  "conditional_reduction": 0.625,
+  "array_side_count": 4,
+  "array_count": 16,
+  "array_g_h": 83,
+  "conditional_g_h_per_rod": 5.1875,
+  "conditional_matched_equivalent_cm2": 20.048309178743963,
+  "actual_projected_area_cm2": null,
+  "actual_field_tank_l": null,
+  "accepted": null
+}

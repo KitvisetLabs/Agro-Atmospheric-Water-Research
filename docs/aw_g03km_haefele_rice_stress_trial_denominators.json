@@ -1,0 +1,23 @@
+{
+  "id": "AW-G03KM",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "S. M. Haefele, K. Naklang, D. Harnpichitvitaya, S. Jearakongman, E. Skulkhu, P. Romyen, S. Phasopa, S. Tabtim, D. Suriya-arunroj, S. Khunthasuvon, D. Kraisorakul, P. Youngsuk, S. T. Amarante, L. Wade",
+  "source": "https://doi.org/10.1016/j.fcr.2005.12.003",
+  "publisher": "Field Crops Research 98(1):39–51 (2006), author institution abstract https://researchoutput.csu.edu.au/en/publications/factors-affecting-rice-yield-and-fertilizer-response-in-rainfed-l/",
+  "rights": "Reuse rights not confirmed; facts and original arithmetic only.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "sites": 8,
+  "rainfed_trials": 23,
+  "substantial_stress_trials": 12,
+  "stress_fraction": 0.5217391304347826,
+  "pk_observations": 78,
+  "pk_significant": 6,
+  "pk_fraction": 0.07692307692307693,
+  "annual_mean_rain_mm": 1300,
+  "conditional_annual_rain_l_rai": 2080000,
+  "actual_crop_deficit_l": null,
+  "actual_awg_effect": null,
+  "accepted": null
+}

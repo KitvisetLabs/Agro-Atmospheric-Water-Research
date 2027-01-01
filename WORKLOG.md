@@ -2628,3 +2628,12 @@ Four original machine evidence packets and two additional agricultural service p
 - [AW-M04IB](docs/AW_M04IB_ALEKSIC_ION_BALANCE_SCREEN_NOT_POTABILITY.md) — original_machine; Atmospheric Environment 43(17):2709–2716 (2009), publisher preview Data section; accepted null.
 - [AW-G03KK](docs/AW_G03KK_KHUNTHASUVON_RICE_IRRIGATION_NUTRIENT_INTERACTION.md) — special_applied_agriculture; Field Crops Research 59(2):99–108 (1998), primary publisher abstract; accepted null.
 - [AW-G03KL](docs/AW_G03KL_TEITZEL_PANGOLA_SEASONAL_RAIN_SITE_SCOPE.md) — special_applied_agriculture; Queensland Journal of Agricultural and Animal Sciences 40(1):1–14 (1983), p4 Table3; accepted null.
+
+### R219 — independent machine and applied agricultural source gates
+Four original machine evidence packets and two additional agricultural service packets, no duplication; each retains separate evidence and acceptance null. R163 correction and historical discrepancies remain.
+- [AW-M01IP](docs/AW_M01IP_ZHOU_SPIRAL_ARRAY_AND_PINNING_SCOPE.md) — original_machine; ACS Applied Materials & Interfaces 18(35):48417–48427 (2026), publisher author abstract, PMID42674463; accepted null.
+- [AW-M02IR](docs/AW_M02IR_GUTIERREZ_TEC_SAMPLE_CHRONOLOGY_DISCREPANCY.md) — original_machine; Prisma ODS 5(3):433–453 (2026), primary PDF Tables4–5 pp447–450 https://prismaods.latindes.org/index.php/pods/article/download/300/525; accepted null.
+- [AW-M03IV](docs/AW_M03IV_WANG_TEXTILE_CYCLE_MASS_BASIS.md) — original_machine; Advanced Fiber Materials 8(5):1930–1941 (2026), publisher abstract https://journal.hep.com.cn/afm/EN/10.1007/s42765-026-00715-0; accepted null.
+- [AW-M04IC](docs/AW_M04IC_SAIKH_AIRBORNE_MICROBE_DENOMINATOR_SCOPE.md) — original_machine; Applied and Environmental Microbiology 89(1):e01367-22 (2023), primary publisher results and Table2; accepted null.
+- [AW-G03KM](docs/AW_G03KM_HAEFELE_RICE_STRESS_TRIAL_DENOMINATORS.md) — special_applied_agriculture; Field Crops Research 98(1):39–51 (2006), author institution abstract https://researchoutput.csu.edu.au/en/publications/factors-affecting-rice-yield-and-fertilizer-response-in-rainfed-l/; accepted null.
+- [AW-G03KN](docs/AW_G03KN_DUNSMORE_PANGOLA_DRAINAGE_AND_ROTATION_CONTEXT.md) — special_applied_agriculture; Tropical Grasslands 3(2):117–121 (1969), primary pp117–118; accepted null.

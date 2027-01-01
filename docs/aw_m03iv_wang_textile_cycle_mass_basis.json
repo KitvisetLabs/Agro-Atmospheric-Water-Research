@@ -1,0 +1,29 @@
+{
+  "id": "AW-M03IV",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Jiang Wang, Qianqian Shi, He Shan, Qingqing Zhang, Shiyi Du, Yuze Zhang, Hao Qu, Zechang Wei, Yongchun Zeng, Jun Wang, Swee Ching Tan",
+  "source": "https://doi.org/10.1007/s42765-026-00715-0",
+  "publisher": "Advanced Fiber Materials 8(5):1930–1941 (2026), publisher abstract https://journal.hep.com.cn/afm/EN/10.1007/s42765-026-00715-0",
+  "rights": "Reuse license not confirmed; facts and original arithmetic only.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "rh_pct": [
+    15,
+    30,
+    60
+  ],
+  "uptake_g_g": [
+    0.88,
+    1.39,
+    2.34
+  ],
+  "daily_g": 64,
+  "daily_g_g": 5.19,
+  "conditional_mass_g": 12.331406551059729,
+  "conditional_daily_vs_equilibrium_60": 2.217948717948718,
+  "actual_cycle_count": null,
+  "actual_wall_energy": null,
+  "actual_qualified_l": null,
+  "accepted": null
+}

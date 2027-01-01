@@ -1,0 +1,22 @@
+{
+  "id": "AW-M04IC",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Shahina Raushan Saikh, Sanat Kumar Das",
+  "source": "https://doi.org/10.1128/aem.01367-22",
+  "publisher": "Applied and Environmental Microbiology 89(1):e01367-22 (2023), primary publisher results and Table2",
+  "rights": "ASM copyright all rights reserved; facts and original arithmetic only.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "mean_prefog_cells_1e5_m3": 7.6,
+  "mean_fog_cells_1e5_m3": 10.3,
+  "mean_postfog_cells_1e5_m3": 5.4,
+  "conditional_fog_vs_pre_pct": 35.52631578947369,
+  "conditional_post_vs_fog_pct": 47.57281553398058,
+  "typical_morning_1e5_m3": 11,
+  "foggy_morning_1e5_m3": 8.6,
+  "conditional_morning_ratio": 0.7818181818181817,
+  "actual_water_cells_ml": null,
+  "actual_viability": null,
+  "accepted": null
+}
