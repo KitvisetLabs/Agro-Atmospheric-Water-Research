@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "332f05104ea8a13b2bcbd3a6ae5194391e37dd32",
-  "coverage": "1629 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "2988b400a333367201abfdfe61a54afd94e0168d",
+  "coverage": "1635 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -20317,6 +20317,84 @@
       ],
       "scripts": [
         "scripts/aw_g03ov_fukumoto_2003_mealani_site_interval.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01KU",
+      "program": "AW-M01",
+      "document": "docs/AW_M01KU_SABINO_2001_MONTE_VERDE_PROJECT_COST.md",
+      "records": [
+        "docs/aw_m01ku_sabino_2001_monte_verde_project_cost.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01ku_sabino_2001_monte_verde_project_cost.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02KW",
+      "program": "AW-M02",
+      "document": "docs/AW_M02KW_VAN_DE_MORTEL_2023_COOLING_VS_WATER_SERVICE.md",
+      "records": [
+        "docs/aw_m02kw_van_de_mortel_2023_cooling_vs_water_service.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02kw_van_de_mortel_2023_cooling_vs_water_service.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03LA",
+      "program": "AW-M03",
+      "document": "docs/AW_M03LA_SHAHRIARI_2020_ABSORBENT_CARRYOVER.md",
+      "records": [
+        "docs/aw_m03la_shahriari_2020_absorbent_carryover.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03la_shahriari_2020_absorbent_carryover.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04KH",
+      "program": "AW-M04",
+      "document": "docs/AW_M04KH_MAZZOLENI_2010_MOLECULAR_SCOPE.md",
+      "records": [
+        "docs/aw_m04kh_mazzoleni_2010_molecular_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04kh_mazzoleni_2010_molecular_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03OW",
+      "program": "AW-G03",
+      "document": "docs/AW_G03OW_CHOU_2016_RICE_IRRIGATION_TABLE_DISCREPANCY.md",
+      "records": [
+        "docs/aw_g03ow_chou_2016_rice_irrigation_table_discrepancy.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03ow_chou_2016_rice_irrigation_table_discrepancy.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03OX",
+      "program": "AW-G03",
+      "document": "docs/AW_G03OX_RIVERA_1961_LAJAS_SEASONAL_HAY_BASIS.md",
+      "records": [
+        "docs/aw_g03ox_rivera_1961_lajas_seasonal_hay_basis.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03ox_rivera_1961_lajas_seasonal_hay_basis.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -58442,6 +58520,194 @@
         "actual_lcow"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01ku_sabino_2001_monte_verde_project_cost.json",
+      "blob": "5467dc11fe24612cfc3e2d8ea2bd9d78873df588",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "planned_collectors",
+        "planned_mesh_m2_each",
+        "assumed_l_m2_day",
+        "projected_l_day",
+        "reported_approx_m3_day",
+        "reported_project_usd",
+        "conditional_capex_per_projected_l_day_usd",
+        "actual_built_count",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02kw_van_de_mortel_2023_cooling_vs_water_service.json",
+      "blob": "1e03a4746453dd6c98af22e6228c500fb83a0576",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "synthetic_cooling_kwh",
+        "synthetic_wall_kwh",
+        "synthetic_raw_water_l",
+        "synthetic_cooling_ratio",
+        "synthetic_water_specific_energy",
+        "actual_eer",
+        "actual_water_specific_energy",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03la_shahriari_2020_absorbent_carryover.json",
+      "blob": "46ea5e06cef63f52e6fdee9d88aae7e721a15e61",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "synthetic_hydrated_solution_kg",
+        "synthetic_regenerated_solution_kg",
+        "synthetic_separation_stream_kg",
+        "synthetic_separation_nonwater_kg",
+        "synthetic_separation_water_kg",
+        "synthetic_condensate_kg",
+        "synthetic_raw_condensate_fraction",
+        "actual_solute_carryover",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04kh_mazzoleni_2010_molecular_scope.json",
+      "blob": "86d5c207bc7498e5306ccc5f9dcf1c1648eaeec3",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "source_identified_mass_features",
+        "source_mass_range_da",
+        "source_oc_range",
+        "source_average_oc",
+        "conditional_span_da",
+        "conditional_oc_range_ratio",
+        "actual_compound_count",
+        "actual_total_concentration",
+        "suau_original_lab_record",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03ow_chou_2016_rice_irrigation_table_discrepancy.json",
+      "blob": "1fa297b349c8d7460e52dd25fda1328640bfec61",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "table_first_fi_water_m3",
+        "table_first_awdi_water_m3",
+        "table_first_fi_yield_g_m2",
+        "table_first_awdi_yield_g_m2",
+        "conditional_first_irrigation_ratio",
+        "conditional_first_yield_ratio",
+        "table_second_fi_water_m3",
+        "table_second_awdi_water_m3",
+        "table_second_fi_yield_g_m2",
+        "table_second_ai_yield_g_m2",
+        "prose_second_fi_yield_g_m2",
+        "prose_second_ai_yield_g_m2",
+        "conditional_second_irrigation_ratio",
+        "water_excludes_rain",
+        "local_water_claim",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03ox_rivera_1961_lajas_seasonal_hay_basis.json",
+      "blob": "2b404303dd191f8c3c9c1bcbcca84b6346efa423",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "historical_cut_interval_days",
+        "reported_applications_per_year",
+        "conditional_calendar_days",
+        "source_hay_moisture_fraction",
+        "synthetic_standardized_hay_kg",
+        "synthetic_dry_matter_kg",
+        "synthetic_water_in_hay_kg",
+        "actual_irrigation_volume",
+        "source_area_scope",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -63340,7 +63606,25 @@
     "scripts/aw_g03ou_dittmar_2010_rice_soil_water_factorial.test.mjs": "65c623c1fe34ad46ada3b69f0ed2cfce3f98aa8a",
     "docs/aw_g03ov_fukumoto_2003_mealani_site_interval.json": "26ef498c643391e89d08333ccdca236df0cf27ef",
     "docs/AW_G03OV_FUKUMOTO_2003_MEALANI_SITE_INTERVAL.md": "7ec9390ee1c4b2e366e5923638fe36bbabde9557",
-    "scripts/aw_g03ov_fukumoto_2003_mealani_site_interval.test.mjs": "a111df1ee6efe8d5533bf8922f535bbf13065889"
+    "scripts/aw_g03ov_fukumoto_2003_mealani_site_interval.test.mjs": "a111df1ee6efe8d5533bf8922f535bbf13065889",
+    "docs/aw_m01ku_sabino_2001_monte_verde_project_cost.json": "5467dc11fe24612cfc3e2d8ea2bd9d78873df588",
+    "docs/AW_M01KU_SABINO_2001_MONTE_VERDE_PROJECT_COST.md": "b7e1412c684a3520b701bbb58cfd77d4a9602135",
+    "scripts/aw_m01ku_sabino_2001_monte_verde_project_cost.test.mjs": "dd5145c5690144d7a8d41a52a2b61eae128ae123",
+    "docs/aw_m02kw_van_de_mortel_2023_cooling_vs_water_service.json": "1e03a4746453dd6c98af22e6228c500fb83a0576",
+    "docs/AW_M02KW_VAN_DE_MORTEL_2023_COOLING_VS_WATER_SERVICE.md": "abcb8f38fa1eec6f15496c2672eb80fa3e2871c8",
+    "scripts/aw_m02kw_van_de_mortel_2023_cooling_vs_water_service.test.mjs": "c24eca26d98d2eb62eeca7dfd9c99e8848218047",
+    "docs/aw_m03la_shahriari_2020_absorbent_carryover.json": "46ea5e06cef63f52e6fdee9d88aae7e721a15e61",
+    "docs/AW_M03LA_SHAHRIARI_2020_ABSORBENT_CARRYOVER.md": "035fa4cb39d680ddabf17085e5f52bc817ef9cb5",
+    "scripts/aw_m03la_shahriari_2020_absorbent_carryover.test.mjs": "754b71afdbaeab8124478a95b98052f10b952c3e",
+    "docs/aw_m04kh_mazzoleni_2010_molecular_scope.json": "86d5c207bc7498e5306ccc5f9dcf1c1648eaeec3",
+    "docs/AW_M04KH_MAZZOLENI_2010_MOLECULAR_SCOPE.md": "f7486ad88c02adede94315c691091e4b7dd54a86",
+    "scripts/aw_m04kh_mazzoleni_2010_molecular_scope.test.mjs": "651b5594448d5c9e8c092fdbee275017d371d50a",
+    "docs/aw_g03ow_chou_2016_rice_irrigation_table_discrepancy.json": "1fa297b349c8d7460e52dd25fda1328640bfec61",
+    "docs/AW_G03OW_CHOU_2016_RICE_IRRIGATION_TABLE_DISCREPANCY.md": "795dab38fddd33a4175facc190fd44863706c934",
+    "scripts/aw_g03ow_chou_2016_rice_irrigation_table_discrepancy.test.mjs": "59f4503f60ff8e8672f96f92a985e2fdfcf5b4e4",
+    "docs/aw_g03ox_rivera_1961_lajas_seasonal_hay_basis.json": "2b404303dd191f8c3c9c1bcbcca84b6346efa423",
+    "docs/AW_G03OX_RIVERA_1961_LAJAS_SEASONAL_HAY_BASIS.md": "19ceff5c7eb161cd1a81be65e245f66425f002ad",
+    "scripts/aw_g03ox_rivera_1961_lajas_seasonal_hay_basis.test.mjs": "4680918cd7ea9b84606e0d683b10228f4984140c"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -65021,6 +65305,19 @@
     "special_applied_agriculture": [
       "AW-G03OU",
       "AW-G03OV"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r276": {
+    "original_machine": [
+      "AW-M01KU",
+      "AW-M02KW",
+      "AW-M03LA",
+      "AW-M04KH"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03OW",
+      "AW-G03OX"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
