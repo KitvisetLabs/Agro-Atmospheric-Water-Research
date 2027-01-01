@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "09059547ab123584a7124ec7494dd6ea1c7a256c",
-  "coverage": "1443 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "2756f51cd9f2728008ff24a571179ae125333e57",
+  "coverage": "1449 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -17899,6 +17899,84 @@
       ],
       "scripts": [
         "scripts/aw_g03ml_fanchone_pangola_regrowth_service.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01JP",
+      "program": "AW-M01",
+      "document": "docs/AW_M01JP_MACQUARRIE_NEPAL_FOG_RANGE.md",
+      "records": [
+        "docs/aw_m01jp_macquarrie_nepal_fog_range.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01jp_macquarrie_nepal_fog_range.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02JR",
+      "program": "AW-M02",
+      "document": "docs/AW_M02JR_MOSQUEIRA_CAJAMARCA_PELTIER_REGRESSION.md",
+      "records": [
+        "docs/aw_m02jr_mosqueira_cajamarca_peltier_regression.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02jr_mosqueira_cajamarca_peltier_regression.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03JV",
+      "program": "AW-M03",
+      "document": "docs/AW_M03JV_WANG_ISLAND_MULTICYCLE_SCOPE.md",
+      "records": [
+        "docs/aw_m03jv_wang_island_multicycle_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03jv_wang_island_multicycle_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04JC",
+      "program": "AW-M04",
+      "document": "docs/AW_M04JC_KHOURY_ALSACE_PHENOL_ACID_SCOPE.md",
+      "records": [
+        "docs/aw_m04jc_khoury_alsace_phenol_acid_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04jc_khoury_alsace_phenol_acid_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03MM",
+      "program": "AW-G03",
+      "document": "docs/AW_G03MM_EVANGELISTA_RICE_TURNOUT_WATER_SCOPE.md",
+      "records": [
+        "docs/aw_g03mm_evangelista_rice_turnout_water_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03mm_evangelista_rice_turnout_water_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03MN",
+      "program": "AW-G03",
+      "document": "docs/AW_G03MN_CARO_COSTAS_COROZAL_PANGOLA_RAINFALL.md",
+      "records": [
+        "docs/aw_g03mn_caro_costas_corozal_pangola_rainfall.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03mn_caro_costas_corozal_pangola_rainfall.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -50636,6 +50714,168 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01jp_macquarrie_nepal_fog_range.json",
+      "blob": "742583f652d93d368bbf91b1bf7688d917bd2de5",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "sites_total",
+        "sites_table",
+        "naya_min_mean_max_l_m2_d",
+        "megma_sfc_count",
+        "megma_monthly_mean_range_l_m2_d",
+        "naya_abstract_start",
+        "naya_site_list_start",
+        "naya_max_min_ratio",
+        "qualified_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02jr_mosqueira_cajamarca_peltier_regression.json",
+      "blob": "25d9a524f650a5f1c91adf8df1c14a3043652a60",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "n",
+        "mean_water_ml",
+        "water_sd_ml",
+        "reported_max_4h_ml",
+        "reported_r",
+        "reported_r_squared",
+        "conditional_sum_ml",
+        "rh_coef_ml_per_pp",
+        "rh_ci",
+        "temperature_coef_ml_per_c",
+        "temperature_p",
+        "methods_interval_min",
+        "template_interval_min",
+        "qualified_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03jv_wang_island_multicycle_scope.json",
+      "blob": "25b19b418702ad519c6d7d11630a7be8a6f6d900",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "monocycle_kg_d",
+        "monocycle_kg_kg_d",
+        "multicycle_kg_d",
+        "multicycle_kg_kg_d",
+        "mono_eff_abstract_pct",
+        "mono_eff_conclusion_pct",
+        "multi_eff_pct",
+        "conditional_sorbent_mass_kg",
+        "reported_same_condition_gain_range_pct",
+        "qualified_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04jc_khoury_alsace_phenol_acid_scope.json",
+      "blob": "be0df1b631756ca80db5c16b2c861f308de9d9db",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "samples",
+        "target_phenols",
+        "target_organic_acids",
+        "volume_ml_range",
+        "site_average_phenols_ug_l",
+        "site_order",
+        "conditional_site_ratio",
+        "qualified_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03mm_evangelista_rice_turnout_water_scope.json",
+      "blob": "f96aeb1158fb698dfaba684c887cfe759f88d9e5",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "turnouts",
+        "cf_n",
+        "awd_n",
+        "irrigation_mm",
+        "rain_mm",
+        "total_mm",
+        "yield_kg_ha",
+        "printed_wp_kg_m3",
+        "printed_total_wp_kg_m3",
+        "seasonal_reduction_pct",
+        "local_water_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03mn_caro_costas_corozal_pangola_rainfall.json",
+      "blob": "3b556917a18d9f602ecd1f033c3f71366bd5f275",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "monthly_rain_mm",
+        "annual_rain_mm",
+        "dry_may_aug_mm",
+        "pangola_gain_kg_ha_yr",
+        "pangola_daily_kg_head",
+        "heads_ha",
+        "conditional_rai_rain_l",
+        "irrigation_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -54976,7 +55216,25 @@
     "scripts/aw_g03mk_samoy_pascual_rice_awd_depth_scope.test.mjs": "40e6c08a866d7b0754777c487a034bf82041ab53",
     "docs/aw_g03ml_fanchone_pangola_regrowth_service.json": "06d8259f10d81c475d7d96f1986c375e09520199",
     "docs/AW_G03ML_FANCHONE_PANGOLA_REGROWTH_SERVICE.md": "62523ee70b6ec13554efea94e659124ae104f099",
-    "scripts/aw_g03ml_fanchone_pangola_regrowth_service.test.mjs": "497db19f03aaca6b64f06e65dc5d89d66deab22e"
+    "scripts/aw_g03ml_fanchone_pangola_regrowth_service.test.mjs": "497db19f03aaca6b64f06e65dc5d89d66deab22e",
+    "docs/aw_m01jp_macquarrie_nepal_fog_range.json": "742583f652d93d368bbf91b1bf7688d917bd2de5",
+    "docs/AW_M01JP_MACQUARRIE_NEPAL_FOG_RANGE.md": "11c483bfafa86c8af65e3fd3926dbcb3501f0e95",
+    "scripts/aw_m01jp_macquarrie_nepal_fog_range.test.mjs": "8d70c5cb80c268bab831992b627aaad236cb47ff",
+    "docs/aw_m02jr_mosqueira_cajamarca_peltier_regression.json": "25d9a524f650a5f1c91adf8df1c14a3043652a60",
+    "docs/AW_M02JR_MOSQUEIRA_CAJAMARCA_PELTIER_REGRESSION.md": "03e2de75b83cbbd5da982ecfe239d365b36f8e60",
+    "scripts/aw_m02jr_mosqueira_cajamarca_peltier_regression.test.mjs": "b6e8a0e385f063aaf4d1e2ada7a69305908b9d5a",
+    "docs/aw_m03jv_wang_island_multicycle_scope.json": "25b19b418702ad519c6d7d11630a7be8a6f6d900",
+    "docs/AW_M03JV_WANG_ISLAND_MULTICYCLE_SCOPE.md": "76c0f79ddcaad158323ebc7801d6f311ae29ac41",
+    "scripts/aw_m03jv_wang_island_multicycle_scope.test.mjs": "ca0a049dba35983c0af682f5072d1867425c6a44",
+    "docs/aw_m04jc_khoury_alsace_phenol_acid_scope.json": "be0df1b631756ca80db5c16b2c861f308de9d9db",
+    "docs/AW_M04JC_KHOURY_ALSACE_PHENOL_ACID_SCOPE.md": "e1011db703869885a4b0ac6dd4a4ecb8e3a0f373",
+    "scripts/aw_m04jc_khoury_alsace_phenol_acid_scope.test.mjs": "c02982acd1f156f5a3ea274536382f6b1f123bc1",
+    "docs/aw_g03mm_evangelista_rice_turnout_water_scope.json": "f96aeb1158fb698dfaba684c887cfe759f88d9e5",
+    "docs/AW_G03MM_EVANGELISTA_RICE_TURNOUT_WATER_SCOPE.md": "228383a981cb09349248548994940017fc1b2aa3",
+    "scripts/aw_g03mm_evangelista_rice_turnout_water_scope.test.mjs": "f1493ea5fea20916b74c14018e28e7ca43b1db6f",
+    "docs/aw_g03mn_caro_costas_corozal_pangola_rainfall.json": "3b556917a18d9f602ecd1f033c3f71366bd5f275",
+    "docs/AW_G03MN_CARO_COSTAS_COROZAL_PANGOLA_RAINFALL.md": "d6a8eee4cd7d89fe10af4c9b5b44850cdb74b503",
+    "scripts/aw_g03mn_caro_costas_corozal_pangola_rainfall.test.mjs": "3f4303c427437775833e6ba9102c9c3507b1c5eb"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -56254,6 +56512,19 @@
     "special_applied_agriculture": [
       "AW-G03MK",
       "AW-G03ML"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r245": {
+    "original_machine": [
+      "AW-M01JP",
+      "AW-M02JR",
+      "AW-M03JV",
+      "AW-M04JC"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03MM",
+      "AW-G03MN"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
