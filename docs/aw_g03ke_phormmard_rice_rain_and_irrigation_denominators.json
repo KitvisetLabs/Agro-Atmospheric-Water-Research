@@ -1,0 +1,21 @@
+{
+  "id": "AW-G03KE",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Withawad Phormmard, Zin Myo Nwe, Patiwat Sookgul, Siwaret Arikit, Tanee Sreewongchai and Chanate Malumpong",
+  "source": "https://doi.org/10.34044/j.anres.2021.56.1.17",
+  "publisher": "Agriculture and Natural Resources 56(1):180–192 (2022), §Advanced generation and Fig5 pp185–186",
+  "rights": "Primary PDF CC BY-NC-ND 4.0; citation/factual values and independent arithmetic only, no figures or derivatives.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "awd_irrig_m3_ha": 17600,
+  "flood_irrig_m3_ha": 25000,
+  "rain_m3_ha": 631,
+  "awd_total_m3_ha": 18231,
+  "flood_total_m3_ha": 25631,
+  "breeding_line_mean_t_ha": 4.44,
+  "parent_mean_t_ha": 3.23,
+  "printed_gain_pct": 28,
+  "actual_awg_l": null,
+  "accepted": null
+}

@@ -1,0 +1,22 @@
+{
+  "id": "AW-M04HY",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Kentaro Yoshida, Yasushi Narita, Frank Griessbaum, Yoko Iwamoto, Masaki Kondo and Mitsuo Uematsu",
+  "source": "https://doi.org/10.14934/chikyukagaku.41.165",
+  "publisher": "Chikyukagaku 41(4):165–172 (2007), J-STAGE primary abstract, 2004 cruise",
+  "rights": "Factual paraphrase and original arithmetic only; reuse license not confirmed.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "samples": 90,
+  "sea_salt_ion_pct": 65,
+  "nss_sulfate_pct": 10,
+  "lwc_modes_um": [
+    7,
+    27.5
+  ],
+  "edge_peak_um": 17,
+  "center_peak_um": 36.5,
+  "actual_tank_chemistry": null,
+  "accepted": null
+}

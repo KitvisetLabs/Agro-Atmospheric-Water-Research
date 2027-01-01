@@ -1,0 +1,16 @@
+{
+  "id": "AW-M01IL",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Huan Liu, Wen-Yan Xie, Fei Song, Xiu-Li Wang and Yu-Zhong Wang",
+  "source": "https://doi.org/10.1016/j.cej.2019.03.152",
+  "publisher": "Chemical Engineering Journal 369:1040–1048 (2019), publisher indexed author abstract",
+  "rights": "Factual paraphrase and original arithmetic only; reuse license not confirmed.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "reported_mg_cm2_h": 917.6,
+  "normalized_kg_m2_h": 9.176,
+  "collection_efficiency_fraction": null,
+  "actual_tank_l": null,
+  "accepted": null
+}

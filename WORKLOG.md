@@ -2592,3 +2592,12 @@ Four original machine evidence packets and two additional agricultural service p
 - [AW-M04HX](docs/AW_M04HX_SASAKAWA_CHARGE_BALANCE_NONSAFETY.md) — original_machine; Atmospheric Environment 39(7):1357–1362 (2005), publisher abstract/preview; accepted null.
 - [AW-G03KC](docs/AW_G03KC_RUNGCHAROEN_HIGHLAND_RICE_IRRIGATION_COMPARATOR.md) — special_applied_agriculture; Tropentag 2016 Vienna, primary conference abstract, Chiang Mai 2014–15; accepted null.
 - [AW-G03KD](docs/AW_G03KD_VELEZ_PANGOLA_WEIGHTED_MASS_SCOPE.md) — special_applied_agriculture; S-9 Technical Committee 1980 report, New Crops Research in Puerto Rico July 1979–June1980, Table4; accepted null.
+
+### R215 — independent machine and applied agricultural source gates
+Four original machine evidence packets and two additional agricultural service packets, no duplication; each retains separate evidence and acceptance null. R163 correction and historical discrepancies remain.
+- [AW-M01IL](docs/AW_M01IL_LIU_SOY_FILM_FLUX_VS_EFFICIENCY.md) — original_machine; Chemical Engineering Journal 369:1040–1048 (2019), publisher indexed author abstract; accepted null.
+- [AW-M02IN](docs/AW_M02IN_LAYLA_BILINGUAL_POWER_DISCREPANCY.md) — original_machine; Politeknik Negeri Jakarta Diploma III thesis (Aug 2021), ppv–vi bilingual abstracts; accepted null.
+- [AW-M03IR](docs/AW_M03IR_JI_LITHIUM_LOCK_CYCLE_COST_BOUNDARY.md) — original_machine; Energy & Environmental Science 18(16):8077–8087 (2025), institution abstract and primary supporting Tables S1–S3 pp31–33; accepted null.
+- [AW-M04HY](docs/AW_M04HY_YOSHIDA_SIZE_MODE_COMPOSITION_SCOPE.md) — original_machine; Chikyukagaku 41(4):165–172 (2007), J-STAGE primary abstract, 2004 cruise; accepted null.
+- [AW-G03KE](docs/AW_G03KE_PHORMMARD_RICE_RAIN_AND_IRRIGATION_DENOMINATORS.md) — special_applied_agriculture; Agriculture and Natural Resources 56(1):180–192 (2022), §Advanced generation and Fig5 pp185–186; accepted null.
+- [AW-G03KF](docs/AW_G03KF_TUDSRI_CP_PANGOLA_HARVEST_WINDOW_SCOPE.md) — special_applied_agriculture; Agriculture and Natural Resources 32(3):265–274 (1998), primary author abstract; accepted null.

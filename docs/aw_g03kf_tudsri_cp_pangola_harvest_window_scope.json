@@ -1,0 +1,30 @@
+{
+  "id": "AW-G03KF",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Sayan Tudsri, Nipon Pachanawan, Suwapong Sawadipanich, Niran Bumrung and Yang Jengnay",
+  "source": "https://li01.tci-thaijo.org/index.php/anres/article/view/240575",
+  "publisher": "Agriculture and Natural Resources 32(3):265–274 (1998), primary author abstract",
+  "rights": "Publisher CC BY-NC-ND 4.0; citation/factual values and independent arithmetic only.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "interval_days": [
+    30,
+    60
+  ],
+  "cut_height_cm": [
+    0,
+    5,
+    10,
+    20
+  ],
+  "components": [
+    "leaf",
+    "dead_leaf",
+    "stem"
+  ],
+  "reported_close_higher_yield": true,
+  "synthetic_window_days": 60,
+  "actual_applied_water_l": null,
+  "accepted": null
+}

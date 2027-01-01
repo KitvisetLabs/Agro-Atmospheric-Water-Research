@@ -1,0 +1,36 @@
+{
+  "id": "AW-M02IN",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Azza Layla, Tatun Hayatun Nufus and Isnanda Nuriskasari (section abstract credits)",
+  "source": "https://repository.pnj.ac.id/id/eprint/2503/1/Judul%20Pendahuluan%20Penutup.pdf#page=7",
+  "publisher": "Politeknik Negeri Jakarta Diploma III thesis (Aug 2021), ppv–vi bilingual abstracts",
+  "rights": "Factual paraphrase and original arithmetic only; reuse license not confirmed.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "water_ml_4h": [
+    7.4,
+    9
+  ],
+  "duration_h": 4,
+  "power_indonesian_w": [
+    136.912,
+    130.03
+  ],
+  "power_english_w": [
+    132.932,
+    126.252
+  ],
+  "air_indonesian_kg_4h": 49.585,
+  "air_english_kg_4h": 48.096,
+  "conditional_indonesian_kwh_l": [
+    74.00648648648648,
+    57.791111111111114
+  ],
+  "conditional_english_kwh_l": [
+    71.85513513513513,
+    56.112
+  ],
+  "measured_wall": null,
+  "accepted": null
+}
