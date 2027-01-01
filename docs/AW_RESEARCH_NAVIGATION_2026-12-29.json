@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "81b69c2affd69c380b05a3794dc145573c74d838",
-  "coverage": "1587 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "fb146398f690a2355a4f23fec140a74ef4dd6898",
+  "coverage": "1593 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -19771,6 +19771,84 @@
       ],
       "scripts": [
         "scripts/aw_g03oh_jamaica_appraisal_pangola_irrigation_context.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01KN",
+      "program": "AW-M01",
+      "document": "docs/AW_M01KN_Tojquia_planned_array_capacity.md",
+      "records": [
+        "docs/aw_m01kn_tojquia_planned_array_capacity.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01kn_tojquia_planned_array_capacity.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02KP",
+      "program": "AW-M02",
+      "document": "docs/AW_M02KP_Ehrlich_dual_cooling_energy_boundary.md",
+      "records": [
+        "docs/aw_m02kp_ehrlich_dual_cooling_energy_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02kp_ehrlich_dual_cooling_energy_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03KT",
+      "program": "AW-M03",
+      "document": "docs/AW_M03KT_Gentile_hydrogel_cycle_scope.md",
+      "records": [
+        "docs/aw_m03kt_gentile_hydrogel_cycle_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03kt_gentile_hydrogel_cycle_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04KA",
+      "program": "AW-M04",
+      "document": "docs/AW_M04KA_Millet_fog_sulfate_equivalent_scope.md",
+      "records": [
+        "docs/aw_m04ka_millet_fog_sulfate_equivalent_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04ka_millet_fog_sulfate_equivalent_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03OI",
+      "program": "AW-G03",
+      "document": "docs/AW_G03OI_Polizzotto_rice_arsenic_transport_scope.md",
+      "records": [
+        "docs/aw_g03oi_polizzotto_rice_arsenic_transport_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03oi_polizzotto_rice_arsenic_transport_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03OJ",
+      "program": "AW-G03",
+      "document": "docs/AW_G03OJ_Jamaica_ministry_irrigation_trial_scope.md",
+      "records": [
+        "docs/aw_g03oj_jamaica_ministry_irrigation_trial_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03oj_jamaica_ministry_irrigation_trial_scope.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -56646,6 +56724,176 @@
         "actual_lcow"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01kn_tojquia_planned_array_capacity.json",
+      "blob": "327d976de42e50c1cc026d1b7b947e3627a579c0",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "existing_collectors",
+        "area_m2_each",
+        "planned_additional",
+        "existing_m2",
+        "conditional_total_m2",
+        "conditional_increment_pct",
+        "completed_additional",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02kp_ehrlich_dual_cooling_energy_boundary.json",
+      "blob": "175d9797f70f84ced067db1e22322d4438044565",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "synthetic_dehumidification_kwh",
+        "synthetic_refrigeration_kwh",
+        "synthetic_treatment_kwh",
+        "synthetic_raw_l",
+        "synthetic_total_kwh",
+        "synthetic_kwh_per_raw_l",
+        "synthetic_dehumid_only",
+        "measured_energy",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03kt_gentile_hydrogel_cycle_scope.json",
+      "blob": "6f02a86966ec637a563eb524b711061b7faf61f4",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "rows",
+        "sorbent_water_only",
+        "actual_collected_l",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04ka_millet_fog_sulfate_equivalent_scope.json",
+      "blob": "cfcd923517a0102626129b5758552394fca2fa21",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "sample_count",
+        "campaign_year",
+        "sulfate_max_ueq_l",
+        "sulfate_charge_abs",
+        "sulfate_max_umol_l",
+        "sulfate_molar_mass_g_mol",
+        "sulfate_max_mg_l",
+        "paired_species_maxima",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03oi_polizzotto_rice_arsenic_transport_scope.json",
+      "blob": "cee69a2045af914ab2c9d800ba241be160232f99",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "well_mean_ug_l",
+        "synthetic_half_ug_l",
+        "synthetic_equal_volume_l",
+        "synthetic_mass_initial_mg",
+        "synthetic_half_mass_mg",
+        "actual_field_mass_removed",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03oj_jamaica_ministry_irrigation_trial_scope.json",
+      "blob": "fa4da671b07d767d99c46d757ec575560a422905",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "pasture_introductions_strict_lower",
+        "selected_apparent_higher_productivity",
+        "conditional_upper_fraction",
+        "irrigation_species",
+        "irrigation_rate",
+        "trial_yield",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -61418,7 +61666,25 @@
     "scripts/aw_g03og_islam_rice_genotype_as_yield_range.test.mjs": "23867aac4b2e3ffad40e09da00b973dc666af84d",
     "docs/aw_g03oh_jamaica_appraisal_pangola_irrigation_context.json": "d9191363b726362cc307c5049d8625b66774f7fd",
     "docs/AW_G03OH_JAMAICA_APPRAISAL_PANGOLA_IRRIGATION_CONTEXT.md": "f4f1b3a539e8172452b45bc41aeefacb4994285a",
-    "scripts/aw_g03oh_jamaica_appraisal_pangola_irrigation_context.test.mjs": "bc764bdeeb1269305fa1cb690f5816569682be8c"
+    "scripts/aw_g03oh_jamaica_appraisal_pangola_irrigation_context.test.mjs": "bc764bdeeb1269305fa1cb690f5816569682be8c",
+    "docs/aw_m01kn_tojquia_planned_array_capacity.json": "327d976de42e50c1cc026d1b7b947e3627a579c0",
+    "docs/AW_M01KN_Tojquia_planned_array_capacity.md": "62a7d85381d94846e946b4f9629eb832d7ba4de8",
+    "scripts/aw_m01kn_tojquia_planned_array_capacity.test.mjs": "302288aa8f7706272e378be0e13e1d62f83f96d6",
+    "docs/aw_m02kp_ehrlich_dual_cooling_energy_boundary.json": "175d9797f70f84ced067db1e22322d4438044565",
+    "docs/AW_M02KP_Ehrlich_dual_cooling_energy_boundary.md": "413b2c255031e6c062dfac30f46ae7fd4645a872",
+    "scripts/aw_m02kp_ehrlich_dual_cooling_energy_boundary.test.mjs": "653a74d0d2008942d53eb9f8e60b407c29d80f8e",
+    "docs/aw_m03kt_gentile_hydrogel_cycle_scope.json": "6f02a86966ec637a563eb524b711061b7faf61f4",
+    "docs/AW_M03KT_Gentile_hydrogel_cycle_scope.md": "1e8ff03bc0e6543294547ff4004c88b8dbd1cabe",
+    "scripts/aw_m03kt_gentile_hydrogel_cycle_scope.test.mjs": "af00c2c99da361c04dcde8285cba9fe5117dad90",
+    "docs/aw_m04ka_millet_fog_sulfate_equivalent_scope.json": "cfcd923517a0102626129b5758552394fca2fa21",
+    "docs/AW_M04KA_Millet_fog_sulfate_equivalent_scope.md": "f682c2707b72eacf5178312a6074a67e85ab2f0b",
+    "scripts/aw_m04ka_millet_fog_sulfate_equivalent_scope.test.mjs": "5a84570270bb90899dedd67dc3e84151cdaa89b0",
+    "docs/aw_g03oi_polizzotto_rice_arsenic_transport_scope.json": "cee69a2045af914ab2c9d800ba241be160232f99",
+    "docs/AW_G03OI_Polizzotto_rice_arsenic_transport_scope.md": "0e70d24aee4c3ad6270e6e6f4ecc6ab41b963767",
+    "scripts/aw_g03oi_polizzotto_rice_arsenic_transport_scope.test.mjs": "1b5a8a5971a8f55b18a9f3281977090498a2bd2d",
+    "docs/aw_g03oj_jamaica_ministry_irrigation_trial_scope.json": "fa4da671b07d767d99c46d757ec575560a422905",
+    "docs/AW_G03OJ_Jamaica_ministry_irrigation_trial_scope.md": "48c79d8c37e4025e7a59c000020f0308ef9ea7b3",
+    "scripts/aw_g03oj_jamaica_ministry_irrigation_trial_scope.test.mjs": "245b1d9753fd4ede46dde14154e8159da2bc240c"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -63008,6 +63274,19 @@
     "special_applied_agriculture": [
       "AW-G03OG",
       "AW-G03OH"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r269": {
+    "original_machine": [
+      "AW-M01KN",
+      "AW-M02KP",
+      "AW-M03KT",
+      "AW-M04KA"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03OI",
+      "AW-G03OJ"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
