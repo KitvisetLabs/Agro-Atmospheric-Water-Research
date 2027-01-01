@@ -2898,3 +2898,12 @@ Four original machine source packets and two additional agricultural service pac
 - [AW-M04KP](docs/AW_M04KP_Rural_Fog_Ionic_Scope_PH_Hold.md) — original_machine; Aerosol and Air Quality Research DOI10.4209/aaqr.230098 CC BY4.0; accepted null.
 - [AW-G03PM](docs/AW_G03PM_Rice_Arsenic_Load_Unit_Conversion.md) — special_applied_agriculture; J Health Popul Nutr24(3):305–316 results; accepted null.
 - [AW-G03PN](docs/AW_G03PN_Thai_Forage_Waterlogging_Cultivar_Scope.md) — special_applied_agriculture; Tropical Grasslands37:20–32 primary abstract; accepted null.
+
+### R285 — independent machine and applied agricultural source gates
+Four original machine source packets and two additional agricultural service packets; separate evidence and acceptance null. R163/R226 corrections, G03EK, owner ethics links and historical discrepancy holds retained including Rosenthal/Burkard, Suau original laboratory report inaccessible, Chou Table3/prose, Rivera acre/cuerda, Rahman grain fraction contradiction, Hsinhua CP decimal/unit held, Dhoje Danda calendar denominator, Taiwan total-N/NH4-N minima, Pathivara November and Arthauli pH interpretation. Khan T3 straw source sign held.
+- [AW-M01LD](docs/AW_M01LD_Fog_Sampler_Capture_Upper_Bound.md) — original_machine; Environmental Science & Technology18:827–832 Table I and Fig5; accepted null.
+- [AW-M02LF](docs/AW_M02LF_Prior_Art_Priming_Inventory_Cost.md) — original_machine; US20100212335A1 background section; accepted null.
+- [AW-M03LJ](docs/AW_M03LJ_Aerogel_Release_Window_Denominator.md) — original_machine; US12070734B2 Fig6A description; accepted null.
+- [AW-M04KQ](docs/AW_M04KQ_Baton_Rouge_Molar_Trace_Conversion.md) — original_machine; Environmental Monitoring and Assessment DOI10.1007/s10661-005-6281-2; accepted null.
+- [AW-G03PO](docs/AW_G03PO_Rice_Residual_Season_Outcome_Sign_Hold.md) — special_applied_agriculture; J Sher Agric Univ1(1):1–7 Table4 p5; accepted null.
+- [AW-G03PP](docs/AW_G03PP_Pangola_Rainfed_Cohort_Coverage.md) — special_applied_agriculture; Revista ICA16(3):133–140 primary author abstract; Agrosavia metadata CC BY-NC-SA4.0; accepted null.
