@@ -1,0 +1,36 @@
+{
+  "id": "AW-G03LP",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Mauricio L. de M. V. Leite, Manuévely C. da Silva, Vicente J. L. P. Simões, Leandro R. R. de Lucena and Aldo T. Sales",
+  "source": "https://doi.org/10.1590/1807-1929/agriambi.v27n1p26-33",
+  "publisher": "Revista Brasileira de Engenharia Agrícola e Ambiental 27(1):26–33 (2023), Table1 and abstract",
+  "rights": "Citation and independently derived factual arithmetic only; redistribution rights unverified.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "taxon": "Digitaria pentzii",
+  "irrigation_ec_ds_m": [
+    0.03,
+    2,
+    4
+  ],
+  "soil_extract_mean_ec_ds_m": [
+    0.5,
+    2.32,
+    4.22
+  ],
+  "conditional_differences": [
+    0.47,
+    0.32,
+    0.22
+  ],
+  "factor_levels": [
+    2,
+    3
+  ],
+  "replicates": 4,
+  "conditional_treatment_units": 24,
+  "actual_pangola_identity": null,
+  "actual_safe_water_ec": null,
+  "accepted": null
+}

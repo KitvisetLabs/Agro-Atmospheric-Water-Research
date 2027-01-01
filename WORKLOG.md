@@ -2756,3 +2756,12 @@ Four original machine evidence packets and two additional agricultural service p
 - [AW-M04IP](docs/AW_M04IP_TATEYAMA_SULFATE_RANGE_SCOPE.md) — original_machine; FOGDEW 2010, Table1 and methods; accepted null.
 - [AW-G03LM](docs/AW_G03LM_MEKONG_TRIPLE_CROP_YIELD_WATER_RATIO.md) — special_applied_agriculture; Soil Science and Plant Nutrition 67(4):493–506 (2021), author abstract; accepted null.
 - [AW-G03LN](docs/AW_G03LN_SHARMA_PANGOLA_EFFLUENT_DEPTH_SCOPE.md) — special_applied_agriculture; Desalination 187:361–374 (2006), abstract; accepted null.
+
+### R233 — independent machine and applied agricultural source gates
+Four original machine evidence packets and two additional agricultural service packets, no duplication; separate evidence and acceptance null. R163/R226 corrections and all owner ethical links remain.
+- [AW-M01JD](docs/AW_M01JD_ETTIMADAI_IMPACTION_MODEL_UNIT_AUDIT.md) — original_machine; Indian Journal of Science and Technology 8(28) (2015), §3, §4.1, §4.3, p5; accepted null.
+- [AW-M02JF](docs/AW_M02JF_ZULFIKAR_TEC_TIME_DENOMINATOR_HOLD.md) — original_machine; Institut Teknologi Sepuluh Nopember 2019, primary thesis abstract (full text restricted); accepted null.
+- [AW-M03JJ](docs/AW_M03JJ_ENTEZARI_POLYMER_HOLDUP_SCOPE.md) — original_machine; Applied Thermal Engineering (2019), highlights and abstract; accepted null.
+- [AW-M04IQ](docs/AW_M04IQ_OYAMA_FOG_ACIDITY_OCCURRENCE_SCOPE.md) — original_machine; Water, Air, and Soil Pollution 130:607–612 (2001), publisher abstract; accepted null.
+- [AW-G03LO](docs/AW_G03LO_JOHNSON_RICE_GENOTYPE_YIELD_NEGATIVE.md) — special_applied_agriculture; Journal of Agronomy and Crop Science (2023), §2.4, §3.1 Table2; accepted null.
+- [AW-G03LP](docs/AW_G03LP_LEITE_DIGITARIA_SALINITY_TAXON_CONTROL.md) — special_applied_agriculture; Revista Brasileira de Engenharia Agrícola e Ambiental 27(1):26–33 (2023), Table1 and abstract; accepted null.

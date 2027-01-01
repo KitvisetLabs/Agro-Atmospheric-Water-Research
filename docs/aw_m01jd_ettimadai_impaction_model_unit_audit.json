@@ -1,0 +1,29 @@
+{
+  "id": "AW-M01JD",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "M. Abhiram, N. Dhivya Priya and P. Geetha",
+  "source": "https://doi.org/10.17485/ijst/2015/v8i28/87123",
+  "publisher": "Indian Journal of Science and Technology 8(28) (2015), §3, §4.1, §4.3, p5",
+  "rights": "Citation and independently derived factual arithmetic only; redistribution rights unverified.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "source_pdf": "https://sciresol.s3.us-east-2.amazonaws.com/IJST/Articles/2015/Issue-28/Article50.pdf#page=5",
+  "reported_model_l_day": 7.67,
+  "reported_plus_minus": 0.7,
+  "reported_lwc_printed": "0.04 gm^-1",
+  "conditional_lwc_g_m3": 0.04,
+  "area_m2": 1,
+  "wind_m_s": 3.2,
+  "eta": [
+    0.55,
+    0.7
+  ],
+  "conditional_continuous_l_day": [
+    6.08256,
+    7.74144
+  ],
+  "actual_duration_h": null,
+  "measured_tank_l": null,
+  "accepted": null
+}

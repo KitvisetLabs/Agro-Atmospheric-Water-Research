@@ -1,0 +1,20 @@
+{
+  "id": "AW-M04IQ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "M. Igawa, K. Matsumura and H. Okochi",
+  "source": "https://doi.org/10.1023/A:1013867620159",
+  "publisher": "Water, Air, and Soil Pollution 130:607–612 (2001), publisher abstract",
+  "rights": "Citation and independently derived factual arithmetic only; redistribution rights unverified.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "summit_fog_fraction": 0.47,
+  "conditional_hours_day": 11.28,
+  "approx_fog_rain_ph_difference": 1,
+  "conditional_activity_ratio": 10,
+  "reported_min_ph": 1.95,
+  "conditional_min_activity": 0.011220184543019636,
+  "actual_fog_yield": null,
+  "actual_tank_ph": null,
+  "accepted": null
+}

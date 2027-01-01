@@ -1,0 +1,28 @@
+{
+  "id": "AW-M02JF",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Prima Atmaditza Zulfikar",
+  "source": "https://repository.its.ac.id/69003/",
+  "publisher": "Institut Teknologi Sepuluh Nopember 2019, primary thesis abstract (full text restricted)",
+  "rights": "Citation and independently derived factual arithmetic only; redistribution rights unverified.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "reported_ml": 37.5,
+  "reported_w": 72.713,
+  "voltage_v": 12,
+  "current_a": 6.06,
+  "nominal_dc_w": 72.72,
+  "power_residual_w": 0.007,
+  "illustrative_hours": [
+    1,
+    2
+  ],
+  "conditional_sec_kwh_l": [
+    1.9390133333333333,
+    3.8780266666666665
+  ],
+  "actual_run_hours": null,
+  "actual_sec": null,
+  "accepted": null
+}

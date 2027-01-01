@@ -1,0 +1,37 @@
+{
+  "id": "AW-G03LO",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Kristian Johnson, Thuong Ti Bach Vo, Duong Van Nha and Folkard Asch",
+  "source": "https://doi.org/10.1111/jac.12649",
+  "publisher": "Journal of Agronomy and Crop Science (2023), §2.4, §3.1 Table2",
+  "rights": "Citation and independently derived factual arithmetic only; redistribution rights unverified.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "cultivars": 20,
+  "regimes": 2,
+  "replicates": 3,
+  "plots_per_season": 120,
+  "plot_area_m2": 20,
+  "conditional_plot_area_m2": 2400,
+  "mean_cf_t_ha": 6.7,
+  "mean_awd_t_ha": 6.2,
+  "rounded_ratio_loss": 0.07462686567164178,
+  "reported_average_loss": 0.07,
+  "genotype_cf_awd_t_ha": {
+    "GKG35": [
+      7.9,
+      7.3
+    ],
+    "OM4900": [
+      6.6,
+      6.4
+    ]
+  },
+  "conditional_genotype_loss": [
+    0.07594936708860765,
+    0.030303030303030196
+  ],
+  "actual_qualified_awg_l": null,
+  "accepted": null
+}

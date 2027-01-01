@@ -1,0 +1,27 @@
+{
+  "id": "AW-M03JJ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Akram Entezari, Mojtaba Ejeian and Ruzhu Wang",
+  "source": "https://doi.org/10.1016/j.applthermaleng.2019.114109",
+  "publisher": "Applied Thermal Engineering (2019), highlights and abstract",
+  "rights": "Citation and independently derived factual arithmetic only; redistribution rights unverified.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "pvp_holdup_reduction": [
+    0.35,
+    0.55
+  ],
+  "conditional_residual_holdup": [
+    0.65,
+    0.45
+  ],
+  "pvp_rate_increase_gt": 1.2,
+  "conditional_rate_factor_gt": 2.2,
+  "proto_water_g_g": 0.43,
+  "illustrative_sorbent_kg": 1,
+  "conditional_proto_water_kg": 0.43,
+  "actual_daily_kg": null,
+  "actual_lcow": null,
+  "accepted": null
+}
