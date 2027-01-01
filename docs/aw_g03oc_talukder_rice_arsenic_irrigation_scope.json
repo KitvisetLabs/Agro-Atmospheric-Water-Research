@@ -1,0 +1,36 @@
+{
+  "id": "AW-G03OC",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "A. S. M. H. M. Talukder, C. A. Meisner, M. A. R. Sarkar, M. S. Islam (2011)",
+  "source": "https://doi.org/10.1016/j.ecoenv.2010.11.004",
+  "publisher": "Ecotoxicology and Environmental Safety, PubMed author abstract PMID21146217",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-02 ICT",
+  "partition": "special_applied_agriculture",
+  "source_grain_as_ppm": [
+    0.646,
+    0.247
+  ],
+  "source_straw_as_ppm": [
+    10.93,
+    1.554
+  ],
+  "conditional_ratio_grain": 2.6153846153846154,
+  "conditional_ratio_straw": 7.033462033462033,
+  "source_boro_irrigation_reduction_pct": [
+    29,
+    31
+  ],
+  "source_aman_irrigation_reduction_pct": [
+    27,
+    30
+  ],
+  "actual_as_water_concentration": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

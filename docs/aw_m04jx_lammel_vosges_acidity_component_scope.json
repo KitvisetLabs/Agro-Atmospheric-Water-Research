@@ -1,0 +1,27 @@
+{
+  "id": "AW-M04JX",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "G. Lammel, G. Metzig, H. Ziereis (1991)",
+  "source": "https://doi.org/10.1016/S0021-8502(05)80156-9",
+  "publisher": "Journal of Aerosol Science 22 suppl, S533–S536, author abstract indexed in SciXplorer",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-02 ICT",
+  "partition": "original_machine",
+  "author_abstract_archive": "https://scixplorer.org/abs/1991JAerS..22S.533L/abstract",
+  "source_event_hours": 6,
+  "source_ph_range": [
+    2.8,
+    4.7
+  ],
+  "conditional_max_min_H_activity_ratio": 79.43282347242814,
+  "source_avg_organic_acidity_fraction": 0.11,
+  "conditional_complement": 0.89,
+  "actual_titratable_acidity": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

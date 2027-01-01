@@ -1,0 +1,23 @@
+{
+  "id": "AW-M02KM",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Rollin J. Swanson (1972)",
+  "source": "https://patentimages.storage.googleapis.com/ee/d9/71/a1084a10abb173/US3675442.pdf#page=1",
+  "publisher": "US patent US3675442A abstract and claim 1",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-02 ICT",
+  "partition": "original_machine",
+  "synthetic_new_condensate_l": 10,
+  "synthetic_to_bath_l": 3,
+  "synthetic_bath_opening_l": 20,
+  "synthetic_bath_closing_l": 23,
+  "conditional_external_output_l": 7,
+  "actual_product_volume": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

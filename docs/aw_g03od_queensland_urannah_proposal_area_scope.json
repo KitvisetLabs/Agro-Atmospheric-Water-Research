@@ -1,0 +1,28 @@
+{
+  "id": "AW-G03OD",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Queensland Department of Primary Industries (1970)",
+  "source": "https://era.dpi.qld.gov.au/10385/1/Annual%20Reports_QDPI_1969-1970.pdf#page=37",
+  "publisher": "1969–1970 annual report p35, indexed Urannah Dam proposal",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-02 ICT",
+  "partition": "special_applied_agriculture",
+  "source_potential_acres_upper": 70000,
+  "m2_acre": 4046.8564224,
+  "conditional_area_rai": 177049.96848,
+  "scope_crop_list": [
+    "pangola",
+    "rice",
+    "grain sorghum",
+    "maize"
+  ],
+  "actual_pangola_area_rai": null,
+  "actual_rice_area_rai": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}
