@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "11369146ce2ebfe6ed965cff5b17786ee747073e",
-  "coverage": "1599 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "0c2bae090cdcc4a1e385604b99a8b0b0033b0483",
+  "coverage": "1605 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -19927,6 +19927,84 @@
       ],
       "scripts": [
         "scripts/aw_g03ol_mullik_pangola_rain_irrigation_window.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01KP",
+      "program": "AW-M01",
+      "document": "docs/AW_M01KP_Villasante_Peru_collector_spread.md",
+      "records": [
+        "docs/aw_m01kp_villasante_peru_collector_spread.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01kp_villasante_peru_collector_spread.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02KR",
+      "program": "AW-M02",
+      "document": "docs/AW_M02KR_Rosenthal_power_unit_discrepancy.md",
+      "records": [
+        "docs/aw_m02kr_rosenthal_power_unit_discrepancy.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02kr_rosenthal_power_unit_discrepancy.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03KV",
+      "program": "AW-M03",
+      "document": "docs/AW_M03KV_Becze_capacity_efficiency_denominator.md",
+      "records": [
+        "docs/aw_m03kv_becze_capacity_efficiency_denominator.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03kv_becze_capacity_efficiency_denominator.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04KC",
+      "program": "AW-M04",
+      "document": "docs/AW_M04KC_Burkard_fog_ammonium_ratio_discrepancy.md",
+      "records": [
+        "docs/aw_m04kc_burkard_fog_ammonium_ratio_discrepancy.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04kc_burkard_fog_ammonium_ratio_discrepancy.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03OM",
+      "program": "AW-G03",
+      "document": "docs/AW_G03OM_Neumann_rice_arsenic_partition_scope.md",
+      "records": [
+        "docs/aw_g03om_neumann_rice_arsenic_partition_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03om_neumann_rice_arsenic_partition_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03ON",
+      "program": "AW-G03",
+      "document": "docs/AW_G03ON_Michell_pangola_capital_return_boundary.md",
+      "records": [
+        "docs/aw_g03on_michell_pangola_capital_return_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03on_michell_pangola_capital_return_boundary.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -57149,6 +57227,180 @@
         "actual_lcow"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01kp_villasante_peru_collector_spread.json",
+      "blob": "3079e69f390dda7103043601595f8892d292fc41",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "area_m2",
+        "months",
+        "n1_accum_l",
+        "n4_accum_l",
+        "n1_l_m2",
+        "n4_l_m2",
+        "ratio",
+        "study_mean_l_per_collector_month",
+        "mean_l_m2_month",
+        "actual_local_harvest",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02kr_rosenthal_power_unit_discrepancy.json",
+      "blob": "ede99fd908d8820bcc6bc856ce0fa0a886c4e969",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "source_voltage_v",
+        "source_current_a",
+        "independent_dc_power_w",
+        "conditional_one_hour_kwh",
+        "printed_energy_label",
+        "corrected_printed_value",
+        "actual_wall_energy",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03kv_becze_capacity_efficiency_denominator.json",
+      "blob": "02eacb3873ef5ed5b64ce087811701ef3d545a56",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "synthetic_air_water_exposed_kg",
+        "synthetic_removed_kg",
+        "synthetic_dry_sorbent_kg",
+        "synthetic_fraction_removed",
+        "synthetic_inverse_ratio",
+        "synthetic_capacity_kg_kg",
+        "actual_capacity",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04kc_burkard_fog_ammonium_ratio_discrepancy.json",
+      "blob": "a500b6cc51ede2a8b27c455fedb7248066cfe717",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "ammonium_fog_ueq_l",
+        "ammonium_rain_ueq_l",
+        "independent_ratio",
+        "table_approx_ratio_indexed",
+        "ratio_residual",
+        "visual_table_verified",
+        "actual_water_quality",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03om_neumann_rice_arsenic_partition_scope.json",
+      "blob": "54a371aa7fbb9c78c8c38c2f8a50851400c55c62",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "approx_soil_mg_kg",
+        "approx_porewater_mg_l",
+        "conditional_partition_l_kg",
+        "actual_local_arsenic_removal",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03on_michell_pangola_capital_return_boundary.json",
+      "blob": "2aa893e4816f8d9b234dbd236e5f1eb90fee01ab",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "assumed_block_ha",
+        "grazing_fraction",
+        "conditional_grazing_ha",
+        "source_rounded_grazing_ha",
+        "model_irr_pct",
+        "conditional_difference_lowN_highN_pp",
+        "actual_water_investment_return",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -61957,7 +62209,25 @@
     "scripts/aw_g03ok_lineberger_channel_arsenic_denominator.test.mjs": "2ad826ef91deb2374120c06a5852230246f1059c",
     "docs/aw_g03ol_mullik_pangola_rain_irrigation_window.json": "aa8f7e882a18742bcc4c62befa8613be2a9f350e",
     "docs/AW_G03OL_Mullik_pangola_rain_irrigation_window.md": "93d485db2e96948b73a298abefb9c3ca7f13136b",
-    "scripts/aw_g03ol_mullik_pangola_rain_irrigation_window.test.mjs": "3011ca2fdeede205f4c3c686f248943e38693008"
+    "scripts/aw_g03ol_mullik_pangola_rain_irrigation_window.test.mjs": "3011ca2fdeede205f4c3c686f248943e38693008",
+    "docs/aw_m01kp_villasante_peru_collector_spread.json": "3079e69f390dda7103043601595f8892d292fc41",
+    "docs/AW_M01KP_Villasante_Peru_collector_spread.md": "05e3b7f81378c20aff564c2f56e840ca3510bb2e",
+    "scripts/aw_m01kp_villasante_peru_collector_spread.test.mjs": "35b21d33df81740900edc194e27a5d4fd453d15a",
+    "docs/aw_m02kr_rosenthal_power_unit_discrepancy.json": "ede99fd908d8820bcc6bc856ce0fa0a886c4e969",
+    "docs/AW_M02KR_Rosenthal_power_unit_discrepancy.md": "85edb799f4635f6a5155fd1d043fd3e9e0752fd6",
+    "scripts/aw_m02kr_rosenthal_power_unit_discrepancy.test.mjs": "66bb707e98bd0a6f7a31d6e75e6912145c35e928",
+    "docs/aw_m03kv_becze_capacity_efficiency_denominator.json": "02eacb3873ef5ed5b64ce087811701ef3d545a56",
+    "docs/AW_M03KV_Becze_capacity_efficiency_denominator.md": "83efaaa23e6e76c83ceed02c24600ff7efb73297",
+    "scripts/aw_m03kv_becze_capacity_efficiency_denominator.test.mjs": "ffd8b383a8a1249a0999453c6a0d076e078166d8",
+    "docs/aw_m04kc_burkard_fog_ammonium_ratio_discrepancy.json": "a500b6cc51ede2a8b27c455fedb7248066cfe717",
+    "docs/AW_M04KC_Burkard_fog_ammonium_ratio_discrepancy.md": "82f082bfe990579d99e994683c844df8a06f1c06",
+    "scripts/aw_m04kc_burkard_fog_ammonium_ratio_discrepancy.test.mjs": "e00d536d7bee31e9bf45a9efba3eed46f7e91b21",
+    "docs/aw_g03om_neumann_rice_arsenic_partition_scope.json": "54a371aa7fbb9c78c8c38c2f8a50851400c55c62",
+    "docs/AW_G03OM_Neumann_rice_arsenic_partition_scope.md": "32d0e9cbcaf2c7f576d49f91212c18df6baf5b93",
+    "scripts/aw_g03om_neumann_rice_arsenic_partition_scope.test.mjs": "96a2b719d20d09bd903df14da21f390b4c1a08ab",
+    "docs/aw_g03on_michell_pangola_capital_return_boundary.json": "2aa893e4816f8d9b234dbd236e5f1eb90fee01ab",
+    "docs/AW_G03ON_Michell_pangola_capital_return_boundary.md": "7e5864ae3bb84d7f6cb12751aee985851ecaa301",
+    "scripts/aw_g03on_michell_pangola_capital_return_boundary.test.mjs": "30f29d30b95c40714212e41b49d92b817e0bf2b7"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -63573,6 +63843,19 @@
     "special_applied_agriculture": [
       "AW-G03OK",
       "AW-G03OL"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r271": {
+    "original_machine": [
+      "AW-M01KP",
+      "AW-M02KR",
+      "AW-M03KV",
+      "AW-M04KC"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03OM",
+      "AW-G03ON"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
