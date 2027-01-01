@@ -1,0 +1,37 @@
+{
+  "id": "AW-M04JF",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Khoury, Jabali, Delhomme, Millet (2024)",
+  "source": "https://doi.org/10.1016/j.envpol.2024.124564",
+  "publisher": "Environmental Pollution 359:124564, indexed publisher abstract and methods",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "sites": [
+    "Cronenbourg",
+    "Erstein",
+    "Strasbourg",
+    "Geispolsheim"
+  ],
+  "means_ug_l": [
+    31.5,
+    23.1,
+    23,
+    22.8
+  ],
+  "reported_plusminus_ug_l": [
+    3,
+    17,
+    3.5,
+    7.7
+  ],
+  "detected_ocp": 16,
+  "highlight_target_ocp": 22,
+  "methods_target_ocp": 20,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

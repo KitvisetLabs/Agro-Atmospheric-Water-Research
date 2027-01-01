@@ -1,0 +1,23 @@
+{
+  "id": "AW-M01JS",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "ADESJO/FogQuest project team, Fermín Lara, Cameron Zywina, Pablo Osses",
+  "source": "https://cms.fogquest.org/projects/past-projects/dominican-republic/",
+  "publisher": "FogQuest Dominican Republic project description",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "sfc_l_m2_d": 2.5,
+  "sfc_months": 14,
+  "proposed_lfc_count": 40,
+  "proposed_winter_l_d": 5600,
+  "source_person_l_d": 15,
+  "eucaliptos_relative_increase_pct": 35,
+  "eucaliptos_months": 6,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

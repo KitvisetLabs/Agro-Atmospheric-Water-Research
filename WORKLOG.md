@@ -2891,3 +2891,12 @@ Four original machine evidence packets and two additional agricultural service p
 - [AW-M04JE](docs/AW_M04JE_KHOURY_LEBANON_ORGANIC_SCOPE.md) — original_machine; Science of the Total Environment 958:178108 DOI10.1016/j.scitotenv.2024.178108, author abstract; accepted null.
 - [AW-G03MQ](docs/AW_G03MQ_SAHA_BORO_SURVEY_WP_SCOPE.md) — special_applied_agriculture; Discover Agriculture 3:223, §2.1 and §3.3 Table4 discussion; accepted null.
 - [AW-G03MR](docs/AW_G03MR_NESTEL_PANGOLA_FARM_OUTPUT_SCOPE.md) — special_applied_agriculture; Journal of Agricultural Science 62(2):187–197, Cambridge extract; accepted null.
+
+### R248 — independent machine and applied agricultural source gates
+Four original machine evidence packets and two additional agricultural service packets, no duplication; separate evidence and acceptance null. R163/R226 corrections and all owner ethical links remain.
+- [AW-M01JS](docs/AW_M01JS_CRUZ_SANTANA_FOG_PROJECTION.md) — original_machine; FogQuest Dominican Republic project description; accepted null.
+- [AW-M02JU](docs/AW_M02JU_CALDERON_ACTIVE_PASSIVE_SCOPE.md) — original_machine; Verano de la Ciencia XXIX vol28, pp3–4 discussion/Fig3; accepted null.
+- [AW-M03JY](docs/AW_M03JY_KABEEL_WICK_GLASS_AREA_SCOPE.md) — original_machine; Environmental Engineering and Management Journal 14(10):2365–2372, abstract; accepted null.
+- [AW-M04JF](docs/AW_M04JF_KHOURY_STRASBOURG_PESTICIDE_SCOPE.md) — original_machine; Environmental Pollution 359:124564, indexed publisher abstract and methods; accepted null.
+- [AW-G03MS](docs/AW_G03MS_HOSSAIN_RICE_METER_COST_SCOPE.md) — special_applied_agriculture; Water 14(7):1056, §3.1 and §4.1; accepted null.
+- [AW-G03MT](docs/AW_G03MT_NESTEL_PANGOLA_ESTABLISHMENT_SCOPE.md) — special_applied_agriculture; Journal of Agricultural Science 62(2):179–186, indexed Cambridge extract; accepted null.

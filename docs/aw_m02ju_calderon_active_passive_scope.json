@@ -1,0 +1,23 @@
+{
+  "id": "AW-M02JU",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Calderón Nava, Castillo Zamudio, López Díaz, Linares López, Rojas Bedolla (2024)",
+  "source": "https://www.jovenesenlaciencia.ugto.mx/index.php/jovenesenlaciencia/es/article/download/4373/3854/14202#page=3",
+  "publisher": "Verano de la Ciencia XXIX vol28, pp3–4 discussion/Fig3",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "active_days": 21,
+  "initial_trial_days": 5,
+  "passive_start_delay_days": 7,
+  "failed_active_day": 17,
+  "peak_ml_day": 14,
+  "purchased_cost_mxn_approx": 300,
+  "passive_observed_ml": 0,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

@@ -1,0 +1,19 @@
+{
+  "id": "AW-M03JY",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Abd elnaby Kabeel (2015)",
+  "source": "https://www.eemj.icpm.tuiasi.ro/pdfs/vol14/no10/12_57_kabeel_12.pdf#page=1",
+  "publisher": "Environmental Engineering and Management Journal 14(10):2365–2372, abstract",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "max_l_glass_m2_d": 1.4,
+  "stipulated_glass_m2": 2,
+  "stipulated_qualified_fraction": 0.5,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

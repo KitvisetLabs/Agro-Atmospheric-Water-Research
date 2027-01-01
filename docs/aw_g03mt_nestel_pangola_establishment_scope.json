@@ -1,0 +1,23 @@
+{
+  "id": "AW-G03MT",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "B.L. Nestel (1964)",
+  "source": "https://doi.org/10.1017/S0021859600060792",
+  "publisher": "Journal of Agricultural Science 62(2):179–186, indexed Cambridge extract",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "nominal_gbp_acre": 30,
+  "favourable_gbp_acre": 20,
+  "difficult_lower_gbp_acre": 40,
+  "unit_acre_range": [
+    5,
+    10
+  ],
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

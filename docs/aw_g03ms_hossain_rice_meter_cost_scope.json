@@ -1,0 +1,32 @@
+{
+  "id": "AW-G03MS",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Mohammad Mobarak Hossain, Mohammad Rafiqul Islam (2022)",
+  "source": "https://doi.org/10.3390/w14071056",
+  "publisher": "Water 14(7):1056, §3.1 and §4.1",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "sites": [
+    "Feni",
+    "Chattogram"
+  ],
+  "awd_m3_ha": [
+    3873,
+    3382
+  ],
+  "cf_m3_ha": [
+    5152,
+    4454
+  ],
+  "awd_usd_ha": 393.25,
+  "cf_usd_ha": 513.5,
+  "reported_per_kg_savings_pct": 27,
+  "reported_mean_volume_savings_pct": 25.7,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "potability": null,
+  "actual_lcow": null
+}
