@@ -1,0 +1,41 @@
+{
+  "id": "AW-G03L0",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Motonori Tomitaka, Kazuto Misawa",
+  "source": "https://openjicareport.jica.go.jp/pdf/10504991_01.pdf#page=15",
+  "publisher": "JICA Technical Report MK-1 (March 1985), abstract ix–xi",
+  "rights": "Citation and independently calculated numeric facts only; no open reuse license verified.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "area_ha": [
+    18.1,
+    18.3
+  ],
+  "preparation_mm": [
+    270.3,
+    281.7
+  ],
+  "post_preparation_mm": [
+    800.5,
+    926.4
+  ],
+  "post_days": 104.625,
+  "rain_mm": 144.5,
+  "season_irrigation_mm": [
+    1070.8,
+    1208.1
+  ],
+  "difference_mm": 137.3,
+  "conditional_difference_l_rai": 219680,
+  "postirrigation_total_daily_mm": [
+    9.03225806451613,
+    10.235603345280765
+  ],
+  "reported_daily_mm": [
+    9.03,
+    10.24
+  ],
+  "awg_delivery": null,
+  "accepted": null
+}

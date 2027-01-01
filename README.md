@@ -2363,3 +2363,12 @@ Four original machine evidence packets and two additional agricultural service p
 - [AW-M04II](docs/AW_M04II_AIKAWA_PHASE_SPECIES_SCOPE.md) — original_machine; Atmospheric Environment 41(9), 1950–1959 (2007); accepted null.
 - [AW-G03KY](docs/AW_G03KY_CHAENGPUI_RICE_TOTAL_VS_IRRIGATION.md) — special_applied_agriculture; RID, Phitsanulok 2 dry-season AWD field report, Table 3 p6; accepted null.
 - [AW-G03KZ](docs/AW_G03KZ_ABRAHA_MIXED_GRASS_EVENT_DEPTH.md) — special_applied_agriculture; Agrosystems, Geosciences & Environment 8(3), e70204 (2025), §2.2; accepted null.
+
+### R226 — independent machine and applied agricultural source gates
+Four original machine evidence packets and two additional agricultural service packets, no duplication; separate evidence and acceptance null. R163 correction and historical discrepancies remain. Owner ethics methodology separate.
+- [AW-M01IW](docs/AW_M01IW_AZAD_BARLEY_AWN_FOG_AREA.md) — original_machine; Langmuir 31(48),13172–13179 (2015); accepted null.
+- [AW-M02IY](docs/AW_M02IY_BRANNSTROM_MIMIR_DAY_DENOMINATOR.md) — original_machine; Luleå MSc thesis 2009:037 CIV, §11.9 Fig109/Table20; accepted null.
+- [AW-M03JC](docs/AW_M03JC_BRASSARD_CARBON_PRESSURE_SCOPE.md) — original_machine; Advanced Sustainable Systems 8(1),2300309 (2024); accepted null.
+- [AW-M04IJ](docs/AW_M04IJ_YUE_SEA_FOG_MEAN_RATIO.md) — original_machine; Advances in Atmospheric Sciences 31(3),624–636 (2014), §3.1 Eq2; accepted null.
+- [AW-G03L0](docs/AW_G03L0_TOMITAKA_MAE_KLONG_PREPARATION.md) — special_applied_agriculture; JICA Technical Report MK-1 (March 1985), abstract ix–xi; accepted null.
+- [AW-G03L1](docs/AW_G03L1_SALETTE_PANGOLA_DRY_EVENT_DEPTH.md) — special_applied_agriculture; Les effets d’épandages d’azote importants et répétés sur Digitaria decumbens, printed pp136–138, trial1963–64; accepted null.

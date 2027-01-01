@@ -1,0 +1,23 @@
+{
+  "id": "AW-M02IY",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Erik Brännström, Pontus Sundberg, Johan Wenngren, Jenny Åhman",
+  "source": "https://www.diva-portal.org/smash/get/diva2%3A1021711/FULLTEXT01.pdf",
+  "publisher": "Luleå MSc thesis 2009:037 CIV, §11.9 Fig109/Table20",
+  "rights": "2008 Immerse Global copyright stated; factual citation only.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "test_h": 4,
+  "reported_l": 10.2,
+  "reported_power_kw": 1.2,
+  "tariff_usd_kwh": 0.16,
+  "reported_estimated_cost_usd_l": 0.45,
+  "day_assumption_h": 24,
+  "conditional_day_sec": 2.8235294117647056,
+  "conditional_day_cost": 0.4517647058823529,
+  "conditional_run_sec": 0.47058823529411764,
+  "conditional_run_cost": 0.07529411764705883,
+  "confirmed_test_volume_l": null,
+  "accepted": null
+}

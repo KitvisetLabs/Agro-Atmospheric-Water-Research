@@ -1,0 +1,22 @@
+{
+  "id": "AW-M01IW",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "M. A. K. Azad, Wilhelm Barthlott, Kerstin Koch",
+  "source": "https://doi.org/10.1021/acs.langmuir.5b02430",
+  "publisher": "Langmuir 31(48),13172–13179 (2015)",
+  "rights": "Citation and independently calculated numeric facts only; no open reuse license verified.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "abstract": "https://pubmed.ncbi.nlm.nih.gov/26561871/",
+  "water_ug_cm2": 563.7,
+  "spread_ug_cm2": 23.2,
+  "window_min": 10,
+  "conditional_g_m2_h": 33.822,
+  "conditional_spread_g_m2_h": 1.392,
+  "adv_deg": 16,
+  "rec_deg": 9,
+  "angle_diff_deg": 7,
+  "field_rate": null,
+  "accepted": null
+}

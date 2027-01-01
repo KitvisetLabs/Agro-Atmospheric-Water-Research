@@ -1,0 +1,21 @@
+{
+  "id": "AW-M03JC",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "David Brassard, Seyedemad Alavitabari, Wendell Raphael, Richard Boudreault, Pierre-Luc Girard-Lauriaut, Jason Robert Tavares",
+  "source": "https://doi.org/10.1002/adsu.202300309",
+  "publisher": "Advanced Sustainable Systems 8(1),2300309 (2024)",
+  "rights": "PolyPublie published version CC BY-NC-ND https://publications.polymtl.ca/56758/ ; factual analysis only.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "old_gg": 0.14,
+  "new_gg": 0.47,
+  "abstract_old_rel_pressure_pct": 90,
+  "conclusion_old_rel_pressure_pct": 95,
+  "new_rel_pressure_pct": 95,
+  "conditional_ratio": 3.3571428571428568,
+  "delta_gg": 0.33,
+  "matched_pressure_old": null,
+  "condensed_water": null,
+  "accepted": null
+}
