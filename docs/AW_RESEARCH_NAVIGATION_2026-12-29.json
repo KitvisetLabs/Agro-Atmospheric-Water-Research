@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "0c6addd70f475322160084ae07f39b257df47e4d",
-  "coverage": "1695 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "b694e598a082095345b5089f0240aa4e89203437",
+  "coverage": "1701 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -21175,6 +21175,84 @@
       ],
       "scripts": [
         "scripts/aw_g03pr_pangola_weed_competition_density_control.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01LF",
+      "program": "AW-M01",
+      "document": "docs/AW_M01LF_Galapagos_Fog_Versus_Mixed_Yield.md",
+      "records": [
+        "docs/aw_m01lf_galapagos_fog_versus_mixed_yield.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01lf_galapagos_fog_versus_mixed_yield.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02LH",
+      "program": "AW-M02",
+      "document": "docs/AW_M02LH_Closed_Coolant_Loop_Meter_Boundary.md",
+      "records": [
+        "docs/aw_m02lh_closed_coolant_loop_meter_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02lh_closed_coolant_loop_meter_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03LL",
+      "program": "AW-M03",
+      "document": "docs/AW_M03LL_Capture_Footprint_Release_Balance.md",
+      "records": [
+        "docs/aw_m03ll_capture_footprint_release_balance.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03ll_capture_footprint_release_balance.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04KS",
+      "program": "AW-M04",
+      "document": "docs/AW_M04KS_Fog_Sulfur_And_Carbonyl_Unpaired_Maxima.md",
+      "records": [
+        "docs/aw_m04ks_fog_sulfur_and_carbonyl_unpaired_maxima.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04ks_fog_sulfur_and_carbonyl_unpaired_maxima.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03PS",
+      "program": "AW-G03",
+      "document": "docs/AW_G03PS_Rice_Baseline_Soil_Trend_Scope.md",
+      "records": [
+        "docs/aw_g03ps_rice_baseline_soil_trend_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03ps_rice_baseline_soil_trend_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03PT",
+      "program": "AW-G03",
+      "document": "docs/AW_G03PT_Pangola_Cutting_Interval_Confound.md",
+      "records": [
+        "docs/aw_g03pt_pangola_cutting_interval_confound.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03pt_pangola_cutting_interval_confound.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -61275,6 +61353,185 @@
         "actual_lcow"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01lf_galapagos_fog_versus_mixed_yield.json",
+      "blob": "442fc6e7569279a38e8388a09f97ed2e4659f5ff",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "sfc35_mixed_l_m2_day",
+        "sfc50_mixed_l_m2_day",
+        "sfc35_model_fog_mm_day",
+        "sfc50_model_fog_mm_day",
+        "mixed_relative_uplift",
+        "model_relative_uplift",
+        "sfc50_total_l",
+        "sfc35_total_l",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02lh_closed_coolant_loop_meter_boundary.json",
+      "blob": "f4c1dbb1427f9ad300f8b9c5a1275652767eec21",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "fictional_coolant_circulated_l",
+        "fictional_condensate_l",
+        "fictional_chiller_kwh",
+        "fictional_loop_pump_kwh",
+        "fictional_other_kwh",
+        "conditional_total_kwh",
+        "chiller_only_kwh_l",
+        "whole_boundary_kwh_l",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03ll_capture_footprint_release_balance.json",
+      "blob": "894d6929844ffe9f2752380496b4c2d4e8491486",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "fictional_footprint_m2",
+        "fictional_capture_kg",
+        "fictional_retained_kg",
+        "fictional_release_kg",
+        "fictional_loss_kg",
+        "fictional_condensed_kg",
+        "capture_kg_m2_day",
+        "condensed_kg_m2_day",
+        "conditional_recovery_fraction",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04ks_fog_sulfur_and_carbonyl_unpaired_maxima.json",
+      "blob": "64fb8bc9c98decf78574d867aa6f87ede324d35d",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "bakersfield_siv_max_mmol_l",
+        "formaldehyde_max_mmol_l",
+        "conditional_ratio_maxima",
+        "as_s_g_mol",
+        "conditional_s_mg_l",
+        "conditional_formaldehyde_mg_l",
+        "paired_ratio",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03ps_rice_baseline_soil_trend_scope.json",
+      "blob": "40c443871a4e654aa0667ca88137a839d5983910",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "baseline_sites",
+        "repeat_fields",
+        "repeat_decrease",
+        "repeat_increase",
+        "repeat_no_change",
+        "conditional_decrease_fraction",
+        "conditional_increase_fraction",
+        "conditional_no_change_fraction",
+        "reported_years_p",
+        "reported_concentration_p",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03pt_pangola_cutting_interval_confound.json",
+      "blob": "09d8bd785b37458b63e9f00dce9feb633239b5e0",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "pangola_annual_dm_t_ha",
+        "interval_weeks",
+        "relative_6_vs_3",
+        "relative_12_vs_6",
+        "relative_12_vs_3",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -66371,7 +66628,25 @@
     "scripts/aw_g03pq_rice_tissue_concentration_range_scope.test.mjs": "14371bb84b272ef585494cbc9388dedda57c0a1e",
     "docs/aw_g03pr_pangola_weed_competition_density_control.json": "d3b714150808879174fef758482edb7f35c73dc3",
     "docs/AW_G03PR_Pangola_Weed_Competition_Density_Control.md": "542648021f856c5f9c2adb1e9b525af84cb0c8f7",
-    "scripts/aw_g03pr_pangola_weed_competition_density_control.test.mjs": "33b6ae5c68212ea5bdc260e20c0b27a7cc738ca7"
+    "scripts/aw_g03pr_pangola_weed_competition_density_control.test.mjs": "33b6ae5c68212ea5bdc260e20c0b27a7cc738ca7",
+    "docs/aw_m01lf_galapagos_fog_versus_mixed_yield.json": "442fc6e7569279a38e8388a09f97ed2e4659f5ff",
+    "docs/AW_M01LF_Galapagos_Fog_Versus_Mixed_Yield.md": "635d2a1537028e6a8fe44f2cbeeaf8e916ce8e88",
+    "scripts/aw_m01lf_galapagos_fog_versus_mixed_yield.test.mjs": "6ae800fd01338be42732e50d8a2bfbff2137dc07",
+    "docs/aw_m02lh_closed_coolant_loop_meter_boundary.json": "f4c1dbb1427f9ad300f8b9c5a1275652767eec21",
+    "docs/AW_M02LH_Closed_Coolant_Loop_Meter_Boundary.md": "dd96e3ed7964d6275f272895caffcded2f84b261",
+    "scripts/aw_m02lh_closed_coolant_loop_meter_boundary.test.mjs": "449f5d96afcaacfcaa19fc1a62c0c1e506ed0b1c",
+    "docs/aw_m03ll_capture_footprint_release_balance.json": "894d6929844ffe9f2752380496b4c2d4e8491486",
+    "docs/AW_M03LL_Capture_Footprint_Release_Balance.md": "02c44cc1cabed6927c107d67af12ecc489d29771",
+    "scripts/aw_m03ll_capture_footprint_release_balance.test.mjs": "9eb96d0cdc688e84d851c0e8ec92df0ad6571c83",
+    "docs/aw_m04ks_fog_sulfur_and_carbonyl_unpaired_maxima.json": "64fb8bc9c98decf78574d867aa6f87ede324d35d",
+    "docs/AW_M04KS_Fog_Sulfur_And_Carbonyl_Unpaired_Maxima.md": "078f64449947fd6e1b5bfaee68593a79cf33bb3e",
+    "scripts/aw_m04ks_fog_sulfur_and_carbonyl_unpaired_maxima.test.mjs": "9dafeb73bfe56abb9850da80a1cc2699d2b175cb",
+    "docs/aw_g03ps_rice_baseline_soil_trend_scope.json": "40c443871a4e654aa0667ca88137a839d5983910",
+    "docs/AW_G03PS_Rice_Baseline_Soil_Trend_Scope.md": "93de0a0817213cc4551cd81bceb9dcc0e59ec55f",
+    "scripts/aw_g03ps_rice_baseline_soil_trend_scope.test.mjs": "da6d0f16babb98339aae2ff664981ff76fc0c8c1",
+    "docs/aw_g03pt_pangola_cutting_interval_confound.json": "09d8bd785b37458b63e9f00dce9feb633239b5e0",
+    "docs/AW_G03PT_Pangola_Cutting_Interval_Confound.md": "bc47fcb2ca0f484f0f9ef2bf9c1155c9c34c860b",
+    "scripts/aw_g03pt_pangola_cutting_interval_confound.test.mjs": "6be3574aec91c9c805cbf6df036f9ac4c2853c98"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -68195,6 +68470,19 @@
     "special_applied_agriculture": [
       "AW-G03PQ",
       "AW-G03PR"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r287": {
+    "original_machine": [
+      "AW-M01LF",
+      "AW-M02LH",
+      "AW-M03LL",
+      "AW-M04KS"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03PS",
+      "AW-G03PT"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
