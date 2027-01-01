@@ -1,0 +1,33 @@
+{
+  "id": "AW-G03PD",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "A. S. Whitney",
+  "source": "https://www.ctahr.hawaii.edu/oc/freepubs/pdf/DP-28.pdf#page=43",
+  "publisher": "University Hawaii Agricultural Experiment Station author abstract compilation, Agronomy Journal 1974 66:334–336 DOI10.2134/agronj1974.00021962006600020044x",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-02 ICT",
+  "partition": "special_applied_agriculture",
+  "sample_square_cm": 28,
+  "sample_area_m2": 0.0784,
+  "readings_min": 7.5,
+  "source_sample_counts_2cm": [
+    8,
+    9
+  ],
+  "source_sample_count_3cm": 4,
+  "source_r_squared": 0.94,
+  "synthetic_plot_n": 10,
+  "synthetic_minutes_2cm": [
+    10.666666666666666,
+    12
+  ],
+  "synthetic_minutes_3cm": 5.333333333333333,
+  "species_slope_equal": false,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

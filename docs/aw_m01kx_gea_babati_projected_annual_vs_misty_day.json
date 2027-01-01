@@ -1,0 +1,29 @@
+{
+  "id": "AW-M01KX",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "GEA Group, project sponsor reporting Viva con Agua collaboration, Sustainability Report 2022",
+  "source": "https://www.gea.com/-/media/sustainability/sustainability-report-2022-de.pdf#page=63",
+  "publisher": "GEA sponsor report p63 (German; English corporate report equivalent)",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-02 ICT",
+  "partition": "original_machine",
+  "area_m2": 54,
+  "projected_annual_m3": 51,
+  "misty_day_l": [
+    300,
+    600
+  ],
+  "conditional_misty_days": [
+    85,
+    170
+  ],
+  "conditional_calendar_l_m2_day": 2.5875190258751903,
+  "measured_annual_l": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

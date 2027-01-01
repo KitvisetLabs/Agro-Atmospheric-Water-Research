@@ -1,0 +1,26 @@
+{
+  "id": "AW-M04KK",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Boshi Kang, Shuxian Fan, Yue Zhang, Hao Li and Yu Sun",
+  "source": "https://pubs.cstam.org.cn/article/doi/10.11676/qxxb2017.022",
+  "publisher": "Acta Meteorologica Sinica 2017 DOI10.11676/qxxb2017.022 author abstract",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-02 ICT",
+  "partition": "original_machine",
+  "ph_range": [
+    2.7,
+    6.9
+  ],
+  "delta_ph": 4.2,
+  "activity_ratio": 15848.93192461114,
+  "events": 2,
+  "water_sample_stage": "three stage fog droplet sample",
+  "cohort_independent_of_other_nanjing_reports": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

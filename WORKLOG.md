@@ -3170,3 +3170,12 @@ Four original machine source packets and two additional agricultural service pac
 - [AW-M04KJ](docs/AW_M04KJ_YIN_2013_FOG_EVENT_ORGANIC_VARIABILITY.md) — original_machine; Journal of Environmental Sciences 25 (2013)1824–1832 DOI10.1016/S1001-0742(12)60230-7; accepted null.
 - [AW-G03PA](docs/AW_G03PA_HSU_2012_RICE_GRAIN_CONCENTRATION_SCOPE.md) — special_applied_agriculture; Chemosphere86(2012)606–613 DOI10.1016/j.chemosphere.2011.10.029; accepted null.
 - [AW-G03PB](docs/AW_G03PB_WHITNEY_1969_PANGOLA_RAINFALL_CONFOUND.md) — special_applied_agriculture; Hawaii Agricultural Experiment Station abstract compilation of Agronomy Journal61(1969)577–581 DOI10.2134/agronj1969.00021962006100040029x; accepted null.
+
+### R279 — independent machine and applied agricultural source gates
+Four original machine source packets and two additional agricultural service packets; separate evidence and acceptance null. R163/R226 corrections, G03EK, owner ethics links and historical discrepancy holds retained. R271 Rosenthal/Burkard unresolved; R272/R273 Suau original laboratory report inaccessible; R276 Chou Table3/prose and Rivera acre/cuerda scope held unchanged.
+- [AW-M01KX](docs/AW_M01KX_GEA_BABATI_PROJECTED_ANNUAL_VS_MISTY_DAY.md) — original_machine; GEA sponsor report p63 (German; English corporate report equivalent); accepted null.
+- [AW-M02KZ](docs/AW_M02KZ_OTANICAR_CONDENSER_AUXILIARY_ENERGY_BOUNDARY.md) — original_machine; US12151195B2 published 2024-11-26, Figs 1–4 description; accepted null.
+- [AW-M03LD](docs/AW_M03LD_LEHKY_LAB_YIELD_VS_THEORETICAL_CEILING.md) — original_machine; WO2012069901A1 publication 2012-05-31; laboratory claim and theoretical calculation; accepted null.
+- [AW-M04KK](docs/AW_M04KK_KANG_NANJING_LOG_PH_SPREAD.md) — original_machine; Acta Meteorologica Sinica 2017 DOI10.11676/qxxb2017.022 author abstract; accepted null.
+- [AW-G03PC](docs/AW_G03PC_RAHMAN_RICE_GRAIN_FRACTION_WATER_QUALITY_CONTROL.md) — special_applied_agriculture; Chemosphere 2007 DOI10.1016/j.chemosphere.2007.05.044 author abstract; accepted null.
+- [AW-G03PD](docs/AW_G03PD_WHITNEY_PANGOLA_FOLIAGE_SAMPLING_CONTROL.md) — special_applied_agriculture; University Hawaii Agricultural Experiment Station author abstract compilation, Agronomy Journal 1974 66:334–336 DOI10.2134/agronj1974.00021962006600020044x; accepted null.

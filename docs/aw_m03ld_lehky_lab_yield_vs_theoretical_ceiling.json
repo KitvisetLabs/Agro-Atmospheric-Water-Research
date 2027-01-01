@@ -1,0 +1,23 @@
+{
+  "id": "AW-M03LD",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Pavel Lehky",
+  "source": "https://patents.google.com/patent/WO2012069901A1/en",
+  "publisher": "WO2012069901A1 publication 2012-05-31; laboratory claim and theoretical calculation",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-02 ICT",
+  "partition": "original_machine",
+  "author_theory_l_10h": 14.4,
+  "author_lab_l_10h": 7.8,
+  "conditional_ratio": 0.5416666666666666,
+  "conditional_gap_l": 6.6,
+  "actual_matched_energy": null,
+  "actual_matched_area": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}
