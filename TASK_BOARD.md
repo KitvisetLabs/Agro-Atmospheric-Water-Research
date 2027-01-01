@@ -2348,3 +2348,12 @@ Four original machine evidence packets and two additional agricultural service p
 - [AW-M04IT](docs/AW_M04IT_VANDECAR_FOG_PHOSPHORUS_MASS_SCOPE.md) — original_machine; JGR Biogeosciences 120:2493–2504, abstract; accepted null.
 - [AW-G03LU](docs/AW_G03LU_BUN_CARDI_RICE_WATER_BALANCE_RESIDUAL.md) — special_applied_agriculture; Techno-Science Research Journal 2:17–24, Tables3–4 pp21–22 and abstract; accepted null.
 - [AW-G03LV](docs/AW_G03LV_CARO_COSTAS_IRRIGATED_PANGOLA_OUTPUT_CONTEXT.md) — special_applied_agriculture; Journal of Agriculture of the University of Puerto Rico 45(1):32–36; author abstract; accepted null.
+
+### R237 — independent machine and applied agricultural source gates
+Four original machine evidence packets and two additional agricultural service packets, no duplication; separate evidence and acceptance null. R163/R226 corrections and all owner ethical links remain.
+- [AW-M01JH](docs/AW_M01JH_SCHEMENAUER_ATITLAN_MIXED_FOG_RAIN.md) — original_machine; FogQuest Interim Report, Lake Atitlán, p5 monthly averages and rain discussion; accepted null.
+- [AW-M02JJ](docs/AW_M02JJ_AMAN_COASTAL_TEC_PEAK_RATE.md) — original_machine; Universitas Hasanuddin Skripsi thesis abstract; accepted null.
+- [AW-M03JN](docs/AW_M03JN_KUMAR_COMPOSITE_PEAK_ADSORPTION_VS_DAY.md) — original_machine; International Journal of Ambient Energy 40(4):343–349, abstract and author full-text conclusion; accepted null.
+- [AW-M04IU](docs/AW_M04IU_ADZUHATA_FOG_ION_SELECTION_SCOPE.md) — original_machine; International Journal of the Society of Materials Engineering for Resources 9:23–27, primary indexed methods p23; accepted null.
+- [AW-G03LW](docs/AW_G03LW_OH_KOREA_RICE_WATER_DENOMINATOR.md) — special_applied_agriculture; Agriculture 15(21):2238, abstract and §§2.2,3 Figure7 discussion; accepted null.
+- [AW-G03LX](docs/AW_G03LX_JONES_PANGOLA_DRY_MOIST_SITE_COMPOSITION.md) — special_applied_agriculture; Tropical Grasslands 16:118–127, visually confirmed p121; accepted null.

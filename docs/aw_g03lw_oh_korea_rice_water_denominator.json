@@ -1,0 +1,27 @@
+{
+  "id": "AW-G03LW",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "SeungKa Oh and Young-Son Cho (2025)",
+  "source": "https://doi.org/10.3390/agriculture15212238",
+  "publisher": "Agriculture 15(21):2238, abstract and §§2.2,3 Figure7 discussion",
+  "rights": "Open access CC BY article; citation and independently derived arithmetic only.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "cf_reported_mm": 304,
+  "reported_reduction_2md2_pct": 61.8,
+  "reported_reduction_4md2_pct": 64.5,
+  "conditional_2md2_mm": 116.128,
+  "conditional_4md2_mm": 107.92,
+  "conditional_2md2_l_rai": 185804.8,
+  "conditional_4md2_l_rai": 172672,
+  "rai_m2": 1600,
+  "grain_2md2_t_ha": [
+    5.85,
+    5.74,
+    5.38
+  ],
+  "water_definition": "effective rainfall plus irrigation",
+  "actual_local_irrigation_l": null,
+  "accepted": null
+}

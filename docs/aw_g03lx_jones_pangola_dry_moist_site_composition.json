@@ -1,0 +1,29 @@
+{
+  "id": "AW-G03LX",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "R. M. Jones (1982)",
+  "source": "https://www.tropicalgrasslands.info/public/journals/4/Historic/Tropical%20Grasslands%20Journal%20archive/PDFs/Vol_16_1982/Vol_16_03_82_pp118_127.pdf#page=4",
+  "publisher": "Tropical Grasslands 16:118–127, visually confirmed p121",
+  "rights": "Citation and independently derived factual arithmetic only; redistribution rights unverified.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "dry_site_pangola_share_pct": [
+    25,
+    2
+  ],
+  "moist_site_pangola_share_pct": [
+    78,
+    65
+  ],
+  "years": [
+    1973,
+    1977
+  ],
+  "dry_relative_remaining": 0.08,
+  "moist_relative_remaining": 0.8333333333333334,
+  "dry_change_pp": -23,
+  "moist_change_pp": -13,
+  "actual_crop_water_volume_l": null,
+  "accepted": null
+}

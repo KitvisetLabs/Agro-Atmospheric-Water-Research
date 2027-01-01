@@ -1,0 +1,25 @@
+{
+  "id": "AW-M04IU",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Tetsuya Adzuhata, Tomoko Okamura, Junko Inotsume, Ryoei Kikuchi, Toru Ozeki, Masahiro Kajikawa, Nobuaki Ogawa (2001)",
+  "source": "https://doi.org/10.5188/ijsmer.9.23",
+  "publisher": "International Journal of the Society of Materials Engineering for Resources 9:23–27, primary indexed methods p23",
+  "rights": "Citation and independently derived factual arithmetic only; redistribution rights unverified.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "fog_total": 95,
+  "fog_selected": 59,
+  "rain_total": 135,
+  "rain_selected": 45,
+  "ion_balance_window": [
+    0.83,
+    1.2
+  ],
+  "fog_selected_fraction": 0.6210526315789474,
+  "rain_selected_fraction": 0.3333333333333333,
+  "fog_excluded": 36,
+  "rain_excluded": 90,
+  "actual_safety_pass": null,
+  "accepted": null
+}

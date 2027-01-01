@@ -1,0 +1,21 @@
+{
+  "id": "AW-M03JN",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Manoj Kumar, Avadhesh Yadav, Neeraj Mehla (2017 online/2019 issue)",
+  "source": "https://doi.org/10.1080/01430750.2017.1392350",
+  "publisher": "International Journal of Ambient Energy 40(4):343–349, abstract and author full-text conclusion",
+  "rights": "Citation and independently derived factual arithmetic only; redistribution rights unverified.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "collector_area_m2": 0.36,
+  "reported_salt_concentration_pct": 37,
+  "best_water_ml_kg_day": 130,
+  "peak_adsorption_kg_h": 0.079744,
+  "conditional_one_kg_l_day": 0.13,
+  "conditional_10kg_l_day": 1.3,
+  "hypothetical_hours_peak": 24,
+  "conditional_peak_adsorbed_kg": 1.913856,
+  "actual_recovery_fraction": null,
+  "accepted": null
+}

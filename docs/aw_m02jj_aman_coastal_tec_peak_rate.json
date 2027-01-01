@@ -1,0 +1,26 @@
+{
+  "id": "AW-M02JJ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "A. Ardi Aman (2023; repository record)",
+  "source": "https://repository.unhas.ac.id/id/eprint/32244/",
+  "publisher": "Universitas Hasanuddin Skripsi thesis abstract",
+  "rights": "Citation and independently derived factual arithmetic only; redistribution rights unverified.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "reported_ml_h": 7.7,
+  "rh_pct": 82.6,
+  "hypothetical_hours": [
+    1,
+    8,
+    24
+  ],
+  "conditional_l": [
+    0.0077,
+    0.0616,
+    0.1848
+  ],
+  "observed_day_l": null,
+  "actual_wall_energy_kwh": null,
+  "accepted": null
+}

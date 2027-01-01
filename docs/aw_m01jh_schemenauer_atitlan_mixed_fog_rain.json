@@ -1,0 +1,48 @@
+{
+  "id": "AW-M01JH",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Robert Schemenauer, Juan Luis García, Virginia Carter (3 Nov 2004)",
+  "source": "https://www.fogquest.org/wp-content/uploads/2015/08/Guatemala_Interim_Report.pdf#page=5",
+  "publisher": "FogQuest Interim Report, Lake Atitlán, p5 monthly averages and rain discussion",
+  "rights": "Citation and independently derived factual arithmetic only; redistribution rights unverified.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "months": [
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun",
+    "Jul",
+    "Aug"
+  ],
+  "rey_monthly_l_m2_day": [
+    2.09,
+    0.7,
+    11.71,
+    3.47,
+    5.16,
+    4.46,
+    3.21
+  ],
+  "trampas_monthly_l_m2_day": [
+    3.43,
+    3.93,
+    2.74,
+    3.68,
+    null,
+    4.98,
+    2.76
+  ],
+  "printed_rey": 4.4,
+  "printed_trampas": 3.58,
+  "rey_unweighted_mean": 4.4,
+  "trampas_nonmissing_mean": 3.586666666666667,
+  "trampas_zero_fill_mean": 3.0742857142857143,
+  "mixed_best_site_l_m2_day": 4,
+  "hypothetical_lfc_m2": 40,
+  "conditional_lfc_l_day": 160,
+  "actual_fog_only_fraction": null,
+  "accepted": null
+}
