@@ -1,0 +1,31 @@
+{
+  "id": "AW-M02IL",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "S. B. Yusoff and M. A. Rafizat",
+  "source": "https://doi.org/10.1007/978-3-030-92964-0_22",
+  "publisher": "Advanced Structured Materials 162, pp223–232 (2022), §22.3 and Fig22.8 p231",
+  "rights": "Factual paraphrase and original arithmetic only; reuse license not confirmed.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "figure_approx_ml": [
+    0,
+    6,
+    7,
+    9,
+    7,
+    7,
+    6,
+    7,
+    8,
+    8,
+    7,
+    7
+  ],
+  "elapsed_h": 11,
+  "reported_average_ml_h_approx": 7,
+  "conditional_total_ml": 79,
+  "energy_meter": null,
+  "finished_water_quality": null,
+  "accepted": null
+}

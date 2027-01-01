@@ -1,0 +1,19 @@
+{
+  "id": "AW-M03IP",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Yijie Duan, Yifu Gao, Zetao Ren, Yehui Li, Zhichun Si, Hongda Du, Yanbing He, Dong Zhou, Wei Lv and Feiyu Kang",
+  "source": "https://doi.org/10.1016/j.apsusc.2024.159884",
+  "publisher": "Applied Surface Science 660:159884 (2024), publisher author abstract",
+  "rights": "Factual paraphrase and original arithmetic only; reuse license not confirmed.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "lab_uptake_g_g": 1.5,
+  "lab_absorb_h": 4,
+  "lab_desorb_h": 1.5,
+  "rh_pct": 60,
+  "outdoor_uptake_g_g_day": 5.12,
+  "cycles": 10,
+  "tank_recovery_g_g": null,
+  "accepted": null
+}

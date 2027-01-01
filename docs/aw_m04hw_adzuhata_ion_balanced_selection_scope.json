@@ -1,0 +1,24 @@
+{
+  "id": "AW-M04HW",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "T. Adzuhata, J. Inotsume, T. Okamura, R. Kikuchi, T. Ozeki, M. Kajikawa and N. Ogawa",
+  "source": "https://doi.org/10.2116/analsci.17.71",
+  "publisher": "Analytical Sciences 17(1):71–76 (2001), Table1 p72 and Methods",
+  "rights": "Factual paraphrase and original arithmetic only; reuse license not confirmed.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "fog_total": 95,
+  "rain_total": 135,
+  "fog_factor_n": 59,
+  "rain_factor_n": 45,
+  "ion_balance_range": [
+    0.83,
+    1.2
+  ],
+  "mokkodake_fog_h_ueq_l": 35.3,
+  "mokkodake_rain_h_ueq_l": 6.9,
+  "matched_rain_n": 13,
+  "qualified_water": null,
+  "accepted": null
+}

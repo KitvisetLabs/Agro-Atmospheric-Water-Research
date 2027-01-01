@@ -1,0 +1,17 @@
+{
+  "id": "AW-M01IJ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Yating Ji, Weifeng Yang, Xiaoyan Li, Keru Hou, Peibo Du, Hong Zhao, Zhuizhui Fan, Bi Xu and Zaisheng Cai",
+  "source": "https://doi.org/10.1002/smll.202304037",
+  "publisher": "Small 19(46):2304037 (2023), indexed author/publisher abstract",
+  "rights": "Factual paraphrase and original arithmetic only; reuse license not confirmed.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "reported_numeric": 1538.4,
+  "printed_unit": "mg h cm^-2",
+  "conditional_if_per_hour_kg_m2_h": 15.384,
+  "unit_verified": false,
+  "area_scope": null,
+  "accepted": null
+}

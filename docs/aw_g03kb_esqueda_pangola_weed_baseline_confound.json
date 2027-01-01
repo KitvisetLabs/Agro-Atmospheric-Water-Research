@@ -1,0 +1,33 @@
+{
+  "id": "AW-G03KB",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Valentín Alberto Esqueda-Esquivel and Oscar Hugo Tosquy-Valle",
+  "source": "https://doi.org/10.15517/am.v18i1.5031",
+  "publisher": "Agronomía Mesoamericana 18(1):1–10 (2007), Cuadro7 p7 and methods",
+  "rights": "Factual paraphrase and original arithmetic only; reuse license not confirmed.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "manual_t_dm_ha": [
+    2.49,
+    3.7,
+    3.58,
+    4.78
+  ],
+  "untreated_t_dm_ha": [
+    0.86,
+    1.05,
+    2.38,
+    2.33
+  ],
+  "table_days": [
+    45,
+    80,
+    143,
+    178
+  ],
+  "methods_final_day": 179,
+  "final_significant": false,
+  "water_applied_l": null,
+  "accepted": null
+}

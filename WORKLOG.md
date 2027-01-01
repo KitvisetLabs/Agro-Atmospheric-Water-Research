@@ -2574,3 +2574,12 @@ Four original machine evidence packets and two additional agricultural service p
 - [AW-M04HV](docs/AW_M04HV_HOSONO_PH_LOG_SCALE_QUALITY_BOUNDARY.md) — original_machine; Bulletin of the Chemical Society of Japan 67(2):368–374 (1994), publisher primary abstract; accepted null.
 - [AW-G03JY](docs/AW_G03JY_JUNHAMAKASIT_RICE_INTEGRATED_BASELINE_SERVICE.md) — special_applied_agriculture; Area Based Development Research Journal 17(4):261–284 (2025), ThaiJO primary abstract; accepted null.
 - [AW-G03JZ](docs/AW_G03JZ_FORDE_PANGOLA_MATCHED_SECOND_SEASON.md) — special_applied_agriculture; New Zealand Journal of Agricultural Research 19(2):135–142 (1976), primary Table2 p137 and Table3 p138; accepted null.
+
+### R213 — independent machine and applied agricultural source gates
+Four original machine evidence packets and two additional agricultural service packets, no duplication; each retains separate evidence and acceptance null. R163 correction and historical discrepancies remain.
+- [AW-M01IJ](docs/AW_M01IJ_JI_FABRIC_TIME_UNIT_HOLD.md) — original_machine; Small 19(46):2304037 (2023), indexed author/publisher abstract; accepted null.
+- [AW-M02IL](docs/AW_M02IL_YUSOFF_HOURLY_FIGURE_RUNTIME_SCOPE.md) — original_machine; Advanced Structured Materials 162, pp223–232 (2022), §22.3 and Fig22.8 p231; accepted null.
+- [AW-M03IP](docs/AW_M03IP_DUAN_BILAYER_UPTAKE_CYCLE_BOUNDARY.md) — original_machine; Applied Surface Science 660:159884 (2024), publisher author abstract; accepted null.
+- [AW-M04HW](docs/AW_M04HW_ADZUHATA_ION_BALANCED_SELECTION_SCOPE.md) — original_machine; Analytical Sciences 17(1):71–76 (2001), Table1 p72 and Methods; accepted null.
+- [AW-G03KA](docs/AW_G03KA_NONAY_RICE_THREE_SEASON_TOTAL_INPUT.md) — special_applied_agriculture; Agriculture and Natural Resources 59:590311 (2025), p12 Fig6A and text; accepted null.
+- [AW-G03KB](docs/AW_G03KB_ESQUEDA_PANGOLA_WEED_BASELINE_CONFOUND.md) — special_applied_agriculture; Agronomía Mesoamericana 18(1):1–10 (2007), Cuadro7 p7 and methods; accepted null.

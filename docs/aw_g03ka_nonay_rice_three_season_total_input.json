@@ -1,0 +1,29 @@
+{
+  "id": "AW-G03KA",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Jerico Nonay (title header; running header Noynay), Cattleya Chutteang, Jamnian Chompoo, Tossapon Pornprom and Chanate Malumpong",
+  "source": "https://doi.org/10.34044/j.anres.2025.59.3.11",
+  "publisher": "Agriculture and Natural Resources 59:590311 (2025), p12 Fig6A and text",
+  "rights": "Primary PDF CC BY-NC-ND 4.0; citation/factual values and independent arithmetic only, no figures or derivatives.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "seasons": [
+    "DS2023",
+    "WS2023",
+    "DS2024"
+  ],
+  "cf_m3_ha": [
+    6435,
+    7175,
+    6960
+  ],
+  "awd_m3_ha": [
+    5085,
+    5800,
+    5785
+  ],
+  "water_scope": "irrigation plus rain",
+  "actual_awg_l": null,
+  "accepted": null
+}
