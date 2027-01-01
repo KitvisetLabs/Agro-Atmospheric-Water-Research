@@ -1,0 +1,29 @@
+{
+  "id": "AW-M02JR",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Kevin Mosqueira-Moreno, Gabriela Sánchez-Vilela, Yonathan Yalle-Teran, Luis Vásquez-Ramírez (2025)",
+  "source": "https://laccei.org/LACCEI2025-Mexico/full-papers/Contribution_1325_final_a.pdf#page=7",
+  "publisher": "LACCEI DOI 10.18687/LACCEI2025.1.1.1325 Tables III–V and results",
+  "rights": "Citation and independently derived factual arithmetic only; redistribution rights unverified.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "n": 50,
+  "mean_water_ml": 0.66,
+  "water_sd_ml": 0.186,
+  "reported_max_4h_ml": 7.3,
+  "reported_r": 0.752,
+  "reported_r_squared": 0.566,
+  "conditional_sum_ml": 33,
+  "rh_coef_ml_per_pp": 0.02,
+  "rh_ci": [
+    0.014,
+    0.026
+  ],
+  "temperature_coef_ml_per_c": 0.005,
+  "temperature_p": 0.54,
+  "methods_interval_min": 20,
+  "template_interval_min": 30,
+  "qualified_l": null,
+  "accepted": null
+}

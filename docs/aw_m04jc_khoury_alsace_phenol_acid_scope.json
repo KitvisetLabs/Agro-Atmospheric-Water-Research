@@ -1,0 +1,33 @@
+{
+  "id": "AW-M04JC",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Dani Khoury, Maurice Millet, Yasmine Jabali, Olivier Delhomme (2024)",
+  "source": "https://www.mdpi.com/2073-4433/15/10/1240",
+  "publisher": "Atmosphere DOI 10.3390/atmos15101240 §§2.1,3.1–3.2",
+  "rights": "Open-access article; citation and independently derived factual arithmetic only.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "samples": 42,
+  "target_phenols": 64,
+  "target_organic_acids": 38,
+  "volume_ml_range": [
+    25,
+    248
+  ],
+  "site_average_phenols_ug_l": [
+    35.8,
+    31.7,
+    26.6,
+    24.8
+  ],
+  "site_order": [
+    "Strasbourg",
+    "Cronenbourg",
+    "Geispolsheim",
+    "Erstein"
+  ],
+  "conditional_site_ratio": 1.443548387096774,
+  "qualified_l": null,
+  "accepted": null
+}

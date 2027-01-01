@@ -2864,3 +2864,12 @@ Four original machine evidence packets and two additional agricultural service p
 - [AW-M04JB](docs/AW_M04JB_ZHU_NANJING_SAMPLE_VOLUME_AND_ION_LOAD.md) — original_machine; China Environmental Science 40(8):3342–3351 Table 1 and §2.1.1; accepted null.
 - [AW-G03MK](docs/AW_G03MK_SAMOY_PASCUAL_RICE_AWD_DEPTH_SCOPE.md) — special_applied_agriculture; Field Crops Research DOI 10.1016/j.fcr.2024.109674 abstract and field-water-level snippet; accepted null.
 - [AW-G03ML](docs/AW_G03ML_FANCHONE_PANGOLA_REGROWTH_SERVICE.md) — special_applied_agriculture; animal DOI 10.1017/S175173111100259X publisher abstract; accepted null.
+
+### R245 — independent machine and applied agricultural source gates
+Four original machine evidence packets and two additional agricultural service packets, no duplication; separate evidence and acceptance null. R163/R226 corrections and all owner ethical links remain.
+- [AW-M01JP](docs/AW_M01JP_MACQUARRIE_NEPAL_FOG_RANGE.md) — original_machine; Second International Conference on Fog and Fog Collection pp227–229 abstract and §1.3; accepted null.
+- [AW-M02JR](docs/AW_M02JR_MOSQUEIRA_CAJAMARCA_PELTIER_REGRESSION.md) — original_machine; LACCEI DOI 10.18687/LACCEI2025.1.1.1325 Tables III–V and results; accepted null.
+- [AW-M03JV](docs/AW_M03JV_WANG_ISLAND_MULTICYCLE_SCOPE.md) — original_machine; Water Research DOI 10.1016/j.watres.2021.118029 abstract, introduction and conclusion; accepted null.
+- [AW-M04JC](docs/AW_M04JC_KHOURY_ALSACE_PHENOL_ACID_SCOPE.md) — original_machine; Atmosphere DOI 10.3390/atmos15101240 §§2.1,3.1–3.2; accepted null.
+- [AW-G03MM](docs/AW_G03MM_EVANGELISTA_RICE_TURNOUT_WATER_SCOPE.md) — special_applied_agriculture; Agricultural Systems DOI 10.1016/j.agsy.2025.104491 Table3; accepted null.
+- [AW-G03MN](docs/AW_G03MN_CARO_COSTAS_COROZAL_PANGOLA_RAINFALL.md) — special_applied_agriculture; Journal of Agriculture of University of Puerto Rico Table1 pp43–46; accepted null.

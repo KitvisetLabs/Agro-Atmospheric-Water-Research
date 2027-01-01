@@ -1,0 +1,44 @@
+{
+  "id": "AW-G03MM",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Gio Karlo Evangelista et al. (2026)",
+  "source": "https://www.sciencedirect.com/science/article/pii/S0308521X25002318",
+  "publisher": "Agricultural Systems DOI 10.1016/j.agsy.2025.104491 Table3",
+  "rights": "Open access Creative Commons article; citation and independently derived arithmetic only.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "turnouts": 6,
+  "cf_n": 5,
+  "awd_n": 7,
+  "irrigation_mm": [
+    1446,
+    337
+  ],
+  "rain_mm": [
+    14,
+    1497
+  ],
+  "total_mm": [
+    1460,
+    1834
+  ],
+  "yield_kg_ha": [
+    9668,
+    5909
+  ],
+  "printed_wp_kg_m3": [
+    0.72,
+    2.46
+  ],
+  "printed_total_wp_kg_m3": [
+    0.99,
+    0.24
+  ],
+  "seasonal_reduction_pct": [
+    21,
+    50
+  ],
+  "local_water_l": null,
+  "accepted": null
+}

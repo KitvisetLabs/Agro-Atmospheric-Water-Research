@@ -1,0 +1,28 @@
+{
+  "id": "AW-M03JV",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Wenwen Wang, Quanwen Pan, Zheli Xing, Xueying Liu, Yanjun Dai, Ruzhu Wang, Tianshu Ge (2022)",
+  "source": "https://www.sciencedirect.com/science/article/abs/pii/S0043135421012239",
+  "publisher": "Water Research DOI 10.1016/j.watres.2021.118029 abstract, introduction and conclusion",
+  "rights": "Citation and independently derived factual arithmetic only; redistribution rights unverified.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "monocycle_kg_d": 3.9,
+  "monocycle_kg_kg_d": 0.39,
+  "multicycle_kg_d": 4.2,
+  "multicycle_kg_kg_d": 0.42,
+  "mono_eff_abstract_pct": 25.4,
+  "mono_eff_conclusion_pct": 25.6,
+  "multi_eff_pct": 32.2,
+  "conditional_sorbent_mass_kg": [
+    10,
+    10
+  ],
+  "reported_same_condition_gain_range_pct": [
+    20,
+    90
+  ],
+  "qualified_l": null,
+  "accepted": null
+}

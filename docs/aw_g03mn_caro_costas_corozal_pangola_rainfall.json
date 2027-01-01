@@ -1,0 +1,33 @@
+{
+  "id": "AW-G03MN",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Rubén Caro-Costas (year trial October1975–1976; paper submitted 1978)",
+  "source": "https://revistas.upr.edu/index.php/jaupr/article/download/10247/8579/9838#page=3",
+  "publisher": "Journal of Agriculture of University of Puerto Rico Table1 pp43–46",
+  "rights": "Citation and independently derived factual arithmetic only; redistribution rights unverified.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "monthly_rain_mm": [
+    97,
+    119,
+    130,
+    145,
+    78,
+    35,
+    35,
+    96,
+    132,
+    377,
+    248,
+    255
+  ],
+  "annual_rain_mm": 1747,
+  "dry_may_aug_mm": 244,
+  "pangola_gain_kg_ha_yr": 807,
+  "pangola_daily_kg_head": 0.45,
+  "heads_ha": 5,
+  "conditional_rai_rain_l": 2795200,
+  "irrigation_l": null,
+  "accepted": null
+}
