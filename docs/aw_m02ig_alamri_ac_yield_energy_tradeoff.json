@@ -1,0 +1,21 @@
+{
+  "id": "AW-M02IG",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Saleh N. Alamri",
+  "source": "https://aunj.journals.ekb.eg/article_256983_ed8a2c001e4b8ee1974545665ef44fef.pdf#page=20",
+  "publisher": "Assiut University Journal of Multidisciplinary Scientific Research 51(3):309–331 (2022), Table1 p328",
+  "rights": "Factual paraphrase and independently derived arithmetic; reuse rights not verified.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "best_l_h": 0.7,
+  "best_sec_kwh_l": 1.02,
+  "highest_l_h": 0.72,
+  "highest_sec_kwh_l": 1.14,
+  "best_implied_kw": 0.714,
+  "highest_implied_kw": 0.8208,
+  "zero_output_l_h": 0,
+  "zero_output_sec": null,
+  "qualified_cost": null,
+  "accepted": null
+}

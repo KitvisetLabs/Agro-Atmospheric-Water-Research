@@ -1,0 +1,27 @@
+{
+  "id": "AW-M04HR",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Robert S. Schemenauer, Pilar Cereceda",
+  "source": "https://www.fogquest.org/wp-content/uploads/2012/11/Chemistry-of-fog-water-Arabian-Peninsula-1992.pdf#page=2",
+  "publisher": "Atmospheric Environment 26A(9):1583–1587 (1992), Table1 p1584",
+  "rights": "Factual paraphrase and independently derived arithmetic; reuse rights not verified.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "samples": 7,
+  "days": 5,
+  "sample_10_cl_ppm": 63.9,
+  "sample_15_cl_ppm": 5.8,
+  "ratio": 11.017241379310345,
+  "sample_10_window_minutes": [
+    748,
+    830
+  ],
+  "sample_15_window_minutes": [
+    758,
+    930
+  ],
+  "overlap_minutes": 72,
+  "qualified_water": null,
+  "accepted": null
+}

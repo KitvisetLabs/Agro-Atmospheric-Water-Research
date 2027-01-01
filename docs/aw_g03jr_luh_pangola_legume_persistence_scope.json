@@ -1,0 +1,22 @@
+{
+  "id": "AW-G03JR",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "T. H. Luh, C. Huang, Howard W. Ream",
+  "source": "https://www.moa.gov.tw/redirect_files.php?file_name=vAtQWGEqualWGEqualbqrMluIwPmwPp1yFBz&link=H0KDfU8eocdJwgguyw4l7w9IHro4Lzebf3qIO8QWGEqualWGEqualSy2CPfwoEIlKDfcdK6aMjPwSkZ7QoZu679mh6MugyzbKWGPlusHL#page=31",
+  "publisher": "Joint Commission on Rural Reconstruction Animal Industry Series No.6 (1961), printed26 independent Hwalien mixed-stand trial",
+  "rights": "Factual paraphrase and independently derived arithmetic; reuse rights not verified.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "pangola_dm_kg_ha": 13507,
+  "mixed_dm_kg_ha": 13456,
+  "pangola_cp_kg_ha": 1348,
+  "mixed_cp_kg_ha": 1837,
+  "mixed_legume_fraction_pct_first": 32,
+  "mixed_legume_fraction_pct_fourth": 10.6,
+  "cp_gain": 0.36275964391691384,
+  "dm_change": -0.0037758199452135877,
+  "legume_ratio": 0.33125,
+  "actual_irrigation_m3": null,
+  "accepted": null
+}

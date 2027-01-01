@@ -1,0 +1,22 @@
+{
+  "id": "AW-G03JQ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Nantiya Panomjan, Thanakorn Saensarn",
+  "source": "https://events.thailandricehub.org/icrf2026/abstract-poster-session?id=156&layout=abstract&view=program",
+  "publisher": "ICRF2026 Bangkok PS2-25, preliminary primary participatory field abstract",
+  "rights": "Factual paraphrase and independently derived arithmetic; reuse rights not verified.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "pilot_rai": 63,
+  "harvest_kg_approx": 32000,
+  "network_rai": 116,
+  "flood_rai": 96,
+  "drought_rai": 14,
+  "rehabilitated_rai": 6,
+  "kg_rai_recomputed": 507.93650793650795,
+  "rai_to_ha": 0.16,
+  "kg_ha_recomputed": 3174.6031746031745,
+  "actual_irrigation_m3": null,
+  "accepted": null
+}

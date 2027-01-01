@@ -2193,3 +2193,12 @@ Four original machine evidence packets and two additional agricultural service p
 - [AW-M04HQ](docs/AW_M04HQ_GE_FOG_SIZE_WEIGHTING_SCOPE.md) — original_machine; Science of the Total Environment 950:175329 (2024), abstract; accepted null.
 - [AW-G03JO](docs/AW_G03JO_RUMSUAY_RICE_YIELD_EMISSION_TRADEOFF.md) — special_applied_agriculture; ICRF2026 Bangkok PS2-22, preliminary primary field abstract; accepted null.
 - [AW-G03JP](docs/AW_G03JP_FIANU_PANGOLA_ESTABLISHMENT_SEASON_HOLD.md) — special_applied_agriculture; University of Guelph PhD 1977 hosted University of Ghana, pp55–56; accepted null.
+
+### R208 — independent machine and applied agricultural source gates
+Four original machine evidence packets and two additional agricultural service packets, no duplication; each retains separate evidence and acceptance null. R163 correction and historical discrepancies remain.
+- [AW-M01IE](docs/AW_M01IE_ZHONG_JANUS_PERCENT_BASELINE_SCOPE.md) — original_machine; Journal of Materials Chemistry A 7:8405–8413 (2019), publisher abstract; accepted null.
+- [AW-M02IG](docs/AW_M02IG_ALAMRI_AC_YIELD_ENERGY_TRADEOFF.md) — original_machine; Assiut University Journal of Multidisciplinary Scientific Research 51(3):309–331 (2022), Table1 p328; accepted null.
+- [AW-M03IK](docs/AW_M03IK_ZHANG_MOF_HYDROGEL_CYCLE_SCOPE.md) — original_machine; Angewandte Chemie International Edition 65(41):e5095501 (2026), author abstract PMID42569890; accepted null.
+- [AW-M04HR](docs/AW_M04HR_SCHEMENAUER_OMAN_OVERLAPPING_SAMPLE_SCOPE.md) — original_machine; Atmospheric Environment 26A(9):1583–1587 (1992), Table1 p1584; accepted null.
+- [AW-G03JQ](docs/AW_G03JQ_PANOMJAN_RICE_AREA_YIELD_BASELINE_SCOPE.md) — special_applied_agriculture; ICRF2026 Bangkok PS2-25, preliminary primary participatory field abstract; accepted null.
+- [AW-G03JR](docs/AW_G03JR_LUH_PANGOLA_LEGUME_PERSISTENCE_SCOPE.md) — special_applied_agriculture; Joint Commission on Rural Reconstruction Animal Industry Series No.6 (1961), printed26 independent Hwalien mixed-stand trial; accepted null.
