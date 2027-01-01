@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "e32b405b93c84b2768146d951210abd32ab3e918",
-  "coverage": "1323 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "952b104f29f237b182a273ff0e0b2e3d50237fcd",
+  "coverage": "1329 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -16339,6 +16339,84 @@
       ],
       "scripts": [
         "scripts/aw_g03kx_bonhomme_pangola_lysimeter_et.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01IV",
+      "program": "AW-M01",
+      "document": "docs/AW_M01IV_AZAD_PET_PROFILE_MASS.md",
+      "records": [
+        "docs/aw_m01iv_azad_pet_profile_mass.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01iv_azad_pet_profile_mass.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02IX",
+      "program": "AW-M02",
+      "document": "docs/AW_M02IX_RAVEESH_COOLING_CLIMATE_COST.md",
+      "records": [
+        "docs/aw_m02ix_raveesh_cooling_climate_cost.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02ix_raveesh_cooling_climate_cost.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03JB",
+      "program": "AW-M03",
+      "document": "docs/AW_M03JB_ZHANG_AEROGEL_RH_UPTAKE.md",
+      "records": [
+        "docs/aw_m03jb_zhang_aerogel_rh_uptake.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03jb_zhang_aerogel_rh_uptake.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04II",
+      "program": "AW-M04",
+      "document": "docs/AW_M04II_AIKAWA_PHASE_SPECIES_SCOPE.md",
+      "records": [
+        "docs/aw_m04ii_aikawa_phase_species_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04ii_aikawa_phase_species_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03KY",
+      "program": "AW-G03",
+      "document": "docs/AW_G03KY_CHAENGPUI_RICE_TOTAL_VS_IRRIGATION.md",
+      "records": [
+        "docs/aw_g03ky_chaengpui_rice_total_vs_irrigation.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03ky_chaengpui_rice_total_vs_irrigation.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03KZ",
+      "program": "AW-G03",
+      "document": "docs/AW_G03KZ_ABRAHA_MIXED_GRASS_EVENT_DEPTH.md",
+      "records": [
+        "docs/aw_g03kz_abraha_mixed_grass_event_depth.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03kz_abraha_mixed_grass_event_depth.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -45934,6 +46012,169 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01iv_azad_pet_profile_mass.json",
+      "blob": "f90b15888268065fc3aeb1a88e06debc5cc8a9ec",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "linked_article",
+        "duration_min",
+        "profile2_ug",
+        "profile7_ug",
+        "profile3_ug",
+        "ratio_p2_p7",
+        "ratio_p2_p3",
+        "p2_conditional_ug_h",
+        "drain_mass",
+        "field_rate",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02ix_raveesh_cooling_climate_cost.json",
+      "blob": "73bc7caebdbedc57370a64d92428b3b7d68686fa",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "rating_cooling_kw",
+        "rated_min_l_d",
+        "hot_sec",
+        "low_dew_sec",
+        "conditional_tariff_usd_kwh",
+        "hot_electric_only",
+        "low_electric_only",
+        "ratio_min",
+        "ratio_max",
+        "wall_meter_series",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03jb_zhang_aerogel_rh_uptake.json",
+      "blob": "59da8ed8b4b13e5bd5d4b5d0b65f437f689c47fd",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "rh",
+        "uptake_kg_kg",
+        "ratio",
+        "delta",
+        "solar_tank_output",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04ii_aikawa_phase_species_scope.json",
+      "blob": "974e43a70c17d330b0bff2052e9b066650555f00",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "primary_abstract",
+        "elevation_m",
+        "phase_windows",
+        "sample_media",
+        "declared_scope_cross_product",
+        "actual_sample_count",
+        "concentrations",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03ky_chaengpui_rice_total_vs_irrigation.json",
+      "blob": "95c995fb8f33592a8556039cf420960d312c0ab9",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "baseline_irrigation_mm",
+        "awd_irrigation_mm",
+        "rain_mm",
+        "baseline_total_mm",
+        "awd_total_mm",
+        "baseline_yield_kg_rai",
+        "awd_yield_kg_rai",
+        "table_wp",
+        "delta_l_rai",
+        "irrigation_saving_pct",
+        "total_saving_pct",
+        "plots",
+        "treatments",
+        "plot_area_m2",
+        "local_awg_delivery",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03kz_abraha_mixed_grass_event_depth.json",
+      "blob": "59a55bb73405ba87ad491d247b1cf8df1d9b7b6e",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "species",
+        "treatments",
+        "replicates",
+        "bins",
+        "establishment_days",
+        "cadence_days",
+        "depth_mm",
+        "conditional_events",
+        "conditional_depth_mm",
+        "conditional_l_rai",
+        "post_harvest_depth_mm",
+        "rain_trigger",
+        "actual_event_count",
+        "pangola_only",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -49914,7 +50155,25 @@
     "scripts/aw_g03kw_sangthong_maetaeng_table_prose.test.mjs": "3b1b6d5d02ba794e9f6c59122237fe632b44eb44",
     "docs/aw_g03kx_bonhomme_pangola_lysimeter_et.json": "01ae0a4a045f8d2b0296f3239d6f227091c63e12",
     "docs/AW_G03KX_BONHOMME_PANGOLA_LYSIMETER_ET.md": "fdeca14001856e28f6f34853006e38194a6f1d71",
-    "scripts/aw_g03kx_bonhomme_pangola_lysimeter_et.test.mjs": "94dd071cadbc07da9eefde8f2c2c1e295fa8daaf"
+    "scripts/aw_g03kx_bonhomme_pangola_lysimeter_et.test.mjs": "94dd071cadbc07da9eefde8f2c2c1e295fa8daaf",
+    "docs/aw_m01iv_azad_pet_profile_mass.json": "f90b15888268065fc3aeb1a88e06debc5cc8a9ec",
+    "docs/AW_M01IV_AZAD_PET_PROFILE_MASS.md": "e0f354d8468bb1cc83c653a24127be8dce5a13c4",
+    "scripts/aw_m01iv_azad_pet_profile_mass.test.mjs": "6b325218f9242384722c42b6ff43a547c091ff97",
+    "docs/aw_m02ix_raveesh_cooling_climate_cost.json": "73bc7caebdbedc57370a64d92428b3b7d68686fa",
+    "docs/AW_M02IX_RAVEESH_COOLING_CLIMATE_COST.md": "4c53b478df1c08db4012d4376e07483b396e1d05",
+    "scripts/aw_m02ix_raveesh_cooling_climate_cost.test.mjs": "373780e2438cd71b58f62e6e507f97199a79238c",
+    "docs/aw_m03jb_zhang_aerogel_rh_uptake.json": "59da8ed8b4b13e5bd5d4b5d0b65f437f689c47fd",
+    "docs/AW_M03JB_ZHANG_AEROGEL_RH_UPTAKE.md": "6db322c4f300db439984bd555743d0b9adadf9c2",
+    "scripts/aw_m03jb_zhang_aerogel_rh_uptake.test.mjs": "e760d1dd33ac777d1b6480f11b2da19e160c62de",
+    "docs/aw_m04ii_aikawa_phase_species_scope.json": "974e43a70c17d330b0bff2052e9b066650555f00",
+    "docs/AW_M04II_AIKAWA_PHASE_SPECIES_SCOPE.md": "f0ae45f68f7ad70b96a35687cd8a140ccdc50a56",
+    "scripts/aw_m04ii_aikawa_phase_species_scope.test.mjs": "f33101db1ea3bcc343886fbf20b93330c4ac483c",
+    "docs/aw_g03ky_chaengpui_rice_total_vs_irrigation.json": "95c995fb8f33592a8556039cf420960d312c0ab9",
+    "docs/AW_G03KY_CHAENGPUI_RICE_TOTAL_VS_IRRIGATION.md": "69f72974fe3237e2c6c5871af82be0ecd9bd81a8",
+    "scripts/aw_g03ky_chaengpui_rice_total_vs_irrigation.test.mjs": "5268556505915b66372907ccb462d12339285f19",
+    "docs/aw_g03kz_abraha_mixed_grass_event_depth.json": "59a55bb73405ba87ad491d247b1cf8df1d9b7b6e",
+    "docs/AW_G03KZ_ABRAHA_MIXED_GRASS_EVENT_DEPTH.md": "c0f6d1eadc41c206dda123dd84f5907961e95211",
+    "scripts/aw_g03kz_abraha_mixed_grass_event_depth.test.mjs": "a88ec9ab08a5116fb7b83e19df50e438c04c5a98"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -50909,5 +51168,18 @@
     "source": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/c836823e9d6772368793f6f49d9f98dc301a221c/research/integration/OWNER_PARAMI_RESTRAINT_PEACE_2027-01-01.md",
     "source_blob": "1050cfd514e9846739067da3f7781290b5cef99d",
     "scope": "ethical method only; no scientific acceptance or supernatural retaliation/ranking"
+  },
+  "research_partition_r225": {
+    "original_machine": [
+      "AW-M01IV",
+      "AW-M02IX",
+      "AW-M03JB",
+      "AW-M04II"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03KY",
+      "AW-G03KZ"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
 }
