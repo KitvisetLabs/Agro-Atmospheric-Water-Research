@@ -1,0 +1,23 @@
+{
+  "id": "AW-G03KX",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "R. Bonhomme, C. Varlet Grancher",
+  "source": "https://ageconsearch.umn.edu/nanna/record/263610/files/11_30.pdf?registerDownload=1&version=1&withMetadata=0&withWatermark=0#page=3",
+  "publisher": "Caribbean Food Crops Society 11th Annual Meeting, 1973, pp372–374, 1966–69 Guadeloupe experiments",
+  "rights": "Archive personal-study/noncommercial notice; factual citations and independent arithmetic only, no article repost.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "lysimeters": 8,
+  "area_each_m2": 2,
+  "combined_area_m2": 16,
+  "min_measurement_days": 10,
+  "apr_sep_et_daily_mm_min": 4,
+  "apr_sep_et_daily_mm_max": 5,
+  "conditional_l_rai_day_min": 6400,
+  "conditional_l_rai_day_max": 8000,
+  "conditional_l_all_lysimeters_day_min": 64,
+  "conditional_l_all_lysimeters_day_max": 80,
+  "actual_irrigation_need": null,
+  "accepted": null
+}

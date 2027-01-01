@@ -1,0 +1,19 @@
+{
+  "id": "AW-M02IW",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Dia Milani, Abdul Qadir, Anthony Vassallo, Matteo Chiesa, Ali Abbas",
+  "source": "https://www.sciencedirect.com/science/article/abs/pii/S0378778814002618",
+  "publisher": "Energy and Buildings 77 (2014),236–246, DOI:10.1016/j.enbuild.2014.03.041",
+  "rights": "Copyrighted primary publication; factual citation and independent arithmetic only; no source figures, tables, or article prose reproduced.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "model_validation_l": 52,
+  "model_validation_days": 9,
+  "window_mean_l_day": 5.777777777777778,
+  "abu_dhabi_model_kl_y": 18.5,
+  "conditional_annual_mean_l_day": 50.68493150684932,
+  "comparison_ratio": 8.772391991570075,
+  "actual_wall_sec": null,
+  "accepted": null
+}

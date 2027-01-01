@@ -2673,3 +2673,12 @@ Four original machine evidence packets and two additional agricultural service p
 - [AW-M04IG](docs/AW_M04IG_MOORE_LOW_LWC_SAMPLING_BOUND.md) — original_machine; Atmospheric Environment 38 (2004),1403–1415, DOI:10.1016/j.atmosenv.2003.12.014; accepted null.
 - [AW-G03KU](docs/AW_G03KU_CHAENGSPUI_RICEBERRY_RAIN_SPLIT.md) — special_applied_agriculture; Royal Irrigation Department organic Riceberry trial 2015–16, Phitsanulok, Table3 p6; accepted null.
 - [AW-G03KV](docs/AW_G03KV_CRUZ_BOVAL_PANGOLA_FACTORIAL_CONTROL.md) — special_applied_agriculture; International Grassland Congress XIX, 2001, ID06-01; methods II/figure2 from authors' proceedings text; accepted null.
+
+### R224 — independent machine and applied agricultural source gates
+Four original machine evidence packets and two additional agricultural service packets, no duplication; each retains separate evidence and acceptance null. R163 correction and historical discrepancies remain.
+- [AW-M01IU](docs/AW_M01IU_KARIPER_PP_SURFACE_BOUND.md) — original_machine; npj Clean Water 4 (2021),24, DOI:10.1038/s41545-021-00117-2; accepted null.
+- [AW-M02IW](docs/AW_M02IW_MILANI_MODEL_WINDOW_CONTRAST.md) — original_machine; Energy and Buildings 77 (2014),236–246, DOI:10.1016/j.enbuild.2014.03.041; accepted null.
+- [AW-M03JA](docs/AW_M03JA_FENG_SELF_COOLING_DAILY_SCOPE.md) — original_machine; ACS Materials Letters 7 (2025), DOI:10.1021/acsmaterialslett.5c00340; accepted null.
+- [AW-M04IH](docs/AW_M04IH_YU_LUSHAN_FOG_ION_RATIO.md) — original_machine; Conference on Fog and Fog Collection 2001, pp201–203, visually checked Table2 p203; accepted null.
+- [AW-G03KW](docs/AW_G03KW_SANGTHONG_MAETAENG_TABLE_PROSE.md) — special_applied_agriculture; RID Maetaeng San Pa Tong 1 field trial 2014–15, visual Table1 and prose p5; accepted null.
+- [AW-G03KX](docs/AW_G03KX_BONHOMME_PANGOLA_LYSIMETER_ET.md) — special_applied_agriculture; Caribbean Food Crops Society 11th Annual Meeting, 1973, pp372–374, 1966–69 Guadeloupe experiments; accepted null.

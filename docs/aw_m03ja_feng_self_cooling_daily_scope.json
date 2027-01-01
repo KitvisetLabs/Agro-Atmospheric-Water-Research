@@ -1,0 +1,20 @@
+{
+  "id": "AW-M03JA",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Yaohui Feng, Wenwen Wang, Quanwen Pan, Ruzhu Wang, Tianshu Ge",
+  "source": "https://pubs.acs.org/doi/10.1021/acsmaterialslett.5c00340",
+  "publisher": "ACS Materials Letters 7 (2025), DOI:10.1021/acsmaterialslett.5c00340",
+  "rights": "Copyrighted primary publication; factual citation and independent arithmetic only; no source figures, tables, or article prose reproduced.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "uptake_g_g": 6.12,
+  "temperature_drop_c": 6.2,
+  "reported_improvement_pct": 148,
+  "conditional_improvement_factor": 2.48,
+  "daily_yield_g_g": 5.4,
+  "demonstration_days": 3,
+  "conditional_cumulative_g_g": 16.2,
+  "actual_qualified_recovery": null,
+  "accepted": null
+}

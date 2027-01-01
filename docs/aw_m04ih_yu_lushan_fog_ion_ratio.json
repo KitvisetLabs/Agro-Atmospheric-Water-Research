@@ -1,0 +1,21 @@
+{
+  "id": "AW-M04IH",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Yu XiangRen",
+  "source": "https://cms.fogquest.org/wp-content/uploads/2023/07/i-Yu-2001-Useful-The-collection-effect.pdf#page=3",
+  "publisher": "Conference on Fog and Fog Collection 2001, pp201–203, visually checked Table2 p203",
+  "rights": "Copyrighted primary publication; factual citation and independent arithmetic only; no source figures, tables, or article prose reproduced.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "fog_1989_nh4_ueq_l": 40.54,
+  "rain_nh4_ueq_l": 13.34,
+  "source_nh4_ratio": 3.49,
+  "recomputed_nh4_ratio": 3.0389805097451275,
+  "fog_1989_no3_ueq_l": 33.82,
+  "rain_no3_ueq_l": 4.51,
+  "source_no3_ratio": 7.5,
+  "recomputed_no3_ratio": 7.498891352549889,
+  "actual_qualified_water": null,
+  "accepted": null
+}

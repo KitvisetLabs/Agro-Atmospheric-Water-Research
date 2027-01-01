@@ -1,0 +1,20 @@
+{
+  "id": "AW-M01IU",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "İ. Afşin Kariper",
+  "source": "https://www.nature.com/articles/s41545-021-00117-2.pdf#page=3",
+  "publisher": "npj Clean Water 4 (2021),24, DOI:10.1038/s41545-021-00117-2",
+  "rights": "CC BY 4.0; citation and independent arithmetic only.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "pure_pp_tension_mn_m": 16.754,
+  "one_pct_tension_mn_m": 9.992,
+  "delta_mn_m": 6.762,
+  "relative_reduction_pct": 40.3605109227647,
+  "reported_water_improvement_fold_min": 19,
+  "reported_water_improvement_fold_max": 20,
+  "reported_deposition_mixed_unit": 0.267,
+  "actual_tank_rate": null,
+  "accepted": null
+}
