@@ -1,0 +1,18 @@
+{
+  "id": "AW-M01ID",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Luc The Nguyen, Zhiqing Bai, Jingjing Zhu, Can Gao et al.",
+  "source": "https://doi.org/10.1021/acsomega.0c05776",
+  "publisher": "ACS Omega 6:3910–3920 (2021), p3917 and abstract",
+  "rights": "Factual paraphrase and independently derived arithmetic; reuse rights not verified.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "double_layer_gain": 0.34,
+  "four_layer_gain": 0.46,
+  "peak_rate_ml_m2_h": 287.6,
+  "conditional_four_vs_double": 1.08955223880597,
+  "conditional_peak_l_m2_2h": 0.5752,
+  "net_ambient_water": null,
+  "accepted": null
+}

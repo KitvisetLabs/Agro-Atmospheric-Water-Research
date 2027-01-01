@@ -2184,3 +2184,12 @@ Four original machine evidence packets and two additional agricultural service p
 - [AW-M04HP](docs/AW_M04HP_ASIF_FOG_MOLAR_EQUIVALENT_DISCREPANCY.md) — original_machine; Atmosphere 13(9):1376 (2022), abstract, section3.3/3.5 and Figure3; accepted null.
 - [AW-G03JM](docs/AW_G03JM_SIRIVADHANABHAKDI_RICE_TDS_YIELD_GATE.md) — special_applied_agriculture; ICRF2026 Bangkok PS6-01, preliminary primary field abstract; accepted null.
 - [AW-G03JN](docs/AW_G03JN_STANDLEY_SILKWOOD_DISTINCT_SITE_SEASON.md) — special_applied_agriculture; Queensland Journal of Agricultural and Animal Sciences 38(2):163–177 (1981), distinct Experiment2 Table3; accepted null.
+
+### R207 — independent machine and applied agricultural source gates
+Four original machine evidence packets and two additional agricultural service packets, no duplication; each retains separate evidence and acceptance null. R163 correction and historical discrepancies remain.
+- [AW-M01ID](docs/AW_M01ID_NGUYEN_MULTILAYER_FOG_RATE_SCOPE.md) — original_machine; ACS Omega 6:3910–3920 (2021), p3917 and abstract; accepted null.
+- [AW-M02IF](docs/AW_M02IF_DU_CIVIL_RESCUE_ORIGIN_COST_SCOPE.md) — original_machine; Journal of Water Reuse and Desalination 10(1):30–44 (2020), abstract/Table4; accepted null.
+- [AW-M03IJ](docs/AW_M03IJ_CHEN_SILICA_ADSORPTION_HEAT_SCOPE.md) — original_machine; ACS Applied Materials & Interfaces 16:40275–40285 (2024), abstract; accepted null.
+- [AW-M04HQ](docs/AW_M04HQ_GE_FOG_SIZE_WEIGHTING_SCOPE.md) — original_machine; Science of the Total Environment 950:175329 (2024), abstract; accepted null.
+- [AW-G03JO](docs/AW_G03JO_RUMSUAY_RICE_YIELD_EMISSION_TRADEOFF.md) — special_applied_agriculture; ICRF2026 Bangkok PS2-22, preliminary primary field abstract; accepted null.
+- [AW-G03JP](docs/AW_G03JP_FIANU_PANGOLA_ESTABLISHMENT_SEASON_HOLD.md) — special_applied_agriculture; University of Guelph PhD 1977 hosted University of Ghana, pp55–56; accepted null.

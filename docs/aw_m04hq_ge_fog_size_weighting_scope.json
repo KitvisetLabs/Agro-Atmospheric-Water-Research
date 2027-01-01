@@ -1,0 +1,26 @@
+{
+  "id": "AW-M04HQ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Panyan Ge, Yun Zhang, Shuxian Fan, Yuan Wang, Haopeng Wu, Xinyi Wang, Sirui Zhang",
+  "source": "https://doi.org/10.1016/j.scitotenv.2024.175329",
+  "publisher": "Science of the Total Environment 950:175329 (2024), abstract",
+  "rights": "Factual paraphrase and independently derived arithmetic; reuse rights not verified.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "diameter_bounds_um": [
+    4,
+    16,
+    22
+  ],
+  "large_lwc_multiplier": 2.43,
+  "large_surface_multiplier": 0.2,
+  "small_lwc_multiplier": 0.76,
+  "synthetic_equal_initial_lwc": [
+    0.5,
+    0.5
+  ],
+  "synthetic_large_fraction": 0.7617554858934169,
+  "accepted_assay": null,
+  "accepted": null
+}

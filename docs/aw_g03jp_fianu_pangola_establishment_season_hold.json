@@ -1,0 +1,19 @@
+{
+  "id": "AW-G03JP",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Francis Kwasivie Fianu",
+  "source": "https://ugspace.ug.edu.gh/server/api/core/bitstreams/84cbddaa-5dc4-4e79-a560-8eaf7cc5ecf2/content#page=72",
+  "publisher": "University of Guelph PhD 1977 hosted University of Ghana, pp55–56",
+  "rights": "Factual paraphrase and independently derived arithmetic; reuse rights not verified.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "major_week": 9,
+  "pangola_kg_dm_ha": 4566,
+  "buffel_kg_dm_ha": 6212,
+  "pangola_fraction": 0.7350289761751448,
+  "delta_kg_dm_ha": 1646,
+  "minor_1974_pangola_establishment": "reported failed growth",
+  "actual_irrigation_m3": null,
+  "accepted": null
+}

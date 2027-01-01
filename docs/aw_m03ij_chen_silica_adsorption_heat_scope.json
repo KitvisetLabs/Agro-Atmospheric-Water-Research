@@ -1,0 +1,25 @@
+{
+  "id": "AW-M03IJ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "C. Chen, J. L. Salinger, M. E. Essig, I. M. Walton, P. F. Fulvio, K. S. Walton",
+  "source": "https://doi.org/10.1021/acsami.4c09456",
+  "publisher": "ACS Applied Materials & Interfaces 16:40275–40285 (2024), abstract",
+  "rights": "CC BY4.0 article; factual paraphrase and arithmetic.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "uptake_lower_g_g": 0.4,
+  "rh_pct": 10,
+  "temp_c": 27,
+  "adsorption_heat_kj_mol": [
+    80,
+    90
+  ],
+  "water_molar_mass_g": 18.01528,
+  "conditional_heat_kwh_kg": [
+    1.2335207791509328,
+    1.3877108765447996
+  ],
+  "tank_kg": null,
+  "accepted": null
+}
