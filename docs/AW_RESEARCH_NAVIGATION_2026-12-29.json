@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "522c65e9f04880c2680549af1208b4c92de18293",
-  "coverage": "1359 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "cc70af3daee4bdf360693582c02279f2ca3386ca",
+  "coverage": "1365 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -16807,6 +16807,84 @@
       ],
       "scripts": [
         "scripts/aw_g03lj_pretoria_digitaria_taxon_ddm.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01JB",
+      "program": "AW-M01",
+      "document": "docs/AW_M01JB_WRC_BUCKET_CHANNEL_NONINDEPENDENCE.md",
+      "records": [
+        "docs/aw_m01jb_wrc_bucket_channel_nonindependence.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01jb_wrc_bucket_channel_nonindependence.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02JD",
+      "program": "AW-M02",
+      "document": "docs/AW_M02JD_ASEE_ICE_VS_GROUND_PROTOTYPE.md",
+      "records": [
+        "docs/aw_m02jd_asee_ice_vs_ground_prototype.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02jd_asee_ice_vs_ground_prototype.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03JH",
+      "program": "AW-M03",
+      "document": "docs/AW_M03JH_PPU_SILICA_GEL_PROTOTYPE_DENOMINATOR.md",
+      "records": [
+        "docs/aw_m03jh_ppu_silica_gel_prototype_denominator.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03jh_ppu_silica_gel_prototype_denominator.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04IO",
+      "program": "AW-M04",
+      "document": "docs/AW_M04IO_DELHI_FOG_RAIN_ION_SCOPE.md",
+      "records": [
+        "docs/aw_m04io_delhi_fog_rain_ion_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04io_delhi_fog_rain_ion_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03LK",
+      "program": "AW-G03",
+      "document": "docs/AW_G03LK_KU_RICE_CATCH_CAN_SCOPE.md",
+      "records": [
+        "docs/aw_g03lk_ku_rice_catch_can_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03lk_ku_rice_catch_can_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03LL",
+      "program": "AW-G03",
+      "document": "docs/AW_G03LL_JONES_PANGOLA_FLOOD_IRRIGATION_YIELD_SCOPE.md",
+      "records": [
+        "docs/aw_g03ll_jones_pangola_flood_irrigation_yield_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03ll_jones_pangola_flood_irrigation_yield_scope.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -47350,6 +47428,161 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01jb_wrc_bucket_channel_nonindependence.json",
+      "blob": "b8c710a6734e568da2f16b3e6893c7f6faee4f64",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "tip_l",
+        "channel_intervals",
+        "channel_nominal_l",
+        "illustrative_true_tips",
+        "channel_events",
+        "channel_reconstructed_l",
+        "naive_double_count_l",
+        "actual_unrecorded_water",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02jd_asee_ice_vs_ground_prototype.json",
+      "blob": "1332cf94a5f158601f41b5f58565edce66e1a40f",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "model_l_h",
+        "model_soil_c",
+        "measured_ice_l_h",
+        "air_c",
+        "ice_proxy_c",
+        "conditional_rate_ratio",
+        "nominal_temperature_difference_c",
+        "matched_test",
+        "actual_ground_performance",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03jh_ppu_silica_gel_prototype_denominator.json",
+      "blob": "2a8218b1821df9ebe0c1b5b22683b1a384734c8b",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "cycles_day",
+        "prototype_ml_day",
+        "sorbent_ml_kg_day",
+        "goal_ml_day",
+        "conditional_ml_cycle",
+        "conditional_sorbent_kg",
+        "goal_fraction",
+        "actual_sorbent_kg",
+        "measured_wall_kwh",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04io_delhi_fog_rain_ion_scope.json",
+      "blob": "ac0a55bd9526e8df3d068cfd85d5df0ab9838aed",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "fog_tmic_ueq_l",
+        "nonmonsoon_rain_tmic_ueq_l",
+        "conditional_ratio",
+        "conditional_difference_ueq_l",
+        "fog_anion_fraction",
+        "fog_cation_fraction",
+        "conditional_anion_ueq_l",
+        "conditional_cation_ueq_l",
+        "local_tank",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03lk_ku_rice_catch_can_scope.json",
+      "blob": "943a8514548093f0ddd4f2578b6fcd0d909ef9de",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "catch_can_diameter_cm",
+        "catch_can_height_cm",
+        "conditional_opening_cm2",
+        "example_catch_ml",
+        "conditional_depth_mm",
+        "conditional_field_equivalent_l_rai",
+        "actual_field_depth_mm",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03ll_jones_pangola_flood_irrigation_yield_scope.json",
+      "blob": "6a1b368338d60dd946734c60c3702b9e30800044",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "paddocks",
+        "occasions",
+        "quadrats_per_paddock",
+        "quadrat_m2",
+        "conditional_quadrat_events",
+        "conditional_sampling_m2_events",
+        "high_presentation_kg_ha",
+        "low_presentation_kg_ha",
+        "conditional_presentation_ratio",
+        "actual_irrigation_m3",
+        "actual_awg_service",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -51438,7 +51671,25 @@
     "scripts/aw_g03li_ayutthaya_rice_seasonal_baseline.test.mjs": "48625a0cbe0fd5592b5f0388707e441336c9af12",
     "docs/aw_g03lj_pretoria_digitaria_taxon_ddm.json": "6385dd403a1a79a11e091ef63126e83deb90540f",
     "docs/AW_G03LJ_PRETORIA_DIGITARIA_TAXON_DDM.md": "3ee874030e9a4cbfa0797f47c40f5f0734962527",
-    "scripts/aw_g03lj_pretoria_digitaria_taxon_ddm.test.mjs": "99734bd5d7953b5dadbb4283c732c7adee06f313"
+    "scripts/aw_g03lj_pretoria_digitaria_taxon_ddm.test.mjs": "99734bd5d7953b5dadbb4283c732c7adee06f313",
+    "docs/aw_m01jb_wrc_bucket_channel_nonindependence.json": "b8c710a6734e568da2f16b3e6893c7f6faee4f64",
+    "docs/AW_M01JB_WRC_BUCKET_CHANNEL_NONINDEPENDENCE.md": "09d15247a07226eee88c955165ef5031c62dbf7e",
+    "scripts/aw_m01jb_wrc_bucket_channel_nonindependence.test.mjs": "7295f4fab45b5c7e60c45058061f7e82908de5a3",
+    "docs/aw_m02jd_asee_ice_vs_ground_prototype.json": "1332cf94a5f158601f41b5f58565edce66e1a40f",
+    "docs/AW_M02JD_ASEE_ICE_VS_GROUND_PROTOTYPE.md": "6a35d454a9fa06cd07f3b4e89bfc2127ffe0e433",
+    "scripts/aw_m02jd_asee_ice_vs_ground_prototype.test.mjs": "74be7114e0a7ab4363a13cd1add9c5ed8c8eee6b",
+    "docs/aw_m03jh_ppu_silica_gel_prototype_denominator.json": "2a8218b1821df9ebe0c1b5b22683b1a384734c8b",
+    "docs/AW_M03JH_PPU_SILICA_GEL_PROTOTYPE_DENOMINATOR.md": "fee39d623d1638ed3a8baab331432fd43f17c59b",
+    "scripts/aw_m03jh_ppu_silica_gel_prototype_denominator.test.mjs": "ef5115be92b88f80c6e0f8a80296f6a9b4e7b906",
+    "docs/aw_m04io_delhi_fog_rain_ion_scope.json": "ac0a55bd9526e8df3d068cfd85d5df0ab9838aed",
+    "docs/AW_M04IO_DELHI_FOG_RAIN_ION_SCOPE.md": "32cafc41ba53f6e2db2b345de70bdeb072cfa08d",
+    "scripts/aw_m04io_delhi_fog_rain_ion_scope.test.mjs": "1797b84ee88f824fd804d859c2d7c3562320f392",
+    "docs/aw_g03lk_ku_rice_catch_can_scope.json": "943a8514548093f0ddd4f2578b6fcd0d909ef9de",
+    "docs/AW_G03LK_KU_RICE_CATCH_CAN_SCOPE.md": "01bc7db81a0af6796e2b254c0f85627dbd7ad78d",
+    "scripts/aw_g03lk_ku_rice_catch_can_scope.test.mjs": "1a256cea4da58541617cd66ef48d8161d2e51f89",
+    "docs/aw_g03ll_jones_pangola_flood_irrigation_yield_scope.json": "6a1b368338d60dd946734c60c3702b9e30800044",
+    "docs/AW_G03LL_JONES_PANGOLA_FLOOD_IRRIGATION_YIELD_SCOPE.md": "debc7fef52790add454e99711a0962d689c67140",
+    "scripts/aw_g03ll_jones_pangola_flood_irrigation_yield_scope.test.mjs": "0fd04fe7e64f97103c5cb53558dcfc650dda8613"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -52534,6 +52785,19 @@
     "special_applied_agriculture": [
       "AW-G03LI",
       "AW-G03LJ"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r231": {
+    "original_machine": [
+      "AW-M01JB",
+      "AW-M02JD",
+      "AW-M03JH",
+      "AW-M04IO"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03LK",
+      "AW-G03LL"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
