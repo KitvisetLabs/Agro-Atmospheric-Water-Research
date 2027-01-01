@@ -1,0 +1,30 @@
+{
+  "id": "AW-M02JH",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Triwahyudin Rohman (2024)",
+  "source": "https://repository.mercubuana.ac.id/90903/",
+  "publisher": "Universitas Mercu Buana S1 thesis repository abstract",
+  "rights": "Citation and independently derived factual arithmetic only; redistribution rights unverified.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "best_morning_ml_h": 3.5,
+  "environment_c": [
+    25.9,
+    27.4
+  ],
+  "box_c": [
+    25.7,
+    27.2
+  ],
+  "rh_pct": [
+    86,
+    87
+  ],
+  "reported_battery_runtime_h": 1,
+  "conditional_l_one_hour": 0.0035,
+  "conditional_l_24h": 0.084,
+  "actual_day_l": null,
+  "wall_energy_kwh": null,
+  "accepted": null
+}

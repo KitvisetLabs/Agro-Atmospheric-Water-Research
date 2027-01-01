@@ -1,0 +1,31 @@
+{
+  "id": "AW-M01JF",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Sonia Montecinos, Danilo Carvajal, Pilar Cereceda, Miguel Concha (2018)",
+  "source": "https://doi.org/10.1016/j.atmosres.2018.04.004",
+  "publisher": "Atmospheric Research 209:163–169; abstract and methods, author paper at FogQuest",
+  "rights": "Citation and independently derived factual arithmetic only; redistribution rights unverified.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "area_m2": 1,
+  "events_minutes": [
+    20,
+    700
+  ],
+  "max_lag_minutes": 60,
+  "isolated_zero_max_minutes": 30,
+  "efficiency_fraction": [
+    0,
+    0.368
+  ],
+  "lwc_zero_below_g_m3": 0.045,
+  "dpd_zero_above_c": 0.2,
+  "hypothetical_incoming_kg": 10,
+  "hypothetical_gutter_kg": [
+    0,
+    3.68
+  ],
+  "actual_event_water_kg": null,
+  "accepted": null
+}

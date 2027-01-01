@@ -1,0 +1,22 @@
+{
+  "id": "AW-G03LT",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "J. K. Teitzel and R. J. Wilson (1974); context Teitzel, Franzmann, Broadley and Pont (1972)",
+  "source": "https://era.dpi.qld.gov.au/id/eprint/11678/1/QJAAS_31%5B1%5D_1974_pp31-32_cooper.pdf#page=2",
+  "publisher": "Queensland Journal of Agricultural and Animal Sciences 31:31–32, indexed primary text",
+  "rights": "Citation and independently derived factual arithmetic only; redistribution rights unverified.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "replications": 4,
+  "pangola_dm_kg_ha": 1060,
+  "cpi8385_dm_kg_ha": 410,
+  "setaria_dm_kg_ha": 2670,
+  "brachiaria_dm_kg_ha": 2110,
+  "pentzii_dm_kg_ha": 1860,
+  "lsd5_kg_ha": 710,
+  "contrast_setaria_minus_pangola": 1610,
+  "contrast_pangola_minus_cpi": 650,
+  "actual_irrigation_l": null,
+  "accepted": null
+}

@@ -1,0 +1,25 @@
+{
+  "id": "AW-G03LS",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Trong Nghia Hoang, Kazunori Minamikawa, Takeshi Tokida, Rota Wagai, Thi Xuan Phuong Tran, Thi Hoang Dong Tran, Dang Hoa Tran (2023)",
+  "source": "https://doi.org/10.1016/j.eja.2023.126992",
+  "publisher": "European Journal of Agronomy 151:126992, abstract and experiment section",
+  "rights": "Citation and independently derived factual arithmetic only; redistribution rights unverified.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "seasons": 5,
+  "years": [
+    2019,
+    2020,
+    2021
+  ],
+  "relative_irrigation": 0.67,
+  "relative_grain_yield": 1.044,
+  "conditional_relative_yield_per_irrigation": 1.5582089552238805,
+  "relative_ch4": 0.66,
+  "relative_n2o": 1.46,
+  "relative_gwp": 0.67,
+  "local_field_service_l": null,
+  "accepted": null
+}

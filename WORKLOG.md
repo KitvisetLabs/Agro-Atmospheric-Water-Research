@@ -2774,3 +2774,12 @@ Four original machine evidence packets and two additional agricultural service p
 - [AW-M04IR](docs/AW_M04IR_BAMBOO_FOG_QA_INTERSECTION.md) — original_machine; Atmosphere 6(11):1785–1800 (2015), §3 data QA; accepted null.
 - [AW-G03LQ](docs/AW_G03LQ_SANDHU_NEPAL_IRRIGATION_TOTAL_DENOMINATOR.md) — special_applied_agriculture; Frontiers in Plant Science 8:1879 (2017), Table3; accepted null.
 - [AW-G03LR](docs/AW_G03LR_QUEENSLAND_PANGOLA_EXCESS_WATER_NEGATIVE.md) — special_applied_agriculture; Queensland DPI annual report 1971–1972, pasture research Parada/Millaroo; accepted null.
+
+### R235 — independent machine and applied agricultural source gates
+Four original machine evidence packets and two additional agricultural service packets, no duplication; separate evidence and acceptance null. R163/R226 corrections and all owner ethical links remain.
+- [AW-M01JF](docs/AW_M01JF_MONTECINOS_FOG_EVENT_GUTTER_DENOMINATOR.md) — original_machine; Atmospheric Research 209:163–169; abstract and methods, author paper at FogQuest; accepted null.
+- [AW-M02JH](docs/AW_M02JH_ROHMAN_ARDUINO_RUNTIME_YIELD_BOUND.md) — original_machine; Universitas Mercu Buana S1 thesis repository abstract; accepted null.
+- [AW-M03JL](docs/AW_M03JL_DAS_SOLAR_DESICCANT_MATERIAL_YIELD.md) — original_machine; IOP Conference Series: Materials Science and Engineering 1130:012054, abstract; accepted null.
+- [AW-M04IS](docs/AW_M04IS_NOVAK_FOG_NITROGEN_DEPOSITION_SCOPE.md) — original_machine; Journal of Hazardous Materials 507:141757, abstract; accepted null.
+- [AW-G03LS](docs/AW_G03LS_HOANG_RICE_AWD_RELATIVE_WATER_PRODUCTIVITY.md) — special_applied_agriculture; European Journal of Agronomy 151:126992, abstract and experiment section; accepted null.
+- [AW-G03LT](docs/AW_G03LT_TEITZEL_WILSON_PANGOLA_PEST_WATER_CONFOUND.md) — special_applied_agriculture; Queensland Journal of Agricultural and Animal Sciences 31:31–32, indexed primary text; accepted null.

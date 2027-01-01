@@ -1,0 +1,28 @@
+{
+  "id": "AW-M04IS",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Martin Novak et al. (2026)",
+  "source": "https://doi.org/10.1016/j.jhazmat.2026.141757",
+  "publisher": "Journal of Hazardous Materials 507:141757, abstract",
+  "rights": "Citation and independently derived factual arithmetic only; redistribution rights unverified.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "horizontal_water_scenarios_pct": [
+    5,
+    10,
+    20
+  ],
+  "preferred_scenario_pct": 10,
+  "horizontal_inorganic_n_share_pct": [
+    66,
+    77
+  ],
+  "conditional_horizontal_to_vertical_n_ratio": [
+    1.9411764705882353,
+    3.347826086956522
+  ],
+  "modeled_vehicle_nh4_share_max_pct": 75,
+  "actual_water_concentration_mg_l": null,
+  "accepted": null
+}

@@ -1,0 +1,22 @@
+{
+  "id": "AW-M03JL",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Avipsita Das, V Thirunavukkarasu, M Cheralathan (2021)",
+  "source": "https://doi.org/10.1088/1757-899X/1130/1/012054",
+  "publisher": "IOP Conference Series: Materials Science and Engineering 1130:012054, abstract",
+  "rights": "CC BY 3.0 publisher license; factual extraction and original calculations, no copied figures.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "silica_ml_kg_day": 142,
+  "alumina_ml_kg_day": 100,
+  "clay_ml_kg_day": 48,
+  "silica_to_clay": 2.9583333333333335,
+  "alumina_to_clay": 2.0833333333333335,
+  "hypothetical_sorbent_kg": 10,
+  "conditional_silica_l_day": 1.42,
+  "conditional_alumina_l_day": 1,
+  "conditional_clay_l_day": 0.48,
+  "actual_wall_energy": null,
+  "accepted": null
+}
