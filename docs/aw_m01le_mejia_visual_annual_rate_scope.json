@@ -1,0 +1,28 @@
+{
+  "id": "AW-M01LE",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Pilar Cereceda, Robert S. Schemenauer, Luis Villegas, Pablo Osses (1998)",
+  "source": "https://www.fogquest.org/wp-content/uploads/2022/12/h-Cereceda-Schemenauer-Villegas-Osses-1998-Fog-as-a-new.pdf#page=8",
+  "publisher": "European Commission Final Report1995–1998 section c visually verified PDF p8",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-02 ICT",
+  "partition": "original_machine",
+  "cuchillas_selected_annual_rates_l_m2_day": [
+    5.8,
+    11.76,
+    9.32
+  ],
+  "printed_mean": 8.96,
+  "ocr_error_1997": 71.76,
+  "mean_ratio_to_min": 1.5448275862068968,
+  "prueba2_1997_visual": 3.77,
+  "prueba2_1997_ocr": 3.17,
+  "design_source_rate": 5.8,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

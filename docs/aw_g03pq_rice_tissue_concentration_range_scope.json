@@ -1,0 +1,28 @@
+{
+  "id": "AW-G03PQ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "M. Hossain, M. R. Islam, M. Jahiruddin, A. Abedin, S. Islam, A. A. Meharg (2007)",
+  "source": "https://abdn.elsevierpure.com/en/publications/effects-of-arsenic-contaminated-irrigation-water-on-growth-yield-/",
+  "publisher": "Communications in Soil Science and Plant Analysis DOI10.1080/00103620701759335 author abstract",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-02 ICT",
+  "partition": "special_applied_agriculture",
+  "grain_as_ug_g": [
+    0.25,
+    0.97
+  ],
+  "straw_as_ug_g": [
+    2.4,
+    9.6
+  ],
+  "conditional_unpaired_ratio_min": 2.4742268041237114,
+  "conditional_unpaired_ratio_max": 38.4,
+  "paired_actual": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

@@ -1,0 +1,23 @@
+{
+  "id": "AW-M03LK",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Zhiyong Xia, Matthew W. Logan, Spencer A. Langevin",
+  "source": "https://patents.google.com/patent/US12472483B2/en",
+  "publisher": "US12472483B2 Fig10A-D description",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-02 ICT",
+  "partition": "original_machine",
+  "capacity_control_l_kg_day": 3.1,
+  "capacity_composite_l_kg_day": 4.6,
+  "lcst_control_c": 38,
+  "lcst_composite_c": 57,
+  "conditional_uplift_pct": 48.38709677419353,
+  "transition_difference_c": 19,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

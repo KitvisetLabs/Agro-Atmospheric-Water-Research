@@ -1,0 +1,23 @@
+{
+  "id": "AW-G03PR",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Valentín Alberto Esqueda-Esquivel and Oscar Hugo Tosquy-Valle (2007)",
+  "source": "https://dialnet.unirioja.es/descarga/articulo/5039998.pdf#page=8",
+  "publisher": "Agronomía Mesoamericana18(1):1–10 Cuadro8 p8 DOI10.15517/am.v18i1.5031",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-02 ICT",
+  "partition": "special_applied_agriculture",
+  "sampling_area_m2": 4,
+  "untreated_count_mean": 55,
+  "manual_count_mean": 34.7,
+  "conditional_manual_density_ha": 86750,
+  "conditional_untreated_density_ha": 137500,
+  "relative_manual_reduction_pct": 36.9090909090909,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

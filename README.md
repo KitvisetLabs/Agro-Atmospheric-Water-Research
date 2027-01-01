@@ -2907,3 +2907,12 @@ Four original machine source packets and two additional agricultural service pac
 - [AW-M04KQ](docs/AW_M04KQ_Baton_Rouge_Molar_Trace_Conversion.md) — original_machine; Environmental Monitoring and Assessment DOI10.1007/s10661-005-6281-2; accepted null.
 - [AW-G03PO](docs/AW_G03PO_Rice_Residual_Season_Outcome_Sign_Hold.md) — special_applied_agriculture; J Sher Agric Univ1(1):1–7 Table4 p5; accepted null.
 - [AW-G03PP](docs/AW_G03PP_Pangola_Rainfed_Cohort_Coverage.md) — special_applied_agriculture; Revista ICA16(3):133–140 primary author abstract; Agrosavia metadata CC BY-NC-SA4.0; accepted null.
+
+### R286 — independent machine and applied agricultural source gates
+Four original machine source packets and two additional agricultural service packets; separate evidence and acceptance null. R163/R226 corrections, G03EK, owner ethics links and historical discrepancy holds retained including Rosenthal/Burkard, Suau original laboratory report inaccessible, Chou Table3/prose, Rivera acre/cuerda, Rahman grain fraction contradiction, Hsinhua CP decimal/unit held, Dhoje Danda calendar denominator, Taiwan total-N/NH4-N minima, Pathivara November and Arthauli pH interpretation, Khan T3 straw source sign held. Mejia final report p8 OCR corrected visually.
+- [AW-M01LE](docs/AW_M01LE_Mejia_Visual_Annual_Rate_Scope.md) — original_machine; European Commission Final Report1995–1998 section c visually verified PDF p8; accepted null.
+- [AW-M02LG](docs/AW_M02LG_Coproduct_Export_Energy_Boundary.md) — original_machine; US20160317945A1 excess electricity export description; accepted null.
+- [AW-M03LK](docs/AW_M03LK_Composite_Capacity_Transition_Tradeoff.md) — original_machine; US12472483B2 Fig10A-D description; accepted null.
+- [AW-M04KR](docs/AW_M04KR_Organic_Compound_Maximum_Scope.md) — original_machine; Tellus B41B:230–242 author record CC BY4.0; accepted null.
+- [AW-G03PQ](docs/AW_G03PQ_Rice_Tissue_Concentration_Range_Scope.md) — special_applied_agriculture; Communications in Soil Science and Plant Analysis DOI10.1080/00103620701759335 author abstract; accepted null.
+- [AW-G03PR](docs/AW_G03PR_Pangola_Weed_Competition_Density_Control.md) — special_applied_agriculture; Agronomía Mesoamericana18(1):1–10 Cuadro8 p8 DOI10.15517/am.v18i1.5031; accepted null.

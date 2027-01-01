@@ -1,0 +1,29 @@
+{
+  "id": "AW-M04KR",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "J. William Munger, Jeff Collett Jr., Bruce C. Daube Jr., Michael R. Hoffmann (1989)",
+  "source": "https://authors.library.caltech.edu/records/29avk-8vp90",
+  "publisher": "Tellus B41B:230–242 author record CC BY4.0",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-02 ICT",
+  "partition": "original_machine",
+  "riverside_formaldehyde_max_umol_l": 380,
+  "stratus_formaldehyde_umol_l": [
+    10,
+    20
+  ],
+  "formaldehyde_g_mol": 30.026,
+  "conditional_max_mg_l": 11.40988,
+  "conditional_stratus_mg_l": [
+    0.30026,
+    0.60052
+  ],
+  "ratio_vs_stratus_high": 19,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}
