@@ -1,0 +1,55 @@
+{
+  "id": "AW-G03NF",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "卜瑞雄 / Ruey-Hsiung Buu",
+  "source": "https://www.tlri.gov.tw/view.php?id=1910&subtheme=&theme=livestock_research",
+  "publisher": "Taiwan Livestock Research 29(2):123–128 (1996), indexed official abstract; EU JRC LISFLOOD annex10 conversion definition",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "source_treatment_pf": {
+    "A": [
+      2.3,
+      2.5
+    ],
+    "B": [
+      1.7,
+      2.1
+    ],
+    "C": [
+      1.5
+    ]
+  },
+  "source_B_printed_bar": [
+    -0.065,
+    -0.165
+  ],
+  "bar_kpa": 100,
+  "standard_water_head_kpa_per_cm": 0.0980665,
+  "standard_B_magnitudes_kpa": [
+    4.914967784650889,
+    12.345840889571273
+  ],
+  "printed_B_magnitudes_kpa": [
+    6.5,
+    16.5
+  ],
+  "endpoint_discrepancy_kpa": [
+    1.585032215349111,
+    4.154159110428727
+  ],
+  "conversion_definition": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC78917/lisflood_2013_online.pdf#page=127",
+  "early_treatment_growth_significant": false,
+  "later_A_height_dry_mass_reduced": true,
+  "later_C_A254_dry_mass_below_B": true,
+  "chemical_composition_significant": false,
+  "actual_operational_setpoint": null,
+  "local_soil_retention_curve": null,
+  "local_field_demand_l": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

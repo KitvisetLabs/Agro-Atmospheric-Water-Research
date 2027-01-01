@@ -2945,3 +2945,12 @@ Four original machine evidence packets and two additional agricultural service p
 - [AW-M04JK](docs/AW_M04JK_ZHANG_DAVIS_DISSOLVED_N_MEDIAN_SCOPE.md) — original_machine; Atmospheric Environment 35(32):5629–5643 (2001), DOI10.1016/S1352-2310(01)00337-5, Table2 summary and author abstract archived EPA HERO2473724; accepted null.
 - [AW-G03NC](docs/AW_G03NC_KAUR_RICE_FIRST_IRRIGATION_SCOPE.md) — special_applied_agriculture; Irrigation and Drainage 74(3):1051–1068 (2025), Wiley author abstract; accepted null.
 - [AW-G03ND](docs/AW_G03ND_CHANG_PANGOLA_HAY_MOISTURE_DENOMINATOR_SCOPE.md) — special_applied_agriculture; Taiwan Livestock Research 33(4):339–351, Ministry of Agriculture abstract; accepted null.
+
+### R254 — independent machine and applied agricultural source gates
+Four original machine evidence packets and two additional agricultural service packets, no duplication; separate evidence and acceptance null. R163/R226 corrections and all owner ethical links remain. Buu historic Pangola B pF 1.7–2.1 converts to 4.915–12.346 kPa magnitude, but abstract prints 6.5–16.5 kPa magnitude; retain discrepancy, no operational setpoint. M03 thesis overlaps E021 lineage, distinct table analysis not another replicate.
+- [AW-M01JY](docs/AW_M01JY_SAADA_FOG_RATE_BOUNDS_SCOPE.md) — original_machine; FogQuest Saada evaluation project, 2005 and 2009 updates; accepted null.
+- [AW-M02KA](docs/AW_M02KA_CONSER_THEORETICAL_COST_PROTOTYPE_BOUNDARY.md) — original_machine; Bucknell University MS thesis, Fall 2019, repository abstract; accepted null.
+- [AW-M03KE](docs/AW_M03KE_AYYAGARI_THESIS_DESORPTION_ENERGY_BOUNDARY.md) — original_machine; University of Maryland MS thesis 2019, DOI10.13016/six4-e9iu, visually verified Tables7–9 printed49,51,52; accepted null.
+- [AW-M04JL](docs/AW_M04JL_FUZZI_NEVALPA_FOG_AIR_ION_SCOPE.md) — original_machine; Atmospheric Environment 30(2):201–213 (1996), indexed publisher abstract; accepted null.
+- [AW-G03NE](docs/AW_G03NE_NATARAJAN_RICE_DEMONSTRATION_WATER_SCOPE.md) — special_applied_agriculture; Journal of Experimental Agriculture International 47(1):451–460, 2025 abstract; accepted null.
+- [AW-G03NF](docs/AW_G03NF_BUU_PANGOLA_PF_BAR_DISCREPANCY_SCOPE.md) — special_applied_agriculture; Taiwan Livestock Research 29(2):123–128 (1996), indexed official abstract; EU JRC LISFLOOD annex10 conversion definition; accepted null.

@@ -1,0 +1,34 @@
+{
+  "id": "AW-M01JY",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "FogQuest / ADRA / ICS",
+  "source": "https://www.fogquest.org/projects/past-projects/yemen-saada-governorate",
+  "publisher": "FogQuest Saada evaluation project, 2005 and 2009 updates",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "sites": 10,
+  "low_sites": 3,
+  "low_rate_upper_strict_l_m2_day": 1,
+  "middle_sites": 6,
+  "middle_range_l_m2_day": [
+    2,
+    5
+  ],
+  "peak_sites": 1,
+  "peak_rate_l_m2_day": 8,
+  "peak_elevation_m": 2630,
+  "conditional_unweighted_site_mean_bounds_l_m2_day": [
+    2,
+    4.1
+  ],
+  "upper_open": true,
+  "large_operational_project_known_2009": false,
+  "actual_site_mean": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

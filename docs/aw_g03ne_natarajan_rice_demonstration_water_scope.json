@@ -1,0 +1,35 @@
+{
+  "id": "AW-G03NE",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "S K Natarajan, R Gowsalya, P Kathirvelan, S R Venkatachalam, S Jaya Prabhavathi, S Elankavi, J Bhuvaneswari, T Sampathkumar, N Satheesh Kumar, S Pazhalanivelan",
+  "source": "https://doi.org/10.9734/jeai/2025/v47i13244",
+  "publisher": "Journal of Experimental Agriculture International 47(1):451–460, 2025 abstract",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "demonstration_years": [
+    2019,
+    2023
+  ],
+  "reported_irrigation_mm": [
+    871,
+    950
+  ],
+  "l_per_rai_mm": 1600,
+  "converted_irrigation_l_rai": [
+    1393600,
+    1520000
+  ],
+  "reported_highest_yield_awdi_kg_ha": 7045,
+  "reported_conventional_yield_kg_ha": 5927,
+  "conditional_yield_ratio_change": 0.18862831111860978,
+  "reported_max_saving_percent": 49,
+  "paired_year_plot_data": null,
+  "actual_awg_increment_l": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

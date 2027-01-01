@@ -1,0 +1,43 @@
+{
+  "id": "AW-M03KE",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Veeresh Ayyagari",
+  "source": "https://drum.lib.umd.edu/bitstreams/3ba09092-4321-4c59-b1b7-a3efb4f5c279/download#page=59",
+  "publisher": "University of Maryland MS thesis 2019, DOI10.13016/six4-e9iu, visually verified Tables7–9 printed49,51,52",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "related_source": "E021 DOI10.1016/j.energy.2020.119726; same research lineage, not independent device replication",
+  "duration_h": [
+    8,
+    8,
+    8
+  ],
+  "solar_incident_kwh": [
+    4.03,
+    5.1
+  ],
+  "desorbed_water_kg": [
+    1,
+    1.2
+  ],
+  "source_solar_efficiency_percent": [
+    30,
+    29
+  ],
+  "conditional_incident_kwh_kg": [
+    4.03,
+    4.25
+  ],
+  "august_absorbed_kg": 1.3,
+  "conditional_desorbed_minus_absorbed_kg": -0.3,
+  "actual_same_batch_cycle_balance": null,
+  "actual_wall_kwh": null,
+  "source_locator_note": "Table labels 7/8/9, surrounding text sometimes gives 6/8.",
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "potability": null,
+  "actual_lcow": null
+}
