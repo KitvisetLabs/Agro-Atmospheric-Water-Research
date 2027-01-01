@@ -1,0 +1,28 @@
+{
+  "id": "AW-G03JT",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "T. J. Tierney, E. Goward",
+  "source": "https://www.tropicalgrasslands.info/public/journals/4/Historic/Tropical%20Grasslands%20Journal%20archive/PDFs/Vol_17_1983/Vol_17_03_83_pp132_138.pdf#page=3",
+  "publisher": "Tropical Grasslands 17(3):132–138 (1983), pp133–134",
+  "rights": "Factual paraphrase and independently derived arithmetic; reuse rights not verified.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "observed_wet_period_rain_mm": 1415,
+  "reported_mean_multiple": 2.3,
+  "conditional_mean_rain_mm": 615.2173913043479,
+  "intended_n_kg_ha": [
+    336,
+    560
+  ],
+  "actual_n_kg_ha": [
+    288,
+    480
+  ],
+  "application_fraction": 0.8571428571428571,
+  "highest_stock_kg_dm_ha": 7000,
+  "lowest_stock_kg_dm_ha": 150,
+  "cross_scope_ratio": 46.666666666666664,
+  "actual_irrigation_m3": null,
+  "accepted": null
+}

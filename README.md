@@ -2202,3 +2202,12 @@ Four original machine evidence packets and two additional agricultural service p
 - [AW-M04HR](docs/AW_M04HR_SCHEMENAUER_OMAN_OVERLAPPING_SAMPLE_SCOPE.md) — original_machine; Atmospheric Environment 26A(9):1583–1587 (1992), Table1 p1584; accepted null.
 - [AW-G03JQ](docs/AW_G03JQ_PANOMJAN_RICE_AREA_YIELD_BASELINE_SCOPE.md) — special_applied_agriculture; ICRF2026 Bangkok PS2-25, preliminary primary participatory field abstract; accepted null.
 - [AW-G03JR](docs/AW_G03JR_LUH_PANGOLA_LEGUME_PERSISTENCE_SCOPE.md) — special_applied_agriculture; Joint Commission on Rural Reconstruction Animal Industry Series No.6 (1961), printed26 independent Hwalien mixed-stand trial; accepted null.
+
+### R209 — independent machine and applied agricultural source gates
+Four original machine evidence packets and two additional agricultural service packets, no duplication; each retains separate evidence and acceptance null. R163 correction and historical discrepancies remain.
+- [AW-M01IF](docs/AW_M01IF_ZHOU_COPPER_FOAM_DURABILITY_SCOPE.md) — original_machine; Journal of Colloid and Interface Science 561:730–740 (2020), publisher/author abstract; accepted null.
+- [AW-M02IH](docs/AW_M02IH_ARDIANSYAH_COP_YIELD_DIVERGENCE.md) — original_machine; International Journal of Advanced Engineering and Technology 2(1) 2026, abstract; accepted null.
+- [AW-M03IL](docs/AW_M03IL_LU_FOAMED_HYDROGEL_RELEASE_DISCREPANCY.md) — original_machine; Energy Conversion and Management 371:122184 (2027); online 2026-09-22, pp4,8; accepted null.
+- [AW-M04HS](docs/AW_M04HS_ALI_DELHI_SAMPLE_CAMPAIGN_SCOPE.md) — original_machine; Atmospheric Environment 38(25):4215–4222 (2004), introduction/abstract; accepted null.
+- [AW-G03JS](docs/AW_G03JS_TANACHOTE_RICE_MULTI_INTERVENTION_SCOPE.md) — special_applied_agriculture; ICRF2026 Bangkok PS2-12, preliminary on-farm abstract; accepted null.
+- [AW-G03JT](docs/AW_G03JT_TIERNEY_PANGOLA_WET_HEATH_DRAINAGE_SCOPE.md) — special_applied_agriculture; Tropical Grasslands 17(3):132–138 (1983), pp133–134; accepted null.

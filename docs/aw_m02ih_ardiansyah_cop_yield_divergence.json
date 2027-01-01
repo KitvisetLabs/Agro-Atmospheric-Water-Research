@@ -1,0 +1,22 @@
+{
+  "id": "AW-M02IH",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Fikri Ardiansyah, Irvan Septyan Mulyana, Abdul Rahman Agung Ramadhan",
+  "source": "https://ijaetech.org/index.php/ijaetech/article/view/62",
+  "publisher": "International Journal of Advanced Engineering and Technology 2(1) 2026, abstract",
+  "rights": "CC BY-SA4.0 article; factual paraphrase only.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "design_cop": 5.18,
+  "actual_cop_avg": 6.97,
+  "design_l_h": 1.346,
+  "actual_l_day": 21.58,
+  "reported_avg_l_h": 0.9,
+  "measured_peak_l_h": 1.45,
+  "actual_l_h": 0.8991666666666666,
+  "cop_ratio": 1.3455598455598456,
+  "yield_ratio": 0.66802872709262,
+  "actual_wall_sec": null,
+  "accepted": null
+}
