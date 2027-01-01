@@ -1,0 +1,32 @@
+{
+  "id": "AW-M04KH",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Lynn R Mazzoleni, Brandie M Ehrmann, Xinhua Shen, Alan G Marshall, Jeffrey L Collett Jr",
+  "source": "https://pubmed.ncbi.nlm.nih.gov/20397689/",
+  "publisher": "Environmental Science & Technology 44 (2010)3690–3697 DOI10.1021/es903409k",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-02 ICT",
+  "partition": "original_machine",
+  "source_identified_mass_features": 1368,
+  "source_mass_range_da": [
+    100,
+    400
+  ],
+  "source_oc_range": [
+    0.2,
+    2
+  ],
+  "source_average_oc": 0.43,
+  "conditional_span_da": 300,
+  "conditional_oc_range_ratio": 10,
+  "actual_compound_count": null,
+  "actual_total_concentration": null,
+  "suau_original_lab_record": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

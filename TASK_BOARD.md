@@ -2699,3 +2699,12 @@ Four original machine source packets and two additional agricultural service pac
 - [AW-M04KG](docs/AW_M04KG_KIM_2019_ORGANIC_CHEMISTRY_RATIO.md) — original_machine; Atmospheric Environment 200 (2019), DOI10.1016/j.atmosenv.2018.11.062; accepted null.
 - [AW-G03OU](docs/AW_G03OU_DITTMAR_2010_RICE_SOIL_WATER_FACTORIAL.md) — special_applied_agriculture; Environmental Science & Technology December2010 DOI10.1021/es101962d; accepted null.
 - [AW-G03OV](docs/AW_G03OV_FUKUMOTO_2003_MEALANI_SITE_INTERVAL.md) — special_applied_agriculture; University of Hawai'i CTAHR April2003 LM-4 Table 1; accepted null.
+
+### R276 — independent machine and applied agricultural source gates
+Four original machine source packets and two additional agricultural service packets; separate evidence and acceptance null. R163/R226 corrections, G03EK, owner ethics links and historical discrepancy holds retained. R271 Rosenthal/Burkard unresolved; R272/R273 Suau original laboratory report inaccessible. R276 Chou Table3 verified visual discrepancies and Rivera acre/cuerda scope held.
+- [AW-M01KU](docs/AW_M01KU_SABINO_2001_MONTE_VERDE_PROJECT_COST.md) — original_machine; 2001 Fog and Fog Collection p272 project estimate Table 5; accepted null.
+- [AW-M02KW](docs/AW_M02KW_VAN_DE_MORTEL_2023_COOLING_VS_WATER_SERVICE.md) — original_machine; US20230277957A1 description and claims22–24; accepted null.
+- [AW-M03LA](docs/AW_M03LA_SHAHRIARI_2020_ABSORBENT_CARRYOVER.md) — original_machine; US10703645B2 description Fig1 stream boundary; accepted null.
+- [AW-M04KH](docs/AW_M04KH_MAZZOLENI_2010_MOLECULAR_SCOPE.md) — original_machine; Environmental Science & Technology 44 (2010)3690–3697 DOI10.1021/es903409k; accepted null.
+- [AW-G03OW](docs/AW_G03OW_CHOU_2016_RICE_IRRIGATION_TABLE_DISCREPANCY.md) — special_applied_agriculture; Crop Science 56 (2016)422–431 DOI10.2135/cropsci2015.04.0233 Table3 visually verified p429; accepted null.
+- [AW-G03OX](docs/AW_G03OX_RIVERA_1961_LAJAS_SEASONAL_HAY_BASIS.md) — special_applied_agriculture; J Agric Univ Puerto Rico 45(3)123–146 primary abstract; accepted null.
