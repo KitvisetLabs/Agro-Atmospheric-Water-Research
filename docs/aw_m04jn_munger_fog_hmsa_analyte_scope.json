@@ -1,0 +1,29 @@
+{
+  "id": "AW-M04JN",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "J W Munger, C Tiller, M R Hoffmann",
+  "source": "https://pubmed.ncbi.nlm.nih.gov/17769644/",
+  "publisher": "Science 231(4735):247–249 (1986), DOI10.1126/science.231.4735.247, author abstract",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "source_hmsa_max_umol_l": 300,
+  "conditional_sulfur_molar_mass_g_mol": 32.065,
+  "conditional_hmsa_equiv_mg_s_l": 9.6195,
+  "source_near_so2_km": 5,
+  "source_far_so2_km": 15,
+  "source_total_formaldehyde_umol_l": [
+    10,
+    200
+  ],
+  "source_siv_umol_l_lower": 5,
+  "source_siv_umol_l_upper_strict_gt": 300,
+  "paired_analyte_identity": null,
+  "actual_tank_hmsa_mg_l": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

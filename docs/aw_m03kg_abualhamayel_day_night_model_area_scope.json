@@ -1,0 +1,23 @@
+{
+  "id": "AW-M03KG",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Habib I Abualhamayel, Palanichamy Gandhidasan",
+  "source": "https://doi.org/10.1016/S0011-9164(97)00114-8",
+  "publisher": "Desalination 113(1):51–63 (1997), publisher and KFUPM repository abstract",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "model_area_water_kg_m2": 1.92,
+  "conditional_area_mass_g_cm2": 0.192,
+  "climate_input": "typical August summer data Dhahran Saudi Arabia",
+  "night_absorption_day_desorption": true,
+  "explicit_time_denominator_in_abstract": null,
+  "actual_collected_mass_kg": null,
+  "actual_wall_sec": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

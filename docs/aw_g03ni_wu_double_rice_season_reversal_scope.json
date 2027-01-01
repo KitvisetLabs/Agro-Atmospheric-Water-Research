@@ -1,0 +1,45 @@
+{
+  "id": "AW-G03NI",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Xiao Hong Wu, Wei Wang, Chun Mei Yin, Hai Jun Hou, Ke Jun Xie, Xiao Li Xie",
+  "source": "https://doi.org/10.1371/journal.pone.0189280",
+  "publisher": "PLOS ONE12(12):e0189280 (2017), primary article",
+  "rights": "PLOS author article CC BY; source credited and factual arithmetic only, no copied tables.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "study_years": [
+    1998,
+    2015
+  ],
+  "irrigation_cf_mm": [
+    263,
+    484
+  ],
+  "irrigation_fds_mm": [
+    279,
+    422
+  ],
+  "grain_cf_kg_ha": [
+    4722,
+    5420
+  ],
+  "grain_fds_kg_ha": [
+    4479,
+    5366
+  ],
+  "early_late_fds_minus_cf_mm": [
+    16,
+    -62
+  ],
+  "conditional_sum_mm": -46,
+  "l_per_rai_mm": 1600,
+  "conditional_sum_l_rai": -73600,
+  "conditional_sum_grain_delta_kg_ha": -297,
+  "actual_local_crop_demand_l": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

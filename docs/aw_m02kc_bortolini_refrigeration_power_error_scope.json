@@ -1,0 +1,28 @@
+{
+  "id": "AW-M02KC",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Marco Bortolini, Mauro Gamberi, Alessandro Graziani, Alessandro Persona, Francesco Pilati, Alberto Regattieri",
+  "source": "https://www.research.unipd.it/handle/11577/3157237?mode=complete",
+  "publisher": "University of Padua repository, XIX Francesco Turco conference 2014, author abstract",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "model_error_percent": [
+    -5.6,
+    4.1
+  ],
+  "conditional_error_interval_width_pp": 9.7,
+  "source_conditional_rate_strict_lower_l_h_kw_refrigeration": 1,
+  "source_temp_strict_gt_c": 35,
+  "source_rh_strict_gt_percent": 70,
+  "conditional_thermal_l_kwh_lower": 1,
+  "refrigeration_capacity_not_wall_power": true,
+  "actual_wall_sec_kwh_l": null,
+  "actual_validation_sample_size": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

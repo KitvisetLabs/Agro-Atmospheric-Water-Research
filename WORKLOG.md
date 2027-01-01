@@ -2963,3 +2963,12 @@ Four original machine evidence packets and two additional agricultural service p
 - [AW-M04JM](docs/AW_M04JM_GORDON_CARACAS_TRACE_METAL_SCOPE.md) — original_machine; Atmospheric Environment 28(2):323–334 (1994), indexed publisher abstract; accepted null.
 - [AW-G03NG](docs/AW_G03NG_HOSSAIN_RICE_CONVEYANCE_FIELD_CONTROL.md) — special_applied_agriculture; Bangladesh Rice Journal 20(1):17–22 (2016), full primary PDF text; accepted null.
 - [AW-G03NH](docs/AW_G03NH_LIAO_PANGOLA_AGE_CONTROL_BUU_METHOD_HOLD.md) — special_applied_agriculture; Taiwan National Science Council project report, Hsinchu 1997 field sampling, primary methods printed p5 (PDF page5); accepted null.
+
+### R256 — independent machine and applied agricultural source gates
+Four original machine evidence packets and two additional agricultural service packets; separate evidence and acceptance null. R163/R226 corrections and all owner ethical links remain. R254 Buu pF/bar discrepancy and R255 full-method retrieval hold remain; no setpoint/local demand. New crop evidence retains season and N×irrigation confounding.
+- [AW-M01KA](docs/AW_M01KA_SALAGNAC_MIXED_CAPTURE_PROJECTION_SCOPE.md) — original_machine; FogQuest field evaluation December2001–March2002 and 2009 update; accepted null.
+- [AW-M02KC](docs/AW_M02KC_BORTOLINI_REFRIGERATION_POWER_ERROR_SCOPE.md) — original_machine; University of Padua repository, XIX Francesco Turco conference 2014, author abstract; accepted null.
+- [AW-M03KG](docs/AW_M03KG_ABUALHAMAYEL_DAY_NIGHT_MODEL_AREA_SCOPE.md) — original_machine; Desalination 113(1):51–63 (1997), publisher and KFUPM repository abstract; accepted null.
+- [AW-M04JN](docs/AW_M04JN_MUNGER_FOG_HMSA_ANALYTE_SCOPE.md) — original_machine; Science 231(4735):247–249 (1986), DOI10.1126/science.231.4735.247, author abstract; accepted null.
+- [AW-G03NI](docs/AW_G03NI_WU_DOUBLE_RICE_SEASON_REVERSAL_SCOPE.md) — special_applied_agriculture; PLOS ONE12(12):e0189280 (2017), primary article; accepted null.
+- [AW-G03NJ](docs/AW_G03NJ_AYR_PANGOLA_IRRIGATION_N_CONFOUND_SCOPE.md) — special_applied_agriculture; QDPI 1973–1974 annual report, printed p31 dairy research Ayr section; accepted null.
