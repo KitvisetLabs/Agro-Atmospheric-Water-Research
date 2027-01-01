@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "33f4dc52842db72695f9ca2828ae20396bbe5713",
-  "coverage": "1215 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "1603482e8601239052a8ac501bf4972ac98a32a1",
+  "coverage": "1221 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -14935,6 +14935,84 @@
       ],
       "scripts": [
         "scripts/aw_g03jn_standley_silkwood_distinct_site_season.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01ID",
+      "program": "AW-M01",
+      "document": "docs/AW_M01ID_NGUYEN_MULTILAYER_FOG_RATE_SCOPE.md",
+      "records": [
+        "docs/aw_m01id_nguyen_multilayer_fog_rate_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01id_nguyen_multilayer_fog_rate_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02IF",
+      "program": "AW-M02",
+      "document": "docs/AW_M02IF_DU_CIVIL_RESCUE_ORIGIN_COST_SCOPE.md",
+      "records": [
+        "docs/aw_m02if_du_civil_rescue_origin_cost_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02if_du_civil_rescue_origin_cost_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03IJ",
+      "program": "AW-M03",
+      "document": "docs/AW_M03IJ_CHEN_SILICA_ADSORPTION_HEAT_SCOPE.md",
+      "records": [
+        "docs/aw_m03ij_chen_silica_adsorption_heat_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03ij_chen_silica_adsorption_heat_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04HQ",
+      "program": "AW-M04",
+      "document": "docs/AW_M04HQ_GE_FOG_SIZE_WEIGHTING_SCOPE.md",
+      "records": [
+        "docs/aw_m04hq_ge_fog_size_weighting_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04hq_ge_fog_size_weighting_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03JO",
+      "program": "AW-G03",
+      "document": "docs/AW_G03JO_RUMSUAY_RICE_YIELD_EMISSION_TRADEOFF.md",
+      "records": [
+        "docs/aw_g03jo_rumsuay_rice_yield_emission_tradeoff.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03jo_rumsuay_rice_yield_emission_tradeoff.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03JP",
+      "program": "AW-G03",
+      "document": "docs/AW_G03JP_FIANU_PANGOLA_ESTABLISHMENT_SEASON_HOLD.md",
+      "records": [
+        "docs/aw_g03jp_fianu_pangola_establishment_season_hold.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03jp_fianu_pangola_establishment_season_hold.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -41814,6 +41892,149 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01id_nguyen_multilayer_fog_rate_scope.json",
+      "blob": "2f97ed264341877786ec8da21fab15f8a663920b",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "double_layer_gain",
+        "four_layer_gain",
+        "peak_rate_ml_m2_h",
+        "conditional_four_vs_double",
+        "conditional_peak_l_m2_2h",
+        "net_ambient_water",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02if_du_civil_rescue_origin_cost_scope.json",
+      "blob": "12e48f6de91a580c131f44578aedc99460af2a62",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "best_l_h",
+        "reported_day_l",
+        "implied_h",
+        "module_cost_usd",
+        "reported_total_usd",
+        "conditional_power_w_upper",
+        "conditional_sec_upper",
+        "net_air_water",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03ij_chen_silica_adsorption_heat_scope.json",
+      "blob": "9bb9230b4a067a5ca228aeef70000326249fd0f9",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "uptake_lower_g_g",
+        "rh_pct",
+        "temp_c",
+        "adsorption_heat_kj_mol",
+        "water_molar_mass_g",
+        "conditional_heat_kwh_kg",
+        "tank_kg",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04hq_ge_fog_size_weighting_scope.json",
+      "blob": "4fd218d18ebc405d310eb72ffceda4af5216ad7f",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "diameter_bounds_um",
+        "large_lwc_multiplier",
+        "large_surface_multiplier",
+        "small_lwc_multiplier",
+        "synthetic_equal_initial_lwc",
+        "synthetic_large_fraction",
+        "accepted_assay",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03jo_rumsuay_rice_yield_emission_tradeoff.json",
+      "blob": "38394546ecf3686de2b1142525e2a42dc13c17b0",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "awd_methane_mg_m2",
+        "cf_methane_mg_m2",
+        "reported_yield_change_pct",
+        "conditional_methane_decline",
+        "conditional_yield_scaled_ratio",
+        "actual_irrigation_m3",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03jp_fianu_pangola_establishment_season_hold.json",
+      "blob": "22cfa8402e3ba7c07b81c9362068067dbd5812be",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "major_week",
+        "pangola_kg_dm_ha",
+        "buffel_kg_dm_ha",
+        "pangola_fraction",
+        "delta_kg_dm_ha",
+        "minor_1974_pangola_establishment",
+        "actual_irrigation_m3",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -45470,7 +45691,25 @@
     "scripts/aw_g03jm_sirivadhanabhakdi_rice_tds_yield_gate.test.mjs": "dfc892a631d7d8ca024be33fd07347c5d18e6783",
     "docs/aw_g03jn_standley_silkwood_distinct_site_season.json": "b8d9f03da2e5ecec1edf4ed39a1bb6562cc661f3",
     "docs/AW_G03JN_STANDLEY_SILKWOOD_DISTINCT_SITE_SEASON.md": "1e695f0735d468b7f6ee98cc129168869ee6efdf",
-    "scripts/aw_g03jn_standley_silkwood_distinct_site_season.test.mjs": "a0ebdf64795ee4ad5c7300ac0874ca17d4050f1e"
+    "scripts/aw_g03jn_standley_silkwood_distinct_site_season.test.mjs": "a0ebdf64795ee4ad5c7300ac0874ca17d4050f1e",
+    "docs/aw_m01id_nguyen_multilayer_fog_rate_scope.json": "2f97ed264341877786ec8da21fab15f8a663920b",
+    "docs/AW_M01ID_NGUYEN_MULTILAYER_FOG_RATE_SCOPE.md": "51fd94ca389bd970a4160f18051e4f79f7f03a5d",
+    "scripts/aw_m01id_nguyen_multilayer_fog_rate_scope.test.mjs": "4f6ff680a0bdce73d5cba83d634907062bb3d9e6",
+    "docs/aw_m02if_du_civil_rescue_origin_cost_scope.json": "12e48f6de91a580c131f44578aedc99460af2a62",
+    "docs/AW_M02IF_DU_CIVIL_RESCUE_ORIGIN_COST_SCOPE.md": "8935269f15ba7a952a6bb271d38a6796969a3f89",
+    "scripts/aw_m02if_du_civil_rescue_origin_cost_scope.test.mjs": "9ca4915e4eaf2ecfc31529ccf17b28f664ba114b",
+    "docs/aw_m03ij_chen_silica_adsorption_heat_scope.json": "9bb9230b4a067a5ca228aeef70000326249fd0f9",
+    "docs/AW_M03IJ_CHEN_SILICA_ADSORPTION_HEAT_SCOPE.md": "edaa93f238dae9847169aab5a65f05dc5527a688",
+    "scripts/aw_m03ij_chen_silica_adsorption_heat_scope.test.mjs": "fc871c34f3c465c3030f79f90e2afd1d369b7be7",
+    "docs/aw_m04hq_ge_fog_size_weighting_scope.json": "4fd218d18ebc405d310eb72ffceda4af5216ad7f",
+    "docs/AW_M04HQ_GE_FOG_SIZE_WEIGHTING_SCOPE.md": "1a73b35d3ecf3866e554cd24dafe674e5754dbb6",
+    "scripts/aw_m04hq_ge_fog_size_weighting_scope.test.mjs": "67ce1c2919327c6a58f6b07eb2a4fa234f1dbeae",
+    "docs/aw_g03jo_rumsuay_rice_yield_emission_tradeoff.json": "38394546ecf3686de2b1142525e2a42dc13c17b0",
+    "docs/AW_G03JO_RUMSUAY_RICE_YIELD_EMISSION_TRADEOFF.md": "5ff3aee5950c865115003f96bba4a4c43b242310",
+    "scripts/aw_g03jo_rumsuay_rice_yield_emission_tradeoff.test.mjs": "e85adfc723aa1d6717bd0f2f9f64ed93ddac2d78",
+    "docs/aw_g03jp_fianu_pangola_establishment_season_hold.json": "22cfa8402e3ba7c07b81c9362068067dbd5812be",
+    "docs/AW_G03JP_FIANU_PANGOLA_ESTABLISHMENT_SEASON_HOLD.md": "825a3d281c10f08fbf04f35342d173e75adf0e4b",
+    "scripts/aw_g03jp_fianu_pangola_establishment_season_hold.test.mjs": "a1ff259b28c8a033dca56526e4e58ded4d333a64"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -46223,6 +46462,19 @@
     "special_applied_agriculture": [
       "AW-G03JM",
       "AW-G03JN"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r207": {
+    "original_machine": [
+      "AW-M01ID",
+      "AW-M02IF",
+      "AW-M03IJ",
+      "AW-M04HQ"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03JO",
+      "AW-G03JP"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
