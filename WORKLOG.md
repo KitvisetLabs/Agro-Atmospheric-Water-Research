@@ -3116,3 +3116,12 @@ Four original machine source packets and two additional agricultural service pac
 - [AW-M04KD](docs/AW_M04KD_Suau_fog_quality_and_source_discrepancy.md) — original_machine; JMEST 2(7) pp1937–1939 Fig5; accepted null.
 - [AW-G03OO](docs/AW_G03OO_Roberts_rice_arsenic_residual_scope.md) — special_applied_agriculture; Environmental Science & Technology DOI10.1021/es070298u; accepted null.
 - [AW-G03OP](docs/AW_G03OP_Standley_pangola_drainage_cohort_boundary.md) — special_applied_agriculture; Queensland Agricultural Journal 103(5) pp411–415; accepted null.
+
+### R273 — independent machine and applied agricultural source gates
+Four original machine source packets and two additional agricultural service packets; separate evidence and acceptance null. Prior R163/R226 corrections, owner ethics links, R254 Buu, R257 Ghoneim, R258 Khan, R260 Sheng/Morshed, R261 Riverside/Paul, R262 Queensland, R263 Oliver, R264 Rahman/Bulbul, R265 Chakravorty, R266 Talukder/Falda, R267 Faridpur, R268 Bennett holds retained; R270 Tojquia construction and Mullik separate water windows; R271 Rosenthal printed unit unresolved and Burkard visual retry denied; R272 Suau rate/chain-of-custody holds now visually verified pp1938–1940 with Figure5 p1940 locator and underlying report unresolved.
+- [AW-M01KR](docs/AW_M01KR_CERECEDA_1998_SEASON_DENOMINATOR.md) — original_machine; 1998 Conference on Fog and Fog Collection pp.409–410 Tables 1–3; accepted null.
+- [AW-M02KT](docs/AW_M02KT_MORGAN_2005_MIXED_SUPPLY.md) — original_machine; US6931756B2 description alternative input; accepted null.
+- [AW-M03KX](docs/AW_M03KX_MCGRAIL_2023_DUAL_CAPTURE_WATER_BOUNDARY.md) — original_machine; US20230233989A1 claim 23 and paragraphs 0013–0020; accepted null.
+- [AW-M04KE](docs/AW_M04KE_BLAS_2008_CLOUD_CHEMISTRY_SUAAU_VISUAL.md) — original_machine; Atmospheric Research 87 (2008) 224–231, indexed primary abstract; accepted null.
+- [AW-G03OQ](docs/AW_G03OQ_DITTMAR_2007_PADDY_SOIL_HETEROGENEITY.md) — special_applied_agriculture; Environmental Science & Technology 41 (2007) 5967–5972 DOI10.1021/es0702972; accepted null.
+- [AW-G03OR](docs/AW_G03OR_CARO_COSTAS_1965_RAINFALL_NOT_DEMAND.md) — special_applied_agriculture; J Agric Univ Puerto Rico 49(1) 99–111 DOI10.46429/jaupr.v49i1.13012, primary article abstract mirror; accepted null.
