@@ -1,0 +1,39 @@
+{
+  "id": "AW-M03KT",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Vincenzo Maria Gentile, Marco Simonetti, Francesco Neirotti, Michael Bozlar, Forrest Meggers (2023)",
+  "source": "https://patents.google.com/patent/US20230313507A1/en",
+  "publisher": "US20230313507A1 patent table",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-02 ICT",
+  "partition": "original_machine",
+  "rows": [
+    {
+      "rh_pct": 15,
+      "ads": 0.15,
+      "reg": 0.1,
+      "delta": 0.05,
+      "ads_h": 0.2,
+      "reg_h": 0.3,
+      "cycle_delta_per_h": 0.1
+    },
+    {
+      "rh_pct": 75,
+      "ads": 1.25,
+      "reg": 0.1,
+      "delta": 1.15,
+      "ads_h": 2.5,
+      "reg_h": 2.6,
+      "cycle_delta_per_h": 0.22549019607843138
+    }
+  ],
+  "sorbent_water_only": true,
+  "actual_collected_l": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

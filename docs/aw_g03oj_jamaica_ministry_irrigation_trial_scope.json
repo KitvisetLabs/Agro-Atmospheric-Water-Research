@@ -1,0 +1,27 @@
+{
+  "id": "AW-G03OJ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Jamaica Ministry of Agriculture and Fisheries (6 May 1969)",
+  "source": "https://www.nlj.gov.jm/MinistryPapers/1969/19.pdf#page=5",
+  "publisher": "Ministry Paper 19, Livestock Research",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-02 ICT",
+  "partition": "special_applied_agriculture",
+  "pasture_introductions_strict_lower": 200,
+  "selected_apparent_higher_productivity": 5,
+  "conditional_upper_fraction": 0.025,
+  "irrigation_species": [
+    "guinea",
+    "pangola",
+    "coastal bermuda"
+  ],
+  "irrigation_rate": null,
+  "trial_yield": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

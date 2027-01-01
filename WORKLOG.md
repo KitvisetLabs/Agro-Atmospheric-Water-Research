@@ -3080,3 +3080,12 @@ Four original machine source packets and two additional agricultural service pac
 - [AW-M04JZ](docs/AW_M04JZ_NAM_SOBAEK_FOG_VOLUME_WEIGHTED_PH.md) — original_machine; Water, Air, & Soil Pollution 130,433–438 author abstract; accepted null.
 - [AW-G03OG](docs/AW_G03OG_ISLAM_RICE_GENOTYPE_AS_YIELD_RANGE.md) — special_applied_agriculture; Science of the Total Environment 609,311–318 PubMed author abstract; accepted null.
 - [AW-G03OH](docs/AW_G03OH_JAMAICA_APPRAISAL_PANGOLA_IRRIGATION_CONTEXT.md) — special_applied_agriculture; Second Agricultural Credit Project, Annex5 p1 paragraphs1,3; accepted null.
+
+### R269 — independent machine and applied agricultural source gates
+Four original machine source packets and two additional agricultural service packets; separate evidence and acceptance null. Prior R163/R226 corrections, owner ethics links, R254 Buu, R257 Ghoneim, R258 Khan, R260 Sheng/Morshed, R261 Riverside/Paul, R262 Queensland, R263 Oliver, R264 Rahman/Bulbul, R265 Chakravorty, R266 Talukder/Falda and R267 Faridpur holds remain; R268 Bennett discrepancy retained.
+- [AW-M01KN](docs/AW_M01KN_Tojquia_planned_array_capacity.md) — original_machine; FogQuest field bulletin; accepted null.
+- [AW-M02KP](docs/AW_M02KP_Ehrlich_dual_cooling_energy_boundary.md) — original_machine; US4255937A patent; accepted null.
+- [AW-M03KT](docs/AW_M03KT_Gentile_hydrogel_cycle_scope.md) — original_machine; US20230313507A1 patent table; accepted null.
+- [AW-M04KA](docs/AW_M04KA_Millet_fog_sulfate_equivalent_scope.md) — original_machine; Environmental Pollution DOI10.1016/S0269-7491(96)00064-4; accepted null.
+- [AW-G03OI](docs/AW_G03OI_Polizzotto_rice_arsenic_transport_scope.md) — special_applied_agriculture; Environmental Pollution; accepted null.
+- [AW-G03OJ](docs/AW_G03OJ_Jamaica_ministry_irrigation_trial_scope.md) — special_applied_agriculture; Ministry Paper 19, Livestock Research; accepted null.

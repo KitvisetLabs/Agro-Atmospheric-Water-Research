@@ -1,0 +1,23 @@
+{
+  "id": "AW-G03OI",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Matthew L. Polizzotto, Ethan M. Lineberger, Audrey R. Matteson, Rebecca B. Neumann, A. Borhan M. Badruzzaman, M. Ashraf Ali (2013)",
+  "source": "https://doi.org/10.1016/j.envpol.2013.04.025",
+  "publisher": "Environmental Pollution",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-02 ICT",
+  "partition": "special_applied_agriculture",
+  "well_mean_ug_l": 406,
+  "synthetic_half_ug_l": 203,
+  "synthetic_equal_volume_l": 100,
+  "synthetic_mass_initial_mg": 40.6,
+  "synthetic_half_mass_mg": 20.3,
+  "actual_field_mass_removed": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}
