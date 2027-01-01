@@ -1,0 +1,40 @@
+{
+  "id": "AW-G03NY",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Md. Redwanur Rahman and Sheikh Helena Bulbul (2014)",
+  "source": "https://doi.org/10.11648/j.aff.20140302.16",
+  "publisher": "Agriculture, Forestry and Fisheries 3(2),86–92; Tables 4–5 via author article mirror",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-02 ICT",
+  "partition": "special_applied_agriculture",
+  "source_body": "https://scispace.com/pdf/effect-of-alternate-wetting-and-drying-awd-irrigation-for-4onrimnbdo.pdf#page=5",
+  "t4_avg_cm": [
+    117.2,
+    94.2
+  ],
+  "t5_avg_cm": [
+    116.25,
+    113.64
+  ],
+  "grain_kg_ha": [
+    4710,
+    5690
+  ],
+  "printed_wue": [
+    84.34,
+    85.55
+  ],
+  "table4_difference_cm": 23,
+  "table5_difference_cm": 2.61,
+  "conditional_rai_l": [
+    368000,
+    41760
+  ],
+  "actual_matched_wue": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

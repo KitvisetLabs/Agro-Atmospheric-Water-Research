@@ -2591,3 +2591,12 @@ Four original machine source packets and two additional agricultural service pac
 - [AW-M04JU](docs/AW_M04JU_IGAWA_FOG_THROUGHFALL_POLLUTANT_DENOMINATOR.md) — original_machine; Environmental Science & Technology 36(1), 1–6, author abstract; accepted null.
 - [AW-G03NW](docs/AW_G03NW_OLIVER_BORO_TABLE4_WATER_SCOPE.md) — special_applied_agriculture; Journal of Bangladesh Agricultural University 6(2),409–414, Table 4; accepted null.
 - [AW-G03NX](docs/AW_G03NX_QUEENSLAND_PARADA_IRRIGATED_STOCKING_CONFOUND.md) — special_applied_agriculture; 1974–1975 annual report p13 Parada Research Station, indexed text; accepted null.
+
+### R264 — independent machine and applied agricultural source gates
+Four original machine source packets and two additional agricultural service packets; separate evidence and acceptance null. Prior R163/R226 corrections, owner ethics links, R254 Buu, R257 Ghoneim, R258 Khan, R260 Sheng/Morshed, R261 Riverside/Paul, R262 Queensland and R263 Oliver holds remain.
+- [AW-M01KI](docs/AW_M01KI_FOGQUEST_CHANAVAYA_CONVEYANCE_HOLD.md) — original_machine; FogQuest historical Chanavaya project scope; accepted null.
+- [AW-M02KK](docs/AW_M02KK_REIDY_FILTER_GATE_DOWNTIME_DENOMINATOR.md) — original_machine; US patent US5203989A claims 3,6,9,20,26,29–30; accepted null.
+- [AW-M03KO](docs/AW_M03KO_CLARKE_PASSIVE_DESICCANT_ENERGY_BOUNDARY.md) — original_machine; US patent US5233843A Figures 1–3 description; accepted null.
+- [AW-M04JV](docs/AW_M04JV_TAKEUCHI_DEW_PH_SUMMARY_SCOPE.md) — original_machine; Bulletin of the Chemical Society of Japan 75(4), 757–764 publisher abstract; accepted null.
+- [AW-G03NY](docs/AW_G03NY_RAHMAN_BULBUL_CONFLICTING_WATER_TABLES.md) — special_applied_agriculture; Agriculture, Forestry and Fisheries 3(2),86–92; Tables 4–5 via author article mirror; accepted null.
+- [AW-G03NZ](docs/AW_G03NZ_FRANZMANN_PANGOLA_PEST_CONFOUND.md) — special_applied_agriculture; Queensland Journal of Agricultural and Animal Sciences 30(1),85–89 p86–87; accepted null.

@@ -1,0 +1,21 @@
+{
+  "id": "AW-G03NZ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "B. A. Franzmann (1973)",
+  "source": "https://era.dpi.qld.gov.au/id/eprint/12696/1/QJAAS_30%5B1%5D_1973_pp85-89_franzmann.pdf#page=2",
+  "publisher": "Queensland Journal of Agricultural and Animal Sciences 30(1),85–89 p86–87",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-02 ICT",
+  "partition": "special_applied_agriculture",
+  "untreated_aphids_per_20_green": 0.86,
+  "untreated_aphids_per_20_affected": 22.49,
+  "conditional_ratio": 26.151162790697672,
+  "comparison_species": 6,
+  "actual_water_deficit": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

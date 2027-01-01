@@ -1,0 +1,25 @@
+{
+  "id": "AW-M04JV",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Masaki Takeuchi, Hiroshi Okochi and Manabu Igawa (2002)",
+  "source": "https://doi.org/10.1246/bcsj.75.757",
+  "publisher": "Bulletin of the Chemical Society of Japan 75(4), 757–764 publisher abstract",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-02 ICT",
+  "partition": "original_machine",
+  "site": "Yokohama",
+  "study_years": [
+    1993,
+    2000
+  ],
+  "reported_volume_weighted_ph": 4.88,
+  "reported_medium_ph": 6.08,
+  "conditional_h_activity_ratio": 15.848931924611133,
+  "actual_titratable_acidity": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "potability": null,
+  "actual_lcow": null
+}
