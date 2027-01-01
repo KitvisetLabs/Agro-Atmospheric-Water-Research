@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "281c2689ccd7ea856ee3747962be72f844ec74fa",
-  "coverage": "1245 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "9fdae8123822f531b4637a6183769a059f736022",
+  "coverage": "1251 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -15325,6 +15325,84 @@
       ],
       "scripts": [
         "scripts/aw_g03jx_strickland_pangola_seasonal_confounders.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01II",
+      "program": "AW-M01",
+      "document": "docs/AW_M01II_ZHU_ASYMMETRIC_FIBER_AREA_AND_REFERENCE.md",
+      "records": [
+        "docs/aw_m01ii_zhu_asymmetric_fiber_area_and_reference.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01ii_zhu_asymmetric_fiber_area_and_reference.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02IK",
+      "program": "AW-M02",
+      "document": "docs/AW_M02IK_RAJENDREN_COOLING_SERVICE_CONDENSATE_BOUNDARY.md",
+      "records": [
+        "docs/aw_m02ik_rajendren_cooling_service_condensate_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02ik_rajendren_cooling_service_condensate_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03IO",
+      "program": "AW-M03",
+      "document": "docs/AW_M03IO_SEGOVIA_ACTIVATED_CARBON_REGENERATION_SCOPE.md",
+      "records": [
+        "docs/aw_m03io_segovia_activated_carbon_regeneration_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03io_segovia_activated_carbon_regeneration_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04HV",
+      "program": "AW-M04",
+      "document": "docs/AW_M04HV_HOSONO_PH_LOG_SCALE_QUALITY_BOUNDARY.md",
+      "records": [
+        "docs/aw_m04hv_hosono_ph_log_scale_quality_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04hv_hosono_ph_log_scale_quality_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03JY",
+      "program": "AW-G03",
+      "document": "docs/AW_G03JY_JUNHAMAKASIT_RICE_INTEGRATED_BASELINE_SERVICE.md",
+      "records": [
+        "docs/aw_g03jy_junhamakasit_rice_integrated_baseline_service.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03jy_junhamakasit_rice_integrated_baseline_service.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03JZ",
+      "program": "AW-G03",
+      "document": "docs/AW_G03JZ_FORDE_PANGOLA_MATCHED_SECOND_SEASON.md",
+      "records": [
+        "docs/aw_g03jz_forde_pangola_matched_second_season.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03jz_forde_pangola_matched_second_season.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -42950,6 +43028,152 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01ii_zhu_asymmetric_fiber_area_and_reference.json",
+      "blob": "7f96085e3abaa7084d2a9f77f03c6fb350f2882a",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "peak_g_cm2_s",
+        "converted_kg_m2_h",
+        "reported_enhancement_times",
+        "conditional_reference_kg_m2_h",
+        "area_kind",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02ik_rajendren_cooling_service_condensate_boundary.json",
+      "blob": "683addeaa03ae4e199101ab99e10b09230c64f5b",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "day_peak_l_h",
+        "night_peak_l_h",
+        "operational_temp_c",
+        "bod_conformity",
+        "energy_boundary",
+        "day_night_ratio",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03io_segovia_activated_carbon_regeneration_scope.json",
+      "blob": "eb42f2aa53d0a0007fc27c2a5c0c2e7b58aebb63",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "composite_wt_pct",
+        "uptake_g_g",
+        "rh_pct",
+        "temp_c",
+        "reported_factor_approx",
+        "conditional_pristine_g_g",
+        "min_regen_c",
+        "insufficient_regen_c",
+        "actual_tank_g_g",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04hv_hosono_ph_log_scale_quality_boundary.json",
+      "blob": "18de9f35678b740747c75d1559a70f4e28a912a6",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "ph_range",
+        "period_years",
+        "acid_fraction_range",
+        "conditional_activity_ratio",
+        "actual_alkalinity",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03jy_junhamakasit_rice_integrated_baseline_service.json",
+      "blob": "8e0e98ade7dfa2eae9248e102fb892efa1b1c622",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "pilot_rai",
+        "traditional_m3_rai",
+        "awd_m3_rai_range",
+        "traditional_events",
+        "awd_events",
+        "traditional_yield_kg_rai",
+        "integrated_yield_kg_rai",
+        "traditional_net_thb_rai",
+        "integrated_net_thb_rai",
+        "actual_awg_supply_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03jz_forde_pangola_matched_second_season.json",
+      "blob": "a34bcb2a28aa5722931286c683ce3a1d471589d1",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "first_pooled_kg_dm_ha",
+        "second_irrigated_kg_dm_ha",
+        "second_unirrigated_kg_dm_ha",
+        "second_blocks_each",
+        "second_irrigation_significant",
+        "summer_rain_mm",
+        "dec_mar_rain_mm",
+        "soil_tension_measurement_line",
+        "actual_irrigation_volume_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -46696,7 +46920,25 @@
     "scripts/aw_g03jw_pannak_rice_drought_timing_proxy_hold.test.mjs": "bd2a8ea3d403f64df8c488de700c4decc3989318",
     "docs/aw_g03jx_strickland_pangola_seasonal_confounders.json": "e106affea9817295ef0a48e4008bcb6413cbe796",
     "docs/AW_G03JX_STRICKLAND_PANGOLA_SEASONAL_CONFOUNDERS.md": "841be294ca70230969b285d700ea3e144046afa2",
-    "scripts/aw_g03jx_strickland_pangola_seasonal_confounders.test.mjs": "38cda4a892d399cb640d2ffd707a1a4232e0c0b0"
+    "scripts/aw_g03jx_strickland_pangola_seasonal_confounders.test.mjs": "38cda4a892d399cb640d2ffd707a1a4232e0c0b0",
+    "docs/aw_m01ii_zhu_asymmetric_fiber_area_and_reference.json": "7f96085e3abaa7084d2a9f77f03c6fb350f2882a",
+    "docs/AW_M01II_ZHU_ASYMMETRIC_FIBER_AREA_AND_REFERENCE.md": "439f7916657fc8c184a82f8cf54419721577d2ca",
+    "scripts/aw_m01ii_zhu_asymmetric_fiber_area_and_reference.test.mjs": "4622fce15aeadf7acf7b015db835539be9944611",
+    "docs/aw_m02ik_rajendren_cooling_service_condensate_boundary.json": "683addeaa03ae4e199101ab99e10b09230c64f5b",
+    "docs/AW_M02IK_RAJENDREN_COOLING_SERVICE_CONDENSATE_BOUNDARY.md": "8fd09eb36d7e246bc11b5e3570d8828813a38360",
+    "scripts/aw_m02ik_rajendren_cooling_service_condensate_boundary.test.mjs": "865397111e4eae772964e58f6c066560f8e0d5e0",
+    "docs/aw_m03io_segovia_activated_carbon_regeneration_scope.json": "eb42f2aa53d0a0007fc27c2a5c0c2e7b58aebb63",
+    "docs/AW_M03IO_SEGOVIA_ACTIVATED_CARBON_REGENERATION_SCOPE.md": "5e6ab592e2e82c0bf508864a24d521c4e236a682",
+    "scripts/aw_m03io_segovia_activated_carbon_regeneration_scope.test.mjs": "1b0586aa349aa44095d14f98af4e6f98efbd4530",
+    "docs/aw_m04hv_hosono_ph_log_scale_quality_boundary.json": "18de9f35678b740747c75d1559a70f4e28a912a6",
+    "docs/AW_M04HV_HOSONO_PH_LOG_SCALE_QUALITY_BOUNDARY.md": "2a2dc380e8a973e349d00342c8f089612ac563d0",
+    "scripts/aw_m04hv_hosono_ph_log_scale_quality_boundary.test.mjs": "b3b7505dc4bf2afbb75b8efb0e0e8cf5e07bd32c",
+    "docs/aw_g03jy_junhamakasit_rice_integrated_baseline_service.json": "8e0e98ade7dfa2eae9248e102fb892efa1b1c622",
+    "docs/AW_G03JY_JUNHAMAKASIT_RICE_INTEGRATED_BASELINE_SERVICE.md": "ed092200e2806f079da3fbf82838f3d7346ea217",
+    "scripts/aw_g03jy_junhamakasit_rice_integrated_baseline_service.test.mjs": "7e8d135eb6e9b4eb94189efd6ac6f6dc96cc7400",
+    "docs/aw_g03jz_forde_pangola_matched_second_season.json": "a34bcb2a28aa5722931286c683ce3a1d471589d1",
+    "docs/AW_G03JZ_FORDE_PANGOLA_MATCHED_SECOND_SEASON.md": "70bd06726da26432df0647582d061f016f311088",
+    "scripts/aw_g03jz_forde_pangola_matched_second_season.test.mjs": "644cd3e46eedd7a9ea31d27e729f1cc221ae470f"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -47514,6 +47756,19 @@
     "special_applied_agriculture": [
       "AW-G03JW",
       "AW-G03JX"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r212": {
+    "original_machine": [
+      "AW-M01II",
+      "AW-M02IK",
+      "AW-M03IO",
+      "AW-M04HV"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03JY",
+      "AW-G03JZ"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
