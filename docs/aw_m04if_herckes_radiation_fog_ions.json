@@ -1,0 +1,18 @@
+{
+  "id": "AW-M04IF",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Pierre Herckes, Hui Chang, Taehyoung Lee, Jeffrey L. Collett",
+  "source": "https://asu.elsevierpure.com/en/publications/air-pollution-processing-by-radiation-fogs/",
+  "publisher": "Water, Air, and Soil Pollution 181 (2007),65–75, DOI:10.1007/s11270-006-9276-x",
+  "rights": "Copyrighted primary publication; factual citation and independent arithmetic only; no source figures, tables, or article prose reproduced.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "median_nh4_microN": 608,
+  "median_no3_microN": 304,
+  "ratio_of_medians": 2,
+  "conditional_nh4_mg_l": 10.967712,
+  "conditional_no3_mg_l": 18.849489600000002,
+  "actual_acceptability": null,
+  "accepted": null
+}

@@ -2319,3 +2319,12 @@ Four original machine evidence packets and two additional agricultural service p
 - [AW-M04IE](docs/AW_M04IE_ZHANG_SIZE_RESOLVED_FOG.md) — original_machine; Atmospheric Environment 263 (2021), DOI:10.1016/j.atmosenv.2021.118667; accepted null.
 - [AW-G03KQ](docs/AW_G03KQ_SUDCHIT_MAETAENG_RICE_WATER.md) — special_applied_agriculture; Royal Irrigation Department, 2015–2016 Maetaeng experiment, Table 2 and abstract; accepted null.
 - [AW-G03KR](docs/AW_G03KR_ROBERTS_CARBON_PANGOLA_SITE.md) — special_applied_agriculture; Tropical Grasslands 3 (1969), 109–116, Table 5 p115; accepted null.
+
+### R222 — independent machine and applied agricultural source gates
+Four original machine evidence packets and two additional agricultural service packets, no duplication; each retains separate evidence and acceptance null. R163 correction and historical discrepancies remain.
+- [AW-M01IS](docs/AW_M01IS_ZHOU_HARP_CAPTURE_RATE.md) — original_machine; Chemical Engineering Journal (2025), DOI:10.1016/j.cej.2025.165692; accepted null.
+- [AW-M02IU](docs/AW_M02IU_CHETANKUMAR_TEC_RATE_SCOPE.md) — original_machine; IEEE CISCON 2026, DOI:10.1109/CISCON71603.2026.11709220; accepted null.
+- [AW-M03IY](docs/AW_M03IY_GUAN_BIOMASS_SORBENT_RELEASE.md) — original_machine; Advanced Materials (2025), DOI:10.1002/adma.202420319; accepted null.
+- [AW-M04IF](docs/AW_M04IF_HERCKES_RADIATION_FOG_IONS.md) — original_machine; Water, Air, and Soil Pollution 181 (2007),65–75, DOI:10.1007/s11270-006-9276-x; accepted null.
+- [AW-G03KS](docs/AW_G03KS_ISUWAN_RICE_POT_VISUAL_CONTROL.md) — special_applied_agriculture; Journal of Agri. Research & Extension 40(3) (2023), 34–42, Table 3 printed p39; accepted null.
+- [AW-G03KT](docs/AW_G03KT_KHUAMANGKORN_PANGOLA_SEASON_SERVICE.md) — special_applied_agriculture; Thailand DLD Annual Research Report 2008 pp128–143, Saraburi field-survey and adoption study; accepted null.

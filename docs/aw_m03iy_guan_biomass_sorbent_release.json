@@ -1,0 +1,20 @@
+{
+  "id": "AW-M03IY",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Weixin Guan, Yaxuan Zhao, Chuxin Lei, Yuyang Wang, Kai Wu, Guihua Yu",
+  "source": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.202420319",
+  "publisher": "Advanced Materials (2025), DOI:10.1002/adma.202420319",
+  "rights": "Copyrighted primary publication; factual citation and independent arithmetic only; no source figures, tables, or article prose reproduced.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "uptake_low_g_g": 0.86,
+  "uptake_high_g_g": 1.32,
+  "desorption_pct": 95,
+  "desorption_c": 60,
+  "conditional_released_low_g_g": 0.817,
+  "conditional_released_high_g_g": 1.254,
+  "outdoor_electric_kg_kg_day": 14.19,
+  "actual_tank_recovery": null,
+  "accepted": null
+}

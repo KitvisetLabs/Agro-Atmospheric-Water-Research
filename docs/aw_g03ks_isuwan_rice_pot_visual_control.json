@@ -1,0 +1,23 @@
+{
+  "id": "AW-G03KS",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Auraiwan Isuwan, Thanawadee Promchan, Jeerasak Chobtang",
+  "source": "https://li01.tci-thaijo.org/index.php/MJUJN/article/download/255604/177338/1003663#page=6",
+  "publisher": "Journal of Agri. Research & Extension 40(3) (2023), 34–42, Table 3 printed p39",
+  "rights": "CC BY-NC-ND 4.0; factual references and independent calculations only; no copied table or derived edition.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "awd_l_pot": 8.72,
+  "cf_l_pot": 10.96,
+  "printed_saving_pct": 20.44,
+  "recomputed_saving_pct": 20.437956204379564,
+  "awd_l_kg": 99.48,
+  "cf_l_kg": 126.18,
+  "printed_relative_l_kg_reduction_pct": 21.21,
+  "recomputed_l_kg_reduction_pct": 21.160247265810746,
+  "ocr_wrong_awd_l_pot": 18.72,
+  "ocr_wrong_awd_l_kg": 199.48,
+  "actual_field_water": null,
+  "accepted": null
+}
