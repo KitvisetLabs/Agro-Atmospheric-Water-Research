@@ -1,0 +1,22 @@
+{
+  "id": "AW-M04IR",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Otto Klemm, Wei-Ti Tseng, Chia-Ching Lin, Kerstin I. Klemm and Neng-Huei Lin",
+  "source": "https://doi.org/10.3390/atmos6111785",
+  "publisher": "Atmosphere 6(11):1785–1800 (2015), §3 data QA",
+  "rights": "Open access; citation and independent arithmetic only.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "total": 293,
+  "ion_pass": 233,
+  "conductivity_pass": 258,
+  "both_pass": 203,
+  "ion_only": 30,
+  "conductivity_only": 55,
+  "neither": 5,
+  "either_failure": 90,
+  "either_failure_fraction": 0.30716723549488056,
+  "local_tank_pass": null,
+  "accepted": null
+}

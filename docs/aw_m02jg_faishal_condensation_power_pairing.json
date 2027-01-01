@@ -1,0 +1,26 @@
+{
+  "id": "AW-M02JG",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Abid Faishal",
+  "source": "https://repository.mercubuana.ac.id/52206/",
+  "publisher": "Universitas Mercu Buana Jakarta 2020, thesis abstract, full chapters restricted",
+  "rights": "Citation and independently derived factual arithmetic only; redistribution rights unverified.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "max_condensation_l_min": 0.01,
+  "conditional_l_h": 0.6,
+  "power_extremes_w": [
+    6.78,
+    62.2
+  ],
+  "conditional_unpaired_sec_kwh_l": [
+    0.011300000000000001,
+    0.10366666666666667
+  ],
+  "cop_plain_water": 2.76,
+  "cop_radiator": 2.22,
+  "conditional_cop_ratio": 0.8043478260869567,
+  "actual_paired_energy": null,
+  "accepted": null
+}

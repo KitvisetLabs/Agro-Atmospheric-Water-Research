@@ -2765,3 +2765,12 @@ Four original machine evidence packets and two additional agricultural service p
 - [AW-M04IQ](docs/AW_M04IQ_OYAMA_FOG_ACIDITY_OCCURRENCE_SCOPE.md) — original_machine; Water, Air, and Soil Pollution 130:607–612 (2001), publisher abstract; accepted null.
 - [AW-G03LO](docs/AW_G03LO_JOHNSON_RICE_GENOTYPE_YIELD_NEGATIVE.md) — special_applied_agriculture; Journal of Agronomy and Crop Science (2023), §2.4, §3.1 Table2; accepted null.
 - [AW-G03LP](docs/AW_G03LP_LEITE_DIGITARIA_SALINITY_TAXON_CONTROL.md) — special_applied_agriculture; Revista Brasileira de Engenharia Agrícola e Ambiental 27(1):26–33 (2023), Table1 and abstract; accepted null.
+
+### R234 — independent machine and applied agricultural source gates
+Four original machine evidence packets and two additional agricultural service packets, no duplication; separate evidence and acceptance null. R163/R226 corrections and all owner ethical links remain.
+- [AW-M01JE](docs/AW_M01JE_LIMA_FOG_SCREEN_AREA_CONFLICT.md) — original_machine; NewTech2022 ICEPR165, DOI 10.11159/icepr22.165 pp2–3 §2 and Fig2/3; accepted null.
+- [AW-M02JG](docs/AW_M02JG_FAISHAL_CONDENSATION_POWER_PAIRING.md) — original_machine; Universitas Mercu Buana Jakarta 2020, thesis abstract, full chapters restricted; accepted null.
+- [AW-M03JK](docs/AW_M03JK_ENTEZARI_THREE_PHASE_MASS_DISCREPANCY.md) — original_machine; Materials Today Energy 13:362–373 (2019), indexed publisher abstract and introduction; accepted null.
+- [AW-M04IR](docs/AW_M04IR_BAMBOO_FOG_QA_INTERSECTION.md) — original_machine; Atmosphere 6(11):1785–1800 (2015), §3 data QA; accepted null.
+- [AW-G03LQ](docs/AW_G03LQ_SANDHU_NEPAL_IRRIGATION_TOTAL_DENOMINATOR.md) — special_applied_agriculture; Frontiers in Plant Science 8:1879 (2017), Table3; accepted null.
+- [AW-G03LR](docs/AW_G03LR_QUEENSLAND_PANGOLA_EXCESS_WATER_NEGATIVE.md) — special_applied_agriculture; Queensland DPI annual report 1971–1972, pasture research Parada/Millaroo; accepted null.

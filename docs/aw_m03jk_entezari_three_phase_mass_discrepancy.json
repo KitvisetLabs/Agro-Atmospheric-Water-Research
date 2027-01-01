@@ -1,0 +1,21 @@
+{
+  "id": "AW-M03JK",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Akram Entezari, Mojtaba Ejeian and Ruzhu Wang",
+  "source": "https://doi.org/10.1016/j.mtener.2019.07.001",
+  "publisher": "Materials Today Energy 13:362–373 (2019), indexed publisher abstract and introduction",
+  "rights": "Citation and independently derived factual arithmetic only; redistribution rights unverified.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "uptake_g_g_at_70rh": 2.9,
+  "abstract_prototype_sorbent_g": 2,
+  "introduction_sorbent_g": 2.1,
+  "introduction_collected_water_g": 1.16,
+  "introduction_rh": 20,
+  "conditional_liquid_g_g_if_2g": 0.58,
+  "conditional_liquid_g_g_if_2_1g": 0.5523809523809523,
+  "actual_denominator_g": null,
+  "actual_daily_liquid": null,
+  "accepted": null
+}

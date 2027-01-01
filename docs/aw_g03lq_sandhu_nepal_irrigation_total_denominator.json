@@ -1,0 +1,21 @@
+{
+  "id": "AW-G03LQ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Nitika Sandhu, Sushil R. Subedi et al., Arvind Kumar corresponding author",
+  "source": "https://doi.org/10.3389/fpls.2017.01879",
+  "publisher": "Frontiers in Plant Science 8:1879 (2017), Table3",
+  "rights": "CC BY open access, factual citation and independent arithmetic only.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "nepal_wet_cf_irrigation_m3": 430,
+  "nepal_wet_awd_irrigation_m3": 210,
+  "rain_m3": 996.8,
+  "cf_total_m3": 1426.8,
+  "awd_total_m3": 1206.8,
+  "printed_header_saving_pct": 15.4,
+  "conditional_irrigation_saving_pct": 51.162790697674424,
+  "conditional_total_saving_pct": 15.419119708438464,
+  "actual_local_rice_deficit": null,
+  "accepted": null
+}

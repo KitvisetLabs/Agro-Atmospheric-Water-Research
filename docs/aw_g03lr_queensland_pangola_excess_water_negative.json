@@ -1,0 +1,28 @@
+{
+  "id": "AW-G03LR",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Queensland Department of Primary Industries",
+  "source": "https://era.dpi.qld.gov.au/id/eprint/10387/1/Annual%20Reports_QDPI_1971-1972.pdf#page=28",
+  "publisher": "Queensland DPI annual report 1971–1972, pasture research Parada/Millaroo",
+  "rights": "Citation and independently derived factual arithmetic only; redistribution rights unverified.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "parada_liveweight_lb_acre": [
+    1316,
+    839
+  ],
+  "parada_stocking_cows_acre": [
+    3,
+    1.6
+  ],
+  "conditional_liveweight_per_stocking_unit_lb": [
+    438.6666666666667,
+    524.375
+  ],
+  "conditional_area_ratio": 1.568533969010727,
+  "millaroo_previous_liveweight_lb_acre": 1000,
+  "millaroo_current_amount": null,
+  "actual_pangola_water": null,
+  "accepted": null
+}

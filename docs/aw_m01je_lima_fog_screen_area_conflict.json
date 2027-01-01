@@ -1,0 +1,39 @@
+{
+  "id": "AW-M01JE",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Vladimir León, Alexi Delgado, Noemí Herrera, Kiara Aguirre, Estefany Valverde and Edson Palacios",
+  "source": "https://www.avestia.com/NewTech2022_Proceedings/files/paper/ICEPR/ICEPR_165.pdf#page=3",
+  "publisher": "NewTech2022 ICEPR165, DOI 10.11159/icepr22.165 pp2–3 §2 and Fig2/3",
+  "rights": "Citation and independently derived factual arithmetic only; redistribution rights unverified.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "days": 22,
+  "methods_dimensions_m": [
+    2,
+    3
+  ],
+  "figure_dimensions_m": [
+    2,
+    2
+  ],
+  "conditional_areas_m2": [
+    6,
+    4
+  ],
+  "reported_peak_l_m2_day": [
+    17.1,
+    21.1
+  ],
+  "conditional_peak_total_l_day_if_methods": [
+    102.6,
+    126.6
+  ],
+  "conditional_peak_total_l_day_if_figure": [
+    68.4,
+    84.4
+  ],
+  "actual_area_m2": null,
+  "actual_peak_l_day": null,
+  "accepted": null
+}
