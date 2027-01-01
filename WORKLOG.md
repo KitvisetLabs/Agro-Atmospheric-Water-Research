@@ -3242,3 +3242,12 @@ Four original machine source packets and two additional agricultural service pac
 - [AW-M04KR](docs/AW_M04KR_Organic_Compound_Maximum_Scope.md) — original_machine; Tellus B41B:230–242 author record CC BY4.0; accepted null.
 - [AW-G03PQ](docs/AW_G03PQ_Rice_Tissue_Concentration_Range_Scope.md) — special_applied_agriculture; Communications in Soil Science and Plant Analysis DOI10.1080/00103620701759335 author abstract; accepted null.
 - [AW-G03PR](docs/AW_G03PR_Pangola_Weed_Competition_Density_Control.md) — special_applied_agriculture; Agronomía Mesoamericana18(1):1–10 Cuadro8 p8 DOI10.15517/am.v18i1.5031; accepted null.
+
+### R287 — independent machine and applied agricultural source gates
+Four original machine source packets and two additional agricultural service packets; separate evidence and acceptance null. R163/R226 corrections, G03EK, owner ethics links and historical discrepancy holds retained including Rosenthal/Burkard, Suau original laboratory report inaccessible, Chou Table3/prose, Rivera acre/cuerda, Rahman grain fraction contradiction, Hsinhua CP decimal/unit held, Dhoje Danda calendar denominator, Taiwan total-N/NH4-N minima, Pathivara November and Arthauli pH interpretation, Khan T3 straw source sign held, Mejia final report p8 OCR corrected visually.
+- [AW-M01LF](docs/AW_M01LF_Galapagos_Fog_Versus_Mixed_Yield.md) — original_machine; Chapter III Table3 printed p118; accepted null.
+- [AW-M02LH](docs/AW_M02LH_Closed_Coolant_Loop_Meter_Boundary.md) — original_machine; US20230235540A1 claims1,7,34; accepted null.
+- [AW-M03LL](docs/AW_M03LL_Capture_Footprint_Release_Balance.md) — original_machine; US20250345745A1 Example6 and Fig49; accepted null.
+- [AW-M04KS](docs/AW_M04KS_Fog_Sulfur_And_Carbonyl_Unpaired_Maxima.md) — original_machine; Journal of Atmospheric Chemistry DOI10.1007/BF00053799 author abstract; accepted null.
+- [AW-G03PS](docs/AW_G03PS_Rice_Baseline_Soil_Trend_Scope.md) — special_applied_agriculture; Environmental Science & Technology DOI10.1021/es802794w; accepted null.
+- [AW-G03PT](docs/AW_G03PT_Pangola_Cutting_Interval_Confound.md) — special_applied_agriculture; Queensland Agricultural Journal May–June1975 Table2 p354; accepted null.

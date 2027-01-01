@@ -1,0 +1,30 @@
+{
+  "id": "AW-G03PT",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "C. H. Middleton and T. H. McCosker (1975)",
+  "source": "https://era.daf.qld.gov.au/14139/1/Vol_101NS_No_3.pdf#page=104",
+  "publisher": "Queensland Agricultural Journal May–June1975 Table2 p354",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-02 ICT",
+  "partition": "special_applied_agriculture",
+  "pangola_annual_dm_t_ha": [
+    13,
+    20.8,
+    24.6
+  ],
+  "interval_weeks": [
+    3,
+    6,
+    12
+  ],
+  "relative_6_vs_3": 0.6,
+  "relative_12_vs_6": 0.1826923076923077,
+  "relative_12_vs_3": 0.8923076923076925,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}
