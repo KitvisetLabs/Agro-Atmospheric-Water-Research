@@ -1,0 +1,26 @@
+{
+  "id": "AW-M02JC",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Zolfagharkhani et al.",
+  "source": "https://doi.org/10.1016/j.enconman.2018.05.016",
+  "publisher": "Energy Conversion and Management 170, 97–107 (2018), publisher abstract",
+  "rights": "Citation and original factual arithmetic only; redistribution rights unverified.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "model_yield_l_d": [
+    22,
+    26
+  ],
+  "model_sec_wh_l": [
+    220,
+    300
+  ],
+  "conditional_unpaired_kwh_d": [
+    4.84,
+    7.8
+  ],
+  "measured_wall_kwh": null,
+  "accepted_lcow": null,
+  "accepted": null
+}

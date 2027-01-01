@@ -1,0 +1,22 @@
+{
+  "id": "AW-M04IN",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "K.B. Beem, T. Lee, X. Shen, Y. Li and J.L. Collett Jr.",
+  "source": "https://meetingorganizer.copernicus.org/FOGDEW2010/FOGDEW2010-102-3.pdf#page=1",
+  "publisher": "FOGDEW 2010 conference primary author report, 1 page",
+  "rights": "Citation and original factual arithmetic only; redistribution rights unverified.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "samples": 73,
+  "flights": 14,
+  "average_samples_per_flight": 5.214285714285714,
+  "ph_low": 2.9,
+  "ph_high": 7.2,
+  "hydrogen_activity_ratio": 19952.62314968883,
+  "organic_mass_fraction": 0.04,
+  "identified_four_organic_fraction": 0.1,
+  "conditional_four_fraction_total_mass": 0.004,
+  "local_water_assay": null,
+  "accepted": null
+}

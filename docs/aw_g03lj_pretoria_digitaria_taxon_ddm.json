@@ -1,0 +1,32 @@
+{
+  "id": "AW-G03LJ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "D. Marais, N.F.G. Rethman and J.G. Annandale",
+  "source": "https://www.wrc.org.za/wp-content/uploads/mdocs/573-1-02.pdf#page=93",
+  "publisher": "Water Research Commission 2002, Part2 tables8–10 printed pp48–49",
+  "rights": "Citation and original factual arithmetic only; redistribution rights unverified.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "species": "Digitaria eriantha subsp. eriantha",
+  "w1_w4_ddm_t_ha_1996_97": [
+    3.1,
+    7.9
+  ],
+  "w1_w4_ddm_t_ha_1997_98": [
+    4,
+    5.8
+  ],
+  "w1_w4_1996_97_wue_kg_ha_mm": [
+    12.1,
+    8.5
+  ],
+  "conditional_w1_w4_yield_ratio": [
+    0.3924050632911392,
+    0.6896551724137931
+  ],
+  "conditional_w1_w4_wue_ratio": 1.423529411764706,
+  "pangola_cultivar_identity": null,
+  "actual_pangola_water": null,
+  "accepted": null
+}

@@ -1,0 +1,20 @@
+{
+  "id": "AW-M03JG",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Xin Xu, Weilin Liu, Tongfeng Xian, Firoozeh Foroughi, Shixiang Zhou and Jun Ding",
+  "source": "https://doi.org/10.1002/adfm.202402671",
+  "publisher": "Advanced Functional Materials 2024, abstract and introduction",
+  "rights": "Citation and original factual arithmetic only; redistribution rights unverified.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "material_sorption_g_g": 11.18,
+  "material_rh_percent": 90,
+  "material_minutes": 30,
+  "conditional_average_g_g_h": 22.36,
+  "device_reported_kg_m2_day": 25,
+  "device_reported_weeks": 12,
+  "area_basis_transfer": null,
+  "actual_qualified_kg": null,
+  "accepted": null
+}

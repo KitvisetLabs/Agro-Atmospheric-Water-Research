@@ -2729,3 +2729,12 @@ Four original machine evidence packets and two additional agricultural service p
 - [AW-M04IM](docs/AW_M04IM_COSTA_RICA_IONS_RANGE_SCOPE.md) — original_machine; Uniciencia 26(1–2), 2012, rain/fog ion comparison; accepted null.
 - [AW-G03LG](docs/AW_G03LG_CHANTHABURI_RICE_AWD_BASELINE.md) — special_applied_agriculture; Atlantis Press DOI 10.2991/absr.k.210609.035, pp221–222 Tables1–4; accepted null.
 - [AW-G03LH](docs/AW_G03LH_PANGOLA_NOVOA_ET_PRIMARY_RETROSPECTIVE.md) — special_applied_agriculture; Engormix 2020, author retrospective of 1990 UCV experiment, Tables24–25; accepted null.
+
+### R230 — independent machine and applied agricultural source gates
+Four original machine evidence packets and two additional agricultural service packets, no duplication; separate evidence and acceptance null. R163/R226 corrections and all owner ethical links remain.
+- [AW-M01JA](docs/AW_M01JA_RIVERA_AERODYNAMIC_EFFICIENCY_SCOPE.md) — original_machine; Atmospheric Research 2011, analytical model; author PDF https://www.fogquest.org/wp-content/uploads/2022/10/Rivera-Aerodynamic-Collection-Efficiency-2011.pdf; accepted null.
+- [AW-M02JC](docs/AW_M02JC_ZOLFAGHARKHANI_MODEL_ENERGY_ENVELOPE.md) — original_machine; Energy Conversion and Management 170, 97–107 (2018), publisher abstract; accepted null.
+- [AW-M03JG](docs/AW_M03JG_XU_SILICA_LATTICE_RATE_SCOPE.md) — original_machine; Advanced Functional Materials 2024, abstract and introduction; accepted null.
+- [AW-M04IN](docs/AW_M04IN_BEEM_CLOUD_SAMPLE_SCOPE.md) — original_machine; FOGDEW 2010 conference primary author report, 1 page; accepted null.
+- [AW-G03LI](docs/AW_G03LI_AYUTTHAYA_RICE_SEASONAL_BASELINE.md) — special_applied_agriculture; European Journal of Agronomy 107 (2019), publisher abstract and Mahidol institutional author record; accepted null.
+- [AW-G03LJ](docs/AW_G03LJ_PRETORIA_DIGITARIA_TAXON_DDM.md) — special_applied_agriculture; Water Research Commission 2002, Part2 tables8–10 printed pp48–49; accepted null.
