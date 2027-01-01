@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "a621353c74b958291355dffb8a6b9592d1fffe40",
-  "coverage": "1413 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "8cfe85e5f78dea35aa4cbacab68e440582fc2111",
+  "coverage": "1419 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -17509,6 +17509,84 @@
       ],
       "scripts": [
         "scripts/aw_g03mb_pangola_regrowth_quality_service_hold.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01JK",
+      "program": "AW-M01",
+      "document": "docs/AW_M01JK_ecuador_fog_pilot_scale_maintenance.md",
+      "records": [
+        "docs/aw_m01jk_ecuador_fog_pilot_scale_maintenance.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01jk_ecuador_fog_pilot_scale_maintenance.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02JM",
+      "program": "AW-M02",
+      "document": "docs/AW_M02JM_mexico_tec_duration_specific_energy.md",
+      "records": [
+        "docs/aw_m02jm_mexico_tec_duration_specific_energy.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02jm_mexico_tec_duration_specific_energy.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03JQ",
+      "program": "AW-M03",
+      "document": "docs/AW_M03JQ_kirkuk_pyramid_relative_gain_discrepancy.md",
+      "records": [
+        "docs/aw_m03jq_kirkuk_pyramid_relative_gain_discrepancy.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03jq_kirkuk_pyramid_relative_gain_discrepancy.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04IX",
+      "program": "AW-M04",
+      "document": "docs/AW_M04IX_fuji_fog_rain_mix_ammonium_censor.md",
+      "records": [
+        "docs/aw_m04ix_fuji_fog_rain_mix_ammonium_censor.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04ix_fuji_fog_rain_mix_ammonium_censor.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03MC",
+      "program": "AW-G03",
+      "document": "docs/AW_G03MC_rice_transpiration_denominator_rallos.md",
+      "records": [
+        "docs/aw_g03mc_rice_transpiration_denominator_rallos.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03mc_rice_transpiration_denominator_rallos.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03MD",
+      "program": "AW-G03",
+      "document": "docs/AW_G03MD_pangola_conrad_seasonal_model_service.md",
+      "records": [
+        "docs/aw_g03md_pangola_conrad_seasonal_model_service.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03md_pangola_conrad_seasonal_model_service.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -49466,6 +49544,166 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01jk_ecuador_fog_pilot_scale_maintenance.json",
+      "blob": "9757b36318c067b65ae805111ffcf9d375f674f5",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "sfc_n",
+        "sfc_mean_l_m2_day",
+        "large_n",
+        "large_each_m2",
+        "large_mesh_m2",
+        "conditional_gross_l_day",
+        "reservoir_l",
+        "conditional_storage_days",
+        "pilot_reservoir_l",
+        "pilot_mesh_m2",
+        "actual_annual_l",
+        "local_accepted_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02jm_mexico_tec_duration_specific_energy.json",
+      "blob": "f0e855250b5070bbd9c05d1189b7b4b14b4a92c7",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "short_ml_h",
+        "long_hours",
+        "long_ml",
+        "long_mean_ml_h",
+        "energy_kwh",
+        "conditional_sec_kwh_l",
+        "reported_sec_kwh_l",
+        "electricity_scenario_usd_kwh",
+        "conditional_electricity_usd_l",
+        "local_accepted_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03jq_kirkuk_pyramid_relative_gain_discrepancy.json",
+      "blob": "2fc0ceb4ea05a83d5d11f22a5229783aff156d0e",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "present_l_m2_day",
+        "prior12_l_m2_day",
+        "prior10_l_m2_day",
+        "reported_gain_vs12_pct",
+        "reported_gain_prior10_vs_present_pct",
+        "derived_gain_prior10_vs_present_pct",
+        "absolute_diff_prior10_l_m2_day",
+        "local_accepted_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04ix_fuji_fog_rain_mix_ammonium_censor.json",
+      "blob": "1d3bafe1503d23b3f3eeb69ef095e1ea08ba80c2",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "years",
+        "precip_n",
+        "fog_sampler_n",
+        "nh4_precip_umol_l",
+        "nh4_fog_sampler_umol_l",
+        "conditional_ratios",
+        "pure_fog_concentration",
+        "local_accepted_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03mc_rice_transpiration_denominator_rallos.json",
+      "blob": "cbb219c97a2303844cc7b85e76f2a2f57c5fd730",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "seasons",
+        "cf_irrig_mm",
+        "awd_irrig_mm",
+        "cf_total_mm",
+        "awd_total_mm",
+        "irrig_saved_mm",
+        "total_saved_mm",
+        "cf_wuet_g_kg",
+        "awd_wuet_g_kg",
+        "local_delivery_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03md_pangola_conrad_seasonal_model_service.json",
+      "blob": "ba1d3a05b3decf6bc7c792142a764b0a2b8b4d92",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "model_days",
+        "utilization_assumption",
+        "growth_kg_dm_ha_day",
+        "modeled_useful_kg_ha",
+        "conditional_dry_range_kg_ha",
+        "low_dry_printed_cp_kg",
+        "low_dry_derived_cp_kg",
+        "cp_fraction_assumption",
+        "local_delivery_l",
+        "measured_irrigation_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -53716,7 +53954,25 @@
     "scripts/aw_g03ma_philrice_wetseeded_water_denominator.test.mjs": "2c5838b3e427c30426a067253168e28a7bcc624e",
     "docs/aw_g03mb_pangola_regrowth_quality_service_hold.json": "ea9ff75464868f483ca8a95cdfabedc6f53ca5c1",
     "docs/AW_G03MB_pangola_regrowth_quality_service_hold.md": "58d956f5af589f8aa5d1ce3e6d4a619a532aa6f8",
-    "scripts/aw_g03mb_pangola_regrowth_quality_service_hold.test.mjs": "047f290c765c90349da6e48a68d5394e92621aa9"
+    "scripts/aw_g03mb_pangola_regrowth_quality_service_hold.test.mjs": "047f290c765c90349da6e48a68d5394e92621aa9",
+    "docs/aw_m01jk_ecuador_fog_pilot_scale_maintenance.json": "9757b36318c067b65ae805111ffcf9d375f674f5",
+    "docs/AW_M01JK_ecuador_fog_pilot_scale_maintenance.md": "04138360a16b92bff52cfb31b4416b2dd3bf3789",
+    "scripts/aw_m01jk_ecuador_fog_pilot_scale_maintenance.test.mjs": "374dd413d13aaff57be47306eabb115e9c6ac1d2",
+    "docs/aw_m02jm_mexico_tec_duration_specific_energy.json": "f0e855250b5070bbd9c05d1189b7b4b14b4a92c7",
+    "docs/AW_M02JM_mexico_tec_duration_specific_energy.md": "2997bab739394949e41af46d1c6d668983f4fd11",
+    "scripts/aw_m02jm_mexico_tec_duration_specific_energy.test.mjs": "34f3c26d0d49aaf95ba341dd60186198db88e2d1",
+    "docs/aw_m03jq_kirkuk_pyramid_relative_gain_discrepancy.json": "2fc0ceb4ea05a83d5d11f22a5229783aff156d0e",
+    "docs/AW_M03JQ_kirkuk_pyramid_relative_gain_discrepancy.md": "338d05b97883a34b163057934d1ed1fa873090d6",
+    "scripts/aw_m03jq_kirkuk_pyramid_relative_gain_discrepancy.test.mjs": "6168131364b71333524f7563ab23ab78e59ea50c",
+    "docs/aw_m04ix_fuji_fog_rain_mix_ammonium_censor.json": "1d3bafe1503d23b3f3eeb69ef095e1ea08ba80c2",
+    "docs/AW_M04IX_fuji_fog_rain_mix_ammonium_censor.md": "925818ef06d571d1906f7fdb8f990fed8bd93314",
+    "scripts/aw_m04ix_fuji_fog_rain_mix_ammonium_censor.test.mjs": "6a1c9c3046bc1041ae90579f117526b8915d108d",
+    "docs/aw_g03mc_rice_transpiration_denominator_rallos.json": "cbb219c97a2303844cc7b85e76f2a2f57c5fd730",
+    "docs/AW_G03MC_rice_transpiration_denominator_rallos.md": "6418315d8679ed4f96c28284d7eb77755d5eb688",
+    "scripts/aw_g03mc_rice_transpiration_denominator_rallos.test.mjs": "997e6d4991ddb998eaaacd4eae738e0ac9525a8f",
+    "docs/aw_g03md_pangola_conrad_seasonal_model_service.json": "ba1d3a05b3decf6bc7c792142a764b0a2b8b4d92",
+    "docs/AW_G03MD_pangola_conrad_seasonal_model_service.md": "916c93f38a025e0569aca66abc695193c43989ef",
+    "scripts/aw_g03md_pangola_conrad_seasonal_model_service.test.mjs": "3198817de60f180bf5433f5e6963532f0c684f1f"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -54929,6 +55185,19 @@
     "special_applied_agriculture": [
       "AW-G03MA",
       "AW-G03MB"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r240": {
+    "original_machine": [
+      "AW-M01JK",
+      "AW-M02JM",
+      "AW-M03JQ",
+      "AW-M04IX"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03MC",
+      "AW-G03MD"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
