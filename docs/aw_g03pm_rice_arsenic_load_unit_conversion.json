@@ -1,0 +1,29 @@
+{
+  "id": "AW-G03PM",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "S. M. Imamul Huq, J. C. Joardar, S. Parvin, Ray Correll, Ravi Naidu (2006)",
+  "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3013251/",
+  "publisher": "J Health Popul Nutr24(3):305–316 results",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-02 ICT",
+  "partition": "special_applied_agriculture",
+  "groundwater_mg_l": [
+    0.136,
+    0.55
+  ],
+  "irrigation_depth_mm": 1000,
+  "hectare_m2": 10000,
+  "conditional_volume_l": 10000000,
+  "estimated_load_kg_ha": [
+    1.36,
+    5.5
+  ],
+  "field_actual": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

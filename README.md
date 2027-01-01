@@ -2889,3 +2889,12 @@ Four original machine source packets and two additional agricultural service pac
 - [AW-M04KO](docs/AW_M04KO_Fog_Concentration_Volume_Weighting.md) — original_machine; Studia Geophysica et Geodaetica abstract; accepted null.
 - [AW-G03PK](docs/AW_G03PK_Rice_Irrigation_Arsenic_Soil_Scope.md) — special_applied_agriculture; Science of the Total Environment DOI 10.1016/j.scitotenv.2006.01.030; accepted null.
 - [AW-G03PL](docs/AW_G03PL_Pangola_Irrigation_Nutrient_Identity.md) — special_applied_agriculture; JTLR DOI 10.6991/JTLR.202409_57(3).0002 Table 1; accepted null.
+
+### R284 — independent machine and applied agricultural source gates
+Four original machine source packets and two additional agricultural service packets; separate evidence and acceptance null. R163/R226 corrections, G03EK, owner ethics links and historical discrepancy holds retained including Rosenthal/Burkard, Suau original laboratory report inaccessible, Chou Table3/prose, Rivera acre/cuerda, Rahman grain fraction contradiction, Hsinhua CP decimal/unit held, Dhoje Danda calendar denominator, Taiwan total-N/NH4-N minima. Pathivara November and Arthauli pH interpretation held separately.
+- [AW-M01LC](docs/AW_M01LC_Pathivara_November_Denominator_Hold.md) — original_machine; NCDF/NEWAH Appendix B pp105 and107; accepted null.
+- [AW-M02LE](docs/AW_M02LE_Tank_Level_Stop_Energy_Boundary.md) — original_machine; US20230338892A1 water level sensor and threshold disclosure; accepted null.
+- [AW-M03LI](docs/AW_M03LI_Field_Cycle_Dry_Mass_Inference.md) — original_machine; US20240344303A1 Fig7A and field results; accepted null.
+- [AW-M04KP](docs/AW_M04KP_Rural_Fog_Ionic_Scope_PH_Hold.md) — original_machine; Aerosol and Air Quality Research DOI10.4209/aaqr.230098 CC BY4.0; accepted null.
+- [AW-G03PM](docs/AW_G03PM_Rice_Arsenic_Load_Unit_Conversion.md) — special_applied_agriculture; J Health Popul Nutr24(3):305–316 results; accepted null.
+- [AW-G03PN](docs/AW_G03PN_Thai_Forage_Waterlogging_Cultivar_Scope.md) — special_applied_agriculture; Tropical Grasslands37:20–32 primary abstract; accepted null.

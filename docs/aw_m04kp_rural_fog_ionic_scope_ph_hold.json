@@ -1,0 +1,29 @@
+{
+  "id": "AW-M04KP",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Shahina Raushan Saikh, Md Abu Mushtaque, Sanat Kumar Das (2024)",
+  "source": "https://aaqr.org/articles/aaqr-23-05-oa-0098.pdf#page=1",
+  "publisher": "Aerosol and Air Quality Research DOI10.4209/aaqr.230098 CC BY4.0",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-02 ICT",
+  "partition": "original_machine",
+  "sample_days": 11,
+  "calendar_days": 21,
+  "ph": [
+    6.4,
+    6.8
+  ],
+  "mean_ph": 6.6,
+  "ammonium_pct": 35,
+  "sulfate_pct": 23,
+  "combined_pct": 58,
+  "conditional_hplus_ratio": 2.51188643150958,
+  "alkaline_wording_hold": true,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

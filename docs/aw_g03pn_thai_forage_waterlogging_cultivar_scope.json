@@ -1,0 +1,29 @@
+{
+  "id": "AW-G03PN",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "M.D. Hare, C. Kaewkunya, P. Tatsapong, M. Saengkham (2003)",
+  "source": "https://www.tropicalgrasslands.info/public/journals/4/Historic/Tropical%20Grasslands%20Journal%20archive/Abstracts/Vol_37_2003/Abs_01_03_pp20_32.html",
+  "publisher": "Tropical Grasslands37:20–32 primary abstract",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-02 ICT",
+  "partition": "special_applied_agriculture",
+  "sites": 7,
+  "study_years": [
+    2,
+    3
+  ],
+  "reported_annual_rain_mm": 1400,
+  "conditional_rain_l_ha": 14000000,
+  "pan_max_wet_season_dm_gt_kg_ha": 30000,
+  "window_months": 6,
+  "conditional_monthly_avg_gt_dm_kg_ha": 5000,
+  "jarra_species": "Digitaria milanjiana",
+  "pangola_transfer": false,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}
