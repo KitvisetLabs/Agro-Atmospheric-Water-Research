@@ -1,0 +1,36 @@
+{
+  "id": "AW-G03PG",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "P. Bhattacharya, A. C. Samal, J. Majumdar and S. C. Santra",
+  "source": "https://link.springer.com/article/10.1007/s10333-009-0180-z",
+  "publisher": "Paddy and Water Environment 8 (2010) 63–70 DOI10.1007/s10333-009-0180-z author abstract",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-02 ICT",
+  "partition": "special_applied_agriculture",
+  "irrigation_total_as_mg_l_range": [
+    0.05,
+    0.7
+  ],
+  "synthetic_l": 1000,
+  "conditional_total_as_input_mg_range": [
+    50,
+    700
+  ],
+  "high_yield_variety_translocation": [
+    0.194,
+    0.393
+  ],
+  "local_variety_translocation": [
+    0.099,
+    0.161
+  ],
+  "conditional_min_gap": 0.033,
+  "actual_local_crop_uptake": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

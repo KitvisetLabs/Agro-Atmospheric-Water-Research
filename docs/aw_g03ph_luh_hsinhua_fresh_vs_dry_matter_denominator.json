@@ -1,0 +1,45 @@
+{
+  "id": "AW-G03PH",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "T. H. Luh, C. Huang and Howard W. Ream",
+  "source": "https://www.moa.gov.tw/redirect_files.php?file_name=vAtQWGEqualWGEqualbqrMluIwPmwPp1yFBz&link=H0KDfU8eocdJwgguyw4l7w9IHro4Lzebf3qIO8QWGEqualWGEqualSy2CPfwoEIlKDfcdK6aMjPwSkZ7QoZu679mh6MugyzbKWGPlusHL#page=31",
+  "publisher": "Joint Commission on Rural Reconstruction Animal Industry Series No.6 (1961), printed p26 Table5, Hsinhua separate trial",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-02 ICT",
+  "partition": "special_applied_agriculture",
+  "same_n_kg_ha": 100,
+  "height_cm": [
+    20,
+    60
+  ],
+  "fresh_kg_ha_day": [
+    375,
+    551
+  ],
+  "dm_kg_ha_day": [
+    55.43,
+    100.6
+  ],
+  "conditional_dm_fractions": [
+    0.14781333333333332,
+    0.18257713248638838
+  ],
+  "recovery_days": [
+    21,
+    37
+  ],
+  "cuttings": [
+    4,
+    2
+  ],
+  "visual_table_access": false,
+  "crude_protein_unit_held": true,
+  "actual_irrigation_l": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

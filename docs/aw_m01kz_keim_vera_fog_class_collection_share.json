@@ -1,0 +1,30 @@
+{
+  "id": "AW-M01KZ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "K. Keim-Vera, F. Lobos-Roco, I. Aguirre, C. Merino and C. del Río",
+  "source": "https://www.sciencedirect.com/science/article/abs/pii/S0169809524005295",
+  "publisher": "Atmospheric Research 312:107747 DOI10.1016/j.atmosres.2024.107747 author abstract",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-02 ICT",
+  "partition": "original_machine",
+  "event_shares_percent": [
+    76,
+    22,
+    2
+  ],
+  "monthly_water_shares_percent": [
+    60,
+    40
+  ],
+  "conditional_normalized_advective": 0.7894736842105263,
+  "conditional_normalized_orographic": 1.8181818181818181,
+  "conditional_relative_index": 2.3030303030303028,
+  "actual_matched_event_l": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

@@ -1,0 +1,29 @@
+{
+  "id": "AW-M04KM",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Jun Yang, Yu-Jin Xie, Chunsong Shi, Duanyang Liu, Shijun Niu and Zihua Li",
+  "source": "https://hero.epa.gov/reference/2008249/",
+  "publisher": "Pure and Applied Geophysics 169 (2012) 1037–1052 DOI10.1007/s00024-011-0342-y author abstract indexed EPA HERO; author manuscript available via ResearchGate",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-02 ICT",
+  "partition": "original_machine",
+  "fog_samples": 37,
+  "fog_events": 9,
+  "source_tic_meq_l": 21.18,
+  "three_ion_meq_l": [
+    6.99,
+    5.95,
+    3.77
+  ],
+  "conditional_sum_meq_l": 16.71,
+  "conditional_residual_meq_l": 4.47,
+  "conditional_fraction": 0.7889518413597735,
+  "actual_charge_balance": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

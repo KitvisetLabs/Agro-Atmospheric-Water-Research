@@ -2744,3 +2744,12 @@ Four original machine source packets and two additional agricultural service pac
 - [AW-M04KL](docs/AW_M04KL_POLKOWSKA_AIRCRAFT_CLOUD_ANALYTE_PANEL_SCOPE.md) — original_machine; J Environmental Quality 43 (2014) 328–337 DOI10.2134/jeq2013.05.0172 author abstract; accepted null.
 - [AW-G03PE](docs/AW_G03PE_GARNIER_RICE_TIME_RESOLVED_ARSENIC_SCOPE.md) — special_applied_agriculture; Science of the Total Environment 408 (2010) 4185–4193 DOI10.1016/j.scitotenv.2010.05.019 author abstract; accepted null.
 - [AW-G03PF](docs/AW_G03PF_WHITNEY_GREEN_MIXED_PANGOLA_YIELD_DENOMINATOR.md) — special_applied_agriculture; Hawaii Agricultural Experiment Station author abstract compilation; Agronomy Journal 1969 61:741–746; accepted null.
+
+### R281 — independent machine and applied agricultural source gates
+Four original machine source packets and two additional agricultural service packets; separate evidence and acceptance null. R163/R226 corrections, G03EK, owner ethics links and all historical discrepancy holds retained including Rosenthal/Burkard, Suau original laboratory report inaccessible, Chou Table3/prose, Rivera acre/cuerda and Rahman grain fraction prose/numeric contradiction. New Hsinhua Table5 CP decimal/unit held; source screenshot denied.
+- [AW-M01KZ](docs/AW_M01KZ_KEIM_VERA_FOG_CLASS_COLLECTION_SHARE.md) — original_machine; Atmospheric Research 312:107747 DOI10.1016/j.atmosres.2024.107747 author abstract; accepted null.
+- [AW-M02LB](docs/AW_M02LB_PAUTZ_MIXED_FEED_ATMOSPHERIC_ORIGIN_BOUNDARY.md) — original_machine; US20060124440A1 inventor disclosure Fig3 and separate Fig2 routes; accepted null.
+- [AW-M03LF](docs/AW_M03LF_KAPUSTIN_KUO_MODELED_THERMAL_LIFT_COMPARATOR.md) — original_machine; WO2023028020A1 inventor model Table1 and paragraphs0063–0064; accepted null.
+- [AW-M04KM](docs/AW_M04KM_YANG_NANJING_ION_EQUIVALENT_PARTIAL_BALANCE.md) — original_machine; Pure and Applied Geophysics 169 (2012) 1037–1052 DOI10.1007/s00024-011-0342-y author abstract indexed EPA HERO; author manuscript available via ResearchGate; accepted null.
+- [AW-G03PG](docs/AW_G03PG_BHATTACHARYA_RICE_VARIETY_TRANSLOCATION_BOUNDARY.md) — special_applied_agriculture; Paddy and Water Environment 8 (2010) 63–70 DOI10.1007/s10333-009-0180-z author abstract; accepted null.
+- [AW-G03PH](docs/AW_G03PH_LUH_HSINHUA_FRESH_VS_DRY_MATTER_DENOMINATOR.md) — special_applied_agriculture; Joint Commission on Rural Reconstruction Animal Industry Series No.6 (1961), printed p26 Table5, Hsinhua separate trial; accepted null.

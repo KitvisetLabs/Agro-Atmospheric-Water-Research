@@ -1,0 +1,39 @@
+{
+  "id": "AW-M03LF",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Eugene A. Kapustin and David S. Kuo",
+  "source": "https://patents.google.com/patent/WO2023028020A1/en",
+  "publisher": "WO2023028020A1 inventor model Table1 and paragraphs0063–0064",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-02 ICT",
+  "partition": "original_machine",
+  "model_mof_isotherm_step_rh": [
+    20,
+    40,
+    60
+  ],
+  "model_desorption_c": [
+    136,
+    117,
+    107
+  ],
+  "model_condensation_c": [
+    90,
+    91,
+    92
+  ],
+  "conditional_temperature_lift_k": [
+    46,
+    26,
+    15
+  ],
+  "measured_cop": null,
+  "measured_kwh_l": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

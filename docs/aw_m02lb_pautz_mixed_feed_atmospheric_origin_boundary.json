@@ -1,0 +1,23 @@
+{
+  "id": "AW-M02LB",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Richard Pautz, Patricia Graef, Larry Klekar and Danny Dotson",
+  "source": "https://patents.google.com/patent/US20060124440A1/en",
+  "publisher": "US20060124440A1 inventor disclosure Fig3 and separate Fig2 routes",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-02 ICT",
+  "partition": "original_machine",
+  "synthetic_initial_atmospheric_l": 3,
+  "synthetic_evaporated_external_feed_l": 7,
+  "synthetic_gross_condensate_l": 8,
+  "conditional_atmospheric_min_l": 1,
+  "conditional_atmospheric_max_l": 3,
+  "actual_source_fraction": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}
