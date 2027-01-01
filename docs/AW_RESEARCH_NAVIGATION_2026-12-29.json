@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "0c2bae090cdcc4a1e385604b99a8b0b0033b0483",
-  "coverage": "1605 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "f5258d5611a906d7dc345352b14fffc52e7b0d2e",
+  "coverage": "1611 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -20005,6 +20005,84 @@
       ],
       "scripts": [
         "scripts/aw_g03on_michell_pangola_capital_return_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01KQ",
+      "program": "AW-M01",
+      "document": "docs/AW_M01KQ_Cereceda_Mejia_forestry_water_accounting.md",
+      "records": [
+        "docs/aw_m01kq_cereceda_mejia_forestry_water_accounting.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01kq_cereceda_mejia_forestry_water_accounting.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02KS",
+      "program": "AW-M02",
+      "document": "docs/AW_M02KS_Nasser_cooling_coproduct_energy_scope.md",
+      "records": [
+        "docs/aw_m02ks_nasser_cooling_coproduct_energy_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02ks_nasser_cooling_coproduct_energy_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03KW",
+      "program": "AW-M03",
+      "document": "docs/AW_M03KW_Velasco_loop_inventory_origin.md",
+      "records": [
+        "docs/aw_m03kw_velasco_loop_inventory_origin.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03kw_velasco_loop_inventory_origin.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04KD",
+      "program": "AW-M04",
+      "document": "docs/AW_M04KD_Suau_fog_quality_and_source_discrepancy.md",
+      "records": [
+        "docs/aw_m04kd_suau_fog_quality_and_source_discrepancy.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04kd_suau_fog_quality_and_source_discrepancy.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03OO",
+      "program": "AW-G03",
+      "document": "docs/AW_G03OO_Roberts_rice_arsenic_residual_scope.md",
+      "records": [
+        "docs/aw_g03oo_roberts_rice_arsenic_residual_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03oo_roberts_rice_arsenic_residual_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03OP",
+      "program": "AW-G03",
+      "document": "docs/AW_G03OP_Standley_pangola_drainage_cohort_boundary.md",
+      "records": [
+        "docs/aw_g03op_standley_pangola_drainage_cohort_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03op_standley_pangola_drainage_cohort_boundary.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -57401,6 +57479,188 @@
         "actual_lcow"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01kq_cereceda_mejia_forestry_water_accounting.json",
+      "blob": "f1a842e33238eab2da1955c25d1302ca8f218888",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "reported_collectors",
+        "approx_annual_m3",
+        "reported_plantation_need_m3",
+        "conditional_plantation_fraction",
+        "conditional_other_m3",
+        "projected_area_m2_each",
+        "projected_rate_l_m2_day",
+        "conditional_projected_m3_year",
+        "actual_qualified_delivery",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02ks_nasser_cooling_coproduct_energy_scope.json",
+      "blob": "d39fa122285b4dd8a56b1dc841e696daf12c79b0",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "synthetic_joint_kwh",
+        "synthetic_matched_cooling_baseline_kwh",
+        "synthetic_raw_l",
+        "synthetic_gross_kwh_per_raw_l",
+        "synthetic_incremental_kwh_per_raw_l",
+        "actual_service_equivalence",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03kw_velasco_loop_inventory_origin.json",
+      "blob": "791e269ae65930c2472f78daae8834922a20c0e8",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "synthetic_opening_water_in_loop_kg",
+        "synthetic_atmospheric_capture_kg",
+        "synthetic_closing_water_in_loop_kg",
+        "synthetic_losses_kg",
+        "synthetic_condensate_kg",
+        "synthetic_inventory_depletion_kg",
+        "synthetic_net_atmospheric_after_losses_kg",
+        "actual_origin_fraction",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04kd_suau_fog_quality_and_source_discrepancy.json",
+      "blob": "a693db67a8d01ef7bcf9b8b0bde9817ee549350c",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "source_pH",
+        "lead_mg_l",
+        "lead_ug_l",
+        "arsenic_mg_l",
+        "arsenic_ug_l",
+        "reported_methods_rate_l_m2_day",
+        "reported_results_rate_l_m2_day",
+        "rate_difference",
+        "matched_sample_verified",
+        "burkard_visual_retry",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03oo_roberts_rice_arsenic_residual_scope.json",
+      "blob": "3aa680538e2a1c6ae7fe5638ff356e1bc243bf53",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "well_total_mean_ug_l",
+        "well_spread_ug_l",
+        "approx_asIII_fraction",
+        "conditional_asIII_ug_l",
+        "field_total_upper_after_72h_ug_l",
+        "conditional_residual_ratio_lt",
+        "longest_channel_m",
+        "actual_mass_removed",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03op_standley_pangola_drainage_cohort_boundary.json",
+      "blob": "1c9a34046486640569152816c51285cdcd1125a4",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "initial_sites",
+        "remaining_sites",
+        "omitted_sites",
+        "retention_fraction",
+        "initial_properties",
+        "omitted_properties",
+        "remaining_properties",
+        "pangola_specific_sample_count",
+        "actual_drainage_volume",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -62227,7 +62487,25 @@
     "scripts/aw_g03om_neumann_rice_arsenic_partition_scope.test.mjs": "96a2b719d20d09bd903df14da21f390b4c1a08ab",
     "docs/aw_g03on_michell_pangola_capital_return_boundary.json": "2aa893e4816f8d9b234dbd236e5f1eb90fee01ab",
     "docs/AW_G03ON_Michell_pangola_capital_return_boundary.md": "7e5864ae3bb84d7f6cb12751aee985851ecaa301",
-    "scripts/aw_g03on_michell_pangola_capital_return_boundary.test.mjs": "30f29d30b95c40714212e41b49d92b817e0bf2b7"
+    "scripts/aw_g03on_michell_pangola_capital_return_boundary.test.mjs": "30f29d30b95c40714212e41b49d92b817e0bf2b7",
+    "docs/aw_m01kq_cereceda_mejia_forestry_water_accounting.json": "f1a842e33238eab2da1955c25d1302ca8f218888",
+    "docs/AW_M01KQ_Cereceda_Mejia_forestry_water_accounting.md": "9acb73671c59e89e07af25da517b95537a4e1855",
+    "scripts/aw_m01kq_cereceda_mejia_forestry_water_accounting.test.mjs": "85f99a5b0f4c43ee421f0aabb8967963facce87e",
+    "docs/aw_m02ks_nasser_cooling_coproduct_energy_scope.json": "d39fa122285b4dd8a56b1dc841e696daf12c79b0",
+    "docs/AW_M02KS_Nasser_cooling_coproduct_energy_scope.md": "9f3d5a2617a5f9df53391239ea29297295948ccd",
+    "scripts/aw_m02ks_nasser_cooling_coproduct_energy_scope.test.mjs": "4e453b7baf3f3d2b816f99f7e9fabd7c926b176a",
+    "docs/aw_m03kw_velasco_loop_inventory_origin.json": "791e269ae65930c2472f78daae8834922a20c0e8",
+    "docs/AW_M03KW_Velasco_loop_inventory_origin.md": "087afde8294671d171b517d354b519fc4f172739",
+    "scripts/aw_m03kw_velasco_loop_inventory_origin.test.mjs": "78e28fd001ba6a23d6af3a97dd9490d6c4df92c2",
+    "docs/aw_m04kd_suau_fog_quality_and_source_discrepancy.json": "a693db67a8d01ef7bcf9b8b0bde9817ee549350c",
+    "docs/AW_M04KD_Suau_fog_quality_and_source_discrepancy.md": "e8ad1da66da427ff0318365a6e6d8471ba896a6c",
+    "scripts/aw_m04kd_suau_fog_quality_and_source_discrepancy.test.mjs": "da388cf09ea646c5aad52db8f4994459a1067e84",
+    "docs/aw_g03oo_roberts_rice_arsenic_residual_scope.json": "3aa680538e2a1c6ae7fe5638ff356e1bc243bf53",
+    "docs/AW_G03OO_Roberts_rice_arsenic_residual_scope.md": "f1fe681db712e9b24922dfdd0c2a48a1a09a2bfe",
+    "scripts/aw_g03oo_roberts_rice_arsenic_residual_scope.test.mjs": "ed29aa049a371a3a49013aad4cd67fe63a67ae86",
+    "docs/aw_g03op_standley_pangola_drainage_cohort_boundary.json": "1c9a34046486640569152816c51285cdcd1125a4",
+    "docs/AW_G03OP_Standley_pangola_drainage_cohort_boundary.md": "e449294e4661b4f5d41f3f54e888e558c9cc50bd",
+    "scripts/aw_g03op_standley_pangola_drainage_cohort_boundary.test.mjs": "f49d3d9be9fc8e2c7bb06c907966a9ca81fee76a"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -63856,6 +64134,19 @@
     "special_applied_agriculture": [
       "AW-G03OM",
       "AW-G03ON"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r272": {
+    "original_machine": [
+      "AW-M01KQ",
+      "AW-M02KS",
+      "AW-M03KW",
+      "AW-M04KD"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03OO",
+      "AW-G03OP"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
