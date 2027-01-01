@@ -1,0 +1,50 @@
+{
+  "id": "AW-M04IX",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Yukiko Dokiya, Tetsuo Yoshikawa, Tsuyoshi Komada, Issei Suzuki, Akihiko Naemura, Kazuhiko Hayashi, Hiroaki Naoe, Yosuke Sawa, Tsuyoshi Sekiyama, Yasuhito Igarashi",
+  "source": "https://www.jstage.jst.go.jp/article/analscisp/17icas/0/17icas_0_i809/_pdf#page=2",
+  "publisher": "Analytical Sciences 17 supplement (2001), Table2 p i810",
+  "rights": "Citation and independently derived factual arithmetic only; redistribution rights unverified.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "years": [
+    1997,
+    1998,
+    1999,
+    2000
+  ],
+  "precip_n": [
+    4,
+    6,
+    3,
+    5
+  ],
+  "fog_sampler_n": [
+    5,
+    9,
+    3,
+    7
+  ],
+  "nh4_precip_umol_l": [
+    6.67,
+    0.95,
+    2.71,
+    0.15
+  ],
+  "nh4_fog_sampler_umol_l": [
+    45.6,
+    39,
+    null,
+    13.2
+  ],
+  "conditional_ratios": [
+    6.8365817091454275,
+    41.05263157894737,
+    null,
+    88
+  ],
+  "pure_fog_concentration": null,
+  "local_accepted_l": null,
+  "accepted": null
+}

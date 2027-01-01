@@ -2493,3 +2493,12 @@ Four original machine evidence packets and two additional agricultural service p
 - [AW-M04IW](docs/AW_M04IW_hachmantai_ion_particle_cohort_subset.md) — original_machine; Int J Soc Mater Eng Resour 9 (2001) pp28–31 DOI 10.5188/ijsmer.9.28, Figs 2–3; accepted null.
 - [AW-G03MA](docs/AW_G03MA_philrice_wetseeded_water_denominator.md) — special_applied_agriculture; Philippine Journal of Science 149(1) 121–131 (2020), Tables2–3 pp125–126; accepted null.
 - [AW-G03MB](docs/AW_G03MB_pangola_regrowth_quality_service_hold.md) — special_applied_agriculture; Animal Feed Science and Technology 87 (2000) 153–162, indexed publisher abstract and introduction; accepted null.
+
+### R240 — independent machine and applied agricultural source gates
+Four original machine evidence packets and two additional agricultural service packets, no duplication; separate evidence and acceptance null. R163/R226 corrections and all owner ethical links remain.
+- [AW-M01JK](docs/AW_M01JK_ecuador_fog_pilot_scale_maintenance.md) — original_machine; Second International Conference on Fog and Fog Collection, 2001, pp281–282; accepted null.
+- [AW-M02JM](docs/AW_M02JM_mexico_tec_duration_specific_energy.md) — original_machine; UAEM doctoral thesis abstract, available 2026-09-11; accepted null.
+- [AW-M03JQ](docs/AW_M03JQ_kirkuk_pyramid_relative_gain_discrepancy.md) — original_machine; Tikrit Journal of Engineering Sciences 32(2)1009 2025, pp9–11 §4.3, https://www.tj-es.com/ojs/index.php/tjes/article/download/1009/1284/27824#page=9; accepted null.
+- [AW-M04IX](docs/AW_M04IX_fuji_fog_rain_mix_ammonium_censor.md) — original_machine; Analytical Sciences 17 supplement (2001), Table2 p i810; accepted null.
+- [AW-G03MC](docs/AW_G03MC_rice_transpiration_denominator_rallos.md) — special_applied_agriculture; Philippine Journal of Science 153(S1)73–86, Table4 p81; accepted null.
+- [AW-G03MD](docs/AW_G03MD_pangola_conrad_seasonal_model_service.md) — special_applied_agriculture; McGill MSc thesis August 1978, model coefficients TablesII-5–6 printed pp42–44; accepted null.

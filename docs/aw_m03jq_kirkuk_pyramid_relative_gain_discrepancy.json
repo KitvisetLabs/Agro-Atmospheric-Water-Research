@@ -1,0 +1,20 @@
+{
+  "id": "AW-M03JQ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Hussein Hayder Mohammed Ali, Suad H. Danook, Khadija O. Mohiuddin",
+  "source": "https://doi.org/10.25130/tjes.32.2.27",
+  "publisher": "Tikrit Journal of Engineering Sciences 32(2)1009 2025, pp9–11 §4.3, https://www.tj-es.com/ojs/index.php/tjes/article/download/1009/1284/27824#page=9",
+  "rights": "CC BY 4.0 source printed p1; citation and original arithmetic only.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "present_l_m2_day": 1.25,
+  "prior12_l_m2_day": 1,
+  "prior10_l_m2_day": 2.5,
+  "reported_gain_vs12_pct": 25,
+  "reported_gain_prior10_vs_present_pct": 1.25,
+  "derived_gain_prior10_vs_present_pct": 100,
+  "absolute_diff_prior10_l_m2_day": 1.25,
+  "local_accepted_l": null,
+  "accepted": null
+}

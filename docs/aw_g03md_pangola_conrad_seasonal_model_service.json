@@ -1,0 +1,30 @@
+{
+  "id": "AW-G03MD",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Robert George Conrad",
+  "source": "https://escholarship.mcgill.ca/downloads/tm70mw564.pdf#page=57",
+  "publisher": "McGill MSc thesis August 1978, model coefficients TablesII-5–6 printed pp42–44",
+  "rights": "Citation and independently derived factual arithmetic only; redistribution rights unverified.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "model_days": 122,
+  "utilization_assumption": 0.6,
+  "growth_kg_dm_ha_day": [
+    20,
+    35,
+    55
+  ],
+  "modeled_useful_kg_ha": [
+    1464,
+    2562,
+    4026
+  ],
+  "conditional_dry_range_kg_ha": 1098,
+  "low_dry_printed_cp_kg": 195,
+  "low_dry_derived_cp_kg": 117.12,
+  "cp_fraction_assumption": 0.08,
+  "local_delivery_l": null,
+  "measured_irrigation_l": null,
+  "accepted": null
+}

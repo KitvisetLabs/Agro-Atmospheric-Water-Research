@@ -1,0 +1,58 @@
+{
+  "id": "AW-G03MC",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Roland V. Rallos, Kristine Samoy-Pascual, Arjay P. Sabasaje, Wilfredo A. Gultiano, Evangeline B. Sibayan, Constancio A. Asis",
+  "source": "https://philjournalsci.dost.gov.ph/images/pdf/pjs_pdf/vol153_S1_Nuclear_ST/partitioning_evaporation_and_transpiration_in_rice_paddies_.pdf#page=9",
+  "publisher": "Philippine Journal of Science 153(S1)73–86, Table4 p81",
+  "rights": "Citation and independently derived factual arithmetic only; redistribution rights unverified.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "seasons": [
+    "2014 DS",
+    "2014 WS",
+    "2015 DS"
+  ],
+  "cf_irrig_mm": [
+    834,
+    117,
+    1097
+  ],
+  "awd_irrig_mm": [
+    560,
+    27,
+    678
+  ],
+  "cf_total_mm": [
+    1042,
+    1105,
+    1106
+  ],
+  "awd_total_mm": [
+    567,
+    1016,
+    687
+  ],
+  "irrig_saved_mm": [
+    274,
+    90,
+    419
+  ],
+  "total_saved_mm": [
+    475,
+    89,
+    419
+  ],
+  "cf_wuet_g_kg": [
+    1.9,
+    1.88,
+    2.48
+  ],
+  "awd_wuet_g_kg": [
+    1.87,
+    1.79,
+    2.83
+  ],
+  "local_delivery_l": null,
+  "accepted": null
+}

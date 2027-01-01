@@ -1,0 +1,37 @@
+{
+  "id": "AW-M02JM",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Yair Alejandro Gutiérrez Alvarez",
+  "source": "https://riaa.uaem.mx/xmlui/handle/20.500.12055/5355?show=full",
+  "publisher": "UAEM doctoral thesis abstract, available 2026-09-11",
+  "rights": "Repository openAccess; exact redistribution license not established; factual citation and new arithmetic only.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "short_ml_h": [
+    14,
+    15
+  ],
+  "long_hours": 12,
+  "long_ml": [
+    100,
+    120
+  ],
+  "long_mean_ml_h": [
+    8.333333333333334,
+    10
+  ],
+  "energy_kwh": 0.876,
+  "conditional_sec_kwh_l": [
+    7.3,
+    8.76
+  ],
+  "reported_sec_kwh_l": 7.3,
+  "electricity_scenario_usd_kwh": 0.1,
+  "conditional_electricity_usd_l": [
+    0.73,
+    0.876
+  ],
+  "local_accepted_l": null,
+  "accepted": null
+}
