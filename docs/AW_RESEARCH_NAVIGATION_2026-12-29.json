@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "710d08539089f40f218367731f64afb714b6f990",
-  "coverage": "1371 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "b9beb903f1475a3685de0501b019039376ae1eb4",
+  "coverage": "1377 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -16963,6 +16963,84 @@
       ],
       "scripts": [
         "scripts/aw_g03ln_sharma_pangola_effluent_depth_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01JD",
+      "program": "AW-M01",
+      "document": "docs/AW_M01JD_ETTIMADAI_IMPACTION_MODEL_UNIT_AUDIT.md",
+      "records": [
+        "docs/aw_m01jd_ettimadai_impaction_model_unit_audit.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01jd_ettimadai_impaction_model_unit_audit.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02JF",
+      "program": "AW-M02",
+      "document": "docs/AW_M02JF_ZULFIKAR_TEC_TIME_DENOMINATOR_HOLD.md",
+      "records": [
+        "docs/aw_m02jf_zulfikar_tec_time_denominator_hold.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02jf_zulfikar_tec_time_denominator_hold.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03JJ",
+      "program": "AW-M03",
+      "document": "docs/AW_M03JJ_ENTEZARI_POLYMER_HOLDUP_SCOPE.md",
+      "records": [
+        "docs/aw_m03jj_entezari_polymer_holdup_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03jj_entezari_polymer_holdup_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04IQ",
+      "program": "AW-M04",
+      "document": "docs/AW_M04IQ_OYAMA_FOG_ACIDITY_OCCURRENCE_SCOPE.md",
+      "records": [
+        "docs/aw_m04iq_oyama_fog_acidity_occurrence_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04iq_oyama_fog_acidity_occurrence_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03LO",
+      "program": "AW-G03",
+      "document": "docs/AW_G03LO_JOHNSON_RICE_GENOTYPE_YIELD_NEGATIVE.md",
+      "records": [
+        "docs/aw_g03lo_johnson_rice_genotype_yield_negative.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03lo_johnson_rice_genotype_yield_negative.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03LP",
+      "program": "AW-G03",
+      "document": "docs/AW_G03LP_LEITE_DIGITARIA_SALINITY_TAXON_CONTROL.md",
+      "records": [
+        "docs/aw_g03lp_leite_digitaria_salinity_taxon_control.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03lp_leite_digitaria_salinity_taxon_control.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -47818,6 +47896,168 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01jd_ettimadai_impaction_model_unit_audit.json",
+      "blob": "7d72116922527608ce4b64742c533c72b1abf2c3",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "source_pdf",
+        "reported_model_l_day",
+        "reported_plus_minus",
+        "reported_lwc_printed",
+        "conditional_lwc_g_m3",
+        "area_m2",
+        "wind_m_s",
+        "eta",
+        "conditional_continuous_l_day",
+        "actual_duration_h",
+        "measured_tank_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02jf_zulfikar_tec_time_denominator_hold.json",
+      "blob": "840d4b0c754a474a92b16a0bcd9824b79b8b7914",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "reported_ml",
+        "reported_w",
+        "voltage_v",
+        "current_a",
+        "nominal_dc_w",
+        "power_residual_w",
+        "illustrative_hours",
+        "conditional_sec_kwh_l",
+        "actual_run_hours",
+        "actual_sec",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03jj_entezari_polymer_holdup_scope.json",
+      "blob": "c99f77d735e3f500c4510edd025a170abb146fc6",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "pvp_holdup_reduction",
+        "conditional_residual_holdup",
+        "pvp_rate_increase_gt",
+        "conditional_rate_factor_gt",
+        "proto_water_g_g",
+        "illustrative_sorbent_kg",
+        "conditional_proto_water_kg",
+        "actual_daily_kg",
+        "actual_lcow",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04iq_oyama_fog_acidity_occurrence_scope.json",
+      "blob": "8e2e830ef9f8a2f69a9366f584d98463fbcc4b4d",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "summit_fog_fraction",
+        "conditional_hours_day",
+        "approx_fog_rain_ph_difference",
+        "conditional_activity_ratio",
+        "reported_min_ph",
+        "conditional_min_activity",
+        "actual_fog_yield",
+        "actual_tank_ph",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03lo_johnson_rice_genotype_yield_negative.json",
+      "blob": "e4920eed3eeda7f2aecaa801d55df527accfaa08",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "cultivars",
+        "regimes",
+        "replicates",
+        "plots_per_season",
+        "plot_area_m2",
+        "conditional_plot_area_m2",
+        "mean_cf_t_ha",
+        "mean_awd_t_ha",
+        "rounded_ratio_loss",
+        "reported_average_loss",
+        "genotype_cf_awd_t_ha",
+        "conditional_genotype_loss",
+        "actual_qualified_awg_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03lp_leite_digitaria_salinity_taxon_control.json",
+      "blob": "45efbde36a889dcb296b18e935b2f19e35a7470a",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "taxon",
+        "irrigation_ec_ds_m",
+        "soil_extract_mean_ec_ds_m",
+        "conditional_differences",
+        "factor_levels",
+        "replicates",
+        "conditional_treatment_units",
+        "actual_pangola_identity",
+        "actual_safe_water_ec",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -51942,7 +52182,25 @@
     "scripts/aw_g03lm_mekong_triple_crop_yield_water_ratio.test.mjs": "390550a4090e19fecb92b0b7dad67b5bdee2dcc7",
     "docs/aw_g03ln_sharma_pangola_effluent_depth_scope.json": "036f03872fefc72cf5fb84a00bf389f5cb44f5fc",
     "docs/AW_G03LN_SHARMA_PANGOLA_EFFLUENT_DEPTH_SCOPE.md": "5fe882947e0ed8dd98a41745bb4c0b8c6c2018c3",
-    "scripts/aw_g03ln_sharma_pangola_effluent_depth_scope.test.mjs": "bf8211ab4772823b830380a7b3deb754994864f8"
+    "scripts/aw_g03ln_sharma_pangola_effluent_depth_scope.test.mjs": "bf8211ab4772823b830380a7b3deb754994864f8",
+    "docs/aw_m01jd_ettimadai_impaction_model_unit_audit.json": "7d72116922527608ce4b64742c533c72b1abf2c3",
+    "docs/AW_M01JD_ETTIMADAI_IMPACTION_MODEL_UNIT_AUDIT.md": "3736020b209b7dc8a06a32216bac433879f05943",
+    "scripts/aw_m01jd_ettimadai_impaction_model_unit_audit.test.mjs": "070c3d8eb09bb072e39c71fc3055d5735911073b",
+    "docs/aw_m02jf_zulfikar_tec_time_denominator_hold.json": "840d4b0c754a474a92b16a0bcd9824b79b8b7914",
+    "docs/AW_M02JF_ZULFIKAR_TEC_TIME_DENOMINATOR_HOLD.md": "f0f31130239c01481cb85d7a260ab09316ef06d6",
+    "scripts/aw_m02jf_zulfikar_tec_time_denominator_hold.test.mjs": "69428ce18d7f1c8fa6de83b1d1a6c40f4c70ba23",
+    "docs/aw_m03jj_entezari_polymer_holdup_scope.json": "c99f77d735e3f500c4510edd025a170abb146fc6",
+    "docs/AW_M03JJ_ENTEZARI_POLYMER_HOLDUP_SCOPE.md": "452b2e8fe1ddea12ac7ada1bb469ef803083381a",
+    "scripts/aw_m03jj_entezari_polymer_holdup_scope.test.mjs": "e63a300a049f2221b27ba1a05f761c8ee13c5f4c",
+    "docs/aw_m04iq_oyama_fog_acidity_occurrence_scope.json": "8e2e830ef9f8a2f69a9366f584d98463fbcc4b4d",
+    "docs/AW_M04IQ_OYAMA_FOG_ACIDITY_OCCURRENCE_SCOPE.md": "93154c78b910af682929e9cd6d912572c24331ee",
+    "scripts/aw_m04iq_oyama_fog_acidity_occurrence_scope.test.mjs": "16d162a638e2b284d2c7362e16527c1ec1d2c87f",
+    "docs/aw_g03lo_johnson_rice_genotype_yield_negative.json": "e4920eed3eeda7f2aecaa801d55df527accfaa08",
+    "docs/AW_G03LO_JOHNSON_RICE_GENOTYPE_YIELD_NEGATIVE.md": "11a3a3eb956a23ff6505b4e2e45d087ef941f384",
+    "scripts/aw_g03lo_johnson_rice_genotype_yield_negative.test.mjs": "c5675cbfcf273b9971e38894c6c6f5986caa0ae7",
+    "docs/aw_g03lp_leite_digitaria_salinity_taxon_control.json": "45efbde36a889dcb296b18e935b2f19e35a7470a",
+    "docs/AW_G03LP_LEITE_DIGITARIA_SALINITY_TAXON_CONTROL.md": "88ba15efd34152f730f077df25c470304684a7ab",
+    "scripts/aw_g03lp_leite_digitaria_salinity_taxon_control.test.mjs": "4815d20e4507968959264bd92332ba154980a8e1"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -53064,6 +53322,19 @@
     "special_applied_agriculture": [
       "AW-G03LM",
       "AW-G03LN"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r233": {
+    "original_machine": [
+      "AW-M01JD",
+      "AW-M02JF",
+      "AW-M03JJ",
+      "AW-M04IQ"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03LO",
+      "AW-G03LP"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
