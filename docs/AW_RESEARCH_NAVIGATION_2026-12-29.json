@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "968b0b5c2b3f40b75b40d90d3705343903404b28",
-  "coverage": "1485 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "632c94d6a53ba721c9e561490cc80d6bbf30cf74",
+  "coverage": "1491 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -18445,6 +18445,84 @@
       ],
       "scripts": [
         "scripts/aw_g03mz_chang_pangola_erosion_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01JW",
+      "program": "AW-M01",
+      "document": "docs/AW_M01JW_HAJJA_MAINTENANCE_LIFETIME_SCOPE.md",
+      "records": [
+        "docs/aw_m01jw_hajja_maintenance_lifetime_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01jw_hajja_maintenance_lifetime_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02JY",
+      "program": "AW-M02",
+      "document": "docs/AW_M02JY_ALKEYYAM_MODEL_ENERGY_FLOW_SCOPE.md",
+      "records": [
+        "docs/aw_m02jy_alkeyyam_model_energy_flow_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02jy_alkeyyam_model_energy_flow_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03KC",
+      "program": "AW-M03",
+      "document": "docs/AW_M03KC_LI_XEROGEL_FIELD_RATE_SCOPE.md",
+      "records": [
+        "docs/aw_m03kc_li_xerogel_field_rate_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03kc_li_xerogel_field_rate_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04JJ",
+      "program": "AW-M04",
+      "document": "docs/AW_M04JJ_LAWSON_CANOPY_MERCURY_SCOPE.md",
+      "records": [
+        "docs/aw_m04jj_lawson_canopy_mercury_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04jj_lawson_canopy_mercury_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03NA",
+      "program": "AW-G03",
+      "document": "docs/AW_G03NA_CHEN_RICE_WATER_CONFOUND_SCOPE.md",
+      "records": [
+        "docs/aw_g03na_chen_rice_water_confound_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03na_chen_rice_water_confound_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03NB",
+      "program": "AW-G03",
+      "document": "docs/AW_G03NB_HUANG_PANGOLA_WATER_QUALITY_CONFOUND.md",
+      "records": [
+        "docs/aw_g03nb_huang_pangola_water_quality_confound.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03nb_huang_pangola_water_quality_confound.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -52289,6 +52367,165 @@
         "actual_lcow"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01jw_hajja_maintenance_lifetime_scope.json",
+      "blob": "3749f4c272103765f818579697735a8e2bb28412",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "best_sfc_l_m2_d",
+        "conditional_lfc_m2",
+        "installed_lfc_count",
+        "projected_l_day",
+        "paired_tank_l",
+        "estimated_pair_l_day",
+        "report_2009_functioning",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02jy_alkeyyam_model_energy_flow_scope.json",
+      "blob": "13151d7d690850fb4d646b0c5e4e3755c9a85338",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "irradiance_kw_m2",
+        "air_mass_kg_s",
+        "production_l_h",
+        "electrical_wh_l_range",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03kc_li_xerogel_field_rate_scope.json",
+      "blob": "56586a5985aefa51cbc69511eab2e404cbcd9835",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "initial_rate_ratio",
+        "solar_absorption_pct",
+        "desorption_eff_pct",
+        "outdoor_l_m2_day",
+        "stipulated_area_m2",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04jj_lawson_canopy_mercury_scope.json",
+      "blob": "b1dfd8abd757e01b83c426a1cb427f059194a7c5",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "cloud_only_events",
+        "paired_events",
+        "throughfall_hg_ratio",
+        "cloud_hg_deposition_ug_m2",
+        "cloud_water_mm_h",
+        "reported_spread_mm_h",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03na_chen_rice_water_confound_scope.json",
+      "blob": "52bfb90f8f326d2f7796699ad883b373026aaac5",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "years",
+        "awd_water_reduction_pct",
+        "awd_yield_gain_pct",
+        "nlb_under_awd_water_reduction_pct",
+        "replicates",
+        "treatments",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03nb_huang_pangola_water_quality_confound.json",
+      "blob": "e0a8e5cbe795dcd66bd04b3b05cbb987b8f7614f",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "treatment_n_kg_ha_year",
+        "soil_depth_cm",
+        "soil_cu_mg_kg",
+        "soil_zn_mg_kg",
+        "reported_harvest_interval_weeks",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -56755,7 +56992,25 @@
     "scripts/aw_g03my_wu_rice_irrigation_cost_scope.test.mjs": "48b41788832e17fe6e6170207867d2d4c355a5cc",
     "docs/aw_g03mz_chang_pangola_erosion_scope.json": "ee5a3468748358038d74ffac2886dd80e55f46d8",
     "docs/AW_G03MZ_CHANG_PANGOLA_EROSION_SCOPE.md": "b0c419119cd2386a133c9c7454a3943ce8ddaa11",
-    "scripts/aw_g03mz_chang_pangola_erosion_scope.test.mjs": "d672fbaa575e880f36093688c071adcd73252fa1"
+    "scripts/aw_g03mz_chang_pangola_erosion_scope.test.mjs": "d672fbaa575e880f36093688c071adcd73252fa1",
+    "docs/aw_m01jw_hajja_maintenance_lifetime_scope.json": "3749f4c272103765f818579697735a8e2bb28412",
+    "docs/AW_M01JW_HAJJA_MAINTENANCE_LIFETIME_SCOPE.md": "3400c19c4fb89ab529b396cab5ce8af54990c0ad",
+    "scripts/aw_m01jw_hajja_maintenance_lifetime_scope.test.mjs": "533cb9303923b0baf937e31da2ce098f7030e6d0",
+    "docs/aw_m02jy_alkeyyam_model_energy_flow_scope.json": "13151d7d690850fb4d646b0c5e4e3755c9a85338",
+    "docs/AW_M02JY_ALKEYYAM_MODEL_ENERGY_FLOW_SCOPE.md": "fbd47607a509a54d1bbe5426c5547ef5ef7b470b",
+    "scripts/aw_m02jy_alkeyyam_model_energy_flow_scope.test.mjs": "f5ab3a9da8530dab2429fb1f03be9f601dbe21b4",
+    "docs/aw_m03kc_li_xerogel_field_rate_scope.json": "56586a5985aefa51cbc69511eab2e404cbcd9835",
+    "docs/AW_M03KC_LI_XEROGEL_FIELD_RATE_SCOPE.md": "551cd09a894ef7fdac4c2cee52d6576dd88f0922",
+    "scripts/aw_m03kc_li_xerogel_field_rate_scope.test.mjs": "02e443e8a5e0addf372af7e955e13ebdeb172212",
+    "docs/aw_m04jj_lawson_canopy_mercury_scope.json": "b1dfd8abd757e01b83c426a1cb427f059194a7c5",
+    "docs/AW_M04JJ_LAWSON_CANOPY_MERCURY_SCOPE.md": "eeb18f958859feb0ce27e77647572ebdf2062d31",
+    "scripts/aw_m04jj_lawson_canopy_mercury_scope.test.mjs": "67d3a4417f1f521c88a0564025b649a984527148",
+    "docs/aw_g03na_chen_rice_water_confound_scope.json": "52bfb90f8f326d2f7796699ad883b373026aaac5",
+    "docs/AW_G03NA_CHEN_RICE_WATER_CONFOUND_SCOPE.md": "e0c1980b5e9f6e6b35900f7b9323d2e5ac311b3b",
+    "scripts/aw_g03na_chen_rice_water_confound_scope.test.mjs": "72bd3ff94640014d612f1cad9d7c1a4081015830",
+    "docs/aw_g03nb_huang_pangola_water_quality_confound.json": "e0a8e5cbe795dcd66bd04b3b05cbb987b8f7614f",
+    "docs/AW_G03NB_HUANG_PANGOLA_WATER_QUALITY_CONFOUND.md": "4bc56f86a01b3a31f2eb9da380356f60a3160cd8",
+    "scripts/aw_g03nb_huang_pangola_water_quality_confound.test.mjs": "654507cc3d6c0a5e0506966e9f76302e82ab5f83"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -58124,6 +58379,19 @@
     "special_applied_agriculture": [
       "AW-G03MY",
       "AW-G03MZ"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r252": {
+    "original_machine": [
+      "AW-M01JW",
+      "AW-M02JY",
+      "AW-M03KC",
+      "AW-M04JJ"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03NA",
+      "AW-G03NB"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
