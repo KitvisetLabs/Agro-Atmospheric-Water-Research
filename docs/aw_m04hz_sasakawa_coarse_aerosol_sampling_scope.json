@@ -1,0 +1,23 @@
+{
+  "id": "AW-M04HZ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Motoki Sasakawa, Atsushi Ooki, Mitsuo Uematsu",
+  "source": "https://doi.org/10.1029/2002JD002329",
+  "publisher": "Journal of Geophysical Research 108(D3), 4120 (2003), sections 2–3; ship campaign KY01-3 Leg1",
+  "rights": "Free access; license not confirmed, factual paraphrase and independent arithmetic only.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "fog_samples": 34,
+  "fog_periods": 7,
+  "average_samples_per_period": 4.857142857142857,
+  "coarse_fog_cm3": 1.8,
+  "coarse_no_fog_cm3": 3.7,
+  "coarse_relative_decrease": 0.5135135135135136,
+  "fine_fog_cm3": 29,
+  "fine_no_fog_cm3": 14,
+  "fine_relative_increase": 1.0714285714285716,
+  "actual_water_treatment_clearance": null,
+  "independent_campaign_from_2005": null,
+  "accepted": null
+}

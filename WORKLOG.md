@@ -2601,3 +2601,12 @@ Four original machine evidence packets and two additional agricultural service p
 - [AW-M04HY](docs/AW_M04HY_YOSHIDA_SIZE_MODE_COMPOSITION_SCOPE.md) — original_machine; Chikyukagaku 41(4):165–172 (2007), J-STAGE primary abstract, 2004 cruise; accepted null.
 - [AW-G03KE](docs/AW_G03KE_PHORMMARD_RICE_RAIN_AND_IRRIGATION_DENOMINATORS.md) — special_applied_agriculture; Agriculture and Natural Resources 56(1):180–192 (2022), §Advanced generation and Fig5 pp185–186; accepted null.
 - [AW-G03KF](docs/AW_G03KF_TUDSRI_CP_PANGOLA_HARVEST_WINDOW_SCOPE.md) — special_applied_agriculture; Agriculture and Natural Resources 32(3):265–274 (1998), primary author abstract; accepted null.
+
+### R216 — independent machine and applied agricultural source gates
+Four original machine evidence packets and two additional agricultural service packets, no duplication; each retains separate evidence and acceptance null. R163 correction and historical discrepancies remain.
+- [AW-M01IM](docs/AW_M01IM_YANG_SIMULATED_FOG_AREA_AND_INPUT_SCOPE.md) — original_machine; Scientific Reports 7, 8816 (2017); full primary Fig7 and methods via https://pmc.ncbi.nlm.nih.gov/articles/PMC5562878/; accepted null.
+- [AW-M02IO](docs/AW_M02IO_FELLES_HUACHO_SAMPLE_COUNT_AND_COST_SCOPE.md) — original_machine; Chemical Engineering Transactions 100:31–36 (2023), DOI 10.3303/CET23100006; pp32–35, Tables 1–3; accepted null.
+- [AW-M03IS](docs/AW_M03IS_GUO_LICL_VS_COMPOSITE_MASS_DENOMINATOR.md) — original_machine; RSC Advances 14:15619–15626 (2024), abstract; primary PDF https://pmc.ncbi.nlm.nih.gov/articles/PMC11091862/pdf/#page=1; accepted null.
+- [AW-M04HZ](docs/AW_M04HZ_SASAKAWA_COARSE_AEROSOL_SAMPLING_SCOPE.md) — original_machine; Journal of Geophysical Research 108(D3), 4120 (2003), sections 2–3; ship campaign KY01-3 Leg1; accepted null.
+- [AW-G03KG](docs/AW_G03KG_MIYAGAWA_RICE_SUPPLEMENTAL_AREA_AND_YIELD_SCOPE.md) — special_applied_agriculture; Tropical Agriculture and Development 55(3):97–102 (2011); primary Tables 1 and 3 at https://www.jstage.jst.go.jp/article/jsta/55/3/55_3_97/_pdf/-char/ja; accepted null.
+- [AW-G03KH](docs/AW_G03KH_LAREDO_PANGOLA_INITIAL_REGROWTH_WATER_EQUIVALENT.md) — special_applied_agriculture; British Journal of Nutrition 33:159 (1975), primary methods p160; CSIRO Lawes plots; accepted null.

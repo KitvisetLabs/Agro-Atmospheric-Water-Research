@@ -1,0 +1,59 @@
+{
+  "id": "AW-G03KG",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Shuichi Miyagawa, Tetsumasa Tsuji, Kyoko Matsuyama, Yuriko Hattori, Maki Seko",
+  "source": "https://doi.org/10.11248/jsta.55.97",
+  "publisher": "Tropical Agriculture and Development 55(3):97–102 (2011); primary Tables 1 and 3 at https://www.jstage.jst.go.jp/article/jsta/55/3/55_3_97/_pdf/-char/ja",
+  "rights": "Copyright Japanese Society for Tropical Agriculture; factual paraphrase and arithmetic only.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "years_area": [
+    2003,
+    2004,
+    2005
+  ],
+  "si_m2": [
+    1686922,
+    1833045,
+    385940
+  ],
+  "survey_m2": [
+    4835341,
+    4717051,
+    4881842
+  ],
+  "area_pct": [
+    34.88734300228257,
+    38.859978405999854,
+    7.905622508880869
+  ],
+  "years_yield": [
+    2002,
+    2003,
+    2004
+  ],
+  "without_g_m2": [
+    248.1,
+    350.9,
+    276.6
+  ],
+  "with_g_m2": [
+    298.1,
+    381.9,
+    298.9
+  ],
+  "difference_kg_rai": [
+    80,
+    49.6,
+    35.68
+  ],
+  "significant": [
+    true,
+    false,
+    false
+  ],
+  "actual_water_l": null,
+  "actual_awg_increment": null,
+  "accepted": null
+}

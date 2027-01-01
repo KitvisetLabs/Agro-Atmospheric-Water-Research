@@ -1,0 +1,23 @@
+{
+  "id": "AW-M01IM",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Xiaolong Yang, Jinlong Song, Junkai Liu, Xin Liu, Zhuji Jin",
+  "source": "https://doi.org/10.1038/s41598-017-09108-1",
+  "publisher": "Scientific Reports 7, 8816 (2017); full primary Fig7 and methods via https://pmc.ncbi.nlm.nih.gov/articles/PMC5562878/",
+  "rights": "Factual paraphrase and original arithmetic; no reproduced figure.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "wedge_mg_h": 12283,
+  "round_mg_h": 9143,
+  "side_mm": 40,
+  "area_m2": 0.0016,
+  "wedge_kg_m2_h": 7.676875,
+  "round_kg_m2_h": 5.714375,
+  "ratio": 1.3434321338729083,
+  "humidifier_nominal_ml_h": 300,
+  "nominal_ratio": 0.04094333333333333,
+  "matched_supplied_fog_fraction": null,
+  "actual_wall_kwh_l": null,
+  "accepted": null
+}
