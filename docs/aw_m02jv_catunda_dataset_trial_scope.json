@@ -1,0 +1,21 @@
+{
+  "id": "AW-M02JV",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Carlos Eduardo Guedes Catunda, Jelil Adeleke Salami, Matheus Guilherme Romeiro Barcaro (2025)",
+  "source": "https://data.mendeley.com/datasets/npwbtntgtj/1",
+  "publisher": "Mendeley Data v1 DOI10.17632/npwbtntgtj.1",
+  "rights": "Source dataset CC BY 4.0 as declared by publisher; metadata citation and arithmetic only, data not downloaded.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "trials": 42,
+  "measurement_hours_each": 11,
+  "published_version": 1,
+  "records_downloaded": false,
+  "observed_total_l": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

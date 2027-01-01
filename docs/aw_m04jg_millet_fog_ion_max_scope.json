@@ -1,0 +1,23 @@
+{
+  "id": "AW-M04JG",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "M Millet, A Sanusi, H Wortham (1996)",
+  "source": "https://doi.org/10.1016/S0269-7491(96)00064-4",
+  "publisher": "Environmental Pollution 94(3):345–354, indexed author abstract PMID15093495",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "year": 1991,
+  "samples": 18,
+  "ph_min": 2.79,
+  "ph_max": 5.7,
+  "nitrate_max_ueq_l": 17270,
+  "sulfate_max_ueq_l": 21620,
+  "chloride_max_ueq_l": 13540,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

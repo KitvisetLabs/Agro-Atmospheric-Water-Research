@@ -1,0 +1,32 @@
+{
+  "id": "AW-G03MU",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Chaoyin Dou, Chen Qian, Yuping Lv, Yidi Sun (2025)",
+  "source": "https://doi.org/10.3390/agronomy15102372",
+  "publisher": "Agronomy 15(10):2372, §3.2.5 Table3 discussion",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "years": [
+    2023,
+    2024
+  ],
+  "la_theoretical_t_ha": [
+    10.2,
+    9.8
+  ],
+  "ck_theoretical_t_ha": [
+    9.5,
+    9
+  ],
+  "printed_ck_lower_pct": [
+    7.3,
+    8.8
+  ],
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

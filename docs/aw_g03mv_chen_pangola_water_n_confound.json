@@ -1,0 +1,35 @@
+{
+  "id": "AW-G03MV",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Po-Yu Chen, Yu-Chuang Tien, Shyh-Rong Chang (2024)",
+  "source": "https://doi.org/10.6991/JTLR.202409_57(3).0002",
+  "publisher": "Taiwan Livestock Research 57(3):161–170 Table2 and Table6, Ministry of Agriculture PDF",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "mean_pangola_dm_g_m2": [
+    583,
+    1727,
+    2655,
+    2873
+  ],
+  "treatment": [
+    "CK",
+    "2wk",
+    "4wk",
+    "6wk"
+  ],
+  "n_recovery_pct": [
+    18.4,
+    29.7,
+    28
+  ],
+  "soil_n_initial_pct": 0.08,
+  "soil_n_final_pangola_pct": 0.4,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

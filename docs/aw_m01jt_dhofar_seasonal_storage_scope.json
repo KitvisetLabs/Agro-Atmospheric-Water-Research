@@ -1,0 +1,24 @@
+{
+  "id": "AW-M01JT",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Cereceda and Schemenauer-led 1989–90 field project",
+  "source": "https://cms.fogquest.org/projects/past-projects/sultanate-oman/",
+  "publisher": "FogQuest project summary, 2009 update",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "monsoon_mean_l_m2_d": 30,
+  "upper_elevation_m": [
+    900,
+    1000
+  ],
+  "approx_fog_months": 2,
+  "stipulated_season_days": 60,
+  "stipulated_year_days": 365,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

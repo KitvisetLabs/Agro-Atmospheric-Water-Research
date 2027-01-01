@@ -1,0 +1,22 @@
+{
+  "id": "AW-M03JZ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Mubinul Islam, Md Islam, Isam Janajreh, Yap Yit Fatt (2024)",
+  "source": "https://doi.org/10.1016/j.procs.2024.08.041",
+  "publisher": "Procedia Computer Science 241:308–315, publisher abstract",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "days": 2,
+  "window_h": 12,
+  "burial_cm": 15,
+  "glass_temp_drop_pct": 10.42,
+  "unburied_dew_relative_pct": 35,
+  "beaker_water_present": true,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

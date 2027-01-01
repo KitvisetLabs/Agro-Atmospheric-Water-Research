@@ -2900,3 +2900,12 @@ Four original machine evidence packets and two additional agricultural service p
 - [AW-M04JF](docs/AW_M04JF_KHOURY_STRASBOURG_PESTICIDE_SCOPE.md) — original_machine; Environmental Pollution 359:124564, indexed publisher abstract and methods; accepted null.
 - [AW-G03MS](docs/AW_G03MS_HOSSAIN_RICE_METER_COST_SCOPE.md) — special_applied_agriculture; Water 14(7):1056, §3.1 and §4.1; accepted null.
 - [AW-G03MT](docs/AW_G03MT_NESTEL_PANGOLA_ESTABLISHMENT_SCOPE.md) — special_applied_agriculture; Journal of Agricultural Science 62(2):179–186, indexed Cambridge extract; accepted null.
+
+### R249 — independent machine and applied agricultural source gates
+Four original machine evidence packets and two additional agricultural service packets, no duplication; separate evidence and acceptance null. R163/R226 corrections and all owner ethical links remain.
+- [AW-M01JT](docs/AW_M01JT_DHOFAR_SEASONAL_STORAGE_SCOPE.md) — original_machine; FogQuest project summary, 2009 update; accepted null.
+- [AW-M02JV](docs/AW_M02JV_CATUNDA_DATASET_TRIAL_SCOPE.md) — original_machine; Mendeley Data v1 DOI10.17632/npwbtntgtj.1; accepted null.
+- [AW-M03JZ](docs/AW_M03JZ_ISLAM_STILL_BEAKER_CONTROL.md) — original_machine; Procedia Computer Science 241:308–315, publisher abstract; accepted null.
+- [AW-M04JG](docs/AW_M04JG_MILLET_FOG_ION_MAX_SCOPE.md) — original_machine; Environmental Pollution 94(3):345–354, indexed author abstract PMID15093495; accepted null.
+- [AW-G03MU](docs/AW_G03MU_DOU_RICE_THEORETICAL_YIELD_SCOPE.md) — special_applied_agriculture; Agronomy 15(10):2372, §3.2.5 Table3 discussion; accepted null.
+- [AW-G03MV](docs/AW_G03MV_CHEN_PANGOLA_WATER_N_CONFOUND.md) — special_applied_agriculture; Taiwan Livestock Research 57(3):161–170 Table2 and Table6, Ministry of Agriculture PDF; accepted null.
