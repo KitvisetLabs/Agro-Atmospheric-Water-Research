@@ -1,0 +1,26 @@
+{
+  "id": "AW-M02KG",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Melvin M. Littrell (1990)",
+  "source": "https://patents.google.com/patent/US4892570A/en",
+  "publisher": "US patent US4892570A inventor disclosure",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "stated_wind_mph": 5,
+  "converted_wind_m_s": 2.2352,
+  "synthetic_hour_classes_mph": [
+    2,
+    5,
+    8
+  ],
+  "conditional_actuation_candidates": 2,
+  "actual_condensation_l": null,
+  "actual_wall_energy": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

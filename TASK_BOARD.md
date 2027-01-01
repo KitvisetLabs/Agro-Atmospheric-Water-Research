@@ -2555,3 +2555,12 @@ Four original machine source packets and two additional agricultural service pac
 - [AW-M04JQ](docs/AW_M04JQ_MUIR_FORMALDEHYDE_RANGE_SCOPE.md) — original_machine; Author abstract PubMed DOI10.1080/10473289.1991.10466822; accepted null.
 - [AW-G03NO](docs/AW_G03NO_PHILRICE_2014_REPORT_RAINFALL_DENOMINATOR.md) — special_applied_agriculture; PhilRice Rice R&D Highlights 2014 Table55 p138; accepted null.
 - [AW-G03NP](docs/AW_G03NP_QUEENSLAND_IRRIGATED_PANGOLA_OUTPUT_SCOPE.md) — special_applied_agriculture; Qld official annual report p75; accepted null.
+
+### R260 — independent machine and applied agricultural source gates
+Four original machine source packets and two additional agricultural service packets; separate evidence and acceptance null. R163/R226 corrections and owner ethics links remain. R254 Buu pF/bar discrepancy, R255 retrieval hold, R257 Ghoneim indexed discrepancy and R258 Khan credit conflict remain held. New R260 indexed Sheng Eq1 and Morshed yield discrepancy held pending visual verification.
+- [AW-M01KE](docs/AW_M01KE_ATACAMA_EDUCATIONAL_COLLECTOR_ALLOCATION.md) — original_machine; FogQuest Atacama Desert Center project chronology; accepted null.
+- [AW-M02KG](docs/AW_M02KG_LITTRELL_PATENT_WIND_ACTUATION_BOUNDARY.md) — original_machine; US patent US4892570A inventor disclosure; accepted null.
+- [AW-M03KK](docs/AW_M03KK_SHENG_AEROGEL_WATER_UPTAKE_DENOMINATOR.md) — original_machine; Cell Reports Sustainability DOI10.1016/j.crsus.2025.100574; accepted null.
+- [AW-M04JR](docs/AW_M04JR_MUNGER_URBAN_FOG_LEAD_LOWER_BOUND.md) — original_machine; Caltech author repository DOI10.1029/JC088iC09p05109; accepted null.
+- [AW-G03NQ](docs/AW_G03NQ_MORSHED_2010_RICE_YIELD_WATER_DISCREPANCY.md) — special_applied_agriculture; Bangladesh Agricultural University thesis abstract and Table4.3/4.4; accepted null.
+- [AW-G03NR](docs/AW_G03NR_LIU_PANGOLA_AGRIVOLTAIC_YIELD_SCOPE.md) — special_applied_agriculture; Taiwan TLRI Livestock Research 56(4):294–302 official indexed abstract; accepted null.
