@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "fc9e8c063f625eed0cb66fc386c090c0bab276c1",
-  "coverage": "1335 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "15bad24ad5151ee2f9e11ece7e91bd88d04d4e2e",
+  "coverage": "1341 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -16495,6 +16495,84 @@
       ],
       "scripts": [
         "scripts/aw_g03lb_salette_pangola_dry_event_depth.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01IX",
+      "program": "AW-M01",
+      "document": "docs/AW_M01IX_MTULENI_NAMIB_EVENT_DAY_SCOPE.md",
+      "records": [
+        "docs/aw_m01ix_mtuleni_namib_event_day_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01ix_mtuleni_namib_event_day_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02IZ",
+      "program": "AW-M02",
+      "document": "docs/AW_M02IZ_PHAN_VIETNAM_WINDOW_SEC.md",
+      "records": [
+        "docs/aw_m02iz_phan_vietnam_window_sec.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02iz_phan_vietnam_window_sec.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03JD",
+      "program": "AW-M03",
+      "document": "docs/AW_M03JD_SHAN_DAILY_WATER_SORBENT_MASS.md",
+      "records": [
+        "docs/aw_m03jd_shan_daily_water_sorbent_mass.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03jd_shan_daily_water_sorbent_mass.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04IK",
+      "program": "AW-M04",
+      "document": "docs/AW_M04IK_WANG_CANOPY_ACID_FLUX_SCOPE.md",
+      "records": [
+        "docs/aw_m04ik_wang_canopy_acid_flux_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04ik_wang_canopy_acid_flux_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03LC",
+      "program": "AW-G03",
+      "document": "docs/AW_G03LC_AKANDA_THABUA_RICE_ET_PERCOLATION.md",
+      "records": [
+        "docs/aw_g03lc_akanda_thabua_rice_et_percolation.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03lc_akanda_thabua_rice_et_percolation.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03LD",
+      "program": "AW-G03",
+      "document": "docs/AW_G03LD_LAREDO_PANGOLA_REGROWTH_EVENT.md",
+      "records": [
+        "docs/aw_g03ld_laredo_pangola_regrowth_event.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03ld_laredo_pangola_regrowth_event.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -46419,6 +46497,157 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01ix_mtuleni_namib_event_day_scope.json",
+      "blob": "f5860be368b6454b6b3c3e03773ec4783999de54",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "sites",
+        "record_days",
+        "fog_events",
+        "event_l_m2",
+        "reported_day_l_m2",
+        "recomputed_day_l_m2",
+        "wet_dry_klipneus",
+        "wet_dry_ratio",
+        "local_rate",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02iz_phan_vietnam_window_sec.json",
+      "blob": "07a53ea672b9cb0dee938dd186d8262d8269635d",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "source_window_h",
+        "water_l",
+        "energy_kwh",
+        "sec_kwh_l",
+        "mean_l_h",
+        "mean_kw",
+        "illustrative_usd_kwh",
+        "conditional_energy_usd_l",
+        "actual_full_day",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03jd_shan_daily_water_sorbent_mass.json",
+      "blob": "d76eaa69afec897106d3fafe6561104ba0822055",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "source_pdf",
+        "rh_pct",
+        "uptake_g_g",
+        "output_g_d",
+        "output_g_g_d",
+        "implied_sorbent_g",
+        "uptake_ratio",
+        "qualified_output",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04ik_wang_canopy_acid_flux_scope.json",
+      "blob": "ad5180ec4102b48bc1a37500ee3adee50c81b49b",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "site",
+        "abstract_mm_day",
+        "result_mm_day",
+        "result_teshio_mm_day",
+        "total_ion_flux_meq_m2_day",
+        "conditional_ion_meq_l_result",
+        "conditional_ion_meq_l_abstract",
+        "abstract_result_gap_mm",
+        "approved_catch",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03lc_akanda_thabua_rice_et_percolation.json",
+      "blob": "8d13a68710d0c4313b3ccf29cb2674cfa87bcb6d",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "study",
+        "et_mm_d",
+        "seep_perc_mm_d",
+        "sum_outer_mm_d",
+        "conditional_l_rai_d",
+        "actual_irrigation",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03ld_laredo_pangola_regrowth_event.json",
+      "blob": "ea3cef53a677e5ea3255aeb24d5a4ee53f70ee3f",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "primary_pdf",
+        "plot_m2",
+        "irrigation_equivalent_mm",
+        "conditional_plot_l",
+        "conditional_rai_l",
+        "pangola_regrowth_days",
+        "other_regrowth_days",
+        "actual_total_irrigation",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -50435,7 +50664,25 @@
     "scripts/aw_g03la_tomitaka_mae_klong_preparation.test.mjs": "b4193f1fb7d15581c5e478b6be92bf5c284ad69b",
     "docs/AW_G03LB_SALETTE_PANGOLA_DRY_EVENT_DEPTH.md": "8deee131f4dc46db427769c897efc952ab50a57d",
     "docs/aw_g03lb_salette_pangola_dry_event_depth.json": "330e9d2748847c91a24578590cfd7ba2d04e9e6b",
-    "scripts/aw_g03lb_salette_pangola_dry_event_depth.test.mjs": "00ff6b30148f5309aec9c1e5097b129a7d299542"
+    "scripts/aw_g03lb_salette_pangola_dry_event_depth.test.mjs": "00ff6b30148f5309aec9c1e5097b129a7d299542",
+    "docs/aw_m01ix_mtuleni_namib_event_day_scope.json": "f5860be368b6454b6b3c3e03773ec4783999de54",
+    "docs/AW_M01IX_MTULENI_NAMIB_EVENT_DAY_SCOPE.md": "3586a33d4c4936468dda3f514b363e8c956edb05",
+    "scripts/aw_m01ix_mtuleni_namib_event_day_scope.test.mjs": "c6399e6066d4503a99cf050c1cbae84e3845bbde",
+    "docs/aw_m02iz_phan_vietnam_window_sec.json": "07a53ea672b9cb0dee938dd186d8262d8269635d",
+    "docs/AW_M02IZ_PHAN_VIETNAM_WINDOW_SEC.md": "b88dd05a504f63fb2791ad8a366e968db5ade766",
+    "scripts/aw_m02iz_phan_vietnam_window_sec.test.mjs": "3d3909ac91d34145266cd7ff1a6b2d15a8938685",
+    "docs/aw_m03jd_shan_daily_water_sorbent_mass.json": "d76eaa69afec897106d3fafe6561104ba0822055",
+    "docs/AW_M03JD_SHAN_DAILY_WATER_SORBENT_MASS.md": "a4c8ec345377f8f8eefd30fd2a477156a48834fa",
+    "scripts/aw_m03jd_shan_daily_water_sorbent_mass.test.mjs": "3c2f4ca1795edc79bb96923b772e68304200c90b",
+    "docs/aw_m04ik_wang_canopy_acid_flux_scope.json": "ad5180ec4102b48bc1a37500ee3adee50c81b49b",
+    "docs/AW_M04IK_WANG_CANOPY_ACID_FLUX_SCOPE.md": "12961948b5cc93bed51f9adce80acb68e51cd599",
+    "scripts/aw_m04ik_wang_canopy_acid_flux_scope.test.mjs": "da203919b120908da40c4fcc0e49698e422ebd6a",
+    "docs/aw_g03lc_akanda_thabua_rice_et_percolation.json": "8d13a68710d0c4313b3ccf29cb2674cfa87bcb6d",
+    "docs/AW_G03LC_AKANDA_THABUA_RICE_ET_PERCOLATION.md": "900444495d7b9c822a9c7e9dc944b2c7b548c50c",
+    "scripts/aw_g03lc_akanda_thabua_rice_et_percolation.test.mjs": "2db292ad287a85f189de02d69eb98c848fed0d22",
+    "docs/aw_g03ld_laredo_pangola_regrowth_event.json": "ea3cef53a677e5ea3255aeb24d5a4ee53f70ee3f",
+    "docs/AW_G03LD_LAREDO_PANGOLA_REGROWTH_EVENT.md": "8d20a8abb87b6fadb9ccafd2b5ee5004ee59b91e",
+    "scripts/aw_g03ld_laredo_pangola_regrowth_event.test.mjs": "ede186c29d0553f823d4e26bfafa0b18a6133353"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -51481,5 +51728,18 @@
     "source": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/d07787b011623dc0c023ef5d077d63b0963b283f/research/integration/OWNER_PARAMI_NONCOERCION_DIGNITY_2027-01-01.md",
     "source_blob": "6f6b9339f39668272cf5b9a08bd70e0466ba65b1",
     "scope": "ethical method only; no exploitation, coercion, retaliation or supernatural acceptance"
+  },
+  "research_partition_r227": {
+    "original_machine": [
+      "AW-M01IX",
+      "AW-M02IZ",
+      "AW-M03JD",
+      "AW-M04IK"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03LC",
+      "AW-G03LD"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
 }
