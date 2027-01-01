@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "2db20f39db9d4deabd4811677177cfa032601cd4",
-  "coverage": "1269 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "2525f64366d75d7a9fda0ae1488f4b6ab8fa4161",
+  "coverage": "1275 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -15637,6 +15637,84 @@
       ],
       "scripts": [
         "scripts/aw_g03kf_tudsri_cp_pangola_harvest_window_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01IM",
+      "program": "AW-M01",
+      "document": "docs/AW_M01IM_YANG_SIMULATED_FOG_AREA_AND_INPUT_SCOPE.md",
+      "records": [
+        "docs/aw_m01im_yang_simulated_fog_area_and_input_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01im_yang_simulated_fog_area_and_input_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02IO",
+      "program": "AW-M02",
+      "document": "docs/AW_M02IO_FELLES_HUACHO_SAMPLE_COUNT_AND_COST_SCOPE.md",
+      "records": [
+        "docs/aw_m02io_felles_huacho_sample_count_and_cost_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02io_felles_huacho_sample_count_and_cost_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03IS",
+      "program": "AW-M03",
+      "document": "docs/AW_M03IS_GUO_LICL_VS_COMPOSITE_MASS_DENOMINATOR.md",
+      "records": [
+        "docs/aw_m03is_guo_licl_vs_composite_mass_denominator.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03is_guo_licl_vs_composite_mass_denominator.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04HZ",
+      "program": "AW-M04",
+      "document": "docs/AW_M04HZ_SASAKAWA_COARSE_AEROSOL_SAMPLING_SCOPE.md",
+      "records": [
+        "docs/aw_m04hz_sasakawa_coarse_aerosol_sampling_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04hz_sasakawa_coarse_aerosol_sampling_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03KG",
+      "program": "AW-G03",
+      "document": "docs/AW_G03KG_MIYAGAWA_RICE_SUPPLEMENTAL_AREA_AND_YIELD_SCOPE.md",
+      "records": [
+        "docs/aw_g03kg_miyagawa_rice_supplemental_area_and_yield_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03kg_miyagawa_rice_supplemental_area_and_yield_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03KH",
+      "program": "AW-G03",
+      "document": "docs/AW_G03KH_LAREDO_PANGOLA_INITIAL_REGROWTH_WATER_EQUIVALENT.md",
+      "records": [
+        "docs/aw_g03kh_laredo_pangola_initial_regrowth_water_equivalent.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03kh_laredo_pangola_initial_regrowth_water_equivalent.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -43844,6 +43922,171 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01im_yang_simulated_fog_area_and_input_scope.json",
+      "blob": "529deed08c91844c1d70257ef1b49184b1a0e26f",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "wedge_mg_h",
+        "round_mg_h",
+        "side_mm",
+        "area_m2",
+        "wedge_kg_m2_h",
+        "round_kg_m2_h",
+        "ratio",
+        "humidifier_nominal_ml_h",
+        "nominal_ratio",
+        "matched_supplied_fog_fraction",
+        "actual_wall_kwh_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02io_felles_huacho_sample_count_and_cost_scope.json",
+      "blob": "ca88b44fb8323d2d0fb65fb3cac936ca7718df4e",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "reported_month_ml",
+        "calendar_days",
+        "mean_ml_per_calendar_day",
+        "table2_mean_ml",
+        "n",
+        "conditional_table2_total_ml",
+        "table2_residual_ml",
+        "nominal_nine_per_day_count",
+        "reported_samples",
+        "construction_hydropanel_usd",
+        "construction_peltier_usd",
+        "conditional_cost_ratio",
+        "matched_wall_kwh_l",
+        "actual_lcow",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03is_guo_licl_vs_composite_mass_denominator.json",
+      "blob": "d149cc79dee5ede9416c4a6947c410c98be8be43",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "rh",
+        "g_water_g_licl",
+        "salt_normalized_ratio",
+        "illustrative_salt_mass_fraction",
+        "conditional_composite_kg_kg",
+        "max_sorbent_g_g",
+        "actual_finished_water_l",
+        "actual_salt_mass_fraction",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04hz_sasakawa_coarse_aerosol_sampling_scope.json",
+      "blob": "b45dd831fb48804cfc89f55a0ef03058d6bebfe2",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "fog_samples",
+        "fog_periods",
+        "average_samples_per_period",
+        "coarse_fog_cm3",
+        "coarse_no_fog_cm3",
+        "coarse_relative_decrease",
+        "fine_fog_cm3",
+        "fine_no_fog_cm3",
+        "fine_relative_increase",
+        "actual_water_treatment_clearance",
+        "independent_campaign_from_2005",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03kg_miyagawa_rice_supplemental_area_and_yield_scope.json",
+      "blob": "420da13a5ff21c9a1d283d6df156d0d601237c04",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "years_area",
+        "si_m2",
+        "survey_m2",
+        "area_pct",
+        "years_yield",
+        "without_g_m2",
+        "with_g_m2",
+        "difference_kg_rai",
+        "significant",
+        "actual_water_l",
+        "actual_awg_increment",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03kh_laredo_pangola_initial_regrowth_water_equivalent.json",
+      "blob": "9473c9f7e4785902dd1baeb2041fd49bd5218f0f",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "plot_m2",
+        "reported_initial_irrigation_equivalent_mm",
+        "conditional_plot_l",
+        "conditional_rai_l",
+        "pangola_regrowth_days",
+        "conditional_average_l_per_rai_day",
+        "actual_total_crop_water_l",
+        "actual_awg_crop_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -47662,7 +47905,25 @@
     "scripts/aw_g03ke_phormmard_rice_rain_and_irrigation_denominators.test.mjs": "0961d33749920e8ff971abd0ace69ffa67689949",
     "docs/aw_g03kf_tudsri_cp_pangola_harvest_window_scope.json": "b9ebc9f3fa08fb0c9a914e619fa3c283c85775bc",
     "docs/AW_G03KF_TUDSRI_CP_PANGOLA_HARVEST_WINDOW_SCOPE.md": "b8236103e4b5203a3c85065af73302212ded74e2",
-    "scripts/aw_g03kf_tudsri_cp_pangola_harvest_window_scope.test.mjs": "6ceeb5c11a19bcd3aae6cfe917606274d2976303"
+    "scripts/aw_g03kf_tudsri_cp_pangola_harvest_window_scope.test.mjs": "6ceeb5c11a19bcd3aae6cfe917606274d2976303",
+    "docs/aw_m01im_yang_simulated_fog_area_and_input_scope.json": "529deed08c91844c1d70257ef1b49184b1a0e26f",
+    "docs/AW_M01IM_YANG_SIMULATED_FOG_AREA_AND_INPUT_SCOPE.md": "6eeb2b7ab00bb95e2c2c4f5acf19e3bcdbb2a317",
+    "scripts/aw_m01im_yang_simulated_fog_area_and_input_scope.test.mjs": "bc2909cc0bc95e72f172031c015fa6b27a8f0d9a",
+    "docs/aw_m02io_felles_huacho_sample_count_and_cost_scope.json": "ca88b44fb8323d2d0fb65fb3cac936ca7718df4e",
+    "docs/AW_M02IO_FELLES_HUACHO_SAMPLE_COUNT_AND_COST_SCOPE.md": "19ca602de195dfc412851717efb8757d65413119",
+    "scripts/aw_m02io_felles_huacho_sample_count_and_cost_scope.test.mjs": "a045a3b0951a85edfb9acf2477514e63ea449beb",
+    "docs/aw_m03is_guo_licl_vs_composite_mass_denominator.json": "d149cc79dee5ede9416c4a6947c410c98be8be43",
+    "docs/AW_M03IS_GUO_LICL_VS_COMPOSITE_MASS_DENOMINATOR.md": "7ba9d6d5f34c6187bec81c6bdffb34d1680ed98e",
+    "scripts/aw_m03is_guo_licl_vs_composite_mass_denominator.test.mjs": "708364e0d4bca03b8c63021d6e6c54ec9daa35d4",
+    "docs/aw_m04hz_sasakawa_coarse_aerosol_sampling_scope.json": "b45dd831fb48804cfc89f55a0ef03058d6bebfe2",
+    "docs/AW_M04HZ_SASAKAWA_COARSE_AEROSOL_SAMPLING_SCOPE.md": "d9930e39c5d81ee9efcb13e54fa03442d43592ad",
+    "scripts/aw_m04hz_sasakawa_coarse_aerosol_sampling_scope.test.mjs": "e2fbeaa32ef14a2b045e22dc3a8ff0449e789e6d",
+    "docs/aw_g03kg_miyagawa_rice_supplemental_area_and_yield_scope.json": "420da13a5ff21c9a1d283d6df156d0d601237c04",
+    "docs/AW_G03KG_MIYAGAWA_RICE_SUPPLEMENTAL_AREA_AND_YIELD_SCOPE.md": "db3906e44ad064025cdaad104f174fb693ae389a",
+    "scripts/aw_g03kg_miyagawa_rice_supplemental_area_and_yield_scope.test.mjs": "ee36fcfa633df83cfa3956fe40d76f632e2c8077",
+    "docs/aw_g03kh_laredo_pangola_initial_regrowth_water_equivalent.json": "9473c9f7e4785902dd1baeb2041fd49bd5218f0f",
+    "docs/AW_G03KH_LAREDO_PANGOLA_INITIAL_REGROWTH_WATER_EQUIVALENT.md": "ae3847f3f35b352c65d5e534dcfbbe8323b2a78e",
+    "scripts/aw_g03kh_laredo_pangola_initial_regrowth_water_equivalent.test.mjs": "c4fc6359ae1c142e340c855bedb93606470e955f"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -48532,6 +48793,19 @@
     "special_applied_agriculture": [
       "AW-G03KE",
       "AW-G03KF"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r216": {
+    "original_machine": [
+      "AW-M01IM",
+      "AW-M02IO",
+      "AW-M03IS",
+      "AW-M04HZ"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03KG",
+      "AW-G03KH"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
