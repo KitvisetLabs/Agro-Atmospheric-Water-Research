@@ -1,0 +1,19 @@
+{
+  "id": "AW-G03KP",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "D. Pratchett, R.J. Jones, F.X. Syrch",
+  "source": "https://www.tropicalgrasslands.info/public/journals/4/Historic/Tropical%20Grasslands%20Journal%20archive/PDFs/Vol_25_1991/Vol_25_03_91_pp268_274.pdf#page=2",
+  "publisher": "Tropical Grasslands 25 (1991), pp268–274, p269",
+  "rights": "Copyrighted primary publication; independent factual arithmetic and citation only; no copied figures, tables or article text.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "block_count": 2,
+  "ha_per_block": 4,
+  "rain_threshold_mm": 25,
+  "l_per_rai_equivalent": 40000,
+  "l_per_ha_equivalent": 250000,
+  "conditional_l_all_blocks": 2000000,
+  "actual_irrigation_l": null,
+  "accepted": null
+}

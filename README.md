@@ -2301,3 +2301,12 @@ Four original machine evidence packets and two additional agricultural service p
 - [AW-M04IC](docs/AW_M04IC_SAIKH_AIRBORNE_MICROBE_DENOMINATOR_SCOPE.md) — original_machine; Applied and Environmental Microbiology 89(1):e01367-22 (2023), primary publisher results and Table2; accepted null.
 - [AW-G03KM](docs/AW_G03KM_HAEFELE_RICE_STRESS_TRIAL_DENOMINATORS.md) — special_applied_agriculture; Field Crops Research 98(1):39–51 (2006), author institution abstract https://researchoutput.csu.edu.au/en/publications/factors-affecting-rice-yield-and-fertilizer-response-in-rainfed-l/; accepted null.
 - [AW-G03KN](docs/AW_G03KN_DUNSMORE_PANGOLA_DRAINAGE_AND_ROTATION_CONTEXT.md) — special_applied_agriculture; Tropical Grasslands 3(2):117–121 (1969), primary pp117–118; accepted null.
+
+### R220 — independent machine and applied agricultural source gates
+Four original machine evidence packets and two additional agricultural service packets, no duplication; each retains separate evidence and acceptance null. R163 correction and historical discrepancies remain.
+- [AW-M01IQ](docs/AW_M01IQ_JING_FOG_AREAL_RATE.md) — original_machine; Chemical Engineering Journal 388 (2020), DOI:10.1016/j.cej.2020.124283; accepted null.
+- [AW-M02IS](docs/AW_M02IS_SANAYE_TEC_MODEL_ECONOMICS.md) — original_machine; Energy Reports 10 (2023), DOI:10.1016/j.egyr.2023.07.062, Tables 14–15; accepted null.
+- [AW-M03IW](docs/AW_M03IW_ZHANG_HYDROGEL_SCOPE.md) — original_machine; Advanced Materials 38 (2026), DOI:10.1002/adma.202522241; accepted null.
+- [AW-M04ID](docs/AW_M04ID_BRIDGES_CLOUD_CHEMISTRY_WINDOWS.md) — original_machine; Atmospheric Environment (2002), DOI:10.1016/S1352-2310(01)00388-0; accepted null.
+- [AW-G03KO](docs/AW_G03KO_PUTTHIDECH_SENA_PANEL_AREA.md) — special_applied_agriculture; Journal of Water and Land Development 69 (2026), DOI:10.24425/jwld.2026.158701, pp72–74; accepted null.
+- [AW-G03KP](docs/AW_G03KP_PRATCHETT_MIXED_PANGOLA_IRRIGATION.md) — special_applied_agriculture; Tropical Grasslands 25 (1991), pp268–274, p269; accepted null.

@@ -1,0 +1,22 @@
+{
+  "id": "AW-G03KO",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Anek Putthidech, Suwit Somsuphaprungyos, Sangtong Boonying, Salinun Boonmee",
+  "source": "https://wydawnictwo.pan.pl/index.php/jwld/article/download/1012/836#page=2",
+  "publisher": "Journal of Water and Land Development 69 (2026), DOI:10.24425/jwld.2026.158701, pp72–74",
+  "rights": "CC BY-NC-ND 4.0 source; factual numerical references only, no article adaptation or copied tables.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "farms": 215,
+  "start": 2016,
+  "end": 2023,
+  "farm_years": 1720,
+  "area_km2": 7.58,
+  "reported_ha": 758,
+  "reported_rai": 5909,
+  "calculated_rai": 4737.5,
+  "discrepancy_rai": 1171.5,
+  "actual_awg_service": null,
+  "accepted": null
+}

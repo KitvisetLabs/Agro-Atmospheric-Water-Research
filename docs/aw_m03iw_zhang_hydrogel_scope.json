@@ -1,0 +1,21 @@
+{
+  "id": "AW-M03IW",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Lvfei Zhang, Tao Yang, Yao Niu, Xingtao Xu, Mohamed H. Helal, Mahmoud M. Hessien, Yanbin Qiu, Yuanzhuo Zhong, Leqi Shen, Xinwu Ji, Meng An, Zeinhom M. El-Bahy, Jia-Han Zhang, Yingtang Zhou, Zhengtong Li",
+  "source": "https://doi.org/10.1002/adma.202522241",
+  "publisher": "Advanced Materials 38 (2026), DOI:10.1002/adma.202522241",
+  "rights": "Copyrighted primary publication; independent factual arithmetic and citation only; no copied figures, tables or article text.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "uptake_80pct_g_g": 3.18,
+  "uptake_30pct_g_g": 0.25,
+  "uptake_hours_30pct": 6,
+  "mean_g_g_h": 0.041666666666666664,
+  "evap_kg_m2_h": 2.89,
+  "desorption_pct": 76.63,
+  "day_l_m2": 1.51,
+  "conditional_equivalent_hours": 0.5224913494809689,
+  "tank_recovery": null,
+  "accepted": null
+}

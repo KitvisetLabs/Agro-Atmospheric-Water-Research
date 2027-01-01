@@ -1,0 +1,20 @@
+{
+  "id": "AW-M04ID",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "K.S. Bridges, T.J. Jickells, T.D. Davies, Z. Zeman, I. Hunova",
+  "source": "https://research-portal.uea.ac.uk/en/publications/aerosol-precipitation-and-cloud-water-chemistry-observations-on-t/",
+  "publisher": "Atmospheric Environment (2002), DOI:10.1016/S1352-2310(01)00388-0",
+  "rights": "Copyrighted primary publication; independent factual arithmetic and citation only; no copied figures, tables or article text.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "elevation_m": 740,
+  "first_label": "March 1995–1996",
+  "second_label": "November 1996–March 1997",
+  "conditional_first_months": 13,
+  "second_calendar_labels": 5,
+  "conditional_gap_labels": 7,
+  "conditional_full_labels": 25,
+  "actual_sampling_frequency": null,
+  "accepted": null
+}
