@@ -1,0 +1,20 @@
+{
+  "id": "AW-M04IM",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Tatiana Vásquez Morera, Rosa Alfaro Solís, José Pablo Sibaja Brenes, Germain Esquivel Hernández and Juan Valdés González",
+  "source": "https://www.revistas.una.ac.cr/index.php/uniciencia/article/view/3862",
+  "publisher": "Uniciencia 26(1–2), 2012, rain/fog ion comparison",
+  "rights": "Publisher marks CC BY-NC-ND 4.0; citation and independent factual arithmetic only, no adapted text or dataset.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "rain_min_ueq_l": 0.54,
+  "rain_max_ueq_l": 101,
+  "fog_min_ueq_l": 1,
+  "fog_max_ueq_l": 93,
+  "rain_range_width": 100.46,
+  "fog_range_width": 92,
+  "same_species_pair": null,
+  "total_ions": null,
+  "accepted": null
+}

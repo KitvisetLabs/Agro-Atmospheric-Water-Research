@@ -1,0 +1,23 @@
+{
+  "id": "AW-G03LH",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Luis G. Novoa R.",
+  "source": "https://www.engormix.com/ganaderia/pasturas-tropicales/evapotranspiracion-etpc-pasto-pangola_a44642/",
+  "publisher": "Engormix 2020, author retrospective of 1990 UCV experiment, Tables24–25",
+  "rights": "Citation and independent factual arithmetic only; original thesis and license not verified.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "dry_peak_mm_day": 8.7,
+  "rainy_peak_mm_day": 6,
+  "liters_rai_mm": 1600,
+  "dry_conditional_l_rai_day": 13920,
+  "rainy_conditional_l_rai_day": 9600,
+  "regimen56_mm": 142,
+  "reported_relative_excess": 0.2,
+  "conditional_regimen70_mm": 118.33333333333334,
+  "conditional_difference_mm": 23.666666666666657,
+  "actual_regimen70_mm": null,
+  "actual_local_demand": null,
+  "accepted": null
+}

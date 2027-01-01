@@ -2720,3 +2720,12 @@ Four original machine evidence packets and two additional agricultural service p
 - [AW-M04IL](docs/AW_M04IL_QIAN_SMALL_DROPLET_PH_SCOPE.md) — original_machine; Journal of Meteorological Society of Japan 70(2),711–722 (1992); accepted null.
 - [AW-G03LE](docs/AW_G03LE_PRABNAKORN_MUN_RICE_BALANCE.md) — special_applied_agriculture; World Irrigation Forum 2016 W.2.2.24, Table6; accepted null.
 - [AW-G03LF](docs/AW_G03LF_SANTOS_PANGOLA_REFERENCE_ET.md) — special_applied_agriculture; Engenharia Agrícola28(1), Mar2008; Results; accepted null.
+
+### R229 — independent machine and applied agricultural source gates
+Four original machine evidence packets and two additional agricultural service packets, no duplication; separate evidence and acceptance null. R163/R226 corrections and existing owner ethical links remain.
+- [AW-M01IZ](docs/AW_M01IZ_EC_FOG_HARDWARE_AREA.md) — original_machine; EC research report printed p102; accepted null.
+- [AW-M02JB](docs/AW_M02JB_MARLOG_PROTOTYPE_ENERGY_RATE.md) — original_machine; MARLOG 2025 14(1), performance comparison; accepted null.
+- [AW-M03JF](docs/AW_M03JF_SORPTION_CORRECTION_UNIT_AUDIT.md) — original_machine; Nature Water author correction, DOI 10.1038/s44221-023-00150-0; accepted null.
+- [AW-M04IM](docs/AW_M04IM_COSTA_RICA_IONS_RANGE_SCOPE.md) — original_machine; Uniciencia 26(1–2), 2012, rain/fog ion comparison; accepted null.
+- [AW-G03LG](docs/AW_G03LG_CHANTHABURI_RICE_AWD_BASELINE.md) — special_applied_agriculture; Atlantis Press DOI 10.2991/absr.k.210609.035, pp221–222 Tables1–4; accepted null.
+- [AW-G03LH](docs/AW_G03LH_PANGOLA_NOVOA_ET_PRIMARY_RETROSPECTIVE.md) — special_applied_agriculture; Engormix 2020, author retrospective of 1990 UCV experiment, Tables24–25; accepted null.

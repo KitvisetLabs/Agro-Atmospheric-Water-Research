@@ -1,0 +1,20 @@
+{
+  "id": "AW-M02JB",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Baioumi, Hanafy and ElGamal",
+  "source": "https://apc.aast.edu/ojs/index.php/MARLOG/article/view/MARLOG.2025.14.1.51",
+  "publisher": "MARLOG 2025 14(1), performance comparison",
+  "rights": "Citation and arithmetic only, no redistribution.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "prototype_l_h": 2.1,
+  "prototype_kwh_l": 0.73,
+  "conditional_kw": 1.533,
+  "comparison_l_h_max": 1.78,
+  "ratio": 1.1797752808988764,
+  "example_usd_kwh": 0.1,
+  "energy_only_usd_l": 0.073,
+  "lcow": null,
+  "accepted": null
+}

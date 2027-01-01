@@ -1,0 +1,30 @@
+{
+  "id": "AW-G03LG",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Bancha Wiangsamut, Manoch Koolpluksee, Chaiwat Makornpas and Maria Evangeline L. Wiangsamut",
+  "source": "https://www.atlantis-press.com/article/125957654.pdf#page=3",
+  "publisher": "Atlantis Press DOI 10.2991/absr.k.210609.035, pp221–222 Tables1–4",
+  "rights": "CC BY-NC 4.0; citation and independent factual arithmetic only.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "cf_m3_ha": 11796,
+  "awd10_m3_ha": 6686,
+  "awd20_m3_ha": 3081,
+  "cf_kg_ha": 6430,
+  "awd10_kg_ha": 6530,
+  "awd20_kg_ha": 5880,
+  "ratio_means_l_kg": [
+    1834.5256609642302,
+    1023.8897396630935,
+    523.9795918367347
+  ],
+  "printed_awd10_l_kg": 1044,
+  "printed_awd20_l_kg": 525,
+  "water_difference_l_rai": 817600,
+  "yield_ratio": 1.015552099533437,
+  "water_saving": 0.4331976941336046,
+  "awd20_yield_decline": 0.08553654743390357,
+  "aw_qualified_delivery": null,
+  "accepted": null
+}
