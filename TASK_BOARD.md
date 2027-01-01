@@ -2256,5 +2256,5 @@ Four original machine evidence packets and two additional agricultural service p
 - [AW-M02IY](docs/AW_M02IY_BRANNSTROM_MIMIR_DAY_DENOMINATOR.md) — original_machine; Luleå MSc thesis 2009:037 CIV, §11.9 Fig109/Table20; accepted null.
 - [AW-M03JC](docs/AW_M03JC_BRASSARD_CARBON_PRESSURE_SCOPE.md) — original_machine; Advanced Sustainable Systems 8(1),2300309 (2024); accepted null.
 - [AW-M04IJ](docs/AW_M04IJ_YUE_SEA_FOG_MEAN_RATIO.md) — original_machine; Advances in Atmospheric Sciences 31(3),624–636 (2014), §3.1 Eq2; accepted null.
-- [AW-G03L0](docs/AW_G03L0_TOMITAKA_MAE_KLONG_PREPARATION.md) — special_applied_agriculture; JICA Technical Report MK-1 (March 1985), abstract ix–xi; accepted null.
-- [AW-G03L1](docs/AW_G03L1_SALETTE_PANGOLA_DRY_EVENT_DEPTH.md) — special_applied_agriculture; Les effets d’épandages d’azote importants et répétés sur Digitaria decumbens, printed pp136–138, trial1963–64; accepted null.
+- [AW-G03LA](docs/AW_G03LA_TOMITAKA_MAE_KLONG_PREPARATION.md) — special_applied_agriculture; JICA Technical Report MK-1 (March 1985), abstract ix–xi; accepted null.
+- [AW-G03LB](docs/AW_G03LB_SALETTE_PANGOLA_DRY_EVENT_DEPTH.md) — special_applied_agriculture; Les effets d’épandages d’azote importants et répétés sur Digitaria decumbens, printed pp136–138, trial1963–64; accepted null.

@@ -1,4 +1,4 @@
-# AW-G03L1 — SALETTE PANGOLA DRY EVENT DEPTH
+# AW-G03LB — SALETTE PANGOLA DRY EVENT DEPTH
 
 Research-owner: Kanutsanan Pongpanna | Source scope, not local validation.
 
@@ -8,6 +8,6 @@ Research-owner: Kanutsanan Pongpanna | Source scope, not local validation.
 
 Direct Pangola field trial Guadeloupe1963, dry-season gross irrigation about30mm per10days, conditional48,000L/rai/event or4,800L/rai/day periodic mean, not ET or Thai deficit. Annual rain1700 vs reference1300mm, actual event ledger absent. Plot6×6m, harvested inner4×4m=44.44% area, five reps; harvest denominator differs from irrigation plot. No transfer of nutrient regime or irrigation prescription. Next local Pangola crop-stage soil/rain qualification.
 
-**Reproduce:** [record](aw_g03l1_salette_pangola_dry_event_depth.json), [test](../scripts/aw_g03l1_salette_pangola_dry_event_depth.test.mjs). `node --test scripts/aw_g03l1_salette_pangola_dry_event_depth.test.mjs`.
+**Reproduce:** [record](aw_g03lb_salette_pangola_dry_event_depth.json), [test](../scripts/aw_g03lb_salette_pangola_dry_event_depth.test.mjs). `node --test scripts/aw_g03lb_salette_pangola_dry_event_depth.test.mjs`.
 
 **Handoff:** [all-16](OWNER_ALL16_SCALABLE_RESEARCH_DIRECTIVE_2026-12-31.md), [ethical autonomy](OWNER_PARAMI_BREATH_RESTRAINT_AUTONOMY_2027-01-01.md), [ethical non-harm](OWNER_PARAMI_RESTRAINT_PEACE_2027-01-01.md), [machine-first](OWNER_SCOPE_MACHINE_FIRST.md), [Pangola/rice every cycle](AWG_PANGOLA_RICE_EVERY_CYCLE_2026-12-31.md), [marginal service](AW_G03EK_MARGINAL_ELIGIBLE_FIELD_DELIVERY.md). No actual qualified water, potability, delivery or LCOW.
