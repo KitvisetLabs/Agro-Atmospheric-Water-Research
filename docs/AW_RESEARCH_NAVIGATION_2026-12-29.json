@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "952b104f29f237b182a273ff0e0b2e3d50237fcd",
-  "coverage": "1329 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "7a9a772868d323d81449a19d9e640504e16b8e0b",
+  "coverage": "1335 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -16417,6 +16417,84 @@
       ],
       "scripts": [
         "scripts/aw_g03kz_abraha_mixed_grass_event_depth.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01IW",
+      "program": "AW-M01",
+      "document": "docs/AW_M01IW_AZAD_BARLEY_AWN_FOG_AREA.md",
+      "records": [
+        "docs/aw_m01iw_azad_barley_awn_fog_area.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01iw_azad_barley_awn_fog_area.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02IY",
+      "program": "AW-M02",
+      "document": "docs/AW_M02IY_BRANNSTROM_MIMIR_DAY_DENOMINATOR.md",
+      "records": [
+        "docs/aw_m02iy_brannstrom_mimir_day_denominator.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02iy_brannstrom_mimir_day_denominator.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03JC",
+      "program": "AW-M03",
+      "document": "docs/AW_M03JC_BRASSARD_CARBON_PRESSURE_SCOPE.md",
+      "records": [
+        "docs/aw_m03jc_brassard_carbon_pressure_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03jc_brassard_carbon_pressure_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04IJ",
+      "program": "AW-M04",
+      "document": "docs/AW_M04IJ_YUE_SEA_FOG_MEAN_RATIO.md",
+      "records": [
+        "docs/aw_m04ij_yue_sea_fog_mean_ratio.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04ij_yue_sea_fog_mean_ratio.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03L0",
+      "program": "AW-G03",
+      "document": "docs/AW_G03L0_TOMITAKA_MAE_KLONG_PREPARATION.md",
+      "records": [
+        "docs/aw_g03l0_tomitaka_mae_klong_preparation.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03l0_tomitaka_mae_klong_preparation.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03L1",
+      "program": "AW-G03",
+      "document": "docs/AW_G03L1_SALETTE_PANGOLA_DRY_EVENT_DEPTH.md",
+      "records": [
+        "docs/aw_g03l1_salette_pangola_dry_event_depth.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03l1_salette_pangola_dry_event_depth.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -46175,6 +46253,172 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01iw_azad_barley_awn_fog_area.json",
+      "blob": "013571d270ca328831a4e5e5c93167b4e3183f45",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "abstract",
+        "water_ug_cm2",
+        "spread_ug_cm2",
+        "window_min",
+        "conditional_g_m2_h",
+        "conditional_spread_g_m2_h",
+        "adv_deg",
+        "rec_deg",
+        "angle_diff_deg",
+        "field_rate",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02iy_brannstrom_mimir_day_denominator.json",
+      "blob": "8e31cb52f0ae045c558d74a707e90c099dea2d0e",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "test_h",
+        "reported_l",
+        "reported_power_kw",
+        "tariff_usd_kwh",
+        "reported_estimated_cost_usd_l",
+        "day_assumption_h",
+        "conditional_day_sec",
+        "conditional_day_cost",
+        "conditional_run_sec",
+        "conditional_run_cost",
+        "confirmed_test_volume_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03jc_brassard_carbon_pressure_scope.json",
+      "blob": "59d7eb0f9455cb8b81ea8b1e1bffb3d87d01c137",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "old_gg",
+        "new_gg",
+        "abstract_old_rel_pressure_pct",
+        "conclusion_old_rel_pressure_pct",
+        "new_rel_pressure_pct",
+        "conditional_ratio",
+        "delta_gg",
+        "matched_pressure_old",
+        "condensed_water",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04ij_yue_sea_fog_mean_ratio.json",
+      "blob": "7b2ff2f1783f4ace5fb3d0ed6b55142868b9b28d",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "primary_pdf",
+        "samples",
+        "cases",
+        "cation_ueq_l",
+        "anion_ueq_l",
+        "reported_mean_ratio",
+        "reported_mean_balance_pct",
+        "ratio_of_means",
+        "balance_of_means_pct",
+        "ph_range",
+        "qualified_tank",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03l0_tomitaka_mae_klong_preparation.json",
+      "blob": "591a9b010ee3decd88252eca7fd3fb473a24337f",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "area_ha",
+        "preparation_mm",
+        "post_preparation_mm",
+        "post_days",
+        "rain_mm",
+        "season_irrigation_mm",
+        "difference_mm",
+        "conditional_difference_l_rai",
+        "postirrigation_total_daily_mm",
+        "reported_daily_mm",
+        "awg_delivery",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03l1_salette_pangola_dry_event_depth.json",
+      "blob": "ca9d1b7c9ba6a0d23c342b6bb4b0b72d313c0e0b",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "irrigation_event_mm",
+        "cadence_days",
+        "conditional_event_l_rai",
+        "conditional_average_l_rai_day",
+        "annual_rain_actual_mm",
+        "annual_rain_reference_mm",
+        "plot_side_m",
+        "harvest_side_m",
+        "harvest_plot_area_fraction",
+        "replicates",
+        "actual_irrigation_event_count",
+        "local_awg_supply",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -50173,7 +50417,25 @@
     "scripts/aw_g03ky_chaengpui_rice_total_vs_irrigation.test.mjs": "5268556505915b66372907ccb462d12339285f19",
     "docs/aw_g03kz_abraha_mixed_grass_event_depth.json": "59a55bb73405ba87ad491d247b1cf8df1d9b7b6e",
     "docs/AW_G03KZ_ABRAHA_MIXED_GRASS_EVENT_DEPTH.md": "c0f6d1eadc41c206dda123dd84f5907961e95211",
-    "scripts/aw_g03kz_abraha_mixed_grass_event_depth.test.mjs": "a88ec9ab08a5116fb7b83e19df50e438c04c5a98"
+    "scripts/aw_g03kz_abraha_mixed_grass_event_depth.test.mjs": "a88ec9ab08a5116fb7b83e19df50e438c04c5a98",
+    "docs/aw_m01iw_azad_barley_awn_fog_area.json": "013571d270ca328831a4e5e5c93167b4e3183f45",
+    "docs/AW_M01IW_AZAD_BARLEY_AWN_FOG_AREA.md": "f301d9cf4950e31aded136dba1ef2ef6c2964cb7",
+    "scripts/aw_m01iw_azad_barley_awn_fog_area.test.mjs": "15a985eb85677f4de4c3d4c471bd9cc1f316bb4f",
+    "docs/aw_m02iy_brannstrom_mimir_day_denominator.json": "8e31cb52f0ae045c558d74a707e90c099dea2d0e",
+    "docs/AW_M02IY_BRANNSTROM_MIMIR_DAY_DENOMINATOR.md": "cb97ba6ce89621a3d507f28f39228f4ebe5a276b",
+    "scripts/aw_m02iy_brannstrom_mimir_day_denominator.test.mjs": "759a7a99afbad194a09a30d5d63da394a1311045",
+    "docs/aw_m03jc_brassard_carbon_pressure_scope.json": "59d7eb0f9455cb8b81ea8b1e1bffb3d87d01c137",
+    "docs/AW_M03JC_BRASSARD_CARBON_PRESSURE_SCOPE.md": "e8b0cd52a463965f1bab7a0afea2f412b239cdf5",
+    "scripts/aw_m03jc_brassard_carbon_pressure_scope.test.mjs": "72b6be0f855b1200e8ecbd3d07b8abd9f8e95d71",
+    "docs/aw_m04ij_yue_sea_fog_mean_ratio.json": "7b2ff2f1783f4ace5fb3d0ed6b55142868b9b28d",
+    "docs/AW_M04IJ_YUE_SEA_FOG_MEAN_RATIO.md": "9663c6a1fac59ce1dd6b76ab0e587d8e86069bbf",
+    "scripts/aw_m04ij_yue_sea_fog_mean_ratio.test.mjs": "a8d80893abdf51235fb344944a4c2a9fe452eb89",
+    "docs/aw_g03l0_tomitaka_mae_klong_preparation.json": "591a9b010ee3decd88252eca7fd3fb473a24337f",
+    "docs/AW_G03L0_TOMITAKA_MAE_KLONG_PREPARATION.md": "94ab6c39aa347ae1adc5bdd90270fb0eda214908",
+    "scripts/aw_g03l0_tomitaka_mae_klong_preparation.test.mjs": "1c6199ec806b1ace1365719f0211a684b660f263",
+    "docs/aw_g03l1_salette_pangola_dry_event_depth.json": "ca9d1b7c9ba6a0d23c342b6bb4b0b72d313c0e0b",
+    "docs/AW_G03L1_SALETTE_PANGOLA_DRY_EVENT_DEPTH.md": "d3b440fa2f253cfa246d705ff4e80caa49083d1f",
+    "scripts/aw_g03l1_salette_pangola_dry_event_depth.test.mjs": "1df5605a58e7c36494a8ec26063cdf3a793999b0"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -51187,5 +51449,18 @@
     "source": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/6ec8b03a1b4c277658fea4e40bb7bc42df782090/research/integration/OWNER_PARAMI_BREATH_RESTRAINT_AUTONOMY_2027-01-01.md",
     "source_blob": "c684992023fa280b29cbef277fa3568acf5f894c",
     "scope": "ethical method only; no supernatural reward/rank or acceptance"
+  },
+  "research_partition_r226": {
+    "original_machine": [
+      "AW-M01IW",
+      "AW-M02IY",
+      "AW-M03JC",
+      "AW-M04IJ"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03L0",
+      "AW-G03L1"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
 }
