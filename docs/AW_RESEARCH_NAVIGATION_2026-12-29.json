@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "513933a36cb4f51b977d52e93e4e762358a276b0",
-  "coverage": "1677 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "42586e7f719ebeee66f3da044fc447545d3372ee",
+  "coverage": "1683 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -20941,6 +20941,84 @@
       ],
       "scripts": [
         "scripts/aw_g03pl_pangola_irrigation_nutrient_identity.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01LC",
+      "program": "AW-M01",
+      "document": "docs/AW_M01LC_Pathivara_November_Denominator_Hold.md",
+      "records": [
+        "docs/aw_m01lc_pathivara_november_denominator_hold.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01lc_pathivara_november_denominator_hold.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02LE",
+      "program": "AW-M02",
+      "document": "docs/AW_M02LE_Tank_Level_Stop_Energy_Boundary.md",
+      "records": [
+        "docs/aw_m02le_tank_level_stop_energy_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02le_tank_level_stop_energy_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03LI",
+      "program": "AW-M03",
+      "document": "docs/AW_M03LI_Field_Cycle_Dry_Mass_Inference.md",
+      "records": [
+        "docs/aw_m03li_field_cycle_dry_mass_inference.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03li_field_cycle_dry_mass_inference.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04KP",
+      "program": "AW-M04",
+      "document": "docs/AW_M04KP_Rural_Fog_Ionic_Scope_PH_Hold.md",
+      "records": [
+        "docs/aw_m04kp_rural_fog_ionic_scope_ph_hold.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04kp_rural_fog_ionic_scope_ph_hold.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03PM",
+      "program": "AW-G03",
+      "document": "docs/AW_G03PM_Rice_Arsenic_Load_Unit_Conversion.md",
+      "records": [
+        "docs/aw_g03pm_rice_arsenic_load_unit_conversion.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03pm_rice_arsenic_load_unit_conversion.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03PN",
+      "program": "AW-G03",
+      "document": "docs/AW_G03PN_Thai_Forage_Waterlogging_Cultivar_Scope.md",
+      "records": [
+        "docs/aw_g03pn_thai_forage_waterlogging_cultivar_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03pn_thai_forage_waterlogging_cultivar_scope.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -60501,6 +60579,193 @@
         "actual_lcow"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01lc_pathivara_november_denominator_hold.json",
+      "blob": "2f39ec358faccb8cf4226829d6bcc19d1326b00a",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "nov_daily_l",
+        "nov_monthly_p105_l",
+        "nov_monthly_p107_l",
+        "p105_total_l",
+        "p107_total_l",
+        "total_discrepancy",
+        "conditional_day12_l",
+        "conditional_day30_l",
+        "zero_months_printed",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02le_tank_level_stop_energy_boundary.json",
+      "blob": "ba3576e187dffb11c79ca5f783b7d08a323f2ce3",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "fictional_hours",
+        "running_hours",
+        "standby_hours",
+        "run_kW",
+        "standby_kW",
+        "fictional_collected_l",
+        "run_kwh",
+        "standby_kwh",
+        "wall_proxy_kwh",
+        "run_only_kwh_l",
+        "wall_proxy_kwh_l",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03li_field_cycle_dry_mass_inference.json",
+      "blob": "ff637746d7ef19b94532182667c146be9d17a66f",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "first_day_uptake_kg_kg",
+        "first_day_liquid_g",
+        "reported_capture_fraction",
+        "conditional_capture_g",
+        "conditional_dry_g",
+        "reported_dates_days",
+        "first_date_day",
+        "first_date_month",
+        "last_date_day",
+        "last_date_month",
+        "calendar_span_days",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04kp_rural_fog_ionic_scope_ph_hold.json",
+      "blob": "050ed90cf92b2ef34beb4504fb9e04151a539db0",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "sample_days",
+        "calendar_days",
+        "ph",
+        "mean_ph",
+        "ammonium_pct",
+        "sulfate_pct",
+        "combined_pct",
+        "conditional_hplus_ratio",
+        "alkaline_wording_hold",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03pm_rice_arsenic_load_unit_conversion.json",
+      "blob": "cc0e04ea6b246e249526c987dd65ef798644a095",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "groundwater_mg_l",
+        "irrigation_depth_mm",
+        "hectare_m2",
+        "conditional_volume_l",
+        "estimated_load_kg_ha",
+        "field_actual",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03pn_thai_forage_waterlogging_cultivar_scope.json",
+      "blob": "4c161e513693d191563e85cedb88433115b2eb90",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "sites",
+        "study_years",
+        "reported_annual_rain_mm",
+        "conditional_rain_l_ha",
+        "pan_max_wet_season_dm_gt_kg_ha",
+        "window_months",
+        "conditional_monthly_avg_gt_dm_kg_ha",
+        "jarra_species",
+        "pangola_transfer",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -65543,7 +65808,25 @@
     "scripts/aw_g03pk_rice_irrigation_arsenic_soil_scope.test.mjs": "a1d7de88c448d7c7f49b3b2b83bb112ce4e64bdb",
     "docs/aw_g03pl_pangola_irrigation_nutrient_identity.json": "7867b668435610366127307e0fe3d9e34c14e846",
     "docs/AW_G03PL_Pangola_Irrigation_Nutrient_Identity.md": "c822ebd0614b674ed5840ab19fc00a13be687de4",
-    "scripts/aw_g03pl_pangola_irrigation_nutrient_identity.test.mjs": "dfc9e64478d7990394354941a59f4a84cdc60ed3"
+    "scripts/aw_g03pl_pangola_irrigation_nutrient_identity.test.mjs": "dfc9e64478d7990394354941a59f4a84cdc60ed3",
+    "docs/aw_m01lc_pathivara_november_denominator_hold.json": "2f39ec358faccb8cf4226829d6bcc19d1326b00a",
+    "docs/AW_M01LC_Pathivara_November_Denominator_Hold.md": "c733f7748e29e5401c96a950632334f84c129ac0",
+    "scripts/aw_m01lc_pathivara_november_denominator_hold.test.mjs": "e0dc48db9f57e931c923f47458358bf72e03dbbd",
+    "docs/aw_m02le_tank_level_stop_energy_boundary.json": "ba3576e187dffb11c79ca5f783b7d08a323f2ce3",
+    "docs/AW_M02LE_Tank_Level_Stop_Energy_Boundary.md": "7c1290427838a02d2fb48a653e756fc57b6b5f70",
+    "scripts/aw_m02le_tank_level_stop_energy_boundary.test.mjs": "fa04275a34eb91ea75d3b843a8fb9db496a32591",
+    "docs/aw_m03li_field_cycle_dry_mass_inference.json": "ff637746d7ef19b94532182667c146be9d17a66f",
+    "docs/AW_M03LI_Field_Cycle_Dry_Mass_Inference.md": "dcad51027d5b23e68becedecd5a44c2bb39e020f",
+    "scripts/aw_m03li_field_cycle_dry_mass_inference.test.mjs": "b59e2f1ff6bbfb1dc4c701e2b5fe8ee9984de26b",
+    "docs/aw_m04kp_rural_fog_ionic_scope_ph_hold.json": "050ed90cf92b2ef34beb4504fb9e04151a539db0",
+    "docs/AW_M04KP_Rural_Fog_Ionic_Scope_PH_Hold.md": "e1e93f954a76da554c112f051078adad94a37e61",
+    "scripts/aw_m04kp_rural_fog_ionic_scope_ph_hold.test.mjs": "28098889dd1d4d932d4a3cd48e49020139252fd2",
+    "docs/aw_g03pm_rice_arsenic_load_unit_conversion.json": "cc0e04ea6b246e249526c987dd65ef798644a095",
+    "docs/AW_G03PM_Rice_Arsenic_Load_Unit_Conversion.md": "0627d6c54e673d3ac98ff27914d81e15f5739206",
+    "scripts/aw_g03pm_rice_arsenic_load_unit_conversion.test.mjs": "22b1b354dcc57391c44a38ea539f11d93e7b10f1",
+    "docs/aw_g03pn_thai_forage_waterlogging_cultivar_scope.json": "4c161e513693d191563e85cedb88433115b2eb90",
+    "docs/AW_G03PN_Thai_Forage_Waterlogging_Cultivar_Scope.md": "17d30cacc7f0ff65e1665ea9c075ad8e0bf45d23",
+    "scripts/aw_g03pn_thai_forage_waterlogging_cultivar_scope.test.mjs": "74f9b2265b4ae572fdcb804d68e566e05b9269c4"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -67328,6 +67611,19 @@
     "special_applied_agriculture": [
       "AW-G03PK",
       "AW-G03PL"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r284": {
+    "original_machine": [
+      "AW-M01LC",
+      "AW-M02LE",
+      "AW-M03LI",
+      "AW-M04KP"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03PM",
+      "AW-G03PN"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
