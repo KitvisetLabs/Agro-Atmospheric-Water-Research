@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "42586e7f719ebeee66f3da044fc447545d3372ee",
-  "coverage": "1683 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "898d702adf77ad59528a957973d5b8c06ef68b13",
+  "coverage": "1689 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -21019,6 +21019,84 @@
       ],
       "scripts": [
         "scripts/aw_g03pn_thai_forage_waterlogging_cultivar_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01LD",
+      "program": "AW-M01",
+      "document": "docs/AW_M01LD_Fog_Sampler_Capture_Upper_Bound.md",
+      "records": [
+        "docs/aw_m01ld_fog_sampler_capture_upper_bound.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01ld_fog_sampler_capture_upper_bound.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02LF",
+      "program": "AW-M02",
+      "document": "docs/AW_M02LF_Prior_Art_Priming_Inventory_Cost.md",
+      "records": [
+        "docs/aw_m02lf_prior_art_priming_inventory_cost.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02lf_prior_art_priming_inventory_cost.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03LJ",
+      "program": "AW-M03",
+      "document": "docs/AW_M03LJ_Aerogel_Release_Window_Denominator.md",
+      "records": [
+        "docs/aw_m03lj_aerogel_release_window_denominator.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03lj_aerogel_release_window_denominator.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04KQ",
+      "program": "AW-M04",
+      "document": "docs/AW_M04KQ_Baton_Rouge_Molar_Trace_Conversion.md",
+      "records": [
+        "docs/aw_m04kq_baton_rouge_molar_trace_conversion.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04kq_baton_rouge_molar_trace_conversion.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03PO",
+      "program": "AW-G03",
+      "document": "docs/AW_G03PO_Rice_Residual_Season_Outcome_Sign_Hold.md",
+      "records": [
+        "docs/aw_g03po_rice_residual_season_outcome_sign_hold.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03po_rice_residual_season_outcome_sign_hold.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03PP",
+      "program": "AW-G03",
+      "document": "docs/AW_G03PP_Pangola_Rainfed_Cohort_Coverage.md",
+      "records": [
+        "docs/aw_g03pp_pangola_rainfed_cohort_coverage.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03pp_pangola_rainfed_cohort_coverage.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -60766,6 +60844,189 @@
         "actual_lcow"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01ld_fog_sampler_capture_upper_bound.json",
+      "blob": "fa125f05b6a4a1037c60d8fb6a377a637799f979",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "typical_lwc_g_m3",
+        "sampling_flow_m3_min",
+        "fictional_duration_min",
+        "air_water_upper_g",
+        "analysis_min_ml",
+        "conditional_capture_fraction",
+        "median_size_cut_um",
+        "size_cut_uncertainty",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02lf_prior_art_priming_inventory_cost.json",
+      "blob": "e4cffd1d38fdf3c3b4cac0ecb9ecb442f4529e18",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "reported_prior_art_priming_l",
+        "fictional_new_condensate_l",
+        "fictional_combined_l",
+        "atmospheric_fraction",
+        "fictional_energy_kwh",
+        "gross_mixed_kwh_l",
+        "condensate_kwh_l",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03lj_aerogel_release_window_denominator.json",
+      "blob": "e0d98045fa65650a776e3d25c51fe47783cd8061",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "rh_pct",
+        "h12",
+        "h72",
+        "uptake12_g_g",
+        "release12_g_g",
+        "retention12_g_g",
+        "release72_g_g",
+        "retention72_g_g",
+        "conditional_later_rate_g_g_h",
+        "early_release_rate_g_g_h",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04kq_baton_rouge_molar_trace_conversion.json",
+      "blob": "e66ac2987cee4bbe087f21e5647fe5669abbeda4",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "events",
+        "ph_mean",
+        "acid_cases",
+        "acid_case_ph",
+        "as_umol_l",
+        "pb_umol_l",
+        "as_g_mol",
+        "pb_g_mol",
+        "as_ug_l",
+        "pb_ug_l",
+        "acid_event_fraction",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03po_rice_residual_season_outcome_sign_hold.json",
+      "blob": "89be6854ec4391620d772a6188df7ef457a65367",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "control_grain_aman2005_g_core",
+        "water_t2_grain_aman2005_g_core",
+        "conditional_grain_pct",
+        "control_straw_aman2005_g_core",
+        "soil_t3_straw_aman2005_g_core",
+        "conditional_straw_pct",
+        "printed_soil_t3_straw_pct",
+        "source_sign_hold",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03pp_pangola_rainfed_cohort_coverage.json",
+      "blob": "c1f5509aeac0bee8bcae2409b5feddbea686d98e",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "pastures",
+        "monthly_sampling",
+        "reported_stocking_per_ha",
+        "fictional_months",
+        "conditional_pasture_months",
+        "actual_complete_sample_count",
+        "actual_irrigation_comparison",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -65826,7 +66087,25 @@
     "scripts/aw_g03pm_rice_arsenic_load_unit_conversion.test.mjs": "22b1b354dcc57391c44a38ea539f11d93e7b10f1",
     "docs/aw_g03pn_thai_forage_waterlogging_cultivar_scope.json": "4c161e513693d191563e85cedb88433115b2eb90",
     "docs/AW_G03PN_Thai_Forage_Waterlogging_Cultivar_Scope.md": "17d30cacc7f0ff65e1665ea9c075ad8e0bf45d23",
-    "scripts/aw_g03pn_thai_forage_waterlogging_cultivar_scope.test.mjs": "74f9b2265b4ae572fdcb804d68e566e05b9269c4"
+    "scripts/aw_g03pn_thai_forage_waterlogging_cultivar_scope.test.mjs": "74f9b2265b4ae572fdcb804d68e566e05b9269c4",
+    "docs/aw_m01ld_fog_sampler_capture_upper_bound.json": "fa125f05b6a4a1037c60d8fb6a377a637799f979",
+    "docs/AW_M01LD_Fog_Sampler_Capture_Upper_Bound.md": "e37a09ae2f8f55d27cd368ea557e942a923952aa",
+    "scripts/aw_m01ld_fog_sampler_capture_upper_bound.test.mjs": "97ab8c4b9cc84eb0032da01bfebe7fec86d39dc6",
+    "docs/aw_m02lf_prior_art_priming_inventory_cost.json": "e4cffd1d38fdf3c3b4cac0ecb9ecb442f4529e18",
+    "docs/AW_M02LF_Prior_Art_Priming_Inventory_Cost.md": "14e01d290b5a7f8461558270fa2eaeb7dd7badbd",
+    "scripts/aw_m02lf_prior_art_priming_inventory_cost.test.mjs": "6a6ec0078cc4ccd91c5dc6bb3d5734c9e3fa63ed",
+    "docs/aw_m03lj_aerogel_release_window_denominator.json": "e0d98045fa65650a776e3d25c51fe47783cd8061",
+    "docs/AW_M03LJ_Aerogel_Release_Window_Denominator.md": "a7535c8167cc26be47f6df9cc0665ffdb21476ff",
+    "scripts/aw_m03lj_aerogel_release_window_denominator.test.mjs": "053dee9b02ee67bcbfc765058928cb7e6b974ea3",
+    "docs/aw_m04kq_baton_rouge_molar_trace_conversion.json": "e66ac2987cee4bbe087f21e5647fe5669abbeda4",
+    "docs/AW_M04KQ_Baton_Rouge_Molar_Trace_Conversion.md": "57c64a5456ce09df8ecdc066a987ab7b2ca4a568",
+    "scripts/aw_m04kq_baton_rouge_molar_trace_conversion.test.mjs": "574e4a9ab69f3fc89687e56ceea91d5df2a955f6",
+    "docs/aw_g03po_rice_residual_season_outcome_sign_hold.json": "89be6854ec4391620d772a6188df7ef457a65367",
+    "docs/AW_G03PO_Rice_Residual_Season_Outcome_Sign_Hold.md": "53fae803c17af6a2d7df680c39d17c501f2d8320",
+    "scripts/aw_g03po_rice_residual_season_outcome_sign_hold.test.mjs": "950f43688fe56a56b21af1b80f543af99ab37c62",
+    "docs/aw_g03pp_pangola_rainfed_cohort_coverage.json": "c1f5509aeac0bee8bcae2409b5feddbea686d98e",
+    "docs/AW_G03PP_Pangola_Rainfed_Cohort_Coverage.md": "280f4156d75b6d4b7adb8198fc7b08b6f9cb2008",
+    "scripts/aw_g03pp_pangola_rainfed_cohort_coverage.test.mjs": "1b569f4ba92b2beda9d155a3b85c00b5c55ab180"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -67624,6 +67903,19 @@
     "special_applied_agriculture": [
       "AW-G03PM",
       "AW-G03PN"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r285": {
+    "original_machine": [
+      "AW-M01LD",
+      "AW-M02LF",
+      "AW-M03LJ",
+      "AW-M04KQ"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03PO",
+      "AW-G03PP"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
