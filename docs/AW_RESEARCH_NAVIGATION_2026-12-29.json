@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "eb93ae9527452c952fe340b7b5d3209346a3183b",
-  "coverage": "1239 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "281c2689ccd7ea856ee3747962be72f844ec74fa",
+  "coverage": "1245 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -15247,6 +15247,84 @@
       ],
       "scripts": [
         "scripts/aw_g03jv_cowlishaw_pangola_mixed_pasture_proxy.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01IH",
+      "program": "AW-M01",
+      "document": "docs/AW_M01IH_ZHANG_3D_HARP_AREA_BOUNDARY.md",
+      "records": [
+        "docs/aw_m01ih_zhang_3d_harp_area_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01ih_zhang_3d_harp_area_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02IJ",
+      "program": "AW-M02",
+      "document": "docs/AW_M02IJ_SAMPATH_TEC_LOOP_INPUT_SCOPE.md",
+      "records": [
+        "docs/aw_m02ij_sampath_tec_loop_input_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02ij_sampath_tec_loop_input_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03IN",
+      "program": "AW-M03",
+      "document": "docs/AW_M03IN_CHEN_CELLULOSE_UPTAKE_DISCREPANCY.md",
+      "records": [
+        "docs/aw_m03in_chen_cellulose_uptake_discrepancy.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03in_chen_cellulose_uptake_discrepancy.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04HU",
+      "program": "AW-M04",
+      "document": "docs/AW_M04HU_WATANABE_NORIKURA_PEROXIDE_ACIDITY_SCOPE.md",
+      "records": [
+        "docs/aw_m04hu_watanabe_norikura_peroxide_acidity_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04hu_watanabe_norikura_peroxide_acidity_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03JW",
+      "program": "AW-G03",
+      "document": "docs/AW_G03JW_PANNAK_RICE_DROUGHT_TIMING_PROXY_HOLD.md",
+      "records": [
+        "docs/aw_g03jw_pannak_rice_drought_timing_proxy_hold.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03jw_pannak_rice_drought_timing_proxy_hold.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03JX",
+      "program": "AW-G03",
+      "document": "docs/AW_G03JX_STRICKLAND_PANGOLA_SEASONAL_CONFOUNDERS.md",
+      "records": [
+        "docs/aw_g03jx_strickland_pangola_seasonal_confounders.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03jx_strickland_pangola_seasonal_confounders.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -42722,6 +42800,156 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01ih_zhang_3d_harp_area_boundary.json",
+      "blob": "59f954913ed96ebed88726c771ce7976c08e7c1c",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "reported_g_cm2_min",
+        "converted_kg_m2_h",
+        "projected_area_basis",
+        "seasonal_harvest",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02ij_sampath_tec_loop_input_scope.json",
+      "blob": "3ddd44c0f28423695a11deed70cdec98935fd9c6",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "peak_ml_h",
+        "power_w",
+        "temp_c",
+        "rh_pct",
+        "environment_temp_range_c",
+        "environment_rh_range_pct",
+        "printed_ml_wh",
+        "conditional_kwh_l",
+        "conditional_l_kwh",
+        "wall_boundary",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03in_chen_cellulose_uptake_discrepancy.json",
+      "blob": "0d84365f4d4d0a316e15e13953d96d40b39578ed",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "abstract_uptake_g_g",
+        "conclusion_uptake_g_g",
+        "rh_pct",
+        "irradiance_mw_cm2",
+        "evaporation_kg_m2_h",
+        "outdoor_collection_kg_m2_day",
+        "cycles",
+        "conditional_lab_kg_kwh",
+        "matched_condensation_efficiency",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04hu_watanabe_norikura_peroxide_acidity_scope.json",
+      "blob": "daca3566140cad58adb0f789e8912944a24a1495",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "altitude_m",
+        "years",
+        "summer_h2o2_umol_l",
+        "summer_average_umol_l",
+        "autumn_high_umol_l",
+        "molar_mass_g_mol",
+        "conditional_mean_mg_l",
+        "qualified_crop_sample",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03jw_pannak_rice_drought_timing_proxy_hold.json",
+      "blob": "855d2387c1b7acef2b84243d196a7e10a07c3902",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "genotypes",
+        "replicates",
+        "conditions",
+        "drought_days_after_sowing",
+        "correlations",
+        "actual_water_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03jx_strickland_pangola_seasonal_confounders.json",
+      "blob": "e106affea9817295ef0a48e4008bcb6413cbe796",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "pangola_cpi",
+        "cool_kg_dm_ha",
+        "annual_kg_dm_ha",
+        "cool_days",
+        "annual_days",
+        "other_cpi",
+        "other_cool_kg_dm_ha",
+        "other_annual_kg_dm_ha",
+        "rainfall_mm",
+        "frost_counts",
+        "actual_applied_water_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -46450,7 +46678,25 @@
     "scripts/aw_g03ju_poncheewin_phichit_yield_emission_denominators.test.mjs": "7ba86c47ecc762a5104c1e784e624e92e0762d22",
     "docs/aw_g03jv_cowlishaw_pangola_mixed_pasture_proxy.json": "9e07b5f06b7248c600c0e99f6aed8080081b369d",
     "docs/AW_G03JV_COWLISHAW_PANGOLA_MIXED_PASTURE_PROXY.md": "639e8936cd06f7f1302ae11488051fa6dc77d469",
-    "scripts/aw_g03jv_cowlishaw_pangola_mixed_pasture_proxy.test.mjs": "7962e3c1e2d1ef3ce7943163a2cd7377fb7b6643"
+    "scripts/aw_g03jv_cowlishaw_pangola_mixed_pasture_proxy.test.mjs": "7962e3c1e2d1ef3ce7943163a2cd7377fb7b6643",
+    "docs/aw_m01ih_zhang_3d_harp_area_boundary.json": "59f954913ed96ebed88726c771ce7976c08e7c1c",
+    "docs/AW_M01IH_ZHANG_3D_HARP_AREA_BOUNDARY.md": "d66bfeef4c1bf7e458b50b6f2bd487222466dc30",
+    "scripts/aw_m01ih_zhang_3d_harp_area_boundary.test.mjs": "5da9357c6c8ef8286c2cb82a5c199ab824e1c90d",
+    "docs/aw_m02ij_sampath_tec_loop_input_scope.json": "3ddd44c0f28423695a11deed70cdec98935fd9c6",
+    "docs/AW_M02IJ_SAMPATH_TEC_LOOP_INPUT_SCOPE.md": "c0a5ccb2706e2a3d209af96fdd54edb684794a9c",
+    "scripts/aw_m02ij_sampath_tec_loop_input_scope.test.mjs": "74cf32cfba8e8fe1ed9e962b051376313041e056",
+    "docs/aw_m03in_chen_cellulose_uptake_discrepancy.json": "0d84365f4d4d0a316e15e13953d96d40b39578ed",
+    "docs/AW_M03IN_CHEN_CELLULOSE_UPTAKE_DISCREPANCY.md": "3a5910947ee2b907f195518a0f547e279175fc45",
+    "scripts/aw_m03in_chen_cellulose_uptake_discrepancy.test.mjs": "dca6c30b0dd8c5cbbfd034445e49960c3c1a7eb7",
+    "docs/aw_m04hu_watanabe_norikura_peroxide_acidity_scope.json": "daca3566140cad58adb0f789e8912944a24a1495",
+    "docs/AW_M04HU_WATANABE_NORIKURA_PEROXIDE_ACIDITY_SCOPE.md": "c88a6df3a85807eec88f9833e9d5abe5bf53568d",
+    "scripts/aw_m04hu_watanabe_norikura_peroxide_acidity_scope.test.mjs": "ab37dded84310ca4e1a8cda61d0e9f74d328adc3",
+    "docs/aw_g03jw_pannak_rice_drought_timing_proxy_hold.json": "855d2387c1b7acef2b84243d196a7e10a07c3902",
+    "docs/AW_G03JW_PANNAK_RICE_DROUGHT_TIMING_PROXY_HOLD.md": "7a1412c7433080cb137b8f6dc6c0771b6eb24f0e",
+    "scripts/aw_g03jw_pannak_rice_drought_timing_proxy_hold.test.mjs": "bd2a8ea3d403f64df8c488de700c4decc3989318",
+    "docs/aw_g03jx_strickland_pangola_seasonal_confounders.json": "e106affea9817295ef0a48e4008bcb6413cbe796",
+    "docs/AW_G03JX_STRICKLAND_PANGOLA_SEASONAL_CONFOUNDERS.md": "841be294ca70230969b285d700ea3e144046afa2",
+    "scripts/aw_g03jx_strickland_pangola_seasonal_confounders.test.mjs": "38cda4a892d399cb640d2ffd707a1a4232e0c0b0"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -47255,6 +47501,19 @@
     "special_applied_agriculture": [
       "AW-G03JU",
       "AW-G03JV"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r211": {
+    "original_machine": [
+      "AW-M01IH",
+      "AW-M02IJ",
+      "AW-M03IN",
+      "AW-M04HU"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03JW",
+      "AW-G03JX"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
