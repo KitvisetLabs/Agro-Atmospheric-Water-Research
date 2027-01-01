@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "9cd1d3c71af146a7aefbcbee6f7644bfd49bbb62",
-  "coverage": "1317 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "e32b405b93c84b2768146d951210abd32ab3e918",
+  "coverage": "1323 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -16261,6 +16261,84 @@
       ],
       "scripts": [
         "scripts/aw_g03kv_cruz_boval_pangola_factorial_control.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01IU",
+      "program": "AW-M01",
+      "document": "docs/AW_M01IU_KARIPER_PP_SURFACE_BOUND.md",
+      "records": [
+        "docs/aw_m01iu_kariper_pp_surface_bound.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01iu_kariper_pp_surface_bound.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02IW",
+      "program": "AW-M02",
+      "document": "docs/AW_M02IW_MILANI_MODEL_WINDOW_CONTRAST.md",
+      "records": [
+        "docs/aw_m02iw_milani_model_window_contrast.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02iw_milani_model_window_contrast.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03JA",
+      "program": "AW-M03",
+      "document": "docs/AW_M03JA_FENG_SELF_COOLING_DAILY_SCOPE.md",
+      "records": [
+        "docs/aw_m03ja_feng_self_cooling_daily_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03ja_feng_self_cooling_daily_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04IH",
+      "program": "AW-M04",
+      "document": "docs/AW_M04IH_YU_LUSHAN_FOG_ION_RATIO.md",
+      "records": [
+        "docs/aw_m04ih_yu_lushan_fog_ion_ratio.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04ih_yu_lushan_fog_ion_ratio.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03KW",
+      "program": "AW-G03",
+      "document": "docs/AW_G03KW_SANGTHONG_MAETAENG_TABLE_PROSE.md",
+      "records": [
+        "docs/aw_g03kw_sangthong_maetaeng_table_prose.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03kw_sangthong_maetaeng_table_prose.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03KX",
+      "program": "AW-G03",
+      "document": "docs/AW_G03KX_BONHOMME_PANGOLA_LYSIMETER_ET.md",
+      "records": [
+        "docs/aw_g03kx_bonhomme_pangola_lysimeter_et.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03kx_bonhomme_pangola_lysimeter_et.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -45698,6 +45776,164 @@
         "primary_text_mirror"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01iu_kariper_pp_surface_bound.json",
+      "blob": "3fa8705d11943493f3e5d593019db3d4b2c40e91",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "pure_pp_tension_mn_m",
+        "one_pct_tension_mn_m",
+        "delta_mn_m",
+        "relative_reduction_pct",
+        "reported_water_improvement_fold_min",
+        "reported_water_improvement_fold_max",
+        "reported_deposition_mixed_unit",
+        "actual_tank_rate",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02iw_milani_model_window_contrast.json",
+      "blob": "2f8514707de8d5de6ec856039fc6aec1adb23a84",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "model_validation_l",
+        "model_validation_days",
+        "window_mean_l_day",
+        "abu_dhabi_model_kl_y",
+        "conditional_annual_mean_l_day",
+        "comparison_ratio",
+        "actual_wall_sec",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03ja_feng_self_cooling_daily_scope.json",
+      "blob": "55b96e32087a468c7de826fa0f2174b72cc71dfd",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "uptake_g_g",
+        "temperature_drop_c",
+        "reported_improvement_pct",
+        "conditional_improvement_factor",
+        "daily_yield_g_g",
+        "demonstration_days",
+        "conditional_cumulative_g_g",
+        "actual_qualified_recovery",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04ih_yu_lushan_fog_ion_ratio.json",
+      "blob": "4c1e757f9630f9a6e0abac0c5d2659538da562c9",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "fog_1989_nh4_ueq_l",
+        "rain_nh4_ueq_l",
+        "source_nh4_ratio",
+        "recomputed_nh4_ratio",
+        "fog_1989_no3_ueq_l",
+        "rain_no3_ueq_l",
+        "source_no3_ratio",
+        "recomputed_no3_ratio",
+        "actual_qualified_water",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03kw_sangthong_maetaeng_table_prose.json",
+      "blob": "eef91bc62612ae06b107604d1d4303c79b8a46a4",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "treatments",
+        "replicates",
+        "design_cells",
+        "t4_m3_rai",
+        "t3_table_m3_rai",
+        "t3_prose_m3_rai",
+        "reported_saving_m3_rai",
+        "recomputed_table_saving_m3_rai",
+        "recomputed_prose_saving_m3_rai",
+        "recomputed_table_pct",
+        "t3_yield_kg_rai",
+        "t4_yield_kg_rai",
+        "actual_awg_service",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03kx_bonhomme_pangola_lysimeter_et.json",
+      "blob": "01ae0a4a045f8d2b0296f3239d6f227091c63e12",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "lysimeters",
+        "area_each_m2",
+        "combined_area_m2",
+        "min_measurement_days",
+        "apr_sep_et_daily_mm_min",
+        "apr_sep_et_daily_mm_max",
+        "conditional_l_rai_day_min",
+        "conditional_l_rai_day_max",
+        "conditional_l_all_lysimeters_day_min",
+        "conditional_l_all_lysimeters_day_max",
+        "actual_irrigation_need",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -49660,7 +49896,25 @@
     "scripts/aw_g03ku_chaengspui_riceberry_rain_split.test.mjs": "1d5b118b41bc7255508654ea57f07842a4352945",
     "docs/aw_g03kv_cruz_boval_pangola_factorial_control.json": "ba2e0e8aa54d3fbfe21ac0f64833c67103c24a46",
     "docs/AW_G03KV_CRUZ_BOVAL_PANGOLA_FACTORIAL_CONTROL.md": "b230d50bce84ee75339fbf7cb0590a46399ac541",
-    "scripts/aw_g03kv_cruz_boval_pangola_factorial_control.test.mjs": "e4fb86c6df8e5b2b2db18d61c91ae6a251a30b37"
+    "scripts/aw_g03kv_cruz_boval_pangola_factorial_control.test.mjs": "e4fb86c6df8e5b2b2db18d61c91ae6a251a30b37",
+    "docs/aw_m01iu_kariper_pp_surface_bound.json": "3fa8705d11943493f3e5d593019db3d4b2c40e91",
+    "docs/AW_M01IU_KARIPER_PP_SURFACE_BOUND.md": "bd20cc028bce21aa8b534525987ceb85cfd41e35",
+    "scripts/aw_m01iu_kariper_pp_surface_bound.test.mjs": "5e9a8625a992188d3e4669b062daf403f16a043a",
+    "docs/aw_m02iw_milani_model_window_contrast.json": "2f8514707de8d5de6ec856039fc6aec1adb23a84",
+    "docs/AW_M02IW_MILANI_MODEL_WINDOW_CONTRAST.md": "d2b72662f90587e0e7bc51e46150888f89418fa1",
+    "scripts/aw_m02iw_milani_model_window_contrast.test.mjs": "550f684e7ca8872b0516802f7c53948eaa1faaa9",
+    "docs/aw_m03ja_feng_self_cooling_daily_scope.json": "55b96e32087a468c7de826fa0f2174b72cc71dfd",
+    "docs/AW_M03JA_FENG_SELF_COOLING_DAILY_SCOPE.md": "c8e086e00beb148477eba4e77f8143ec2634b597",
+    "scripts/aw_m03ja_feng_self_cooling_daily_scope.test.mjs": "957469c6f3653be9713b470b1382c37ef5f9535b",
+    "docs/aw_m04ih_yu_lushan_fog_ion_ratio.json": "4c1e757f9630f9a6e0abac0c5d2659538da562c9",
+    "docs/AW_M04IH_YU_LUSHAN_FOG_ION_RATIO.md": "4e1e01b64c3b82842826a2f31afb63a31fa6dff0",
+    "scripts/aw_m04ih_yu_lushan_fog_ion_ratio.test.mjs": "e7461abc6399d4f551151ec1b3ce2a613396ab69",
+    "docs/aw_g03kw_sangthong_maetaeng_table_prose.json": "eef91bc62612ae06b107604d1d4303c79b8a46a4",
+    "docs/AW_G03KW_SANGTHONG_MAETAENG_TABLE_PROSE.md": "618303097761c887a397768247692fc53952bee8",
+    "scripts/aw_g03kw_sangthong_maetaeng_table_prose.test.mjs": "3b1b6d5d02ba794e9f6c59122237fe632b44eb44",
+    "docs/aw_g03kx_bonhomme_pangola_lysimeter_et.json": "01ae0a4a045f8d2b0296f3239d6f227091c63e12",
+    "docs/AW_G03KX_BONHOMME_PANGOLA_LYSIMETER_ET.md": "fdeca14001856e28f6f34853006e38194a6f1d71",
+    "scripts/aw_g03kx_bonhomme_pangola_lysimeter_et.test.mjs": "94dd071cadbc07da9eefde8f2c2c1e295fa8daaf"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -50634,6 +50888,19 @@
     "special_applied_agriculture": [
       "AW-G03KU",
       "AW-G03KV"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r224": {
+    "original_machine": [
+      "AW-M01IU",
+      "AW-M02IW",
+      "AW-M03JA",
+      "AW-M04IH"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03KW",
+      "AW-G03KX"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
