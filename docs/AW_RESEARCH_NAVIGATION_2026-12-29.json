@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "ab2948aeca8b707462c48cf28c072dda36982f48",
-  "coverage": "1641 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "eaef130d1f4b204b2f384b98ccb5d9efc7d391b1",
+  "coverage": "1647 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -20473,6 +20473,84 @@
       ],
       "scripts": [
         "scripts/aw_g03oz_rivera_yabucoa_pasture_system_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01KW",
+      "program": "AW-M01",
+      "document": "docs/AW_M01KW_LEON_1994_MANCHAY_CAPTURE_DAY_DENOMINATOR.md",
+      "records": [
+        "docs/aw_m01kw_leon_1994_manchay_capture_day_denominator.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01kw_leon_1994_manchay_capture_day_denominator.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02KY",
+      "program": "AW-M02",
+      "document": "docs/AW_M02KY_AKKAD_2011_CONDITIONING_SERVICE_COST.md",
+      "records": [
+        "docs/aw_m02ky_akkad_2011_conditioning_service_cost.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02ky_akkad_2011_conditioning_service_cost.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03LC",
+      "program": "AW-M03",
+      "document": "docs/AW_M03LC_WAMSTAD_2020_SORPTION_ACCOUNTING_BOUNDARY.md",
+      "records": [
+        "docs/aw_m03lc_wamstad_2020_sorption_accounting_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03lc_wamstad_2020_sorption_accounting_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04KJ",
+      "program": "AW-M04",
+      "document": "docs/AW_M04KJ_YIN_2013_FOG_EVENT_ORGANIC_VARIABILITY.md",
+      "records": [
+        "docs/aw_m04kj_yin_2013_fog_event_organic_variability.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04kj_yin_2013_fog_event_organic_variability.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03PA",
+      "program": "AW-G03",
+      "document": "docs/AW_G03PA_HSU_2012_RICE_GRAIN_CONCENTRATION_SCOPE.md",
+      "records": [
+        "docs/aw_g03pa_hsu_2012_rice_grain_concentration_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03pa_hsu_2012_rice_grain_concentration_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03PB",
+      "program": "AW-G03",
+      "document": "docs/AW_G03PB_WHITNEY_1969_PANGOLA_RAINFALL_CONFOUND.md",
+      "records": [
+        "docs/aw_g03pb_whitney_1969_pangola_rainfall_confound.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03pb_whitney_1969_pangola_rainfall_confound.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -58970,6 +59048,184 @@
         "actual_lcow"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01kw_leon_1994_manchay_capture_day_denominator.json",
+      "blob": "e57a744d2be76720b3695c8dda7c551e0784c6e3",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "source_relocated_rows",
+        "reported_capture_days",
+        "reported_no_capture_days",
+        "reported_record_days",
+        "conditional_capture_shares",
+        "reported_rounded_percent",
+        "actual_total_volume",
+        "source_cohort",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02ky_akkad_2011_conditioning_service_cost.json",
+      "blob": "24ff706d570f033b3a2d5b6afed1fac2d8dc57fa",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "synthetic_raw_l",
+        "synthetic_eligible_dispatch_l",
+        "synthetic_collection_energy_cost",
+        "synthetic_conditioning_cost",
+        "synthetic_raw_cost_per_l",
+        "synthetic_full_cost_per_dispatch_l",
+        "actual_conditioning_cost",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03lc_wamstad_2020_sorption_accounting_boundary.json",
+      "blob": "65142161cae2de56266eb258f9bc675a76e5d517",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "synthetic_released_water_kg",
+        "synthetic_collected_water_kg",
+        "synthetic_uncollected_water_kg",
+        "synthetic_thermal_input_kwh",
+        "synthetic_electric_input_kwh",
+        "synthetic_collection_fraction",
+        "actual_sorbent_heat",
+        "actual_total_metered_energy",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04kj_yin_2013_fog_event_organic_variability.json",
+      "blob": "8aab3f6aeca836a2a5c1c7421e89075dad5d4adb",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "source_alkane_formation_ng_ml",
+        "source_alkane_mature_ng_ml",
+        "source_alkane_dissipation_ng_ml",
+        "conditional_mature_formation_ratio",
+        "conditional_mature_dissipation_ratio",
+        "conditional_mature_ug_l",
+        "actual_site_qualified_water",
+        "suau_original_lab_record",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03pa_hsu_2012_rice_grain_concentration_scope.json",
+      "blob": "c18ef4855162f4dc2b2f37623f92a15509659c77",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "source_grain_as_upper_bound_mg_kg",
+        "source_water_comparator_ug_l",
+        "synthetic_grain_sample_mass_kg",
+        "conditional_sample_as_upper_bound_ug",
+        "conditional_water_volume_l",
+        "conditional_water_comparator_mass_ug",
+        "actual_intake",
+        "actual_rice_food_safety",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03pb_whitney_1969_pangola_rainfall_confound.json",
+      "blob": "85786231060ff1142dfdf764f7b47a135d9d68ac",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "source_annual_rainfall_cm",
+        "conditional_gross_rainfall_mm",
+        "conditional_gross_rain_l_rai",
+        "source_control_dm_kg_ha_year",
+        "source_high_dm_kg_ha_year",
+        "conditional_yield_ratio",
+        "actual_applied_water_l",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -63904,7 +64160,25 @@
     "scripts/aw_g03oy_chou_2014_rice_transfer_scope.test.mjs": "400da7676235336746b518f9220e2ea758975eea",
     "docs/aw_g03oz_rivera_yabucoa_pasture_system_scope.json": "4b32e04b22d750a089a4ebb70bb773ed6bfe6fc5",
     "docs/AW_G03OZ_RIVERA_YABUCOA_PASTURE_SYSTEM_SCOPE.md": "ed7871dc4fc3dc2f17d996539c8e17639c0a6de7",
-    "scripts/aw_g03oz_rivera_yabucoa_pasture_system_scope.test.mjs": "5d43391c2b2de4f1fc674090315ac12e0bd992a9"
+    "scripts/aw_g03oz_rivera_yabucoa_pasture_system_scope.test.mjs": "5d43391c2b2de4f1fc674090315ac12e0bd992a9",
+    "docs/aw_m01kw_leon_1994_manchay_capture_day_denominator.json": "e57a744d2be76720b3695c8dda7c551e0784c6e3",
+    "docs/AW_M01KW_LEON_1994_MANCHAY_CAPTURE_DAY_DENOMINATOR.md": "c9edfe2ad70f6817dfc4bc322755287d826161d1",
+    "scripts/aw_m01kw_leon_1994_manchay_capture_day_denominator.test.mjs": "a4cb23c72f2cea7d076b50267ecbcab201734163",
+    "docs/aw_m02ky_akkad_2011_conditioning_service_cost.json": "24ff706d570f033b3a2d5b6afed1fac2d8dc57fa",
+    "docs/AW_M02KY_AKKAD_2011_CONDITIONING_SERVICE_COST.md": "aea05e882c0a2561d45f3b7aafe018b4e251f804",
+    "scripts/aw_m02ky_akkad_2011_conditioning_service_cost.test.mjs": "8d3baa3f50fa7b2111d34eb76a1055bb962c6314",
+    "docs/aw_m03lc_wamstad_2020_sorption_accounting_boundary.json": "65142161cae2de56266eb258f9bc675a76e5d517",
+    "docs/AW_M03LC_WAMSTAD_2020_SORPTION_ACCOUNTING_BOUNDARY.md": "051b50ddffece63eb5fbfc6aa20b17ad9cc64fed",
+    "scripts/aw_m03lc_wamstad_2020_sorption_accounting_boundary.test.mjs": "905b5555511edb160d4a0f3a8379173ddc549035",
+    "docs/aw_m04kj_yin_2013_fog_event_organic_variability.json": "8aab3f6aeca836a2a5c1c7421e89075dad5d4adb",
+    "docs/AW_M04KJ_YIN_2013_FOG_EVENT_ORGANIC_VARIABILITY.md": "beb1c2ce97450e848032737a07a773c30d921c0c",
+    "scripts/aw_m04kj_yin_2013_fog_event_organic_variability.test.mjs": "f775ea0e6676dead12003f3362d5c2b33cd303b5",
+    "docs/aw_g03pa_hsu_2012_rice_grain_concentration_scope.json": "c18ef4855162f4dc2b2f37623f92a15509659c77",
+    "docs/AW_G03PA_HSU_2012_RICE_GRAIN_CONCENTRATION_SCOPE.md": "903ebc77173edf0692074c686ef61ad60a50f9e9",
+    "scripts/aw_g03pa_hsu_2012_rice_grain_concentration_scope.test.mjs": "c97ab1248d739ae1fee401713e2a2f8b6332a0b7",
+    "docs/aw_g03pb_whitney_1969_pangola_rainfall_confound.json": "85786231060ff1142dfdf764f7b47a135d9d68ac",
+    "docs/AW_G03PB_WHITNEY_1969_PANGOLA_RAINFALL_CONFOUND.md": "29bb4a98c771607e38b590bd95cfbfa7a1251fc2",
+    "scripts/aw_g03pb_whitney_1969_pangola_rainfall_confound.test.mjs": "a85f24a1a93eea75f60716a2d9dc31e1139962df"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -65611,6 +65885,19 @@
     "special_applied_agriculture": [
       "AW-G03OY",
       "AW-G03OZ"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r278": {
+    "original_machine": [
+      "AW-M01KW",
+      "AW-M02KY",
+      "AW-M03LC",
+      "AW-M04KJ"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03PA",
+      "AW-G03PB"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
