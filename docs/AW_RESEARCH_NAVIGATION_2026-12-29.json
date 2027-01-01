@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "637f9567b061d2bfd506313339b152ae3b239c75",
-  "coverage": "1353 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "522c65e9f04880c2680549af1208b4c92de18293",
+  "coverage": "1359 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -16729,6 +16729,84 @@
       ],
       "scripts": [
         "scripts/aw_g03lh_pangola_novoa_et_primary_retrospective.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01JA",
+      "program": "AW-M01",
+      "document": "docs/AW_M01JA_RIVERA_AERODYNAMIC_EFFICIENCY_SCOPE.md",
+      "records": [
+        "docs/aw_m01ja_rivera_aerodynamic_efficiency_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01ja_rivera_aerodynamic_efficiency_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02JC",
+      "program": "AW-M02",
+      "document": "docs/AW_M02JC_ZOLFAGHARKHANI_MODEL_ENERGY_ENVELOPE.md",
+      "records": [
+        "docs/aw_m02jc_zolfagharkhani_model_energy_envelope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02jc_zolfagharkhani_model_energy_envelope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03JG",
+      "program": "AW-M03",
+      "document": "docs/AW_M03JG_XU_SILICA_LATTICE_RATE_SCOPE.md",
+      "records": [
+        "docs/aw_m03jg_xu_silica_lattice_rate_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03jg_xu_silica_lattice_rate_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04IN",
+      "program": "AW-M04",
+      "document": "docs/AW_M04IN_BEEM_CLOUD_SAMPLE_SCOPE.md",
+      "records": [
+        "docs/aw_m04in_beem_cloud_sample_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04in_beem_cloud_sample_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03LI",
+      "program": "AW-G03",
+      "document": "docs/AW_G03LI_AYUTTHAYA_RICE_SEASONAL_BASELINE.md",
+      "records": [
+        "docs/aw_g03li_ayutthaya_rice_seasonal_baseline.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03li_ayutthaya_rice_seasonal_baseline.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03LJ",
+      "program": "AW-G03",
+      "document": "docs/AW_G03LJ_PRETORIA_DIGITARIA_TAXON_DDM.md",
+      "records": [
+        "docs/aw_g03lj_pretoria_digitaria_taxon_ddm.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03lj_pretoria_digitaria_taxon_ddm.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -47123,6 +47201,155 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01ja_rivera_aerodynamic_efficiency_scope.json",
+      "blob": "bbfe3a458f17903f71f7bf7b1fde27f517c7575d",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "ace_min",
+        "ace_max",
+        "shade_min",
+        "shade_max",
+        "absolute_spread",
+        "relative_spread",
+        "incident_kg_example",
+        "conditional_aero_kg_bounds",
+        "tank_water_kg",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02jc_zolfagharkhani_model_energy_envelope.json",
+      "blob": "ad6182e4c848e2665230fec0a0be90b1c42bd410",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "model_yield_l_d",
+        "model_sec_wh_l",
+        "conditional_unpaired_kwh_d",
+        "measured_wall_kwh",
+        "accepted_lcow",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03jg_xu_silica_lattice_rate_scope.json",
+      "blob": "31ef0d1f4f596ab5a4e97ef72a28794c7c42c4ec",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "material_sorption_g_g",
+        "material_rh_percent",
+        "material_minutes",
+        "conditional_average_g_g_h",
+        "device_reported_kg_m2_day",
+        "device_reported_weeks",
+        "area_basis_transfer",
+        "actual_qualified_kg",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04in_beem_cloud_sample_scope.json",
+      "blob": "499bd9c06df82bc3b8abee27bf4c3cc2618f9a22",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "samples",
+        "flights",
+        "average_samples_per_flight",
+        "ph_low",
+        "ph_high",
+        "hydrogen_activity_ratio",
+        "organic_mass_fraction",
+        "identified_four_organic_fraction",
+        "conditional_four_fraction_total_mass",
+        "local_water_assay",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03li_ayutthaya_rice_seasonal_baseline.json",
+      "blob": "7ea9a099cd22d548c5bde8129c6a4d75dc9aee3e",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "wet_saving",
+        "dry_saving",
+        "conditional_equal_baseline_l",
+        "conditional_awd_l",
+        "conditional_total_savings_fraction",
+        "actual_season_weights",
+        "local_awg_service",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03lj_pretoria_digitaria_taxon_ddm.json",
+      "blob": "6385dd403a1a79a11e091ef63126e83deb90540f",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "species",
+        "w1_w4_ddm_t_ha_1996_97",
+        "w1_w4_ddm_t_ha_1997_98",
+        "w1_w4_1996_97_wue_kg_ha_mm",
+        "conditional_w1_w4_yield_ratio",
+        "conditional_w1_w4_wue_ratio",
+        "pangola_cultivar_identity",
+        "actual_pangola_water",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -51193,7 +51420,25 @@
     "scripts/aw_g03lg_chanthaburi_rice_awd_baseline.test.mjs": "66f745387973eacaaca4090f15072c0750c4dfbf",
     "docs/aw_g03lh_pangola_novoa_et_primary_retrospective.json": "35a6edc9bf494be46925b68348e7365ac48bd8ba",
     "docs/AW_G03LH_PANGOLA_NOVOA_ET_PRIMARY_RETROSPECTIVE.md": "40e63afb5416dbb88867f831821f73ba31c5aa66",
-    "scripts/aw_g03lh_pangola_novoa_et_primary_retrospective.test.mjs": "d1d3c0e49a45f5ad1b908bbe8124f005c6c394c6"
+    "scripts/aw_g03lh_pangola_novoa_et_primary_retrospective.test.mjs": "d1d3c0e49a45f5ad1b908bbe8124f005c6c394c6",
+    "docs/aw_m01ja_rivera_aerodynamic_efficiency_scope.json": "bbfe3a458f17903f71f7bf7b1fde27f517c7575d",
+    "docs/AW_M01JA_RIVERA_AERODYNAMIC_EFFICIENCY_SCOPE.md": "2d19914261954b9197463eb2d49262be52b72c85",
+    "scripts/aw_m01ja_rivera_aerodynamic_efficiency_scope.test.mjs": "03dd8523ab413bc313c0c2a3a5d9cf5ee8987509",
+    "docs/aw_m02jc_zolfagharkhani_model_energy_envelope.json": "ad6182e4c848e2665230fec0a0be90b1c42bd410",
+    "docs/AW_M02JC_ZOLFAGHARKHANI_MODEL_ENERGY_ENVELOPE.md": "a24d991fbdbfce249868d9d3b80c978132828708",
+    "scripts/aw_m02jc_zolfagharkhani_model_energy_envelope.test.mjs": "612600eb2a2c608cfce06fc33d65e9976ca36d46",
+    "docs/aw_m03jg_xu_silica_lattice_rate_scope.json": "31ef0d1f4f596ab5a4e97ef72a28794c7c42c4ec",
+    "docs/AW_M03JG_XU_SILICA_LATTICE_RATE_SCOPE.md": "c820475d6b52863baa50046c6f968d22cac65897",
+    "scripts/aw_m03jg_xu_silica_lattice_rate_scope.test.mjs": "fcdbe99ea69ead4a7fdea8d25b5e21c931baa496",
+    "docs/aw_m04in_beem_cloud_sample_scope.json": "499bd9c06df82bc3b8abee27bf4c3cc2618f9a22",
+    "docs/AW_M04IN_BEEM_CLOUD_SAMPLE_SCOPE.md": "c9b1b890d22e855a04b18f6920a00aa5c21d995f",
+    "scripts/aw_m04in_beem_cloud_sample_scope.test.mjs": "f2548beabbbe94ed2fa89228cfad92d2272c38e7",
+    "docs/aw_g03li_ayutthaya_rice_seasonal_baseline.json": "7ea9a099cd22d548c5bde8129c6a4d75dc9aee3e",
+    "docs/AW_G03LI_AYUTTHAYA_RICE_SEASONAL_BASELINE.md": "5334e923b5ce281d9863a3dfb6b1a21d5a2851b4",
+    "scripts/aw_g03li_ayutthaya_rice_seasonal_baseline.test.mjs": "48625a0cbe0fd5592b5f0388707e441336c9af12",
+    "docs/aw_g03lj_pretoria_digitaria_taxon_ddm.json": "6385dd403a1a79a11e091ef63126e83deb90540f",
+    "docs/AW_G03LJ_PRETORIA_DIGITARIA_TAXON_DDM.md": "3ee874030e9a4cbfa0797f47c40f5f0734962527",
+    "scripts/aw_g03lj_pretoria_digitaria_taxon_ddm.test.mjs": "99734bd5d7953b5dadbb4283c732c7adee06f313"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -52276,6 +52521,19 @@
     "special_applied_agriculture": [
       "AW-G03LG",
       "AW-G03LH"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r230": {
+    "original_machine": [
+      "AW-M01JA",
+      "AW-M02JC",
+      "AW-M03JG",
+      "AW-M04IN"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03LI",
+      "AW-G03LJ"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
