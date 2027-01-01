@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "632c94d6a53ba721c9e561490cc80d6bbf30cf74",
-  "coverage": "1491 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "f699db3a15055bd6b5f1f677509e6a2b73c014c7",
+  "coverage": "1497 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -18523,6 +18523,84 @@
       ],
       "scripts": [
         "scripts/aw_g03nb_huang_pangola_water_quality_confound.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01JX",
+      "program": "AW-M01",
+      "document": "docs/AW_M01JX_CHAINPUR_FOG_PILOT_PROJECTION_SCOPE.md",
+      "records": [
+        "docs/aw_m01jx_chainpur_fog_pilot_projection_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01jx_chainpur_fog_pilot_projection_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02JZ",
+      "program": "AW-M02",
+      "document": "docs/AW_M02JZ_HAND_THESIS_COMPRESSION_TEC_ENERGY_SCOPE.md",
+      "records": [
+        "docs/aw_m02jz_hand_thesis_compression_tec_energy_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02jz_hand_thesis_compression_tec_energy_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03KD",
+      "program": "AW-M03",
+      "document": "docs/AW_M03KD_WEGISSA_DESICCANT_MODEL_MISMATCH_SCOPE.md",
+      "records": [
+        "docs/aw_m03kd_wegissa_desiccant_model_mismatch_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03kd_wegissa_desiccant_model_mismatch_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04JK",
+      "program": "AW-M04",
+      "document": "docs/AW_M04JK_ZHANG_DAVIS_DISSOLVED_N_MEDIAN_SCOPE.md",
+      "records": [
+        "docs/aw_m04jk_zhang_davis_dissolved_n_median_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04jk_zhang_davis_dissolved_n_median_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03NC",
+      "program": "AW-G03",
+      "document": "docs/AW_G03NC_KAUR_RICE_FIRST_IRRIGATION_SCOPE.md",
+      "records": [
+        "docs/aw_g03nc_kaur_rice_first_irrigation_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03nc_kaur_rice_first_irrigation_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03ND",
+      "program": "AW-G03",
+      "document": "docs/AW_G03ND_CHANG_PANGOLA_HAY_MOISTURE_DENOMINATOR_SCOPE.md",
+      "records": [
+        "docs/aw_g03nd_chang_pangola_hay_moisture_denominator_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03nd_chang_pangola_hay_moisture_denominator_scope.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -52526,6 +52604,191 @@
         "actual_lcow"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01jx_chainpur_fog_pilot_projection_scope.json",
+      "blob": "bbd854c0f7a764c95f5fd24f52e9b43b9641c2c0",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "pilot_collectors",
+        "each_m2",
+        "planned_max_m2",
+        "source_rate_l_day",
+        "conditional_rate_basis",
+        "fog_months",
+        "convention_days",
+        "projected_l",
+        "target_people",
+        "actual_full_installation",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02jz_hand_thesis_compression_tec_energy_scope.json",
+      "blob": "6bb1816754aa5602cfb3b96375710db3eb2adb04",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "compression_max_l_kwh",
+        "tec_max_l_kwh",
+        "conditional_sec_kwh_l",
+        "conditional_ratio",
+        "comparison",
+        "related_existing_study",
+        "wall_meter_boundary",
+        "actual_daily_l",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03kd_wegissa_desiccant_model_mismatch_scope.json",
+      "blob": "8ba7be273e8b02d220982c5eab95bdc469ab90dd",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "experimental_days",
+        "observed_surface_condensation",
+        "numerical_experiment_agreement",
+        "model_predicted_l",
+        "observed_collected_l",
+        "model_error_l",
+        "demonstration_site",
+        "potential_low_yield_causes",
+        "causes_confirmed",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04jk_zhang_davis_dissolved_n_median_scope.json",
+      "blob": "8bb9406270da79898babc66d49046a1f62d69c6b",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "median_tdn_umol_n_l",
+        "median_don_umol_n_l",
+        "reported_median_don_percent",
+        "don_range_umol_n_l",
+        "n_molar_mass_g_mol",
+        "conditional_tdn_mg_n_l",
+        "conditional_don_mg_n_l",
+        "ratio_of_medians_percent",
+        "actual_treatment_removal",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03nc_kaur_rice_first_irrigation_scope.json",
+      "blob": "b68c11fe2f263b6b07dd95fc16b3db169d8ae925",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "study_years",
+        "first_irrigation_das",
+        "saved_water_mm",
+        "saved_deep_drainage_mm",
+        "water_saved_percent",
+        "drainage_reduction_percent",
+        "l_per_rai_per_mm",
+        "conditional_water_saved_l_rai",
+        "conditional_drainage_delta_l_rai",
+        "subsequent_ratio",
+        "reported_subsequent_irrigation_saving_percent",
+        "cost_reduction_usd_ha",
+        "actual_awg_increment_l",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03nd_chang_pangola_hay_moisture_denominator_scope.json",
+      "blob": "9775cfeb70cb4839e3324fbd9dea1642d7b63ec4",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "cuts",
+        "storage_months",
+        "initial_moisture_groups_percent",
+        "reported_moisture_decrease_first",
+        "reported_moisture_decrease_second",
+        "first_high_minus_low",
+        "second_high_minus_low",
+        "endpoint_basis",
+        "actual_water_removed_kg",
+        "actual_field_irrigation_l",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -57010,7 +57273,25 @@
     "scripts/aw_g03na_chen_rice_water_confound_scope.test.mjs": "72bd3ff94640014d612f1cad9d7c1a4081015830",
     "docs/aw_g03nb_huang_pangola_water_quality_confound.json": "e0a8e5cbe795dcd66bd04b3b05cbb987b8f7614f",
     "docs/AW_G03NB_HUANG_PANGOLA_WATER_QUALITY_CONFOUND.md": "4bc56f86a01b3a31f2eb9da380356f60a3160cd8",
-    "scripts/aw_g03nb_huang_pangola_water_quality_confound.test.mjs": "654507cc3d6c0a5e0506966e9f76302e82ab5f83"
+    "scripts/aw_g03nb_huang_pangola_water_quality_confound.test.mjs": "654507cc3d6c0a5e0506966e9f76302e82ab5f83",
+    "docs/aw_m01jx_chainpur_fog_pilot_projection_scope.json": "bbd854c0f7a764c95f5fd24f52e9b43b9641c2c0",
+    "docs/AW_M01JX_CHAINPUR_FOG_PILOT_PROJECTION_SCOPE.md": "889890930172e8736cc575a519eb0ed817caec14",
+    "scripts/aw_m01jx_chainpur_fog_pilot_projection_scope.test.mjs": "57eafa87718d7483824c1b467ac2c454bb969683",
+    "docs/aw_m02jz_hand_thesis_compression_tec_energy_scope.json": "6bb1816754aa5602cfb3b96375710db3eb2adb04",
+    "docs/AW_M02JZ_HAND_THESIS_COMPRESSION_TEC_ENERGY_SCOPE.md": "5d78cb324a872d87c45f2ecbbb65aabb6a585833",
+    "scripts/aw_m02jz_hand_thesis_compression_tec_energy_scope.test.mjs": "f53d7002a84f95bea53e1758b7a0c403efd0cd80",
+    "docs/aw_m03kd_wegissa_desiccant_model_mismatch_scope.json": "8ba7be273e8b02d220982c5eab95bdc469ab90dd",
+    "docs/AW_M03KD_WEGISSA_DESICCANT_MODEL_MISMATCH_SCOPE.md": "3cb887738adf780b83c4cc3213adf4d2010f5f52",
+    "scripts/aw_m03kd_wegissa_desiccant_model_mismatch_scope.test.mjs": "33a43a563fb1defd52d916094fb8873649149dc8",
+    "docs/aw_m04jk_zhang_davis_dissolved_n_median_scope.json": "8bb9406270da79898babc66d49046a1f62d69c6b",
+    "docs/AW_M04JK_ZHANG_DAVIS_DISSOLVED_N_MEDIAN_SCOPE.md": "d0dff3445dfe09529d173659d1b7245284d39462",
+    "scripts/aw_m04jk_zhang_davis_dissolved_n_median_scope.test.mjs": "db8331ac1ea9b9b3db5e5650e6d86cba4ef8b49f",
+    "docs/aw_g03nc_kaur_rice_first_irrigation_scope.json": "b68c11fe2f263b6b07dd95fc16b3db169d8ae925",
+    "docs/AW_G03NC_KAUR_RICE_FIRST_IRRIGATION_SCOPE.md": "f1c6ee041a7c49e5de103dc0357db291711064bb",
+    "scripts/aw_g03nc_kaur_rice_first_irrigation_scope.test.mjs": "e694475971f998f56b108c3eac942be5c361ae1d",
+    "docs/aw_g03nd_chang_pangola_hay_moisture_denominator_scope.json": "9775cfeb70cb4839e3324fbd9dea1642d7b63ec4",
+    "docs/AW_G03ND_CHANG_PANGOLA_HAY_MOISTURE_DENOMINATOR_SCOPE.md": "c8b00da630a1b610c6ebfd322c5a47a6d257a628",
+    "scripts/aw_g03nd_chang_pangola_hay_moisture_denominator_scope.test.mjs": "4a2b2431c86c30a9d11044eb5c919a33a713cee6"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -58392,6 +58673,19 @@
     "special_applied_agriculture": [
       "AW-G03NA",
       "AW-G03NB"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r253": {
+    "original_machine": [
+      "AW-M01JX",
+      "AW-M02JZ",
+      "AW-M03KD",
+      "AW-M04JK"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03NC",
+      "AW-G03ND"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
