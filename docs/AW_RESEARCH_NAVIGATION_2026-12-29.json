@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "7a9a772868d323d81449a19d9e640504e16b8e0b",
+  "snapshot_commit": "fc9e8c063f625eed0cb66fc386c090c0bab276c1",
   "coverage": "1335 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
@@ -16474,27 +16474,27 @@
       "research_partition": "original_machine"
     },
     {
-      "id": "AW-G03L0",
+      "id": "AW-G03LA",
       "program": "AW-G03",
-      "document": "docs/AW_G03L0_TOMITAKA_MAE_KLONG_PREPARATION.md",
+      "document": "docs/AW_G03LA_TOMITAKA_MAE_KLONG_PREPARATION.md",
       "records": [
-        "docs/aw_g03l0_tomitaka_mae_klong_preparation.json"
+        "docs/aw_g03la_tomitaka_mae_klong_preparation.json"
       ],
       "scripts": [
-        "scripts/aw_g03l0_tomitaka_mae_klong_preparation.test.mjs"
+        "scripts/aw_g03la_tomitaka_mae_klong_preparation.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
     },
     {
-      "id": "AW-G03L1",
+      "id": "AW-G03LB",
       "program": "AW-G03",
-      "document": "docs/AW_G03L1_SALETTE_PANGOLA_DRY_EVENT_DEPTH.md",
+      "document": "docs/AW_G03LB_SALETTE_PANGOLA_DRY_EVENT_DEPTH.md",
       "records": [
-        "docs/aw_g03l1_salette_pangola_dry_event_depth.json"
+        "docs/aw_g03lb_salette_pangola_dry_event_depth.json"
       ],
       "scripts": [
-        "scripts/aw_g03l1_salette_pangola_dry_event_depth.test.mjs"
+        "scripts/aw_g03lb_salette_pangola_dry_event_depth.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -46364,8 +46364,8 @@
       "declared_status": "source_scope"
     },
     {
-      "path": "docs/aw_g03l0_tomitaka_mae_klong_preparation.json",
-      "blob": "591a9b010ee3decd88252eca7fd3fb473a24337f",
+      "path": "docs/aw_g03la_tomitaka_mae_klong_preparation.json",
+      "blob": "f20e382c614e4227c1c67f0e2aedddfb312d6869",
       "top_level_fields": [
         "id",
         "owner",
@@ -46392,8 +46392,8 @@
       "declared_status": "source_scope"
     },
     {
-      "path": "docs/aw_g03l1_salette_pangola_dry_event_depth.json",
-      "blob": "ca9d1b7c9ba6a0d23c342b6bb4b0b72d313c0e0b",
+      "path": "docs/aw_g03lb_salette_pangola_dry_event_depth.json",
+      "blob": "330e9d2748847c91a24578590cfd7ba2d04e9e6b",
       "top_level_fields": [
         "id",
         "owner",
@@ -50430,12 +50430,12 @@
     "docs/aw_m04ij_yue_sea_fog_mean_ratio.json": "7b2ff2f1783f4ace5fb3d0ed6b55142868b9b28d",
     "docs/AW_M04IJ_YUE_SEA_FOG_MEAN_RATIO.md": "9663c6a1fac59ce1dd6b76ab0e587d8e86069bbf",
     "scripts/aw_m04ij_yue_sea_fog_mean_ratio.test.mjs": "a8d80893abdf51235fb344944a4c2a9fe452eb89",
-    "docs/aw_g03l0_tomitaka_mae_klong_preparation.json": "591a9b010ee3decd88252eca7fd3fb473a24337f",
-    "docs/AW_G03L0_TOMITAKA_MAE_KLONG_PREPARATION.md": "94ab6c39aa347ae1adc5bdd90270fb0eda214908",
-    "scripts/aw_g03l0_tomitaka_mae_klong_preparation.test.mjs": "1c6199ec806b1ace1365719f0211a684b660f263",
-    "docs/aw_g03l1_salette_pangola_dry_event_depth.json": "ca9d1b7c9ba6a0d23c342b6bb4b0b72d313c0e0b",
-    "docs/AW_G03L1_SALETTE_PANGOLA_DRY_EVENT_DEPTH.md": "d3b440fa2f253cfa246d705ff4e80caa49083d1f",
-    "scripts/aw_g03l1_salette_pangola_dry_event_depth.test.mjs": "1df5605a58e7c36494a8ec26063cdf3a793999b0"
+    "docs/AW_G03LA_TOMITAKA_MAE_KLONG_PREPARATION.md": "9abf63dee2c9f48486e67d78b443b4e7f28bb07f",
+    "docs/aw_g03la_tomitaka_mae_klong_preparation.json": "f20e382c614e4227c1c67f0e2aedddfb312d6869",
+    "scripts/aw_g03la_tomitaka_mae_klong_preparation.test.mjs": "b4193f1fb7d15581c5e478b6be92bf5c284ad69b",
+    "docs/AW_G03LB_SALETTE_PANGOLA_DRY_EVENT_DEPTH.md": "8deee131f4dc46db427769c897efc952ab50a57d",
+    "docs/aw_g03lb_salette_pangola_dry_event_depth.json": "330e9d2748847c91a24578590cfd7ba2d04e9e6b",
+    "scripts/aw_g03lb_salette_pangola_dry_event_depth.test.mjs": "00ff6b30148f5309aec9c1e5097b129a7d299542"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -51458,9 +51458,22 @@
       "AW-M04IJ"
     ],
     "special_applied_agriculture": [
+      "AW-G03LA",
+      "AW-G03LB"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "r226_identifier_correction": {
+    "failed_archive": "d47083aa0d69c7ba0c3941cfb85a2a40af2565a2",
+    "failed_run": 53125147883,
+    "old_ids": [
       "AW-G03L0",
       "AW-G03L1"
     ],
-    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+    "canonical_ids": [
+      "AW-G03LA",
+      "AW-G03LB"
+    ],
+    "rule": "Source evidence unchanged, no double credit; alphabetic validator unchanged."
   }
 }
