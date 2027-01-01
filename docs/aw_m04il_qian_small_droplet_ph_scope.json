@@ -1,0 +1,20 @@
+{
+  "id": "AW-M04IL",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Gong-Wang Qian, Yutaka Ishizaka, Yukiya Minami, Yoshinobu Kurahashi, Bernadia I. Tjandradewi, Chisato Takenaka",
+  "source": "https://doi.org/10.2151/jmsj1965.70.2_711",
+  "publisher": "Journal of Meteorological Society of Japan 70(2),711–722 (1992)",
+  "rights": "Citation and independently calculated numeric facts only; no open reuse license verified.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "small_droplet_radius_um_max": 4,
+  "smallest_radius_um_max": 2,
+  "reported_low_ph": 1.6,
+  "conditional_h_activity": 0.025118864315095794,
+  "reference_ph": 6,
+  "conditional_activity_ratio": 25118.864315095823,
+  "bulk_water_ph": null,
+  "qualified_tank": null,
+  "accepted": null
+}

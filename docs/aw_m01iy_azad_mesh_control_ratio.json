@@ -1,0 +1,21 @@
+{
+  "id": "AW-M01IY",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "M. A. K. Azad, D. Ellerbrok, W. Barthlott, K. Koch",
+  "source": "https://doi.org/10.1088/1748-3190/10/1/016004",
+  "publisher": "Bioinspiration & Biomimetics 10,016004 (2015), abstract",
+  "rights": "Citation and independently calculated numeric facts only; no open reuse license verified.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "abstract": "https://pubmed.ncbi.nlm.nih.gov/25599517/",
+  "replica_microstructured_vs_smooth": [
+    2,
+    3
+  ],
+  "mesh_superhydrophilic_vs_untreated": 5,
+  "mesh_superhydrophilic_vs_hydrophobic": 2,
+  "conditional_hydrophobic_vs_untreated": 2.5,
+  "actual_absolute_yield": null,
+  "accepted": null
+}

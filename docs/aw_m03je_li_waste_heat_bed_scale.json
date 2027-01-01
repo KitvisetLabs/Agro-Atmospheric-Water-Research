@@ -1,0 +1,23 @@
+{
+  "id": "AW-M03JE",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Xiangyu Li, Bachi El Fil, Buxuan Li, Gustav Graeber, Adela C. Li, Yang Zhong, Mohammed Alshrah, Chad T. Wilson, Emily Lin",
+  "source": "https://doi.org/10.1021/acsenergylett.4c01061",
+  "publisher": "ACS Energy Letters 9,3391–3399 (2024), pp3392/3396",
+  "rights": "CC BY4.0 as article PDF; facts and derived calculations only.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "primary_pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11250079/pdf/#page=2",
+  "prototype_bed_l": 0.2,
+  "prototype_sorbent_g": 10.85,
+  "proposed_bed_l": 1,
+  "proposed_sorbent_g": 230,
+  "predicted_l_kg_d": 5.826,
+  "conditional_l_d": 1.33998,
+  "reported_approx_l_d": 1.3,
+  "packing_mass_ratio": 21.19815668202765,
+  "bed_volume_ratio": 5,
+  "actual_day_delivery": null,
+  "accepted": null
+}

@@ -1,0 +1,62 @@
+{
+  "id": "AW-G03LE",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Saowanit Prabnakorn, Shreedhar Maskey, F. X. Suryadi, Charlotte de Fraiture",
+  "source": "https://www.icid.org/wif2_full_papers/wif2_w.2.2.24.pdf#page=9",
+  "publisher": "World Irrigation Forum 2016 W.2.2.24, Table6",
+  "rights": "Citation and independently calculated numeric facts only; no open reuse license verified.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "months": [
+    "Jul",
+    "Aug",
+    "Sep",
+    "Oct",
+    "Nov"
+  ],
+  "rain_mm": [
+    196,
+    243,
+    250,
+    113,
+    20
+  ],
+  "effective_rain_mm": [
+    132,
+    169,
+    175,
+    65,
+    2
+  ],
+  "water_use_mm": [
+    368,
+    386,
+    377,
+    423,
+    158
+  ],
+  "irrigation_mm": [
+    236,
+    217,
+    202,
+    358,
+    155
+  ],
+  "reported_totals_mm": [
+    821,
+    543,
+    1711,
+    1168
+  ],
+  "row_totals_mm": [
+    822,
+    543,
+    1712,
+    1168
+  ],
+  "nov_residual_mm": 1,
+  "conditional_irrigation_l_rai": 1868800,
+  "actual_local_need": null,
+  "accepted": null
+}

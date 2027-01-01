@@ -2385,3 +2385,12 @@ Four original machine evidence packets and two additional agricultural service p
 - [AW-M04IK](docs/AW_M04IK_WANG_CANOPY_ACID_FLUX_SCOPE.md) — original_machine; Atmospheric Research 330,108605 (2026), §3.2 Eq3/Fig5; accepted null.
 - [AW-G03LC](docs/AW_G03LC_AKANDA_THABUA_RICE_ET_PERCOLATION.md) — special_applied_agriculture; Journal of Civil Engineering, CE28(2),2000 abstract; accepted null.
 - [AW-G03LD](docs/AW_G03LD_LAREDO_PANGOLA_REGROWTH_EVENT.md) — special_applied_agriculture; British Journal of Nutrition 33,1975, printed p160; accepted null.
+
+### R228 — independent machine and applied agricultural source gates
+Four original machine evidence packets and two additional agricultural service packets, no duplication; separate evidence and acceptance null. R163/R226 corrections and existing owner ethical links remain.
+- [AW-M01IY](docs/AW_M01IY_AZAD_MESH_CONTROL_RATIO.md) — original_machine; Bioinspiration & Biomimetics 10,016004 (2015), abstract; accepted null.
+- [AW-M02JA](docs/AW_M02JA_NGUYEN_ENERGY_ROW_SCOPE.md) — original_machine; JTE19(1),29–39 (2024), Tables3–4, §4; accepted null.
+- [AW-M03JE](docs/AW_M03JE_LI_WASTE_HEAT_BED_SCALE.md) — original_machine; ACS Energy Letters 9,3391–3399 (2024), pp3392/3396; accepted null.
+- [AW-M04IL](docs/AW_M04IL_QIAN_SMALL_DROPLET_PH_SCOPE.md) — original_machine; Journal of Meteorological Society of Japan 70(2),711–722 (1992); accepted null.
+- [AW-G03LE](docs/AW_G03LE_PRABNAKORN_MUN_RICE_BALANCE.md) — special_applied_agriculture; World Irrigation Forum 2016 W.2.2.24, Table6; accepted null.
+- [AW-G03LF](docs/AW_G03LF_SANTOS_PANGOLA_REFERENCE_ET.md) — special_applied_agriculture; Engenharia Agrícola28(1), Mar2008; Results; accepted null.

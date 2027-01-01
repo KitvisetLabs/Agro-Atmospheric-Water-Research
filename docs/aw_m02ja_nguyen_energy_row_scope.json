@@ -1,0 +1,31 @@
+{
+  "id": "AW-M02JA",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "T. Vu Nguyen, Thanh-Tuan Pham, T. L. Khai Tong, P. D. Luong Nguyen, T. Bao Nguyen",
+  "source": "https://doi.org/10.54644/jte.2024.1429",
+  "publisher": "JTE19(1),29–39 (2024), Tables3–4, §4",
+  "rights": "Publisher publicly accessible; factual analysis only, no reused tables.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "primary_pdf": "https://jte.edu.vn/index.php/jte/article/download/1429/1261/6552#page=9",
+  "components_kwh": [
+    0.5595,
+    0.5595,
+    0.75,
+    0.01,
+    0.0026
+  ],
+  "recomputed_kwh": 1.8816,
+  "reported_kwh": 1.905,
+  "positive_residual_kwh": 0.0234,
+  "load_fraction": 0.8,
+  "recomputed_load_kwh": 1.50528,
+  "reported_load_kwh": 1.524,
+  "abstract_l_h": 5.5,
+  "table3_l_h": 4,
+  "conditional_abstract_sec": 0.2770909090909091,
+  "conditional_table3_sec": 0.381,
+  "matched_measured_sec": null,
+  "accepted": null
+}
