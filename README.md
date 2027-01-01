@@ -2283,3 +2283,12 @@ Four original machine evidence packets and two additional agricultural service p
 - [AW-M04IA](docs/AW_M04IA_BREUER_FOG_ALIQUOT_TIME_HETEROGENEITY.md) — original_machine; Tellus B (2023), abstract and event analysis; primary PDF https://storage.googleapis.com/jnl-su-j-tbcpm-files/journals/1/articles/35/650d82e940652.pdf#page=11; accepted null.
 - [AW-G03KI](docs/AW_G03KI_BOLING_RICE_YIELD_GAP_MODEL_SCOPE.md) — special_applied_agriculture; NJAS Wageningen Journal of Life Sciences 58:11–19 (2011), publisher abstract; accepted null.
 - [AW-G03KJ](docs/AW_G03KJ_VARELA_PANGOLA_ESTABLISHMENT_DENSITY_CONFOUND.md) — special_applied_agriculture; Acta Agronómica 9(3–4):185–202 (1959), original abstract, Palmira experiments 1956 and 1957; accepted null.
+
+### R218 — independent machine and applied agricultural source gates
+Four original machine evidence packets and two additional agricultural service packets, no duplication; each retains separate evidence and acceptance null. R163 correction and historical discrepancies remain.
+- [AW-M01IO](docs/AW_M01IO_GAO_ANGLE_FOG_RATE_UNIT_DISCREPANCY.md) — original_machine; Microsystems & Nanoengineering 12:174 (2026), DOI 10.1038/s41378-026-01240-1, p10 Fig4b discussion; accepted null.
+- [AW-M02IQ](docs/AW_M02IQ_BELDAR_TEC_AREA_AND_POWER_BOUNDARY.md) — original_machine; IRJET 8(6):4525–4529 (2021), primary abstract p4525; accepted null.
+- [AW-M03IU](docs/AW_M03IU_LIN_MULTISTAGE_RH_ENERGY_TRADEOFF.md) — original_machine; Nature Communications 16:11098 (2025), DOI 10.1038/s41467-025-66053-8, Fig4 and p7; accepted null.
+- [AW-M04IB](docs/AW_M04IB_ALEKSIC_ION_BALANCE_SCREEN_NOT_POTABILITY.md) — original_machine; Atmospheric Environment 43(17):2709–2716 (2009), publisher preview Data section; accepted null.
+- [AW-G03KK](docs/AW_G03KK_KHUNTHASUVON_RICE_IRRIGATION_NUTRIENT_INTERACTION.md) — special_applied_agriculture; Field Crops Research 59(2):99–108 (1998), primary publisher abstract; accepted null.
+- [AW-G03KL](docs/AW_G03KL_TEITZEL_PANGOLA_SEASONAL_RAIN_SITE_SCOPE.md) — special_applied_agriculture; Queensland Journal of Agricultural and Animal Sciences 40(1):1–14 (1983), p4 Table3; accepted null.

@@ -1,0 +1,21 @@
+{
+  "id": "AW-M01IO",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Hanpeng Gao, Li Li, Yamin Hu, Oliveira Henriques Moita Ana Sofia, Xi Wang, Zong Meng, Zhiwu Han, Yan Liu",
+  "source": "https://www.nature.com/articles/s41378-026-01240-1.pdf#page=10",
+  "publisher": "Microsystems & Nanoengineering 12:174 (2026), DOI 10.1038/s41378-026-01240-1, p10 Fig4b discussion",
+  "rights": "Open access; exact subtype not rechecked, facts and own arithmetic only.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "reported_90_g_cm2_h": 7.72,
+  "reported_15_mg_cm2_h": 10.142,
+  "reported_improvement_pct": 61.62,
+  "normalized_90_kg_m2_h": 77.2,
+  "normalized_15_kg_m2_h": 0.10142,
+  "conditional_ratio": 761.1910865706961,
+  "conditional_improvement_pct": 76019.10865706962,
+  "implied_15_g_cm2_h": 4.776636554881821,
+  "actual_corrected_angle_rate": null,
+  "accepted": null
+}

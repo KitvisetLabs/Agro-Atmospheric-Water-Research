@@ -1,0 +1,33 @@
+{
+  "id": "AW-G03KL",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "J. K. Teitzel, J. Standley, R. A. Abbott",
+  "source": "https://era.dpi.qld.gov.au/id/eprint/11679/1/QJAAS_40%5B1%5D_1983_pp1-14_teitzel.pdf#page=4",
+  "publisher": "Queensland Journal of Agricultural and Animal Sciences 40(1):1–14 (1983), p4 Table3",
+  "rights": "Government repository primary paper; reuse license not confirmed, facts and own calculations only.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "site1_jul_dec_1972_mm": [
+    35,
+    127,
+    104
+  ],
+  "site2_jul_dec_1972_mm": [
+    40,
+    88,
+    98
+  ],
+  "season_sum_mm": [
+    266,
+    226
+  ],
+  "conditional_rain_equiv_l_rai": [
+    425600,
+    361600
+  ],
+  "conditional_difference_l_rai": 64000,
+  "actual_effective_rain_l": null,
+  "actual_awg_needed_l": null,
+  "accepted": null
+}

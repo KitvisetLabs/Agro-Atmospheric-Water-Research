@@ -1,0 +1,49 @@
+{
+  "id": "AW-M04IB",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Nenad Aleksic, K. Roy, G. Sistla, J. Dukett, N. Houck, P. Casson",
+  "source": "https://doi.org/10.1016/j.atmosenv.2009.02.053",
+  "publisher": "Atmospheric Environment 43(17):2709–2716 (2009), publisher preview Data section",
+  "rights": "Rights reserved; factual paraphrase and own synthetic controls only.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "source_threshold_ueq_l": 100,
+  "low_rpd_max_pct": 100,
+  "high_rpd_max_pct": 25,
+  "cases": [
+    {
+      "a": 90,
+      "c": 30,
+      "rpd": 100,
+      "excluded": false
+    },
+    {
+      "a": 90,
+      "c": 29.99,
+      "rpd": 100.02500208350698,
+      "excluded": true
+    },
+    {
+      "a": 135,
+      "c": 105,
+      "rpd": 25,
+      "excluded": false
+    },
+    {
+      "a": 135,
+      "c": 104.99,
+      "rpd": 25.009375390641278,
+      "excluded": true
+    },
+    {
+      "a": null,
+      "c": 100,
+      "rpd": null,
+      "excluded": true
+    }
+  ],
+  "actual_potability": null,
+  "actual_water_release": null,
+  "accepted": null
+}

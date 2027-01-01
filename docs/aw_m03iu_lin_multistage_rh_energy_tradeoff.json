@@ -1,0 +1,38 @@
+{
+  "id": "AW-M03IU",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Haosheng Lin, Yan Song, Zhixiong Ding, Yunren Sui, Zengguang Sui, Fuxiang Li, Jia Zhu, Wei Wu",
+  "source": "https://www.nature.com/articles/s41467-025-66053-8.pdf#page=7",
+  "publisher": "Nature Communications 16:11098 (2025), DOI 10.1038/s41467-025-66053-8, Fig4 and p7",
+  "rights": "Open access; exact subtype not rechecked, facts and own arithmetic only.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "rh_pct": 40,
+  "stage": [
+    1,
+    2,
+    3
+  ],
+  "gross_kg_day": [
+    0.66,
+    0.79,
+    0.81
+  ],
+  "specific_kwh_kg": [
+    2.43,
+    2.21,
+    2.35
+  ],
+  "conditional_kwh_day": [
+    1.6038000000000001,
+    1.7459,
+    1.9035000000000002
+  ],
+  "triple_vs_dual_increment_kg": 0.02,
+  "triple_vs_dual_increment_kwh": 0.15760000000000018,
+  "conditional_marginal_kwh_kg": 7.880000000000009,
+  "actual_site_lcow": null,
+  "actual_qualified_l": null,
+  "accepted": null
+}

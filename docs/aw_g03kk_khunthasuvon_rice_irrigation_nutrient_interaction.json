@@ -1,0 +1,22 @@
+{
+  "id": "AW-G03KK",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Somjit Khunthasuvon, Satit Rajastasereekul, Prissana Hanviriyapant, Panya Romyen, Shu Fukai, Jaya Basnayake, Ekasith Skulkhu",
+  "source": "https://doi.org/10.1016/S0378-4290(98)00109-9",
+  "publisher": "Field Crops Research 59(2):99–108 (1998), primary publisher abstract",
+  "rights": "Rights reserved, factual paraphrase and own arithmetic only.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "experiments": 7,
+  "paired_fields_nominal": 14,
+  "reported_max_reduction_pct": 65,
+  "conditional_retained_fraction": 0.35,
+  "mean_manure_gain_kg_ha": 850,
+  "mean_chemical_gain_kg_ha": 1000,
+  "manure_gain_kg_rai": 136,
+  "chemical_gain_kg_rai": 160,
+  "actual_irrigation_l": null,
+  "actual_awg_yield": null,
+  "accepted": null
+}

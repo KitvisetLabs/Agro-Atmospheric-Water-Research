@@ -1,0 +1,20 @@
+{
+  "id": "AW-M02IQ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Mahavir K. Beldar, Roheshkumar S. Lavate",
+  "source": "https://mail.irjet.com/archives/V8/i6/IRJET-V8I6819.pdf#page=1",
+  "publisher": "IRJET 8(6):4525–4529 (2021), primary abstract p4525",
+  "rights": "Copyright IRJET 2021; factual paraphrase and own arithmetic only.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "reported_ml_h": 12,
+  "reported_input_w": 128.88,
+  "reported_condensation_area_m2": 0.0033,
+  "conditional_kwh_l": 10.74,
+  "conditional_l_m2_h": 3.6363636363636362,
+  "conditional_1l_h": 83.33333333333333,
+  "actual_wall_scope": null,
+  "actual_qualified_l": null,
+  "accepted": null
+}
