@@ -2537,3 +2537,12 @@ Four original machine source packets and two additional agricultural service pac
 - [AW-M04JO](docs/AW_M04JO_WALDMAN_ACID_FOG_PH_ACTIVITY_SCOPE.md) — original_machine; Science218(4573):677–680 (1982), DOI10.1126/science.218.4573.677, primary author abstract; accepted null.
 - [AW-G03NK](docs/AW_G03NK_GHONEIM_RICE_TABLE8_WATER_DISCREPANCY.md) — special_applied_agriculture; Journal of Plant Production, Mansoura University 11(1):7–16 (2020), indexed primary Table8 text, printed p14; accepted null.
 - [AW-G03NL](docs/AW_G03NL_CHEN_PANGOLA_DIGESTATE_N_AND_QUALITY_SCOPE.md) — special_applied_agriculture; Taiwan Livestock Research57(3):161–170 (2024), indexed official abstract; accepted null.
+
+### R258 — independent machine and applied agricultural source gates
+Four original machine source packets and two additional agricultural service packets; separate evidence and acceptance null. R163/R226 corrections and owner ethics links remain. R254 Buu pF/bar discrepancy and R255 retrieval hold remain. R257 Ghoneim Table8 indexed discrepancy remains held pending visual verification; PDF and screenshot retried unsuccessfully.
+- [AW-M01KC](docs/AW_M01KC_CERRO_TALINAY_PROJECTED_COLLECTOR_SERVICE.md) — original_machine; FogQuest project chronology; accepted null.
+- [AW-M02KE](docs/AW_M02KE_KHAN_CONDENSATE_CREDIT_CONFLICT.md) — original_machine; IJERT DOI10.17577/IJERTV3IS060693; accepted null.
+- [AW-M03KI](docs/AW_M03KI_GANDHIDASAN_STAGE_RATE_RATIO.md) — original_machine; KFUPM author-affiliation record DOI10.1111/j.1747-6593.2009.00189.x; accepted null.
+- [AW-M04JP](docs/AW_M04JP_WRZESINSKY_FOG_SAMPLE_N_BALANCE.md) — original_machine; University-hosted dissertation English summary xii; accepted null.
+- [AW-G03NM](docs/AW_G03NM_LIANG_RICE_CONTROLLED_IRRIGATION_DENOMINATOR.md) — special_applied_agriculture; Author abstract indexed by USDA NAL/FAO AGRIS; DOI10.1016/j.still.2021.104944; accepted null.
+- [AW-G03NN](docs/AW_G03NN_CHEN_PANGOLA_ALFALFA_IRRIGATION_CONFOUND.md) — special_applied_agriculture; Taiwan TLRI Livestock Research 58(2):135–144 official indexed abstract; accepted null.

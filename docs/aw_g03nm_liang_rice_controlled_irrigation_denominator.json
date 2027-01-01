@@ -1,0 +1,31 @@
+{
+  "id": "AW-G03NM",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Hao Liang, Shihong Yang, Junzeng Xu, Kelin Hu (2021)",
+  "source": "https://agris.fao.org/search/en/providers/122535/records/65de4a5a7c7033e84bea7ace",
+  "publisher": "Author abstract indexed by USDA NAL/FAO AGRIS; DOI10.1016/j.still.2021.104944",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "field_years": 2,
+  "irrigation_regimes": 2,
+  "n_regimes": 2,
+  "conditional_factorial_cells": 4,
+  "reported_irrigation_saving_pct": 34.1,
+  "reported_nonproductive_reduction_pct": [
+    16.9,
+    20
+  ],
+  "synthetic_baseline_irrigation_l": 1000,
+  "synthetic_controlled_irrigation_l": 659,
+  "reported_rrmse_ponding_pct": 24,
+  "reported_rrmse_yield_pct": 4.6,
+  "actual_crop_requirement": null,
+  "prior_ghoneim_visual": "unresolved; direct PDF and screenshot failed, indexed Table8 14310 and13000 vs19.15 printed text",
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

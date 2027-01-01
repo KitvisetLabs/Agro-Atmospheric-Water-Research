@@ -1,0 +1,22 @@
+{
+  "id": "AW-M03KI",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "P. Gandhidasan and H. I. Abualhamayel (2010)",
+  "source": "https://pure.kfupm.edu.sa/en/publications/investigation-of-humidity-harvest-as-an-alternative-water-source-/",
+  "publisher": "KFUPM author-affiliation record DOI10.1111/j.1747-6593.2009.00189.x",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "absorption_l_m2_day": 2.11,
+  "desorption_l_m2_day": 1.15,
+  "conditional_stage_ratio": 0.5450236966824644,
+  "conditional_difference_l_m2_day": 0.96,
+  "matched_cycles": null,
+  "wall_energy": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

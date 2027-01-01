@@ -1,0 +1,29 @@
+{
+  "id": "AW-G03NN",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "陳嘉昇、王紓愍、游翠凰、劉信宏 (2025)",
+  "source": "https://www.tlri.gov.tw/view.php?font-size=l&id=2340&subtheme=&theme=livestock_research",
+  "publisher": "Taiwan TLRI Livestock Research 58(2):135–144 official indexed abstract",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "field_trials": 2,
+  "seedbed_width_cm": [
+    1,
+    6
+  ],
+  "conditional_width_ratio": 6,
+  "conditional_width_m": [
+    0.01,
+    0.06
+  ],
+  "irrigation_response": "alfalfa stronger than Pangola in trial II",
+  "actual_applied_irrigation_l": null,
+  "actual_pangola_crop_requirement": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

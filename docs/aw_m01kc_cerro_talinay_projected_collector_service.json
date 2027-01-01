@@ -1,0 +1,22 @@
+{
+  "id": "AW-M01KC",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "FogQuest project team (2004–2009)",
+  "source": "https://www.fogquest.org/projects/past-projects/chile-cerro-talinay",
+  "publisher": "FogQuest project chronology",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "built_collectors_2005": 6,
+  "projected_gross_l_day": 1000,
+  "conditional_equal_l_collector_day": 166.66666666666666,
+  "earlier_plan_collectors": 10,
+  "observed_delivery": null,
+  "project_status_2009": "on hold; materials partly moved",
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "potability": null,
+  "actual_lcow": null
+}
