@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "138f720ab3acf117157e39a0979dec413eb23997",
-  "coverage": "1467 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "bb4f9177c26d7dd64dbdc07de867f2b5987efce2",
+  "coverage": "1473 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -18211,6 +18211,84 @@
       ],
       "scripts": [
         "scripts/aw_g03mt_nestel_pangola_establishment_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01JT",
+      "program": "AW-M01",
+      "document": "docs/AW_M01JT_DHOFAR_SEASONAL_STORAGE_SCOPE.md",
+      "records": [
+        "docs/aw_m01jt_dhofar_seasonal_storage_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01jt_dhofar_seasonal_storage_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02JV",
+      "program": "AW-M02",
+      "document": "docs/AW_M02JV_CATUNDA_DATASET_TRIAL_SCOPE.md",
+      "records": [
+        "docs/aw_m02jv_catunda_dataset_trial_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02jv_catunda_dataset_trial_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03JZ",
+      "program": "AW-M03",
+      "document": "docs/AW_M03JZ_ISLAM_STILL_BEAKER_CONTROL.md",
+      "records": [
+        "docs/aw_m03jz_islam_still_beaker_control.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03jz_islam_still_beaker_control.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04JG",
+      "program": "AW-M04",
+      "document": "docs/AW_M04JG_MILLET_FOG_ION_MAX_SCOPE.md",
+      "records": [
+        "docs/aw_m04jg_millet_fog_ion_max_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04jg_millet_fog_ion_max_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03MU",
+      "program": "AW-G03",
+      "document": "docs/AW_G03MU_DOU_RICE_THEORETICAL_YIELD_SCOPE.md",
+      "records": [
+        "docs/aw_g03mu_dou_rice_theoretical_yield_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03mu_dou_rice_theoretical_yield_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03MV",
+      "program": "AW-G03",
+      "document": "docs/AW_G03MV_CHEN_PANGOLA_WATER_N_CONFOUND.md",
+      "records": [
+        "docs/aw_g03mv_chen_pangola_water_n_confound.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03mv_chen_pangola_water_n_confound.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -51577,6 +51655,164 @@
         "actual_lcow"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01jt_dhofar_seasonal_storage_scope.json",
+      "blob": "39e3b52870c7010a9bc769d7222cda9b1714bab2",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "monsoon_mean_l_m2_d",
+        "upper_elevation_m",
+        "approx_fog_months",
+        "stipulated_season_days",
+        "stipulated_year_days",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02jv_catunda_dataset_trial_scope.json",
+      "blob": "6875efc0fa8f664376c26013200798c8f1812a3f",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "trials",
+        "measurement_hours_each",
+        "published_version",
+        "records_downloaded",
+        "observed_total_l",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03jz_islam_still_beaker_control.json",
+      "blob": "8ea3a6c624337873b02cb7054cdedbaa280e1fde",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "days",
+        "window_h",
+        "burial_cm",
+        "glass_temp_drop_pct",
+        "unburied_dew_relative_pct",
+        "beaker_water_present",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04jg_millet_fog_ion_max_scope.json",
+      "blob": "114ed99b7f562b1da570147379d847ac98e7df84",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "year",
+        "samples",
+        "ph_min",
+        "ph_max",
+        "nitrate_max_ueq_l",
+        "sulfate_max_ueq_l",
+        "chloride_max_ueq_l",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03mu_dou_rice_theoretical_yield_scope.json",
+      "blob": "2b42f0f5c262a8d0b0826e1eb0f180342d8507e8",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "years",
+        "la_theoretical_t_ha",
+        "ck_theoretical_t_ha",
+        "printed_ck_lower_pct",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03mv_chen_pangola_water_n_confound.json",
+      "blob": "5ed0603466cf3d83d60bf6ab9c353b7f5537e181",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "mean_pangola_dm_g_m2",
+        "treatment",
+        "n_recovery_pct",
+        "soil_n_initial_pct",
+        "soil_n_final_pangola_pct",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -55989,7 +56225,25 @@
     "scripts/aw_g03ms_hossain_rice_meter_cost_scope.test.mjs": "39a502155ec8826aa8ecf10d496d42b681204e23",
     "docs/aw_g03mt_nestel_pangola_establishment_scope.json": "7599c6ef90b91e165fdec9c27df5aa151f3202c1",
     "docs/AW_G03MT_NESTEL_PANGOLA_ESTABLISHMENT_SCOPE.md": "1bdecaee969e791aefa6fa9a88b4707b32a9144b",
-    "scripts/aw_g03mt_nestel_pangola_establishment_scope.test.mjs": "ce6abb4525d56919e0ebc289a6d9458095166830"
+    "scripts/aw_g03mt_nestel_pangola_establishment_scope.test.mjs": "ce6abb4525d56919e0ebc289a6d9458095166830",
+    "docs/aw_m01jt_dhofar_seasonal_storage_scope.json": "39e3b52870c7010a9bc769d7222cda9b1714bab2",
+    "docs/AW_M01JT_DHOFAR_SEASONAL_STORAGE_SCOPE.md": "2b32410cc2b20a394922be240d2ca9a6bc81142c",
+    "scripts/aw_m01jt_dhofar_seasonal_storage_scope.test.mjs": "b7b588dfee09b7109b820b859c4ba2ca6e1f2d84",
+    "docs/aw_m02jv_catunda_dataset_trial_scope.json": "6875efc0fa8f664376c26013200798c8f1812a3f",
+    "docs/AW_M02JV_CATUNDA_DATASET_TRIAL_SCOPE.md": "450e71a9aed5e1a4cd1fa3a5e57f423928064e8f",
+    "scripts/aw_m02jv_catunda_dataset_trial_scope.test.mjs": "cf18a27d1f1aec757b690658beee7353e86a64c3",
+    "docs/aw_m03jz_islam_still_beaker_control.json": "8ea3a6c624337873b02cb7054cdedbaa280e1fde",
+    "docs/AW_M03JZ_ISLAM_STILL_BEAKER_CONTROL.md": "19a57380616c7c07a496ab1312011321161c5448",
+    "scripts/aw_m03jz_islam_still_beaker_control.test.mjs": "ec69cc405bb5b35ab1180fe260a1aeed6e532f76",
+    "docs/aw_m04jg_millet_fog_ion_max_scope.json": "114ed99b7f562b1da570147379d847ac98e7df84",
+    "docs/AW_M04JG_MILLET_FOG_ION_MAX_SCOPE.md": "a01764c423367e0aea43f8f25d56ee3941f55130",
+    "scripts/aw_m04jg_millet_fog_ion_max_scope.test.mjs": "294014d3f5c5c7fb41c157da89125c15ee83c82b",
+    "docs/aw_g03mu_dou_rice_theoretical_yield_scope.json": "2b42f0f5c262a8d0b0826e1eb0f180342d8507e8",
+    "docs/AW_G03MU_DOU_RICE_THEORETICAL_YIELD_SCOPE.md": "9357a06ac20c2e06f1d53fae283067b2a8cc56c2",
+    "scripts/aw_g03mu_dou_rice_theoretical_yield_scope.test.mjs": "8e60494f7e51581a2542cad819b8386c63be03c1",
+    "docs/aw_g03mv_chen_pangola_water_n_confound.json": "5ed0603466cf3d83d60bf6ab9c353b7f5537e181",
+    "docs/AW_G03MV_CHEN_PANGOLA_WATER_N_CONFOUND.md": "aabccf0c0d28e3f9c2916600075b9b24c9e41f2e",
+    "scripts/aw_g03mv_chen_pangola_water_n_confound.test.mjs": "ab517f82700453cd08ba9ed648ab022678ba9b53"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -57319,6 +57573,19 @@
     "special_applied_agriculture": [
       "AW-G03MS",
       "AW-G03MT"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r249": {
+    "original_machine": [
+      "AW-M01JT",
+      "AW-M02JV",
+      "AW-M03JZ",
+      "AW-M04JG"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03MU",
+      "AW-G03MV"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
