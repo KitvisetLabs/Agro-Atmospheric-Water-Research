@@ -1,0 +1,30 @@
+{
+  "id": "AW-G03MY",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Dandan Wu, Yinghao Li, Zhengyuqi Ma, Shujun Wang, Taotao Chen, Hongtao Zou, Jingjun Li, Yang Gao (2026)",
+  "source": "https://doi.org/10.3389/fpls.2026.1840297",
+  "publisher": "Frontiers in Plant Science 17, §3.7 and §2.3.3",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "years": [
+    2023,
+    2024
+  ],
+  "awd_irrigation_reduction_pct": [
+    16,
+    15
+  ],
+  "awd_wue_gain_pct": [
+    16,
+    15
+  ],
+  "source_cost_cny_m3": 0.16,
+  "stipulated_cf_m3_ha": 1000,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

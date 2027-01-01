@@ -1,0 +1,27 @@
+{
+  "id": "AW-M02JX",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Aaya Almarzooqi, Sondus Al-Qudah, Ibrahim I. El-Sharkawy, Ahmed A. Alhindawi, Abdul Ghani Olabi (2026)",
+  "source": "https://doi.org/10.21741/9781644904176-90",
+  "publisher": "Materials Research Proceedings 67:663–670, publisher abstract",
+  "rights": "CC BY 3.0 according to publisher; credited source and independently derived factual arithmetic only.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "rh_pct": [
+    60,
+    92
+  ],
+  "relative_increase_pct": 124.7,
+  "airflow_m3_h": 600,
+  "reported_sec_kj_kg": 937,
+  "diurnal_mass_kg_per_half_hour": [
+    0.28,
+    0.95
+  ],
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

@@ -1,0 +1,29 @@
+{
+  "id": "AW-M03KB",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Sunil Gupta (2018)",
+  "source": "https://doi.org/10.18297/etd/3087",
+  "publisher": "University of Louisville master's thesis abstract",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "adsorb_minutes_range": [
+    2,
+    5
+  ],
+  "desorb_minutes_range": [
+    2,
+    5
+  ],
+  "desorb_temp_c_range": [
+    60,
+    80
+  ],
+  "historical_material_cost_usd_kg": 20,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

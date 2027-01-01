@@ -1,0 +1,33 @@
+{
+  "id": "AW-G03MZ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "張定偉 (Chang, 1989)",
+  "source": "https://www.tlri.gov.tw/view.php?id=2071&print=Y&subtheme=&theme=livestock_research",
+  "publisher": "Taiwan Livestock Research 22(2):67–74, Ministry of Agriculture abstract",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "years": [
+    1987,
+    1988
+  ],
+  "soil_loss_heavy_kg_ha": [
+    1680,
+    2720
+  ],
+  "soil_loss_light_kg_ha": [
+    1400,
+    2450
+  ],
+  "soil_loss_control_kg_ha": [
+    700,
+    1670
+  ],
+  "reported_significant_differences": false,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

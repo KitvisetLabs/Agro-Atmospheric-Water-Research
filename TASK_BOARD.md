@@ -2474,3 +2474,12 @@ Four original machine evidence packets and two additional agricultural service p
 - [AW-M04JH](docs/AW_M04JH_CHERIF_FILTERED_TOTAL_SCOPE.md) — original_machine; Environmental Pollution 103(2–3):301–308, primary institutional abstract; accepted null.
 - [AW-G03MW](docs/AW_G03MW_OPOKU_RICE_GENOTYPE_IWP_SCOPE.md) — special_applied_agriculture; Food and Energy Security 15(6):e70363, publisher field comparison/Supplementary Fig10; accepted null.
 - [AW-G03MX](docs/AW_G03MX_GUYANA_PANGOLA_DRY_SERVICE_SCOPE.md) — special_applied_agriculture; Colonial report 1961, printed p101 Production; accepted null.
+
+### R251 — independent machine and applied agricultural source gates
+Four original machine evidence packets and two additional agricultural service packets, no duplication; separate evidence and acceptance null. R163/R226 corrections and all owner ethical links remain.
+- [AW-M01JV](docs/AW_M01JV_TOJQUIA_DEPLOYMENT_STAGE_SCOPE.md) — original_machine; FogQuest project report; accepted null.
+- [AW-M02JX](docs/AW_M02JX_ALMARZOOQI_COOLING_SEC_SCOPE.md) — original_machine; Materials Research Proceedings 67:663–670, publisher abstract; accepted null.
+- [AW-M03KB](docs/AW_M03KB_GUPTA_DESICCANT_KINETICS_SCOPE.md) — original_machine; University of Louisville master's thesis abstract; accepted null.
+- [AW-M04JI](docs/AW_M04JI_ROMPP_FOG_HALOACETATE_SCOPE.md) — original_machine; Environmental Science & Technology 35(7):1294–1298, author abstract PMID11348059; accepted null.
+- [AW-G03MY](docs/AW_G03MY_WU_RICE_IRRIGATION_COST_SCOPE.md) — special_applied_agriculture; Frontiers in Plant Science 17, §3.7 and §2.3.3; accepted null.
+- [AW-G03MZ](docs/AW_G03MZ_CHANG_PANGOLA_EROSION_SCOPE.md) — special_applied_agriculture; Taiwan Livestock Research 22(2):67–74, Ministry of Agriculture abstract; accepted null.

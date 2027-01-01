@@ -1,0 +1,26 @@
+{
+  "id": "AW-M01JV",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "FogQuest / Tojquia community team (2007–2018 updates)",
+  "source": "https://www.fogquest.org/projects/current-projects/tojquia",
+  "publisher": "FogQuest project report",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "count_2009": 28,
+  "lower_l_day_2009": 5000,
+  "count_2010": 30,
+  "estimated_l_day_2010": 6000,
+  "new_count_2018": 5,
+  "expected_l_each_day_range_2018": [
+    200,
+    400
+  ],
+  "tank_l_2006": 3200,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

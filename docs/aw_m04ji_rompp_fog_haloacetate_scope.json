@@ -1,0 +1,30 @@
+{
+  "id": "AW-M04JI",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "A Römpp, O Klemm, W Fricke, H Frank (2001)",
+  "source": "https://doi.org/10.1021/es0012220",
+  "publisher": "Environmental Science & Technology 35(7):1294–1298, author abstract PMID11348059",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "fog_count": 96,
+  "rain_count_lower_exclusive": 100,
+  "analytes": [
+    "MCA",
+    "DCA",
+    "TCA",
+    "TFA"
+  ],
+  "maxima_ug_l": [
+    11,
+    5,
+    2,
+    2
+  ],
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "potability": null,
+  "actual_lcow": null
+}
