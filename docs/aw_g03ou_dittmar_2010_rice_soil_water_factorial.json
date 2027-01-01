@@ -1,0 +1,37 @@
+{
+  "id": "AW-G03OU",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Jessica Dittmar et al.",
+  "source": "https://pubmed.ncbi.nlm.nih.gov/21043519/",
+  "publisher": "Environmental Science & Technology December2010 DOI10.1021/es101962d",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-02 ICT",
+  "partition": "special_applied_agriculture",
+  "field_harvest_years": [
+    2005,
+    2006,
+    2007
+  ],
+  "synthetic_yield_as_index": [
+    [
+      1,
+      3
+    ],
+    [
+      5,
+      9
+    ]
+  ],
+  "synthetic_water_contrast_low_soil": 2,
+  "synthetic_water_contrast_high_soil": 4,
+  "synthetic_interaction": 2,
+  "actual_grain_as_concentration": null,
+  "same_lineage": "Munshiganj research lineage R272–R274, not independent site.",
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

@@ -3134,3 +3134,12 @@ Four original machine source packets and two additional agricultural service pac
 - [AW-M04KF](docs/AW_M04KF_CAPE_2015_OROGRAPHIC_CHEMISTRY_SCOPE.md) — original_machine; Atmospheric Research 153 (2015) 335–347 DOI10.1016/j.atmosres.2014.09.003 author accepted manuscript conclusions; accepted null.
 - [AW-G03OS](docs/AW_G03OS_DITTMAR_2010_SOIL_STOCK_BALANCE.md) — special_applied_agriculture; Environmental Science & Technology 44 (2010) 2925–2931 DOI10.1021/es903117r; accepted null.
 - [AW-G03OT](docs/AW_G03OT_CARO_COSTAS_1972_GRAZING_DENOMINATOR.md) — special_applied_agriculture; J Agric Univ Puerto Rico 56(3) 219–222 DOI10.46429/jaupr.v56i3.10827 hosted primary abstract; accepted null.
+
+### R275 — independent machine and applied agricultural source gates
+Four original machine source packets and two additional agricultural service packets; separate evidence and acceptance null. R163/R226 corrections, G03EK, owner ethics links and all historical discrepancies retained, including R271 Rosenthal/Burkard holds and R272/R273 Suau original laboratory report inaccessible.
+- [AW-M01KT](docs/AW_M01KT_MILETA_2001_CROATIA_WINDOW.md) — original_machine; 2001 Fog and Fog Collection p267 Table 1; accepted null.
+- [AW-M02KV](docs/AW_M02KV_LEDERMUELLER_2025_POWER_UNIT_HOLD.md) — original_machine; US20250034847A1 claims 40,50; accepted null.
+- [AW-M03KZ](docs/AW_M03KZ_SHAHZAD_XU_2024_RECOVERED_HEAT.md) — original_machine; GB2624409A first aspect/claim1; accepted null.
+- [AW-M04KG](docs/AW_M04KG_KIM_2019_ORGANIC_CHEMISTRY_RATIO.md) — original_machine; Atmospheric Environment 200 (2019), DOI10.1016/j.atmosenv.2018.11.062; accepted null.
+- [AW-G03OU](docs/AW_G03OU_DITTMAR_2010_RICE_SOIL_WATER_FACTORIAL.md) — special_applied_agriculture; Environmental Science & Technology December2010 DOI10.1021/es101962d; accepted null.
+- [AW-G03OV](docs/AW_G03OV_FUKUMOTO_2003_MEALANI_SITE_INTERVAL.md) — special_applied_agriculture; University of Hawai'i CTAHR April2003 LM-4 Table 1; accepted null.
