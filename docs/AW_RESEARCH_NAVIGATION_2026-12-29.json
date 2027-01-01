@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "52626a2c8379fae22c8ce9a9ea9760dc3899f19a",
-  "coverage": "1539 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "1a7cd1e49874e4b5dca674de139a0c36d2a900bf",
+  "coverage": "1545 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -19147,6 +19147,84 @@
       ],
       "scripts": [
         "scripts/aw_g03nr_liu_pangola_agrivoltaic_yield_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01KF",
+      "program": "AW-M01",
+      "document": "docs/AW_M01KF_PADRE_HURTADO_RESERVOIR_SERVICE_BOUND.md",
+      "records": [
+        "docs/aw_m01kf_padre_hurtado_reservoir_service_bound.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01kf_padre_hurtado_reservoir_service_bound.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02KH",
+      "program": "AW-M02",
+      "document": "docs/AW_M02KH_FAQIH_PATENT_MODEL_DAILY_ENVELOPE.md",
+      "records": [
+        "docs/aw_m02kh_faqih_patent_model_daily_envelope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02kh_faqih_patent_model_daily_envelope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03KL",
+      "program": "AW-M03",
+      "document": "docs/AW_M03KL_MICHEL_RECIRCULATION_THROUGHPUT_NOT_CAPTURE.md",
+      "records": [
+        "docs/aw_m03kl_michel_recirculation_throughput_not_capture.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03kl_michel_recirculation_throughput_not_capture.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04JS",
+      "program": "AW-M04",
+      "document": "docs/AW_M04JS_MUNGER_RIVERSIDE_SULFATE_EQUIVALENT_DISCREPANCY.md",
+      "records": [
+        "docs/aw_m04js_munger_riverside_sulfate_equivalent_discrepancy.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04js_munger_riverside_sulfate_equivalent_discrepancy.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03NS",
+      "program": "AW-G03",
+      "document": "docs/AW_G03NS_PAUL_BRRI_RICE_SAVING_DENOMINATORS.md",
+      "records": [
+        "docs/aw_g03ns_paul_brri_rice_saving_denominators.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03ns_paul_brri_rice_saving_denominators.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03NT",
+      "program": "AW-G03",
+      "document": "docs/AW_G03NT_CHEN_PANGOLA_MIXED_SWARD_SEASONAL_SCOPE.md",
+      "records": [
+        "docs/aw_g03nt_chen_pangola_mixed_sward_seasonal_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03nt_chen_pangola_mixed_sward_seasonal_scope.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -54628,6 +54706,192 @@
         "actual_lcow"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01kf_padre_hurtado_reservoir_service_bound.json",
+      "blob": "fefd6038bbbbe24c25f3040bddcbd23895ac7898",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "collectors",
+        "reported_daily_supply_l",
+        "pipeline_km",
+        "reservoir_m3",
+        "conditional_reservoir_l",
+        "conditional_fill_days_empty_no_draw",
+        "conditional_equal_collector_l_day",
+        "actual_storage_turnover",
+        "current_operation",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02kh_faqih_patent_model_daily_envelope.json",
+      "blob": "1f700bd01a6bbf46ec7ac11ab403e6cd47668a07",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "predicted_peak_ml_h",
+        "peak_condition_c",
+        "peak_condition_rh_pct",
+        "conditional_peak_l_h",
+        "conditional_peak_l_24h",
+        "actual_hours_at_peak",
+        "actual_wall_energy",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03kl_michel_recirculation_throughput_not_capture.json",
+      "blob": "95b9087fea7b9397715e3dce6840ed680a3bd55d",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "claimed_concept",
+        "synthetic_internal_air_mass_per_pass_kg",
+        "synthetic_pass_count",
+        "synthetic_internal_throughput_kg",
+        "synthetic_unique_air_kg",
+        "synthetic_water_release_g",
+        "synthetic_condensed_g",
+        "conditional_water_recovery",
+        "actual_external_air_kg",
+        "actual_tank_l",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04js_munger_riverside_sulfate_equivalent_discrepancy.json",
+      "blob": "3db12fd5f35b7145205255ca15deb67635191f46",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "indexed_thesis_sulfate_microN",
+        "indexed_journal_sulfate_microM",
+        "journal_source",
+        "sulfate_charge_magnitude",
+        "conditional_thesis_mmol_l",
+        "conditional_journal_mmol_l",
+        "sulfate_molar_mass_g_mol",
+        "conditional_thesis_mg_l",
+        "conditional_journal_mg_l",
+        "visual_verified",
+        "actual_sulfate_concentration_mg_l",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03ns_paul_brri_rice_saving_denominators.json",
+      "blob": "14943a1a82bead584179753e522eefedf40a1e1b",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "dry2010_control_irrigation_mm",
+        "dry2010_awd_irrigation_mm",
+        "dry2010_control_total_mm",
+        "dry2010_awd_total_mm",
+        "dry2010_awd_grain_kg_ha",
+        "dry2010_awd_reported_wp",
+        "dry2010_awd_recomputed_wp",
+        "dry2010_irrigation_saving_pct",
+        "dry2010_total_saving_pct",
+        "dry2011_control_irrigation_mm",
+        "dry2011_awd_irrigation_mm",
+        "dry2011_control_total_mm",
+        "dry2011_awd_total_mm",
+        "dry2011_irrigation_saving_pct",
+        "dry2011_total_saving_pct",
+        "visual_verified",
+        "actual_local_demand",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03nt_chen_pangola_mixed_sward_seasonal_scope.json",
+      "blob": "d3f6eb8e08d4422309452982d4a7b8335462ba34",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "mixed_legume_dm_share_pct",
+        "conditional_nonlegume_pct",
+        "mixed_annual_aboveground_n_kg_ha",
+        "conditional_n_kg_rai",
+        "actual_pangola_only_yield",
+        "actual_applied_water_l",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -59256,7 +59520,25 @@
     "scripts/aw_g03nq_morshed_2010_rice_yield_water_discrepancy.test.mjs": "92c7f944db80c4ceac108281a13e424e37877a22",
     "docs/aw_g03nr_liu_pangola_agrivoltaic_yield_scope.json": "0f2a984c68e477e55f5935cc8c8d512bc116e12f",
     "docs/AW_G03NR_LIU_PANGOLA_AGRIVOLTAIC_YIELD_SCOPE.md": "88570c2e5b27c0de1feccef03ffeb1788765b4df",
-    "scripts/aw_g03nr_liu_pangola_agrivoltaic_yield_scope.test.mjs": "8d304152a0ea90def54e9b755e923a8e4e1805c5"
+    "scripts/aw_g03nr_liu_pangola_agrivoltaic_yield_scope.test.mjs": "8d304152a0ea90def54e9b755e923a8e4e1805c5",
+    "docs/aw_m01kf_padre_hurtado_reservoir_service_bound.json": "fefd6038bbbbe24c25f3040bddcbd23895ac7898",
+    "docs/AW_M01KF_PADRE_HURTADO_RESERVOIR_SERVICE_BOUND.md": "179cee3cb7e6e4f2fdce0858da9ec8527d9aefe1",
+    "scripts/aw_m01kf_padre_hurtado_reservoir_service_bound.test.mjs": "8557a4680c0ab28d53d828aca8ff6c82ec2fd5a2",
+    "docs/aw_m02kh_faqih_patent_model_daily_envelope.json": "1f700bd01a6bbf46ec7ac11ab403e6cd47668a07",
+    "docs/AW_M02KH_FAQIH_PATENT_MODEL_DAILY_ENVELOPE.md": "581410a242d6c862079ff699e0989c0d9a52e39a",
+    "scripts/aw_m02kh_faqih_patent_model_daily_envelope.test.mjs": "648425f5440f41d27908881ddcb778acf8fc8062",
+    "docs/aw_m03kl_michel_recirculation_throughput_not_capture.json": "95b9087fea7b9397715e3dce6840ed680a3bd55d",
+    "docs/AW_M03KL_MICHEL_RECIRCULATION_THROUGHPUT_NOT_CAPTURE.md": "dc19fadf34122c84601575fa940511eb6c6b9199",
+    "scripts/aw_m03kl_michel_recirculation_throughput_not_capture.test.mjs": "c96e2be961d60f385feddacbb2d5f97e94af102c",
+    "docs/aw_m04js_munger_riverside_sulfate_equivalent_discrepancy.json": "3db12fd5f35b7145205255ca15deb67635191f46",
+    "docs/AW_M04JS_MUNGER_RIVERSIDE_SULFATE_EQUIVALENT_DISCREPANCY.md": "09ce82d72db95579b058ca8bbb4bfea7dd6fa640",
+    "scripts/aw_m04js_munger_riverside_sulfate_equivalent_discrepancy.test.mjs": "0d540799509a6b293f1edef3ac0a29d6d0940b25",
+    "docs/aw_g03ns_paul_brri_rice_saving_denominators.json": "14943a1a82bead584179753e522eefedf40a1e1b",
+    "docs/AW_G03NS_PAUL_BRRI_RICE_SAVING_DENOMINATORS.md": "5655e7f1c32d678f4975c52bee8ee421776368f8",
+    "scripts/aw_g03ns_paul_brri_rice_saving_denominators.test.mjs": "5cee6f17f203fac488217a0a8100ca0529c2e613",
+    "docs/aw_g03nt_chen_pangola_mixed_sward_seasonal_scope.json": "d3f6eb8e08d4422309452982d4a7b8335462ba34",
+    "docs/AW_G03NT_CHEN_PANGOLA_MIXED_SWARD_SEASONAL_SCOPE.md": "2f8efc40233bb83dbb66130cfbf6d9ab29b6a4a9",
+    "scripts/aw_g03nt_chen_pangola_mixed_sward_seasonal_scope.test.mjs": "dd98fec2dbc0eb07bcd68adf3bb52e883024f6a5"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -60742,6 +61024,19 @@
     "special_applied_agriculture": [
       "AW-G03NQ",
       "AW-G03NR"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r261": {
+    "original_machine": [
+      "AW-M01KF",
+      "AW-M02KH",
+      "AW-M03KL",
+      "AW-M04JS"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03NS",
+      "AW-G03NT"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
