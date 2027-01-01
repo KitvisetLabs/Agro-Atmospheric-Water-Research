@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "65f19ec3f6d1345c9487e074352a8caa77369ef4",
-  "coverage": "1521 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "5699c568afea041ce219dbc4ef5baf41aa15ce9c",
+  "coverage": "1527 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -18913,6 +18913,84 @@
       ],
       "scripts": [
         "scripts/aw_g03nl_chen_pangola_digestate_n_and_quality_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01KC",
+      "program": "AW-M01",
+      "document": "docs/AW_M01KC_CERRO_TALINAY_PROJECTED_COLLECTOR_SERVICE.md",
+      "records": [
+        "docs/aw_m01kc_cerro_talinay_projected_collector_service.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01kc_cerro_talinay_projected_collector_service.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02KE",
+      "program": "AW-M02",
+      "document": "docs/AW_M02KE_KHAN_CONDENSATE_CREDIT_CONFLICT.md",
+      "records": [
+        "docs/aw_m02ke_khan_condensate_credit_conflict.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02ke_khan_condensate_credit_conflict.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03KI",
+      "program": "AW-M03",
+      "document": "docs/AW_M03KI_GANDHIDASAN_STAGE_RATE_RATIO.md",
+      "records": [
+        "docs/aw_m03ki_gandhidasan_stage_rate_ratio.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03ki_gandhidasan_stage_rate_ratio.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04JP",
+      "program": "AW-M04",
+      "document": "docs/AW_M04JP_WRZESINSKY_FOG_SAMPLE_N_BALANCE.md",
+      "records": [
+        "docs/aw_m04jp_wrzesinsky_fog_sample_n_balance.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04jp_wrzesinsky_fog_sample_n_balance.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03NM",
+      "program": "AW-G03",
+      "document": "docs/AW_G03NM_LIANG_RICE_CONTROLLED_IRRIGATION_DENOMINATOR.md",
+      "records": [
+        "docs/aw_g03nm_liang_rice_controlled_irrigation_denominator.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03nm_liang_rice_controlled_irrigation_denominator.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03NN",
+      "program": "AW-G03",
+      "document": "docs/AW_G03NN_CHEN_PANGOLA_ALFALFA_IRRIGATION_CONFOUND.md",
+      "records": [
+        "docs/aw_g03nn_chen_pangola_alfalfa_irrigation_confound.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03nn_chen_pangola_alfalfa_irrigation_confound.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -53855,6 +53933,183 @@
         "actual_lcow"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01kc_cerro_talinay_projected_collector_service.json",
+      "blob": "b57831c05d35f2e20bd02ae0519451b2688f1d08",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "built_collectors_2005",
+        "projected_gross_l_day",
+        "conditional_equal_l_collector_day",
+        "earlier_plan_collectors",
+        "observed_delivery",
+        "project_status_2009",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02ke_khan_condensate_credit_conflict.json",
+      "blob": "037a6c4bfe7b3bafeed35efaae00664f4c4523fd",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "abstract_l_h",
+        "conclusion_l_h",
+        "latent_ratio_l_h_per_kw",
+        "conditional_latent_kw",
+        "abstract_aed_month",
+        "discussion_water_aed_month",
+        "discussion_electricity_aed_month",
+        "discussion_printed_total_aed_month",
+        "abstract_residual_aed_month",
+        "actual_wall_kwh_l",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03ki_gandhidasan_stage_rate_ratio.json",
+      "blob": "651892220d40d72c871aa043da0465233d693871",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "absorption_l_m2_day",
+        "desorption_l_m2_day",
+        "conditional_stage_ratio",
+        "conditional_difference_l_m2_day",
+        "matched_cycles",
+        "wall_energy",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04jp_wrzesinsky_fog_sample_n_balance.json",
+      "blob": "ab063fdca87961cc8867444f66ecc00750d0bef4",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "samples",
+        "median_sample_ml",
+        "invalid_median_times_count_l",
+        "median_ph",
+        "fog_n_kg_ha_year",
+        "wet_only_n_kg_ha_year",
+        "throughfall_n_kg_ha_year",
+        "component_sum_kg_ha_year",
+        "throughfall_minus_sum",
+        "actual_total_sample_l",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03nm_liang_rice_controlled_irrigation_denominator.json",
+      "blob": "5891bed1688d8e3d2045c9778520a57e9d1cce1f",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "field_years",
+        "irrigation_regimes",
+        "n_regimes",
+        "conditional_factorial_cells",
+        "reported_irrigation_saving_pct",
+        "reported_nonproductive_reduction_pct",
+        "synthetic_baseline_irrigation_l",
+        "synthetic_controlled_irrigation_l",
+        "reported_rrmse_ponding_pct",
+        "reported_rrmse_yield_pct",
+        "actual_crop_requirement",
+        "prior_ghoneim_visual",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03nn_chen_pangola_alfalfa_irrigation_confound.json",
+      "blob": "bb425f3bc6cc4134259843d39a006c1cd0412a82",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "field_trials",
+        "seedbed_width_cm",
+        "conditional_width_ratio",
+        "conditional_width_m",
+        "irrigation_response",
+        "actual_applied_irrigation_l",
+        "actual_pangola_crop_requirement",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -58429,7 +58684,25 @@
     "scripts/aw_g03nk_ghoneim_rice_table8_water_discrepancy.test.mjs": "2724d91f48f3f44d5288cae67479fcbc6d74a0cf",
     "docs/aw_g03nl_chen_pangola_digestate_n_and_quality_scope.json": "2168489d76cdb18b9183fe1f634737d25de36d90",
     "docs/AW_G03NL_CHEN_PANGOLA_DIGESTATE_N_AND_QUALITY_SCOPE.md": "b63bb65f13e6f4ace58ca4782d5b35e7cc949b00",
-    "scripts/aw_g03nl_chen_pangola_digestate_n_and_quality_scope.test.mjs": "5b7e1ba508c766fe4debe7dc6215622078c91351"
+    "scripts/aw_g03nl_chen_pangola_digestate_n_and_quality_scope.test.mjs": "5b7e1ba508c766fe4debe7dc6215622078c91351",
+    "docs/aw_m01kc_cerro_talinay_projected_collector_service.json": "b57831c05d35f2e20bd02ae0519451b2688f1d08",
+    "docs/AW_M01KC_CERRO_TALINAY_PROJECTED_COLLECTOR_SERVICE.md": "4eba8039ced7ba5ae497b537725320756235c49c",
+    "scripts/aw_m01kc_cerro_talinay_projected_collector_service.test.mjs": "ea44854088d20d81aeaed81ab58250f81920deeb",
+    "docs/aw_m02ke_khan_condensate_credit_conflict.json": "037a6c4bfe7b3bafeed35efaae00664f4c4523fd",
+    "docs/AW_M02KE_KHAN_CONDENSATE_CREDIT_CONFLICT.md": "f913056bb2bd679ff33cf64074622c576c1063de",
+    "scripts/aw_m02ke_khan_condensate_credit_conflict.test.mjs": "c3905f978d91803c837f94f2cd03a42ed68631b1",
+    "docs/aw_m03ki_gandhidasan_stage_rate_ratio.json": "651892220d40d72c871aa043da0465233d693871",
+    "docs/AW_M03KI_GANDHIDASAN_STAGE_RATE_RATIO.md": "db81d7b5d9298fc48b689572078fbaebef8d8f30",
+    "scripts/aw_m03ki_gandhidasan_stage_rate_ratio.test.mjs": "05b520fc78a24eabc48380c78cdb091114a8beb1",
+    "docs/aw_m04jp_wrzesinsky_fog_sample_n_balance.json": "ab063fdca87961cc8867444f66ecc00750d0bef4",
+    "docs/AW_M04JP_WRZESINSKY_FOG_SAMPLE_N_BALANCE.md": "e4affcd217a1c7a0c72177ef71e5373776d20479",
+    "scripts/aw_m04jp_wrzesinsky_fog_sample_n_balance.test.mjs": "30a39f615f92a763985d14248dcd4c9d7d99c8a4",
+    "docs/aw_g03nm_liang_rice_controlled_irrigation_denominator.json": "5891bed1688d8e3d2045c9778520a57e9d1cce1f",
+    "docs/AW_G03NM_LIANG_RICE_CONTROLLED_IRRIGATION_DENOMINATOR.md": "b42bb9d32bcf93d1f36c85ecca8980bfb40d9821",
+    "scripts/aw_g03nm_liang_rice_controlled_irrigation_denominator.test.mjs": "82f5f2c43b0f44c6b74ff236ff52b56e032f897c",
+    "docs/aw_g03nn_chen_pangola_alfalfa_irrigation_confound.json": "bb425f3bc6cc4134259843d39a006c1cd0412a82",
+    "docs/AW_G03NN_CHEN_PANGOLA_ALFALFA_IRRIGATION_CONFOUND.md": "cc24fddf6b6e0185a95f631571711e09c13693a4",
+    "scripts/aw_g03nn_chen_pangola_alfalfa_irrigation_confound.test.mjs": "976b2b872151f24eda25caa3d94377a6125aefda"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -59876,6 +60149,19 @@
     "special_applied_agriculture": [
       "AW-G03NK",
       "AW-G03NL"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r258": {
+    "original_machine": [
+      "AW-M01KC",
+      "AW-M02KE",
+      "AW-M03KI",
+      "AW-M04JP"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03NM",
+      "AW-G03NN"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
