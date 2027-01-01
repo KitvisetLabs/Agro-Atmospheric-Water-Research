@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "978c6c7121f85268f645a863c988234cfc05cb3d",
-  "coverage": "1479 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "968b0b5c2b3f40b75b40d90d3705343903404b28",
+  "coverage": "1485 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -18367,6 +18367,84 @@
       ],
       "scripts": [
         "scripts/aw_g03mx_guyana_pangola_dry_service_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01JV",
+      "program": "AW-M01",
+      "document": "docs/AW_M01JV_TOJQUIA_DEPLOYMENT_STAGE_SCOPE.md",
+      "records": [
+        "docs/aw_m01jv_tojquia_deployment_stage_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01jv_tojquia_deployment_stage_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02JX",
+      "program": "AW-M02",
+      "document": "docs/AW_M02JX_ALMARZOOQI_COOLING_SEC_SCOPE.md",
+      "records": [
+        "docs/aw_m02jx_almarzooqi_cooling_sec_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02jx_almarzooqi_cooling_sec_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03KB",
+      "program": "AW-M03",
+      "document": "docs/AW_M03KB_GUPTA_DESICCANT_KINETICS_SCOPE.md",
+      "records": [
+        "docs/aw_m03kb_gupta_desiccant_kinetics_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03kb_gupta_desiccant_kinetics_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04JI",
+      "program": "AW-M04",
+      "document": "docs/AW_M04JI_ROMPP_FOG_HALOACETATE_SCOPE.md",
+      "records": [
+        "docs/aw_m04ji_rompp_fog_haloacetate_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04ji_rompp_fog_haloacetate_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03MY",
+      "program": "AW-G03",
+      "document": "docs/AW_G03MY_WU_RICE_IRRIGATION_COST_SCOPE.md",
+      "records": [
+        "docs/aw_g03my_wu_rice_irrigation_cost_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03my_wu_rice_irrigation_cost_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03MZ",
+      "program": "AW-G03",
+      "document": "docs/AW_G03MZ_CHANG_PANGOLA_EROSION_SCOPE.md",
+      "records": [
+        "docs/aw_g03mz_chang_pangola_erosion_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03mz_chang_pangola_erosion_scope.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -52055,6 +52133,162 @@
         "actual_lcow"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01jv_tojquia_deployment_stage_scope.json",
+      "blob": "b1b1f6e66cf2e6b95b209ae1248255033e80a5ed",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "count_2009",
+        "lower_l_day_2009",
+        "count_2010",
+        "estimated_l_day_2010",
+        "new_count_2018",
+        "expected_l_each_day_range_2018",
+        "tank_l_2006",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02jx_almarzooqi_cooling_sec_scope.json",
+      "blob": "c940fcc3970e5e94a4018384ff9afd3f23fcb230",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "rh_pct",
+        "relative_increase_pct",
+        "airflow_m3_h",
+        "reported_sec_kj_kg",
+        "diurnal_mass_kg_per_half_hour",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03kb_gupta_desiccant_kinetics_scope.json",
+      "blob": "f35129c4ec5a40a48d23327b46682c856cbcba6b",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "adsorb_minutes_range",
+        "desorb_minutes_range",
+        "desorb_temp_c_range",
+        "historical_material_cost_usd_kg",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04ji_rompp_fog_haloacetate_scope.json",
+      "blob": "be3b1b21af1582586c792efc23fead6d86ae3bd3",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "fog_count",
+        "rain_count_lower_exclusive",
+        "analytes",
+        "maxima_ug_l",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03my_wu_rice_irrigation_cost_scope.json",
+      "blob": "5b7f7d04e92ae214e35bdecdf86245701eb83420",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "years",
+        "awd_irrigation_reduction_pct",
+        "awd_wue_gain_pct",
+        "source_cost_cny_m3",
+        "stipulated_cf_m3_ha",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03mz_chang_pangola_erosion_scope.json",
+      "blob": "ee5a3468748358038d74ffac2886dd80e55f46d8",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "years",
+        "soil_loss_heavy_kg_ha",
+        "soil_loss_light_kg_ha",
+        "soil_loss_control_kg_ha",
+        "reported_significant_differences",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -56503,7 +56737,25 @@
     "scripts/aw_g03mw_opoku_rice_genotype_iwp_scope.test.mjs": "af2438b01a792a25af9871d600605d4c7d6a6b1e",
     "docs/aw_g03mx_guyana_pangola_dry_service_scope.json": "fa689205e4fc606eaefaf752ef8fea96839042a4",
     "docs/AW_G03MX_GUYANA_PANGOLA_DRY_SERVICE_SCOPE.md": "8253dd0acd3dcd25fd9fcafcbff0d0890eb11dd0",
-    "scripts/aw_g03mx_guyana_pangola_dry_service_scope.test.mjs": "04a387f682a299022951a54b8e58f9b5842099bc"
+    "scripts/aw_g03mx_guyana_pangola_dry_service_scope.test.mjs": "04a387f682a299022951a54b8e58f9b5842099bc",
+    "docs/aw_m01jv_tojquia_deployment_stage_scope.json": "b1b1f6e66cf2e6b95b209ae1248255033e80a5ed",
+    "docs/AW_M01JV_TOJQUIA_DEPLOYMENT_STAGE_SCOPE.md": "4d1679896ff53f3a50c01bc0b9759970f6dcd1c2",
+    "scripts/aw_m01jv_tojquia_deployment_stage_scope.test.mjs": "4fcf3b90e8202deaeaa6e6239eca8074aac3e2a2",
+    "docs/aw_m02jx_almarzooqi_cooling_sec_scope.json": "c940fcc3970e5e94a4018384ff9afd3f23fcb230",
+    "docs/AW_M02JX_ALMARZOOQI_COOLING_SEC_SCOPE.md": "dfba5f7387ecb5bbb9fe9742bce7e4fff1a1b12b",
+    "scripts/aw_m02jx_almarzooqi_cooling_sec_scope.test.mjs": "493d251f0168bb24dc4963101d91170bbd161865",
+    "docs/aw_m03kb_gupta_desiccant_kinetics_scope.json": "f35129c4ec5a40a48d23327b46682c856cbcba6b",
+    "docs/AW_M03KB_GUPTA_DESICCANT_KINETICS_SCOPE.md": "3edaf826eadfd0db0a2b4e18155b773f7972eed5",
+    "scripts/aw_m03kb_gupta_desiccant_kinetics_scope.test.mjs": "cd0d85d16c7f663c271bb398e8903515826ff5a9",
+    "docs/aw_m04ji_rompp_fog_haloacetate_scope.json": "be3b1b21af1582586c792efc23fead6d86ae3bd3",
+    "docs/AW_M04JI_ROMPP_FOG_HALOACETATE_SCOPE.md": "a680fa09217ede58229339f410f00338fec72bef",
+    "scripts/aw_m04ji_rompp_fog_haloacetate_scope.test.mjs": "84f401709791a4852fef9b19b9c2e987eb26106b",
+    "docs/aw_g03my_wu_rice_irrigation_cost_scope.json": "5b7f7d04e92ae214e35bdecdf86245701eb83420",
+    "docs/AW_G03MY_WU_RICE_IRRIGATION_COST_SCOPE.md": "3622eb9a0a34d60e0df3f5380457b0e56d13fd76",
+    "scripts/aw_g03my_wu_rice_irrigation_cost_scope.test.mjs": "48b41788832e17fe6e6170207867d2d4c355a5cc",
+    "docs/aw_g03mz_chang_pangola_erosion_scope.json": "ee5a3468748358038d74ffac2886dd80e55f46d8",
+    "docs/AW_G03MZ_CHANG_PANGOLA_EROSION_SCOPE.md": "b0c419119cd2386a133c9c7454a3943ce8ddaa11",
+    "scripts/aw_g03mz_chang_pangola_erosion_scope.test.mjs": "d672fbaa575e880f36093688c071adcd73252fa1"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -57859,6 +58111,19 @@
     "special_applied_agriculture": [
       "AW-G03MW",
       "AW-G03MX"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r251": {
+    "original_machine": [
+      "AW-M01JV",
+      "AW-M02JX",
+      "AW-M03KB",
+      "AW-M04JI"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03MY",
+      "AW-G03MZ"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
