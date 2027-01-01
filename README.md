@@ -1,3 +1,7 @@
+## Owner ethical research methodology — non-harm, restraint, dignity
+
+[Project application](docs/OWNER_PARAMI_RESTRAINT_PEACE_2027-01-01.md) · [canonical owner directive](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/c836823e9d6772368793f6f49d9f98dc301a221c/research/integration/OWNER_PARAMI_RESTRAINT_PEACE_2027-01-01.md). Ethical reflection guides evidence handling; no supernatural retaliation, ranking, coercion, or scientific acceptance by belief.
+
 ## Owner research continuity: 16 principal queues
 
 [All-16 principal and scalable sublane directive](docs/OWNER_ALL16_SCALABLE_RESEARCH_DIRECTIVE_2026-12-31.md) — eleven original queues plus five additional special queues, separately credited; expand distinct tasks and agents with source, evidence, reproducibility, and next steps. Original AW machine research and additional applied agricultural AWG research remain separate.

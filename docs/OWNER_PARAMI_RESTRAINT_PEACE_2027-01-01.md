@@ -1,0 +1,5 @@
+# Owner ethical methodology: pāramī, restraint and peace
+
+Research-owner: Kanutsanan Pongpanna
+
+[Canonical owner directive](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/c836823e9d6772368793f6f49d9f98dc301a221c/research/integration/OWNER_PARAMI_RESTRAINT_PEACE_2027-01-01.md) (blob `1050cfd514e9846739067da3f7781290b5cef99d`). This is methodology and ethical governance, not evidence for water capture or supernatural mechanisms. Apply non-harm, restraint, dignity, informed voluntary participation, transparent uncertainties, safe water testing and correction of errors. Never rank people by spiritual worth, claim supernatural retaliation, or substitute metaphysical interpretation for chemical, microbiological, crop and cost evidence. Keep agricultural AWG and original machine evidence independently credited. All actual qualification gates remain held unless measured and validated. No retaliation, targeting or coercion. Review this link before each new source packet and field study; preserve both negative and positive evidence.
