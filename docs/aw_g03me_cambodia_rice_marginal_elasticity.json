@@ -1,0 +1,29 @@
+{
+  "id": "AW-G03ME",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Christopher Wokker, Paulo Santos and Ros Bansok",
+  "source": "https://ageconsearch.umn.edu/record/126321/files/Wokker_Santos_Bansok_IAAE%20_2_.pdf#page=3",
+  "publisher": "IAAE 2012 conference May version abstract, section4 and Tables8–9; final 2014 DOI 10.1111/agec.12096",
+  "rights": "2012 all rights reserved with limited noncommercial verbatim permissions; citation and derived arithmetic only.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "abstract_wet_elasticity": [
+    0.057,
+    0.069
+  ],
+  "conclusion_wet_elasticity": [
+    0.058,
+    0.082
+  ],
+  "dry_conditional_elasticity": 0.125,
+  "hypothetical_input_factor": 1.1,
+  "wet_output_factor": [
+    1.0054474640158915,
+    1.0065980744227236
+  ],
+  "dry_output_factor": 1.0119850241403996,
+  "actual_delivery_l": null,
+  "actual_marginal_yield_kg": null,
+  "accepted": null
+}

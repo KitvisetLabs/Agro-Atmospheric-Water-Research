@@ -2384,3 +2384,12 @@ Four original machine evidence packets and two additional agricultural service p
 - [AW-M04IX](docs/AW_M04IX_fuji_fog_rain_mix_ammonium_censor.md) — original_machine; Analytical Sciences 17 supplement (2001), Table2 p i810; accepted null.
 - [AW-G03MC](docs/AW_G03MC_rice_transpiration_denominator_rallos.md) — special_applied_agriculture; Philippine Journal of Science 153(S1)73–86, Table4 p81; accepted null.
 - [AW-G03MD](docs/AW_G03MD_pangola_conrad_seasonal_model_service.md) — special_applied_agriculture; McGill MSc thesis August 1978, model coefficients TablesII-5–6 printed pp42–44; accepted null.
+
+### R241 — independent machine and applied agricultural source gates
+Four original machine evidence packets and two additional agricultural service packets, no duplication; separate evidence and acceptance null. R163/R226 corrections and all owner ethical links remain.
+- [AW-M01JL](docs/AW_M01JL_tojquia_fog_maintenance_fund_denominator.md) — original_machine; 7th International Conference on Fog, Fog Collection and Dew, Wroclaw July 2016 pp1–3; accepted null.
+- [AW-M02JN](docs/AW_M02JN_juliaca_tec_daily_energy_gap.md) — original_machine; Universidad Andina Néstor Cáceres Velásquez, Peru, 2025 thesis indexed repository record (handle UANCV/6148); accepted null.
+- [AW-M03JR](docs/AW_M03JR_rotatable_silica_annualization_cost.md) — original_machine; Desalination and Water Treatment 304 (2023) 12–24, §4 cost eq27–28 pp22–23, https://www.deswater.com/DWT_articles/vol_304_papers/304_2023_12.pdf; accepted null.
+- [AW-M04IY](docs/AW_M04IY_fuji_peroxide_ph_range_scope.md) — original_machine; Atmospheric Research 82 (2006) 652–662 publisher abstract and methods, indexed preview; accepted null.
+- [AW-G03ME](docs/AW_G03ME_cambodia_rice_marginal_elasticity.md) — special_applied_agriculture; IAAE 2012 conference May version abstract, section4 and Tables8–9; final 2014 DOI 10.1111/agec.12096; accepted null.
+- [AW-G03MF](docs/AW_G03MF_pangola_hay_drying_service_denominator.md) — special_applied_agriculture; NIAS Journal of Animal Science and Technology vol105 Nov2019 pp37–47, primary abstract collection printed p81; accepted null.

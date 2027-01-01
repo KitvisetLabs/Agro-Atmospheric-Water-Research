@@ -1,0 +1,21 @@
+{
+  "id": "AW-M03JR",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Mohammed Oral Alhurmuzi, Merdin Danışmaz, Omer Adil Zainal",
+  "source": "https://doi.org/10.5004/dwt.2023.29801",
+  "publisher": "Desalination and Water Treatment 304 (2023) 12–24, §4 cost eq27–28 pp22–23, https://www.deswater.com/DWT_articles/vol_304_papers/304_2023_12.pdf",
+  "rights": "Copyright 2023 Desalination Publications all rights reserved; citation and derived factual analysis only.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "max_g_m2_day": 107,
+  "conditional_year_days": 365,
+  "conditional_year_kg_m2": 39.055,
+  "scenario_productive_days": 180,
+  "conditional_180day_kg_m2": 19.26,
+  "reported_cost_usd_kg": 2.54,
+  "conditional_cost_if_same_annual_numerator": 5.150555555555556,
+  "observed_year_kg": null,
+  "local_accepted_l": null,
+  "accepted": null
+}

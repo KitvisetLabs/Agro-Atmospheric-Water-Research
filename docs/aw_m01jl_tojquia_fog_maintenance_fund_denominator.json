@@ -1,0 +1,28 @@
+{
+  "id": "AW-M01JL",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "R. S. Schemenauer, N. Zanetta, M. Rosato and V. Carter",
+  "source": "https://backoffice.biblio.ugent.be/download/8633960/8633961#page=1",
+  "publisher": "7th International Conference on Fog, Fog Collection and Dew, Wroclaw July 2016 pp1–3",
+  "rights": "Citation and independently derived factual arithmetic only; redistribution rights unverified.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "collectors": 35,
+  "area_m2": 1400,
+  "reported_dry_l_day": 7000,
+  "derived_l_m2_day": 5,
+  "derived_l_collector_day": 200,
+  "maintenance_fee_gtq_per_2mo": [
+    10,
+    20
+  ],
+  "conditional_annual_fee_gtq": [
+    60,
+    120
+  ],
+  "actual_annual_water_l": null,
+  "fund_collection_total": null,
+  "local_accepted_l": null,
+  "accepted": null
+}

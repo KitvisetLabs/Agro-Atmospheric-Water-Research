@@ -1,0 +1,29 @@
+{
+  "id": "AW-M04IY",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Koichi Watanabe, Yusaku Takebe, Nobuhiro Sode, Yasuhito Igarashi, Hiroshi Takahashi, Yukiko Dokiya",
+  "source": "https://doi.org/10.1016/j.atmosres.2006.02.021",
+  "publisher": "Atmospheric Research 82 (2006) 652–662 publisher abstract and methods, indexed preview",
+  "rights": "Citation and independently derived factual arithmetic only; redistribution rights unverified.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "ph_range": [
+    4,
+    6.8
+  ],
+  "peroxide_umol_l_range": [
+    10,
+    105
+  ],
+  "h_activity_ratio": 630.957344480193,
+  "peroxide_endpoint_ratio": 10.5,
+  "sites_alt_m": [
+    3776,
+    1300
+  ],
+  "alt_difference_m": 2476,
+  "raw_samples_only": true,
+  "local_accepted_l": null,
+  "accepted": null
+}

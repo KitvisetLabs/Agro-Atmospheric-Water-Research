@@ -1,0 +1,19 @@
+{
+  "id": "AW-M02JN",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Esleyter Marco Mullisaca Torres",
+  "source": "https://repositorio.uancv.edu.pe/items/c7a8a138-cd2c-4b3a-ad90-c5865c34e753",
+  "publisher": "Universidad Andina Néstor Cáceres Velásquez, Peru, 2025 thesis indexed repository record (handle UANCV/6148)",
+  "rights": "Citation and independently derived factual arithmetic only; redistribution rights unverified.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "daily_ml": 980,
+  "daily_l": 0.98,
+  "calendar_ml_h": 40.833333333333336,
+  "conditional_30day_l": 29.4,
+  "wall_energy_kwh": null,
+  "conditional_sec_if_one_kwh_day": 1.0204081632653061,
+  "local_accepted_l": null,
+  "accepted": null
+}

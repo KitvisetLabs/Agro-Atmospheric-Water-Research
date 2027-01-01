@@ -1,0 +1,29 @@
+{
+  "id": "AW-G03MF",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Bui Viet Phong, Khuong Van Nam, Dang Thuy Nhung, Pham Kim Cuong, Nguyen Thien Truong Giang, Vu Minh Tuan, Ho Thi Hien, Bui Thi Hong, Bui Thi Thu Hien, Dao Duc Kien, Tong Van Giang and Bui Van Linh",
+  "source": "https://tapchivcn.vn/khcn/article/download/504/371/944#page=41",
+  "publisher": "NIAS Journal of Animal Science and Technology vol105 Nov2019 pp37–47, primary abstract collection printed p81",
+  "rights": "Citation and independently derived factual arithmetic only; redistribution rights unverified.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "sun_hours": 20.63,
+  "electric_hours": 5.54,
+  "hour_ratio": 3.7238267148014437,
+  "hours_saved": 15.09,
+  "reported_final_moisture_pct_lt": 15,
+  "reported_fresh_t": 15,
+  "methods": 2,
+  "per_method_t": 1,
+  "cuts": 5,
+  "replicates": 3,
+  "design_implied_fresh_t": 30,
+  "warehouse_5mo_declines_pct": [
+    1.86,
+    3.5
+  ],
+  "measured_water_removed_l": null,
+  "qualified_local_water_l": null,
+  "accepted": null
+}
