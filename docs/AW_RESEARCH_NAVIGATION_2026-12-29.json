@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "1603482e8601239052a8ac501bf4972ac98a32a1",
-  "coverage": "1221 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "22d30af7b0d189880166f17a174343c8bfaf415c",
+  "coverage": "1227 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -15013,6 +15013,84 @@
       ],
       "scripts": [
         "scripts/aw_g03jp_fianu_pangola_establishment_season_hold.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01IE",
+      "program": "AW-M01",
+      "document": "docs/AW_M01IE_ZHONG_JANUS_PERCENT_BASELINE_SCOPE.md",
+      "records": [
+        "docs/aw_m01ie_zhong_janus_percent_baseline_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01ie_zhong_janus_percent_baseline_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02IG",
+      "program": "AW-M02",
+      "document": "docs/AW_M02IG_ALAMRI_AC_YIELD_ENERGY_TRADEOFF.md",
+      "records": [
+        "docs/aw_m02ig_alamri_ac_yield_energy_tradeoff.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02ig_alamri_ac_yield_energy_tradeoff.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03IK",
+      "program": "AW-M03",
+      "document": "docs/AW_M03IK_ZHANG_MOF_HYDROGEL_CYCLE_SCOPE.md",
+      "records": [
+        "docs/aw_m03ik_zhang_mof_hydrogel_cycle_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03ik_zhang_mof_hydrogel_cycle_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04HR",
+      "program": "AW-M04",
+      "document": "docs/AW_M04HR_SCHEMENAUER_OMAN_OVERLAPPING_SAMPLE_SCOPE.md",
+      "records": [
+        "docs/aw_m04hr_schemenauer_oman_overlapping_sample_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04hr_schemenauer_oman_overlapping_sample_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03JQ",
+      "program": "AW-G03",
+      "document": "docs/AW_G03JQ_PANOMJAN_RICE_AREA_YIELD_BASELINE_SCOPE.md",
+      "records": [
+        "docs/aw_g03jq_panomjan_rice_area_yield_baseline_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03jq_panomjan_rice_area_yield_baseline_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03JR",
+      "program": "AW-G03",
+      "document": "docs/AW_G03JR_LUH_PANGOLA_LEGUME_PERSISTENCE_SCOPE.md",
+      "records": [
+        "docs/aw_g03jr_luh_pangola_legume_persistence_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03jr_luh_pangola_legume_persistence_scope.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -42035,6 +42113,161 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01ie_zhong_janus_percent_baseline_scope.json",
+      "blob": "6286b718f4b626342818080d8b3be849984f3977",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "reported_enhancement_pct_approx",
+        "conditional_ratio_if_increment",
+        "conditional_ratio_if_percent_of_baseline",
+        "actual_collected_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02ig_alamri_ac_yield_energy_tradeoff.json",
+      "blob": "e5f448c7a7f1669ada700232391ac58583b9fe41",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "best_l_h",
+        "best_sec_kwh_l",
+        "highest_l_h",
+        "highest_sec_kwh_l",
+        "best_implied_kw",
+        "highest_implied_kw",
+        "zero_output_l_h",
+        "zero_output_sec",
+        "qualified_cost",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03ik_zhang_mof_hydrogel_cycle_scope.json",
+      "blob": "5c63f996a622323101687d05b551eaa592834b24",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "sat_g_g",
+        "attained_frac",
+        "uptake_minutes",
+        "release_frac",
+        "release_minutes",
+        "conditional_capture_g_g",
+        "conditional_release_g_g",
+        "lab_g_g_day",
+        "outdoor_g_g_day",
+        "conditional_outdoor_ratio",
+        "qualified_tank",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04hr_schemenauer_oman_overlapping_sample_scope.json",
+      "blob": "747c644e420c6067f5bcbb13ed068e45a49da20b",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "samples",
+        "days",
+        "sample_10_cl_ppm",
+        "sample_15_cl_ppm",
+        "ratio",
+        "sample_10_window_minutes",
+        "sample_15_window_minutes",
+        "overlap_minutes",
+        "qualified_water",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03jq_panomjan_rice_area_yield_baseline_scope.json",
+      "blob": "a1fcc435e368d69a2f6c679785c23413aaafe313",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "pilot_rai",
+        "harvest_kg_approx",
+        "network_rai",
+        "flood_rai",
+        "drought_rai",
+        "rehabilitated_rai",
+        "kg_rai_recomputed",
+        "rai_to_ha",
+        "kg_ha_recomputed",
+        "actual_irrigation_m3",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03jr_luh_pangola_legume_persistence_scope.json",
+      "blob": "ec4d8c820758a4b1bdc651f9e8e9c49e42c14a52",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "pangola_dm_kg_ha",
+        "mixed_dm_kg_ha",
+        "pangola_cp_kg_ha",
+        "mixed_cp_kg_ha",
+        "mixed_legume_fraction_pct_first",
+        "mixed_legume_fraction_pct_fourth",
+        "cp_gain",
+        "dm_change",
+        "legume_ratio",
+        "actual_irrigation_m3",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -45709,7 +45942,25 @@
     "scripts/aw_g03jo_rumsuay_rice_yield_emission_tradeoff.test.mjs": "e85adfc723aa1d6717bd0f2f9f64ed93ddac2d78",
     "docs/aw_g03jp_fianu_pangola_establishment_season_hold.json": "22cfa8402e3ba7c07b81c9362068067dbd5812be",
     "docs/AW_G03JP_FIANU_PANGOLA_ESTABLISHMENT_SEASON_HOLD.md": "825a3d281c10f08fbf04f35342d173e75adf0e4b",
-    "scripts/aw_g03jp_fianu_pangola_establishment_season_hold.test.mjs": "a1ff259b28c8a033dca56526e4e58ded4d333a64"
+    "scripts/aw_g03jp_fianu_pangola_establishment_season_hold.test.mjs": "a1ff259b28c8a033dca56526e4e58ded4d333a64",
+    "docs/aw_m01ie_zhong_janus_percent_baseline_scope.json": "6286b718f4b626342818080d8b3be849984f3977",
+    "docs/AW_M01IE_ZHONG_JANUS_PERCENT_BASELINE_SCOPE.md": "a6227c7a246a915b38ea8bdbbe009d30445ef4b4",
+    "scripts/aw_m01ie_zhong_janus_percent_baseline_scope.test.mjs": "1c499dc9416041a78c3e4cd4bf7cdc00b954ec52",
+    "docs/aw_m02ig_alamri_ac_yield_energy_tradeoff.json": "e5f448c7a7f1669ada700232391ac58583b9fe41",
+    "docs/AW_M02IG_ALAMRI_AC_YIELD_ENERGY_TRADEOFF.md": "09c5edcd2e7b81a6ae58bba1273ddf1c9a5621bb",
+    "scripts/aw_m02ig_alamri_ac_yield_energy_tradeoff.test.mjs": "581b2167caa24ec1df509113066291cc3cb51f5a",
+    "docs/aw_m03ik_zhang_mof_hydrogel_cycle_scope.json": "5c63f996a622323101687d05b551eaa592834b24",
+    "docs/AW_M03IK_ZHANG_MOF_HYDROGEL_CYCLE_SCOPE.md": "8718d8bad3286c59309d58a8de165c1d9ea9cbfd",
+    "scripts/aw_m03ik_zhang_mof_hydrogel_cycle_scope.test.mjs": "3efbd68da6f961fa3dbef35b7459d71044379122",
+    "docs/aw_m04hr_schemenauer_oman_overlapping_sample_scope.json": "747c644e420c6067f5bcbb13ed068e45a49da20b",
+    "docs/AW_M04HR_SCHEMENAUER_OMAN_OVERLAPPING_SAMPLE_SCOPE.md": "bc8c7d2bf7e3bc3a79edf2f442068a983f5e8f81",
+    "scripts/aw_m04hr_schemenauer_oman_overlapping_sample_scope.test.mjs": "48edc48c3b96b22a80a4b173fb61dfa19e99a25a",
+    "docs/aw_g03jq_panomjan_rice_area_yield_baseline_scope.json": "a1fcc435e368d69a2f6c679785c23413aaafe313",
+    "docs/AW_G03JQ_PANOMJAN_RICE_AREA_YIELD_BASELINE_SCOPE.md": "89504e39fa4ec3db000b29df4b24c41f679643ec",
+    "scripts/aw_g03jq_panomjan_rice_area_yield_baseline_scope.test.mjs": "43eb96bdecae39612ca76977d13f7ac7ce7a42a8",
+    "docs/aw_g03jr_luh_pangola_legume_persistence_scope.json": "ec4d8c820758a4b1bdc651f9e8e9c49e42c14a52",
+    "docs/AW_G03JR_LUH_PANGOLA_LEGUME_PERSISTENCE_SCOPE.md": "df7939a08f66ab3fafee148ef3200384694f9b41",
+    "scripts/aw_g03jr_luh_pangola_legume_persistence_scope.test.mjs": "778aa767ee31bce36891550173344c43f3b1af43"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -46475,6 +46726,19 @@
     "special_applied_agriculture": [
       "AW-G03JO",
       "AW-G03JP"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r208": {
+    "original_machine": [
+      "AW-M01IE",
+      "AW-M02IG",
+      "AW-M03IK",
+      "AW-M04HR"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03JQ",
+      "AW-G03JR"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
