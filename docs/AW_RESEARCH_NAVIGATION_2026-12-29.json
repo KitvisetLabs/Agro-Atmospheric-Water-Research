@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "edcadd5dc3634e7c2d33741ecf3fbd40dd137ff8",
-  "coverage": "1233 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "eb93ae9527452c952fe340b7b5d3209346a3183b",
+  "coverage": "1239 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -15169,6 +15169,84 @@
       ],
       "scripts": [
         "scripts/aw_g03jt_tierney_pangola_wet_heath_drainage_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01IG",
+      "program": "AW-M01",
+      "document": "docs/AW_M01IG_ZHU_TRIBOELECTRIC_INPUT_BOUNDARY.md",
+      "records": [
+        "docs/aw_m01ig_zhu_triboelectric_input_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01ig_zhu_triboelectric_input_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02II",
+      "program": "AW-M02",
+      "document": "docs/AW_M02II_NAYAN_TEC_RECIPROCAL_CONFLICT.md",
+      "records": [
+        "docs/aw_m02ii_nayan_tec_reciprocal_conflict.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02ii_nayan_tec_reciprocal_conflict.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03IM",
+      "program": "AW-M03",
+      "document": "docs/AW_M03IM_LI_ALGINATE_HUMIDITY_CYCLE_SCOPE.md",
+      "records": [
+        "docs/aw_m03im_li_alginate_humidity_cycle_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03im_li_alginate_humidity_cycle_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04HT",
+      "program": "AW-M04",
+      "document": "docs/AW_M04HT_ELBERT_CLOUD_LOAD_CONCENTRATION_DISTINCTION.md",
+      "records": [
+        "docs/aw_m04ht_elbert_cloud_load_concentration_distinction.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04ht_elbert_cloud_load_concentration_distinction.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03JU",
+      "program": "AW-G03",
+      "document": "docs/AW_G03JU_PONCHEEWIN_PHICHIT_YIELD_EMISSION_DENOMINATORS.md",
+      "records": [
+        "docs/aw_g03ju_poncheewin_phichit_yield_emission_denominators.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03ju_poncheewin_phichit_yield_emission_denominators.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03JV",
+      "program": "AW-G03",
+      "document": "docs/AW_G03JV_COWLISHAW_PANGOLA_MIXED_PASTURE_PROXY.md",
+      "records": [
+        "docs/aw_g03jv_cowlishaw_pangola_mixed_pasture_proxy.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03jv_cowlishaw_pangola_mixed_pasture_proxy.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -42502,6 +42580,148 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01ig_zhu_triboelectric_input_boundary.json",
+      "blob": "a90ba554ee3f31ee214ca7a5a56cfc6f683f25ca",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "active_kg_m2_h",
+        "spread_reported",
+        "increase_pct",
+        "mechanical_activation",
+        "passive_inferred_kg_m2_h",
+        "full_energy",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02ii_nayan_tec_reciprocal_conflict.json",
+      "blob": "baa6a8179302327488bb3d49989d748cfc5d6c22",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "row_g",
+        "duration_h_each",
+        "body_power_kw",
+        "methods_power_kw",
+        "printed_l_kwh",
+        "printed_rate_l_h",
+        "conditional_gross_l",
+        "conditional_l_kwh",
+        "conditional_kwh_l",
+        "wall_meter_matched",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03im_li_alginate_humidity_cycle_scope.json",
+      "blob": "d91f148132e33bbc68c0a1fff46c11ca1eec6b75",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "uptake_g_g_at_90",
+        "uptake_g_g_at_30",
+        "ratio",
+        "release_within_h",
+        "cycles_reported",
+        "condensed_tank_g_g",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04ht_elbert_cloud_load_concentration_distinction.json",
+      "blob": "d5ab6a6ceb4088ae7fe473a8d632eaf83af4efc0",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "marine_ions",
+        "continental_ions",
+        "common_ions",
+        "synthetic",
+        "synthetic_load_mol_m3",
+        "actual_concentration",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03ju_poncheewin_phichit_yield_emission_denominators.json",
+      "blob": "338768c6b4f46851f8491f7490bd46a3baa2ed74",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "area_rai",
+        "area_ha",
+        "sites",
+        "water_volume",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03jv_cowlishaw_pangola_mixed_pasture_proxy.json",
+      "blob": "9e07b5f06b7248c600c0e99f6aed8080081b369d",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "calves",
+        "area_ha",
+        "days",
+        "pangola_fraction",
+        "herbage_cut_kg_calf_day",
+        "marker_kg_calf_day_trial2",
+        "estimated_consumed_fraction",
+        "applied_water_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -46212,7 +46432,25 @@
     "scripts/aw_g03js_tanachote_rice_multi_intervention_scope.test.mjs": "d1b88d706eaa91738719d96fbb51f5d4416bc2a0",
     "docs/aw_g03jt_tierney_pangola_wet_heath_drainage_scope.json": "91d2ca326db50f04bc0090c90959070c466b21d4",
     "docs/AW_G03JT_TIERNEY_PANGOLA_WET_HEATH_DRAINAGE_SCOPE.md": "c7d2af9acd35d1c8ea9bf977d188ac737a680b68",
-    "scripts/aw_g03jt_tierney_pangola_wet_heath_drainage_scope.test.mjs": "f588d12369716c0812e9a63c4fb11081f59ef0ff"
+    "scripts/aw_g03jt_tierney_pangola_wet_heath_drainage_scope.test.mjs": "f588d12369716c0812e9a63c4fb11081f59ef0ff",
+    "docs/aw_m01ig_zhu_triboelectric_input_boundary.json": "a90ba554ee3f31ee214ca7a5a56cfc6f683f25ca",
+    "docs/AW_M01IG_ZHU_TRIBOELECTRIC_INPUT_BOUNDARY.md": "a95bf7baae42c288005c963fc1ddd68fea6592a3",
+    "scripts/aw_m01ig_zhu_triboelectric_input_boundary.test.mjs": "c7363f9a7ecd056c0d5597f0005a73db19dabb21",
+    "docs/aw_m02ii_nayan_tec_reciprocal_conflict.json": "baa6a8179302327488bb3d49989d748cfc5d6c22",
+    "docs/AW_M02II_NAYAN_TEC_RECIPROCAL_CONFLICT.md": "c8533f91b77b6f8b667ba88184eac2ca24606f41",
+    "scripts/aw_m02ii_nayan_tec_reciprocal_conflict.test.mjs": "cbf3e905e55b5e2b9b9710054e672d5207860c35",
+    "docs/aw_m03im_li_alginate_humidity_cycle_scope.json": "d91f148132e33bbc68c0a1fff46c11ca1eec6b75",
+    "docs/AW_M03IM_LI_ALGINATE_HUMIDITY_CYCLE_SCOPE.md": "31761b1cea9792761a86921a28cf0a571d9121c2",
+    "scripts/aw_m03im_li_alginate_humidity_cycle_scope.test.mjs": "d848700b977fbff9f031a2a3c6120e2dff933750",
+    "docs/aw_m04ht_elbert_cloud_load_concentration_distinction.json": "d5ab6a6ceb4088ae7fe473a8d632eaf83af4efc0",
+    "docs/AW_M04HT_ELBERT_CLOUD_LOAD_CONCENTRATION_DISTINCTION.md": "199473dd15c91387da27806d0b72e021598bedcc",
+    "scripts/aw_m04ht_elbert_cloud_load_concentration_distinction.test.mjs": "eb82bbe99f3f35d4ab1d5f2ce84a2a5351446190",
+    "docs/aw_g03ju_poncheewin_phichit_yield_emission_denominators.json": "338768c6b4f46851f8491f7490bd46a3baa2ed74",
+    "docs/AW_G03JU_PONCHEEWIN_PHICHIT_YIELD_EMISSION_DENOMINATORS.md": "01b3b73ec0d97a152acf1cc8d08cb9e37cb38b59",
+    "scripts/aw_g03ju_poncheewin_phichit_yield_emission_denominators.test.mjs": "7ba86c47ecc762a5104c1e784e624e92e0762d22",
+    "docs/aw_g03jv_cowlishaw_pangola_mixed_pasture_proxy.json": "9e07b5f06b7248c600c0e99f6aed8080081b369d",
+    "docs/AW_G03JV_COWLISHAW_PANGOLA_MIXED_PASTURE_PROXY.md": "639e8936cd06f7f1302ae11488051fa6dc77d469",
+    "scripts/aw_g03jv_cowlishaw_pangola_mixed_pasture_proxy.test.mjs": "7962e3c1e2d1ef3ce7943163a2cd7377fb7b6643"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -47004,6 +47242,19 @@
     "special_applied_agriculture": [
       "AW-G03JS",
       "AW-G03JT"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r210": {
+    "original_machine": [
+      "AW-M01IG",
+      "AW-M02II",
+      "AW-M03IM",
+      "AW-M04HT"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03JU",
+      "AW-G03JV"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
