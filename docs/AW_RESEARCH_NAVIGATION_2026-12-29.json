@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "b9beb903f1475a3685de0501b019039376ae1eb4",
-  "coverage": "1377 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "cb882435d9d03da9cda80ff89dfa7636c6a68e17",
+  "coverage": "1383 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -17041,6 +17041,84 @@
       ],
       "scripts": [
         "scripts/aw_g03lp_leite_digitaria_salinity_taxon_control.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01JE",
+      "program": "AW-M01",
+      "document": "docs/AW_M01JE_LIMA_FOG_SCREEN_AREA_CONFLICT.md",
+      "records": [
+        "docs/aw_m01je_lima_fog_screen_area_conflict.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01je_lima_fog_screen_area_conflict.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02JG",
+      "program": "AW-M02",
+      "document": "docs/AW_M02JG_FAISHAL_CONDENSATION_POWER_PAIRING.md",
+      "records": [
+        "docs/aw_m02jg_faishal_condensation_power_pairing.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02jg_faishal_condensation_power_pairing.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03JK",
+      "program": "AW-M03",
+      "document": "docs/AW_M03JK_ENTEZARI_THREE_PHASE_MASS_DISCREPANCY.md",
+      "records": [
+        "docs/aw_m03jk_entezari_three_phase_mass_discrepancy.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03jk_entezari_three_phase_mass_discrepancy.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04IR",
+      "program": "AW-M04",
+      "document": "docs/AW_M04IR_BAMBOO_FOG_QA_INTERSECTION.md",
+      "records": [
+        "docs/aw_m04ir_bamboo_fog_qa_intersection.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04ir_bamboo_fog_qa_intersection.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03LQ",
+      "program": "AW-G03",
+      "document": "docs/AW_G03LQ_SANDHU_NEPAL_IRRIGATION_TOTAL_DENOMINATOR.md",
+      "records": [
+        "docs/aw_g03lq_sandhu_nepal_irrigation_total_denominator.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03lq_sandhu_nepal_irrigation_total_denominator.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03LR",
+      "program": "AW-G03",
+      "document": "docs/AW_G03LR_QUEENSLAND_PANGOLA_EXCESS_WATER_NEGATIVE.md",
+      "records": [
+        "docs/aw_g03lr_queensland_pangola_excess_water_negative.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03lr_queensland_pangola_excess_water_negative.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -48058,6 +48136,160 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01je_lima_fog_screen_area_conflict.json",
+      "blob": "ffa3696a41cae7b8c219ee86f59db143d7997d4a",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "days",
+        "methods_dimensions_m",
+        "figure_dimensions_m",
+        "conditional_areas_m2",
+        "reported_peak_l_m2_day",
+        "conditional_peak_total_l_day_if_methods",
+        "conditional_peak_total_l_day_if_figure",
+        "actual_area_m2",
+        "actual_peak_l_day",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02jg_faishal_condensation_power_pairing.json",
+      "blob": "17c0a57c4575e664b63fb021371d740c49c90938",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "max_condensation_l_min",
+        "conditional_l_h",
+        "power_extremes_w",
+        "conditional_unpaired_sec_kwh_l",
+        "cop_plain_water",
+        "cop_radiator",
+        "conditional_cop_ratio",
+        "actual_paired_energy",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03jk_entezari_three_phase_mass_discrepancy.json",
+      "blob": "d9db99f4ddd6c9ce6f09942b70ee8a0df5285c61",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "uptake_g_g_at_70rh",
+        "abstract_prototype_sorbent_g",
+        "introduction_sorbent_g",
+        "introduction_collected_water_g",
+        "introduction_rh",
+        "conditional_liquid_g_g_if_2g",
+        "conditional_liquid_g_g_if_2_1g",
+        "actual_denominator_g",
+        "actual_daily_liquid",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04ir_bamboo_fog_qa_intersection.json",
+      "blob": "7626b5817fc8fb26970afaffd03f4c43b1cc6bf8",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "total",
+        "ion_pass",
+        "conductivity_pass",
+        "both_pass",
+        "ion_only",
+        "conductivity_only",
+        "neither",
+        "either_failure",
+        "either_failure_fraction",
+        "local_tank_pass",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03lq_sandhu_nepal_irrigation_total_denominator.json",
+      "blob": "2ef9be8562e83180a848c12747e9212504b78995",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "nepal_wet_cf_irrigation_m3",
+        "nepal_wet_awd_irrigation_m3",
+        "rain_m3",
+        "cf_total_m3",
+        "awd_total_m3",
+        "printed_header_saving_pct",
+        "conditional_irrigation_saving_pct",
+        "conditional_total_saving_pct",
+        "actual_local_rice_deficit",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03lr_queensland_pangola_excess_water_negative.json",
+      "blob": "125cb34e8690e33f5ec23826539cd2b04bf421d1",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "parada_liveweight_lb_acre",
+        "parada_stocking_cows_acre",
+        "conditional_liveweight_per_stocking_unit_lb",
+        "conditional_area_ratio",
+        "millaroo_previous_liveweight_lb_acre",
+        "millaroo_current_amount",
+        "actual_pangola_water",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -52200,7 +52432,25 @@
     "scripts/aw_g03lo_johnson_rice_genotype_yield_negative.test.mjs": "c5675cbfcf273b9971e38894c6c6f5986caa0ae7",
     "docs/aw_g03lp_leite_digitaria_salinity_taxon_control.json": "45efbde36a889dcb296b18e935b2f19e35a7470a",
     "docs/AW_G03LP_LEITE_DIGITARIA_SALINITY_TAXON_CONTROL.md": "88ba15efd34152f730f077df25c470304684a7ab",
-    "scripts/aw_g03lp_leite_digitaria_salinity_taxon_control.test.mjs": "4815d20e4507968959264bd92332ba154980a8e1"
+    "scripts/aw_g03lp_leite_digitaria_salinity_taxon_control.test.mjs": "4815d20e4507968959264bd92332ba154980a8e1",
+    "docs/aw_m01je_lima_fog_screen_area_conflict.json": "ffa3696a41cae7b8c219ee86f59db143d7997d4a",
+    "docs/AW_M01JE_LIMA_FOG_SCREEN_AREA_CONFLICT.md": "e404b651c9215654477654da573ed634b48c0425",
+    "scripts/aw_m01je_lima_fog_screen_area_conflict.test.mjs": "89fab782617fffb4e3f71b872c8439d9d47b04ff",
+    "docs/aw_m02jg_faishal_condensation_power_pairing.json": "17c0a57c4575e664b63fb021371d740c49c90938",
+    "docs/AW_M02JG_FAISHAL_CONDENSATION_POWER_PAIRING.md": "f1cd1dac8acb35aae13d55be30ac713289e7fa9f",
+    "scripts/aw_m02jg_faishal_condensation_power_pairing.test.mjs": "af6534dd1cf1cbb2daed09c86521bad6ba84542a",
+    "docs/aw_m03jk_entezari_three_phase_mass_discrepancy.json": "d9db99f4ddd6c9ce6f09942b70ee8a0df5285c61",
+    "docs/AW_M03JK_ENTEZARI_THREE_PHASE_MASS_DISCREPANCY.md": "7c6d37446c288bb076ee9965ba296ef4d705765a",
+    "scripts/aw_m03jk_entezari_three_phase_mass_discrepancy.test.mjs": "84382508e6a5a259a07711eeb5e83fc825197629",
+    "docs/aw_m04ir_bamboo_fog_qa_intersection.json": "7626b5817fc8fb26970afaffd03f4c43b1cc6bf8",
+    "docs/AW_M04IR_BAMBOO_FOG_QA_INTERSECTION.md": "832dd56f4d9f040b27a14021e525d2a5c2fd4e2b",
+    "scripts/aw_m04ir_bamboo_fog_qa_intersection.test.mjs": "133d879e25487773a9341a1fef8a9d9cf8c0936b",
+    "docs/aw_g03lq_sandhu_nepal_irrigation_total_denominator.json": "2ef9be8562e83180a848c12747e9212504b78995",
+    "docs/AW_G03LQ_SANDHU_NEPAL_IRRIGATION_TOTAL_DENOMINATOR.md": "b25a47f161f179bda2876f73f3635637a89b88e7",
+    "scripts/aw_g03lq_sandhu_nepal_irrigation_total_denominator.test.mjs": "9dd4a91c99204eccb66ebed305fb367325eced4b",
+    "docs/aw_g03lr_queensland_pangola_excess_water_negative.json": "125cb34e8690e33f5ec23826539cd2b04bf421d1",
+    "docs/AW_G03LR_QUEENSLAND_PANGOLA_EXCESS_WATER_NEGATIVE.md": "a1cd67db3b106c33ead7ad2b49d801cf4a8784ad",
+    "scripts/aw_g03lr_queensland_pangola_excess_water_negative.test.mjs": "e8a2d77d160d66576542e6376d20fc26fb9d8069"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -53335,6 +53585,19 @@
     "special_applied_agriculture": [
       "AW-G03LO",
       "AW-G03LP"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r234": {
+    "original_machine": [
+      "AW-M01JE",
+      "AW-M02JG",
+      "AW-M03JK",
+      "AW-M04IR"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03LQ",
+      "AW-G03LR"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
