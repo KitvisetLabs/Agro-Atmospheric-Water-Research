@@ -2114,3 +2114,12 @@ Four original machine evidence packets and two additional agricultural service p
 - [AW-M04HT](docs/AW_M04HT_ELBERT_CLOUD_LOAD_CONCENTRATION_DISTINCTION.md) — original_machine; Atmospheric Environment 34(7):1109–1122 (2000), author institution abstract and publisher introduction; accepted null.
 - [AW-G03JU](docs/AW_G03JU_PONCHEEWIN_PHICHIT_YIELD_EMISSION_DENOMINATORS.md) — special_applied_agriculture; ICRF2026 Bangkok PS2-07, preliminary primary conference abstract, 23–24 Nov 2026; accepted null.
 - [AW-G03JV](docs/AW_G03JV_COWLISHAW_PANGOLA_MIXED_PASTURE_PROXY.md) — special_applied_agriculture; Tropical Agriculture 49(4):305–310 (1972), journal indexed primary abstract; accepted null.
+
+### R211 — independent machine and applied agricultural source gates
+Four original machine evidence packets and two additional agricultural service packets, no duplication; each retains separate evidence and acceptance null. R163 correction and historical discrepancies remain.
+- [AW-M01IH](docs/AW_M01IH_ZHANG_3D_HARP_AREA_BOUNDARY.md) — original_machine; Advanced Functional Materials 34(48):2408522 (2024), indexed primary abstract and author institutional bibliography; accepted null.
+- [AW-M02IJ](docs/AW_M02IJ_SAMPATH_TEC_LOOP_INPUT_SCOPE.md) — original_machine; IEEE ICOSEC 2026, pp84–89, publisher indexed primary abstract; posted 23 Oct 2026; accepted null.
+- [AW-M03IN](docs/AW_M03IN_CHEN_CELLULOSE_UPTAKE_DISCREPANCY.md) — original_machine; Carbohydrate Polymers 377:124874 (2026), author abstract and indexed publisher conclusion; accepted null.
+- [AW-M04HU](docs/AW_M04HU_WATANABE_NORIKURA_PEROXIDE_ACIDITY_SCOPE.md) — original_machine; Journal of the Meteorological Society of Japan 77(5):997–1006 (1999), primary J-STAGE open abstract; accepted null.
+- [AW-G03JW](docs/AW_G03JW_PANNAK_RICE_DROUGHT_TIMING_PROXY_HOLD.md) — special_applied_agriculture; ICRF2026 Bangkok PS1-08, preliminary primary randomized-block abstract, 23–24 Nov 2026; accepted null.
+- [AW-G03JX](docs/AW_G03JX_STRICKLAND_PANGOLA_SEASONAL_CONFOUNDERS.md) — special_applied_agriculture; Tropical Grasslands 12(2):109–112 (1978), pp109–111 Table2; accepted null.

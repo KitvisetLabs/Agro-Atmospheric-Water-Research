@@ -1,0 +1,29 @@
+{
+  "id": "AW-M04HU",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Koichi Watanabe, Yutaka Ishizaka and Chisato Takenaka",
+  "source": "https://doi.org/10.2151/jmsj1965.77.5_997",
+  "publisher": "Journal of the Meteorological Society of Japan 77(5):997–1006 (1999), primary J-STAGE open abstract",
+  "rights": "Factual paraphrase and original arithmetic only; reuse license not confirmed.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "altitude_m": 2770,
+  "years": [
+    1994,
+    1996
+  ],
+  "summer_h2o2_umol_l": [
+    3,
+    180
+  ],
+  "summer_average_umol_l": 60,
+  "autumn_high_umol_l": [
+    60,
+    70
+  ],
+  "molar_mass_g_mol": 34.0147,
+  "conditional_mean_mg_l": 2.040882,
+  "qualified_crop_sample": null,
+  "accepted": null
+}

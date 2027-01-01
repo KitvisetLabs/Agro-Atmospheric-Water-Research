@@ -1,0 +1,29 @@
+{
+  "id": "AW-G03JX",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "R. W. Strickland",
+  "source": "https://www.tropicalgrasslands.info/public/journals/4/Historic/Tropical%20Grasslands%20Journal%20archive/titles%20only/early%20vol%20pdfs/Vol%2012%20No%202/Vol%2012%20%5B2%5D%20Paper%205%20Strickland.pdf#page=3",
+  "publisher": "Tropical Grasslands 12(2):109–112 (1978), pp109–111 Table2",
+  "rights": "Factual paraphrase and original arithmetic only; reuse license not confirmed.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "pangola_cpi": 18578,
+  "cool_kg_dm_ha": 1850,
+  "annual_kg_dm_ha": 18210,
+  "cool_days": 180,
+  "annual_days": 360,
+  "other_cpi": 39970,
+  "other_cool_kg_dm_ha": 4520,
+  "other_annual_kg_dm_ha": 27950,
+  "rainfall_mm": [
+    1484,
+    1807
+  ],
+  "frost_counts": [
+    31,
+    10
+  ],
+  "actual_applied_water_l": null,
+  "accepted": null
+}

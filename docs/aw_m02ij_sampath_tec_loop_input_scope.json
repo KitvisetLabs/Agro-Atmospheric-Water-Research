@@ -1,0 +1,28 @@
+{
+  "id": "AW-M02IJ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Sampath, Karthik V and Balaji B (indexed author names)",
+  "source": "https://doi.org/10.1109/ICOSEC70158.2026.11735942",
+  "publisher": "IEEE ICOSEC 2026, pp84–89, publisher indexed primary abstract; posted 23 Oct 2026",
+  "rights": "Factual paraphrase and original arithmetic only; reuse license not confirmed.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "peak_ml_h": 72,
+  "power_w": 260,
+  "temp_c": 31,
+  "rh_pct": 80,
+  "environment_temp_range_c": [
+    28,
+    31
+  ],
+  "environment_rh_range_pct": [
+    65,
+    80
+  ],
+  "printed_ml_wh": 0.277,
+  "conditional_kwh_l": 3.611111111111111,
+  "conditional_l_kwh": 0.27692307692307694,
+  "wall_boundary": null,
+  "accepted": null
+}

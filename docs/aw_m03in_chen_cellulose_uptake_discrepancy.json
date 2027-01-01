@@ -1,0 +1,21 @@
+{
+  "id": "AW-M03IN",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Ziyue Chen, Chuanyin Zhao, Yihe Wang, Chao Tu, Yi Guo, Chao Yan and Ming Yang",
+  "source": "https://doi.org/10.1016/j.carbpol.2025.124874",
+  "publisher": "Carbohydrate Polymers 377:124874 (2026), author abstract and indexed publisher conclusion",
+  "rights": "Factual paraphrase and original arithmetic only; reuse license not confirmed.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "abstract_uptake_g_g": 4.73,
+  "conclusion_uptake_g_g": 4.37,
+  "rh_pct": 95,
+  "irradiance_mw_cm2": 200,
+  "evaporation_kg_m2_h": 4.19,
+  "outdoor_collection_kg_m2_day": 1.49,
+  "cycles": 10,
+  "conditional_lab_kg_kwh": 2.095,
+  "matched_condensation_efficiency": null,
+  "accepted": null
+}

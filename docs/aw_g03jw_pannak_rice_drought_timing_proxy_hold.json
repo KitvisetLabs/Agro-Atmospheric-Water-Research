@@ -1,0 +1,33 @@
+{
+  "id": "AW-G03JW",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Sarinthip Pannak, Jonaliza L. Siangliw and colleagues (BIOTEC/Kasetsart University)",
+  "source": "https://events.thailandricehub.org/icrf2026/abstract-poster-session?id=132&layout=abstract&view=program",
+  "publisher": "ICRF2026 Bangkok PS1-08, preliminary primary randomized-block abstract, 23–24 Nov 2026",
+  "rights": "Factual paraphrase and original arithmetic only; reuse license not confirmed.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "genotypes": 8,
+  "replicates": 3,
+  "conditions": 2,
+  "drought_days_after_sowing": [
+    [
+      61,
+      66
+    ],
+    [
+      75,
+      82
+    ]
+  ],
+  "correlations": {
+    "early_rolling_photosynthesis": -0.88,
+    "early_rolling_transpiration": -0.88,
+    "early_rolling_stomatal": -0.84,
+    "late_drying_transpiration": 0.96,
+    "late_drying_stomatal": 0.98
+  },
+  "actual_water_l": null,
+  "accepted": null
+}
