@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "0fb7c1e5efba16dc49c406f180de095ba267cad8",
-  "coverage": "1293 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "54f80fcfa2e4bfa5196377bb205390bc9ff2d4f8",
+  "coverage": "1299 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -15949,6 +15949,84 @@
       ],
       "scripts": [
         "scripts/aw_g03kn_dunsmore_pangola_drainage_and_rotation_context.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01IQ",
+      "program": "AW-M01",
+      "document": "docs/AW_M01IQ_JING_FOG_AREAL_RATE.md",
+      "records": [
+        "docs/aw_m01iq_jing_fog_areal_rate.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01iq_jing_fog_areal_rate.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02IS",
+      "program": "AW-M02",
+      "document": "docs/AW_M02IS_SANAYE_TEC_MODEL_ECONOMICS.md",
+      "records": [
+        "docs/aw_m02is_sanaye_tec_model_economics.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02is_sanaye_tec_model_economics.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03IW",
+      "program": "AW-M03",
+      "document": "docs/AW_M03IW_ZHANG_HYDROGEL_SCOPE.md",
+      "records": [
+        "docs/aw_m03iw_zhang_hydrogel_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03iw_zhang_hydrogel_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04ID",
+      "program": "AW-M04",
+      "document": "docs/AW_M04ID_BRIDGES_CLOUD_CHEMISTRY_WINDOWS.md",
+      "records": [
+        "docs/aw_m04id_bridges_cloud_chemistry_windows.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04id_bridges_cloud_chemistry_windows.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03KO",
+      "program": "AW-G03",
+      "document": "docs/AW_G03KO_PUTTHIDECH_SENA_PANEL_AREA.md",
+      "records": [
+        "docs/aw_g03ko_putthidech_sena_panel_area.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03ko_putthidech_sena_panel_area.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03KP",
+      "program": "AW-G03",
+      "document": "docs/AW_G03KP_PRATCHETT_MIXED_PANGOLA_IRRIGATION.md",
+      "records": [
+        "docs/aw_g03kp_pratchett_mixed_pangola_irrigation.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03kp_pratchett_mixed_pangola_irrigation.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -44787,6 +44865,160 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01iq_jing_fog_areal_rate.json",
+      "blob": "a04bb3a396b615312eb19f5f02a9dca4b9b5c8fb",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "rate_mg_cm2_h",
+        "rate_kg_m2_h",
+        "scale_duration_h",
+        "full_scale_measured",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02is_sanaye_tec_model_economics.json",
+      "blob": "be8dabec3dd5be0d8d51eb000c401cfbd33e4488",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "temp_c",
+        "rh_pct",
+        "airflow_m3_s",
+        "rate_ml_h",
+        "operating_h",
+        "derived_l_y",
+        "reported_l_y",
+        "price_usd_l",
+        "derived_revenue_usd_y",
+        "reported_revenue_usd_y",
+        "model_cost_usd_l",
+        "performance_ml_h_w",
+        "conditional_kwh_l",
+        "actual_lcow",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03iw_zhang_hydrogel_scope.json",
+      "blob": "48b83f6ef9bfdad8abc3f549562fb4cc3fc38f9c",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "uptake_80pct_g_g",
+        "uptake_30pct_g_g",
+        "uptake_hours_30pct",
+        "mean_g_g_h",
+        "evap_kg_m2_h",
+        "desorption_pct",
+        "day_l_m2",
+        "conditional_equivalent_hours",
+        "tank_recovery",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04id_bridges_cloud_chemistry_windows.json",
+      "blob": "83d483339bea9aaa744a0324954138cd4bfc907f",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "elevation_m",
+        "first_label",
+        "second_label",
+        "conditional_first_months",
+        "second_calendar_labels",
+        "conditional_gap_labels",
+        "conditional_full_labels",
+        "actual_sampling_frequency",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03ko_putthidech_sena_panel_area.json",
+      "blob": "d2a042a845c8afa67a9f3809690ce941c2ba320f",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "farms",
+        "start",
+        "end",
+        "farm_years",
+        "area_km2",
+        "reported_ha",
+        "reported_rai",
+        "calculated_rai",
+        "discrepancy_rai",
+        "actual_awg_service",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03kp_pratchett_mixed_pangola_irrigation.json",
+      "blob": "c1b2cf40ef43a66a422d427eafc0fc0c864541d5",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "block_count",
+        "ha_per_block",
+        "rain_threshold_mm",
+        "l_per_rai_equivalent",
+        "l_per_ha_equivalent",
+        "conditional_l_all_blocks",
+        "actual_irrigation_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -48677,7 +48909,25 @@
     "scripts/aw_g03km_haefele_rice_stress_trial_denominators.test.mjs": "2dc2d25a83525638351ba4bfd37b416b3026b6e8",
     "docs/aw_g03kn_dunsmore_pangola_drainage_and_rotation_context.json": "c4f7b95f9042de044074890cbf86be768c07305d",
     "docs/AW_G03KN_DUNSMORE_PANGOLA_DRAINAGE_AND_ROTATION_CONTEXT.md": "5620f0f2e28bfa37f30a6c48a4a8d42b92f9bb5a",
-    "scripts/aw_g03kn_dunsmore_pangola_drainage_and_rotation_context.test.mjs": "52b8a28dd347cafd31f09efc0417ab00ba0e3a2f"
+    "scripts/aw_g03kn_dunsmore_pangola_drainage_and_rotation_context.test.mjs": "52b8a28dd347cafd31f09efc0417ab00ba0e3a2f",
+    "docs/aw_m01iq_jing_fog_areal_rate.json": "a04bb3a396b615312eb19f5f02a9dca4b9b5c8fb",
+    "docs/AW_M01IQ_JING_FOG_AREAL_RATE.md": "0d822f3cc9751847b97ba28791852f6a91539841",
+    "scripts/aw_m01iq_jing_fog_areal_rate.test.mjs": "ad170ba8df314b224cfffbf08ea47fe498dc18c4",
+    "docs/aw_m02is_sanaye_tec_model_economics.json": "be8dabec3dd5be0d8d51eb000c401cfbd33e4488",
+    "docs/AW_M02IS_SANAYE_TEC_MODEL_ECONOMICS.md": "85798e4886c343c32142f1e73eff51ea70740abb",
+    "scripts/aw_m02is_sanaye_tec_model_economics.test.mjs": "ac3d24665bc0976a484e83cdd4ffdafaf5347ad8",
+    "docs/aw_m03iw_zhang_hydrogel_scope.json": "48b83f6ef9bfdad8abc3f549562fb4cc3fc38f9c",
+    "docs/AW_M03IW_ZHANG_HYDROGEL_SCOPE.md": "efe51b6bb8985b068d0c63ce19200a7fd4260d2e",
+    "scripts/aw_m03iw_zhang_hydrogel_scope.test.mjs": "baa018c0aef6757ab31cbb0fd036a160a1dadc72",
+    "docs/aw_m04id_bridges_cloud_chemistry_windows.json": "83d483339bea9aaa744a0324954138cd4bfc907f",
+    "docs/AW_M04ID_BRIDGES_CLOUD_CHEMISTRY_WINDOWS.md": "eeeb1142b5c0d6c4cd4332494d882ec4818df4a2",
+    "scripts/aw_m04id_bridges_cloud_chemistry_windows.test.mjs": "eec78c633c2e9e50cfe612077d16fcf134df91fe",
+    "docs/aw_g03ko_putthidech_sena_panel_area.json": "d2a042a845c8afa67a9f3809690ce941c2ba320f",
+    "docs/AW_G03KO_PUTTHIDECH_SENA_PANEL_AREA.md": "f13acb07f055718f6419fc91d86623d872df8b64",
+    "scripts/aw_g03ko_putthidech_sena_panel_area.test.mjs": "c6b2d817fe01d9f24eff81711f4805c7f8b8f645",
+    "docs/aw_g03kp_pratchett_mixed_pangola_irrigation.json": "c1b2cf40ef43a66a422d427eafc0fc0c864541d5",
+    "docs/AW_G03KP_PRATCHETT_MIXED_PANGOLA_IRRIGATION.md": "2e4bf74a2acecdf89602c9c955de40819004fc17",
+    "scripts/aw_g03kp_pratchett_mixed_pangola_irrigation.test.mjs": "d121cfd97e09d858033540022ea50e5e285b28ae"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -49599,6 +49849,19 @@
     "special_applied_agriculture": [
       "AW-G03KM",
       "AW-G03KN"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r220": {
+    "original_machine": [
+      "AW-M01IQ",
+      "AW-M02IS",
+      "AW-M03IW",
+      "AW-M04ID"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03KO",
+      "AW-G03KP"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
