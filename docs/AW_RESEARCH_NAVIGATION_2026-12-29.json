@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "b694e598a082095345b5089f0240aa4e89203437",
-  "coverage": "1701 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "d59018990e59c094edef882bf015a50d6bf66c72",
+  "coverage": "1707 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -21253,6 +21253,84 @@
       ],
       "scripts": [
         "scripts/aw_g03pt_pangola_cutting_interval_confound.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01LG",
+      "program": "AW-M01",
+      "document": "docs/AW_M01LG_Tojquia_Early_Operation_Denominator.md",
+      "records": [
+        "docs/aw_m01lg_tojquia_early_operation_denominator.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01lg_tojquia_early_operation_denominator.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02LI",
+      "program": "AW-M02",
+      "document": "docs/AW_M02LI_Curtailment_Opportunity_Cost_Boundary.md",
+      "records": [
+        "docs/aw_m02li_curtailment_opportunity_cost_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02li_curtailment_opportunity_cost_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03LM",
+      "program": "AW-M03",
+      "document": "docs/AW_M03LM_Sorbent_Heat_And_Condensation_Boundary.md",
+      "records": [
+        "docs/aw_m03lm_sorbent_heat_and_condensation_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03lm_sorbent_heat_and_condensation_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04KT",
+      "program": "AW-M04",
+      "document": "docs/AW_M04KT_Fog_Chloride_Interference_Upper_Bound.md",
+      "records": [
+        "docs/aw_m04kt_fog_chloride_interference_upper_bound.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04kt_fog_chloride_interference_upper_bound.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03PU",
+      "program": "AW-G03",
+      "document": "docs/AW_G03PU_Rice_Within_Field_Variability_Scope.md",
+      "records": [
+        "docs/aw_g03pu_rice_within_field_variability_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03pu_rice_within_field_variability_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03PV",
+      "program": "AW-G03",
+      "document": "docs/AW_G03PV_Pangola_Visual_Yield_Total_Discrepancy.md",
+      "records": [
+        "docs/aw_g03pv_pangola_visual_yield_total_discrepancy.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03pv_pangola_visual_yield_total_discrepancy.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -61532,6 +61610,187 @@
         "actual_lcow"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01lg_tojquia_early_operation_denominator.json",
+      "blob": "40c2fd8f5f83f7ef86714eed6afebd855b4b1fb2",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "collectors",
+        "reported_average_l_day",
+        "minimum_people_exclusive",
+        "conditional_average_per_collector_l_day",
+        "conditional_person_upper_l_day",
+        "exact_person_count",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02li_curtailment_opportunity_cost_boundary.json",
+      "blob": "91c0226da2c590da1ddd8af60ed165b9d24e5f1b",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "fictional_diverted_kwh",
+        "fictional_other_kwh",
+        "fictional_gross_l",
+        "fictional_opportunity_usd_kwh",
+        "fictional_other_usd_kwh",
+        "conditional_allocated_usd",
+        "conditional_energy_usd_raw_l",
+        "conditional_meter_kwh_l",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03lm_sorbent_heat_and_condensation_boundary.json",
+      "blob": "842e6a7fc7ee8502d1b4f2eb5d988362f204fecf",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "source_sorbent_enthalpy_kj_mol",
+        "source_mol_kg",
+        "conditional_release_heat_kj_kg",
+        "source_rounded_release_kj_kg",
+        "source_condensation_kj_mol",
+        "conditional_condensation_kj_kg",
+        "source_solar_kwh_m2_day",
+        "conditional_solar_kj_m2_day",
+        "conditional_ideal_kg_m2_day",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04kt_fog_chloride_interference_upper_bound.json",
+      "blob": "7a74059cd310dcbbd0000c526d6d43f5a8ae0e6f",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "source_collection_assumption",
+        "fictional_collected_g",
+        "conditional_air_water_g",
+        "fictional_chloride_upper_umol_l",
+        "fictional_sample_l",
+        "conditional_chloride_upper_umol",
+        "actual_chloride",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03pu_rice_within_field_variability_scope.json",
+      "blob": "cc6d91bf1c5a71ea6f92f8cab9a94bd6441c5ebc",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "sites",
+        "high_as_groundwater_sites",
+        "grain_within_field_fold",
+        "conditional_sample_fraction",
+        "fictional_low_mg_kg",
+        "conditional_high_mg_kg",
+        "actual_pair",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03pv_pangola_visual_yield_total_discrepancy.json",
+      "blob": "778fc9517399ddebc9a6638cb79873cbda46029a",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "site_mean_annual_rain_mm",
+        "conditional_gross_rain_l_ha",
+        "year_cut_counts",
+        "n0_years_kg_ha",
+        "n0_printed_total",
+        "n0_sum",
+        "n0_difference",
+        "k60_years_kg_ha",
+        "k60_printed_total",
+        "k60_sum",
+        "k60_difference",
+        "total_aggregation_hold",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -66646,7 +66905,25 @@
     "scripts/aw_g03ps_rice_baseline_soil_trend_scope.test.mjs": "da6d0f16babb98339aae2ff664981ff76fc0c8c1",
     "docs/aw_g03pt_pangola_cutting_interval_confound.json": "09d8bd785b37458b63e9f00dce9feb633239b5e0",
     "docs/AW_G03PT_Pangola_Cutting_Interval_Confound.md": "bc47fcb2ca0f484f0f9ef2bf9c1155c9c34c860b",
-    "scripts/aw_g03pt_pangola_cutting_interval_confound.test.mjs": "6be3574aec91c9c805cbf6df036f9ac4c2853c98"
+    "scripts/aw_g03pt_pangola_cutting_interval_confound.test.mjs": "6be3574aec91c9c805cbf6df036f9ac4c2853c98",
+    "docs/aw_m01lg_tojquia_early_operation_denominator.json": "40c2fd8f5f83f7ef86714eed6afebd855b4b1fb2",
+    "docs/AW_M01LG_Tojquia_Early_Operation_Denominator.md": "d9f745243a70dda24be4bebff9bc4bdfc05b10c8",
+    "scripts/aw_m01lg_tojquia_early_operation_denominator.test.mjs": "b78b9d63e3f030a3eef5b8e075a9ab241f06d377",
+    "docs/aw_m02li_curtailment_opportunity_cost_boundary.json": "91c0226da2c590da1ddd8af60ed165b9d24e5f1b",
+    "docs/AW_M02LI_Curtailment_Opportunity_Cost_Boundary.md": "c4c5b653cf56acd51e7ce721d7d8b8c081e9855a",
+    "scripts/aw_m02li_curtailment_opportunity_cost_boundary.test.mjs": "014b6046945a23a6e3893a397766cc4176ad2a44",
+    "docs/aw_m03lm_sorbent_heat_and_condensation_boundary.json": "842e6a7fc7ee8502d1b4f2eb5d988362f204fecf",
+    "docs/AW_M03LM_Sorbent_Heat_And_Condensation_Boundary.md": "87aa396fc563b4689571de3e252e3094cdafe688",
+    "scripts/aw_m03lm_sorbent_heat_and_condensation_boundary.test.mjs": "f410286deefd60ee3f6bf3adab9cb00fab923f1d",
+    "docs/aw_m04kt_fog_chloride_interference_upper_bound.json": "7a74059cd310dcbbd0000c526d6d43f5a8ae0e6f",
+    "docs/AW_M04KT_Fog_Chloride_Interference_Upper_Bound.md": "436f241f81d1ecb8677116fd3685f6742c8b6bb2",
+    "scripts/aw_m04kt_fog_chloride_interference_upper_bound.test.mjs": "1a3ef59c76eeebd5ae6206e7b2e0fa2184498818",
+    "docs/aw_g03pu_rice_within_field_variability_scope.json": "cc6d91bf1c5a71ea6f92f8cab9a94bd6441c5ebc",
+    "docs/AW_G03PU_Rice_Within_Field_Variability_Scope.md": "0c67b3607ce8c033324097628e95c11a715c2863",
+    "scripts/aw_g03pu_rice_within_field_variability_scope.test.mjs": "f5c7c8d406a0c276d0c157b79632af96ca25ebf7",
+    "docs/aw_g03pv_pangola_visual_yield_total_discrepancy.json": "778fc9517399ddebc9a6638cb79873cbda46029a",
+    "docs/AW_G03PV_Pangola_Visual_Yield_Total_Discrepancy.md": "c03ce7c79fbf80dcddb74ce2f35a0eac1c411281",
+    "scripts/aw_g03pv_pangola_visual_yield_total_discrepancy.test.mjs": "a18e46b3f299b260b50a8e7446e33b19aa63fee9"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -68483,6 +68760,19 @@
     "special_applied_agriculture": [
       "AW-G03PS",
       "AW-G03PT"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r288": {
+    "original_machine": [
+      "AW-M01LG",
+      "AW-M02LI",
+      "AW-M03LM",
+      "AW-M04KT"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03PU",
+      "AW-G03PV"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
