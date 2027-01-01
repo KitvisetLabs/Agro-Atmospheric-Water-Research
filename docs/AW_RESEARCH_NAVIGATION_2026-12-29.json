@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "4227c83464128ecabcae04920ece4b40dde051ee",
-  "coverage": "1575 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "a4d9c0c284f869e04c3df5c2c36cfc73b44c8995",
+  "coverage": "1581 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -19615,6 +19615,84 @@
       ],
       "scripts": [
         "scripts/aw_g03od_queensland_urannah_proposal_area_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01KL",
+      "program": "AW-M01",
+      "document": "docs/AW_M01KL_SCHEMENAUER_HAJJA_SFC_ARRAY_ESTIMATE.md",
+      "records": [
+        "docs/aw_m01kl_schemenauer_hajja_sfc_array_estimate.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01kl_schemenauer_hajja_sfc_array_estimate.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02KN",
+      "program": "AW-M02",
+      "document": "docs/AW_M02KN_COURNEYA_CONDENSATION_FLOW_TRADEOFF.md",
+      "records": [
+        "docs/aw_m02kn_courneya_condensation_flow_tradeoff.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02kn_courneya_condensation_flow_tradeoff.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03KR",
+      "program": "AW-M03",
+      "document": "docs/AW_M03KR_HUSSMANN_HEAT_STORAGE_CARRYOVER.md",
+      "records": [
+        "docs/aw_m03kr_hussmann_heat_storage_carryover.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03kr_hussmann_heat_storage_carryover.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04JY",
+      "program": "AW-M04",
+      "document": "docs/AW_M04JY_KIM_DAEGWALLYEONG_PH_AND_ION_SCOPE.md",
+      "records": [
+        "docs/aw_m04jy_kim_daegwallyeong_ph_and_ion_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04jy_kim_daegwallyeong_ph_and_ion_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03OE",
+      "program": "AW-G03",
+      "document": "docs/AW_G03OE_RAHMAN_FARIDPUR_AS_WATER_SOURCE_INTERACTION.md",
+      "records": [
+        "docs/aw_g03oe_rahman_faridpur_as_water_source_interaction.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03oe_rahman_faridpur_as_water_source_interaction.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03OF",
+      "program": "AW-G03",
+      "document": "docs/AW_G03OF_BROADLEY_ROGERS_PANGOLA_APHID_GROWTH_CONFUND.md",
+      "records": [
+        "docs/aw_g03of_broadley_rogers_pangola_aphid_growth_confund.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03of_broadley_rogers_pangola_aphid_growth_confund.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -56145,6 +56223,175 @@
         "actual_lcow"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01kl_schemenauer_hajja_sfc_array_estimate.json",
+      "blob": "2504955abb770f4fd6f79b36751fb0b8c7d78ece",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "sfc_count",
+        "site_count",
+        "source_best_sfc_l_m2_day",
+        "lfc_count",
+        "lfc_area_m2",
+        "conditional_array_l_day",
+        "reported_array_l_day_estimate",
+        "actual_total_array_l_day",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02kn_courneya_condensation_flow_tradeoff.json",
+      "blob": "7190fa1afe4a347fe02dbfcbc0aff2c06c80a931",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "synthetic_flow_m3_h",
+        "synthetic_removal_g_m3",
+        "conditional_mass_g_h",
+        "actual_subsurface_temperature",
+        "actual_airflow",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03kr_hussmann_heat_storage_carryover.json",
+      "blob": "32fbd7bcaebe4bfafe38dff692346b62c57c4ced",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "synthetic_prior_heat_kwh",
+        "synthetic_store_fraction",
+        "synthetic_deliver_fraction",
+        "conditional_next_heat_kwh",
+        "conditional_loss_kwh",
+        "actual_storage_efficiency",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04jy_kim_daegwallyeong_ph_and_ion_scope.json",
+      "blob": "59e1b8ac3a5dbe1c9989c731bf46ac0119dec2ff",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "reported_arithmetic_ph",
+        "reported_from_mean_H_ph",
+        "conditional_activity_ratio",
+        "indexed_sulfate_ueq_l",
+        "indexed_nitrate_ueq_l",
+        "conditional_equivalent_ratio",
+        "actual_grain_or_water_qualification",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03oe_rahman_faridpur_as_water_source_interaction.json",
+      "blob": "c5e220ead25c03d44dd3e4dfd028b23f9f7cfd04",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "source_as_water_ppb",
+        "source_grain_as_gw_mg_kg",
+        "source_grain_as_sw_mg_kg",
+        "conditional_gw_pct",
+        "conditional_sw_pct",
+        "actual_awg_water_as",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03of_broadley_rogers_pangola_aphid_growth_confund.json",
+      "blob": "84d7c248f9fa2feff3c40ef2428b9236ab0e4898",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "reported_shoot_infested_fraction",
+        "approx_growth_reduction_fraction",
+        "synthetic_uninfested_growth_kg",
+        "conditional_infested_growth_kg",
+        "actual_water_deficit",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -60881,7 +61128,25 @@
     "scripts/aw_g03oc_talukder_rice_arsenic_irrigation_scope.test.mjs": "2f47c520a77b36bc0d897fd256a551ad2bc66682",
     "docs/aw_g03od_queensland_urannah_proposal_area_scope.json": "ebaf0e825e330bf0b7a7d78235b35a5ba203d300",
     "docs/AW_G03OD_QUEENSLAND_URANNAH_PROPOSAL_AREA_SCOPE.md": "ace2bf85a5e6f8692366c1e50e70d901182a9297",
-    "scripts/aw_g03od_queensland_urannah_proposal_area_scope.test.mjs": "9b684c6af53244100d1ba84940e1c8dbc00f5fac"
+    "scripts/aw_g03od_queensland_urannah_proposal_area_scope.test.mjs": "9b684c6af53244100d1ba84940e1c8dbc00f5fac",
+    "docs/aw_m01kl_schemenauer_hajja_sfc_array_estimate.json": "2504955abb770f4fd6f79b36751fb0b8c7d78ece",
+    "docs/AW_M01KL_SCHEMENAUER_HAJJA_SFC_ARRAY_ESTIMATE.md": "9c5c31e552a777e6ac4e3a2b2f19d9850360bfb9",
+    "scripts/aw_m01kl_schemenauer_hajja_sfc_array_estimate.test.mjs": "027280f148473d520bf507a11cdf8fabb84f193b",
+    "docs/aw_m02kn_courneya_condensation_flow_tradeoff.json": "7190fa1afe4a347fe02dbfcbc0aff2c06c80a931",
+    "docs/AW_M02KN_COURNEYA_CONDENSATION_FLOW_TRADEOFF.md": "d65b7f92a79c6c1583489739ee3d0ac03d83e4f6",
+    "scripts/aw_m02kn_courneya_condensation_flow_tradeoff.test.mjs": "6cc5cadbe7143385a02cb4c728d5648a95a8246b",
+    "docs/aw_m03kr_hussmann_heat_storage_carryover.json": "32fbd7bcaebe4bfafe38dff692346b62c57c4ced",
+    "docs/AW_M03KR_HUSSMANN_HEAT_STORAGE_CARRYOVER.md": "a78509cc2c143c2fc5710527864bc4d4ee432b39",
+    "scripts/aw_m03kr_hussmann_heat_storage_carryover.test.mjs": "71ba20dc3b3840fcc0075213e6532e889e5c63bd",
+    "docs/aw_m04jy_kim_daegwallyeong_ph_and_ion_scope.json": "59e1b8ac3a5dbe1c9989c731bf46ac0119dec2ff",
+    "docs/AW_M04JY_KIM_DAEGWALLYEONG_PH_AND_ION_SCOPE.md": "629cd0fcc32345fbdf28cd25e1d858a90defc513",
+    "scripts/aw_m04jy_kim_daegwallyeong_ph_and_ion_scope.test.mjs": "40d727524cbce4d8fb507235d16545f5d4094916",
+    "docs/aw_g03oe_rahman_faridpur_as_water_source_interaction.json": "c5e220ead25c03d44dd3e4dfd028b23f9f7cfd04",
+    "docs/AW_G03OE_RAHMAN_FARIDPUR_AS_WATER_SOURCE_INTERACTION.md": "678543de9c86b826cbdddc2efdb5a686cf07bbc6",
+    "scripts/aw_g03oe_rahman_faridpur_as_water_source_interaction.test.mjs": "e5856de93fb5befcf791385386bb1370e9f9a008",
+    "docs/aw_g03of_broadley_rogers_pangola_aphid_growth_confund.json": "84d7c248f9fa2feff3c40ef2428b9236ab0e4898",
+    "docs/AW_G03OF_BROADLEY_ROGERS_PANGOLA_APHID_GROWTH_CONFUND.md": "ce24c109885125fd51d7ee1475e551904f170ead",
+    "scripts/aw_g03of_broadley_rogers_pangola_aphid_growth_confund.test.mjs": "48ba8270a72329a23da15375c21bf7da1fc6d110"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -62445,6 +62710,19 @@
     "special_applied_agriculture": [
       "AW-G03OC",
       "AW-G03OD"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r267": {
+    "original_machine": [
+      "AW-M01KL",
+      "AW-M02KN",
+      "AW-M03KR",
+      "AW-M04JY"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03OE",
+      "AW-G03OF"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
