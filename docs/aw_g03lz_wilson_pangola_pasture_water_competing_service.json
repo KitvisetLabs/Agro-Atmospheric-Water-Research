@@ -1,0 +1,32 @@
+{
+  "id": "AW-G03LZ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "P. N. Wilson, M. A. Barratt, M. H. Butterworth (1962)",
+  "source": "https://doi.org/10.1017/S0021859600010224",
+  "publisher": "Journal of Agricultural Science 58:257–264, publisher extract",
+  "rights": "Citation and independently derived factual arithmetic only; redistribution rights unverified.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "wet_dry_freewater_lb_cow_day": [
+    18.5,
+    81.5
+  ],
+  "wet_dry_feedwater_lb_cow_day": [
+    94.9,
+    59.2
+  ],
+  "wet_dry_total_lb_cow_day": [
+    113.4,
+    140.7
+  ],
+  "relative_increase_total": 0.24074074074074048,
+  "free_share": [
+    0.16313932980599646,
+    0.5792466240227435
+  ],
+  "relative_freewater": 4.405405405405405,
+  "actual_crop_irrigation_l": null,
+  "actual_livestock_service_l": null,
+  "accepted": null
+}

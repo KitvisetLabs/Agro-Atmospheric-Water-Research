@@ -1,0 +1,24 @@
+{
+  "id": "AW-M04IV",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "J. E. Birdwell and K. T. Valsaraj (2010)",
+  "source": "https://doi.org/10.1016/j.atmosenv.2010.05.055",
+  "publisher": "Atmospheric Environment 44:3246–3253, USGS author abstract and publisher indexed discussion",
+  "rights": "Citation and independently derived factual arithmetic only; redistribution rights unverified.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "toc_range_mg_l": [
+    3,
+    200
+  ],
+  "typical_sample_toc_range_mg_l": [
+    40,
+    100
+  ],
+  "unidentified_organic_carbon_fraction_typical_lower_exclusive": 0.4,
+  "stipulated_sample_toc_mg_l": 50,
+  "conditional_unidentified_lower_exclusive_mg_l": 20,
+  "actual_identified_species_mass_mg_l": null,
+  "accepted": null
+}

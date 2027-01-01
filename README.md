@@ -2475,3 +2475,12 @@ Four original machine evidence packets and two additional agricultural service p
 - [AW-M04IU](docs/AW_M04IU_ADZUHATA_FOG_ION_SELECTION_SCOPE.md) — original_machine; International Journal of the Society of Materials Engineering for Resources 9:23–27, primary indexed methods p23; accepted null.
 - [AW-G03LW](docs/AW_G03LW_OH_KOREA_RICE_WATER_DENOMINATOR.md) — special_applied_agriculture; Agriculture 15(21):2238, abstract and §§2.2,3 Figure7 discussion; accepted null.
 - [AW-G03LX](docs/AW_G03LX_JONES_PANGOLA_DRY_MOIST_SITE_COMPOSITION.md) — special_applied_agriculture; Tropical Grasslands 16:118–127, visually confirmed p121; accepted null.
+
+### R238 — independent machine and applied agricultural source gates
+Four original machine evidence packets and two additional agricultural service packets, no duplication; separate evidence and acceptance null. R163/R226 corrections and all owner ethical links remain.
+- [AW-M01JI](docs/AW_M01JI_CERRO_ORARA_FOG_FIELD_VS_PROJECTED_SERVICE.md) — original_machine; FogQuest Cerro Orara historical project report; accepted null.
+- [AW-M02JK](docs/AW_M02JK_GUNAWAN_TEC_AIR_MASS_VS_WATER_LOOP.md) — original_machine; Universitas Hasanuddin Skripsi thesis abstract; accepted null.
+- [AW-M03JO](docs/AW_M03JO_DAS_RADIATION_YIELD_EFFICIENCY_REVERSAL.md) — original_machine; Journal of Thermal Analysis and Calorimetry 147:2641–2651, abstract; accepted null.
+- [AW-M04IV](docs/AW_M04IV_BIRDWELL_FOG_ORGANIC_CARBON_UNIDENTIFIED_SCOPE.md) — original_machine; Atmospheric Environment 44:3246–3253, USGS author abstract and publisher indexed discussion; accepted null.
+- [AW-G03LY](docs/AW_G03LY_SOT_RICE_SOIL_COLUMN_TABLE3_SCOPE.md) — special_applied_agriculture; Techno-Science Research Journal 13(1):1–7, visually confirmed Table3 p5; accepted null.
+- [AW-G03LZ](docs/AW_G03LZ_WILSON_PANGOLA_PASTURE_WATER_COMPETING_SERVICE.md) — special_applied_agriculture; Journal of Agricultural Science 58:257–264, publisher extract; accepted null.

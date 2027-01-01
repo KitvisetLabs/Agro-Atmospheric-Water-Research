@@ -1,0 +1,29 @@
+{
+  "id": "AW-M01JI",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "FogQuest project-team retrospective (2009 update), field investigators Pilar Cereceda, Robert Schemenauer, Marcela Suit and SENAMHI collaborators (1990)",
+  "source": "https://cms.fogquest.org/projects/past-projects/peru-cerro-orara/",
+  "publisher": "FogQuest Cerro Orara historical project report",
+  "rights": "Citation and independently derived factual arithmetic only; redistribution rights unverified.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "site_elevation_m": 430,
+  "observation_year": 1990,
+  "complete_period_months": [
+    "Aug",
+    "Sep",
+    "Oct",
+    "Nov",
+    "Dec"
+  ],
+  "reported_mean_l_m2_day": 9,
+  "reported_days_above_25": 10,
+  "threshold_l_m2_day": 25,
+  "strict_lower_sum_l_m2": 250,
+  "proposed_surface_m2": 2000,
+  "conditional_output_l_day": 18000,
+  "actual_operational_project": false,
+  "actual_delivered_l": null,
+  "accepted": null
+}

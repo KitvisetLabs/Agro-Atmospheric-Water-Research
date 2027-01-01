@@ -1,0 +1,22 @@
+{
+  "id": "AW-M02JK",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Gary Anderson Gunawan (2023)",
+  "source": "https://repository.unhas.ac.id/id/eprint/32246/",
+  "publisher": "Universitas Hasanuddin Skripsi thesis abstract",
+  "rights": "Citation and independently derived factual arithmetic only; redistribution rights unverified.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "output_ml_h": 7,
+  "rh_pct": 81,
+  "air_mass_kg_s": 0.011,
+  "water_loop_mass_kg_s": 0.00425,
+  "air_mass_kg_h": 39.6,
+  "water_loop_mass_kg_h": 15.3,
+  "conditional_output_g_per_kg_air": 0.17676767676767677,
+  "conditional_water_loop_ratio": 0.00045751633986928104,
+  "actual_water_capture_fraction": null,
+  "actual_wall_energy_kwh": null,
+  "accepted": null
+}

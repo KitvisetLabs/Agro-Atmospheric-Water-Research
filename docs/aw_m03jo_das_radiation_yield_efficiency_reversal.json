@@ -1,0 +1,29 @@
+{
+  "id": "AW-M03JO",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Avipsita Das, Rohan Sharma, V. Thirunavukkarasu, M. Cheralathan (2021 online/2022 issue)",
+  "source": "https://doi.org/10.1007/s10973-021-10558-z",
+  "publisher": "Journal of Thermal Analysis and Calorimetry 147:2641–2651, abstract",
+  "rights": "Citation and independently derived factual arithmetic only; redistribution rights unverified.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "solar_concentrator_m2": 16,
+  "beam_w_m2": [
+    624,
+    370
+  ],
+  "collector_ml_kg_day": [
+    105,
+    64
+  ],
+  "reported_system_efficiency_pct": [
+    10.9,
+    11.3
+  ],
+  "relative_low_to_high_yield": 0.6095238095238096,
+  "relative_low_to_high_beam": 0.592948717948718,
+  "relative_low_to_high_efficiency": 1.036697247706422,
+  "actual_qualified_l": null,
+  "accepted": null
+}

@@ -1,0 +1,47 @@
+{
+  "id": "AW-G03LY",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Channtola Sot, Chenda Lai, Mengheak Phol, Pinnara Ket (2025)",
+  "source": "https://techno-srj.itc.edu.kh/public/journal/document/1-Effect%20of%20Different%20Irrigation%20Methods%20on%20Water%20Use%20Efficiency%20in%20Rice%20Soil%20Column%20Test.pdf#page=5",
+  "publisher": "Techno-Science Research Journal 13(1):1–7, visually confirmed Table3 p5",
+  "rights": "Citation and independently derived factual arithmetic only; redistribution rights unverified.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "table_irrigation_mm": [
+    1050.67,
+    830.69,
+    616.8
+  ],
+  "prose_irrigation_mm": [
+    801.1,
+    653.9,
+    616.8
+  ],
+  "table_grain_kg_ha": [
+    1037.5,
+    354.6,
+    140.72
+  ],
+  "table_wue_kg_m3": [
+    0.106,
+    0.047,
+    0.022
+  ],
+  "ratio_of_means_wue_kg_m3": [
+    0.09874651412907953,
+    0.04268740444690559,
+    0.022814526588845654
+  ],
+  "table_yield_loss_fraction_vs_t1": [
+    0.6582168674698795,
+    0.864366265060241
+  ],
+  "prose_yield_loss_fraction_vs_t1": [
+    0.37,
+    0.41
+  ],
+  "prose_t1_wue_kg_m3": 0.129,
+  "actual_local_irrigation_l": null,
+  "accepted": null
+}
