@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "5b592d75f9bb4023d7d91f27081af9bc29ae43ed",
-  "coverage": "1389 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "32a8ee36c41231bf246beb3fb872791ff2ba26b4",
+  "coverage": "1395 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -17197,6 +17197,84 @@
       ],
       "scripts": [
         "scripts/aw_g03lt_teitzel_wilson_pangola_pest_water_confound.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01JG",
+      "program": "AW-M01",
+      "document": "docs/AW_M01JG_MARZOL_FOG_TABLE4_RATIO_SCOPE.md",
+      "records": [
+        "docs/aw_m01jg_marzol_fog_table4_ratio_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01jg_marzol_fog_table4_ratio_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02JI",
+      "program": "AW-M02",
+      "document": "docs/AW_M02JI_RIZKY_EXHAUST_AIR_CONDENSATION_BOUNDARY.md",
+      "records": [
+        "docs/aw_m02ji_rizky_exhaust_air_condensation_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02ji_rizky_exhaust_air_condensation_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03JM",
+      "program": "AW-M03",
+      "document": "docs/AW_M03JM_SRIVASTAVA_RECOVERY_VS_ADSORPTION_MASS.md",
+      "records": [
+        "docs/aw_m03jm_srivastava_recovery_vs_adsorption_mass.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03jm_srivastava_recovery_vs_adsorption_mass.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04IT",
+      "program": "AW-M04",
+      "document": "docs/AW_M04IT_VANDECAR_FOG_PHOSPHORUS_MASS_SCOPE.md",
+      "records": [
+        "docs/aw_m04it_vandecar_fog_phosphorus_mass_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04it_vandecar_fog_phosphorus_mass_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03LU",
+      "program": "AW-G03",
+      "document": "docs/AW_G03LU_BUN_CARDI_RICE_WATER_BALANCE_RESIDUAL.md",
+      "records": [
+        "docs/aw_g03lu_bun_cardi_rice_water_balance_residual.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03lu_bun_cardi_rice_water_balance_residual.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03LV",
+      "program": "AW-G03",
+      "document": "docs/AW_G03LV_CARO_COSTAS_IRRIGATED_PANGOLA_OUTPUT_CONTEXT.md",
+      "records": [
+        "docs/aw_g03lv_caro_costas_irrigated_pangola_output_context.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03lv_caro_costas_irrigated_pangola_output_context.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -48524,6 +48602,173 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01jg_marzol_fog_table4_ratio_scope.json",
+      "blob": "198b43ff821532dee623e5b95b7ea31827a50ae4",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "paired_days",
+        "small_collector_m2",
+        "sfc_column",
+        "small_column",
+        "printed_daily_ratios",
+        "printed_total_sfc",
+        "printed_total_small",
+        "printed_relation",
+        "mean_rounded_relations",
+        "ratio_total",
+        "prose_cruz_relation",
+        "prose_teno_relation",
+        "actual_qualified_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02ji_rizky_exhaust_air_condensation_boundary.json",
+      "blob": "9b32971be5e0d9265fd33c97551df0e186ab03a8",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "best_volume_ml",
+        "run_h",
+        "thermoelectric_count",
+        "airflow_m_s",
+        "reported_moisture_absorption_pct",
+        "mean_ml_h",
+        "conditional_ml_h_per_tec",
+        "actual_wall_energy_kwh",
+        "actual_free_ambient_yield",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03jm_srivastava_recovery_vs_adsorption_mass.json",
+      "blob": "9dfc65e549172d023be550c5acb2638e10be531d",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "sorbent_kg",
+        "adsorbed_g",
+        "collected_ml",
+        "conditional_density_g_ml",
+        "conditional_recovery",
+        "relative_adsorbed",
+        "relative_collected",
+        "reported_max_efficiency_pct",
+        "actual_qualified_water_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04it_vandecar_fog_phosphorus_mass_scope.json",
+      "blob": "206d9cf9efdbea2427d9bc0e7ee8ffdd062df7e8",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "fog_total_p_mg_l",
+        "bulk_precip_total_p_mg_l",
+        "reported_mean_fog_bulk_ratio",
+        "hypothetical_volume_l",
+        "conditional_p_g",
+        "estimated_max_fog_p_kg_ha_yr",
+        "reported_throughfall_stemflow_p_kg_ha_yr",
+        "conditional_ratio",
+        "actual_treated_sample",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03lu_bun_cardi_rice_water_balance_residual.json",
+      "blob": "092a079214e491d45200d8230f6889d44a5dab42",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "field_m2",
+        "rai_m2",
+        "wet_reported_components_mm",
+        "dry_reported_components_mm",
+        "wet_reported_total_mm",
+        "dry_reported_total_mm",
+        "wet_rows_mm",
+        "dry_rows_mm",
+        "wet_row_component_sums",
+        "dry_row_component_sums",
+        "wet_row_total_mm",
+        "dry_row_total_mm",
+        "wet_reported_l_rai",
+        "dry_reported_l_rai",
+        "wet_reported_irrigation_mm",
+        "dry_reported_irrigation_mm",
+        "actual_local_deficit_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03lv_caro_costas_irrigated_pangola_output_context.json",
+      "blob": "573f47dbc5dab20e6bf231a2bb0e1152d58e1b46",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "study_years",
+        "pangola_gain_lb_acre_yr",
+        "pangola_tdn_lb_acre_yr",
+        "guinea_napier_approx_gain_lb_acre_yr",
+        "guinea_napier_approx_tdn_lb_acre_yr",
+        "relative_gain",
+        "relative_tdn",
+        "actual_irrigation_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -52702,7 +52947,25 @@
     "scripts/aw_g03ls_hoang_rice_awd_relative_water_productivity.test.mjs": "fe2d78388a348ca2344584eb659e493f9e72a1ae",
     "docs/aw_g03lt_teitzel_wilson_pangola_pest_water_confound.json": "245e9bfce33281412212a1ae6c075b28dfee8f25",
     "docs/AW_G03LT_TEITZEL_WILSON_PANGOLA_PEST_WATER_CONFOUND.md": "9e25d86428f3fdb8c1ab689c2973a62b50256c79",
-    "scripts/aw_g03lt_teitzel_wilson_pangola_pest_water_confound.test.mjs": "6f3b3776b850f6938349e6c8e9c76a9eb9bb1371"
+    "scripts/aw_g03lt_teitzel_wilson_pangola_pest_water_confound.test.mjs": "6f3b3776b850f6938349e6c8e9c76a9eb9bb1371",
+    "docs/aw_m01jg_marzol_fog_table4_ratio_scope.json": "198b43ff821532dee623e5b95b7ea31827a50ae4",
+    "docs/AW_M01JG_MARZOL_FOG_TABLE4_RATIO_SCOPE.md": "88cb4ce55311462a34374228766967a1e9fe6132",
+    "scripts/aw_m01jg_marzol_fog_table4_ratio_scope.test.mjs": "4a22c2905c17e79d2fe301f93d10067897abde16",
+    "docs/aw_m02ji_rizky_exhaust_air_condensation_boundary.json": "9b32971be5e0d9265fd33c97551df0e186ab03a8",
+    "docs/AW_M02JI_RIZKY_EXHAUST_AIR_CONDENSATION_BOUNDARY.md": "12b108e56095e3ab780e1ab05fd28e4d7edb97a8",
+    "scripts/aw_m02ji_rizky_exhaust_air_condensation_boundary.test.mjs": "126acee67ba0a437ae462b284d070f10fef5a1ce",
+    "docs/aw_m03jm_srivastava_recovery_vs_adsorption_mass.json": "9dfc65e549172d023be550c5acb2638e10be531d",
+    "docs/AW_M03JM_SRIVASTAVA_RECOVERY_VS_ADSORPTION_MASS.md": "c2c436dab1a38df06b6232d833330b50c9cbb6b4",
+    "scripts/aw_m03jm_srivastava_recovery_vs_adsorption_mass.test.mjs": "9951f7584053f250d163a6ca310a96889aa1bafc",
+    "docs/aw_m04it_vandecar_fog_phosphorus_mass_scope.json": "206d9cf9efdbea2427d9bc0e7ee8ffdd062df7e8",
+    "docs/AW_M04IT_VANDECAR_FOG_PHOSPHORUS_MASS_SCOPE.md": "4e2520363248cad3723d8b5c226780c0d221d1de",
+    "scripts/aw_m04it_vandecar_fog_phosphorus_mass_scope.test.mjs": "354871cc1ce1f0358358edcae60a48135c7a4598",
+    "docs/aw_g03lu_bun_cardi_rice_water_balance_residual.json": "092a079214e491d45200d8230f6889d44a5dab42",
+    "docs/AW_G03LU_BUN_CARDI_RICE_WATER_BALANCE_RESIDUAL.md": "cc1be21d7b84dd78a632aa1220bcb0b700ed36a9",
+    "scripts/aw_g03lu_bun_cardi_rice_water_balance_residual.test.mjs": "374e98c24211a6b396db8daeb2e94361a18b43eb",
+    "docs/aw_g03lv_caro_costas_irrigated_pangola_output_context.json": "573f47dbc5dab20e6bf231a2bb0e1152d58e1b46",
+    "docs/AW_G03LV_CARO_COSTAS_IRRIGATED_PANGOLA_OUTPUT_CONTEXT.md": "30905b5e9862d705aa249fd227cdb9fd36680c34",
+    "scripts/aw_g03lv_caro_costas_irrigated_pangola_output_context.test.mjs": "2729813cdaa6eda579ba7a54a20666332a00c037"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -53863,6 +54126,19 @@
     "special_applied_agriculture": [
       "AW-G03LS",
       "AW-G03LT"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r236": {
+    "original_machine": [
+      "AW-M01JG",
+      "AW-M02JI",
+      "AW-M03JM",
+      "AW-M04IT"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03LU",
+      "AW-G03LV"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
