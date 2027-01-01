@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "2756f51cd9f2728008ff24a571179ae125333e57",
-  "coverage": "1449 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "8131d9693fdb3f3061f53507ff2633b9654b5a6f",
+  "coverage": "1455 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -17977,6 +17977,84 @@
       ],
       "scripts": [
         "scripts/aw_g03mn_caro_costas_corozal_pangola_rainfall.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01JQ",
+      "program": "AW-M01",
+      "document": "docs/AW_M01JQ_ESCOBAR_COLOMBIA_FOG_SCHOOL.md",
+      "records": [
+        "docs/aw_m01jq_escobar_colombia_fog_school.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01jq_escobar_colombia_fog_school.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02JS",
+      "program": "AW-M02",
+      "document": "docs/AW_M02JS_MAFLA_ECUADOR_TEC_WARMING_SHORT_RUN.md",
+      "records": [
+        "docs/aw_m02js_mafla_ecuador_tec_warming_short_run.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02js_mafla_ecuador_tec_warming_short_run.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03JW",
+      "program": "AW-M03",
+      "document": "docs/AW_M03JW_EJEIAN_BINARY_SALT_CAPACITY_BOUNDARY.md",
+      "records": [
+        "docs/aw_m03jw_ejeian_binary_salt_capacity_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03jw_ejeian_binary_salt_capacity_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04JD",
+      "program": "AW-M04",
+      "document": "docs/AW_M04JD_MATTSSON_PO_VALLEY_FOG_RESIDUAL_SCOPE.md",
+      "records": [
+        "docs/aw_m04jd_mattsson_po_valley_fog_residual_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04jd_mattsson_po_valley_fog_residual_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03MO",
+      "program": "AW-G03",
+      "document": "docs/AW_G03MO_RANA_RICE_WATER_FOOTPRINT_PONDING.md",
+      "records": [
+        "docs/aw_g03mo_rana_rice_water_footprint_ponding.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03mo_rana_rice_water_footprint_ponding.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03MP",
+      "program": "AW-G03",
+      "document": "docs/AW_G03MP_REES_MINSON_PANGOLA_SULPHUR_SERVICE.md",
+      "records": [
+        "docs/aw_g03mp_rees_minson_pangola_sulphur_service.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03mp_rees_minson_pangola_sulphur_service.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -50876,6 +50954,151 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01jq_escobar_colombia_fog_school.json",
+      "blob": "5701ea87a49acde5506e2967e8d3a2bb3e42d4e9",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "sfc_count",
+        "best_month_rate_l_m2_d",
+        "large_collector_m2",
+        "conditional_large_l_d",
+        "altitude_m",
+        "actual_large_output_l",
+        "qualified_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02js_mafla_ecuador_tec_warming_short_run.json",
+      "blob": "a432db170a412a22c11125c97e08944cdf699d5a",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "run_hours",
+        "measured_ml",
+        "ambient_c",
+        "rh_pct",
+        "initial_drop_observation_h",
+        "cold_side_warming_h",
+        "conditional_rate_ml_h",
+        "wall_kwh",
+        "qualified_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03jw_ejeian_binary_salt_capacity_boundary.json",
+      "blob": "ec884b590dd5eff6d1df4010f6b8b9f33851fd98",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "maximum_uptake_g_g",
+        "reported_volumetric_uptake_g_cm3",
+        "prototype_water_g_g",
+        "prototype_max_rh_pct",
+        "conditional_cross_scope_ratio",
+        "conditional_density_g_cm3",
+        "qualified_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04jd_mattsson_po_valley_fog_residual_scope.json",
+      "blob": "74aaf82bdf16e9acf00b387fd1ba8e9b06f45f59",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "fog_residual_water_ion_spectra_r",
+        "ambient_n2_organic_n_pct",
+        "fogwater_n2_organic_n_pct",
+        "conditional_r_squared",
+        "conditional_fraction_ratio",
+        "qualified_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03mo_rana_rice_water_footprint_ponding.json",
+      "blob": "3205d6a24e3b08de138e43d1cc13cb2691a48589",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "ponding_cm",
+        "aman_water_footprint_l_kg",
+        "boro_water_footprint_l_kg",
+        "uncontrolled_percolation_cm_aman",
+        "uncontrolled_percolation_cm_boro",
+        "actual_irrigation_l",
+        "accepted",
+        "conditional_boro_reduction"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03mp_rees_minson_pangola_sulphur_service.json",
+      "blob": "470da3830fec41c962d4ebb7e6de02792f3e5c8d",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "harvest_stages",
+        "dm_kg_ha",
+        "s_g_kg_dm",
+        "adf_g_kg_dm",
+        "lignin_g_kg_dm",
+        "conditional_s_kg_ha",
+        "irrigation_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -55234,7 +55457,25 @@
     "scripts/aw_g03mm_evangelista_rice_turnout_water_scope.test.mjs": "f1493ea5fea20916b74c14018e28e7ca43b1db6f",
     "docs/aw_g03mn_caro_costas_corozal_pangola_rainfall.json": "3b556917a18d9f602ecd1f033c3f71366bd5f275",
     "docs/AW_G03MN_CARO_COSTAS_COROZAL_PANGOLA_RAINFALL.md": "d6a8eee4cd7d89fe10af4c9b5b44850cdb74b503",
-    "scripts/aw_g03mn_caro_costas_corozal_pangola_rainfall.test.mjs": "3f4303c427437775833e6ba9102c9c3507b1c5eb"
+    "scripts/aw_g03mn_caro_costas_corozal_pangola_rainfall.test.mjs": "3f4303c427437775833e6ba9102c9c3507b1c5eb",
+    "docs/aw_m01jq_escobar_colombia_fog_school.json": "5701ea87a49acde5506e2967e8d3a2bb3e42d4e9",
+    "docs/AW_M01JQ_ESCOBAR_COLOMBIA_FOG_SCHOOL.md": "bc7f31769976d825524fa9ef709a15184a7abe03",
+    "scripts/aw_m01jq_escobar_colombia_fog_school.test.mjs": "7e8a56ed63eb2fad3933a530d8f5adaf50497a22",
+    "docs/aw_m02js_mafla_ecuador_tec_warming_short_run.json": "a432db170a412a22c11125c97e08944cdf699d5a",
+    "docs/AW_M02JS_MAFLA_ECUADOR_TEC_WARMING_SHORT_RUN.md": "4dcd27da90a00b352fed3d39b9899b105e6ed05f",
+    "scripts/aw_m02js_mafla_ecuador_tec_warming_short_run.test.mjs": "6ba348e99585972fa402e896dc302d7439e16e16",
+    "docs/aw_m03jw_ejeian_binary_salt_capacity_boundary.json": "ec884b590dd5eff6d1df4010f6b8b9f33851fd98",
+    "docs/AW_M03JW_EJEIAN_BINARY_SALT_CAPACITY_BOUNDARY.md": "6aa19799703aafcda04f5bf32876d195961b7dc6",
+    "scripts/aw_m03jw_ejeian_binary_salt_capacity_boundary.test.mjs": "515fd4b3d19a300300ce02572bd8972f6c376278",
+    "docs/aw_m04jd_mattsson_po_valley_fog_residual_scope.json": "74aaf82bdf16e9acf00b387fd1ba8e9b06f45f59",
+    "docs/AW_M04JD_MATTSSON_PO_VALLEY_FOG_RESIDUAL_SCOPE.md": "90a2b328184726ec3b8ff9df54f73307957e2187",
+    "scripts/aw_m04jd_mattsson_po_valley_fog_residual_scope.test.mjs": "b78483d1e5b7ebc4fe44a7ba8c1ecfe160a86cfa",
+    "docs/aw_g03mo_rana_rice_water_footprint_ponding.json": "3205d6a24e3b08de138e43d1cc13cb2691a48589",
+    "docs/AW_G03MO_RANA_RICE_WATER_FOOTPRINT_PONDING.md": "080e456261e34d81e67a08c48e1b12a8548b0050",
+    "scripts/aw_g03mo_rana_rice_water_footprint_ponding.test.mjs": "7805901bbaa78199bcd1ad3f79c374d521261e7b",
+    "docs/aw_g03mp_rees_minson_pangola_sulphur_service.json": "470da3830fec41c962d4ebb7e6de02792f3e5c8d",
+    "docs/AW_G03MP_REES_MINSON_PANGOLA_SULPHUR_SERVICE.md": "7b781f3cd471b59eca20760dabd089c91845c42e",
+    "scripts/aw_g03mp_rees_minson_pangola_sulphur_service.test.mjs": "c3d338b196dcd31d0a2f3cfde886b40c2ff2b76e"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -56525,6 +56766,19 @@
     "special_applied_agriculture": [
       "AW-G03MM",
       "AW-G03MN"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r246": {
+    "original_machine": [
+      "AW-M01JQ",
+      "AW-M02JS",
+      "AW-M03JW",
+      "AW-M04JD"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03MO",
+      "AW-G03MP"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
