@@ -1,0 +1,30 @@
+{
+  "id": "AW-M01LB",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Bresci (2001)",
+  "source": "https://cms.fogquest.org/wp-content/uploads/2023/07/i-Bresci-2001-Fog-collector-influence.pdf#page=3",
+  "publisher": "Conference proceedings, Table 1 p221",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-02 ICT",
+  "partition": "original_machine",
+  "counts": [
+    344,
+    782,
+    417
+  ],
+  "ratios": [
+    0.84,
+    0.78,
+    0.76
+  ],
+  "n": 1543,
+  "printed_pooled": 0.79,
+  "weighted": 0.7879714841218407,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

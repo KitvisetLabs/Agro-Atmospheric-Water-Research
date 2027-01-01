@@ -1,0 +1,23 @@
+{
+  "id": "AW-M03LH",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Samar Nasr Abd Elwadood et al.",
+  "source": "https://patents.google.com/patent/US20250290300A1/en",
+  "publisher": "US20250290300A1 Example 3",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-02 ICT",
+  "partition": "original_machine",
+  "uptake_ratio": 1,
+  "release_efficiency": 0.88,
+  "fictional_dry_kg": 0.5,
+  "conditional_release_kg": 0.44,
+  "fictional_cycles": 10,
+  "conditional_total_kg": 4.4,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

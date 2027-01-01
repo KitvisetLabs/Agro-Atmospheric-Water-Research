@@ -1,0 +1,33 @@
+{
+  "id": "AW-G03PK",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "van Geen et al. (2006)",
+  "source": "https://pubmed.ncbi.nlm.nih.gov/16730050/",
+  "publisher": "Science of the Total Environment DOI 10.1016/j.scitotenv.2006.01.030",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-02 ICT",
+  "partition": "special_applied_agriculture",
+  "groundwater_ug_l": [
+    80,
+    180
+  ],
+  "soil_depth_cm": [
+    0,
+    5
+  ],
+  "exposed_mean_mg_kg": 13,
+  "exposed_sd": 12,
+  "exposed_n": 11,
+  "control_mean_mg_kg": 3,
+  "control_sd": 2,
+  "control_n": 8,
+  "conditional_ratio": 4.333333333333333,
+  "conditional_difference": 10,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

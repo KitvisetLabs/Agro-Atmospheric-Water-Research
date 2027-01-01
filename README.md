@@ -2880,3 +2880,12 @@ Four original machine source packets and two additional agricultural service pac
 - [AW-M04KN](docs/AW_M04KN_FISAK_ZINC_WATER_AIR_SCOPE_CROSSCHECK.md) — original_machine; Biologia64 (2009) 492–495 DOI10.2478/s11756-009-0080-0 Tables4–5; accepted null.
 - [AW-G03PI](docs/AW_G03PI_BOGDAN_SCHENK_GRAIN_MASS_CONCENTRATION_DECOUPLING.md) — special_applied_agriculture; Journal of Plant Nutrition and Soil Science 175 (2012) 135–141 DOI10.1002/jpln.201000426 author abstract indexed EPA HERO; accepted null.
 - [AW-G03PJ](docs/AW_G03PJ_WHITNEY_MIXTURE_CUTTING_WINDOW_CONTROL.md) — special_applied_agriculture; Hawaii Agricultural Experiment Station author abstract compilation; XI International Grassland Congress 1970 pp633–636; accepted null.
+
+### R283 — independent machine and applied agricultural source gates
+Four original machine source packets and two additional agricultural service packets; separate evidence and acceptance null. R163/R226 corrections, G03EK, owner ethics links and historical discrepancy holds retained including Rosenthal/Burkard, Suau original laboratory report inaccessible, Chou Table3/prose, Rivera acre/cuerda, Rahman grain fraction contradiction, Hsinhua CP decimal/unit held and Dhoje Danda calendar denominator.
+- [AW-M01LB](docs/AW_M01LB_Field_Wind_Pooled_Ratio.md) — original_machine; Conference proceedings, Table 1 p221; accepted null.
+- [AW-M02LD](docs/AW_M02LD_Mixed_Tank_Source_Attribution.md) — original_machine; US20130220906A1 claim20 and tank description; accepted null.
+- [AW-M03LH](docs/AW_M03LH_Sorbent_Cycling_Release_Boundary.md) — original_machine; US20250290300A1 Example 3; accepted null.
+- [AW-M04KO](docs/AW_M04KO_Fog_Concentration_Volume_Weighting.md) — original_machine; Studia Geophysica et Geodaetica abstract; accepted null.
+- [AW-G03PK](docs/AW_G03PK_Rice_Irrigation_Arsenic_Soil_Scope.md) — special_applied_agriculture; Science of the Total Environment DOI 10.1016/j.scitotenv.2006.01.030; accepted null.
+- [AW-G03PL](docs/AW_G03PL_Pangola_Irrigation_Nutrient_Identity.md) — special_applied_agriculture; JTLR DOI 10.6991/JTLR.202409_57(3).0002 Table 1; accepted null.

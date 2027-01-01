@@ -1,0 +1,28 @@
+{
+  "id": "AW-M04KO",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Fišák, Řezáčová, Weignerová and Tesař (2004)",
+  "source": "https://link.springer.com/article/10.1023/B:SGEG.0000020842.27516.06",
+  "publisher": "Studia Geophysica et Geodaetica abstract",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-02 ICT",
+  "partition": "original_machine",
+  "fictional_l": [
+    1,
+    9
+  ],
+  "fictional_concentration": [
+    10,
+    2
+  ],
+  "pooled": 2.8,
+  "unweighted": 6,
+  "high_class_mass_fraction": 0.35714285714285715,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}
