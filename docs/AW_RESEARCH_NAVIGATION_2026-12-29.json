@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "a3c21b976fd2735d540f5a8ea652ada2f806895c",
-  "coverage": "1431 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "511b1d62f7be3d26e9ef57b625713b4111af0355",
+  "coverage": "1437 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -17743,6 +17743,84 @@
       ],
       "scripts": [
         "scripts/aw_g03mh_pangola_yabucoa_service_and_gross_returns.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01JN",
+      "program": "AW-M01",
+      "document": "docs/AW_M01JN_PINCHE_PERU_FOG_CONTROL_DAYS.md",
+      "records": [
+        "docs/aw_m01jn_pinche_peru_fog_control_days.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01jn_pinche_peru_fog_control_days.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02JP",
+      "program": "AW-M02",
+      "document": "docs/AW_M02JP_GARCIA_MORENO_PELTIER_SHORT_RUN.md",
+      "records": [
+        "docs/aw_m02jp_garcia_moreno_peltier_short_run.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02jp_garcia_moreno_peltier_short_run.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03JT",
+      "program": "AW-M03",
+      "document": "docs/AW_M03JT_TIWARI_DESICCANT_REGENERATION_DURATION.md",
+      "records": [
+        "docs/aw_m03jt_tiwari_desiccant_regeneration_duration.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03jt_tiwari_desiccant_regeneration_duration.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04JA",
+      "program": "AW-M04",
+      "document": "docs/AW_M04JA_HU_LUSHAN_SIZE_RESOLVED_ION_MEDIANS.md",
+      "records": [
+        "docs/aw_m04ja_hu_lushan_size_resolved_ion_medians.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04ja_hu_lushan_size_resolved_ion_medians.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03MI",
+      "program": "AW-G03",
+      "document": "docs/AW_G03MI_CAMBODIA_RICE_IRRIGATION_ACCESS_COEFFICIENTS.md",
+      "records": [
+        "docs/aw_g03mi_cambodia_rice_irrigation_access_coefficients.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03mi_cambodia_rice_irrigation_access_coefficients.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03MJ",
+      "program": "AW-G03",
+      "document": "docs/AW_G03MJ_SUZUKI_PANGOLA_HAY_SERVICE_ENERGY.md",
+      "records": [
+        "docs/aw_g03mj_suzuki_pangola_hay_service_energy.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03mj_suzuki_pangola_hay_service_energy.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -50180,6 +50258,161 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01jn_pinche_peru_fog_control_days.json",
+      "blob": "d6590217f629857aa4a0cf89502d58e05bd4ee40",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "area_m2",
+        "lachay_l",
+        "atiquipa_l",
+        "control_days",
+        "collection_days",
+        "printed_lachay_table_l",
+        "printed_lachay_conclusion_l",
+        "conclusion_area_m2",
+        "conditional_control_l_m2_day",
+        "qualified_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02jp_garcia_moreno_peltier_short_run.json",
+      "blob": "7f162c3be3f2e14c7ec5ed545acc22c97e15da06",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "ml",
+        "minutes",
+        "pooled_ml_h",
+        "wall_kwh",
+        "qualified_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03jt_tiwari_desiccant_regeneration_duration.json",
+      "blob": "e9f45542239d8a412455b6b532b7e0c3eb58c562",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "regen_c",
+        "desorb_h",
+        "rate_kg_h",
+        "two_bed_uptake_g_kg",
+        "two_bed_desorption_kg_h",
+        "reported_l_day",
+        "conditional_desorb_h",
+        "wall_kwh",
+        "qualified_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04ja_hu_lushan_size_resolved_ion_medians.json",
+      "blob": "2676b0ac3c1b959c108626cbe7a834e9a0a5cf09",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "stage_samples",
+        "pH_range",
+        "pH_below_5_6_report_pct",
+        "stage_median_pH",
+        "stage_median_tic_ueq_l",
+        "stage_median_ec_us_cm",
+        "small_large_tic_ratio",
+        "small_large_median_h_activity_ratio",
+        "qualified_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03mi_cambodia_rice_irrigation_access_coefficients.json",
+      "blob": "c109e0e13ed1a92df27c1a4dec0f06a5ebb37ab4",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "survey_households",
+        "villages",
+        "provinces",
+        "rdc_yield_coef_t_ha",
+        "rdc_yield_se",
+        "rlp_yield_coef_t_ha",
+        "rlp_yield_se",
+        "rdc_revenue_coef_million_khr_ha",
+        "rlp_revenue_coef_million_khr_ha",
+        "conditional_yield_coef_gap_t_ha",
+        "water_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03mj_suzuki_pangola_hay_service_energy.json",
+      "blob": "1951dcf77900435af02272f95b015b19efb705c8",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "steers",
+        "feeding_days",
+        "harvest_age_days_approx",
+        "digestible_mj_kg_dm",
+        "metabolizable_mj_kg_dm",
+        "conditional_gap_mj_kg_dm",
+        "conditional_me_de_ratio",
+        "irrigation_water_l",
+        "local_hay_mj",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -54484,7 +54717,25 @@
     "scripts/aw_g03mg_cambodia_yield_gap_not_water_only.test.mjs": "159edfbfb25cb26f243697fe0d7dbc0015e1541b",
     "docs/aw_g03mh_pangola_yabucoa_service_and_gross_returns.json": "48a9210b27c7d6b3445ecad50ee13e0e37b2bc4e",
     "docs/AW_G03MH_pangola_yabucoa_service_and_gross_returns.md": "58f568a15bf3c22f0104d7390dead617a17f91e5",
-    "scripts/aw_g03mh_pangola_yabucoa_service_and_gross_returns.test.mjs": "ac8a6db3626ee3061d0fea685d8020b1d31f50a2"
+    "scripts/aw_g03mh_pangola_yabucoa_service_and_gross_returns.test.mjs": "ac8a6db3626ee3061d0fea685d8020b1d31f50a2",
+    "docs/aw_m01jn_pinche_peru_fog_control_days.json": "d6590217f629857aa4a0cf89502d58e05bd4ee40",
+    "docs/AW_M01JN_PINCHE_PERU_FOG_CONTROL_DAYS.md": "6b9f52ae44776e0d3bc7036daf853bea2146baa1",
+    "scripts/aw_m01jn_pinche_peru_fog_control_days.test.mjs": "c886b08ddc1d0ec4363caaaa9e57323d1c6c55ca",
+    "docs/aw_m02jp_garcia_moreno_peltier_short_run.json": "7f162c3be3f2e14c7ec5ed545acc22c97e15da06",
+    "docs/AW_M02JP_GARCIA_MORENO_PELTIER_SHORT_RUN.md": "f503c4b4bedee78756e584f99f6d506d2eb77d81",
+    "scripts/aw_m02jp_garcia_moreno_peltier_short_run.test.mjs": "070ffa078a9353a7e7eb1c77ee7ae8cd4d69b5d0",
+    "docs/aw_m03jt_tiwari_desiccant_regeneration_duration.json": "e9f45542239d8a412455b6b532b7e0c3eb58c562",
+    "docs/AW_M03JT_TIWARI_DESICCANT_REGENERATION_DURATION.md": "8c7d56c1cfe84c8eb55779dd15c03875ef92425f",
+    "scripts/aw_m03jt_tiwari_desiccant_regeneration_duration.test.mjs": "87fc9430e14a7f407c052b164f16ba1ca6167c6b",
+    "docs/aw_m04ja_hu_lushan_size_resolved_ion_medians.json": "2676b0ac3c1b959c108626cbe7a834e9a0a5cf09",
+    "docs/AW_M04JA_HU_LUSHAN_SIZE_RESOLVED_ION_MEDIANS.md": "6b56b8d4871790b546fdec19d439f00ceb2d3c10",
+    "scripts/aw_m04ja_hu_lushan_size_resolved_ion_medians.test.mjs": "0acf33f20eaae6d3a20b2426a404d5882e2ff7e2",
+    "docs/aw_g03mi_cambodia_rice_irrigation_access_coefficients.json": "c109e0e13ed1a92df27c1a4dec0f06a5ebb37ab4",
+    "docs/AW_G03MI_CAMBODIA_RICE_IRRIGATION_ACCESS_COEFFICIENTS.md": "912216d7b8bf16bcda9de8a1f4e3126ba001baac",
+    "scripts/aw_g03mi_cambodia_rice_irrigation_access_coefficients.test.mjs": "2dbdc6ad22583f519d289770c6daeaa02620ffac",
+    "docs/aw_g03mj_suzuki_pangola_hay_service_energy.json": "1951dcf77900435af02272f95b015b19efb705c8",
+    "docs/AW_G03MJ_SUZUKI_PANGOLA_HAY_SERVICE_ENERGY.md": "208065c4919d4f8c026dfe1b3bb89c5cfcca66b2",
+    "scripts/aw_g03mj_suzuki_pangola_hay_service_energy.test.mjs": "b02254ee5b862fc0bc61b17549b3142f3c8052ec"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -55736,6 +55987,19 @@
     "special_applied_agriculture": [
       "AW-G03MG",
       "AW-G03MH"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r243": {
+    "original_machine": [
+      "AW-M01JN",
+      "AW-M02JP",
+      "AW-M03JT",
+      "AW-M04JA"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03MI",
+      "AW-G03MJ"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
