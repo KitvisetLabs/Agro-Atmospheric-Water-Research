@@ -1,0 +1,23 @@
+{
+  "id": "AW-M03KS",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Charles E. Bennett (1983)",
+  "source": "https://patents.google.com/patent/US4377398A/en",
+  "publisher": "US patent US4377398A Fig10 discussion",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-02 ICT",
+  "partition": "original_machine",
+  "source_saturation_psi": 0.9492,
+  "source_example_rh": 0.1,
+  "conditional_partial_psi": 0.09492,
+  "conditional_difference_psi": 0.85428,
+  "source_printed_difference_psi": 0.8492,
+  "actual_vapor_flow": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

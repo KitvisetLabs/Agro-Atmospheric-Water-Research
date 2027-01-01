@@ -1,0 +1,31 @@
+{
+  "id": "AW-M01KM",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Robert S. Schemenauer, N. Zanetta, M. Rosato, V. Carter (2016)",
+  "source": "https://www.fogquest.org/wp-content/uploads/2022/08/Schemenauer-Zanetta-Rosato-Carter-2016-Guatemala-for-Wroclaw-Fog-Conference.pdf#page=3",
+  "publisher": "7th International Conference on Fog, Fog Collection and Dew §3.2",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-02 ICT",
+  "partition": "original_machine",
+  "source_fee_GTQ_range": [
+    10,
+    20
+  ],
+  "source_fee_interval_months": 2,
+  "conditional_annual_fee_GTQ": [
+    60,
+    120
+  ],
+  "source_area_m2": 1400,
+  "source_dry_l_day_approx": 7000,
+  "conditional_area_rate": 5,
+  "actual_fee_receipts_GTQ": null,
+  "actual_lifecycle_expenditure_GTQ": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

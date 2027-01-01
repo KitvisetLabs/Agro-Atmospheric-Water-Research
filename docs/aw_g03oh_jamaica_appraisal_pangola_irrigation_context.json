@@ -1,0 +1,32 @@
+{
+  "id": "AW-G03OH",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "World Bank (1974)",
+  "source": "https://documents1.worldbank.org/curated/en/123541468039010687/pdf/multi-page.pdf#page=61",
+  "publisher": "Second Agricultural Credit Project, Annex5 p1 paragraphs1,3",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-02 ICT",
+  "partition": "special_applied_agriculture",
+  "source_general_pangola_AU_acre": 1,
+  "source_irrigated_commercial_AU_acre": [
+    1.3,
+    1.4
+  ],
+  "source_dry_months": [
+    2,
+    4
+  ],
+  "m2_acre": 4046.8564224,
+  "conditional_irrigated_AU_rai": [
+    0.5139791934517038,
+    0.5535160544864504
+  ],
+  "actual_crop_water_l": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

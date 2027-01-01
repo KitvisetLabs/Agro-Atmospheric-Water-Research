@@ -3071,3 +3071,12 @@ Four original machine source packets and two additional agricultural service pac
 - [AW-M04JY](docs/AW_M04JY_KIM_DAEGWALLYEONG_PH_AND_ION_SCOPE.md) — original_machine; Journal of the Environment 1,61–70, author abstract indexed in Korean RISS; accepted null.
 - [AW-G03OE](docs/AW_G03OE_RAHMAN_FARIDPUR_AS_WATER_SOURCE_INTERACTION.md) — special_applied_agriculture; J Environ Sci & Natural Resources 7(2),43–46 Table2 p44; accepted null.
 - [AW-G03OF](docs/AW_G03OF_BROADLEY_ROGERS_PANGOLA_APHID_GROWTH_CONFUND.md) — special_applied_agriculture; Queensland Agricultural Journal July–Aug1978 p321 observations; accepted null.
+
+### R268 — independent machine and applied agricultural source gates
+Four original machine source packets and two additional agricultural service packets; separate evidence and acceptance null. Prior R163/R226 corrections, owner ethics links, R254 Buu, R257 Ghoneim, R258 Khan, R260 Sheng/Morshed, R261 Riverside/Paul, R262 Queensland, R263 Oliver, R264 Rahman/Bulbul, R265 Chakravorty and R266 Talukder/Falda holds remain; R267 Faridpur source interaction retained.
+- [AW-M01KM](docs/AW_M01KM_TOJQUIA_MAINTENANCE_FUND_NOT_LCOW.md) — original_machine; 7th International Conference on Fog, Fog Collection and Dew §3.2; accepted null.
+- [AW-M02KO](docs/AW_M02KO_SMITH_WIND_BATTERY_ENERGY_SCOPE.md) — original_machine; US patent US4433552A disclosure; accepted null.
+- [AW-M03KS](docs/AW_M03KS_BENNETT_VAPOR_PRESSURE_EXAMPLE_DENOMINATOR.md) — original_machine; US patent US4377398A Fig10 discussion; accepted null.
+- [AW-M04JZ](docs/AW_M04JZ_NAM_SOBAEK_FOG_VOLUME_WEIGHTED_PH.md) — original_machine; Water, Air, & Soil Pollution 130,433–438 author abstract; accepted null.
+- [AW-G03OG](docs/AW_G03OG_ISLAM_RICE_GENOTYPE_AS_YIELD_RANGE.md) — special_applied_agriculture; Science of the Total Environment 609,311–318 PubMed author abstract; accepted null.
+- [AW-G03OH](docs/AW_G03OH_JAMAICA_APPRAISAL_PANGOLA_IRRIGATION_CONTEXT.md) — special_applied_agriculture; Second Agricultural Credit Project, Annex5 p1 paragraphs1,3; accepted null.

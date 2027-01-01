@@ -1,0 +1,28 @@
+{
+  "id": "AW-M04JZ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Jae-Cheol Nam, Sung-Nam Oh, Jae-Cheon Choi, Jiyoung Kim and Youngsin Chun (2001)",
+  "source": "https://doi.org/10.1023/A:1013897604712",
+  "publisher": "Water, Air, & Soil Pollution 130,433–438 author abstract",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-02 ICT",
+  "partition": "original_machine",
+  "source_volume_weighted_ph": 4.39,
+  "synthetic_reference_ph": 7,
+  "conditional_activity_ratio": 407.380277804113,
+  "source_fog_months": [
+    6,
+    7,
+    8
+  ],
+  "source_rain_monitoring_sites": 5,
+  "actual_fog_sample_count": null,
+  "actual_acidity_load": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

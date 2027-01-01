@@ -1,0 +1,39 @@
+{
+  "id": "AW-G03OG",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Shofiqul Islam, Mohammad Mahmudur Rahman, M. R. Islam and Ravi Naidu (2017)",
+  "source": "https://doi.org/10.1016/j.scitotenv.2017.07.111",
+  "publisher": "Science of the Total Environment 609,311–318 PubMed author abstract",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-02 ICT",
+  "partition": "special_applied_agriculture",
+  "source_cultivars": 10,
+  "source_locations": 3,
+  "source_as_reduction_pct": [
+    17,
+    35
+  ],
+  "source_yield_increase_pct": [
+    7,
+    38
+  ],
+  "synthetic_baseline_grain_as_unit": 100,
+  "conditional_grain_as_index": [
+    65,
+    83
+  ],
+  "synthetic_baseline_yield_unit": 100,
+  "conditional_yield_index": [
+    107,
+    138
+  ],
+  "actual_matched_site_pairs": null,
+  "actual_water_volume": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}
