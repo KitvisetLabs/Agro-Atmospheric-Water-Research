@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "54f80fcfa2e4bfa5196377bb205390bc9ff2d4f8",
-  "coverage": "1299 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "c3935dfb42ba105d2c4d5cf5e0b9a7d0323e6e60",
+  "coverage": "1305 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -16027,6 +16027,84 @@
       ],
       "scripts": [
         "scripts/aw_g03kp_pratchett_mixed_pangola_irrigation.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01IR",
+      "program": "AW-M01",
+      "document": "docs/AW_M01IR_YANG_ZIF_MESH_RATE.md",
+      "records": [
+        "docs/aw_m01ir_yang_zif_mesh_rate.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01ir_yang_zif_mesh_rate.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02IT",
+      "program": "AW-M02",
+      "document": "docs/AW_M02IT_HODYK_TEC_ENERGY_INTERVAL.md",
+      "records": [
+        "docs/aw_m02it_hodyk_tec_energy_interval.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02it_hodyk_tec_energy_interval.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03IX",
+      "program": "AW-M03",
+      "document": "docs/AW_M03IX_YANG_CRYOGEL_AREA_MASS.md",
+      "records": [
+        "docs/aw_m03ix_yang_cryogel_area_mass.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03ix_yang_cryogel_area_mass.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04IE",
+      "program": "AW-M04",
+      "document": "docs/AW_M04IE_ZHANG_SIZE_RESOLVED_FOG.md",
+      "records": [
+        "docs/aw_m04ie_zhang_size_resolved_fog.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04ie_zhang_size_resolved_fog.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03KQ",
+      "program": "AW-G03",
+      "document": "docs/AW_G03KQ_SUDCHIT_MAETAENG_RICE_WATER.md",
+      "records": [
+        "docs/aw_g03kq_sudchit_maetaeng_rice_water.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03kq_sudchit_maetaeng_rice_water.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03KR",
+      "program": "AW-G03",
+      "document": "docs/AW_G03KR_ROBERTS_CARBON_PANGOLA_SITE.md",
+      "records": [
+        "docs/aw_g03kr_roberts_carbon_pangola_site.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03kr_roberts_carbon_pangola_site.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -45019,6 +45097,155 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01ir_yang_zif_mesh_rate.json",
+      "blob": "ec74569bfa46c279ae439175d818a85df6c75c37",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "rate_mg_cm2_h",
+        "rate_kg_m2_h",
+        "conditional_100cm2_ml_h",
+        "field_yield",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02it_hodyk_tec_energy_interval.json",
+      "blob": "1be7be5213ed2c5b3bcad66484abcd4fc90b3f4e",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "sec_min_kwh_l",
+        "sec_max_kwh_l",
+        "reciprocal_min_l_kwh",
+        "reciprocal_max_l_kwh",
+        "illustrative_price_usd_kwh",
+        "electricity_min_usd_l",
+        "electricity_max_usd_l",
+        "actual_wall_lcow",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03ix_yang_cryogel_area_mass.json",
+      "blob": "a823032b9599664658a6aaf675348df4682f7573",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "uptake_30rh_g_g",
+        "uptake_60rh_g_g",
+        "uptake_ratio",
+        "reported_mass_l_kg_day",
+        "reported_area_l_m2_day",
+        "conditional_kg_m2",
+        "actual_loading",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04ie_zhang_size_resolved_fog.json",
+      "blob": "4bb8bd781fe3a47e649f6c91e961f29e213377af",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "samples",
+        "events",
+        "mean_samples_event",
+        "urban_mountain_tic_ratio_approx",
+        "reported_large_diameter_um_min",
+        "reported_small_diameter_um_min",
+        "reported_small_diameter_um_max",
+        "actual_qualified_water",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03kq_sudchit_maetaeng_rice_water.json",
+      "blob": "15718e5bf14c2c128a7f4bb99cec6516367c4cb8",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "study_days",
+        "plots_per_treatment",
+        "experimental_m3_rai",
+        "comparison_m3_rai",
+        "experimental_kg_rai",
+        "comparison_kg_rai",
+        "experimental_events",
+        "comparison_events",
+        "saved_m3_rai",
+        "saved_pct",
+        "experimental_wue",
+        "comparison_wue",
+        "actual_awg_delivery",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03kr_roberts_carbon_pangola_site.json",
+      "blob": "104f5c822b439b4cb79630c8c1b9583c8e40732c",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "east_pinjar_kg_ha_annual",
+        "west_pinjar_kg_ha_annual",
+        "east_kg_rai",
+        "west_kg_rai",
+        "west_minus_east_kg_ha",
+        "west_relative_pct",
+        "actual_irrigation_volume",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -48927,7 +49154,25 @@
     "scripts/aw_g03ko_putthidech_sena_panel_area.test.mjs": "c6b2d817fe01d9f24eff81711f4805c7f8b8f645",
     "docs/aw_g03kp_pratchett_mixed_pangola_irrigation.json": "c1b2cf40ef43a66a422d427eafc0fc0c864541d5",
     "docs/AW_G03KP_PRATCHETT_MIXED_PANGOLA_IRRIGATION.md": "2e4bf74a2acecdf89602c9c955de40819004fc17",
-    "scripts/aw_g03kp_pratchett_mixed_pangola_irrigation.test.mjs": "d121cfd97e09d858033540022ea50e5e285b28ae"
+    "scripts/aw_g03kp_pratchett_mixed_pangola_irrigation.test.mjs": "d121cfd97e09d858033540022ea50e5e285b28ae",
+    "docs/aw_m01ir_yang_zif_mesh_rate.json": "ec74569bfa46c279ae439175d818a85df6c75c37",
+    "docs/AW_M01IR_YANG_ZIF_MESH_RATE.md": "589762b209ff46345f1a002e5aaa47516862e207",
+    "scripts/aw_m01ir_yang_zif_mesh_rate.test.mjs": "d4b349046f5ad83ea8cb69849bc4bbc950772245",
+    "docs/aw_m02it_hodyk_tec_energy_interval.json": "1be7be5213ed2c5b3bcad66484abcd4fc90b3f4e",
+    "docs/AW_M02IT_HODYK_TEC_ENERGY_INTERVAL.md": "5d6a37ef076fdc191f394bee1fb4915a0da6d02f",
+    "scripts/aw_m02it_hodyk_tec_energy_interval.test.mjs": "ed6427dac404a852bb4477fb28cb932e88e4eb84",
+    "docs/aw_m03ix_yang_cryogel_area_mass.json": "a823032b9599664658a6aaf675348df4682f7573",
+    "docs/AW_M03IX_YANG_CRYOGEL_AREA_MASS.md": "2105e012dbaf22487c59371bf938abc5e06688c6",
+    "scripts/aw_m03ix_yang_cryogel_area_mass.test.mjs": "98a6d930f4433550b15fd82743fcb863f6a90c40",
+    "docs/aw_m04ie_zhang_size_resolved_fog.json": "4bb8bd781fe3a47e649f6c91e961f29e213377af",
+    "docs/AW_M04IE_ZHANG_SIZE_RESOLVED_FOG.md": "1efcf50844172b22f537e48ef7ea1b1a35241295",
+    "scripts/aw_m04ie_zhang_size_resolved_fog.test.mjs": "219706d5da89c2ea4da32762f7b7ab9b7edff00b",
+    "docs/aw_g03kq_sudchit_maetaeng_rice_water.json": "15718e5bf14c2c128a7f4bb99cec6516367c4cb8",
+    "docs/AW_G03KQ_SUDCHIT_MAETAENG_RICE_WATER.md": "7283313001febba299a1e4bec8e46781e34985be",
+    "scripts/aw_g03kq_sudchit_maetaeng_rice_water.test.mjs": "f7859f7851001ca5030a27da10f9ee68bfb93b44",
+    "docs/aw_g03kr_roberts_carbon_pangola_site.json": "104f5c822b439b4cb79630c8c1b9583c8e40732c",
+    "docs/AW_G03KR_ROBERTS_CARBON_PANGOLA_SITE.md": "14e8a0d401f7b61be7d90f265f7e0f7e47828266",
+    "scripts/aw_g03kr_roberts_carbon_pangola_site.test.mjs": "051cc23e075d25a8f8b60fe34f57e8f016bc0938"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -49862,6 +50107,19 @@
     "special_applied_agriculture": [
       "AW-G03KO",
       "AW-G03KP"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r221": {
+    "original_machine": [
+      "AW-M01IR",
+      "AW-M02IT",
+      "AW-M03IX",
+      "AW-M04IE"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03KQ",
+      "AW-G03KR"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
