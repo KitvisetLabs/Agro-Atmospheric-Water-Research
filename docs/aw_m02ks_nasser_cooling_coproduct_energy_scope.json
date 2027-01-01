@@ -1,0 +1,23 @@
+{
+  "id": "AW-M02KS",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Gamal El Din Nasser, Anton Pocrnja (1980)",
+  "source": "https://patents.google.com/patent/US4182132A/en",
+  "publisher": "US4182132A patent",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-02 ICT",
+  "partition": "original_machine",
+  "synthetic_joint_kwh": 3,
+  "synthetic_matched_cooling_baseline_kwh": 2,
+  "synthetic_raw_l": 2,
+  "synthetic_gross_kwh_per_raw_l": 1.5,
+  "synthetic_incremental_kwh_per_raw_l": 0.5,
+  "actual_service_equivalence": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

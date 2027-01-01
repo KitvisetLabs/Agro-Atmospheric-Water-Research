@@ -2781,3 +2781,12 @@ Four original machine source packets and two additional agricultural service pac
 - [AW-M04KC](docs/AW_M04KC_Burkard_fog_ammonium_ratio_discrepancy.md) — original_machine; University of Bern SNF project final report Table3.3 printed p18; accepted null.
 - [AW-G03OM](docs/AW_G03OM_Neumann_rice_arsenic_partition_scope.md) — special_applied_agriculture; Environmental Science & Technology DOI10.1021/es102635d; accepted null.
 - [AW-G03ON](docs/AW_G03ON_Michell_pangola_capital_return_boundary.md) — special_applied_agriculture; Tropical Grasslands 6(3)177–190 original budget model; accepted null.
+
+### R272 — independent machine and applied agricultural source gates
+Four original machine source packets and two additional agricultural service packets; separate evidence and acceptance null. Prior R163/R226 corrections, owner ethics links, R254 Buu, R257 Ghoneim, R258 Khan, R260 Sheng/Morshed, R261 Riverside/Paul, R262 Queensland, R263 Oliver, R264 Rahman/Bulbul, R265 Chakravorty, R266 Talukder/Falda, R267 Faridpur, R268 Bennett holds retained; R270 Tojquia construction and Mullik separate water windows; R271 Rosenthal power unit unresolved, Burkard visual retry access denied. R272 Suau collection rate and chain-of-custody hold.
+- [AW-M01KQ](docs/AW_M01KQ_Cereceda_Mejia_forestry_water_accounting.md) — original_machine; First International Conference on Fog and Fog Collection p463; accepted null.
+- [AW-M02KS](docs/AW_M02KS_Nasser_cooling_coproduct_energy_scope.md) — original_machine; US4182132A patent; accepted null.
+- [AW-M03KW](docs/AW_M03KW_Velasco_loop_inventory_origin.md) — original_machine; EP3135365B1 patent; accepted null.
+- [AW-M04KD](docs/AW_M04KD_Suau_fog_quality_and_source_discrepancy.md) — original_machine; JMEST 2(7) pp1937–1939 Fig5; accepted null.
+- [AW-G03OO](docs/AW_G03OO_Roberts_rice_arsenic_residual_scope.md) — special_applied_agriculture; Environmental Science & Technology DOI10.1021/es070298u; accepted null.
+- [AW-G03OP](docs/AW_G03OP_Standley_pangola_drainage_cohort_boundary.md) — special_applied_agriculture; Queensland Agricultural Journal 103(5) pp411–415; accepted null.
