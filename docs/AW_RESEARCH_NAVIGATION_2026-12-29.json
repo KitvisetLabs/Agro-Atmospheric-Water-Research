@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "fb146398f690a2355a4f23fec140a74ef4dd6898",
-  "coverage": "1593 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "11369146ce2ebfe6ed965cff5b17786ee747073e",
+  "coverage": "1599 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -19849,6 +19849,84 @@
       ],
       "scripts": [
         "scripts/aw_g03oj_jamaica_ministry_irrigation_trial_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01KO",
+      "program": "AW-M01",
+      "document": "docs/AW_M01KO_Tojquia_october_completion_scope.md",
+      "records": [
+        "docs/aw_m01ko_tojquia_october_completion_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01ko_tojquia_october_completion_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02KQ",
+      "program": "AW-M02",
+      "document": "docs/AW_M02KQ_LeBleu_reservoir_delivery_boundary.md",
+      "records": [
+        "docs/aw_m02kq_lebleu_reservoir_delivery_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02kq_lebleu_reservoir_delivery_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03KU",
+      "program": "AW-M03",
+      "document": "docs/AW_M03KU_Conrad_regenerable_desiccant_boundary.md",
+      "records": [
+        "docs/aw_m03ku_conrad_regenerable_desiccant_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03ku_conrad_regenerable_desiccant_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04KB",
+      "program": "AW-M04",
+      "document": "docs/AW_M04KB_Straub_sampling_and_chemistry_denominator.md",
+      "records": [
+        "docs/aw_m04kb_straub_sampling_and_chemistry_denominator.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04kb_straub_sampling_and_chemistry_denominator.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03OK",
+      "program": "AW-G03",
+      "document": "docs/AW_G03OK_Lineberger_channel_arsenic_denominator.md",
+      "records": [
+        "docs/aw_g03ok_lineberger_channel_arsenic_denominator.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03ok_lineberger_channel_arsenic_denominator.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03OL",
+      "program": "AW-G03",
+      "document": "docs/AW_G03OL_Mullik_pangola_rain_irrigation_window.md",
+      "records": [
+        "docs/aw_g03ol_mullik_pangola_rain_irrigation_window.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03ol_mullik_pangola_rain_irrigation_window.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -56894,6 +56972,183 @@
         "actual_lcow"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01ko_tojquia_october_completion_scope.json",
+      "blob": "241bc6e12aad8d17e9e44492a6438a916cc93ddb",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "planned",
+        "construction_reported",
+        "progress_fraction",
+        "remaining",
+        "projected_l_each_day",
+        "projected_all_five_l_day",
+        "actual_flow",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02kq_lebleu_reservoir_delivery_boundary.json",
+      "blob": "1c9f12f44c9b1a949c73e0af0fdfd34cfa3492ad",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "claimed_capacity_l",
+        "claimed_min_pumpable_fraction",
+        "conditional_min_pumpable_l",
+        "conditional_max_remaining_l",
+        "actual_collection_rate",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03ku_conrad_regenerable_desiccant_boundary.json",
+      "blob": "18e9316fa97098284b91e36fd3c9247a56febfb0",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "synthetic_water_loaded_kg",
+        "synthetic_retained_kg",
+        "synthetic_vapor_released_kg",
+        "synthetic_condensate_kg",
+        "synthetic_uncollected_kg",
+        "synthetic_capture_fraction",
+        "actual_yield",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04kb_straub_sampling_and_chemistry_denominator.json",
+      "blob": "9ab04d6330cc93184715d5ce4f69330385e153f0",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "events",
+        "radiation_fog",
+        "other_events",
+        "radiation_fraction",
+        "mean_sample_ml",
+        "mean_duration_h",
+        "ratio_of_means_ml_h",
+        "doc_subset_range_mgc_l",
+        "doc_sample_count",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03ok_lineberger_channel_arsenic_denominator.json",
+      "blob": "f195d2d0055b71ad41dd22f99be06d7b9cedba19",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "width_ratio",
+        "approx_removed_mass_ratio_wide",
+        "duration_min",
+        "control_length_m",
+        "winding_length_m",
+        "approx_removed_mass_ratio_winding",
+        "conditional_mass_per_length_ratio",
+        "actual_removed_mass",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03ol_mullik_pangola_rain_irrigation_window.json",
+      "blob": "aa8f7e882a18742bcc4c62befa8613be2a9f350e",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "approx_plot_ha",
+        "prestudy_irrigation_mm",
+        "study_rain_mm",
+        "study_irrigation_additional_mm",
+        "conditional_prestudy_irrigation_l",
+        "conditional_rain_l",
+        "study_preliminary_week",
+        "study_data_week",
+        "actual_crop_et_l",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -61684,7 +61939,25 @@
     "scripts/aw_g03oi_polizzotto_rice_arsenic_transport_scope.test.mjs": "1b5a8a5971a8f55b18a9f3281977090498a2bd2d",
     "docs/aw_g03oj_jamaica_ministry_irrigation_trial_scope.json": "fa4da671b07d767d99c46d757ec575560a422905",
     "docs/AW_G03OJ_Jamaica_ministry_irrigation_trial_scope.md": "48c79d8c37e4025e7a59c000020f0308ef9ea7b3",
-    "scripts/aw_g03oj_jamaica_ministry_irrigation_trial_scope.test.mjs": "245b1d9753fd4ede46dde14154e8159da2bc240c"
+    "scripts/aw_g03oj_jamaica_ministry_irrigation_trial_scope.test.mjs": "245b1d9753fd4ede46dde14154e8159da2bc240c",
+    "docs/aw_m01ko_tojquia_october_completion_scope.json": "241bc6e12aad8d17e9e44492a6438a916cc93ddb",
+    "docs/AW_M01KO_Tojquia_october_completion_scope.md": "41bab1c834d1fe62413fc554bffde8ab6031dd6b",
+    "scripts/aw_m01ko_tojquia_october_completion_scope.test.mjs": "cf3a6962cf57362a22d1ca35338e878c189a37c7",
+    "docs/aw_m02kq_lebleu_reservoir_delivery_boundary.json": "1c9f12f44c9b1a949c73e0af0fdfd34cfa3492ad",
+    "docs/AW_M02KQ_LeBleu_reservoir_delivery_boundary.md": "4eccc7cb936d2be15890535ce0038f3f00274866",
+    "scripts/aw_m02kq_lebleu_reservoir_delivery_boundary.test.mjs": "ee6b2d62dd3092c18c0172e7e9ba3d695f88d8b0",
+    "docs/aw_m03ku_conrad_regenerable_desiccant_boundary.json": "18e9316fa97098284b91e36fd3c9247a56febfb0",
+    "docs/AW_M03KU_Conrad_regenerable_desiccant_boundary.md": "97878d740c6f2e9c31f6af2a6c406d6c9ce3c682",
+    "scripts/aw_m03ku_conrad_regenerable_desiccant_boundary.test.mjs": "ac355dd1b15ffb6f3a9f1813a428f06e3c8da4eb",
+    "docs/aw_m04kb_straub_sampling_and_chemistry_denominator.json": "9ab04d6330cc93184715d5ce4f69330385e153f0",
+    "docs/AW_M04KB_Straub_sampling_and_chemistry_denominator.md": "47ba853e671642adbd728ce45c77005a46f6cbc4",
+    "scripts/aw_m04kb_straub_sampling_and_chemistry_denominator.test.mjs": "957c4e8bf88db1ea5a035dd94d493a0234abb3f6",
+    "docs/aw_g03ok_lineberger_channel_arsenic_denominator.json": "f195d2d0055b71ad41dd22f99be06d7b9cedba19",
+    "docs/AW_G03OK_Lineberger_channel_arsenic_denominator.md": "53680eaa1a4a1ecac9a1a9edf5ee8007ccdc5adc",
+    "scripts/aw_g03ok_lineberger_channel_arsenic_denominator.test.mjs": "2ad826ef91deb2374120c06a5852230246f1059c",
+    "docs/aw_g03ol_mullik_pangola_rain_irrigation_window.json": "aa8f7e882a18742bcc4c62befa8613be2a9f350e",
+    "docs/AW_G03OL_Mullik_pangola_rain_irrigation_window.md": "93d485db2e96948b73a298abefb9c3ca7f13136b",
+    "scripts/aw_g03ol_mullik_pangola_rain_irrigation_window.test.mjs": "3011ca2fdeede205f4c3c686f248943e38693008"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -63287,6 +63560,19 @@
     "special_applied_agriculture": [
       "AW-G03OI",
       "AW-G03OJ"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r270": {
+    "original_machine": [
+      "AW-M01KO",
+      "AW-M02KQ",
+      "AW-M03KU",
+      "AW-M04KB"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03OK",
+      "AW-G03OL"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
