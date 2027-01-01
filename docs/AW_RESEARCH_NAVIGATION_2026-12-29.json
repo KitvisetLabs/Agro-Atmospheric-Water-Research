@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "0260c175b09be0d4ba67b0484bfcdf4c18d28695",
-  "coverage": "1557 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "a39166d08f4139fb81b2d14313fc5be5f63fc2d0",
+  "coverage": "1563 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -19381,6 +19381,84 @@
       ],
       "scripts": [
         "scripts/aw_g03nx_queensland_parada_irrigated_stocking_confound.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01KI",
+      "program": "AW-M01",
+      "document": "docs/AW_M01KI_FOGQUEST_CHANAVAYA_CONVEYANCE_HOLD.md",
+      "records": [
+        "docs/aw_m01ki_fogquest_chanavaya_conveyance_hold.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01ki_fogquest_chanavaya_conveyance_hold.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02KK",
+      "program": "AW-M02",
+      "document": "docs/AW_M02KK_REIDY_FILTER_GATE_DOWNTIME_DENOMINATOR.md",
+      "records": [
+        "docs/aw_m02kk_reidy_filter_gate_downtime_denominator.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02kk_reidy_filter_gate_downtime_denominator.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03KO",
+      "program": "AW-M03",
+      "document": "docs/AW_M03KO_CLARKE_PASSIVE_DESICCANT_ENERGY_BOUNDARY.md",
+      "records": [
+        "docs/aw_m03ko_clarke_passive_desiccant_energy_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03ko_clarke_passive_desiccant_energy_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04JV",
+      "program": "AW-M04",
+      "document": "docs/AW_M04JV_TAKEUCHI_DEW_PH_SUMMARY_SCOPE.md",
+      "records": [
+        "docs/aw_m04jv_takeuchi_dew_ph_summary_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04jv_takeuchi_dew_ph_summary_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03NY",
+      "program": "AW-G03",
+      "document": "docs/AW_G03NY_RAHMAN_BULBUL_CONFLICTING_WATER_TABLES.md",
+      "records": [
+        "docs/aw_g03ny_rahman_bulbul_conflicting_water_tables.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03ny_rahman_bulbul_conflicting_water_tables.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03NZ",
+      "program": "AW-G03",
+      "document": "docs/AW_G03NZ_FRANZMANN_PANGOLA_PEST_CONFOUND.md",
+      "records": [
+        "docs/aw_g03nz_franzmann_pangola_pest_confound.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03nz_franzmann_pangola_pest_confound.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -55393,6 +55471,176 @@
         "actual_lcow"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01ki_fogquest_chanavaya_conveyance_hold.json",
+      "blob": "8b8ba164a0c7aec9bb807af5c056da9a8c6be727",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "approx_pipeline_km",
+        "synthetic_currency_per_m",
+        "conditional_pipeline_currency",
+        "synthetic_gross_l_day",
+        "synthetic_delivery_fraction",
+        "conditional_delivered_l_day",
+        "actual_pipeline_cost",
+        "actual_fog_yield",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02kk_reidy_filter_gate_downtime_denominator.json",
+      "blob": "3569ee5628cba0384104f6fc34d9c9022d893269",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "synthetic_hours_total",
+        "synthetic_filter_hold_hours",
+        "synthetic_gross_l_h",
+        "conditional_active_l",
+        "synthetic_energy_active_kwh_h",
+        "synthetic_idle_kwh_h",
+        "conditional_kwh",
+        "conditional_kwh_l",
+        "actual_validated_UV",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03ko_clarke_passive_desiccant_energy_boundary.json",
+      "blob": "4e4734848999cd0dbd7f603d079633d534cb42bb",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "source_pumped_variant",
+        "source_passive_variant",
+        "synthetic_solar_kwh",
+        "synthetic_electric_kwh",
+        "synthetic_collected_l",
+        "conditional_solar_kwh_l",
+        "actual_heat_kwh",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04jv_takeuchi_dew_ph_summary_scope.json",
+      "blob": "0b1270485d52dfdb8773b554996bb3791d30d4bf",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "site",
+        "study_years",
+        "reported_volume_weighted_ph",
+        "reported_medium_ph",
+        "conditional_h_activity_ratio",
+        "actual_titratable_acidity",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03ny_rahman_bulbul_conflicting_water_tables.json",
+      "blob": "79a8af274581eadfbd250f1996d488a5097dc9e5",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "source_body",
+        "t4_avg_cm",
+        "t5_avg_cm",
+        "grain_kg_ha",
+        "printed_wue",
+        "table4_difference_cm",
+        "table5_difference_cm",
+        "conditional_rai_l",
+        "actual_matched_wue",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03nz_franzmann_pangola_pest_confound.json",
+      "blob": "e8d768ac2f4f3283ad9a13118d42dd53a1da5e26",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "untreated_aphids_per_20_green",
+        "untreated_aphids_per_20_affected",
+        "conditional_ratio",
+        "comparison_species",
+        "actual_water_deficit",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -60075,7 +60323,25 @@
     "scripts/aw_g03nw_oliver_boro_table4_water_scope.test.mjs": "b4ce2ec77655e61a08828c69a66167ead887406a",
     "docs/aw_g03nx_queensland_parada_irrigated_stocking_confound.json": "4a98baabaaf4a114a659e1e87478295fe0717b30",
     "docs/AW_G03NX_QUEENSLAND_PARADA_IRRIGATED_STOCKING_CONFOUND.md": "4b8789b0a21a421fb4b8f58c485ce9541123bc07",
-    "scripts/aw_g03nx_queensland_parada_irrigated_stocking_confound.test.mjs": "7c405a63cc54102cef0ede5aa9004df96644a470"
+    "scripts/aw_g03nx_queensland_parada_irrigated_stocking_confound.test.mjs": "7c405a63cc54102cef0ede5aa9004df96644a470",
+    "docs/aw_m01ki_fogquest_chanavaya_conveyance_hold.json": "8b8ba164a0c7aec9bb807af5c056da9a8c6be727",
+    "docs/AW_M01KI_FOGQUEST_CHANAVAYA_CONVEYANCE_HOLD.md": "e952ba23c0be70fd5a33cb37487db20deb665af3",
+    "scripts/aw_m01ki_fogquest_chanavaya_conveyance_hold.test.mjs": "42b81d9580f797ac1c2b7afec67e3181444a6082",
+    "docs/aw_m02kk_reidy_filter_gate_downtime_denominator.json": "3569ee5628cba0384104f6fc34d9c9022d893269",
+    "docs/AW_M02KK_REIDY_FILTER_GATE_DOWNTIME_DENOMINATOR.md": "4c7b030088860fa1bf1d118c5739810f9450ae7a",
+    "scripts/aw_m02kk_reidy_filter_gate_downtime_denominator.test.mjs": "dfacd7f5948b99ee13853f3119a94d8f455de9fa",
+    "docs/aw_m03ko_clarke_passive_desiccant_energy_boundary.json": "4e4734848999cd0dbd7f603d079633d534cb42bb",
+    "docs/AW_M03KO_CLARKE_PASSIVE_DESICCANT_ENERGY_BOUNDARY.md": "9581520d8e5a8d5e767c53fce256ae6b253bf886",
+    "scripts/aw_m03ko_clarke_passive_desiccant_energy_boundary.test.mjs": "e3b2f70740a0a2850735e15580db1eaa239c4ca1",
+    "docs/aw_m04jv_takeuchi_dew_ph_summary_scope.json": "0b1270485d52dfdb8773b554996bb3791d30d4bf",
+    "docs/AW_M04JV_TAKEUCHI_DEW_PH_SUMMARY_SCOPE.md": "cb312fce65de03cdb259261c68b97fa5e261add2",
+    "scripts/aw_m04jv_takeuchi_dew_ph_summary_scope.test.mjs": "23bcf689ffc73e84df975e323c9dea2e2b2dc73c",
+    "docs/aw_g03ny_rahman_bulbul_conflicting_water_tables.json": "79a8af274581eadfbd250f1996d488a5097dc9e5",
+    "docs/AW_G03NY_RAHMAN_BULBUL_CONFLICTING_WATER_TABLES.md": "c4352d1c2e7f5cc8d0c77c2aaf24f0900cc4cde2",
+    "scripts/aw_g03ny_rahman_bulbul_conflicting_water_tables.test.mjs": "982237cf40b513813d13a64ae69fce6c481dd615",
+    "docs/aw_g03nz_franzmann_pangola_pest_confound.json": "e8d768ac2f4f3283ad9a13118d42dd53a1da5e26",
+    "docs/AW_G03NZ_FRANZMANN_PANGOLA_PEST_CONFOUND.md": "55dc67a644f43e01fea4953ea8146f2441dc8440",
+    "scripts/aw_g03nz_franzmann_pangola_pest_confound.test.mjs": "88596ed2f2c770f1ced66ca210fbb4fb2d521508"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -61600,6 +61866,19 @@
     "special_applied_agriculture": [
       "AW-G03NW",
       "AW-G03NX"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r264": {
+    "original_machine": [
+      "AW-M01KI",
+      "AW-M02KK",
+      "AW-M03KO",
+      "AW-M04JV"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03NY",
+      "AW-G03NZ"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
