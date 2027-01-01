@@ -1,0 +1,20 @@
+{
+  "id": "AW-M02IT",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "K. Hodyk",
+  "source": "https://journals.nubip.edu.ua/index.php/Energiya/en/article/view/52127",
+  "publisher": "Energy and Automation 3 (2026), 111–119, DOI:10.31548/energiya3(85).2026.111",
+  "rights": "Journal page labels CC BY-NC 4.0 and also general CC BY 4.0; restrictive interpretation pending, citation and independent arithmetic only.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "sec_min_kwh_l": 0.9,
+  "sec_max_kwh_l": 1.1,
+  "reciprocal_min_l_kwh": 0.9090909090909091,
+  "reciprocal_max_l_kwh": 1.1111111111111112,
+  "illustrative_price_usd_kwh": 0.1,
+  "electricity_min_usd_l": 0.09,
+  "electricity_max_usd_l": 0.11,
+  "actual_wall_lcow": null,
+  "accepted": null
+}

@@ -2204,3 +2204,12 @@ Four original machine evidence packets and two additional agricultural service p
 - [AW-M04ID](docs/AW_M04ID_BRIDGES_CLOUD_CHEMISTRY_WINDOWS.md) — original_machine; Atmospheric Environment (2002), DOI:10.1016/S1352-2310(01)00388-0; accepted null.
 - [AW-G03KO](docs/AW_G03KO_PUTTHIDECH_SENA_PANEL_AREA.md) — special_applied_agriculture; Journal of Water and Land Development 69 (2026), DOI:10.24425/jwld.2026.158701, pp72–74; accepted null.
 - [AW-G03KP](docs/AW_G03KP_PRATCHETT_MIXED_PANGOLA_IRRIGATION.md) — special_applied_agriculture; Tropical Grasslands 25 (1991), pp268–274, p269; accepted null.
+
+### R221 — independent machine and applied agricultural source gates
+Four original machine evidence packets and two additional agricultural service packets, no duplication; each retains separate evidence and acceptance null. R163 correction and historical discrepancies remain.
+- [AW-M01IR](docs/AW_M01IR_YANG_ZIF_MESH_RATE.md) — original_machine; Chemical Engineering Journal (2025), DOI:10.1016/j.cej.2024.159001; accepted null.
+- [AW-M02IT](docs/AW_M02IT_HODYK_TEC_ENERGY_INTERVAL.md) — original_machine; Energy and Automation 3 (2026), 111–119, DOI:10.31548/energiya3(85).2026.111; accepted null.
+- [AW-M03IX](docs/AW_M03IX_YANG_CRYOGEL_AREA_MASS.md) — original_machine; Advanced Functional Materials 36 (2026), e20072, DOI:10.1002/adfm.202520072; accepted null.
+- [AW-M04IE](docs/AW_M04IE_ZHANG_SIZE_RESOLVED_FOG.md) — original_machine; Atmospheric Environment 263 (2021), DOI:10.1016/j.atmosenv.2021.118667; accepted null.
+- [AW-G03KQ](docs/AW_G03KQ_SUDCHIT_MAETAENG_RICE_WATER.md) — special_applied_agriculture; Royal Irrigation Department, 2015–2016 Maetaeng experiment, Table 2 and abstract; accepted null.
+- [AW-G03KR](docs/AW_G03KR_ROBERTS_CARBON_PANGOLA_SITE.md) — special_applied_agriculture; Tropical Grasslands 3 (1969), 109–116, Table 5 p115; accepted null.

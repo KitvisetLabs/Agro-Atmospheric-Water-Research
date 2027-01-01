@@ -1,0 +1,19 @@
+{
+  "id": "AW-M03IX",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "X. Yang, H. Shan, Z. Chen, R. Wang",
+  "source": "https://advanced.onlinelibrary.wiley.com/doi/abs/10.1002/adfm.202520072?af=R",
+  "publisher": "Advanced Functional Materials 36 (2026), e20072, DOI:10.1002/adfm.202520072",
+  "rights": "Copyrighted primary publication; factual citation and independent arithmetic only; no source figures, tables, or article prose reproduced.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "uptake_30rh_g_g": 1.34,
+  "uptake_60rh_g_g": 2.29,
+  "uptake_ratio": 1.708955223880597,
+  "reported_mass_l_kg_day": 1.38,
+  "reported_area_l_m2_day": 5.33,
+  "conditional_kg_m2": 3.8623188405797104,
+  "actual_loading": null,
+  "accepted": null
+}

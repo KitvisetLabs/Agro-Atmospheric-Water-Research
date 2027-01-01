@@ -1,0 +1,16 @@
+{
+  "id": "AW-M01IR",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Daejeong Yang, A.G. Ramu, Minjung Song, Dongjin Choi",
+  "source": "https://www.sciencedirect.com/science/article/abs/pii/S1385894724104925",
+  "publisher": "Chemical Engineering Journal (2025), DOI:10.1016/j.cej.2024.159001",
+  "rights": "Copyrighted primary publication; factual citation and independent arithmetic only; no source figures, tables, or article prose reproduced.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "rate_mg_cm2_h": 1502,
+  "rate_kg_m2_h": 15.02,
+  "conditional_100cm2_ml_h": 150.2,
+  "field_yield": null,
+  "accepted": null
+}

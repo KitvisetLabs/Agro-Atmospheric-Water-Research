@@ -1,0 +1,19 @@
+{
+  "id": "AW-G03KR",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "F.J. Roberts, B.A. Carbon",
+  "source": "https://www.tropicalgrasslands.info/public/journals/4/Historic/Tropical%20Grasslands%20Journal%20archive/titles%20only/early%20vol%20pdfs/Vol%203%20No%202/Vol%203%5B2%5D%203%20Roberts%20109-116.pdf#page=7",
+  "publisher": "Tropical Grasslands 3 (1969), 109–116, Table 5 p115",
+  "rights": "Copyrighted primary publication; factual citation and independent arithmetic only; no source figures, tables, or article prose reproduced.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "east_pinjar_kg_ha_annual": 19371,
+  "west_pinjar_kg_ha_annual": 21513,
+  "east_kg_rai": 3099.36,
+  "west_kg_rai": 3442.08,
+  "west_minus_east_kg_ha": 2142,
+  "west_relative_pct": 11.057766764751433,
+  "actual_irrigation_volume": null,
+  "accepted": null
+}
