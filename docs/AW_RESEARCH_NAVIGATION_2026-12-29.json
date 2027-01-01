@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "15bad24ad5151ee2f9e11ece7e91bd88d04d4e2e",
-  "coverage": "1341 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "373b8f373cf9ebaf19a5f3b487ad9e8fb7106622",
+  "coverage": "1347 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -16573,6 +16573,84 @@
       ],
       "scripts": [
         "scripts/aw_g03ld_laredo_pangola_regrowth_event.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01IY",
+      "program": "AW-M01",
+      "document": "docs/AW_M01IY_AZAD_MESH_CONTROL_RATIO.md",
+      "records": [
+        "docs/aw_m01iy_azad_mesh_control_ratio.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01iy_azad_mesh_control_ratio.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02JA",
+      "program": "AW-M02",
+      "document": "docs/AW_M02JA_NGUYEN_ENERGY_ROW_SCOPE.md",
+      "records": [
+        "docs/aw_m02ja_nguyen_energy_row_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02ja_nguyen_energy_row_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03JE",
+      "program": "AW-M03",
+      "document": "docs/AW_M03JE_LI_WASTE_HEAT_BED_SCALE.md",
+      "records": [
+        "docs/aw_m03je_li_waste_heat_bed_scale.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03je_li_waste_heat_bed_scale.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04IL",
+      "program": "AW-M04",
+      "document": "docs/AW_M04IL_QIAN_SMALL_DROPLET_PH_SCOPE.md",
+      "records": [
+        "docs/aw_m04il_qian_small_droplet_ph_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04il_qian_small_droplet_ph_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03LE",
+      "program": "AW-G03",
+      "document": "docs/AW_G03LE_PRABNAKORN_MUN_RICE_BALANCE.md",
+      "records": [
+        "docs/aw_g03le_prabnakorn_mun_rice_balance.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03le_prabnakorn_mun_rice_balance.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03LF",
+      "program": "AW-G03",
+      "document": "docs/AW_G03LF_SANTOS_PANGOLA_REFERENCE_ET.md",
+      "records": [
+        "docs/aw_g03lf_santos_pangola_reference_et.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03lf_santos_pangola_reference_et.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -46648,6 +46726,169 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01iy_azad_mesh_control_ratio.json",
+      "blob": "86e072395137e987eca30648bcc365187112789f",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "abstract",
+        "replica_microstructured_vs_smooth",
+        "mesh_superhydrophilic_vs_untreated",
+        "mesh_superhydrophilic_vs_hydrophobic",
+        "conditional_hydrophobic_vs_untreated",
+        "actual_absolute_yield",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02ja_nguyen_energy_row_scope.json",
+      "blob": "34a89942d5e1433c1d6668dd7f09fd4203ec9c83",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "primary_pdf",
+        "components_kwh",
+        "recomputed_kwh",
+        "reported_kwh",
+        "positive_residual_kwh",
+        "load_fraction",
+        "recomputed_load_kwh",
+        "reported_load_kwh",
+        "abstract_l_h",
+        "table3_l_h",
+        "conditional_abstract_sec",
+        "conditional_table3_sec",
+        "matched_measured_sec",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03je_li_waste_heat_bed_scale.json",
+      "blob": "4dd42fb3eb59afb3ca45044ae967bbd53e0a07b9",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "primary_pdf",
+        "prototype_bed_l",
+        "prototype_sorbent_g",
+        "proposed_bed_l",
+        "proposed_sorbent_g",
+        "predicted_l_kg_d",
+        "conditional_l_d",
+        "reported_approx_l_d",
+        "packing_mass_ratio",
+        "bed_volume_ratio",
+        "actual_day_delivery",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04il_qian_small_droplet_ph_scope.json",
+      "blob": "0ce73a67730048471865f2fd2b5407f98a61259c",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "small_droplet_radius_um_max",
+        "smallest_radius_um_max",
+        "reported_low_ph",
+        "conditional_h_activity",
+        "reference_ph",
+        "conditional_activity_ratio",
+        "bulk_water_ph",
+        "qualified_tank",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03le_prabnakorn_mun_rice_balance.json",
+      "blob": "b959a2a9b1a225dd85aa013e3720b4e6169d2799",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "months",
+        "rain_mm",
+        "effective_rain_mm",
+        "water_use_mm",
+        "irrigation_mm",
+        "reported_totals_mm",
+        "row_totals_mm",
+        "nov_residual_mm",
+        "conditional_irrigation_l_rai",
+        "actual_local_need",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03lf_santos_pangola_reference_et.json",
+      "blob": "b2621894318961031139517196ccc6a348e24c40",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "grass",
+        "lysimeter_m2",
+        "border_ha",
+        "max_grass_height_cm",
+        "eto_mm_accum",
+        "eto_mm_day",
+        "class_a_mm_day",
+        "conditional_l_rai_day",
+        "conditional_accum_l_rai",
+        "class_a_diff_pct",
+        "full_sample_days",
+        "reduced_sample_days",
+        "actual_crop_irrigation",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -50682,7 +50923,25 @@
     "scripts/aw_g03lc_akanda_thabua_rice_et_percolation.test.mjs": "2db292ad287a85f189de02d69eb98c848fed0d22",
     "docs/aw_g03ld_laredo_pangola_regrowth_event.json": "ea3cef53a677e5ea3255aeb24d5a4ee53f70ee3f",
     "docs/AW_G03LD_LAREDO_PANGOLA_REGROWTH_EVENT.md": "8d20a8abb87b6fadb9ccafd2b5ee5004ee59b91e",
-    "scripts/aw_g03ld_laredo_pangola_regrowth_event.test.mjs": "ede186c29d0553f823d4e26bfafa0b18a6133353"
+    "scripts/aw_g03ld_laredo_pangola_regrowth_event.test.mjs": "ede186c29d0553f823d4e26bfafa0b18a6133353",
+    "docs/aw_m01iy_azad_mesh_control_ratio.json": "86e072395137e987eca30648bcc365187112789f",
+    "docs/AW_M01IY_AZAD_MESH_CONTROL_RATIO.md": "3c1c033c66b379872aa51ff0257ce88684fd1058",
+    "scripts/aw_m01iy_azad_mesh_control_ratio.test.mjs": "255224f778a0e46f1ee675c684eabe6ab91b3781",
+    "docs/aw_m02ja_nguyen_energy_row_scope.json": "34a89942d5e1433c1d6668dd7f09fd4203ec9c83",
+    "docs/AW_M02JA_NGUYEN_ENERGY_ROW_SCOPE.md": "7014220149770ec163e2854dc46ab58d4516f78f",
+    "scripts/aw_m02ja_nguyen_energy_row_scope.test.mjs": "cf311ebb16f7bf19f5948d2d3e9210d0ae90b7ed",
+    "docs/aw_m03je_li_waste_heat_bed_scale.json": "4dd42fb3eb59afb3ca45044ae967bbd53e0a07b9",
+    "docs/AW_M03JE_LI_WASTE_HEAT_BED_SCALE.md": "ff4ae7c14f14124313681817e7cfabcdee2feeee",
+    "scripts/aw_m03je_li_waste_heat_bed_scale.test.mjs": "52c59a9e5adacb6ff87c1a2b566360703e33e5e6",
+    "docs/aw_m04il_qian_small_droplet_ph_scope.json": "0ce73a67730048471865f2fd2b5407f98a61259c",
+    "docs/AW_M04IL_QIAN_SMALL_DROPLET_PH_SCOPE.md": "791384bd1534ea9a6952500eddbf3449bfc560ae",
+    "scripts/aw_m04il_qian_small_droplet_ph_scope.test.mjs": "c54837ac0eb3b72d3c507f96c61559159ccc090d",
+    "docs/aw_g03le_prabnakorn_mun_rice_balance.json": "b959a2a9b1a225dd85aa013e3720b4e6169d2799",
+    "docs/AW_G03LE_PRABNAKORN_MUN_RICE_BALANCE.md": "e5f36dbc8a4da1356306e764709532ad8a944b20",
+    "scripts/aw_g03le_prabnakorn_mun_rice_balance.test.mjs": "ab91ee6e6c05f6ab52094e7dc4949e1f9d033a6d",
+    "docs/aw_g03lf_santos_pangola_reference_et.json": "b2621894318961031139517196ccc6a348e24c40",
+    "docs/AW_G03LF_SANTOS_PANGOLA_REFERENCE_ET.md": "b174b41ac16735863c7df574af0ba2ab54833665",
+    "scripts/aw_g03lf_santos_pangola_reference_et.test.mjs": "0a84ef24f7ea20fa346f57f7ca17e83a076a01e6"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -51739,6 +51998,19 @@
     "special_applied_agriculture": [
       "AW-G03LC",
       "AW-G03LD"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r228": {
+    "original_machine": [
+      "AW-M01IY",
+      "AW-M02JA",
+      "AW-M03JE",
+      "AW-M04IL"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03LE",
+      "AW-G03LF"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
