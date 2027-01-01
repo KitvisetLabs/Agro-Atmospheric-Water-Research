@@ -1,3 +1,7 @@
+## Owner ethical methodology — non-coercion, dignity and safe boundaries
+
+[AW application](docs/OWNER_PARAMI_NONCOERCION_DIGNITY_2027-01-01.md) · [canonical owner source](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/d07787b011623dc0c023ef5d077d63b0963b283f/research/integration/OWNER_PARAMI_NONCOERCION_DIGNITY_2027-01-01.md). Anti-exploitation, voluntary informed participation, safe refusal, equal dignity and no supernatural reward or ranking.
+
 ## Owner ethical methodology — breath, restraint and autonomy
 
 [AW application](docs/OWNER_PARAMI_BREATH_RESTRAINT_AUTONOMY_2027-01-01.md) · [canonical owner source](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/6ec8b03a1b4c277658fea4e40bb7bc42df782090/research/integration/OWNER_PARAMI_BREATH_RESTRAINT_AUTONOMY_2027-01-01.md). Voluntary reflection only; preserve autonomy, non-harm, and dignity. No supernatural reward or hierarchy, and no access conditions based on beliefs.

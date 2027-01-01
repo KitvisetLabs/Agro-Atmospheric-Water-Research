@@ -51475,5 +51475,11 @@
       "AW-G03LB"
     ],
     "rule": "Source evidence unchanged, no double credit; alphabetic validator unchanged."
+  },
+  "owner_ethics_noncoercion_dignity": {
+    "path": "docs/OWNER_PARAMI_NONCOERCION_DIGNITY_2027-01-01.md",
+    "source": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/d07787b011623dc0c023ef5d077d63b0963b283f/research/integration/OWNER_PARAMI_NONCOERCION_DIGNITY_2027-01-01.md",
+    "source_blob": "6f6b9339f39668272cf5b9a08bd70e0466ba65b1",
+    "scope": "ethical method only; no exploitation, coercion, retaliation or supernatural acceptance"
   }
 }

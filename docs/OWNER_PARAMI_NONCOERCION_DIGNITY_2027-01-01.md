@@ -1,0 +1,5 @@
+# Owner ethical research methodology: non-coercion and dignity
+
+Research-owner: Kanutsanan Pongpanna
+
+[Canonical owner source](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/d07787b011623dc0c023ef5d077d63b0963b283f/research/integration/OWNER_PARAMI_NONCOERCION_DIGNITY_2027-01-01.md) (blob `6f6b9339f39668272cf5b9a08bd70e0466ba65b1`). This additive ethics directive protects the dignity, consent, safety and autonomy of all participants. Water access, employment, research participation and support must not depend on religious adherence, contemplative practices, status, or perceived spiritual merit. Never exploit persons considered vulnerable or pressure them to participate; permit refusal, safe withdrawal, independent complaints and protection from retaliation. No supernatural reward, ranking, punishment, or physical causal claims. Water production and quality, field-service comparisons and costs require independently measured, reproducible evidence. Retain distinct A machine and B agriculture credit. Actual local quality, delivery, potability and LCOW remain unestablished.
