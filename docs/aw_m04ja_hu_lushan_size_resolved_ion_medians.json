@@ -1,0 +1,40 @@
+{
+  "id": "AW-M04JA",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Chunyang Hu, Shuxian Fan, Xiaolong Wang, Hongwei Zhang, Dandan Zhu (2019)",
+  "source": "https://html.rhhz.net/qxxb_cn/html/2019034.htm",
+  "publisher": "Acta Meteorologica Sinica DOI 10.11676/qxxb2019.034 §2.1 and Table 2",
+  "rights": "Citation and independently derived factual arithmetic only; redistribution rights unverified.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "stage_samples": [
+    24,
+    24,
+    25
+  ],
+  "pH_range": [
+    3.96,
+    5.82
+  ],
+  "pH_below_5_6_report_pct": 98.6,
+  "stage_median_pH": [
+    4.5,
+    4.62,
+    4.42
+  ],
+  "stage_median_tic_ueq_l": [
+    913.1,
+    1244.5,
+    1324.9
+  ],
+  "stage_median_ec_us_cm": [
+    57.9,
+    53.5,
+    79.7
+  ],
+  "small_large_tic_ratio": 1.4509911291205784,
+  "small_large_median_h_activity_ratio": 1.202264434617413,
+  "qualified_l": null,
+  "accepted": null
+}

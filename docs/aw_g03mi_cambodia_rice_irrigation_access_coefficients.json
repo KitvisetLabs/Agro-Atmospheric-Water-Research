@@ -1,0 +1,23 @@
+{
+  "id": "AW-G03MI",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Budy P. Resosudarmo and Kimlong Chheng (2024)",
+  "source": "https://people.anu.edu.au/budy.resosudarmo/2021to2025/Reso_Kim_2024.pdf#page=10",
+  "publisher": "Journal of Southeast Asian Economies DOI 10.1355/ae41-2b Table 4 p115",
+  "rights": "Citation and independently derived factual arithmetic only; redistribution rights unverified.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "survey_households": 251,
+  "villages": 32,
+  "provinces": 4,
+  "rdc_yield_coef_t_ha": 1.201,
+  "rdc_yield_se": 0.286,
+  "rlp_yield_coef_t_ha": 0.378,
+  "rlp_yield_se": 0.223,
+  "rdc_revenue_coef_million_khr_ha": 0.933,
+  "rlp_revenue_coef_million_khr_ha": 0.342,
+  "conditional_yield_coef_gap_t_ha": 0.823,
+  "water_l": null,
+  "accepted": null
+}

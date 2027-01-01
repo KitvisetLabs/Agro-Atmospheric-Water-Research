@@ -2402,3 +2402,12 @@ Four original machine evidence packets and two additional agricultural service p
 - [AW-M04IZ](docs/AW_M04IZ_taiwan_cloud_pop_phase_separation.md) — original_machine; Journal of Hazardous Materials 489 (2025)137707, PubMed PMID40010219 author abstract https://pubmed.ncbi.nlm.nih.gov/40010219/; accepted null.
 - [AW-G03MG](docs/AW_G03MG_cambodia_yield_gap_not_water_only.md) — special_applied_agriculture; Field Crops Research 337 (2026)110238 publisher preview; accepted null.
 - [AW-G03MH](docs/AW_G03MH_pangola_yabucoa_service_and_gross_returns.md) — special_applied_agriculture; Journal of Agriculture of University of Puerto Rico 38(2)96–104 April1954 DOI10.46429/jaupr.v38i2.12710; accepted null.
+
+### R243 — independent machine and applied agricultural source gates
+Four original machine evidence packets and two additional agricultural service packets, no duplication; separate evidence and acceptance null. R163/R226 corrections and all owner ethical links remain.
+- [AW-M01JN](docs/AW_M01JN_PINCHE_PERU_FOG_CONTROL_DAYS.md) — original_machine; SENAMHI archived conference manuscript, Table 2; accepted null.
+- [AW-M02JP](docs/AW_M02JP_GARCIA_MORENO_PELTIER_SHORT_RUN.md) — original_machine; Universidad Distrital Francisco José de Caldas thesis Table 22; accepted null.
+- [AW-M03JT](docs/AW_M03JT_TIWARI_DESICCANT_REGENERATION_DURATION.md) — original_machine; Separation Science and Technology indexed publisher abstract; accepted null.
+- [AW-M04JA](docs/AW_M04JA_HU_LUSHAN_SIZE_RESOLVED_ION_MEDIANS.md) — original_machine; Acta Meteorologica Sinica DOI 10.11676/qxxb2019.034 §2.1 and Table 2; accepted null.
+- [AW-G03MI](docs/AW_G03MI_CAMBODIA_RICE_IRRIGATION_ACCESS_COEFFICIENTS.md) — special_applied_agriculture; Journal of Southeast Asian Economies DOI 10.1355/ae41-2b Table 4 p115; accepted null.
+- [AW-G03MJ](docs/AW_G03MJ_SUZUKI_PANGOLA_HAY_SERVICE_ENERGY.md) — special_applied_agriculture; JARQ DOI 10.6090/jarq.42.123 abstract; accepted null.

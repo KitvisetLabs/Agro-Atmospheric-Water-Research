@@ -1,0 +1,41 @@
+{
+  "id": "AW-M01JN",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Cristóbal Pinche (1989)",
+  "source": "https://www.fogquest.org/wp-content/uploads/2022/08/c-Pinche-1989-Fog-as-a-source.pdf#page=4",
+  "publisher": "SENAMHI archived conference manuscript, Table 2",
+  "rights": "Citation and independently derived factual arithmetic only; redistribution rights unverified.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "area_m2": 4.5,
+  "lachay_l": [
+    61.7,
+    134.6,
+    344.7,
+    790.2
+  ],
+  "atiquipa_l": [
+    33.4,
+    20.7,
+    522.5,
+    165.9
+  ],
+  "control_days": [
+    104,
+    96
+  ],
+  "collection_days": [
+    60,
+    20
+  ],
+  "printed_lachay_table_l": 1331.2,
+  "printed_lachay_conclusion_l": 1336.2,
+  "conclusion_area_m2": 1.5,
+  "conditional_control_l_m2_day": [
+    2.8444444444444446,
+    1.71875
+  ],
+  "qualified_l": null,
+  "accepted": null
+}

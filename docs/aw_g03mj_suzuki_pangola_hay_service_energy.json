@@ -1,0 +1,21 @@
+{
+  "id": "AW-G03MJ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Tomoyuki Suzuki et al. (2008)",
+  "source": "https://www.jstage.jst.go.jp/article/jarq/42/2/42_123/_article",
+  "publisher": "JARQ DOI 10.6090/jarq.42.123 abstract",
+  "rights": "Citation and independently derived factual arithmetic only; redistribution rights unverified.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "steers": 4,
+  "feeding_days": 21,
+  "harvest_age_days_approx": 45,
+  "digestible_mj_kg_dm": 10.28,
+  "metabolizable_mj_kg_dm": 7.99,
+  "conditional_gap_mj_kg_dm": 2.29,
+  "conditional_me_de_ratio": 0.7772373540856031,
+  "irrigation_water_l": null,
+  "local_hay_mj": null,
+  "accepted": null
+}

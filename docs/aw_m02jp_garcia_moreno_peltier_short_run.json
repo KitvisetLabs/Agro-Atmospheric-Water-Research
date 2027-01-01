@@ -1,0 +1,29 @@
+{
+  "id": "AW-M02JP",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Diego Jhoan García Romero and Diego Gustavo Moreno Ortiz (2017)",
+  "source": "https://repository.udistrital.edu.co/server/api/core/bitstreams/2a280014-90cc-456b-a746-8152136161a6/content#page=98",
+  "publisher": "Universidad Distrital Francisco José de Caldas thesis Table 22",
+  "rights": "Citation and independently derived factual arithmetic only; redistribution rights unverified.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "ml": [
+    0.2,
+    0.8,
+    1,
+    1.3,
+    2
+  ],
+  "minutes": [
+    3,
+    33,
+    30,
+    30,
+    25
+  ],
+  "pooled_ml_h": 2.628099173553719,
+  "wall_kwh": null,
+  "qualified_l": null,
+  "accepted": null
+}

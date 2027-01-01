@@ -1,0 +1,30 @@
+{
+  "id": "AW-M03JT",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Abhishek Tiwari et al. (2026)",
+  "source": "https://www.tandfonline.com/doi/abs/10.1080/01496395.2026.2652496",
+  "publisher": "Separation Science and Technology indexed publisher abstract",
+  "rights": "Citation and independently derived factual arithmetic only; redistribution rights unverified.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "regen_c": [
+    80,
+    120
+  ],
+  "desorb_h": [
+    7,
+    4
+  ],
+  "rate_kg_h": [
+    0.76,
+    1.52
+  ],
+  "two_bed_uptake_g_kg": 302.5,
+  "two_bed_desorption_kg_h": 1.04,
+  "reported_l_day": 10.4,
+  "conditional_desorb_h": 10,
+  "wall_kwh": null,
+  "qualified_l": null,
+  "accepted": null
+}
