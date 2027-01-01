@@ -1,0 +1,23 @@
+{
+  "id": "AW-M01LG",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "M. Rosato, F. Rojas, R. S. Schemenauer (2010)",
+  "source": "https://meetingorganizer.copernicus.org/FOGDEW2010/FOGDEW2010-122-2.pdf#page=1",
+  "publisher": "FOGDEW2010-122 author project report",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-02 ICT",
+  "partition": "original_machine",
+  "collectors": 30,
+  "reported_average_l_day": 6000,
+  "minimum_people_exclusive": 130,
+  "conditional_average_per_collector_l_day": 200,
+  "conditional_person_upper_l_day": 46.15384615384615,
+  "exact_person_count": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

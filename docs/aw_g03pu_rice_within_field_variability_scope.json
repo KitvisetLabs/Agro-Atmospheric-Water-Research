@@ -1,0 +1,30 @@
+{
+  "id": "AW-G03PU",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Jacqueline L. Stroud, Gareth J. Norton, M. Rafiqul Islam, Tapash Dasgupta, Rodger P. White, Adam H. Price, Andrew A. Meharg, Steve P. McGrath, Fang-Jie Zhao (2011)",
+  "source": "https://pubmed.ncbi.nlm.nih.gov/21236535/",
+  "publisher": "Environmental Pollution DOI10.1016/j.envpol.2010.12.016",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-02 ICT",
+  "partition": "special_applied_agriculture",
+  "sites": 4,
+  "high_as_groundwater_sites": 3,
+  "grain_within_field_fold": [
+    2,
+    7
+  ],
+  "conditional_sample_fraction": 0.75,
+  "fictional_low_mg_kg": 0.1,
+  "conditional_high_mg_kg": [
+    0.2,
+    0.7
+  ],
+  "actual_pair": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

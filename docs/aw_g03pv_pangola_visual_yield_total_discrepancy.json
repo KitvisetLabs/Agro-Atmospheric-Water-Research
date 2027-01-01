@@ -1,0 +1,38 @@
+{
+  "id": "AW-G03PV",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Cláudio Sanzonowicz, Franz Jaster (1981)",
+  "source": "https://ainfo.cnptia.embrapa.br/digital/bitstream/item/198389/1/Niveis-de-NPK-em-capim-pangola.pdf#page=2",
+  "publisher": "Pesquisa Agropecuária Brasileira16(2):159–163 Table1 p160 and Table3 p162 visually verified",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-02 ICT",
+  "partition": "special_applied_agriculture",
+  "site_mean_annual_rain_mm": 1677.9,
+  "conditional_gross_rain_l_ha": 16779000,
+  "year_cut_counts": [
+    4,
+    3
+  ],
+  "n0_years_kg_ha": [
+    2960.7,
+    2623.9
+  ],
+  "n0_printed_total": 5548.6,
+  "n0_sum": 5584.6,
+  "n0_difference": 36,
+  "k60_years_kg_ha": [
+    6302.7,
+    4848.2
+  ],
+  "k60_printed_total": 11130.9,
+  "k60_sum": 11150.9,
+  "k60_difference": 20,
+  "total_aggregation_hold": true,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

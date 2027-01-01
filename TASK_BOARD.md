@@ -2807,3 +2807,12 @@ Four original machine source packets and two additional agricultural service pac
 - [AW-M04KS](docs/AW_M04KS_Fog_Sulfur_And_Carbonyl_Unpaired_Maxima.md) — original_machine; Journal of Atmospheric Chemistry DOI10.1007/BF00053799 author abstract; accepted null.
 - [AW-G03PS](docs/AW_G03PS_Rice_Baseline_Soil_Trend_Scope.md) — special_applied_agriculture; Environmental Science & Technology DOI10.1021/es802794w; accepted null.
 - [AW-G03PT](docs/AW_G03PT_Pangola_Cutting_Interval_Confound.md) — special_applied_agriculture; Queensland Agricultural Journal May–June1975 Table2 p354; accepted null.
+
+### R288 — independent machine and applied agricultural source gates
+Four original machine source packets and two additional agricultural service packets; separate evidence and acceptance null. R163/R226 corrections, G03EK, owner ethics links and historical discrepancy holds retained including Rosenthal/Burkard, Suau original laboratory report inaccessible, Chou Table3/prose, Rivera acre/cuerda, Rahman grain fraction contradiction, Hsinhua CP decimal/unit held, Dhoje Danda calendar denominator, Taiwan total-N/NH4-N minima, Pathivara November and Arthauli pH interpretation, Khan T3 straw source sign held, Mejia final report p8 OCR corrected visually. New visually verified Sanzonowicz/Jaster annual-total residuals held.
+- [AW-M01LG](docs/AW_M01LG_Tojquia_Early_Operation_Denominator.md) — original_machine; FOGDEW2010-122 author project report; accepted null.
+- [AW-M02LI](docs/AW_M02LI_Curtailment_Opportunity_Cost_Boundary.md) — original_machine; US20260346192A1 surplus renewable energy diversion and storage disclosure; accepted null.
+- [AW-M03LM](docs/AW_M03LM_Sorbent_Heat_And_Condensation_Boundary.md) — original_machine; US12115488B1 Fig2 background thermal arithmetic discussion; accepted null.
+- [AW-M04KT](docs/AW_M04KT_Fog_Chloride_Interference_Upper_Bound.md) — original_machine; Environmental Science & Technology19:730–736 methods p731; accepted null.
+- [AW-G03PU](docs/AW_G03PU_Rice_Within_Field_Variability_Scope.md) — special_applied_agriculture; Environmental Pollution DOI10.1016/j.envpol.2010.12.016; accepted null.
+- [AW-G03PV](docs/AW_G03PV_Pangola_Visual_Yield_Total_Discrepancy.md) — special_applied_agriculture; Pesquisa Agropecuária Brasileira16(2):159–163 Table1 p160 and Table3 p162 visually verified; accepted null.

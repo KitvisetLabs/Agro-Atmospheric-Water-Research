@@ -1,0 +1,34 @@
+{
+  "id": "AW-M02LI",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "David Stuckenberg, Shannon Stuckenberg, Owen Erickson, Zachary Mixson, Jonathan Merheb",
+  "source": "https://patents.google.com/patent/US20260346192A1/en",
+  "publisher": "US20260346192A1 surplus renewable energy diversion and storage disclosure",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-02 ICT",
+  "partition": "original_machine",
+  "fictional_diverted_kwh": 10,
+  "fictional_other_kwh": 2,
+  "fictional_gross_l": 20,
+  "fictional_opportunity_usd_kwh": [
+    0,
+    0.06
+  ],
+  "fictional_other_usd_kwh": 0.12,
+  "conditional_allocated_usd": [
+    0.24,
+    0.84
+  ],
+  "conditional_energy_usd_raw_l": [
+    0.012,
+    0.042
+  ],
+  "conditional_meter_kwh_l": 0.6,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}
