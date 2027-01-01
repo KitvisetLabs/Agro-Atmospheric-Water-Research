@@ -1,0 +1,25 @@
+{
+  "id": "AW-G03JY",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Tanagon Junhamakasit, Wimonrat Atthaboon, Napon Anuttarunggoon and Puntaree Taeprayoon",
+  "source": "https://doi.org/10.48048/abcj.2025.261",
+  "publisher": "Area Based Development Research Journal 17(4):261–284 (2025), ThaiJO primary abstract",
+  "rights": "Factual paraphrase and original arithmetic only; reuse license not confirmed.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "pilot_rai": 200,
+  "traditional_m3_rai": 1351,
+  "awd_m3_rai_range": [
+    810,
+    910
+  ],
+  "traditional_events": 5,
+  "awd_events": 3,
+  "traditional_yield_kg_rai": 742.32,
+  "integrated_yield_kg_rai": 812.33,
+  "traditional_net_thb_rai": 2212.54,
+  "integrated_net_thb_rai": 2709.91,
+  "actual_awg_supply_l": null,
+  "accepted": null
+}

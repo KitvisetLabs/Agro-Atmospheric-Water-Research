@@ -1,0 +1,17 @@
+{
+  "id": "AW-M01II",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Pingan Zhu, Rifei Chen, Chunmei Zhou, Ye Tian and Liqiu Wang",
+  "source": "https://doi.org/10.1016/j.cej.2021.128944",
+  "publisher": "Chemical Engineering Journal 415:128944 (2021), author institution and publisher indexed primary abstracts",
+  "rights": "Factual paraphrase and original arithmetic only; reuse license not confirmed.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "peak_g_cm2_s": 0.0082,
+  "converted_kg_m2_h": 295.2,
+  "reported_enhancement_times": 7,
+  "conditional_reference_kg_m2_h": 42.17142857142857,
+  "area_kind": null,
+  "accepted": null
+}

@@ -1,0 +1,27 @@
+{
+  "id": "AW-G03JZ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "B. J. Forde, C. R. Slack, P. G. Roughan and H. C. M. Whitehead",
+  "source": "https://doi.org/10.1080/00288233.1976.10426759",
+  "publisher": "New Zealand Journal of Agricultural Research 19(2):135–142 (1976), primary Table2 p137 and Table3 p138",
+  "rights": "Factual paraphrase and original arithmetic only; reuse license not confirmed.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "first_pooled_kg_dm_ha": 8200,
+  "second_irrigated_kg_dm_ha": 19560,
+  "second_unirrigated_kg_dm_ha": 18290,
+  "second_blocks_each": 3,
+  "second_irrigation_significant": false,
+  "summer_rain_mm": [
+    433,
+    400
+  ],
+  "dec_mar_rain_mm": [
+    219,
+    135
+  ],
+  "soil_tension_measurement_line": "Ruanui",
+  "actual_irrigation_volume_l": null,
+  "accepted": null
+}

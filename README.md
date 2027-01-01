@@ -2229,3 +2229,12 @@ Four original machine evidence packets and two additional agricultural service p
 - [AW-M04HU](docs/AW_M04HU_WATANABE_NORIKURA_PEROXIDE_ACIDITY_SCOPE.md) — original_machine; Journal of the Meteorological Society of Japan 77(5):997–1006 (1999), primary J-STAGE open abstract; accepted null.
 - [AW-G03JW](docs/AW_G03JW_PANNAK_RICE_DROUGHT_TIMING_PROXY_HOLD.md) — special_applied_agriculture; ICRF2026 Bangkok PS1-08, preliminary primary randomized-block abstract, 23–24 Nov 2026; accepted null.
 - [AW-G03JX](docs/AW_G03JX_STRICKLAND_PANGOLA_SEASONAL_CONFOUNDERS.md) — special_applied_agriculture; Tropical Grasslands 12(2):109–112 (1978), pp109–111 Table2; accepted null.
+
+### R212 — independent machine and applied agricultural source gates
+Four original machine evidence packets and two additional agricultural service packets, no duplication; each retains separate evidence and acceptance null. R163 correction and historical discrepancies remain.
+- [AW-M01II](docs/AW_M01II_ZHU_ASYMMETRIC_FIBER_AREA_AND_REFERENCE.md) — original_machine; Chemical Engineering Journal 415:128944 (2021), author institution and publisher indexed primary abstracts; accepted null.
+- [AW-M02IK](docs/AW_M02IK_RAJENDREN_COOLING_SERVICE_CONDENSATE_BOUNDARY.md) — original_machine; Universiti Tenaga Nasional 2020-09 interim project, primary author abstract; accepted null.
+- [AW-M03IO](docs/AW_M03IO_SEGOVIA_ACTIVATED_CARBON_REGENERATION_SCOPE.md) — original_machine; ACS Omega 10(45):54329–54340 (2025), open primary abstract and conclusion; accepted null.
+- [AW-M04HV](docs/AW_M04HV_HOSONO_PH_LOG_SCALE_QUALITY_BOUNDARY.md) — original_machine; Bulletin of the Chemical Society of Japan 67(2):368–374 (1994), publisher primary abstract; accepted null.
+- [AW-G03JY](docs/AW_G03JY_JUNHAMAKASIT_RICE_INTEGRATED_BASELINE_SERVICE.md) — special_applied_agriculture; Area Based Development Research Journal 17(4):261–284 (2025), ThaiJO primary abstract; accepted null.
+- [AW-G03JZ](docs/AW_G03JZ_FORDE_PANGOLA_MATCHED_SECOND_SEASON.md) — special_applied_agriculture; New Zealand Journal of Agricultural Research 19(2):135–142 (1976), primary Table2 p137 and Table3 p138; accepted null.

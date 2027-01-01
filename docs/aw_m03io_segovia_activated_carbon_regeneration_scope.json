@@ -1,0 +1,21 @@
+{
+  "id": "AW-M03IO",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Sonia Judith Segovia-Sandoval, Antonio García-Ripoll, Judit Farrando-Perez, Coset Abreu-Jauregui and Joaquin Silvestre-Albero",
+  "source": "https://doi.org/10.1021/acsomega.5c06858",
+  "publisher": "ACS Omega 10(45):54329–54340 (2025), open primary abstract and conclusion",
+  "rights": "CC BY 4.0 stated by publisher PDF; factual extract and original calculations only.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "composite_wt_pct": 30,
+  "uptake_g_g": 0.48,
+  "rh_pct": 60,
+  "temp_c": 25,
+  "reported_factor_approx": 4,
+  "conditional_pristine_g_g": 0.12,
+  "min_regen_c": 80,
+  "insufficient_regen_c": 40,
+  "actual_tank_g_g": null,
+  "accepted": null
+}

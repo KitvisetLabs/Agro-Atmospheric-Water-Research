@@ -1,0 +1,18 @@
+{
+  "id": "AW-M02IK",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Rubanraj A/l Rajendren",
+  "source": "https://irepository.uniten.edu.my/entities/publication/14621276-cc30-4bd8-bd2d-04c6b89540c0/full",
+  "publisher": "Universiti Tenaga Nasional 2020-09 interim project, primary author abstract",
+  "rights": "Factual paraphrase and original arithmetic only; reuse license not confirmed.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "day_peak_l_h": 1.55,
+  "night_peak_l_h": 1.3,
+  "operational_temp_c": 16,
+  "bod_conformity": false,
+  "energy_boundary": null,
+  "day_night_ratio": 1.1923076923076923,
+  "accepted": null
+}
