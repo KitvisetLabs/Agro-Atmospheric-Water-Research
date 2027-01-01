@@ -1,0 +1,45 @@
+{
+  "id": "AW-G03NU",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "M. Maniruzzaman, J. C. Biswas (2013)",
+  "source": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-brri/2024/12/8399c34f17fb458fa5e5189884567afc.pdf#page=4",
+  "publisher": "Bangladesh Rice Journal 17(1–2):68–78 report pp71–72",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-02 ICT",
+  "partition": "special_applied_agriculture",
+  "kurigram_total_mm": [
+    836,
+    1046
+  ],
+  "kurigram_rain_mm": 376,
+  "conditional_kurigram_irrigation_mm": [
+    460,
+    670
+  ],
+  "pirgonj_total_mm": [
+    802,
+    1092
+  ],
+  "pirgonj_rain_mm": 342,
+  "conditional_pirgonj_irrigation_mm": [
+    460,
+    750
+  ],
+  "reported_kurigram_cf_mm": 670,
+  "reported_pirgonj_cf_mm": 750,
+  "conditional_low_high_irr_reduction": [
+    0.31343283582089554,
+    0.38666666666666666
+  ],
+  "reported_awd_reduction_pct": [
+    31,
+    39
+  ],
+  "actual_local_crop_requirement": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

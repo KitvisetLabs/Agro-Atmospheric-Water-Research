@@ -1,0 +1,27 @@
+{
+  "id": "AW-M02KI",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Xueyan Qin, Yihua Zheng, Yancong Wu (2026)",
+  "source": "https://asme.onlinelibrary.wiley.com/doi/epdf/10.1115/1.4070932",
+  "publisher": "ASME Journal of Thermal Science and Engineering Applications 18:081004 DOI10.1115/1.4070932",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-02 ICT",
+  "partition": "original_machine",
+  "reported_max_evaporation_g_s": [
+    0.24,
+    0.63
+  ],
+  "conditional_max_evaporation_kg_h": [
+    0.864,
+    2.268
+  ],
+  "conditional_ratio": 2.625,
+  "actual_new_water_l": null,
+  "actual_net_water_to_crop_l": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

@@ -3017,3 +3017,12 @@ Four original machine source packets and two additional agricultural service pac
 - [AW-M04JS](docs/AW_M04JS_MUNGER_RIVERSIDE_SULFATE_EQUIVALENT_DISCREPANCY.md) — original_machine; Caltech thesis ch6 p118; related DOI10.1016/0957-1272(90)90025-P; accepted null.
 - [AW-G03NS](docs/AW_G03NS_PAUL_BRRI_RICE_SAVING_DENOMINATORS.md) — special_applied_agriculture; Bangladesh Rice J17(1–2) Table2 p36 DOI10.3329/brj.v17i1-2.20899; accepted null.
 - [AW-G03NT](docs/AW_G03NT_CHEN_PANGOLA_MIXED_SWARD_SEASONAL_SCOPE.md) — special_applied_agriculture; Taiwan TLRI official indexed abstract, record1388; accepted null.
+
+### R262 — independent machine and applied agricultural source gates
+Four original machine source packets and two additional agricultural service packets; separate evidence and acceptance null. Prior R163/R226 corrections, owner ethics links, R254 Buu, R257 Ghoneim, R258 Khan, R260 Sheng/Morshed and R261 Riverside/Paul holds remain. R262 Queensland indexed mass label unresolved.
+- [AW-M01KG](docs/AW_M01KG_COLLANAC_PILOT_WATER_AREA_BOUND.md) — original_machine; FogQuest Collanac field history; accepted null.
+- [AW-M02KI](docs/AW_M02KI_QIN_CONDENSATE_EVAPORATION_OPPORTUNITY_COST.md) — original_machine; ASME Journal of Thermal Science and Engineering Applications 18:081004 DOI10.1115/1.4070932; accepted null.
+- [AW-M03KM](docs/AW_M03KM_GROTH_PATENT_GRAVITY_ENERGY_BOUND.md) — original_machine; US patent US4146372A claims7–8 and concept disclosure; accepted null.
+- [AW-M04JT](docs/AW_M04JT_JACOB_ION_BALANCE_NOT_ANALYTE_VALIDATION.md) — original_machine; Tellus B DOI10.3402/tellusb.v36i4.14909; Table indexed publisher PDF page4; accepted null.
+- [AW-G03NU](docs/AW_G03NU_MANIRUZZAMAN_RICE_RAIN_INPUT_SCOPE.md) — special_applied_agriculture; Bangladesh Rice Journal 17(1–2):68–78 report pp71–72; accepted null.
+- [AW-G03NV](docs/AW_G03NV_QUEENSLAND_1972_73_PANGOLA_HEIFER_ENDPOINT_SCOPE.md) — special_applied_agriculture; Queensland public annual report p28, indexed OCR; accepted null.
