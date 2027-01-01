@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "c52ac9df1b60f692691a2f1a2ef804c74ffbe928",
-  "coverage": "1665 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "22ab7143fc662ba8f995deb29ac9c96334477d55",
+  "coverage": "1671 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -20785,6 +20785,84 @@
       ],
       "scripts": [
         "scripts/aw_g03ph_luh_hsinhua_fresh_vs_dry_matter_denominator.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01LA",
+      "program": "AW-M01",
+      "document": "docs/AW_M01LA_APIGIAN_DHOJE_DANDA_JANUARY_DAY_COUNT.md",
+      "records": [
+        "docs/aw_m01la_apigian_dhoje_danda_january_day_count.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01la_apigian_dhoje_danda_january_day_count.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02LC",
+      "program": "AW-M02",
+      "document": "docs/AW_M02LC_RODRIGUEZ_KHANJI_RADIANT_VS_WALL_ENERGY.md",
+      "records": [
+        "docs/aw_m02lc_rodriguez_khanji_radiant_vs_wall_energy.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02lc_rodriguez_khanji_radiant_vs_wall_energy.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03LG",
+      "program": "AW-M03",
+      "document": "docs/AW_M03LG_EPLEE_GRAYBILL_SHARED_FAN_SCOPE.md",
+      "records": [
+        "docs/aw_m03lg_eplee_graybill_shared_fan_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03lg_eplee_graybill_shared_fan_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04KN",
+      "program": "AW-M04",
+      "document": "docs/AW_M04KN_FISAK_ZINC_WATER_AIR_SCOPE_CROSSCHECK.md",
+      "records": [
+        "docs/aw_m04kn_fisak_zinc_water_air_scope_crosscheck.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04kn_fisak_zinc_water_air_scope_crosscheck.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03PI",
+      "program": "AW-G03",
+      "document": "docs/AW_G03PI_BOGDAN_SCHENK_GRAIN_MASS_CONCENTRATION_DECOUPLING.md",
+      "records": [
+        "docs/aw_g03pi_bogdan_schenk_grain_mass_concentration_decoupling.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03pi_bogdan_schenk_grain_mass_concentration_decoupling.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03PJ",
+      "program": "AW-G03",
+      "document": "docs/AW_G03PJ_WHITNEY_MIXTURE_CUTTING_WINDOW_CONTROL.md",
+      "records": [
+        "docs/aw_g03pj_whitney_mixture_cutting_window_control.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03pj_whitney_mixture_cutting_window_control.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -59988,6 +60066,187 @@
         "actual_lcow"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01la_apigian_dhoje_danda_january_day_count.json",
+      "blob": "f1e5e6c30146d367d89afc2f440d5e093ec87789",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "area_m2",
+        "jan_l_m2_day",
+        "jan_printed_day_l",
+        "jan_printed_month_l",
+        "conditional_printed_implied_days",
+        "conditional_calendar_days",
+        "conditional_calendar_month_l",
+        "conditional_gap_l",
+        "annual_author_l",
+        "annual_author_normalized_rate",
+        "conditional_leap_year_rate",
+        "actual_jan_valid_days",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02lc_rodriguez_khanji_radiant_vs_wall_energy.json",
+      "blob": "7aca87334f7084b1c4018d99101a50f65d47ba83",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "author_example_radiant_w",
+        "author_minutes_per_hour_range",
+        "conditional_radiant_wh_hour",
+        "synthetic_electrical_input_w",
+        "conditional_synthetic_wall_wh_hour",
+        "actual_wall_power_w",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03lg_eplee_graybill_shared_fan_scope.json",
+      "blob": "508bb7ea500465385254811e5b76ea5029df6584",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "source_flow_paths",
+        "source_distinct_fans",
+        "synthetic_unique_fan_energy_kwh",
+        "synthetic_correct_total_kwh",
+        "synthetic_double_counted_kwh",
+        "synthetic_overcount_fraction",
+        "actual_fan_energy_kwh",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04kn_fisak_zinc_water_air_scope_crosscheck.json",
+      "blob": "021f5172a1ae67808c2583d408c09e5066fefe67",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "fog_water_zinc_ug_l",
+        "rime_water_zinc_ug_l",
+        "fog_lwc_g_m3",
+        "rime_lwc_g_m3",
+        "conditional_fog_zinc_ng_m3",
+        "conditional_rime_zinc_ng_m3",
+        "author_fog_soluble_zinc_ng_m3",
+        "author_rime_soluble_zinc_ng_m3",
+        "matched_dust_sampling",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03pi_bogdan_schenk_grain_mass_concentration_decoupling.json",
+      "blob": "a6fa5a5eb0ebfa7012a7f5ca7dcc59c642406fdd",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "source_soil_count",
+        "synthetic_dry_1000grain_mass_g",
+        "synthetic_total_as_mg_kg",
+        "conditional_as_mg_per_1000",
+        "conditional_burden_ratio",
+        "actual_grain_mass",
+        "actual_field_arsenic",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03pj_whitney_mixture_cutting_window_control.json",
+      "blob": "48f408ac326a53e9bbfe44c4c5967d25aa14f2d0",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "source_least_intensive_cut_interval_weeks",
+        "source_cut_height_cm",
+        "synthetic_window_weeks",
+        "synthetic_comparator_interval_weeks",
+        "synthetic_long_cut_windows",
+        "synthetic_short_cut_windows",
+        "actual_mixture_dm",
+        "actual_irrigation_l",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -64994,7 +65253,25 @@
     "scripts/aw_g03pg_bhattacharya_rice_variety_translocation_boundary.test.mjs": "e120776a050e91cd772cbc85de9b03111f739d9a",
     "docs/aw_g03ph_luh_hsinhua_fresh_vs_dry_matter_denominator.json": "dbd211d513b92afa82c853e023c41029a77eafe2",
     "docs/AW_G03PH_LUH_HSINHUA_FRESH_VS_DRY_MATTER_DENOMINATOR.md": "a771427ac4d979a35c4a05f1c6d0a3e97c3b4e7e",
-    "scripts/aw_g03ph_luh_hsinhua_fresh_vs_dry_matter_denominator.test.mjs": "eda878ba6763958f5a9f2a684e9f9ef7d9c2b998"
+    "scripts/aw_g03ph_luh_hsinhua_fresh_vs_dry_matter_denominator.test.mjs": "eda878ba6763958f5a9f2a684e9f9ef7d9c2b998",
+    "docs/aw_m01la_apigian_dhoje_danda_january_day_count.json": "f1e5e6c30146d367d89afc2f440d5e093ec87789",
+    "docs/AW_M01LA_APIGIAN_DHOJE_DANDA_JANUARY_DAY_COUNT.md": "b81d78a530b5ecd260544bf2df20f9ace6dbfb58",
+    "scripts/aw_m01la_apigian_dhoje_danda_january_day_count.test.mjs": "ffed77cca2221f3be2aa16bcbc319a42fb86a13c",
+    "docs/aw_m02lc_rodriguez_khanji_radiant_vs_wall_energy.json": "7aca87334f7084b1c4018d99101a50f65d47ba83",
+    "docs/AW_M02LC_RODRIGUEZ_KHANJI_RADIANT_VS_WALL_ENERGY.md": "dcb2d275bae7689a0bfc2e483353c7de79b3f7d7",
+    "scripts/aw_m02lc_rodriguez_khanji_radiant_vs_wall_energy.test.mjs": "1735208f465ed57bfe9cce5b350f94219efd1694",
+    "docs/aw_m03lg_eplee_graybill_shared_fan_scope.json": "508bb7ea500465385254811e5b76ea5029df6584",
+    "docs/AW_M03LG_EPLEE_GRAYBILL_SHARED_FAN_SCOPE.md": "64f0fa838c9ab5cfa3d515a5ff5d7ed831f1b567",
+    "scripts/aw_m03lg_eplee_graybill_shared_fan_scope.test.mjs": "d9ae5d8ed5485697daa02eb5c4985770447521b0",
+    "docs/aw_m04kn_fisak_zinc_water_air_scope_crosscheck.json": "021f5172a1ae67808c2583d408c09e5066fefe67",
+    "docs/AW_M04KN_FISAK_ZINC_WATER_AIR_SCOPE_CROSSCHECK.md": "9eba86182cdad49933e449add72e2945678351e4",
+    "scripts/aw_m04kn_fisak_zinc_water_air_scope_crosscheck.test.mjs": "1eae0cfbc0b0c2141fad2b7f9ac04dbeb9b1018e",
+    "docs/aw_g03pi_bogdan_schenk_grain_mass_concentration_decoupling.json": "a6fa5a5eb0ebfa7012a7f5ca7dcc59c642406fdd",
+    "docs/AW_G03PI_BOGDAN_SCHENK_GRAIN_MASS_CONCENTRATION_DECOUPLING.md": "db79d2c7213a0e2563b86d5a829c39825f16ea15",
+    "scripts/aw_g03pi_bogdan_schenk_grain_mass_concentration_decoupling.test.mjs": "dc4e8f411053d55a2412a66b4a4663a8453c5c5a",
+    "docs/aw_g03pj_whitney_mixture_cutting_window_control.json": "48f408ac326a53e9bbfe44c4c5967d25aa14f2d0",
+    "docs/AW_G03PJ_WHITNEY_MIXTURE_CUTTING_WINDOW_CONTROL.md": "f7e88885f3215204eb38534e376741654c76f5f6",
+    "scripts/aw_g03pj_whitney_mixture_cutting_window_control.test.mjs": "5a58f3ce266a99108034d409a2434d3b1b44c6fc"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -66753,6 +67030,19 @@
     "special_applied_agriculture": [
       "AW-G03PG",
       "AW-G03PH"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r282": {
+    "original_machine": [
+      "AW-M01LA",
+      "AW-M02LC",
+      "AW-M03LG",
+      "AW-M04KN"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03PI",
+      "AW-G03PJ"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
