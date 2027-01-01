@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "9c1f18e203b4a4929c76dc6a8d11f088f1c1bf85",
-  "coverage": "1461 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "138f720ab3acf117157e39a0979dec413eb23997",
+  "coverage": "1467 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -18133,6 +18133,84 @@
       ],
       "scripts": [
         "scripts/aw_g03mr_nestel_pangola_farm_output_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01JS",
+      "program": "AW-M01",
+      "document": "docs/AW_M01JS_CRUZ_SANTANA_FOG_PROJECTION.md",
+      "records": [
+        "docs/aw_m01js_cruz_santana_fog_projection.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01js_cruz_santana_fog_projection.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02JU",
+      "program": "AW-M02",
+      "document": "docs/AW_M02JU_CALDERON_ACTIVE_PASSIVE_SCOPE.md",
+      "records": [
+        "docs/aw_m02ju_calderon_active_passive_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02ju_calderon_active_passive_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03JY",
+      "program": "AW-M03",
+      "document": "docs/AW_M03JY_KABEEL_WICK_GLASS_AREA_SCOPE.md",
+      "records": [
+        "docs/aw_m03jy_kabeel_wick_glass_area_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03jy_kabeel_wick_glass_area_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04JF",
+      "program": "AW-M04",
+      "document": "docs/AW_M04JF_KHOURY_STRASBOURG_PESTICIDE_SCOPE.md",
+      "records": [
+        "docs/aw_m04jf_khoury_strasbourg_pesticide_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04jf_khoury_strasbourg_pesticide_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03MS",
+      "program": "AW-G03",
+      "document": "docs/AW_G03MS_HOSSAIN_RICE_METER_COST_SCOPE.md",
+      "records": [
+        "docs/aw_g03ms_hossain_rice_meter_cost_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03ms_hossain_rice_meter_cost_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03MT",
+      "program": "AW-G03",
+      "document": "docs/AW_G03MT_NESTEL_PANGOLA_ESTABLISHMENT_SCOPE.md",
+      "records": [
+        "docs/aw_g03mt_nestel_pangola_establishment_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03mt_nestel_pangola_establishment_scope.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -51339,6 +51417,166 @@
         "actual_lcow"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01js_cruz_santana_fog_projection.json",
+      "blob": "80aad1d51af3fde962a56e9696f7004311f8c282",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "sfc_l_m2_d",
+        "sfc_months",
+        "proposed_lfc_count",
+        "proposed_winter_l_d",
+        "source_person_l_d",
+        "eucaliptos_relative_increase_pct",
+        "eucaliptos_months",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02ju_calderon_active_passive_scope.json",
+      "blob": "5ba5c666936cdfb6320be4ec73fe799a77bfbc8d",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "active_days",
+        "initial_trial_days",
+        "passive_start_delay_days",
+        "failed_active_day",
+        "peak_ml_day",
+        "purchased_cost_mxn_approx",
+        "passive_observed_ml",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03jy_kabeel_wick_glass_area_scope.json",
+      "blob": "6fe41cbd6b8e024f2fcd986d27f376bc647f9da4",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "max_l_glass_m2_d",
+        "stipulated_glass_m2",
+        "stipulated_qualified_fraction",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04jf_khoury_strasbourg_pesticide_scope.json",
+      "blob": "6dc5b1ba0ac4b843e2acc0e54c018dabcc8a2eba",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "sites",
+        "means_ug_l",
+        "reported_plusminus_ug_l",
+        "detected_ocp",
+        "highlight_target_ocp",
+        "methods_target_ocp",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03ms_hossain_rice_meter_cost_scope.json",
+      "blob": "9b006f65f0e91c305adafdcfacceae72b8b4e44d",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "sites",
+        "awd_m3_ha",
+        "cf_m3_ha",
+        "awd_usd_ha",
+        "cf_usd_ha",
+        "reported_per_kg_savings_pct",
+        "reported_mean_volume_savings_pct",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03mt_nestel_pangola_establishment_scope.json",
+      "blob": "7599c6ef90b91e165fdec9c27df5aa151f3202c1",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "nominal_gbp_acre",
+        "favourable_gbp_acre",
+        "difficult_lower_gbp_acre",
+        "unit_acre_range",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -55733,7 +55971,25 @@
     "scripts/aw_g03mq_saha_boro_survey_wp_scope.test.mjs": "57d847c916077c80f58f5f688f487c066ed1d162",
     "docs/aw_g03mr_nestel_pangola_farm_output_scope.json": "3fb89aedc1a55dfdaa1efe1329ea3fdd860d57e9",
     "docs/AW_G03MR_NESTEL_PANGOLA_FARM_OUTPUT_SCOPE.md": "b64421faeb90713992ea873bf2e9ce870c3c45e3",
-    "scripts/aw_g03mr_nestel_pangola_farm_output_scope.test.mjs": "97c8dc30f5ad5cf1d5abbb4dca1f6f51fa54e635"
+    "scripts/aw_g03mr_nestel_pangola_farm_output_scope.test.mjs": "97c8dc30f5ad5cf1d5abbb4dca1f6f51fa54e635",
+    "docs/aw_m01js_cruz_santana_fog_projection.json": "80aad1d51af3fde962a56e9696f7004311f8c282",
+    "docs/AW_M01JS_CRUZ_SANTANA_FOG_PROJECTION.md": "66722a8a290e320ac1cb1ed58ff72c7bb6932dc8",
+    "scripts/aw_m01js_cruz_santana_fog_projection.test.mjs": "8e16db4658ac979479aa01a1d0f10518a25aa2df",
+    "docs/aw_m02ju_calderon_active_passive_scope.json": "5ba5c666936cdfb6320be4ec73fe799a77bfbc8d",
+    "docs/AW_M02JU_CALDERON_ACTIVE_PASSIVE_SCOPE.md": "36f14a643ff01e265fba5f96b3aa287915190051",
+    "scripts/aw_m02ju_calderon_active_passive_scope.test.mjs": "dff449bdfa7d18036c32b3f164dbcb1cc89fa2d3",
+    "docs/aw_m03jy_kabeel_wick_glass_area_scope.json": "6fe41cbd6b8e024f2fcd986d27f376bc647f9da4",
+    "docs/AW_M03JY_KABEEL_WICK_GLASS_AREA_SCOPE.md": "b490905238961c2e16ba7643029f368bd15de7fc",
+    "scripts/aw_m03jy_kabeel_wick_glass_area_scope.test.mjs": "046376f424de67e604821fb3036ea19b9653a790",
+    "docs/aw_m04jf_khoury_strasbourg_pesticide_scope.json": "6dc5b1ba0ac4b843e2acc0e54c018dabcc8a2eba",
+    "docs/AW_M04JF_KHOURY_STRASBOURG_PESTICIDE_SCOPE.md": "e1c66f240da08a7606fba99a864e8da5763a2d0f",
+    "scripts/aw_m04jf_khoury_strasbourg_pesticide_scope.test.mjs": "f55d08e34d44abbf237daba9ef06e657134447af",
+    "docs/aw_g03ms_hossain_rice_meter_cost_scope.json": "9b006f65f0e91c305adafdcfacceae72b8b4e44d",
+    "docs/AW_G03MS_HOSSAIN_RICE_METER_COST_SCOPE.md": "df6d9e342cb766b114439454e93354d3f209ccce",
+    "scripts/aw_g03ms_hossain_rice_meter_cost_scope.test.mjs": "39a502155ec8826aa8ecf10d496d42b681204e23",
+    "docs/aw_g03mt_nestel_pangola_establishment_scope.json": "7599c6ef90b91e165fdec9c27df5aa151f3202c1",
+    "docs/AW_G03MT_NESTEL_PANGOLA_ESTABLISHMENT_SCOPE.md": "1bdecaee969e791aefa6fa9a88b4707b32a9144b",
+    "scripts/aw_g03mt_nestel_pangola_establishment_scope.test.mjs": "ce6abb4525d56919e0ebc289a6d9458095166830"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -57050,6 +57306,19 @@
     "special_applied_agriculture": [
       "AW-G03MQ",
       "AW-G03MR"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r248": {
+    "original_machine": [
+      "AW-M01JS",
+      "AW-M02JU",
+      "AW-M03JY",
+      "AW-M04JF"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03MS",
+      "AW-G03MT"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
