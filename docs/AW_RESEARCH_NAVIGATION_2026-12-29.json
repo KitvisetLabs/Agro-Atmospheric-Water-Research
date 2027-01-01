@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "2988b400a333367201abfdfe61a54afd94e0168d",
-  "coverage": "1635 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "ab2948aeca8b707462c48cf28c072dda36982f48",
+  "coverage": "1641 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -20395,6 +20395,84 @@
       ],
       "scripts": [
         "scripts/aw_g03ox_rivera_1961_lajas_seasonal_hay_basis.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01KV",
+      "program": "AW-M01",
+      "document": "docs/AW_M01KV_BRESCI_2001_WAKE_SCALE.md",
+      "records": [
+        "docs/aw_m01kv_bresci_2001_wake_scale.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01kv_bresci_2001_wake_scale.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02KX",
+      "program": "AW-M02",
+      "document": "docs/AW_M02KX_ZAKRYK_2000_RECIRCULATION_FLOW_BOUNDARY.md",
+      "records": [
+        "docs/aw_m02kx_zakryk_2000_recirculation_flow_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02kx_zakryk_2000_recirculation_flow_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03LB",
+      "program": "AW-M03",
+      "document": "docs/AW_M03LB_YAGHI_2024_PATENT_ENERGY_SOURCE_RESIDUAL.md",
+      "records": [
+        "docs/aw_m03lb_yaghi_2024_patent_energy_source_residual.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03lb_yaghi_2024_patent_energy_source_residual.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04KI",
+      "program": "AW-M04",
+      "document": "docs/AW_M04KI_INGRAHAM_2001_ISOTOPE_SOURCE_SCOPE.md",
+      "records": [
+        "docs/aw_m04ki_ingraham_2001_isotope_source_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04ki_ingraham_2001_isotope_source_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03OY",
+      "program": "AW-G03",
+      "document": "docs/AW_G03OY_CHOU_2014_RICE_TRANSFER_SCOPE.md",
+      "records": [
+        "docs/aw_g03oy_chou_2014_rice_transfer_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03oy_chou_2014_rice_transfer_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03OZ",
+      "program": "AW-G03",
+      "document": "docs/AW_G03OZ_RIVERA_YABUCOA_PASTURE_SYSTEM_SCOPE.md",
+      "records": [
+        "docs/aw_g03oz_rivera_yabucoa_pasture_system_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03oz_rivera_yabucoa_pasture_system_scope.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -58708,6 +58786,190 @@
         "actual_lcow"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01kv_bresci_2001_wake_scale.json",
+      "blob": "94786d08c4305873f2ba24990e069e9b15b4f828",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "source_real_panel_width_m",
+        "source_real_panel_height_m",
+        "model_length_scale",
+        "conditional_model_area_m2",
+        "conditional_full_area_m2",
+        "source_wind_abatement_height_multiple",
+        "conditional_length_equivalent_m",
+        "actual_field_spacing",
+        "actual_water_yield",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02kx_zakryk_2000_recirculation_flow_boundary.json",
+      "blob": "98b02ba6f081e82dc2204430789fb075b1d6dba9",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "synthetic_atmosphere_capture_l",
+        "synthetic_loop_throughput_l",
+        "synthetic_dispensed_l",
+        "synthetic_opening_inventory_l",
+        "synthetic_closing_inventory_l",
+        "synthetic_whole_meter_kwh",
+        "synthetic_loop_denominator_kwh_l",
+        "synthetic_gross_capture_kwh_l",
+        "actual_loop_flow",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03lb_yaghi_2024_patent_energy_source_residual.json",
+      "blob": "3a1a365a5996d07a456723fb46ee4aa439ffac8d",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "reported_hours",
+        "reported_cycles",
+        "estimated_avg_w",
+        "printed_cycle_wh",
+        "printed_total_wh",
+        "estimated_solar_wh",
+        "recomputed_unrounded_cycle_wh",
+        "recomputed_rounding_residual_wh",
+        "conditional_solar_fraction",
+        "conditional_energy_gap_wh",
+        "actual_storage_state",
+        "cohort_scope",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04ki_ingraham_2001_isotope_source_scope.json",
+      "blob": "d76c926512fd30d060a0067c6300989d09889056",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "source_jan3_delta_d_permil",
+        "source_jan3_delta_o18_permil",
+        "source_jan13_delta_d_permil",
+        "source_jan13_delta_o18_permil",
+        "conditional_jan3_d_excess_permil",
+        "conditional_jan13_d_excess_permil",
+        "actual_water_source_fraction",
+        "suau_original_lab_record",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03oy_chou_2014_rice_transfer_scope.json",
+      "blob": "8eae5cea063ecc83291422aa21d9a7f14e1758b9",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "reported_groundwater_as_min_ug_l",
+        "reported_groundwater_as_max_ug_l",
+        "conditional_range_ratio",
+        "conditional_1000l_loading_mg",
+        "reported_root_shoot_tf_upper_bound",
+        "actual_grain_as",
+        "same_research_region",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03oz_rivera_yabucoa_pasture_system_scope.json",
+      "blob": "4b32e04b22d750a089a4ebb70bb773ed6bfe6fc5",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "source_trial_years",
+        "source_pangola_head_acre",
+        "source_guinea_kudzu_head_acre",
+        "conditional_capacity_ratio",
+        "conditional_capacity_difference",
+        "actual_irrigation_m3",
+        "actual_water_productivity",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -63624,7 +63886,25 @@
     "scripts/aw_g03ow_chou_2016_rice_irrigation_table_discrepancy.test.mjs": "59f4503f60ff8e8672f96f92a985e2fdfcf5b4e4",
     "docs/aw_g03ox_rivera_1961_lajas_seasonal_hay_basis.json": "2b404303dd191f8c3c9c1bcbcca84b6346efa423",
     "docs/AW_G03OX_RIVERA_1961_LAJAS_SEASONAL_HAY_BASIS.md": "19ceff5c7eb161cd1a81be65e245f66425f002ad",
-    "scripts/aw_g03ox_rivera_1961_lajas_seasonal_hay_basis.test.mjs": "4680918cd7ea9b84606e0d683b10228f4984140c"
+    "scripts/aw_g03ox_rivera_1961_lajas_seasonal_hay_basis.test.mjs": "4680918cd7ea9b84606e0d683b10228f4984140c",
+    "docs/aw_m01kv_bresci_2001_wake_scale.json": "94786d08c4305873f2ba24990e069e9b15b4f828",
+    "docs/AW_M01KV_BRESCI_2001_WAKE_SCALE.md": "00ed6b86df731dec6a32334829940e0167fa779a",
+    "scripts/aw_m01kv_bresci_2001_wake_scale.test.mjs": "393c633ca311632c3ef5c4ab134f0e55c322a771",
+    "docs/aw_m02kx_zakryk_2000_recirculation_flow_boundary.json": "98b02ba6f081e82dc2204430789fb075b1d6dba9",
+    "docs/AW_M02KX_ZAKRYK_2000_RECIRCULATION_FLOW_BOUNDARY.md": "840cce7c5a96d21fd47251afc1444284cfca937d",
+    "scripts/aw_m02kx_zakryk_2000_recirculation_flow_boundary.test.mjs": "928dfc9a0ad6a3484ff47687656d5517594f5155",
+    "docs/aw_m03lb_yaghi_2024_patent_energy_source_residual.json": "3a1a365a5996d07a456723fb46ee4aa439ffac8d",
+    "docs/AW_M03LB_YAGHI_2024_PATENT_ENERGY_SOURCE_RESIDUAL.md": "b8137eaa1343fd07c9930855665b58c30b5e5ac2",
+    "scripts/aw_m03lb_yaghi_2024_patent_energy_source_residual.test.mjs": "5ac05412dca2915fda1a27561a97a440be4d14ac",
+    "docs/aw_m04ki_ingraham_2001_isotope_source_scope.json": "d76c926512fd30d060a0067c6300989d09889056",
+    "docs/AW_M04KI_INGRAHAM_2001_ISOTOPE_SOURCE_SCOPE.md": "f1aab59033cd02480bed9aef57d9a2f3743714bb",
+    "scripts/aw_m04ki_ingraham_2001_isotope_source_scope.test.mjs": "f116ac5b1776afb649698447c25e3527df83f465",
+    "docs/aw_g03oy_chou_2014_rice_transfer_scope.json": "8eae5cea063ecc83291422aa21d9a7f14e1758b9",
+    "docs/AW_G03OY_CHOU_2014_RICE_TRANSFER_SCOPE.md": "c93c9846c654bcf4cbcad5904f22b65a57c5b30e",
+    "scripts/aw_g03oy_chou_2014_rice_transfer_scope.test.mjs": "400da7676235336746b518f9220e2ea758975eea",
+    "docs/aw_g03oz_rivera_yabucoa_pasture_system_scope.json": "4b32e04b22d750a089a4ebb70bb773ed6bfe6fc5",
+    "docs/AW_G03OZ_RIVERA_YABUCOA_PASTURE_SYSTEM_SCOPE.md": "ed7871dc4fc3dc2f17d996539c8e17639c0a6de7",
+    "scripts/aw_g03oz_rivera_yabucoa_pasture_system_scope.test.mjs": "5d43391c2b2de4f1fc674090315ac12e0bd992a9"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -65318,6 +65598,19 @@
     "special_applied_agriculture": [
       "AW-G03OW",
       "AW-G03OX"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r277": {
+    "original_machine": [
+      "AW-M01KV",
+      "AW-M02KX",
+      "AW-M03LB",
+      "AW-M04KI"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03OY",
+      "AW-G03OZ"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
