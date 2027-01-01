@@ -1,0 +1,30 @@
+{
+  "id": "AW-M03KH",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Yang Zhong",
+  "source": "https://dspace.mit.edu/entities/publication/4cf12fce-c05e-499b-a82b-21a9eb86b0b2",
+  "publisher": "MIT PhD thesis February2025, handle1721.1/158799 indexed primary abstract",
+  "rights": "MIT repository lists CC BY-SA 4.0; source attributed, independent illustrative arithmetic only.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "source_dual_stage_count": 2,
+  "source_heat_reuse_from_stage1_to_stage2": true,
+  "source_single_pore_observation": true,
+  "related_existing_research": "related Zhong/Gang Chen dual-stage and technoeconomic research, not independent replication",
+  "synthetic_stage_demand_units": [
+    3,
+    3
+  ],
+  "synthetic_reusable_heat_units": 2,
+  "synthetic_no_recovery_input_units": 6,
+  "synthetic_with_recovery_input_units": 4,
+  "synthetic_thermal_input_reduction_fraction": 0.3333333333333333,
+  "measured_stage_heat_kwh": null,
+  "measured_water_l": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

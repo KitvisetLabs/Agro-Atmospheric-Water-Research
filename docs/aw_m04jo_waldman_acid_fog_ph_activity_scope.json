@@ -1,0 +1,29 @@
+{
+  "id": "AW-M04JO",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "J M Waldman, J W Munger, D J Jacob, R C Flagan, J J Morgan, M R Hoffmann",
+  "source": "https://pubmed.ncbi.nlm.nih.gov/17791587/",
+  "publisher": "Science218(4573):677–680 (1982), DOI10.1126/science.218.4573.677, primary author abstract",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "source_sites": 3,
+  "source_ph_range": [
+    2.2,
+    4
+  ],
+  "conditional_h_activity_ratio": 63.09573444801933,
+  "conditional_h_activity_molar_proxy": [
+    0.00630957344480193,
+    0.0001
+  ],
+  "actual_buffering_capacity": null,
+  "actual_treatment_dose": null,
+  "actual_tank_ph": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

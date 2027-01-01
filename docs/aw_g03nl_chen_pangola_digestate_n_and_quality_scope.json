@@ -1,0 +1,41 @@
+{
+  "id": "AW-G03NL",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "陳勃聿、田玉娟、張世融",
+  "source": "https://www.tlri.gov.tw/view.php?id=2309&subtheme=&theme=livestock_research",
+  "publisher": "Taiwan Livestock Research57(3):161–170 (2024), indexed official abstract",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "crop_species": [
+    "Digitaria decumbens",
+    "Acroceras macrum"
+  ],
+  "duration_years": 2,
+  "source_cycle_weeks": 10,
+  "source_soil_n_initial_percent": 0.08,
+  "source_soil_n_pangola_final_percent": 0.4,
+  "source_soil_n_nilegrass_final_percent": 0.3,
+  "conditional_soil_n_ratios": [
+    5,
+    3.75
+  ],
+  "pangola_apparent_n_recovery_percent": [
+    18.4,
+    29.7
+  ],
+  "nilegrass_apparent_n_recovery_percent": [
+    20.3,
+    34.1
+  ],
+  "source_pangola_winter_plant_nitrate_n_exceeded_ppm": 1000,
+  "source_plant_nitrate_not_water": true,
+  "actual_water_nutrient_loading": null,
+  "actual_qualified_irrigation_l": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

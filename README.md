@@ -2646,3 +2646,12 @@ Four original machine evidence packets and two additional agricultural service p
 - [AW-M04JN](docs/AW_M04JN_MUNGER_FOG_HMSA_ANALYTE_SCOPE.md) — original_machine; Science 231(4735):247–249 (1986), DOI10.1126/science.231.4735.247, author abstract; accepted null.
 - [AW-G03NI](docs/AW_G03NI_WU_DOUBLE_RICE_SEASON_REVERSAL_SCOPE.md) — special_applied_agriculture; PLOS ONE12(12):e0189280 (2017), primary article; accepted null.
 - [AW-G03NJ](docs/AW_G03NJ_AYR_PANGOLA_IRRIGATION_N_CONFOUND_SCOPE.md) — special_applied_agriculture; QDPI 1973–1974 annual report, printed p31 dairy research Ayr section; accepted null.
+
+### R257 — independent machine and applied agricultural source gates
+Four original machine source packets and two additional agricultural service packets; separate evidence and acceptance null. R163/R226 corrections and owner ethics links remain. R254 Buu pF/bar discrepancy and R255 retrieval hold remain. Ghoneim indexed Table8 W2 saving 19.15% versus recomputed 9.1544% visual verification held. Machine simulation and illustrative heat budget explicitly not measured.
+- [AW-M01KB](docs/AW_M01KB_NAMIB_FOG_EVENT_ANNUAL_SCOPE.md) — original_machine; FogQuest Namibia historical project reports, 2004 and 2009 updates; accepted null.
+- [AW-M02KD](docs/AW_M02KD_CECCATO_SIMULATED_TANK_TRANSFER_BOUNDARY.md) — original_machine; University of Padua undergraduate thesis November2023, primary section4.5.1–4.5.4,4.7 and abstract; accepted null.
+- [AW-M03KH](docs/AW_M03KH_ZHONG_THESIS_MULTISCALE_HEAT_RECOVERY_SCOPE.md) — original_machine; MIT PhD thesis February2025, handle1721.1/158799 indexed primary abstract; accepted null.
+- [AW-M04JO](docs/AW_M04JO_WALDMAN_ACID_FOG_PH_ACTIVITY_SCOPE.md) — original_machine; Science218(4573):677–680 (1982), DOI10.1126/science.218.4573.677, primary author abstract; accepted null.
+- [AW-G03NK](docs/AW_G03NK_GHONEIM_RICE_TABLE8_WATER_DISCREPANCY.md) — special_applied_agriculture; Journal of Plant Production, Mansoura University 11(1):7–16 (2020), indexed primary Table8 text, printed p14; accepted null.
+- [AW-G03NL](docs/AW_G03NL_CHEN_PANGOLA_DIGESTATE_N_AND_QUALITY_SCOPE.md) — special_applied_agriculture; Taiwan Livestock Research57(3):161–170 (2024), indexed official abstract; accepted null.
