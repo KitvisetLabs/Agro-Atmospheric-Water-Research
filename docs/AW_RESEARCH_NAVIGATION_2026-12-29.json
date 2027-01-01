@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "8aafdd44932fc373226d20c0c988dedd602e3533",
-  "coverage": "1503 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "4789e82083684a4e448439422168c45ea537a053",
+  "coverage": "1509 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -18679,6 +18679,84 @@
       ],
       "scripts": [
         "scripts/aw_g03nf_buu_pangola_pf_bar_discrepancy_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01JZ",
+      "program": "AW-M01",
+      "document": "docs/AW_M01JZ_ATITLAN_PILOT_SCALE_AND_CONTINUITY.md",
+      "records": [
+        "docs/aw_m01jz_atitlan_pilot_scale_and_continuity.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01jz_atitlan_pilot_scale_and_continuity.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02KB",
+      "program": "AW-M02",
+      "document": "docs/AW_M02KB_HABEEBULLAH_EVAPORATOR_MONTHLY_MODEL_SCOPE.md",
+      "records": [
+        "docs/aw_m02kb_habeebullah_evaporator_monthly_model_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02kb_habeebullah_evaporator_monthly_model_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03KF",
+      "program": "AW-M03",
+      "document": "docs/AW_M03KF_WILSON_THESIS_ACTIVE_PASSIVE_LIFETIME_SCOPE.md",
+      "records": [
+        "docs/aw_m03kf_wilson_thesis_active_passive_lifetime_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03kf_wilson_thesis_active_passive_lifetime_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04JM",
+      "program": "AW-M04",
+      "document": "docs/AW_M04JM_GORDON_CARACAS_TRACE_METAL_SCOPE.md",
+      "records": [
+        "docs/aw_m04jm_gordon_caracas_trace_metal_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04jm_gordon_caracas_trace_metal_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03NG",
+      "program": "AW-G03",
+      "document": "docs/AW_G03NG_HOSSAIN_RICE_CONVEYANCE_FIELD_CONTROL.md",
+      "records": [
+        "docs/aw_g03ng_hossain_rice_conveyance_field_control.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03ng_hossain_rice_conveyance_field_control.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03NH",
+      "program": "AW-G03",
+      "document": "docs/AW_G03NH_LIAO_PANGOLA_AGE_CONTROL_BUU_METHOD_HOLD.md",
+      "records": [
+        "docs/aw_g03nh_liao_pangola_age_control_buu_method_hold.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03nh_liao_pangola_age_control_buu_method_hold.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -53059,6 +53137,197 @@
         "actual_lcow"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01jz_atitlan_pilot_scale_and_continuity.json",
+      "blob": "7a88b42220c738aa42eba99ef51f634a4dc07b75",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "standard_collectors_installed",
+        "large_demonstrators_installed",
+        "large_collectors_explicitly_removed_2005",
+        "collector_site_altitude_m",
+        "lake_altitude_m",
+        "conditional_site_elevation_above_lake_m",
+        "conditional_large_removed_share_of_two",
+        "site_input_includes_occasional_rain",
+        "actual_fog_only_volume_l",
+        "actual_surviving_installation_count",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02kb_habeebullah_evaporator_monthly_model_scope.json",
+      "blob": "f3d0e1718b91d4979cc5903365b4817adb16ee01",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "model_estimated_monthly_water_kg_m2",
+        "months",
+        "conditional_calendar_days",
+        "conditional_daily_kg_m2",
+        "conditional_monthly_ratio",
+        "conditional_daily_ratio",
+        "area_definition_full_text",
+        "actual_extra_power_kwh",
+        "actual_treatment_cost",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03kf_wilson_thesis_active_passive_lifetime_scope.json",
+      "blob": "df952af7e999dacfee9f126ef538fbbca93b6957",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "related_existing_source",
+        "active_daily_output_strict_lower_l",
+        "strict_lower",
+        "conditional_equal_hour_average_lower_ml_h",
+        "passive_field_output_l",
+        "source_reports_sorbent_degradation_mitigation",
+        "quantified_lifetime_cycles",
+        "source_scope_active_passive_separate",
+        "actual_active_energy_kwh_l",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04jm_gordon_caracas_trace_metal_scope.json",
+      "blob": "2928960375e567ae02250e0f4a8dde376b0c23f8",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "locations",
+        "seasons",
+        "source_max_pb_mg_l",
+        "source_max_zn_mg_l",
+        "conditional_ug_l",
+        "mean_ph_range",
+        "min_ph",
+        "max_fog_precip_ion_concentration_ratio",
+        "paired_metal_sample_identity",
+        "actual_tank_treatment_removal",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03ng_hossain_rice_conveyance_field_control.json",
+      "blob": "f103d2b55e9fd3a65c13867ff9693f474c992b26",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "distance_m",
+        "conveyance_loss_l_s_per_100m",
+        "ratio_reduction_from_rounded",
+        "reported_conveyance_loss_reduction_percent",
+        "reported_awd_only_field_saving_percent",
+        "reported_combined_saving_percent",
+        "source_water_productivity_kg_m3",
+        "conditional_productivity_ratio",
+        "conditional_water_l_kg",
+        "actual_local_pipe_loss",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03nh_liao_pangola_age_control_buu_method_hold.json",
+      "blob": "248855f80ef3422b360ab2c5a692d5f1c648d1d6",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "plot_area_m2",
+        "replicates",
+        "genotype",
+        "spring_age_weeks",
+        "spring_dry_yield_kg_m2",
+        "conditional_dry_yield_kg_rai",
+        "summer_age_weeks",
+        "summer_dry_yield_kg_m2",
+        "conditional_summer_kg_rai",
+        "buu_source",
+        "buu_primary_abstract_reverified",
+        "buu_full_methods_retrieved",
+        "buu_full_table_retrieved",
+        "buu_pf_standard_kpa",
+        "buu_printed_magnitude_kpa",
+        "actual_setpoint",
+        "actual_irrigation_l",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -57579,7 +57848,25 @@
     "scripts/aw_g03ne_natarajan_rice_demonstration_water_scope.test.mjs": "bac88630a018b5adc3f3b38b74f940da73782a15",
     "docs/aw_g03nf_buu_pangola_pf_bar_discrepancy_scope.json": "74bab1d9be6cd9e1b904b6e0a9821a3fcda68d8d",
     "docs/AW_G03NF_BUU_PANGOLA_PF_BAR_DISCREPANCY_SCOPE.md": "70ebc4f17eec61543cbeabe022c29ba46a228387",
-    "scripts/aw_g03nf_buu_pangola_pf_bar_discrepancy_scope.test.mjs": "17a22b6f00a8bcba6be1fee774302903a7d01061"
+    "scripts/aw_g03nf_buu_pangola_pf_bar_discrepancy_scope.test.mjs": "17a22b6f00a8bcba6be1fee774302903a7d01061",
+    "docs/aw_m01jz_atitlan_pilot_scale_and_continuity.json": "7a88b42220c738aa42eba99ef51f634a4dc07b75",
+    "docs/AW_M01JZ_ATITLAN_PILOT_SCALE_AND_CONTINUITY.md": "8ebbc13379cb6d693ffc9c3e0a6dffd74fd25349",
+    "scripts/aw_m01jz_atitlan_pilot_scale_and_continuity.test.mjs": "b994689682c5592a3e98edfc5ba9360f775d787e",
+    "docs/aw_m02kb_habeebullah_evaporator_monthly_model_scope.json": "f3d0e1718b91d4979cc5903365b4817adb16ee01",
+    "docs/AW_M02KB_HABEEBULLAH_EVAPORATOR_MONTHLY_MODEL_SCOPE.md": "31aebefd1cb18f6f277ddf9cbf0dc543e2c5f0c4",
+    "scripts/aw_m02kb_habeebullah_evaporator_monthly_model_scope.test.mjs": "c2b46da2fba8ef5e6bb5fb336cbf2f7b8b2a547d",
+    "docs/aw_m03kf_wilson_thesis_active_passive_lifetime_scope.json": "df952af7e999dacfee9f126ef538fbbca93b6957",
+    "docs/AW_M03KF_WILSON_THESIS_ACTIVE_PASSIVE_LIFETIME_SCOPE.md": "4e30ca0b32b3b90baac0a04ac1b1df8649c80738",
+    "scripts/aw_m03kf_wilson_thesis_active_passive_lifetime_scope.test.mjs": "c4e3ccdf263bf489096b3621eacfa07db1cd1f14",
+    "docs/aw_m04jm_gordon_caracas_trace_metal_scope.json": "2928960375e567ae02250e0f4a8dde376b0c23f8",
+    "docs/AW_M04JM_GORDON_CARACAS_TRACE_METAL_SCOPE.md": "4ee31d1f75b949f37b30becccd2eebc3163807f5",
+    "scripts/aw_m04jm_gordon_caracas_trace_metal_scope.test.mjs": "5ee38ddc0593a1d83ea7fd685cb7764df829a2d4",
+    "docs/aw_g03ng_hossain_rice_conveyance_field_control.json": "f103d2b55e9fd3a65c13867ff9693f474c992b26",
+    "docs/AW_G03NG_HOSSAIN_RICE_CONVEYANCE_FIELD_CONTROL.md": "ed72af1de1e295d290e68639ebb6da7c587f1fdf",
+    "scripts/aw_g03ng_hossain_rice_conveyance_field_control.test.mjs": "39717b9f1e538cc65711b80c3695820380bb749b",
+    "docs/aw_g03nh_liao_pangola_age_control_buu_method_hold.json": "248855f80ef3422b360ab2c5a692d5f1c648d1d6",
+    "docs/AW_G03NH_LIAO_PANGOLA_AGE_CONTROL_BUU_METHOD_HOLD.md": "424f92a57eaa24995a6534e088f67babe150e22d",
+    "scripts/aw_g03nh_liao_pangola_age_control_buu_method_hold.test.mjs": "62003312d86d4ee47dced636319b17ec024bb026"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -58987,6 +59274,19 @@
     "special_applied_agriculture": [
       "AW-G03NE",
       "AW-G03NF"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r255": {
+    "original_machine": [
+      "AW-M01JZ",
+      "AW-M02KB",
+      "AW-M03KF",
+      "AW-M04JM"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03NG",
+      "AW-G03NH"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
