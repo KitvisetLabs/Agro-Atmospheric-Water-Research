@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "7f858c931872fc5d03dc84b0fa778fb6cd5b49a4",
-  "coverage": "1623 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "332f05104ea8a13b2bcbd3a6ae5194391e37dd32",
+  "coverage": "1629 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -20239,6 +20239,84 @@
       ],
       "scripts": [
         "scripts/aw_g03ot_caro_costas_1972_grazing_denominator.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01KT",
+      "program": "AW-M01",
+      "document": "docs/AW_M01KT_MILETA_2001_CROATIA_WINDOW.md",
+      "records": [
+        "docs/aw_m01kt_mileta_2001_croatia_window.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01kt_mileta_2001_croatia_window.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02KV",
+      "program": "AW-M02",
+      "document": "docs/AW_M02KV_LEDERMUELLER_2025_POWER_UNIT_HOLD.md",
+      "records": [
+        "docs/aw_m02kv_ledermueller_2025_power_unit_hold.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02kv_ledermueller_2025_power_unit_hold.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03KZ",
+      "program": "AW-M03",
+      "document": "docs/AW_M03KZ_SHAHZAD_XU_2024_RECOVERED_HEAT.md",
+      "records": [
+        "docs/aw_m03kz_shahzad_xu_2024_recovered_heat.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03kz_shahzad_xu_2024_recovered_heat.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04KG",
+      "program": "AW-M04",
+      "document": "docs/AW_M04KG_KIM_2019_ORGANIC_CHEMISTRY_RATIO.md",
+      "records": [
+        "docs/aw_m04kg_kim_2019_organic_chemistry_ratio.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04kg_kim_2019_organic_chemistry_ratio.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03OU",
+      "program": "AW-G03",
+      "document": "docs/AW_G03OU_DITTMAR_2010_RICE_SOIL_WATER_FACTORIAL.md",
+      "records": [
+        "docs/aw_g03ou_dittmar_2010_rice_soil_water_factorial.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03ou_dittmar_2010_rice_soil_water_factorial.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03OV",
+      "program": "AW-G03",
+      "document": "docs/AW_G03OV_FUKUMOTO_2003_MEALANI_SITE_INTERVAL.md",
+      "records": [
+        "docs/aw_g03ov_fukumoto_2003_mealani_site_interval.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03ov_fukumoto_2003_mealani_site_interval.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -58185,6 +58263,185 @@
         "actual_lcow"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01kt_mileta_2001_croatia_window.json",
+      "blob": "ec6e558c1100b31e88ece60bccaedb3662fc1614",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "reported_sfc_total_l_m2",
+        "window_calendar_days",
+        "conditional_calendar_avg_l_m2_day",
+        "all_day_max_l_m2_day",
+        "rainless_day_max_l_m2_day",
+        "conditional_max_ratio",
+        "actual_fog_only_total",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02kv_ledermueller_2025_power_unit_hold.json",
+      "blob": "616df959a7c352067e980aa94e782e7d61b0fd21",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "printed_threshold_w_per_l",
+        "printed_unit",
+        "synthetic_p_kw",
+        "synthetic_water_l",
+        "synthetic_windows_h",
+        "synthetic_specific_energy_kwh_l",
+        "actual_duration_h",
+        "actual_specific_energy",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03kz_shahzad_xu_2024_recovered_heat.json",
+      "blob": "024c8d49622850ce026219bd0600b49289028b2c",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "synthetic_regeneration_required_kwh_th",
+        "synthetic_adsorption_heat_kwh_th",
+        "synthetic_sink_heat_kwh_th",
+        "synthetic_overlap_kwh_th",
+        "synthetic_naive_extra_heat_kwh_th",
+        "synthetic_nonoverlap_extra_heat_kwh_th",
+        "actual_heat_recovery",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04kg_kim_2019_organic_chemistry_ratio.json",
+      "blob": "ee49ec47ffa91aaba89545b536107401070d5af1",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "source_fog_organic_o_c_ratio",
+        "source_organic_n_c_ratio_factor_approx",
+        "source_spectral_r_squared_lower_bound",
+        "synthetic_carbon_mol",
+        "synthetic_o_mol",
+        "synthetic_ooa_nc_ratio",
+        "synthetic_foa_nc_ratio",
+        "actual_dissolved_concentration",
+        "suau_original_lab_record",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03ou_dittmar_2010_rice_soil_water_factorial.json",
+      "blob": "c17d6cfd8e841d628e300b15dd3e4f7bb22e8774",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "field_harvest_years",
+        "synthetic_yield_as_index",
+        "synthetic_water_contrast_low_soil",
+        "synthetic_water_contrast_high_soil",
+        "synthetic_interaction",
+        "actual_grain_as_concentration",
+        "same_lineage",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03ov_fukumoto_2003_mealani_site_interval.json",
+      "blob": "26ef498c643391e89d08333ccdca236df0cf27ef",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "mealani_4week_lb_acre",
+        "waimanalo_4week_lb_acre",
+        "mealani_12week_lb_acre",
+        "waimanalo_12week_lb_acre",
+        "conditional_site_ratio_4week",
+        "conditional_site_ratio_12week",
+        "conditional_waimanalo_weekly_4week",
+        "conditional_waimanalo_weekly_12week",
+        "actual_pangola_water_demand",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -63065,7 +63322,25 @@
     "scripts/aw_g03os_dittmar_2010_soil_stock_balance.test.mjs": "43619c5eeb6063e5cfcdb71c87ba85ebd426eda4",
     "docs/aw_g03ot_caro_costas_1972_grazing_denominator.json": "ed39e47b01aead55056ba368748a2165b23f326f",
     "docs/AW_G03OT_CARO_COSTAS_1972_GRAZING_DENOMINATOR.md": "3f3ca6ac74a4a14c2cc3b96d1e5677817331b2c2",
-    "scripts/aw_g03ot_caro_costas_1972_grazing_denominator.test.mjs": "d67e53879be69b3df3357cd9e0d8709a57124131"
+    "scripts/aw_g03ot_caro_costas_1972_grazing_denominator.test.mjs": "d67e53879be69b3df3357cd9e0d8709a57124131",
+    "docs/aw_m01kt_mileta_2001_croatia_window.json": "ec6e558c1100b31e88ece60bccaedb3662fc1614",
+    "docs/AW_M01KT_MILETA_2001_CROATIA_WINDOW.md": "664bdbb344e4f516c3c87eed52edf9613048f089",
+    "scripts/aw_m01kt_mileta_2001_croatia_window.test.mjs": "20607f3107b1cbd79fade529def5e7bf0b6cf35f",
+    "docs/aw_m02kv_ledermueller_2025_power_unit_hold.json": "616df959a7c352067e980aa94e782e7d61b0fd21",
+    "docs/AW_M02KV_LEDERMUELLER_2025_POWER_UNIT_HOLD.md": "57f40bd1f2e5a5f8c7c7eec6a0ab8cb215a7a874",
+    "scripts/aw_m02kv_ledermueller_2025_power_unit_hold.test.mjs": "8c595b3bd2a65f3faebbd5ab27baed57449eec84",
+    "docs/aw_m03kz_shahzad_xu_2024_recovered_heat.json": "024c8d49622850ce026219bd0600b49289028b2c",
+    "docs/AW_M03KZ_SHAHZAD_XU_2024_RECOVERED_HEAT.md": "1ee8365c3ada51681caad3e8ce0ad8baec6d1a21",
+    "scripts/aw_m03kz_shahzad_xu_2024_recovered_heat.test.mjs": "512bd758272dc7485397f04e1cfb570543d5343e",
+    "docs/aw_m04kg_kim_2019_organic_chemistry_ratio.json": "ee49ec47ffa91aaba89545b536107401070d5af1",
+    "docs/AW_M04KG_KIM_2019_ORGANIC_CHEMISTRY_RATIO.md": "54154979aa48884665d4dd6167e55ed45a27a3e8",
+    "scripts/aw_m04kg_kim_2019_organic_chemistry_ratio.test.mjs": "b1f20cf500d73c4661cd871615381dd4d71f1fe1",
+    "docs/aw_g03ou_dittmar_2010_rice_soil_water_factorial.json": "c17d6cfd8e841d628e300b15dd3e4f7bb22e8774",
+    "docs/AW_G03OU_DITTMAR_2010_RICE_SOIL_WATER_FACTORIAL.md": "6880c25847e0ba89475a2d0b42fb0ed1f8784e8d",
+    "scripts/aw_g03ou_dittmar_2010_rice_soil_water_factorial.test.mjs": "65c623c1fe34ad46ada3b69f0ed2cfce3f98aa8a",
+    "docs/aw_g03ov_fukumoto_2003_mealani_site_interval.json": "26ef498c643391e89d08333ccdca236df0cf27ef",
+    "docs/AW_G03OV_FUKUMOTO_2003_MEALANI_SITE_INTERVAL.md": "7ec9390ee1c4b2e366e5923638fe36bbabde9557",
+    "scripts/aw_g03ov_fukumoto_2003_mealani_site_interval.test.mjs": "a111df1ee6efe8d5533bf8922f535bbf13065889"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -64733,6 +65008,19 @@
     "special_applied_agriculture": [
       "AW-G03OS",
       "AW-G03OT"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r275": {
+    "original_machine": [
+      "AW-M01KT",
+      "AW-M02KV",
+      "AW-M03KZ",
+      "AW-M04KG"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03OU",
+      "AW-G03OV"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
