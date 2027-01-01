@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "fa9a1fbdbb2b4f7ce66d0d4bf7545460dcce133f",
-  "coverage": "1407 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "a621353c74b958291355dffb8a6b9592d1fffe40",
+  "coverage": "1413 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -17431,6 +17431,84 @@
       ],
       "scripts": [
         "scripts/aw_g03lz_wilson_pangola_pasture_water_competing_service.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01JJ",
+      "program": "AW-M01",
+      "document": "docs/AW_M01JJ_nepal_kalpokhari_peak_storage_failure.md",
+      "records": [
+        "docs/aw_m01jj_nepal_kalpokhari_peak_storage_failure.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01jj_nepal_kalpokhari_peak_storage_failure.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02JL",
+      "program": "AW-M02",
+      "document": "docs/AW_M02JL_malaysia_amh_entrant_prototype_denominator.md",
+      "records": [
+        "docs/aw_m02jl_malaysia_amh_entrant_prototype_denominator.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02jl_malaysia_amh_entrant_prototype_denominator.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03JP",
+      "program": "AW-M03",
+      "document": "docs/AW_M03JP_karbala_flat_plate_matched_desiccant.md",
+      "records": [
+        "docs/aw_m03jp_karbala_flat_plate_matched_desiccant.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03jp_karbala_flat_plate_matched_desiccant.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04IW",
+      "program": "AW-M04",
+      "document": "docs/AW_M04IW_hachmantai_ion_particle_cohort_subset.md",
+      "records": [
+        "docs/aw_m04iw_hachmantai_ion_particle_cohort_subset.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04iw_hachmantai_ion_particle_cohort_subset.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03MA",
+      "program": "AW-G03",
+      "document": "docs/AW_G03MA_philrice_wetseeded_water_denominator.md",
+      "records": [
+        "docs/aw_g03ma_philrice_wetseeded_water_denominator.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03ma_philrice_wetseeded_water_denominator.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03MB",
+      "program": "AW-G03",
+      "document": "docs/AW_G03MB_pangola_regrowth_quality_service_hold.md",
+      "records": [
+        "docs/aw_g03mb_pangola_regrowth_quality_service_hold.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03mb_pangola_regrowth_quality_service_hold.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -49237,6 +49315,157 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01jj_nepal_kalpokhari_peak_storage_failure.json",
+      "blob": "d2ccab24e94b3b4bef0706ed27c9cf1b86aca01b",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "mesh_m2",
+        "peak_l_day",
+        "collection_tank_l",
+        "reservoir_l",
+        "projected_annual_l",
+        "peak_l_m2_day",
+        "reservoir_peak_days",
+        "full_year_delivery_l",
+        "local_accepted_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02jl_malaysia_amh_entrant_prototype_denominator.json",
+      "blob": "6f7c1c1cd6179ad7b671f2b58a952b31c7356ca9",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "gross_ml_day",
+        "gross_l_day",
+        "calendar_rate_ml_h",
+        "conditional_30day_l",
+        "wall_kwh",
+        "certification",
+        "local_accepted_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03jp_karbala_flat_plate_matched_desiccant.json",
+      "blob": "6ea98c6d7af941a9f0c6cf5c899e8b929855d45e",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "with_plate_l_m2_day",
+        "without_plate_l_m2_day",
+        "relative_gain",
+        "sorbent_order",
+        "wall_kwh",
+        "local_accepted_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04iw_hachmantai_ion_particle_cohort_subset.json",
+      "blob": "3597552b41ec0fed8919964b710930f21e2d4cc8",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "particle_n",
+        "ionic_n",
+        "ph",
+        "particle_total",
+        "ionic_total",
+        "ratio_h_activity_II_IV",
+        "potable",
+        "local_accepted_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03ma_philrice_wetseeded_water_denominator.json",
+      "blob": "3f346423b84c97ed6eda540464e3cedbbc04a007",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "cf_wp_kg_m3",
+        "awd_wp_kg_m3",
+        "wp_gain",
+        "wp_scope",
+        "cf_yield_t_ha",
+        "awd_yield_t_ha",
+        "rain_table_mm",
+        "rain_prose_mm",
+        "local_delivery_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03mb_pangola_regrowth_quality_service_hold.json",
+      "blob": "ea9ff75464868f483ca8a95cdfabedc6f53ca5c1",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "regrowth_days",
+        "cp_range_g_kg",
+        "adf_range_g_kg",
+        "dm_intake_start_end_g_kg_metabolic",
+        "digestibility_start_end",
+        "dm_intake_end_ratio",
+        "digestibility_change_pp",
+        "annual_site_rain_mm",
+        "crop_irrigation_l",
+        "local_delivery_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -53469,7 +53698,25 @@
     "scripts/aw_g03ly_sot_rice_soil_column_table3_scope.test.mjs": "8bdeb235e4fdee403b45d1cf12151ee0337b9b13",
     "docs/aw_g03lz_wilson_pangola_pasture_water_competing_service.json": "7764bc80b951e21401e44bb2483ada284e646a58",
     "docs/AW_G03LZ_WILSON_PANGOLA_PASTURE_WATER_COMPETING_SERVICE.md": "c010d7bbe45a58a42f43bf8f751f191a4beacc05",
-    "scripts/aw_g03lz_wilson_pangola_pasture_water_competing_service.test.mjs": "78ccea3265f27ead6d4efa2bd3955b8603ca8940"
+    "scripts/aw_g03lz_wilson_pangola_pasture_water_competing_service.test.mjs": "78ccea3265f27ead6d4efa2bd3955b8603ca8940",
+    "docs/aw_m01jj_nepal_kalpokhari_peak_storage_failure.json": "d2ccab24e94b3b4bef0706ed27c9cf1b86aca01b",
+    "docs/AW_M01JJ_nepal_kalpokhari_peak_storage_failure.md": "dea5f806d0b197b7baa65af5b7a4e3793b166206",
+    "scripts/aw_m01jj_nepal_kalpokhari_peak_storage_failure.test.mjs": "4a1ea5dfe9af132d768657aca447745bbd1156fe",
+    "docs/aw_m02jl_malaysia_amh_entrant_prototype_denominator.json": "6f7c1c1cd6179ad7b671f2b58a952b31c7356ca9",
+    "docs/AW_M02JL_malaysia_amh_entrant_prototype_denominator.md": "f6d4bd5ef8600a2cf23fcc22434eeafbd1de26d1",
+    "scripts/aw_m02jl_malaysia_amh_entrant_prototype_denominator.test.mjs": "715c948ee61ee4ae2f729da1cc11225e887e07e6",
+    "docs/aw_m03jp_karbala_flat_plate_matched_desiccant.json": "6ea98c6d7af941a9f0c6cf5c899e8b929855d45e",
+    "docs/AW_M03JP_karbala_flat_plate_matched_desiccant.md": "c2fc733ea330b9248786f047a51a4afd64bf8488",
+    "scripts/aw_m03jp_karbala_flat_plate_matched_desiccant.test.mjs": "6ceb85f1153190e49204058c7ed06f63d593e723",
+    "docs/aw_m04iw_hachmantai_ion_particle_cohort_subset.json": "3597552b41ec0fed8919964b710930f21e2d4cc8",
+    "docs/AW_M04IW_hachmantai_ion_particle_cohort_subset.md": "44cf5e5f49148f2d16629e87ee9b3be8326ad340",
+    "scripts/aw_m04iw_hachmantai_ion_particle_cohort_subset.test.mjs": "a3cfbc236282e69d98af801c794b802c451fd001",
+    "docs/aw_g03ma_philrice_wetseeded_water_denominator.json": "3f346423b84c97ed6eda540464e3cedbbc04a007",
+    "docs/AW_G03MA_philrice_wetseeded_water_denominator.md": "d0ff03bf7d9581f27f0d14fe386fd01342f00a4b",
+    "scripts/aw_g03ma_philrice_wetseeded_water_denominator.test.mjs": "2c5838b3e427c30426a067253168e28a7bcc624e",
+    "docs/aw_g03mb_pangola_regrowth_quality_service_hold.json": "ea9ff75464868f483ca8a95cdfabedc6f53ca5c1",
+    "docs/AW_G03MB_pangola_regrowth_quality_service_hold.md": "58d956f5af589f8aa5d1ce3e6d4a619a532aa6f8",
+    "scripts/aw_g03mb_pangola_regrowth_quality_service_hold.test.mjs": "047f290c765c90349da6e48a68d5394e92621aa9"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -54669,6 +54916,19 @@
     "special_applied_agriculture": [
       "AW-G03LY",
       "AW-G03LZ"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r239": {
+    "original_machine": [
+      "AW-M01JJ",
+      "AW-M02JL",
+      "AW-M03JP",
+      "AW-M04IW"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03MA",
+      "AW-G03MB"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
