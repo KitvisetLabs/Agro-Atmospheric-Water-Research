@@ -1,0 +1,19 @@
+{
+  "id": "AW-G03LK",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Theerayut Toojinda, Rice Science Center, Kasetsart University",
+  "source": "https://dna.kps.ku.ac.th/en/research/articles/drought-tolerant-rice-thailand",
+  "publisher": "Drought-Tolerant Rice Research in Thailand Chapter1, line-source sprinkler and screening methodology",
+  "rights": "Citation and independently derived factual arithmetic only; redistribution rights unverified.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "catch_can_diameter_cm": 10,
+  "catch_can_height_cm": 12,
+  "conditional_opening_cm2": 78.53981633974483,
+  "example_catch_ml": 10,
+  "conditional_depth_mm": 1.2732395447351628,
+  "conditional_field_equivalent_l_rai": 2037.1832715762603,
+  "actual_field_depth_mm": null,
+  "accepted": null
+}

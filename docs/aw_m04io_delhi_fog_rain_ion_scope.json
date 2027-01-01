@@ -1,0 +1,21 @@
+{
+  "id": "AW-M04IO",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Rahul Sheoran, Umesh Chandra Dumka, Hulivahana Nagaraju Sowmya, Deewan Singh Bisht, Atul Kumar Srivastava, Suresh Tiwari, Shiv Dev Attri and Philip Karl Hopke",
+  "source": "https://doi.org/10.5572/ajae.2021.092",
+  "publisher": "Asian Journal of Atmospheric Environment 16:2021092 (2022), posted Nov2023",
+  "rights": "Citation and independently derived factual arithmetic only; redistribution rights unverified.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "fog_tmic_ueq_l": 5738,
+  "nonmonsoon_rain_tmic_ueq_l": 814,
+  "conditional_ratio": 7.049140049140049,
+  "conditional_difference_ueq_l": 4924,
+  "fog_anion_fraction": 0.2,
+  "fog_cation_fraction": 0.8,
+  "conditional_anion_ueq_l": 1147.6,
+  "conditional_cation_ueq_l": 4590.4,
+  "local_tank": null,
+  "accepted": null
+}

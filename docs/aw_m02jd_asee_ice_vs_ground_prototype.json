@@ -1,0 +1,21 @@
+{
+  "id": "AW-M02JD",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Karim Altaii and Brian Tang",
+  "source": "https://peer.asee.org/board-133-the-design-implementation-and-lessons-learned-of-an-atmospheric-water-generator-device.pdf#page=1",
+  "publisher": "ASEE 2023, paper37512, abstract",
+  "rights": "Citation and independently derived factual arithmetic only; redistribution rights unverified.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "model_l_h": 1.7,
+  "model_soil_c": 18,
+  "measured_ice_l_h": 0.45,
+  "air_c": 28.3,
+  "ice_proxy_c": 20.2,
+  "conditional_rate_ratio": 0.2647058823529412,
+  "nominal_temperature_difference_c": 8.100000000000001,
+  "matched_test": null,
+  "actual_ground_performance": null,
+  "accepted": null
+}

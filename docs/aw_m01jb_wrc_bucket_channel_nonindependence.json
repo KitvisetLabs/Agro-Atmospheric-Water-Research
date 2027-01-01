@@ -1,0 +1,32 @@
+{
+  "id": "AW-M01JB",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "J. Olivier and J. van Heerden",
+  "source": "https://www.wrc.org.za/wp-content/uploads/mdocs/902-1-02.pdf",
+  "publisher": "WRC Report 902/1/02 (February 2003), printed pp17–19, Fig9",
+  "rights": "Citation and independently derived factual arithmetic only; redistribution rights unverified.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "tip_l": 1.1,
+  "channel_intervals": [
+    10,
+    20
+  ],
+  "channel_nominal_l": [
+    11,
+    22
+  ],
+  "illustrative_true_tips": 40,
+  "channel_events": [
+    4,
+    2
+  ],
+  "channel_reconstructed_l": [
+    44,
+    44
+  ],
+  "naive_double_count_l": 88,
+  "actual_unrecorded_water": null,
+  "accepted": null
+}

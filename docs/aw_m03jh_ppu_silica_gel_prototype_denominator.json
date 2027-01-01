@@ -1,0 +1,21 @@
+{
+  "id": "AW-M03JH",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Omar Nazzal, Micheal Hussary, Mohamad Hababeh and Afif Hasan",
+  "source": "https://scholar.ppu.edu/items/1d70f058-bc46-481e-a792-9e31f400e480/full",
+  "publisher": "Palestine Polytechnic University ENG4PAL 2025 working paper, pp359–362 abstract",
+  "rights": "Citation and independently derived factual arithmetic only; redistribution rights unverified.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "cycles_day": 8,
+  "prototype_ml_day": 355.2,
+  "sorbent_ml_kg_day": 142,
+  "goal_ml_day": 1000,
+  "conditional_ml_cycle": 44.4,
+  "conditional_sorbent_kg": 2.501408450704225,
+  "goal_fraction": 0.3552,
+  "actual_sorbent_kg": null,
+  "measured_wall_kwh": null,
+  "accepted": null
+}

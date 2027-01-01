@@ -2738,3 +2738,12 @@ Four original machine evidence packets and two additional agricultural service p
 - [AW-M04IN](docs/AW_M04IN_BEEM_CLOUD_SAMPLE_SCOPE.md) — original_machine; FOGDEW 2010 conference primary author report, 1 page; accepted null.
 - [AW-G03LI](docs/AW_G03LI_AYUTTHAYA_RICE_SEASONAL_BASELINE.md) — special_applied_agriculture; European Journal of Agronomy 107 (2019), publisher abstract and Mahidol institutional author record; accepted null.
 - [AW-G03LJ](docs/AW_G03LJ_PRETORIA_DIGITARIA_TAXON_DDM.md) — special_applied_agriculture; Water Research Commission 2002, Part2 tables8–10 printed pp48–49; accepted null.
+
+### R231 — independent machine and applied agricultural source gates
+Four original machine evidence packets and two additional agricultural service packets, no duplication; separate evidence and acceptance null. R163/R226 corrections and all owner ethical links remain.
+- [AW-M01JB](docs/AW_M01JB_WRC_BUCKET_CHANNEL_NONINDEPENDENCE.md) — original_machine; WRC Report 902/1/02 (February 2003), printed pp17–19, Fig9; accepted null.
+- [AW-M02JD](docs/AW_M02JD_ASEE_ICE_VS_GROUND_PROTOTYPE.md) — original_machine; ASEE 2023, paper37512, abstract; accepted null.
+- [AW-M03JH](docs/AW_M03JH_PPU_SILICA_GEL_PROTOTYPE_DENOMINATOR.md) — original_machine; Palestine Polytechnic University ENG4PAL 2025 working paper, pp359–362 abstract; accepted null.
+- [AW-M04IO](docs/AW_M04IO_DELHI_FOG_RAIN_ION_SCOPE.md) — original_machine; Asian Journal of Atmospheric Environment 16:2021092 (2022), posted Nov2023; accepted null.
+- [AW-G03LK](docs/AW_G03LK_KU_RICE_CATCH_CAN_SCOPE.md) — special_applied_agriculture; Drought-Tolerant Rice Research in Thailand Chapter1, line-source sprinkler and screening methodology; accepted null.
+- [AW-G03LL](docs/AW_G03LL_JONES_PANGOLA_FLOOD_IRRIGATION_YIELD_SCOPE.md) — special_applied_agriculture; Tropical Grasslands 40 (2006) pp1–13, methods p2 and results p3; accepted null.

@@ -1,0 +1,23 @@
+{
+  "id": "AW-G03LL",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "R.J. Jones and R.P. LeFeuvre",
+  "source": "https://www.tropicalgrasslands.info/public/journals/4/Historic/Tropical%20Grasslands%20Journal%20archive/PDFs/Vol_40_2006/Vol_40_01_2006_pp01_13.pdf#page=2",
+  "publisher": "Tropical Grasslands 40 (2006) pp1–13, methods p2 and results p3",
+  "rights": "Citation and independently derived factual arithmetic only; redistribution rights unverified.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "paddocks": 12,
+  "occasions": 17,
+  "quadrats_per_paddock": 10,
+  "quadrat_m2": 0.5,
+  "conditional_quadrat_events": 2040,
+  "conditional_sampling_m2_events": 1020,
+  "high_presentation_kg_ha": 6300,
+  "low_presentation_kg_ha": 754,
+  "conditional_presentation_ratio": 8.355437665782494,
+  "actual_irrigation_m3": null,
+  "actual_awg_service": null,
+  "accepted": null
+}
