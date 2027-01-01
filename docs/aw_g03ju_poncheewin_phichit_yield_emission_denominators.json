@@ -1,0 +1,33 @@
+{
+  "id": "AW-G03JU",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Wasin Poncheewin et al. (BIOTEC/NSTDA, KU, RMUTL and BAAC)",
+  "source": "https://events.thailandricehub.org/icrf2026/abstract-poster-session?id=94&layout=abstract&view=program",
+  "publisher": "ICRF2026 Bangkok PS2-07, preliminary primary conference abstract, 23–24 Nov 2026",
+  "rights": "Factual paraphrase and original arithmetic only; reuse license not confirmed.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "area_rai": 22.75,
+  "area_ha": 3.64,
+  "sites": [
+    {
+      "name": "Sam Ngam",
+      "awd_kg_rai": 989,
+      "cf_kg_rai": 1009,
+      "awd_co2e_kg_paddy": 1.14,
+      "cf_co2e_kg_paddy": 2.06,
+      "printed_ch4_reduction_pct": 46
+    },
+    {
+      "name": "Wachirabarami",
+      "awd_kg_rai": 1154,
+      "cf_kg_rai": 1195,
+      "awd_co2e_kg_paddy": 0.59,
+      "cf_co2e_kg_paddy": 1.79,
+      "printed_ch4_reduction_pct": 68
+    }
+  ],
+  "water_volume": null,
+  "accepted": null
+}

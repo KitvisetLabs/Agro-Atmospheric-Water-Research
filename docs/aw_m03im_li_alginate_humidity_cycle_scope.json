@@ -1,0 +1,18 @@
+{
+  "id": "AW-M03IM",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Mengjie Li, Xiong-Fei Zhang, Mingze Tang, Meili Ding and Jianfeng Yao",
+  "source": "https://doi.org/10.1016/j.jece.2026.123984",
+  "publisher": "Journal of Environmental Chemical Engineering 14(5):123984 (2026), publisher abstract",
+  "rights": "Factual paraphrase and original arithmetic only; reuse license not confirmed.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "uptake_g_g_at_90": 3.55,
+  "uptake_g_g_at_30": 0.76,
+  "ratio": 4.671052631578947,
+  "release_within_h": 2,
+  "cycles_reported": 10,
+  "condensed_tank_g_g": null,
+  "accepted": null
+}

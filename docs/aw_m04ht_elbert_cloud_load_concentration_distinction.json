@@ -1,0 +1,27 @@
+{
+  "id": "AW-M04HT",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "W. Elbert, M. R. Hoffmann, M. Krämer, G. Schmitt and M. O. Andreae",
+  "source": "https://doi.org/10.1016/S1352-2310(99)00351-9",
+  "publisher": "Atmospheric Environment 34(7):1109–1122 (2000), author institution abstract and publisher introduction",
+  "rights": "Factual paraphrase and original arithmetic only; reuse license not confirmed.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "marine_ions": 3,
+  "continental_ions": 5,
+  "common_ions": 3,
+  "synthetic": [
+    {
+      "lwc_kg_m3": 0.0001,
+      "solute_mol_kg": 0.001
+    },
+    {
+      "lwc_kg_m3": 0.0002,
+      "solute_mol_kg": 0.0005
+    }
+  ],
+  "synthetic_load_mol_m3": 1e-7,
+  "actual_concentration": null,
+  "accepted": null
+}

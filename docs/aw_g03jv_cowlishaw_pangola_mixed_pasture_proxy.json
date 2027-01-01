@@ -1,0 +1,23 @@
+{
+  "id": "AW-G03JV",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "S. J. Cowlishaw and K. A. E. Archibald",
+  "source": "https://journals.sta.uwi.edu/ojs/index.php/ta/article/view/3421",
+  "publisher": "Tropical Agriculture 49(4):305–310 (1972), journal indexed primary abstract",
+  "rights": "Factual paraphrase and original arithmetic only; reuse license not confirmed.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "calves": 24,
+  "area_ha": 1.94,
+  "days": 180,
+  "pangola_fraction": [
+    0.7,
+    0.75
+  ],
+  "herbage_cut_kg_calf_day": 4.5,
+  "marker_kg_calf_day_trial2": 5.2,
+  "estimated_consumed_fraction": 0.4,
+  "applied_water_l": null,
+  "accepted": null
+}
