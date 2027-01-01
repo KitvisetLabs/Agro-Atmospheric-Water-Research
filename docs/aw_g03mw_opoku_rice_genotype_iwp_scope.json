@@ -1,0 +1,30 @@
+{
+  "id": "AW-G03MW",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Vincent Agyemang Opoku, Stephen Yeboah, Patricia Amankwaa-Yeboah, Mavis Badu Brempong, Ian C. Dodd (2026)",
+  "source": "https://doi.org/10.1002/fes3.70363",
+  "publisher": "Food and Energy Security 15(6):e70363, publisher field comparison/Supplementary Fig10",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "genotypes": [
+    "CRI Agra",
+    "Ex-Baika"
+  ],
+  "cf_iwp_kg_m3": [
+    0.47,
+    0.53
+  ],
+  "awd_iwp_kg_m3": [
+    0.8,
+    0.99
+  ],
+  "reported_irrigation_reduction_pct": 29,
+  "field_season_count": 1,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

@@ -1,0 +1,21 @@
+{
+  "id": "AW-M04JH",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "S Chérif, M Millet, A Sanusi, P Herckes, H Wortham (1998)",
+  "source": "https://doi.org/10.1016/S0269-7491(98)00108-0",
+  "publisher": "Environmental Pollution 103(2–3):301–308, primary institutional abstract",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "sample_count": 72,
+  "filter_um": 0.22,
+  "scoped_total_fraction": true,
+  "stipulated_soluble_ug_l": 4,
+  "stipulated_total_ug_l": 11,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

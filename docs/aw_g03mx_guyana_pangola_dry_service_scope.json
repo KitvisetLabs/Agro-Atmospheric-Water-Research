@@ -1,0 +1,24 @@
+{
+  "id": "AW-G03MX",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "British Guiana Department of Agriculture, St. Ignatius Livestock Station (1961 annual report)",
+  "source": "https://parliament.gov.gy/new2/documents/documents-laid/18804-report_of_british_guiana_1961.pdf#page=106",
+  "publisher": "Colonial report 1961, printed p101 Production",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "established_acres_approx": 60,
+  "dry_rainless_months": 5,
+  "irrigation_facilities": false,
+  "improved_animals_acre_approx": 1,
+  "natural_acres_per_animal_range": [
+    60,
+    70
+  ],
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

@@ -1,0 +1,29 @@
+{
+  "id": "AW-M03KA",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Huanxin Huang, Conli Chen, Pihui Pi, Xiufang Wen, Shouping Xu (2026)",
+  "source": "https://doi.org/10.1016/j.seppur.2026.138745",
+  "publisher": "Separation and Purification Technology, indexed publisher abstract",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "rh_pct": [
+    30,
+    90
+  ],
+  "sorption_g_g": [
+    1.26,
+    3.11
+  ],
+  "release_pct": 78.6,
+  "release_min": 20,
+  "release_c": 60,
+  "evap_enthalpy_j_g": 1536.5,
+  "field_g_g_day": 1.27,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "potability": null,
+  "actual_lcow": null
+}
