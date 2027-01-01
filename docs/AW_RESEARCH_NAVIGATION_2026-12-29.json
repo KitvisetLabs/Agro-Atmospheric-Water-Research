@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "e657debae6bf2a2d59d673c34d1717b4385939c5",
-  "coverage": "1263 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "2db20f39db9d4deabd4811677177cfa032601cd4",
+  "coverage": "1269 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -15559,6 +15559,84 @@
       ],
       "scripts": [
         "scripts/aw_g03kd_velez_pangola_weighted_mass_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01IL",
+      "program": "AW-M01",
+      "document": "docs/AW_M01IL_LIU_SOY_FILM_FLUX_VS_EFFICIENCY.md",
+      "records": [
+        "docs/aw_m01il_liu_soy_film_flux_vs_efficiency.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01il_liu_soy_film_flux_vs_efficiency.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02IN",
+      "program": "AW-M02",
+      "document": "docs/AW_M02IN_LAYLA_BILINGUAL_POWER_DISCREPANCY.md",
+      "records": [
+        "docs/aw_m02in_layla_bilingual_power_discrepancy.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02in_layla_bilingual_power_discrepancy.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03IR",
+      "program": "AW-M03",
+      "document": "docs/AW_M03IR_JI_LITHIUM_LOCK_CYCLE_COST_BOUNDARY.md",
+      "records": [
+        "docs/aw_m03ir_ji_lithium_lock_cycle_cost_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03ir_ji_lithium_lock_cycle_cost_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04HY",
+      "program": "AW-M04",
+      "document": "docs/AW_M04HY_YOSHIDA_SIZE_MODE_COMPOSITION_SCOPE.md",
+      "records": [
+        "docs/aw_m04hy_yoshida_size_mode_composition_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04hy_yoshida_size_mode_composition_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03KE",
+      "program": "AW-G03",
+      "document": "docs/AW_G03KE_PHORMMARD_RICE_RAIN_AND_IRRIGATION_DENOMINATORS.md",
+      "records": [
+        "docs/aw_g03ke_phormmard_rice_rain_and_irrigation_denominators.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03ke_phormmard_rice_rain_and_irrigation_denominators.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03KF",
+      "program": "AW-G03",
+      "document": "docs/AW_G03KF_TUDSRI_CP_PANGOLA_HARVEST_WINDOW_SCOPE.md",
+      "records": [
+        "docs/aw_g03kf_tudsri_cp_pangola_harvest_window_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03kf_tudsri_cp_pangola_harvest_window_scope.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -43619,6 +43697,153 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01il_liu_soy_film_flux_vs_efficiency.json",
+      "blob": "03f063e8f82bfee965a8a0c3545f342a5ab032ea",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "reported_mg_cm2_h",
+        "normalized_kg_m2_h",
+        "collection_efficiency_fraction",
+        "actual_tank_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02in_layla_bilingual_power_discrepancy.json",
+      "blob": "4ea4f6a80ce52063ce7cea3cea88bfd4b37db11e",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "water_ml_4h",
+        "duration_h",
+        "power_indonesian_w",
+        "power_english_w",
+        "air_indonesian_kg_4h",
+        "air_english_kg_4h",
+        "conditional_indonesian_kwh_l",
+        "conditional_english_kwh_l",
+        "measured_wall",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03ir_ji_lithium_lock_cycle_cost_boundary.json",
+      "blob": "e58593557960b127c8030354a449a425602d4f05",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "initial_table_s1_g_g",
+        "table_s1_rh_pct",
+        "abstract_after_100_g_g",
+        "abstract_rh_pct",
+        "table_s2_100_g_g",
+        "table_s2_heading_rh_pct",
+        "cycles",
+        "table_s3_cost_yuan_g",
+        "conditional_ratio",
+        "finished_tank_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04hy_yoshida_size_mode_composition_scope.json",
+      "blob": "4dc0f965fb9317146290e340c233973624f8bf20",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "samples",
+        "sea_salt_ion_pct",
+        "nss_sulfate_pct",
+        "lwc_modes_um",
+        "edge_peak_um",
+        "center_peak_um",
+        "actual_tank_chemistry",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03ke_phormmard_rice_rain_and_irrigation_denominators.json",
+      "blob": "923390d5a592f27dae16723b2c6624c3ae503923",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "awd_irrig_m3_ha",
+        "flood_irrig_m3_ha",
+        "rain_m3_ha",
+        "awd_total_m3_ha",
+        "flood_total_m3_ha",
+        "breeding_line_mean_t_ha",
+        "parent_mean_t_ha",
+        "printed_gain_pct",
+        "actual_awg_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03kf_tudsri_cp_pangola_harvest_window_scope.json",
+      "blob": "b9ebc9f3fa08fb0c9a914e619fa3c283c85775bc",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "interval_days",
+        "cut_height_cm",
+        "components",
+        "reported_close_higher_yield",
+        "synthetic_window_days",
+        "actual_applied_water_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -47419,7 +47644,25 @@
     "scripts/aw_g03kc_rungcharoen_highland_rice_irrigation_comparator.test.mjs": "82d3a1648ea293aadc988b6d598b39f2b7cb0f3c",
     "docs/aw_g03kd_velez_pangola_weighted_mass_scope.json": "06fc39ce72b5c93517c3c9c0c6b28c010905a0b6",
     "docs/AW_G03KD_VELEZ_PANGOLA_WEIGHTED_MASS_SCOPE.md": "b68dd705fc5c9cfc8e2dad97d2ad8ed704974c4f",
-    "scripts/aw_g03kd_velez_pangola_weighted_mass_scope.test.mjs": "7de8ef97044876b6725e312da518dc73e543b0f6"
+    "scripts/aw_g03kd_velez_pangola_weighted_mass_scope.test.mjs": "7de8ef97044876b6725e312da518dc73e543b0f6",
+    "docs/aw_m01il_liu_soy_film_flux_vs_efficiency.json": "03f063e8f82bfee965a8a0c3545f342a5ab032ea",
+    "docs/AW_M01IL_LIU_SOY_FILM_FLUX_VS_EFFICIENCY.md": "db06a04a6a11651ea9122a5e0576b0f766cd27ca",
+    "scripts/aw_m01il_liu_soy_film_flux_vs_efficiency.test.mjs": "6c1eceb1a2a4a52b71fe77c5b72d4b84577923c6",
+    "docs/aw_m02in_layla_bilingual_power_discrepancy.json": "4ea4f6a80ce52063ce7cea3cea88bfd4b37db11e",
+    "docs/AW_M02IN_LAYLA_BILINGUAL_POWER_DISCREPANCY.md": "2e055e75107a5d89733ad99f3377fe028b1771bd",
+    "scripts/aw_m02in_layla_bilingual_power_discrepancy.test.mjs": "c844478e91101b438b8cd8d4eef5f22e38a5fdcd",
+    "docs/aw_m03ir_ji_lithium_lock_cycle_cost_boundary.json": "e58593557960b127c8030354a449a425602d4f05",
+    "docs/AW_M03IR_JI_LITHIUM_LOCK_CYCLE_COST_BOUNDARY.md": "596422058646cc600898d10843e4d9850ab11eac",
+    "scripts/aw_m03ir_ji_lithium_lock_cycle_cost_boundary.test.mjs": "aa30f15fcc7da92bd83248afcd91d0c68854cc56",
+    "docs/aw_m04hy_yoshida_size_mode_composition_scope.json": "4dc0f965fb9317146290e340c233973624f8bf20",
+    "docs/AW_M04HY_YOSHIDA_SIZE_MODE_COMPOSITION_SCOPE.md": "00825808ce560510d2bf98c73b8f64e9956edcd2",
+    "scripts/aw_m04hy_yoshida_size_mode_composition_scope.test.mjs": "49c7c9c5f72a07727c1c7cc5362730344afbb7cc",
+    "docs/aw_g03ke_phormmard_rice_rain_and_irrigation_denominators.json": "923390d5a592f27dae16723b2c6624c3ae503923",
+    "docs/AW_G03KE_PHORMMARD_RICE_RAIN_AND_IRRIGATION_DENOMINATORS.md": "276da0cfd6829c213f9caaa6aff48e558760fc3b",
+    "scripts/aw_g03ke_phormmard_rice_rain_and_irrigation_denominators.test.mjs": "0961d33749920e8ff971abd0ace69ffa67689949",
+    "docs/aw_g03kf_tudsri_cp_pangola_harvest_window_scope.json": "b9ebc9f3fa08fb0c9a914e619fa3c283c85775bc",
+    "docs/AW_G03KF_TUDSRI_CP_PANGOLA_HARVEST_WINDOW_SCOPE.md": "b8236103e4b5203a3c85065af73302212ded74e2",
+    "scripts/aw_g03kf_tudsri_cp_pangola_harvest_window_scope.test.mjs": "6ceeb5c11a19bcd3aae6cfe917606274d2976303"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -48276,6 +48519,19 @@
     "special_applied_agriculture": [
       "AW-G03KC",
       "AW-G03KD"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r215": {
+    "original_machine": [
+      "AW-M01IL",
+      "AW-M02IN",
+      "AW-M03IR",
+      "AW-M04HY"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03KE",
+      "AW-G03KF"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
