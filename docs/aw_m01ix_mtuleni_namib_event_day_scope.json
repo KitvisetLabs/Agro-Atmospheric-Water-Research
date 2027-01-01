@@ -1,0 +1,48 @@
+{
+  "id": "AW-M01IX",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Vilho Mtuleni, Joh R. Henschel, Mary K. Seely",
+  "source": "https://www.fogquest.org/wp-content/uploads/2015/08/Conf_1998_Villio_Evaluation_in_Namibia.pdf#page=2",
+  "publisher": "Evaluation of Fog-Harvesting Potential in Namibia, 1998 Vancouver conference Table1",
+  "rights": "Citation and independently calculated numeric facts only; no open reuse license verified.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "sites": [
+    "Swartbank",
+    "Klipneus",
+    "Soutrivier"
+  ],
+  "record_days": [
+    321,
+    356,
+    273
+  ],
+  "fog_events": [
+    108,
+    111,
+    60
+  ],
+  "event_l_m2": [
+    2.384,
+    3.345,
+    0.437
+  ],
+  "reported_day_l_m2": [
+    0.802,
+    1.043,
+    0.096
+  ],
+  "recomputed_day_l_m2": [
+    0.8020934579439252,
+    1.0429634831460675,
+    0.09604395604395603
+  ],
+  "wet_dry_klipneus": [
+    2.122,
+    0.453
+  ],
+  "wet_dry_ratio": 4.6843267108167765,
+  "local_rate": null,
+  "accepted": null
+}

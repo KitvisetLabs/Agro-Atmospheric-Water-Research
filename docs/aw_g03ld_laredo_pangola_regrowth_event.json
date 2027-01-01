@@ -1,0 +1,23 @@
+{
+  "id": "AW-G03LD",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "M. A. Laredo, D. J. Minson",
+  "source": "https://doi.org/10.1079/BJN19750021",
+  "publisher": "British Journal of Nutrition 33,1975, printed p160",
+  "rights": "Citation and independently calculated numeric facts only; no open reuse license verified.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "primary_pdf": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/D06B1430695B081262962CE149DA440F/S0007114575001171a.pdf/effect_of_pelleting_on_the_voluntary_intake_and_digestibility_of_leaf_and_stem_fractions_of_three_grasses.pdf#page=2",
+  "plot_m2": 3250,
+  "irrigation_equivalent_mm": 50,
+  "conditional_plot_l": 162500,
+  "conditional_rai_l": 80000,
+  "pangola_regrowth_days": 56,
+  "other_regrowth_days": [
+    127,
+    150
+  ],
+  "actual_total_irrigation": null,
+  "accepted": null
+}

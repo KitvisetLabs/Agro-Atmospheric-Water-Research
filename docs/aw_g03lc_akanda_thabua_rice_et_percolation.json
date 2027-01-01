@@ -1,0 +1,30 @@
+{
+  "id": "AW-G03LC",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "M. A. Razzaque Akanda, Rainer Loof, M. M. Islam",
+  "source": "https://www.jce-ieb.org/doc_file/ce280203.pdf#page=1",
+  "publisher": "Journal of Civil Engineering, CE28(2),2000 abstract",
+  "rights": "Citation and independently calculated numeric facts only; no open reuse license verified.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "study": "October–November 1995 wet season",
+  "et_mm_d": [
+    4.65,
+    5
+  ],
+  "seep_perc_mm_d": [
+    1.2,
+    1.6
+  ],
+  "sum_outer_mm_d": [
+    5.85,
+    6.6
+  ],
+  "conditional_l_rai_d": [
+    9360,
+    10560
+  ],
+  "actual_irrigation": null,
+  "accepted": null
+}

@@ -1,0 +1,28 @@
+{
+  "id": "AW-M03JD",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "He Shan, Chunfeng Li, Zhihui Chen, Wenjun Ying, Primož Poredoš, Zhanyu Ye, Quanwen Pan, Jiayun Wang, Ruzhu Wang",
+  "source": "https://doi.org/10.1038/s41467-022-33062-w",
+  "publisher": "Nature Communications 13 (2022) primary article",
+  "rights": "Public article; factual calculation only, exact reuse rights not asserted.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "source_pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9478113/pdf/#page=1",
+  "rh_pct": [
+    15,
+    30,
+    60
+  ],
+  "uptake_g_g": [
+    1.18,
+    1.79,
+    2.93
+  ],
+  "output_g_d": 311.69,
+  "output_g_g_d": 1.09,
+  "implied_sorbent_g": 285.95412844036696,
+  "uptake_ratio": 2.483050847457627,
+  "qualified_output": null,
+  "accepted": null
+}

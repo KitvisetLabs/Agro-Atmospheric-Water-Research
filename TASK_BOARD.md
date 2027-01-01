@@ -2258,3 +2258,12 @@ Four original machine evidence packets and two additional agricultural service p
 - [AW-M04IJ](docs/AW_M04IJ_YUE_SEA_FOG_MEAN_RATIO.md) — original_machine; Advances in Atmospheric Sciences 31(3),624–636 (2014), §3.1 Eq2; accepted null.
 - [AW-G03LA](docs/AW_G03LA_TOMITAKA_MAE_KLONG_PREPARATION.md) — special_applied_agriculture; JICA Technical Report MK-1 (March 1985), abstract ix–xi; accepted null.
 - [AW-G03LB](docs/AW_G03LB_SALETTE_PANGOLA_DRY_EVENT_DEPTH.md) — special_applied_agriculture; Les effets d’épandages d’azote importants et répétés sur Digitaria decumbens, printed pp136–138, trial1963–64; accepted null.
+
+### R227 — independent machine and applied agricultural source gates
+Four original machine evidence packets and two additional agricultural service packets, no duplication; separate evidence and acceptance null. R163 and R226 corrections remain. Owner ethics methodology separate.
+- [AW-M01IX](docs/AW_M01IX_MTULENI_NAMIB_EVENT_DAY_SCOPE.md) — original_machine; Evaluation of Fog-Harvesting Potential in Namibia, 1998 Vancouver conference Table1; accepted null.
+- [AW-M02IZ](docs/AW_M02IZ_PHAN_VIETNAM_WINDOW_SEC.md) — original_machine; Journal of Technical Education Science 20(04SI(V)),78–87, Nov2025; accepted null.
+- [AW-M03JD](docs/AW_M03JD_SHAN_DAILY_WATER_SORBENT_MASS.md) — original_machine; Nature Communications 13 (2022) primary article; accepted null.
+- [AW-M04IK](docs/AW_M04IK_WANG_CANOPY_ACID_FLUX_SCOPE.md) — original_machine; Atmospheric Research 330,108605 (2026), §3.2 Eq3/Fig5; accepted null.
+- [AW-G03LC](docs/AW_G03LC_AKANDA_THABUA_RICE_ET_PERCOLATION.md) — special_applied_agriculture; Journal of Civil Engineering, CE28(2),2000 abstract; accepted null.
+- [AW-G03LD](docs/AW_G03LD_LAREDO_PANGOLA_REGROWTH_EVENT.md) — special_applied_agriculture; British Journal of Nutrition 33,1975, printed p160; accepted null.

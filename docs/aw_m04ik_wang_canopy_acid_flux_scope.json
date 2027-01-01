@@ -1,0 +1,21 @@
+{
+  "id": "AW-M04IK",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Yize Wang, Hiroshi Okochi, Hiroshi Hayami, Manabu Igawa, Yoshiyuki Takahashi, Hiroaki Yagoh, Masatoshi Kuribayashi, Yuri Kanno, Kyohei Nitta, Hiroyuki Sase, Masahide Aikawa",
+  "source": "https://doi.org/10.1016/j.atmosres.2025.108605",
+  "publisher": "Atmospheric Research 330,108605 (2026), §3.2 Eq3/Fig5",
+  "rights": "Publisher open access Creative Commons, exact subtype not asserted; factual calculation only.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "site": "Mt Iizuna",
+  "abstract_mm_day": 0.86,
+  "result_mm_day": 0.54,
+  "result_teshio_mm_day": 0.86,
+  "total_ion_flux_meq_m2_day": 0.2,
+  "conditional_ion_meq_l_result": 0.37037037037037035,
+  "conditional_ion_meq_l_abstract": 0.23255813953488375,
+  "abstract_result_gap_mm": 0.32,
+  "approved_catch": null,
+  "accepted": null
+}

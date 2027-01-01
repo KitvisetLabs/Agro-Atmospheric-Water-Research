@@ -1,0 +1,21 @@
+{
+  "id": "AW-M02IZ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Thanh Huy Phan, Quang Huy Le, Minh Nhut Le",
+  "source": "https://doi.org/10.54644/jte.2025.1966",
+  "publisher": "Journal of Technical Education Science 20(04SI(V)),78–87, Nov2025",
+  "rights": "Publisher CC BY-NC 4.0, factual analysis only.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "source_window_h": 8,
+  "water_l": 7.85,
+  "energy_kwh": 7.55,
+  "sec_kwh_l": 0.9617834394904459,
+  "mean_l_h": 0.98125,
+  "mean_kw": 0.94375,
+  "illustrative_usd_kwh": 0.1,
+  "conditional_energy_usd_l": 0.09617834394904459,
+  "actual_full_day": null,
+  "accepted": null
+}
