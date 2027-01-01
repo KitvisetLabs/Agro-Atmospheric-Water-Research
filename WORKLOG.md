@@ -3197,3 +3197,12 @@ Four original machine source packets and two additional agricultural service pac
 - [AW-M04KM](docs/AW_M04KM_YANG_NANJING_ION_EQUIVALENT_PARTIAL_BALANCE.md) — original_machine; Pure and Applied Geophysics 169 (2012) 1037–1052 DOI10.1007/s00024-011-0342-y author abstract indexed EPA HERO; author manuscript available via ResearchGate; accepted null.
 - [AW-G03PG](docs/AW_G03PG_BHATTACHARYA_RICE_VARIETY_TRANSLOCATION_BOUNDARY.md) — special_applied_agriculture; Paddy and Water Environment 8 (2010) 63–70 DOI10.1007/s10333-009-0180-z author abstract; accepted null.
 - [AW-G03PH](docs/AW_G03PH_LUH_HSINHUA_FRESH_VS_DRY_MATTER_DENOMINATOR.md) — special_applied_agriculture; Joint Commission on Rural Reconstruction Animal Industry Series No.6 (1961), printed p26 Table5, Hsinhua separate trial; accepted null.
+
+### R282 — independent machine and applied agricultural source gates
+Four original machine source packets and two additional agricultural service packets; separate evidence and acceptance null. R163/R226 corrections, G03EK, owner ethics links and historical discrepancy holds retained including Rosenthal/Burkard, Suau original laboratory report inaccessible, Chou Table3/prose, Rivera acre/cuerda, Rahman grain fraction contradiction, Hsinhua CP decimal/unit held. New Dhoje Danda monthly calendar denominator discrepancy held.
+- [AW-M01LA](docs/AW_M01LA_APIGIAN_DHOJE_DANDA_JANUARY_DAY_COUNT.md) — original_machine; NCDF/NEWAH 2005 assessment Appendix B printed p104, Dhoje Danda 2000 visually verified; accepted null.
+- [AW-M02LC](docs/AW_M02LC_RODRIGUEZ_KHANJI_RADIANT_VS_WALL_ENERGY.md) — original_machine; US8118912B2 inventor example Fig1–2 description; accepted null.
+- [AW-M03LG](docs/AW_M03LG_EPLEE_GRAYBILL_SHARED_FAN_SCOPE.md) — original_machine; US20070028769A1 inventor four-flow-path sorption-wheel description; accepted null.
+- [AW-M04KN](docs/AW_M04KN_FISAK_ZINC_WATER_AIR_SCOPE_CROSSCHECK.md) — original_machine; Biologia64 (2009) 492–495 DOI10.2478/s11756-009-0080-0 Tables4–5; accepted null.
+- [AW-G03PI](docs/AW_G03PI_BOGDAN_SCHENK_GRAIN_MASS_CONCENTRATION_DECOUPLING.md) — special_applied_agriculture; Journal of Plant Nutrition and Soil Science 175 (2012) 135–141 DOI10.1002/jpln.201000426 author abstract indexed EPA HERO; accepted null.
+- [AW-G03PJ](docs/AW_G03PJ_WHITNEY_MIXTURE_CUTTING_WINDOW_CONTROL.md) — special_applied_agriculture; Hawaii Agricultural Experiment Station author abstract compilation; XI International Grassland Congress 1970 pp633–636; accepted null.

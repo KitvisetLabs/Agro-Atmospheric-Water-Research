@@ -1,0 +1,28 @@
+{
+  "id": "AW-M03LG",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Dustin Eplee and Mark Graybill",
+  "source": "https://patents.google.com/patent/US20070028769A1/en",
+  "publisher": "US20070028769A1 inventor four-flow-path sorption-wheel description",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-02 ICT",
+  "partition": "original_machine",
+  "source_flow_paths": 4,
+  "source_distinct_fans": 3,
+  "synthetic_unique_fan_energy_kwh": [
+    0.2,
+    0.5,
+    0.3
+  ],
+  "synthetic_correct_total_kwh": 1,
+  "synthetic_double_counted_kwh": 1.5,
+  "synthetic_overcount_fraction": 0.5,
+  "actual_fan_energy_kwh": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

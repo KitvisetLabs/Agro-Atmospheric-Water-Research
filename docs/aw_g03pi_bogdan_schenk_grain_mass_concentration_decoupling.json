@@ -1,0 +1,30 @@
+{
+  "id": "AW-G03PI",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "K. Bogdan and M. K. Schenk",
+  "source": "https://hero.epa.gov/reference/1343665/",
+  "publisher": "Journal of Plant Nutrition and Soil Science 175 (2012) 135–141 DOI10.1002/jpln.201000426 author abstract indexed EPA HERO",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-02 ICT",
+  "partition": "special_applied_agriculture",
+  "source_soil_count": 4,
+  "synthetic_dry_1000grain_mass_g": [
+    20,
+    25
+  ],
+  "synthetic_total_as_mg_kg": 0.2,
+  "conditional_as_mg_per_1000": [
+    0.004,
+    0.005
+  ],
+  "conditional_burden_ratio": 1.25,
+  "actual_grain_mass": null,
+  "actual_field_arsenic": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

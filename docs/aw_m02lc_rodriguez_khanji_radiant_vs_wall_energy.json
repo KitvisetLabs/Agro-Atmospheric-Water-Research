@@ -1,0 +1,32 @@
+{
+  "id": "AW-M02LC",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Felix Rodriguez and Nizar K. Khanji",
+  "source": "https://patents.google.com/patent/US8118912B2/en",
+  "publisher": "US8118912B2 inventor example Fig1–2 description",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-02 ICT",
+  "partition": "original_machine",
+  "author_example_radiant_w": 9,
+  "author_minutes_per_hour_range": [
+    10,
+    20
+  ],
+  "conditional_radiant_wh_hour": [
+    1.5,
+    3
+  ],
+  "synthetic_electrical_input_w": 15,
+  "conditional_synthetic_wall_wh_hour": [
+    2.5,
+    5
+  ],
+  "actual_wall_power_w": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}
