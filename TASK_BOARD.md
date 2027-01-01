@@ -2717,3 +2717,12 @@ Four original machine source packets and two additional agricultural service pac
 - [AW-M04KI](docs/AW_M04KI_INGRAHAM_2001_ISOTOPE_SOURCE_SCOPE.md) — original_machine; 2001 Fog and Fog Collection p370 Table1; accepted null.
 - [AW-G03OY](docs/AW_G03OY_CHOU_2014_RICE_TRANSFER_SCOPE.md) — special_applied_agriculture; Agronomy Journal 106 (2014)945–951 DOI10.2134/agronj13.0497; accepted null.
 - [AW-G03OZ](docs/AW_G03OZ_RIVERA_YABUCOA_PASTURE_SYSTEM_SCOPE.md) — special_applied_agriculture; J Agric Univ Puerto Rico 38(2)96–104 DOI10.46429/jaupr.v38i2.12710, article abstract mirror; accepted null.
+
+### R278 — independent machine and applied agricultural source gates
+Four original machine source packets and two additional agricultural service packets; separate evidence and acceptance null. R163/R226 corrections, G03EK, owner ethics links and historical discrepancy holds retained. R271 Rosenthal/Burkard unresolved; R272/R273 Suau original laboratory report inaccessible; R276 Chou Table3/prose and Rivera acre/cuerda scope held unchanged.
+- [AW-M01KW](docs/AW_M01KW_LEON_1994_MANCHAY_CAPTURE_DAY_DENOMINATOR.md) — original_machine; TECNIDES circa1994 Manchay report Cuadro II printed p7, visually checked; accepted null.
+- [AW-M02KY](docs/AW_M02KY_AKKAD_2011_CONDITIONING_SERVICE_COST.md) — original_machine; USRE42907E1 claim1 downstream treatment/conditioning stage; accepted null.
+- [AW-M03LC](docs/AW_M03LC_WAMSTAD_2020_SORPTION_ACCOUNTING_BOUNDARY.md) — original_machine; EP2501461B1 granted claims1–3,10 versus description unclaimed method; accepted null.
+- [AW-M04KJ](docs/AW_M04KJ_YIN_2013_FOG_EVENT_ORGANIC_VARIABILITY.md) — original_machine; Journal of Environmental Sciences 25 (2013)1824–1832 DOI10.1016/S1001-0742(12)60230-7; accepted null.
+- [AW-G03PA](docs/AW_G03PA_HSU_2012_RICE_GRAIN_CONCENTRATION_SCOPE.md) — special_applied_agriculture; Chemosphere86(2012)606–613 DOI10.1016/j.chemosphere.2011.10.029; accepted null.
+- [AW-G03PB](docs/AW_G03PB_WHITNEY_1969_PANGOLA_RAINFALL_CONFOUND.md) — special_applied_agriculture; Hawaii Agricultural Experiment Station abstract compilation of Agronomy Journal61(1969)577–581 DOI10.2134/agronj1969.00021962006100040029x; accepted null.

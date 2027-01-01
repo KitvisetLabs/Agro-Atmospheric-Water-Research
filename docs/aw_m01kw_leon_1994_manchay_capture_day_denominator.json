@@ -1,0 +1,43 @@
+{
+  "id": "AW-M01KW",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "B. León / TECNIDES–IDRC (as catalogued by FogQuest)",
+  "source": "https://fogquest.org/wp-content/uploads/2022/08/d-Leon-Proyecto-De-Investigation-Riego-No-Convencional-Peru_Lima-Peru.pdf#page=11",
+  "publisher": "TECNIDES circa1994 Manchay report Cuadro II printed p7, visually checked",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-02 ICT",
+  "partition": "original_machine",
+  "source_relocated_rows": [
+    "5* R. Lurin M. Francesa",
+    "6* R. Lurin M. Chilena"
+  ],
+  "reported_capture_days": [
+    132,
+    139
+  ],
+  "reported_no_capture_days": [
+    18,
+    11
+  ],
+  "reported_record_days": [
+    150,
+    150
+  ],
+  "conditional_capture_shares": [
+    0.88,
+    0.9266666666666666
+  ],
+  "reported_rounded_percent": [
+    88,
+    93
+  ],
+  "actual_total_volume": null,
+  "source_cohort": "Same Collanac historical project as prior report; not independent replication.",
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}
