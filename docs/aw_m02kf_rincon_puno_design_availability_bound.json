@@ -1,0 +1,30 @@
+{
+  "id": "AW-M02KF",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Carlos Rincón, Jorge Alencastre, Enrique Barrantes, Cecilia Carbajal (2024)",
+  "source": "https://cris.pucp.edu.pe/entities/publication/63a45ea0-d93a-44ae-8d5d-d371a22cc8b2",
+  "publisher": "PUCP research record DOI10.46932/sfjdv5n7-002",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "design_l_day": 40,
+  "conditional_days_year": 365,
+  "conditional_full_design_l_year": 14600,
+  "adsorption_support_months": [
+    "June",
+    "July",
+    "August"
+  ],
+  "conditional_support_days": 92,
+  "conditional_support_period_l": 3680,
+  "conditional_remaining_days": 273,
+  "conditional_remaining_l": 10920,
+  "actual_operating_days": null,
+  "wall_energy": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

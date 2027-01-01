@@ -1,0 +1,30 @@
+{
+  "id": "AW-M04JQ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Patricia S. Muir (1991)",
+  "source": "https://pubmed.ncbi.nlm.nih.gov/1994973/",
+  "publisher": "Author abstract PubMed DOI10.1080/10473289.1991.10466822",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "median_ph": 5.7,
+  "formaldehyde_mg_l": [
+    0.4,
+    3
+  ],
+  "conditional_range_ratio": 7.5,
+  "synthetic_water_l": 2,
+  "conditional_formaldehyde_mass_mg": [
+    0.8,
+    6
+  ],
+  "formic_median_microN": 61,
+  "acetic_median_microN": 52,
+  "actual_total_formaldehyde": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

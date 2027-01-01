@@ -2990,3 +2990,12 @@ Four original machine source packets and two additional agricultural service pac
 - [AW-M04JP](docs/AW_M04JP_WRZESINSKY_FOG_SAMPLE_N_BALANCE.md) — original_machine; University-hosted dissertation English summary xii; accepted null.
 - [AW-G03NM](docs/AW_G03NM_LIANG_RICE_CONTROLLED_IRRIGATION_DENOMINATOR.md) — special_applied_agriculture; Author abstract indexed by USDA NAL/FAO AGRIS; DOI10.1016/j.still.2021.104944; accepted null.
 - [AW-G03NN](docs/AW_G03NN_CHEN_PANGOLA_ALFALFA_IRRIGATION_CONFOUND.md) — special_applied_agriculture; Taiwan TLRI Livestock Research 58(2):135–144 official indexed abstract; accepted null.
+
+### R259 — independent machine and applied agricultural source gates
+Four original machine source packets and two additional agricultural service packets; separate evidence and acceptance null. R163/R226 corrections and owner ethics links remain. R254 Buu pF/bar discrepancy, R255 retrieval hold, R257 Ghoneim indexed discrepancy and R258 Khan credit conflict remain held.
+- [AW-M01KD](docs/AW_M01KD_ECUADOR_PILOT_MIXED_PRECIPITATION.md) — original_machine; FogQuest Ecuador early project chronology; accepted null.
+- [AW-M02KF](docs/AW_M02KF_RINCON_PUNO_DESIGN_AVAILABILITY_BOUND.md) — original_machine; PUCP research record DOI10.46932/sfjdv5n7-002; accepted null.
+- [AW-M03KJ](docs/AW_M03KJ_GANDHIDASAN_ABSORBER_INVENTORY_CONTROL.md) — original_machine; Publisher-provided abstract indexed RePEc DOI10.1016/0960-1481(96)88391-1; accepted null.
+- [AW-M04JQ](docs/AW_M04JQ_MUIR_FORMALDEHYDE_RANGE_SCOPE.md) — original_machine; Author abstract PubMed DOI10.1080/10473289.1991.10466822; accepted null.
+- [AW-G03NO](docs/AW_G03NO_PHILRICE_2014_REPORT_RAINFALL_DENOMINATOR.md) — special_applied_agriculture; PhilRice Rice R&D Highlights 2014 Table55 p138; accepted null.
+- [AW-G03NP](docs/AW_G03NP_QUEENSLAND_IRRIGATED_PANGOLA_OUTPUT_SCOPE.md) — special_applied_agriculture; Qld official annual report p75; accepted null.

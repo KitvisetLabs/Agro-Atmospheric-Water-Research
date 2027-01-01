@@ -1,0 +1,28 @@
+{
+  "id": "AW-M01KD",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "FogQuest project educators (1992–1993; update 2009)",
+  "source": "https://www.fogquest.org/projects/past-projects/ecuador-early-projects",
+  "publisher": "FogQuest Ecuador early project chronology",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "machalilla_units": 8,
+  "celica_units": 12,
+  "pululahua_units": 6,
+  "total_pilot_units": 26,
+  "calendar_windows_inclusive_months": [
+    8,
+    2,
+    7
+  ],
+  "conditional_nominal_collector_months": 130,
+  "actual_complete_collector_months": null,
+  "fog_only_water": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "potability": null,
+  "actual_lcow": null
+}
