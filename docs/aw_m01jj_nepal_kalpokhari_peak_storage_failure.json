@@ -1,0 +1,21 @@
+{
+  "id": "AW-M01JJ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Jeffrey H. Apigian",
+  "source": "https://www.fogquest.org/wp-content/uploads/2015/08/Nepal_Fog_Report_Finalv2.pdf#page=51",
+  "publisher": "NCDF/NEWAH March 2005 project assessment, printed pp50–52",
+  "rights": "Citation and independently derived factual arithmetic only; redistribution rights unverified.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "mesh_m2": 50.4,
+  "peak_l_day": 1670,
+  "collection_tank_l": 200,
+  "reservoir_l": 2000,
+  "projected_annual_l": 186900,
+  "peak_l_m2_day": 33.13492063492063,
+  "reservoir_peak_days": 1.1976047904191616,
+  "full_year_delivery_l": null,
+  "local_accepted_l": null,
+  "accepted": null
+}

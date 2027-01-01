@@ -1,0 +1,39 @@
+{
+  "id": "AW-G03MB",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "H. Archimède, M. Boval, G. Alexandre, A. Xandé, G. Aumont, C. Poncet",
+  "source": "https://doi.org/10.1016/S0377-8401(00)00207-8",
+  "publisher": "Animal Feed Science and Technology 87 (2000) 153–162, indexed publisher abstract and introduction",
+  "rights": "Citation and independently derived factual arithmetic only; redistribution rights unverified.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "regrowth_days": [
+    14,
+    28,
+    42,
+    56
+  ],
+  "cp_range_g_kg": [
+    57,
+    130
+  ],
+  "adf_range_g_kg": [
+    380,
+    442
+  ],
+  "dm_intake_start_end_g_kg_metabolic": [
+    83,
+    56
+  ],
+  "digestibility_start_end": [
+    0.728,
+    0.628
+  ],
+  "dm_intake_end_ratio": 0.6746987951807228,
+  "digestibility_change_pp": -9.999999999999998,
+  "annual_site_rain_mm": 3000,
+  "crop_irrigation_l": null,
+  "local_delivery_l": null,
+  "accepted": null
+}

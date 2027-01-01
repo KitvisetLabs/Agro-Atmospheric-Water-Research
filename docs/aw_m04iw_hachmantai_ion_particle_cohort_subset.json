@@ -1,0 +1,35 @@
+{
+  "id": "AW-M04IW",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Ryoei Kikuchi, Tetsuya Adzuhata, Tomoko Okamura, Toru Ozeki, Masahiro Kajikawa, Nobuaki Ogawa",
+  "source": "https://www.jstage.jst.go.jp/article/ijsmer1993/9/1-2/9_1-2_28/_pdf#page=3",
+  "publisher": "Int J Soc Mater Eng Resour 9 (2001) pp28–31 DOI 10.5188/ijsmer.9.28, Figs 2–3",
+  "rights": "Citation and independently derived factual arithmetic only; redistribution rights unverified.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "particle_n": [
+    3,
+    16,
+    11,
+    1
+  ],
+  "ionic_n": [
+    3,
+    54,
+    28,
+    3
+  ],
+  "ph": [
+    4.54,
+    4.26,
+    4.8,
+    5.41
+  ],
+  "particle_total": 31,
+  "ionic_total": 88,
+  "ratio_h_activity_II_IV": 14.125375446227554,
+  "potable": null,
+  "local_accepted_l": null,
+  "accepted": null
+}

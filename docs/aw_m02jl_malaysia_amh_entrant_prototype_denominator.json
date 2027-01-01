@@ -1,0 +1,19 @@
+{
+  "id": "AW-M02JL",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Divitha Kesavan and Afiq Najwan (Universiti Teknologi Malaysia)",
+  "source": "https://authoring.jamesdysonaward.org/en-US/2026/project/atmospheric-moisture-havester",
+  "publisher": "James Dyson Award 2026 entrant self-report, How it is different and Future plans",
+  "rights": "Citation and independently derived factual arithmetic only; redistribution rights unverified.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "gross_ml_day": 747,
+  "gross_l_day": 0.747,
+  "calendar_rate_ml_h": 31.125,
+  "conditional_30day_l": 22.41,
+  "wall_kwh": null,
+  "certification": null,
+  "local_accepted_l": null,
+  "accepted": null
+}

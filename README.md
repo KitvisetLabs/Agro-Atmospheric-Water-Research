@@ -2484,3 +2484,12 @@ Four original machine evidence packets and two additional agricultural service p
 - [AW-M04IV](docs/AW_M04IV_BIRDWELL_FOG_ORGANIC_CARBON_UNIDENTIFIED_SCOPE.md) — original_machine; Atmospheric Environment 44:3246–3253, USGS author abstract and publisher indexed discussion; accepted null.
 - [AW-G03LY](docs/AW_G03LY_SOT_RICE_SOIL_COLUMN_TABLE3_SCOPE.md) — special_applied_agriculture; Techno-Science Research Journal 13(1):1–7, visually confirmed Table3 p5; accepted null.
 - [AW-G03LZ](docs/AW_G03LZ_WILSON_PANGOLA_PASTURE_WATER_COMPETING_SERVICE.md) — special_applied_agriculture; Journal of Agricultural Science 58:257–264, publisher extract; accepted null.
+
+### R239 — independent machine and applied agricultural source gates
+Four original machine evidence packets and two additional agricultural service packets, no duplication; separate evidence and acceptance null. R163/R226 corrections and all owner ethical links remain.
+- [AW-M01JJ](docs/AW_M01JJ_nepal_kalpokhari_peak_storage_failure.md) — original_machine; NCDF/NEWAH March 2005 project assessment, printed pp50–52; accepted null.
+- [AW-M02JL](docs/AW_M02JL_malaysia_amh_entrant_prototype_denominator.md) — original_machine; James Dyson Award 2026 entrant self-report, How it is different and Future plans; accepted null.
+- [AW-M03JP](docs/AW_M03JP_karbala_flat_plate_matched_desiccant.md) — original_machine; AIP Conference Proceedings 3292 040003 (May 2025), publisher abstract mirror https://aipp.silverchair-cdn.com/article-minimal/3346526; accepted null.
+- [AW-M04IW](docs/AW_M04IW_hachmantai_ion_particle_cohort_subset.md) — original_machine; Int J Soc Mater Eng Resour 9 (2001) pp28–31 DOI 10.5188/ijsmer.9.28, Figs 2–3; accepted null.
+- [AW-G03MA](docs/AW_G03MA_philrice_wetseeded_water_denominator.md) — special_applied_agriculture; Philippine Journal of Science 149(1) 121–131 (2020), Tables2–3 pp125–126; accepted null.
+- [AW-G03MB](docs/AW_G03MB_pangola_regrowth_quality_service_hold.md) — special_applied_agriculture; Animal Feed Science and Technology 87 (2000) 153–162, indexed publisher abstract and introduction; accepted null.

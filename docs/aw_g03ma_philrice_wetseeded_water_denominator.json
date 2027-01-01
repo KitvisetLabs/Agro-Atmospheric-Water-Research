@@ -1,0 +1,53 @@
+{
+  "id": "AW-G03MA",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Kristine Samoy-Pascual, Edwin C. Martin, Christian Paul Ariola",
+  "source": "https://philjournalsci.dost.gov.ph/wp-content/uploads/2025/07/effects_of_water_and_weed_management_on_weed_density_.pdf#page=6",
+  "publisher": "Philippine Journal of Science 149(1) 121–131 (2020), Tables2–3 pp125–126",
+  "rights": "Citation and independently derived factual arithmetic only; redistribution rights unverified.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "cf_wp_kg_m3": [
+    1.17,
+    1.13,
+    0.92,
+    0.9
+  ],
+  "awd_wp_kg_m3": [
+    1.39,
+    1.33,
+    1.09,
+    1.07
+  ],
+  "wp_gain": [
+    0.18803418803418803,
+    0.17699115044247815,
+    0.1847826086956521,
+    0.18888888888888888
+  ],
+  "wp_scope": [
+    "2014 irrigation",
+    "2014 rain+irrigation",
+    "2015 irrigation",
+    "2015 rain+irrigation"
+  ],
+  "cf_yield_t_ha": [
+    7.3,
+    5.1
+  ],
+  "awd_yield_t_ha": [
+    6.8,
+    4.8
+  ],
+  "rain_table_mm": [
+    20.4,
+    9.8
+  ],
+  "rain_prose_mm": [
+    9.8,
+    20.4
+  ],
+  "local_delivery_l": null,
+  "accepted": null
+}

@@ -1,0 +1,34 @@
+{
+  "id": "AW-M03JP",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Abbas Sahi Shareef, Farhan Lafta Rashid, Alaa Nasser Hussein, Hameed B. Mahood",
+  "source": "https://doi.org/10.1063/5.0271565",
+  "publisher": "AIP Conference Proceedings 3292 040003 (May 2025), publisher abstract mirror https://aipp.silverchair-cdn.com/article-minimal/3346526",
+  "rights": "Citation and independently derived factual arithmetic only; redistribution rights unverified.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "with_plate_l_m2_day": [
+    1.033,
+    0.7083,
+    1.19
+  ],
+  "without_plate_l_m2_day": [
+    0.905,
+    0.68,
+    1.16
+  ],
+  "relative_gain": [
+    0.1414364640883976,
+    0.041617647058823426,
+    0.02586206896551735
+  ],
+  "sorbent_order": [
+    "silica",
+    "activated alumina",
+    "calcium chloride"
+  ],
+  "wall_kwh": null,
+  "local_accepted_l": null,
+  "accepted": null
+}
