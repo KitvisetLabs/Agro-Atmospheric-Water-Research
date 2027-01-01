@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "cb882435d9d03da9cda80ff89dfa7636c6a68e17",
-  "coverage": "1383 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "5b592d75f9bb4023d7d91f27081af9bc29ae43ed",
+  "coverage": "1389 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -17119,6 +17119,84 @@
       ],
       "scripts": [
         "scripts/aw_g03lr_queensland_pangola_excess_water_negative.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01JF",
+      "program": "AW-M01",
+      "document": "docs/AW_M01JF_MONTECINOS_FOG_EVENT_GUTTER_DENOMINATOR.md",
+      "records": [
+        "docs/aw_m01jf_montecinos_fog_event_gutter_denominator.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01jf_montecinos_fog_event_gutter_denominator.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02JH",
+      "program": "AW-M02",
+      "document": "docs/AW_M02JH_ROHMAN_ARDUINO_RUNTIME_YIELD_BOUND.md",
+      "records": [
+        "docs/aw_m02jh_rohman_arduino_runtime_yield_bound.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02jh_rohman_arduino_runtime_yield_bound.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03JL",
+      "program": "AW-M03",
+      "document": "docs/AW_M03JL_DAS_SOLAR_DESICCANT_MATERIAL_YIELD.md",
+      "records": [
+        "docs/aw_m03jl_das_solar_desiccant_material_yield.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03jl_das_solar_desiccant_material_yield.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04IS",
+      "program": "AW-M04",
+      "document": "docs/AW_M04IS_NOVAK_FOG_NITROGEN_DEPOSITION_SCOPE.md",
+      "records": [
+        "docs/aw_m04is_novak_fog_nitrogen_deposition_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04is_novak_fog_nitrogen_deposition_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03LS",
+      "program": "AW-G03",
+      "document": "docs/AW_G03LS_HOANG_RICE_AWD_RELATIVE_WATER_PRODUCTIVITY.md",
+      "records": [
+        "docs/aw_g03ls_hoang_rice_awd_relative_water_productivity.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03ls_hoang_rice_awd_relative_water_productivity.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03LT",
+      "program": "AW-G03",
+      "document": "docs/AW_G03LT_TEITZEL_WILSON_PANGOLA_PEST_WATER_CONFOUND.md",
+      "records": [
+        "docs/aw_g03lt_teitzel_wilson_pangola_pest_water_confound.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03lt_teitzel_wilson_pangola_pest_water_confound.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -48290,6 +48368,162 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01jf_montecinos_fog_event_gutter_denominator.json",
+      "blob": "369392a8d7fd7193acc787bf0e91c22b1cd07985",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "area_m2",
+        "events_minutes",
+        "max_lag_minutes",
+        "isolated_zero_max_minutes",
+        "efficiency_fraction",
+        "lwc_zero_below_g_m3",
+        "dpd_zero_above_c",
+        "hypothetical_incoming_kg",
+        "hypothetical_gutter_kg",
+        "actual_event_water_kg",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02jh_rohman_arduino_runtime_yield_bound.json",
+      "blob": "efcb88dbd1551b51d09b130529cfc6014acb63a7",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "best_morning_ml_h",
+        "environment_c",
+        "box_c",
+        "rh_pct",
+        "reported_battery_runtime_h",
+        "conditional_l_one_hour",
+        "conditional_l_24h",
+        "actual_day_l",
+        "wall_energy_kwh",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03jl_das_solar_desiccant_material_yield.json",
+      "blob": "993af3e51e9e13701270ce6c9aa0204088759eaf",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "silica_ml_kg_day",
+        "alumina_ml_kg_day",
+        "clay_ml_kg_day",
+        "silica_to_clay",
+        "alumina_to_clay",
+        "hypothetical_sorbent_kg",
+        "conditional_silica_l_day",
+        "conditional_alumina_l_day",
+        "conditional_clay_l_day",
+        "actual_wall_energy",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04is_novak_fog_nitrogen_deposition_scope.json",
+      "blob": "800068805eb5da5d52ce0b1eb2ace3d5ee80adc3",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "horizontal_water_scenarios_pct",
+        "preferred_scenario_pct",
+        "horizontal_inorganic_n_share_pct",
+        "conditional_horizontal_to_vertical_n_ratio",
+        "modeled_vehicle_nh4_share_max_pct",
+        "actual_water_concentration_mg_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03ls_hoang_rice_awd_relative_water_productivity.json",
+      "blob": "c5dd26854193f5aba97df2beef0d68b25a81c751",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "seasons",
+        "years",
+        "relative_irrigation",
+        "relative_grain_yield",
+        "conditional_relative_yield_per_irrigation",
+        "relative_ch4",
+        "relative_n2o",
+        "relative_gwp",
+        "local_field_service_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03lt_teitzel_wilson_pangola_pest_water_confound.json",
+      "blob": "245e9bfce33281412212a1ae6c075b28dfee8f25",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "replications",
+        "pangola_dm_kg_ha",
+        "cpi8385_dm_kg_ha",
+        "setaria_dm_kg_ha",
+        "brachiaria_dm_kg_ha",
+        "pentzii_dm_kg_ha",
+        "lsd5_kg_ha",
+        "contrast_setaria_minus_pangola",
+        "contrast_pangola_minus_cpi",
+        "actual_irrigation_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -52450,7 +52684,25 @@
     "scripts/aw_g03lq_sandhu_nepal_irrigation_total_denominator.test.mjs": "9dd4a91c99204eccb66ebed305fb367325eced4b",
     "docs/aw_g03lr_queensland_pangola_excess_water_negative.json": "125cb34e8690e33f5ec23826539cd2b04bf421d1",
     "docs/AW_G03LR_QUEENSLAND_PANGOLA_EXCESS_WATER_NEGATIVE.md": "a1cd67db3b106c33ead7ad2b49d801cf4a8784ad",
-    "scripts/aw_g03lr_queensland_pangola_excess_water_negative.test.mjs": "e8a2d77d160d66576542e6376d20fc26fb9d8069"
+    "scripts/aw_g03lr_queensland_pangola_excess_water_negative.test.mjs": "e8a2d77d160d66576542e6376d20fc26fb9d8069",
+    "docs/aw_m01jf_montecinos_fog_event_gutter_denominator.json": "369392a8d7fd7193acc787bf0e91c22b1cd07985",
+    "docs/AW_M01JF_MONTECINOS_FOG_EVENT_GUTTER_DENOMINATOR.md": "488de70a6ff03999996fd53865059e3d860e36e5",
+    "scripts/aw_m01jf_montecinos_fog_event_gutter_denominator.test.mjs": "10fb8785d175afa6925f8730deda2504a0702f80",
+    "docs/aw_m02jh_rohman_arduino_runtime_yield_bound.json": "efcb88dbd1551b51d09b130529cfc6014acb63a7",
+    "docs/AW_M02JH_ROHMAN_ARDUINO_RUNTIME_YIELD_BOUND.md": "b2c1bbe6edba988445f581064554b25cee827523",
+    "scripts/aw_m02jh_rohman_arduino_runtime_yield_bound.test.mjs": "e0955324307b260ed86c13c4e1081a296d937698",
+    "docs/aw_m03jl_das_solar_desiccant_material_yield.json": "993af3e51e9e13701270ce6c9aa0204088759eaf",
+    "docs/AW_M03JL_DAS_SOLAR_DESICCANT_MATERIAL_YIELD.md": "8939836815fdae6c55a4eaa7d3732b8874fb7a7d",
+    "scripts/aw_m03jl_das_solar_desiccant_material_yield.test.mjs": "c2612f9c63747914614072caca6dd5f7420df1f7",
+    "docs/aw_m04is_novak_fog_nitrogen_deposition_scope.json": "800068805eb5da5d52ce0b1eb2ace3d5ee80adc3",
+    "docs/AW_M04IS_NOVAK_FOG_NITROGEN_DEPOSITION_SCOPE.md": "81fc7ebbe813fedad58aa47f9686c3313a269d04",
+    "scripts/aw_m04is_novak_fog_nitrogen_deposition_scope.test.mjs": "5b25a6b791da96da03d22adb112b903cea86e347",
+    "docs/aw_g03ls_hoang_rice_awd_relative_water_productivity.json": "c5dd26854193f5aba97df2beef0d68b25a81c751",
+    "docs/AW_G03LS_HOANG_RICE_AWD_RELATIVE_WATER_PRODUCTIVITY.md": "dffed3c97997eb74018e68b4fe79a653b8a0e37d",
+    "scripts/aw_g03ls_hoang_rice_awd_relative_water_productivity.test.mjs": "fe2d78388a348ca2344584eb659e493f9e72a1ae",
+    "docs/aw_g03lt_teitzel_wilson_pangola_pest_water_confound.json": "245e9bfce33281412212a1ae6c075b28dfee8f25",
+    "docs/AW_G03LT_TEITZEL_WILSON_PANGOLA_PEST_WATER_CONFOUND.md": "9e25d86428f3fdb8c1ab689c2973a62b50256c79",
+    "scripts/aw_g03lt_teitzel_wilson_pangola_pest_water_confound.test.mjs": "6f3b3776b850f6938349e6c8e9c76a9eb9bb1371"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -53598,6 +53850,19 @@
     "special_applied_agriculture": [
       "AW-G03LQ",
       "AW-G03LR"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r235": {
+    "original_machine": [
+      "AW-M01JF",
+      "AW-M02JH",
+      "AW-M03JL",
+      "AW-M04IS"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03LS",
+      "AW-G03LT"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
