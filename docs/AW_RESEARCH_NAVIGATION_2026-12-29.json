@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "a4d9c0c284f869e04c3df5c2c36cfc73b44c8995",
-  "coverage": "1581 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "81b69c2affd69c380b05a3794dc145573c74d838",
+  "coverage": "1587 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -19693,6 +19693,84 @@
       ],
       "scripts": [
         "scripts/aw_g03of_broadley_rogers_pangola_aphid_growth_confund.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01KM",
+      "program": "AW-M01",
+      "document": "docs/AW_M01KM_TOJQUIA_MAINTENANCE_FUND_NOT_LCOW.md",
+      "records": [
+        "docs/aw_m01km_tojquia_maintenance_fund_not_lcow.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01km_tojquia_maintenance_fund_not_lcow.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02KO",
+      "program": "AW-M02",
+      "document": "docs/AW_M02KO_SMITH_WIND_BATTERY_ENERGY_SCOPE.md",
+      "records": [
+        "docs/aw_m02ko_smith_wind_battery_energy_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02ko_smith_wind_battery_energy_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03KS",
+      "program": "AW-M03",
+      "document": "docs/AW_M03KS_BENNETT_VAPOR_PRESSURE_EXAMPLE_DENOMINATOR.md",
+      "records": [
+        "docs/aw_m03ks_bennett_vapor_pressure_example_denominator.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03ks_bennett_vapor_pressure_example_denominator.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04JZ",
+      "program": "AW-M04",
+      "document": "docs/AW_M04JZ_NAM_SOBAEK_FOG_VOLUME_WEIGHTED_PH.md",
+      "records": [
+        "docs/aw_m04jz_nam_sobaek_fog_volume_weighted_ph.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04jz_nam_sobaek_fog_volume_weighted_ph.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03OG",
+      "program": "AW-G03",
+      "document": "docs/AW_G03OG_ISLAM_RICE_GENOTYPE_AS_YIELD_RANGE.md",
+      "records": [
+        "docs/aw_g03og_islam_rice_genotype_as_yield_range.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03og_islam_rice_genotype_as_yield_range.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03OH",
+      "program": "AW-G03",
+      "document": "docs/AW_G03OH_JAMAICA_APPRAISAL_PANGOLA_IRRIGATION_CONTEXT.md",
+      "records": [
+        "docs/aw_g03oh_jamaica_appraisal_pangola_irrigation_context.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03oh_jamaica_appraisal_pangola_irrigation_context.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -56392,6 +56470,182 @@
         "actual_lcow"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01km_tojquia_maintenance_fund_not_lcow.json",
+      "blob": "a01f2723bb7b56142f665e2566f3838039685033",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "source_fee_GTQ_range",
+        "source_fee_interval_months",
+        "conditional_annual_fee_GTQ",
+        "source_area_m2",
+        "source_dry_l_day_approx",
+        "conditional_area_rate",
+        "actual_fee_receipts_GTQ",
+        "actual_lifecycle_expenditure_GTQ",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02ko_smith_wind_battery_energy_scope.json",
+      "blob": "c7a212bb45cfef22ab58702b81dea02d06918824",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "synthetic_generation_kwh",
+        "synthetic_direct_kwh",
+        "synthetic_storage_input_kwh",
+        "synthetic_storage_fraction",
+        "conditional_usable_kwh",
+        "conditional_loss_kwh",
+        "actual_wind_generation",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03ks_bennett_vapor_pressure_example_denominator.json",
+      "blob": "2713451de2d62366b23a073a7d07b4f929e2d301",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "source_saturation_psi",
+        "source_example_rh",
+        "conditional_partial_psi",
+        "conditional_difference_psi",
+        "source_printed_difference_psi",
+        "actual_vapor_flow",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04jz_nam_sobaek_fog_volume_weighted_ph.json",
+      "blob": "fc778c80d3967a447f0b54aed55a61db0fed987b",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "source_volume_weighted_ph",
+        "synthetic_reference_ph",
+        "conditional_activity_ratio",
+        "source_fog_months",
+        "source_rain_monitoring_sites",
+        "actual_fog_sample_count",
+        "actual_acidity_load",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03og_islam_rice_genotype_as_yield_range.json",
+      "blob": "10f5d5f8141842106f3a4110229f9a48f91f6f1a",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "source_cultivars",
+        "source_locations",
+        "source_as_reduction_pct",
+        "source_yield_increase_pct",
+        "synthetic_baseline_grain_as_unit",
+        "conditional_grain_as_index",
+        "synthetic_baseline_yield_unit",
+        "conditional_yield_index",
+        "actual_matched_site_pairs",
+        "actual_water_volume",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03oh_jamaica_appraisal_pangola_irrigation_context.json",
+      "blob": "d9191363b726362cc307c5049d8625b66774f7fd",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "source_general_pangola_AU_acre",
+        "source_irrigated_commercial_AU_acre",
+        "source_dry_months",
+        "m2_acre",
+        "conditional_irrigated_AU_rai",
+        "actual_crop_water_l",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -61146,7 +61400,25 @@
     "scripts/aw_g03oe_rahman_faridpur_as_water_source_interaction.test.mjs": "e5856de93fb5befcf791385386bb1370e9f9a008",
     "docs/aw_g03of_broadley_rogers_pangola_aphid_growth_confund.json": "84d7c248f9fa2feff3c40ef2428b9236ab0e4898",
     "docs/AW_G03OF_BROADLEY_ROGERS_PANGOLA_APHID_GROWTH_CONFUND.md": "ce24c109885125fd51d7ee1475e551904f170ead",
-    "scripts/aw_g03of_broadley_rogers_pangola_aphid_growth_confund.test.mjs": "48ba8270a72329a23da15375c21bf7da1fc6d110"
+    "scripts/aw_g03of_broadley_rogers_pangola_aphid_growth_confund.test.mjs": "48ba8270a72329a23da15375c21bf7da1fc6d110",
+    "docs/aw_m01km_tojquia_maintenance_fund_not_lcow.json": "a01f2723bb7b56142f665e2566f3838039685033",
+    "docs/AW_M01KM_TOJQUIA_MAINTENANCE_FUND_NOT_LCOW.md": "9d24e7e9ed191f30029282a72da6dfdbc5b88dce",
+    "scripts/aw_m01km_tojquia_maintenance_fund_not_lcow.test.mjs": "2b1894c2ebde5fce888e99643d01db6468aeca94",
+    "docs/aw_m02ko_smith_wind_battery_energy_scope.json": "c7a212bb45cfef22ab58702b81dea02d06918824",
+    "docs/AW_M02KO_SMITH_WIND_BATTERY_ENERGY_SCOPE.md": "99c583b895b59858c1b0f7a3c2feb9190ba4eb3b",
+    "scripts/aw_m02ko_smith_wind_battery_energy_scope.test.mjs": "ad4cfecae0479ad8b3f98be823a1e98ee196ed63",
+    "docs/aw_m03ks_bennett_vapor_pressure_example_denominator.json": "2713451de2d62366b23a073a7d07b4f929e2d301",
+    "docs/AW_M03KS_BENNETT_VAPOR_PRESSURE_EXAMPLE_DENOMINATOR.md": "7fc25786c1986ca8d71e70025e2d4b9abc501800",
+    "scripts/aw_m03ks_bennett_vapor_pressure_example_denominator.test.mjs": "5483a624e1ca1d9bf5bb4c379c4d07837db1b62a",
+    "docs/aw_m04jz_nam_sobaek_fog_volume_weighted_ph.json": "fc778c80d3967a447f0b54aed55a61db0fed987b",
+    "docs/AW_M04JZ_NAM_SOBAEK_FOG_VOLUME_WEIGHTED_PH.md": "3fb706202869adc20b10063781f34bcb190f450d",
+    "scripts/aw_m04jz_nam_sobaek_fog_volume_weighted_ph.test.mjs": "1ed96114ca5b4a9a9ebbde1c59377653baf7997f",
+    "docs/aw_g03og_islam_rice_genotype_as_yield_range.json": "10f5d5f8141842106f3a4110229f9a48f91f6f1a",
+    "docs/AW_G03OG_ISLAM_RICE_GENOTYPE_AS_YIELD_RANGE.md": "3499115b3b590ab0df67797e9bd18c3546cebe68",
+    "scripts/aw_g03og_islam_rice_genotype_as_yield_range.test.mjs": "23867aac4b2e3ffad40e09da00b973dc666af84d",
+    "docs/aw_g03oh_jamaica_appraisal_pangola_irrigation_context.json": "d9191363b726362cc307c5049d8625b66774f7fd",
+    "docs/AW_G03OH_JAMAICA_APPRAISAL_PANGOLA_IRRIGATION_CONTEXT.md": "f4f1b3a539e8172452b45bc41aeefacb4994285a",
+    "scripts/aw_g03oh_jamaica_appraisal_pangola_irrigation_context.test.mjs": "bc764bdeeb1269305fa1cb690f5816569682be8c"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -62723,6 +62995,19 @@
     "special_applied_agriculture": [
       "AW-G03OE",
       "AW-G03OF"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r268": {
+    "original_machine": [
+      "AW-M01KM",
+      "AW-M02KO",
+      "AW-M03KS",
+      "AW-M04JZ"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03OG",
+      "AW-G03OH"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
