@@ -1,0 +1,23 @@
+{
+  "id": "AW-M04HP",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Mohammad Asif, Rekha Yadav, Aditi Sugha, Manpreet Singh Bhatti",
+  "source": "https://doi.org/10.3390/atmos13091376",
+  "publisher": "Atmosphere 13(9):1376 (2022), abstract, section3.3/3.5 and Figure3",
+  "rights": "Open access article; factual paraphrase, no reproduction of figures.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "collected_n": 30,
+  "figure3_n": 26,
+  "sulfate_ppm": 77.5,
+  "nitrate_ppm": 9.3,
+  "sulfate_g_mol": 96.06,
+  "nitrate_g_mol": 62,
+  "author_labeled_molar_ratio": 10.6,
+  "ratio_of_means_molar": 5.378582830175584,
+  "ratio_of_means_equivalent": 10.757165660351168,
+  "nh4_measured": false,
+  "qualification": null,
+  "accepted": null
+}

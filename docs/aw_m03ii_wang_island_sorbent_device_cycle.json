@@ -1,0 +1,20 @@
+{
+  "id": "AW-M03II",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Wenwen Wang, Sitao Xie, Quanwen Pan, Yanjun Dai, Ruzhu Wang, Tianshu Ge",
+  "source": "https://doi.org/10.1016/j.rser.2021.110802",
+  "publisher": "Renewable and Sustainable Energy Reviews 141:110802 (2021), primary laboratory-device abstract",
+  "rights": "Factual paraphrase and independently derived arithmetic; reuse rights not verified.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "sorbent_kg": 21,
+  "collected_kg_cycle": 7.7,
+  "adsorption_temp_c": 31,
+  "rh_pct": 63,
+  "thermal_efficiency": 0.37,
+  "output_mass_per_sorbent_cycle": 0.3666666666666667,
+  "conditional_kg_per_cycle_hour": 0.32083333333333336,
+  "actual_cycle_hours": null,
+  "accepted": null
+}

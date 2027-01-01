@@ -2511,3 +2511,12 @@ Four original machine evidence packets and two additional agricultural service p
 - [AW-M04HO](docs/AW_M04HO_CAO_FOG_CHEMISTRY_TIMESCALE_SCOPE.md) — original_machine; Atmospheric Environment 360:121402 (2025), author institutional abstract; accepted null.
 - [AW-G03JK](docs/AW_G03JK_SONGTOASRISAKUL_RICE_POSTER_YIELD_SCOPE.md) — special_applied_agriculture; ICRF2026 Bangkok poster PS2-08, primary preliminary abstract; accepted null.
 - [AW-G03JL](docs/AW_G03JL_STANDLEY_PANGOLA_INVALIDATED_COMPARISON.md) — special_applied_agriculture; Queensland Journal of Agricultural and Animal Sciences 38(2):163–177 (1981), Experiment1 Results p167; accepted null.
+
+### R206 — independent machine and applied agricultural source gates
+Four original machine evidence packets and two additional agricultural service packets, no duplication; each retains separate evidence and acceptance null. R163 correction and historical discrepancies remain.
+- [AW-M01IC](docs/AW_M01IC_DAMAK_FOG_ENERGY_ORIGIN_BOUNDARY.md) — original_machine; Science Advances 4(6):eaao5323 (2018), results and experimental setup; accepted null.
+- [AW-M02IE](docs/AW_M02IE_SURYANINGSIH_TEC_DAY_POWER_SCOPE.md) — original_machine; AIP Conference Proceedings 1712:030009 (2016), Table1 and2 pp4–5; indexed manuscript https://www.academia.edu/89355031/Optimal_design_of_an_atmospheric_water_generator_AWG_based_on_thermo_electric_cooler_TEC_for_drought_in_rural_area; accepted null.
+- [AW-M03II](docs/AW_M03II_WANG_ISLAND_SORBENT_DEVICE_CYCLE.md) — original_machine; Renewable and Sustainable Energy Reviews 141:110802 (2021), primary laboratory-device abstract; accepted null.
+- [AW-M04HP](docs/AW_M04HP_ASIF_FOG_MOLAR_EQUIVALENT_DISCREPANCY.md) — original_machine; Atmosphere 13(9):1376 (2022), abstract, section3.3/3.5 and Figure3; accepted null.
+- [AW-G03JM](docs/AW_G03JM_SIRIVADHANABHAKDI_RICE_TDS_YIELD_GATE.md) — special_applied_agriculture; ICRF2026 Bangkok PS6-01, preliminary primary field abstract; accepted null.
+- [AW-G03JN](docs/AW_G03JN_STANDLEY_SILKWOOD_DISTINCT_SITE_SEASON.md) — special_applied_agriculture; Queensland Journal of Agricultural and Animal Sciences 38(2):163–177 (1981), distinct Experiment2 Table3; accepted null.

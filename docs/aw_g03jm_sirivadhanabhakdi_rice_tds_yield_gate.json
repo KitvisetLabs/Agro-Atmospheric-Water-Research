@@ -1,0 +1,43 @@
+{
+  "id": "AW-G03JM",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Rochana Sirivadhanabhakdi, Kampanad Bhaktikul",
+  "source": "https://events.thailandricehub.org/icrf2026/abstract-poster-session?id=6&layout=abstract&view=program",
+  "publisher": "ICRF2026 Bangkok PS6-01, preliminary primary field abstract",
+  "rights": "Factual paraphrase and independently derived arithmetic; reuse rights not verified.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "normal_tds_ppm": [
+    250,
+    400
+  ],
+  "high_tds_ppm": [
+    400,
+    550
+  ],
+  "intrusion_tds_ppm": [
+    2000,
+    2200
+  ],
+  "germination_pct": [
+    97.6,
+    90.2
+  ],
+  "yield_decline_pct": [
+    10.8,
+    20.5
+  ],
+  "harvest_index": [
+    0.46,
+    0.4,
+    0.36
+  ],
+  "germination_delta_pp": 7.4,
+  "relative_yield_ratios": [
+    0.892,
+    0.795
+  ],
+  "actual_awg_delivery": null,
+  "accepted": null
+}

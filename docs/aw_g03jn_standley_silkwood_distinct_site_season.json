@@ -1,0 +1,34 @@
+{
+  "id": "AW-G03JN",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "J. Standley, R. J. Wilson, J. K. Teitzel",
+  "source": "https://era.daf.qld.gov.au/id/eprint/11713/1/QJAAS_38%5B2%5D_1981_pp163-177_standley.pdf#page=9",
+  "publisher": "Queensland Journal of Agricultural and Animal Sciences 38(2):163–177 (1981), distinct Experiment2 Table3",
+  "rights": "Factual paraphrase and independently derived arithmetic; reuse rights not verified.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "pangola_1974_kg_dm_ha": [
+    879,
+    173,
+    1000,
+    894
+  ],
+  "pangola_1975_kg_dm_ha": [
+    1617,
+    155,
+    2286,
+    1376
+  ],
+  "reported_totals": [
+    2946,
+    5434
+  ],
+  "ratio": 1.8445349626612355,
+  "may_nov_rain_mm": [
+    932,
+    1219
+  ],
+  "actual_irrigation_m3": null,
+  "accepted": null
+}

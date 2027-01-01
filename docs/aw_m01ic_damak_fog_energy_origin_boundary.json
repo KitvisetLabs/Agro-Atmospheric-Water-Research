@@ -1,0 +1,20 @@
+{
+  "id": "AW-M01IC",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Maher Damak, Kripa K. Varanasi",
+  "source": "https://doi.org/10.1126/sciadv.aao5323",
+  "publisher": "Science Advances 4(6):eaao5323 (2018), results and experimental setup",
+  "rights": "Factual paraphrase and independently derived arithmetic; reuse rights not verified.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "mesh_width_m": 0.05,
+  "mesh_height_m": 0.05,
+  "ion_power_w_approx": 0.1,
+  "output_g_h_lower": 60,
+  "humidifier_l_h_max": 0.1,
+  "ion_power_area_w_m2": 40,
+  "conditional_ion_only_kwh_m3_upper": 1.6666666666666667,
+  "net_air_volume": null,
+  "accepted": null
+}
