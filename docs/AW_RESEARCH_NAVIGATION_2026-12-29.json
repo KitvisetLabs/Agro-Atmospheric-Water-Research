@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "c8525c4b660f26a91bc575dc389f365d94dbc99d",
-  "coverage": "1257 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "e657debae6bf2a2d59d673c34d1717b4385939c5",
+  "coverage": "1263 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -15481,6 +15481,84 @@
       ],
       "scripts": [
         "scripts/aw_g03kb_esqueda_pangola_weed_baseline_confound.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01IK",
+      "program": "AW-M01",
+      "document": "docs/AW_M01IK_CHEN_FABRIC_TEMPERATURE_CONTRAST.md",
+      "records": [
+        "docs/aw_m01ik_chen_fabric_temperature_contrast.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01ik_chen_fabric_temperature_contrast.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02IM",
+      "program": "AW-M02",
+      "document": "docs/AW_M02IM_HERMAWAN_TEC_SIGN_AND_ENDPOINT_HOLD.md",
+      "records": [
+        "docs/aw_m02im_hermawan_tec_sign_and_endpoint_hold.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02im_hermawan_tec_sign_and_endpoint_hold.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03IQ",
+      "program": "AW-M03",
+      "document": "docs/AW_M03IQ_DONG_HYDROGEL_RELEASE_CONDITIONAL.md",
+      "records": [
+        "docs/aw_m03iq_dong_hydrogel_release_conditional.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03iq_dong_hydrogel_release_conditional.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04HX",
+      "program": "AW-M04",
+      "document": "docs/AW_M04HX_SASAKAWA_CHARGE_BALANCE_NONSAFETY.md",
+      "records": [
+        "docs/aw_m04hx_sasakawa_charge_balance_nonsafety.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04hx_sasakawa_charge_balance_nonsafety.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03KC",
+      "program": "AW-G03",
+      "document": "docs/AW_G03KC_RUNGCHAROEN_HIGHLAND_RICE_IRRIGATION_COMPARATOR.md",
+      "records": [
+        "docs/aw_g03kc_rungcharoen_highland_rice_irrigation_comparator.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03kc_rungcharoen_highland_rice_irrigation_comparator.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03KD",
+      "program": "AW-G03",
+      "document": "docs/AW_G03KD_VELEZ_PANGOLA_WEIGHTED_MASS_SCOPE.md",
+      "records": [
+        "docs/aw_g03kd_velez_pangola_weighted_mass_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03kd_velez_pangola_weighted_mass_scope.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -43392,6 +43470,155 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01ik_chen_fabric_temperature_contrast.json",
+      "blob": "2d3d27fb956c17d7bd439cbf34d398903529e1fd",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "rate_25_mg_cm2_h",
+        "rate_20_mg_cm2_h",
+        "rate_ratio",
+        "field_area",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02im_hermawan_tec_sign_and_endpoint_hold.json",
+      "blob": "b29ff98e8ba2dde156e29aaafbcb00ace32fc97a",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "min_ml",
+        "max_ml",
+        "reported_h",
+        "reported_cop",
+        "specific_ml_h_w_low",
+        "specific_ml_h_w_high",
+        "conditional_low_kwh_l",
+        "conditional_high_kwh_l",
+        "full_wall",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03iq_dong_hydrogel_release_conditional.json",
+      "blob": "c38175e6e0e0abf65b3c7594b9734dcd00b99032",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "uptake_range_g_g",
+        "rh_range",
+        "absorb_h",
+        "release_fraction",
+        "release_h",
+        "solar_kw_m2",
+        "conditional_release_g_g",
+        "actual_tank_g_g",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04hx_sasakawa_charge_balance_nonsafety.json",
+      "blob": "0c950c48aab5d6827f84bd862c0fdb541c8a527c",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "campaign_years",
+        "reported_nonsea_max_pct",
+        "cation_anion_slope",
+        "r_squared",
+        "synthetic_anion_ueq_l",
+        "synthetic_cation_ueq_l",
+        "synthetic_residual_ueq_l",
+        "actual_crop_qualified",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03kc_rungcharoen_highland_rice_irrigation_comparator.json",
+      "blob": "35324bc772040495b3853a24b24e4a6f86ba2a74",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "years",
+        "nonflood_irrig_m3_ha",
+        "flood_irrig_m3_ha",
+        "nonflood_yield_kg_ha",
+        "flood_yield_kg_ha",
+        "ratio_irrig",
+        "actual_awg_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03kd_velez_pangola_weighted_mass_scope.json",
+      "blob": "06fc39ce72b5c93517c3c9c0c6b28c010905a0b6",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "period_years",
+        "harvest_intervals",
+        "fertilizer_rates",
+        "pangola_green_kg_ha_y",
+        "pangola_dm_pct",
+        "pangola_dry_kg_ha_y",
+        "pangola_cp_kg_ha_y",
+        "transvala_dry_kg_ha_y",
+        "conditional_product_dry",
+        "conditional_product_residual",
+        "water_applied_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -47174,7 +47401,25 @@
     "scripts/aw_g03ka_nonay_rice_three_season_total_input.test.mjs": "89a2507044a151b353d80ce2ee51571767f4fc74",
     "docs/aw_g03kb_esqueda_pangola_weed_baseline_confound.json": "dbdd0a3475994959c08a6b1ca45ea1f0d2df52a1",
     "docs/AW_G03KB_ESQUEDA_PANGOLA_WEED_BASELINE_CONFOUND.md": "255142afbe03a541be6b831c5f596bc679fc67ee",
-    "scripts/aw_g03kb_esqueda_pangola_weed_baseline_confound.test.mjs": "93495690c7a95db4b26f7a6b65478955e56fc694"
+    "scripts/aw_g03kb_esqueda_pangola_weed_baseline_confound.test.mjs": "93495690c7a95db4b26f7a6b65478955e56fc694",
+    "docs/aw_m01ik_chen_fabric_temperature_contrast.json": "2d3d27fb956c17d7bd439cbf34d398903529e1fd",
+    "docs/AW_M01IK_CHEN_FABRIC_TEMPERATURE_CONTRAST.md": "74eae0b7c60eaee9a0843a5ccb369cd1d664a08e",
+    "scripts/aw_m01ik_chen_fabric_temperature_contrast.test.mjs": "bd4145dabdff181eca91e8fd35c77d9baeb056de",
+    "docs/aw_m02im_hermawan_tec_sign_and_endpoint_hold.json": "b29ff98e8ba2dde156e29aaafbcb00ace32fc97a",
+    "docs/AW_M02IM_HERMAWAN_TEC_SIGN_AND_ENDPOINT_HOLD.md": "88ea607c14c2a446594b21d689e36c0b51650fbb",
+    "scripts/aw_m02im_hermawan_tec_sign_and_endpoint_hold.test.mjs": "bd2360fd19572ef26a3d90c930ba5231c0578538",
+    "docs/aw_m03iq_dong_hydrogel_release_conditional.json": "c38175e6e0e0abf65b3c7594b9734dcd00b99032",
+    "docs/AW_M03IQ_DONG_HYDROGEL_RELEASE_CONDITIONAL.md": "4572b42d20bf3bf0c5bcd142963b4b17b5213389",
+    "scripts/aw_m03iq_dong_hydrogel_release_conditional.test.mjs": "79b63197592a295eda4f75a7714d728b3bebbe2b",
+    "docs/aw_m04hx_sasakawa_charge_balance_nonsafety.json": "0c950c48aab5d6827f84bd862c0fdb541c8a527c",
+    "docs/AW_M04HX_SASAKAWA_CHARGE_BALANCE_NONSAFETY.md": "2d8550e29c357963208f05c912f3c2afc4443685",
+    "scripts/aw_m04hx_sasakawa_charge_balance_nonsafety.test.mjs": "50afe3f4bce61fe49985f1b74a05b77cb98142bf",
+    "docs/aw_g03kc_rungcharoen_highland_rice_irrigation_comparator.json": "35324bc772040495b3853a24b24e4a6f86ba2a74",
+    "docs/AW_G03KC_RUNGCHAROEN_HIGHLAND_RICE_IRRIGATION_COMPARATOR.md": "f65abc6b5da198fe757df4816886450f108e0005",
+    "scripts/aw_g03kc_rungcharoen_highland_rice_irrigation_comparator.test.mjs": "82d3a1648ea293aadc988b6d598b39f2b7cb0f3c",
+    "docs/aw_g03kd_velez_pangola_weighted_mass_scope.json": "06fc39ce72b5c93517c3c9c0c6b28c010905a0b6",
+    "docs/AW_G03KD_VELEZ_PANGOLA_WEIGHTED_MASS_SCOPE.md": "b68dd705fc5c9cfc8e2dad97d2ad8ed704974c4f",
+    "scripts/aw_g03kd_velez_pangola_weighted_mass_scope.test.mjs": "7de8ef97044876b6725e312da518dc73e543b0f6"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -48018,6 +48263,19 @@
     "special_applied_agriculture": [
       "AW-G03KA",
       "AW-G03KB"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r214": {
+    "original_machine": [
+      "AW-M01IK",
+      "AW-M02IM",
+      "AW-M03IQ",
+      "AW-M04HX"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03KC",
+      "AW-G03KD"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
