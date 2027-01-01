@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "3c4798529f66a88c826892d76a6bcb5c48487a3e",
-  "coverage": "1617 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "7f858c931872fc5d03dc84b0fa778fb6cd5b49a4",
+  "coverage": "1623 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -20161,6 +20161,84 @@
       ],
       "scripts": [
         "scripts/aw_g03or_caro_costas_1965_rainfall_not_demand.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01KS",
+      "program": "AW-M01",
+      "document": "docs/AW_M01KS_GARCIA_2004_ATITLAN_PAIRED_SITE.md",
+      "records": [
+        "docs/aw_m01ks_garcia_2004_atitlan_paired_site.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01ks_garcia_2004_atitlan_paired_site.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02KU",
+      "program": "AW-M02",
+      "document": "docs/AW_M02KU_DEARBORN_2024_AUXILIARY_ENERGY_BOUNDARY.md",
+      "records": [
+        "docs/aw_m02ku_dearborn_2024_auxiliary_energy_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02ku_dearborn_2024_auxiliary_energy_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03KY",
+      "program": "AW-M03",
+      "document": "docs/AW_M03KY_VELASCO_2012_SERIAL_RECOVERY.md",
+      "records": [
+        "docs/aw_m03ky_velasco_2012_serial_recovery.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03ky_velasco_2012_serial_recovery.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04KF",
+      "program": "AW-M04",
+      "document": "docs/AW_M04KF_CAPE_2015_OROGRAPHIC_CHEMISTRY_SCOPE.md",
+      "records": [
+        "docs/aw_m04kf_cape_2015_orographic_chemistry_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04kf_cape_2015_orographic_chemistry_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03OS",
+      "program": "AW-G03",
+      "document": "docs/AW_G03OS_DITTMAR_2010_SOIL_STOCK_BALANCE.md",
+      "records": [
+        "docs/aw_g03os_dittmar_2010_soil_stock_balance.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03os_dittmar_2010_soil_stock_balance.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03OT",
+      "program": "AW-G03",
+      "document": "docs/AW_G03OT_CARO_COSTAS_1972_GRAZING_DENOMINATOR.md",
+      "records": [
+        "docs/aw_g03ot_caro_costas_1972_grazing_denominator.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03ot_caro_costas_1972_grazing_denominator.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -57929,6 +58007,184 @@
         "actual_lcow"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01ks_garcia_2004_atitlan_paired_site.json",
+      "blob": "8ef48e1e9bfe222083a8076029a4e4be637b2e9e",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "same_location_site5_1_l_m2_day",
+        "same_location_site5_2_l_m2_day",
+        "conditional_ratio",
+        "conditional_difference_l_m2_day",
+        "collectors",
+        "sites",
+        "same_program",
+        "actual_orientation_causal_effect",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02ku_dearborn_2024_auxiliary_energy_boundary.json",
+      "blob": "7b5bf489c1e75806e5c613ebcfc694b1317fc353",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "synthetic_baseline_kwh",
+        "synthetic_baseline_water_l",
+        "synthetic_new_base_kwh",
+        "synthetic_auxiliary_kwh",
+        "synthetic_new_raw_l",
+        "synthetic_baseline_kwh_l",
+        "synthetic_new_kwh_l",
+        "synthetic_break_even_water_l",
+        "actual_acoustic_gain",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03ky_velasco_2012_serial_recovery.json",
+      "blob": "032fa3eaaacea0cf0522d9f14290d41eb0b7d5c4",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "synthetic_adsorbed_kg",
+        "synthetic_released_kg",
+        "synthetic_condensed_kg",
+        "synthetic_recovered_kg",
+        "synthetic_recovery_fraction",
+        "synthetic_stage_fractions",
+        "actual_sorbent_recovery",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04kf_cape_2015_orographic_chemistry_scope.json",
+      "blob": "1a905221b82fc1416367a422ba451a5aade17d57",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "historical_default_factor",
+        "reported_sea_salt_factor",
+        "reported_pollutant_factor_approx",
+        "conditional_sea_salt_ratio",
+        "conditional_pollutant_ratio",
+        "suau_original_lab_record",
+        "source_followup",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03os_dittmar_2010_soil_stock_balance.json",
+      "blob": "466eee77c0d5571ed11bfb234ed30e22fb2ccdff",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "as_input_kg_ha_year",
+        "as_accumulation_kg_ha_year",
+        "as_loss_kg_ha_year",
+        "conditional_retained_fraction",
+        "monsoon_loss_range_kg_ha_year",
+        "percolation_loss_up_to_kg_ha_year",
+        "actual_permanent_removal",
+        "same_study_lineage",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03ot_caro_costas_1972_grazing_denominator.json",
+      "blob": "ed39e47b01aead55056ba368748a2165b23f326f",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "reported_annual_gain_lb_acre",
+        "reported_daily_gain_lb_head",
+        "reported_equivalent_steers_acre",
+        "conditional_365d_lb_acre",
+        "conditional_implied_head_days",
+        "conditional_rounded_residual_lb",
+        "actual_irrigation_volume",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -62791,7 +63047,25 @@
     "scripts/aw_g03oq_dittmar_2007_paddy_soil_heterogeneity.test.mjs": "f3e4705ea2b9b9e3468b5b8d9e1af228636f0acd",
     "docs/aw_g03or_caro_costas_1965_rainfall_not_demand.json": "23484b87361ebc8c8c485046925944cd981dff35",
     "docs/AW_G03OR_CARO_COSTAS_1965_RAINFALL_NOT_DEMAND.md": "ed5beda3541b7113644661a94c8389abc62aec0b",
-    "scripts/aw_g03or_caro_costas_1965_rainfall_not_demand.test.mjs": "b930a4a8d69bbcae90afc5777a87fbf5201fb729"
+    "scripts/aw_g03or_caro_costas_1965_rainfall_not_demand.test.mjs": "b930a4a8d69bbcae90afc5777a87fbf5201fb729",
+    "docs/aw_m01ks_garcia_2004_atitlan_paired_site.json": "8ef48e1e9bfe222083a8076029a4e4be637b2e9e",
+    "docs/AW_M01KS_GARCIA_2004_ATITLAN_PAIRED_SITE.md": "7e5a3c71c33691c067b84ad17ec2af636b983f2e",
+    "scripts/aw_m01ks_garcia_2004_atitlan_paired_site.test.mjs": "89018f7fc804313775dab6714e55a06cbc9da212",
+    "docs/aw_m02ku_dearborn_2024_auxiliary_energy_boundary.json": "7b5bf489c1e75806e5c613ebcfc694b1317fc353",
+    "docs/AW_M02KU_DEARBORN_2024_AUXILIARY_ENERGY_BOUNDARY.md": "0aa146799f6e5795daff9f610f9fe217ba2991f5",
+    "scripts/aw_m02ku_dearborn_2024_auxiliary_energy_boundary.test.mjs": "7ac2dd7409cbd9e2a4e27dffce8df5e307efd6de",
+    "docs/aw_m03ky_velasco_2012_serial_recovery.json": "032fa3eaaacea0cf0522d9f14290d41eb0b7d5c4",
+    "docs/AW_M03KY_VELASCO_2012_SERIAL_RECOVERY.md": "59c9e84ff893f9ea26c88c1e6d358be493462d88",
+    "scripts/aw_m03ky_velasco_2012_serial_recovery.test.mjs": "288090fe0370a0eab73bc523f50080ec31280bf1",
+    "docs/aw_m04kf_cape_2015_orographic_chemistry_scope.json": "1a905221b82fc1416367a422ba451a5aade17d57",
+    "docs/AW_M04KF_CAPE_2015_OROGRAPHIC_CHEMISTRY_SCOPE.md": "ca577bb1a050a6d8b3c1c9af6b0843cc8916adb0",
+    "scripts/aw_m04kf_cape_2015_orographic_chemistry_scope.test.mjs": "34b7c018bfda753faf0b3c50aad9b07957e600c1",
+    "docs/aw_g03os_dittmar_2010_soil_stock_balance.json": "466eee77c0d5571ed11bfb234ed30e22fb2ccdff",
+    "docs/AW_G03OS_DITTMAR_2010_SOIL_STOCK_BALANCE.md": "84c67c55ca4b09324bd6fe4b1bb613e9f7fd6267",
+    "scripts/aw_g03os_dittmar_2010_soil_stock_balance.test.mjs": "43619c5eeb6063e5cfcdb71c87ba85ebd426eda4",
+    "docs/aw_g03ot_caro_costas_1972_grazing_denominator.json": "ed39e47b01aead55056ba368748a2165b23f326f",
+    "docs/AW_G03OT_CARO_COSTAS_1972_GRAZING_DENOMINATOR.md": "3f3ca6ac74a4a14c2cc3b96d1e5677817331b2c2",
+    "scripts/aw_g03ot_caro_costas_1972_grazing_denominator.test.mjs": "d67e53879be69b3df3357cd9e0d8709a57124131"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -64446,6 +64720,19 @@
     "special_applied_agriculture": [
       "AW-G03OQ",
       "AW-G03OR"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r274": {
+    "original_machine": [
+      "AW-M01KS",
+      "AW-M02KU",
+      "AW-M03KY",
+      "AW-M04KF"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03OS",
+      "AW-G03OT"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
