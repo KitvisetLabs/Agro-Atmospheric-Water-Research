@@ -1,0 +1,32 @@
+{
+  "id": "AW-M02JQ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Katherine Elizabeth Andrango Miranda (2023)",
+  "source": "https://dspace.ups.edu.ec/bitstream/123456789/24430/1/TTS1206.pdf#page=75",
+  "publisher": "Universidad Politécnica Salesiana thesis Tables 5–6 and §4.3",
+  "rights": "Citation and independently derived factual arithmetic only; redistribution rights unverified.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "night_ml": [
+    283,
+    326.5,
+    330.5,
+    350.5,
+    309
+  ],
+  "day_ml": [
+    268,
+    245,
+    224.5,
+    231.5,
+    213.5
+  ],
+  "hours_per_run": 6,
+  "printed_eq9_ml": 355.5,
+  "printed_eq9_hours": 16.9,
+  "conditional_night_ml_h": 53.31666666666667,
+  "conditional_day_ml_h": 39.416666666666664,
+  "qualified_l": null,
+  "accepted": null
+}

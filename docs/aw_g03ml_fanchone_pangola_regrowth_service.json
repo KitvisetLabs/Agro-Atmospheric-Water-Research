@@ -1,0 +1,32 @@
+{
+  "id": "AW-G03ML",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "A. Fanchone, H. Archimede, R. Delagarde, M. Boval (2012)",
+  "source": "https://www.cambridge.org/core/journals/animal/article/abs/comparison-of-intake-and-digestibility-of-fresh-digitaria-decumbens-grass-fed-to-sheep-indoors-or-at-pasture-at-two-different-stages-of-regrowth/7B422A4C19C49BE1E08B6C51FC3BFD40",
+  "publisher": "animal DOI 10.1017/S175173111100259X publisher abstract",
+  "rights": "Citation and independently derived factual arithmetic only; redistribution rights unverified.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "regrowth_days": [
+    21,
+    35
+  ],
+  "distinct_rams": [
+    10,
+    10
+  ],
+  "periods_per_experiment": 2,
+  "period_days": 28,
+  "indoor_pasture_omi_ratio": [
+    1.1,
+    1.16
+  ],
+  "indoor_omd_lower_report_pct": [
+    1.8,
+    2.7
+  ],
+  "conditional_omi_ratio_of_ratios": 1.0545454545454545,
+  "irrigation_l": null,
+  "accepted": null
+}

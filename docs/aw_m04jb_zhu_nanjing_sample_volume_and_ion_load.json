@@ -1,0 +1,47 @@
+{
+  "id": "AW-M04JB",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Dandan Zhu, Shuxian Fan, Chunyang Hu, Hongwei Zhang, Sirui Zhang, Luyao Zhang (2020)",
+  "source": "https://www.sciengine.com/cfs/files/pdfs/view/1000-6923/C29EA9DCD35241F489213DFA27027521.pdf#page=2",
+  "publisher": "China Environmental Science 40(8):3342–3351 Table 1 and §2.1.1",
+  "rights": "Citation and independently derived factual arithmetic only; redistribution rights unverified.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "stage_ml_by_group": [
+    [
+      9.5,
+      null,
+      23.5
+    ],
+    [
+      null,
+      10.5,
+      13.5
+    ],
+    [
+      41,
+      24,
+      91
+    ],
+    [
+      4.5,
+      20.6,
+      4.5
+    ],
+    [
+      2.5,
+      null,
+      null
+    ]
+  ],
+  "stage_total_ml": [
+    57.5,
+    55.1,
+    132.5
+  ],
+  "group3_small_tic_mg_l": 1472,
+  "conditional_group3_small_ion_mg": 133.952,
+  "qualified_l": null,
+  "accepted": null
+}

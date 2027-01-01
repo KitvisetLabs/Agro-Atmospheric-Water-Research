@@ -2855,3 +2855,12 @@ Four original machine evidence packets and two additional agricultural service p
 - [AW-M04JA](docs/AW_M04JA_HU_LUSHAN_SIZE_RESOLVED_ION_MEDIANS.md) — original_machine; Acta Meteorologica Sinica DOI 10.11676/qxxb2019.034 §2.1 and Table 2; accepted null.
 - [AW-G03MI](docs/AW_G03MI_CAMBODIA_RICE_IRRIGATION_ACCESS_COEFFICIENTS.md) — special_applied_agriculture; Journal of Southeast Asian Economies DOI 10.1355/ae41-2b Table 4 p115; accepted null.
 - [AW-G03MJ](docs/AW_G03MJ_SUZUKI_PANGOLA_HAY_SERVICE_ENERGY.md) — special_applied_agriculture; JARQ DOI 10.6090/jarq.42.123 abstract; accepted null.
+
+### R244 — independent machine and applied agricultural source gates
+Four original machine evidence packets and two additional agricultural service packets, no duplication; separate evidence and acceptance null. R163/R226 corrections and all owner ethical links remain.
+- [AW-M01JO](docs/AW_M01JO_JIMENEZ_ATIQUIPA_MONTH_WEIGHTING.md) — original_machine; Second International Conference on Fog and Fog Collection pp255–256 Table 3; accepted null.
+- [AW-M02JQ](docs/AW_M02JQ_ANDRANGO_LLOA_DAY_NIGHT_PROTOTYPE.md) — original_machine; Universidad Politécnica Salesiana thesis Tables 5–6 and §4.3; accepted null.
+- [AW-M03JU](docs/AW_M03JU_CAS_MPC_CYCLE_TIMING_SCOPE.md) — original_machine; MIT Mechanical Engineering thesis repository abstract, hdl1721.1/165121; accepted null.
+- [AW-M04JB](docs/AW_M04JB_ZHU_NANJING_SAMPLE_VOLUME_AND_ION_LOAD.md) — original_machine; China Environmental Science 40(8):3342–3351 Table 1 and §2.1.1; accepted null.
+- [AW-G03MK](docs/AW_G03MK_SAMOY_PASCUAL_RICE_AWD_DEPTH_SCOPE.md) — special_applied_agriculture; Field Crops Research DOI 10.1016/j.fcr.2024.109674 abstract and field-water-level snippet; accepted null.
+- [AW-G03ML](docs/AW_G03ML_FANCHONE_PANGOLA_REGROWTH_SERVICE.md) — special_applied_agriculture; animal DOI 10.1017/S175173111100259X publisher abstract; accepted null.

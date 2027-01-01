@@ -1,0 +1,22 @@
+{
+  "id": "AW-G03MK",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Kristine Samoy-Pascual et al. (2025)",
+  "source": "https://www.sciencedirect.com/science/article/pii/S0378429024004271",
+  "publisher": "Field Crops Research DOI 10.1016/j.fcr.2024.109674 abstract and field-water-level snippet",
+  "rights": "Citation and independently derived factual arithmetic only; redistribution rights unverified.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "seasons": 2,
+  "treatments": 6,
+  "awd_depth_relative_soil_cm": [
+    -20,
+    -10
+  ],
+  "conditional_depth_span_cm": 10,
+  "rai_m2": 1600,
+  "conditional_surface_slab_l": 160000,
+  "actual_irrigation_l": null,
+  "accepted": null
+}

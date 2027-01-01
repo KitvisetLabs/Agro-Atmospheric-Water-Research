@@ -1,0 +1,37 @@
+{
+  "id": "AW-M01JO",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Percy Jiménez, Carmelo Talavera, Francisco Villasante, Luis Villegas, Aldo Ortega (2001)",
+  "source": "https://cms.fogquest.org/wp-content/uploads/2023/06/i-Jimenez-et-al-2001-Fog-as-a-water.pdf#page=2",
+  "publisher": "Second International Conference on Fog and Fog Collection pp255–256 Table 3",
+  "rights": "Citation and independently derived factual arithmetic only; redistribution rights unverified.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "monthly_daily_l_m2": [
+    48.8,
+    34.6,
+    25.5,
+    19.5,
+    8.1,
+    4,
+    3.1,
+    10.6
+  ],
+  "calendar_days": [
+    31,
+    30,
+    31,
+    30,
+    31,
+    31,
+    28,
+    31
+  ],
+  "authors_average_l_m2_d": 19.28,
+  "collector_count": 20,
+  "each_area_m2": 48,
+  "conditional_area_m2": 960,
+  "qualified_l": null,
+  "accepted": null
+}

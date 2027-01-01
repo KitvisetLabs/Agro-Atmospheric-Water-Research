@@ -1,0 +1,20 @@
+{
+  "id": "AW-M03JU",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Jan Luka Čas (2025)",
+  "source": "https://dspace.mit.edu/entities/publication/9ed8e1e1-a9d6-4344-8df9-32e60451d96e",
+  "publisher": "MIT Mechanical Engineering thesis repository abstract, hdl1721.1/165121",
+  "rights": "CC BY-NC-ND 4.0 thesis; citation and original factual arithmetic only, no redistribution or adapted source text.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "isotherm_types": 5,
+  "optimization_modes": 3,
+  "max_cycle_end_difference_s": 10000,
+  "reported_max_efficiency_gain_pp": 3,
+  "conditional_cycle_end_difference_h": 2.7777777777777777,
+  "model_mode_grid": 15,
+  "wall_kwh": null,
+  "qualified_l": null,
+  "accepted": null
+}
