@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "80e302ecd3711f1b18828c0ef85941d8f778f4bd",
-  "coverage": "1533 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "52626a2c8379fae22c8ce9a9ea9760dc3899f19a",
+  "coverage": "1539 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -19069,6 +19069,84 @@
       ],
       "scripts": [
         "scripts/aw_g03np_queensland_irrigated_pangola_output_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01KE",
+      "program": "AW-M01",
+      "document": "docs/AW_M01KE_ATACAMA_EDUCATIONAL_COLLECTOR_ALLOCATION.md",
+      "records": [
+        "docs/aw_m01ke_atacama_educational_collector_allocation.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01ke_atacama_educational_collector_allocation.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02KG",
+      "program": "AW-M02",
+      "document": "docs/AW_M02KG_LITTRELL_PATENT_WIND_ACTUATION_BOUNDARY.md",
+      "records": [
+        "docs/aw_m02kg_littrell_patent_wind_actuation_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02kg_littrell_patent_wind_actuation_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03KK",
+      "program": "AW-M03",
+      "document": "docs/AW_M03KK_SHENG_AEROGEL_WATER_UPTAKE_DENOMINATOR.md",
+      "records": [
+        "docs/aw_m03kk_sheng_aerogel_water_uptake_denominator.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03kk_sheng_aerogel_water_uptake_denominator.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04JR",
+      "program": "AW-M04",
+      "document": "docs/AW_M04JR_MUNGER_URBAN_FOG_LEAD_LOWER_BOUND.md",
+      "records": [
+        "docs/aw_m04jr_munger_urban_fog_lead_lower_bound.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04jr_munger_urban_fog_lead_lower_bound.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03NQ",
+      "program": "AW-G03",
+      "document": "docs/AW_G03NQ_MORSHED_2010_RICE_YIELD_WATER_DISCREPANCY.md",
+      "records": [
+        "docs/aw_g03nq_morshed_2010_rice_yield_water_discrepancy.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03nq_morshed_2010_rice_yield_water_discrepancy.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03NR",
+      "program": "AW-G03",
+      "document": "docs/AW_G03NR_LIU_PANGOLA_AGRIVOLTAIC_YIELD_SCOPE.md",
+      "records": [
+        "docs/aw_g03nr_liu_pangola_agrivoltaic_yield_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03nr_liu_pangola_agrivoltaic_yield_scope.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -54369,6 +54447,187 @@
         "actual_lcow"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01ke_atacama_educational_collector_allocation.json",
+      "blob": "553b3dc000f72594606bec0165a1598f80ee0d74",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "collectors_total",
+        "garden_collectors",
+        "station_collectors",
+        "garden_projected_l_day",
+        "synthetic_equal_garden_plants",
+        "conditional_equal_l_plant_day",
+        "actual_garden_delivery_l",
+        "actual_qualified_crop_water_l",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02kg_littrell_patent_wind_actuation_boundary.json",
+      "blob": "c66f87a8888d61f3fc2884f6e237567468a33adc",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "stated_wind_mph",
+        "converted_wind_m_s",
+        "synthetic_hour_classes_mph",
+        "conditional_actuation_candidates",
+        "actual_condensation_l",
+        "actual_wall_energy",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03kk_sheng_aerogel_water_uptake_denominator.json",
+      "blob": "29fef03fcd139cf4c2a3b3dacb0c335653cc166a",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "reported_uptake_g_per_g",
+        "reported_cumulative_g_per_g",
+        "reported_cyclic_hours",
+        "printed_equation_denominator",
+        "defined_wet_m1_after",
+        "defined_dry_m2_before",
+        "synthetic_dry_g",
+        "synthetic_wet_g",
+        "conditional_dry_basis",
+        "conditional_wet_basis",
+        "raw_eq_visual_verified",
+        "actual_recovered_liquid_l",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04jr_munger_urban_fog_lead_lower_bound.json",
+      "blob": "b6033eba6c7e644894f84d4913fec87ca804a6fc",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "lead_reported_over_mmolar",
+        "lead_atomic_mass_g_mol",
+        "lead_lower_bound_mg_l",
+        "lead_bound_inclusive",
+        "iron_reported_over_mmolar",
+        "iron_atomic_mass_g_mol",
+        "iron_lower_bound_mg_l",
+        "actual_sample_cooccurrence",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03nq_morshed_2010_rice_yield_water_discrepancy.json",
+      "blob": "99c34f1d6b0d48fc4e8651a9b6d4e16213c42ea3",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "control_grain_t_ha",
+        "comparison_grain_t_ha",
+        "control_water_cm",
+        "comparison_water_cm",
+        "computed_reduction_pct",
+        "indexed_reduction_pct",
+        "computed_water_saving_pct",
+        "conditional_water_delta_l_rai",
+        "indexed_wue_kg_ha_cm",
+        "recomputed_wue_kg_ha_cm",
+        "visual_table_verified",
+        "actual_crop_demand",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03nr_liu_pangola_agrivoltaic_yield_scope.json",
+      "blob": "0f2a984c68e477e55f5935cc8c8d512bc116e12f",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "unshaded_mixed_dm_t_ha",
+        "partial_shade_mixed_dm_t_ha",
+        "conditional_ratio",
+        "conditional_difference_kg_rai",
+        "harvest_count",
+        "modeled_site_shade_fraction",
+        "modeled_relative_yield",
+        "actual_pangola_only_yield",
+        "actual_water_input_l",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -58979,7 +59238,25 @@
     "scripts/aw_g03no_philrice_2014_report_rainfall_denominator.test.mjs": "45abcd643b644935cc1c5d0071fb0ef473124fe0",
     "docs/aw_g03np_queensland_irrigated_pangola_output_scope.json": "d1f0e1385af5474a58d1315c0bec91682b65ec82",
     "docs/AW_G03NP_QUEENSLAND_IRRIGATED_PANGOLA_OUTPUT_SCOPE.md": "ccad72efcedc2fd92b1c2eb2b9fea0940d610342",
-    "scripts/aw_g03np_queensland_irrigated_pangola_output_scope.test.mjs": "28c14e3d59c9c676a49e8956ce8b49239723325a"
+    "scripts/aw_g03np_queensland_irrigated_pangola_output_scope.test.mjs": "28c14e3d59c9c676a49e8956ce8b49239723325a",
+    "docs/aw_m01ke_atacama_educational_collector_allocation.json": "553b3dc000f72594606bec0165a1598f80ee0d74",
+    "docs/AW_M01KE_ATACAMA_EDUCATIONAL_COLLECTOR_ALLOCATION.md": "d6add57680e988933e5c364442ac631b41d605e4",
+    "scripts/aw_m01ke_atacama_educational_collector_allocation.test.mjs": "a29c3b3aa71a5f00877cc17df4d6c753df46ad13",
+    "docs/aw_m02kg_littrell_patent_wind_actuation_boundary.json": "c66f87a8888d61f3fc2884f6e237567468a33adc",
+    "docs/AW_M02KG_LITTRELL_PATENT_WIND_ACTUATION_BOUNDARY.md": "1ce4a7097319a50bbbd2382af2516887c1ad769f",
+    "scripts/aw_m02kg_littrell_patent_wind_actuation_boundary.test.mjs": "a05e2dc0c7e90f9c4eb0b5a7105a0422cafd87cc",
+    "docs/aw_m03kk_sheng_aerogel_water_uptake_denominator.json": "29fef03fcd139cf4c2a3b3dacb0c335653cc166a",
+    "docs/AW_M03KK_SHENG_AEROGEL_WATER_UPTAKE_DENOMINATOR.md": "a236a395c558460801ea2aa674381c84ffc97d9f",
+    "scripts/aw_m03kk_sheng_aerogel_water_uptake_denominator.test.mjs": "1bceb1a42afdfd190093593bd377901bed1e0a65",
+    "docs/aw_m04jr_munger_urban_fog_lead_lower_bound.json": "b6033eba6c7e644894f84d4913fec87ca804a6fc",
+    "docs/AW_M04JR_MUNGER_URBAN_FOG_LEAD_LOWER_BOUND.md": "5e7f11c19780775994462c80c1da6ac3147d3874",
+    "scripts/aw_m04jr_munger_urban_fog_lead_lower_bound.test.mjs": "7ce00eaa0719c991e6c3c93d00ae158fe00d5739",
+    "docs/aw_g03nq_morshed_2010_rice_yield_water_discrepancy.json": "99c34f1d6b0d48fc4e8651a9b6d4e16213c42ea3",
+    "docs/AW_G03NQ_MORSHED_2010_RICE_YIELD_WATER_DISCREPANCY.md": "238ecd0f4cae3b07da530406ffe82f4dc8551e2f",
+    "scripts/aw_g03nq_morshed_2010_rice_yield_water_discrepancy.test.mjs": "92c7f944db80c4ceac108281a13e424e37877a22",
+    "docs/aw_g03nr_liu_pangola_agrivoltaic_yield_scope.json": "0f2a984c68e477e55f5935cc8c8d512bc116e12f",
+    "docs/AW_G03NR_LIU_PANGOLA_AGRIVOLTAIC_YIELD_SCOPE.md": "88570c2e5b27c0de1feccef03ffeb1788765b4df",
+    "scripts/aw_g03nr_liu_pangola_agrivoltaic_yield_scope.test.mjs": "8d304152a0ea90def54e9b755e923a8e4e1805c5"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -60452,6 +60729,19 @@
     "special_applied_agriculture": [
       "AW-G03NO",
       "AW-G03NP"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r260": {
+    "original_machine": [
+      "AW-M01KE",
+      "AW-M02KG",
+      "AW-M03KK",
+      "AW-M04JR"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03NQ",
+      "AW-G03NR"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
