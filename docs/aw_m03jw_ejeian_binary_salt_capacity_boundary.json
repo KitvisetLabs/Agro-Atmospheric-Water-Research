@@ -1,0 +1,19 @@
+{
+  "id": "AW-M03JW",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "M. Ejeian, A. Entezari, R.Z. Wang (2020)",
+  "source": "https://www.sciencedirect.com/science/article/abs/pii/S1359431120311807",
+  "publisher": "Applied Thermal Engineering DOI 10.1016/j.applthermaleng.2020.115396 abstract",
+  "rights": "Citation and independently derived factual arithmetic only; redistribution rights unverified.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "maximum_uptake_g_g": 2.29,
+  "reported_volumetric_uptake_g_cm3": 0.78,
+  "prototype_water_g_g": 0.92,
+  "prototype_max_rh_pct": 35,
+  "conditional_cross_scope_ratio": 0.4017467248908297,
+  "conditional_density_g_cm3": 0.3406113537117904,
+  "qualified_l": null,
+  "accepted": null
+}

@@ -1,0 +1,22 @@
+{
+  "id": "AW-M01JQ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "C. M. Escobar, A. Lopez, H. F. Aristizabal, J. M. Molina (2010)",
+  "source": "https://meetingorganizer.copernicus.org/FOGDEW2010/FOGDEW2010-67.pdf#page=1",
+  "publisher": "5th International Conference on Fog, Fog Collection and Dew abstract FOGDEW2010-67",
+  "rights": "Citation and independently derived factual arithmetic only; redistribution rights unverified.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "sfc_count": 8,
+  "best_month_rate_l_m2_d": 2,
+  "large_collector_m2": 25,
+  "conditional_large_l_d": 50,
+  "altitude_m": [
+    2600,
+    2800
+  ],
+  "actual_large_output_l": null,
+  "qualified_l": null,
+  "accepted": null
+}

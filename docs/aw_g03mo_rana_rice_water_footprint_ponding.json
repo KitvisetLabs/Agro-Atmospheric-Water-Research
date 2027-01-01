@@ -1,0 +1,37 @@
+{
+  "id": "AW-G03MO",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Md. Mamun Rana, Khalid Mahmud, Atiqur Rahman, M.M.R. Jahangir, M.G. Mostofa Amin (2025)",
+  "source": "https://wse.hhu.edu.cn/en/article/doi/10.1016/j.wse.2025.09.004",
+  "publisher": "Water Science and Engineering 18(4):454–463 abstract DOI 10.1016/j.wse.2025.09.004",
+  "rights": "Open-access publisher article; citation and independent factual arithmetic only.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "ponding_cm": [
+    0,
+    2,
+    5
+  ],
+  "aman_water_footprint_l_kg": [
+    1224,
+    1252,
+    1360
+  ],
+  "boro_water_footprint_l_kg": [
+    1289,
+    1662,
+    1953
+  ],
+  "uncontrolled_percolation_cm_aman": [
+    10,
+    13
+  ],
+  "uncontrolled_percolation_cm_boro": [
+    20,
+    21
+  ],
+  "actual_irrigation_l": null,
+  "accepted": null,
+  "conditional_boro_reduction": 0.3399897593445981
+}

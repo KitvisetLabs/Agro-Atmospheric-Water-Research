@@ -1,0 +1,34 @@
+{
+  "id": "AW-G03MP",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "M.C. Rees and D.J. Minson (1978)",
+  "source": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/A339A1DF9DAC904FBF712CD020942244/S0007114578000872a.pdf/div-class-title-fertilizer-sulphur-as-a-factor-affecting-voluntary-intake-digestibility-and-retention-time-of-pangola-grass-span-class-italic-digitaria-decumbens-span-by-sheep-div.pdf#page=3",
+  "publisher": "British Journal of Nutrition 39:5 Table1 DOI 10.1079/BJN19780005",
+  "rights": "Citation and independently derived factual arithmetic only; redistribution rights unverified.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "harvest_stages": 7,
+  "dm_kg_ha": [
+    4040,
+    5280
+  ],
+  "s_g_kg_dm": [
+    1.03,
+    1.57
+  ],
+  "adf_g_kg_dm": [
+    361,
+    385
+  ],
+  "lignin_g_kg_dm": [
+    59,
+    74
+  ],
+  "conditional_s_kg_ha": [
+    4.1612,
+    8.2896
+  ],
+  "irrigation_l": null,
+  "accepted": null
+}

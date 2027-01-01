@@ -2547,3 +2547,12 @@ Four original machine evidence packets and two additional agricultural service p
 - [AW-M04JC](docs/AW_M04JC_KHOURY_ALSACE_PHENOL_ACID_SCOPE.md) — original_machine; Atmosphere DOI 10.3390/atmos15101240 §§2.1,3.1–3.2; accepted null.
 - [AW-G03MM](docs/AW_G03MM_EVANGELISTA_RICE_TURNOUT_WATER_SCOPE.md) — special_applied_agriculture; Agricultural Systems DOI 10.1016/j.agsy.2025.104491 Table3; accepted null.
 - [AW-G03MN](docs/AW_G03MN_CARO_COSTAS_COROZAL_PANGOLA_RAINFALL.md) — special_applied_agriculture; Journal of Agriculture of University of Puerto Rico Table1 pp43–46; accepted null.
+
+### R246 — independent machine and applied agricultural source gates
+Four original machine evidence packets and two additional agricultural service packets, no duplication; separate evidence and acceptance null. R163/R226 corrections and all owner ethical links remain.
+- [AW-M01JQ](docs/AW_M01JQ_ESCOBAR_COLOMBIA_FOG_SCHOOL.md) — original_machine; 5th International Conference on Fog, Fog Collection and Dew abstract FOGDEW2010-67; accepted null.
+- [AW-M02JS](docs/AW_M02JS_MAFLA_ECUADOR_TEC_WARMING_SHORT_RUN.md) — original_machine; Escuela Politécnica Nacional thesis §3.1.4–3.1.5 pp25–26; accepted null.
+- [AW-M03JW](docs/AW_M03JW_EJEIAN_BINARY_SALT_CAPACITY_BOUNDARY.md) — original_machine; Applied Thermal Engineering DOI 10.1016/j.applthermaleng.2020.115396 abstract; accepted null.
+- [AW-M04JD](docs/AW_M04JD_MATTSSON_PO_VALLEY_FOG_RESIDUAL_SCOPE.md) — original_machine; Atmospheric Chemistry and Physics DOI 10.5194/acp-25-7973-2025 §§3.3–3.4; accepted null.
+- [AW-G03MO](docs/AW_G03MO_RANA_RICE_WATER_FOOTPRINT_PONDING.md) — special_applied_agriculture; Water Science and Engineering 18(4):454–463 abstract DOI 10.1016/j.wse.2025.09.004; accepted null.
+- [AW-G03MP](docs/AW_G03MP_REES_MINSON_PANGOLA_SULPHUR_SERVICE.md) — special_applied_agriculture; British Journal of Nutrition 39:5 Table1 DOI 10.1079/BJN19780005; accepted null.

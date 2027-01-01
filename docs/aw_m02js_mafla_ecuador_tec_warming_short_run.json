@@ -1,0 +1,21 @@
+{
+  "id": "AW-M02JS",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Jhoan Alexander Mafla Maza (2023)",
+  "source": "https://bibdigital.epn.edu.ec/bitstream/15000/24359/1/CD%2013278.pdf",
+  "publisher": "Escuela Politécnica Nacional thesis §3.1.4–3.1.5 pp25–26",
+  "rights": "Citation and independently derived factual arithmetic only; redistribution rights unverified.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "run_hours": 10,
+  "measured_ml": 200,
+  "ambient_c": 18,
+  "rh_pct": 100,
+  "initial_drop_observation_h": 0.5,
+  "cold_side_warming_h": 4,
+  "conditional_rate_ml_h": 20,
+  "wall_kwh": null,
+  "qualified_l": null,
+  "accepted": null
+}

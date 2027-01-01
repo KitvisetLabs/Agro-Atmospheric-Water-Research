@@ -1,0 +1,18 @@
+{
+  "id": "AW-M04JD",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "F. Mattsson, A. Neuberger, L. Heikkinen, Y. Gramlich, M. Paglione, M. Rinaldi, S. Decesari, P. Zieger, I. Riipinen, C. Mohr (2025)",
+  "source": "https://acp.copernicus.org/articles/25/7973/2025/",
+  "publisher": "Atmospheric Chemistry and Physics DOI 10.5194/acp-25-7973-2025 §§3.3–3.4",
+  "rights": "Open-access article; factual citation and independent arithmetic only.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "fog_residual_water_ion_spectra_r": 0.89,
+  "ambient_n2_organic_n_pct": 5,
+  "fogwater_n2_organic_n_pct": 10,
+  "conditional_r_squared": 0.7921,
+  "conditional_fraction_ratio": 2,
+  "qualified_l": null,
+  "accepted": null
+}
