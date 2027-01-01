@@ -1,0 +1,41 @@
+{
+  "id": "AW-G03NW",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "M.M.H. Oliver, M.S.U. Talukder and M. Ahmed (2008)",
+  "source": "https://ageconsearch.umn.edu/record/208321/files/4841-17616-1-PB.pdf#page=4",
+  "publisher": "Journal of Bangladesh Agricultural University 6(2),409–414, Table 4",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-02 ICT",
+  "partition": "special_applied_agriculture",
+  "t1_cm": [
+    112.2,
+    122.2
+  ],
+  "t2_cm": [
+    92.2,
+    97.2
+  ],
+  "means_cm": [
+    117.2,
+    94.7
+  ],
+  "grain_kg_ha": [
+    6860,
+    6580
+  ],
+  "reported_wue_kg_ha_cm": [
+    58.53,
+    69.48
+  ],
+  "mean_saving_cm": 22.5,
+  "conditional_rai_l": 360000,
+  "abstract_reported_saving_cm": 15,
+  "plot_area_m2": 10,
+  "plots": 24,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

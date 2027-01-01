@@ -1,0 +1,23 @@
+{
+  "id": "AW-M04JU",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Manabu Igawa, Ko Matsumura and Hiroshi Okochi (2002)",
+  "source": "https://doi.org/10.1021/es0105358",
+  "publisher": "Environmental Science & Technology 36(1), 1–6, author abstract",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-02 ICT",
+  "partition": "original_machine",
+  "summit_height_m": 1252,
+  "fog_duration_fraction": 0.46,
+  "conditional_hours_365d": 4029.6,
+  "source_throughfall_to_rain_water_approx": 2,
+  "synthetic_deposition_ratio": 4,
+  "conditional_concentration_ratio": 2,
+  "actual_concentration_ratio": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

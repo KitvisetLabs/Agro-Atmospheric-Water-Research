@@ -1,0 +1,50 @@
+{
+  "id": "AW-G03NX",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Queensland Department of Primary Industries (1975)",
+  "source": "https://era.dpi.qld.gov.au/id/eprint/10390/1/Annual%20Reports_QDPI_1974-1975.pdf#page=17",
+  "publisher": "1974–1975 annual report p13 Parada Research Station, indexed text",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-02 ICT",
+  "partition": "special_applied_agriculture",
+  "n_kg_ha": [
+    500,
+    670
+  ],
+  "stocking_breeders_ha": [
+    [
+      4.94,
+      8.2
+    ],
+    [
+      6.6,
+      9.9
+    ]
+  ],
+  "calving_pct": [
+    [
+      100,
+      80
+    ],
+    [
+      91.7,
+      50
+    ]
+  ],
+  "conditional_pp_drop": [
+    20,
+    41.7
+  ],
+  "carcass_kg_ha": [
+    509,
+    755
+  ],
+  "actual_crop_kg_ha": null,
+  "actual_irrigation_l_ha": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

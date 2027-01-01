@@ -1,0 +1,28 @@
+{
+  "id": "AW-M02KJ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Diego Castanon Seoane (2012)",
+  "source": "https://patents.google.com/patent/US20120073320A1/en",
+  "publisher": "US 2012/0073320 A1 inventor disclosure",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-02 ICT",
+  "partition": "original_machine",
+  "air_cfm_per_fan": [
+    3000,
+    3500
+  ],
+  "m3_per_ft3": 0.028316846592,
+  "synthetic_extracted_g_m3": 1,
+  "conditional_kg_h": [
+    5.0970323865600005,
+    5.94653778432
+  ],
+  "actual_removed_g_m3": null,
+  "actual_watt": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

@@ -1,0 +1,21 @@
+{
+  "id": "AW-M01KH",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "FogQuest",
+  "source": "https://www.fogquest.org/projects/pending-projects/ethopia",
+  "publisher": "FogQuest pending field-project record",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-02 ICT",
+  "partition": "original_machine",
+  "residents_approx": 700,
+  "synthetic_l_person_day": 2,
+  "synthetic_service_l_day": 1400,
+  "actual_collector_yield": null,
+  "additional_farm_users": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

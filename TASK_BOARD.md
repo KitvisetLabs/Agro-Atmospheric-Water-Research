@@ -2582,3 +2582,12 @@ Four original machine source packets and two additional agricultural service pac
 - [AW-M04JT](docs/AW_M04JT_JACOB_ION_BALANCE_NOT_ANALYTE_VALIDATION.md) — original_machine; Tellus B DOI10.3402/tellusb.v36i4.14909; Table indexed publisher PDF page4; accepted null.
 - [AW-G03NU](docs/AW_G03NU_MANIRUZZAMAN_RICE_RAIN_INPUT_SCOPE.md) — special_applied_agriculture; Bangladesh Rice Journal 17(1–2):68–78 report pp71–72; accepted null.
 - [AW-G03NV](docs/AW_G03NV_QUEENSLAND_1972_73_PANGOLA_HEIFER_ENDPOINT_SCOPE.md) — special_applied_agriculture; Queensland public annual report p28, indexed OCR; accepted null.
+
+### R263 — independent machine and applied agricultural source gates
+Four original machine source packets and two additional agricultural service packets; separate evidence and acceptance null. Prior R163/R226 corrections, owner ethics links, R254 Buu, R257 Ghoneim, R258 Khan, R260 Sheng/Morshed, R261 Riverside/Paul and R262 Queensland holds remain.
+- [AW-M01KH](docs/AW_M01KH_FOGQUEST_ZUQUALA_PENDING_SERVICE.md) — original_machine; FogQuest pending field-project record; accepted null.
+- [AW-M02KJ](docs/AW_M02KJ_SEOANE_AIRFLOW_MASS_BOUND.md) — original_machine; US 2012/0073320 A1 inventor disclosure; accepted null.
+- [AW-M03KN](docs/AW_M03KN_BULANG_SILICA_LOADING_VERSUS_DELIVERY.md) — original_machine; US patent US4197713A description; accepted null.
+- [AW-M04JU](docs/AW_M04JU_IGAWA_FOG_THROUGHFALL_POLLUTANT_DENOMINATOR.md) — original_machine; Environmental Science & Technology 36(1), 1–6, author abstract; accepted null.
+- [AW-G03NW](docs/AW_G03NW_OLIVER_BORO_TABLE4_WATER_SCOPE.md) — special_applied_agriculture; Journal of Bangladesh Agricultural University 6(2),409–414, Table 4; accepted null.
+- [AW-G03NX](docs/AW_G03NX_QUEENSLAND_PARADA_IRRIGATED_STOCKING_CONFOUND.md) — special_applied_agriculture; 1974–1975 annual report p13 Parada Research Station, indexed text; accepted null.

@@ -1,0 +1,26 @@
+{
+  "id": "AW-M03KN",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Wolfgang Bulang (1980)",
+  "source": "https://patents.google.com/patent/US4197713A/en",
+  "publisher": "US patent US4197713A description",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-02 ICT",
+  "partition": "original_machine",
+  "source_g_water_per_100g_gel_max": 75,
+  "source_rh_boundary_pct": [
+    50,
+    60
+  ],
+  "synthetic_gel_kg": 2,
+  "conditional_loaded_kg": 1.5,
+  "synthetic_recovery_fraction": 0.5,
+  "conditional_product_kg": 0.75,
+  "actual_cycle_water": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "potability": null,
+  "actual_lcow": null
+}
