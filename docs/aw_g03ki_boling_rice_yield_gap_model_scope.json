@@ -1,0 +1,21 @@
+{
+  "id": "AW-G03KI",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "A. A. Boling, B. A. M. Bouman, T. P. Tuong, Y. Konboon, D. Harnpichitvitaya",
+  "source": "https://doi.org/10.1016/j.njas.2010.05.001",
+  "publisher": "NJAS Wageningen Journal of Life Sciences 58:11–19 (2011), publisher abstract",
+  "rights": "Royal Netherlands Society for Agricultural Sciences copyright; open archive under Elsevier user license; facts only.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "modeled_gap_mg_ha": 1.76,
+  "modeled_n_gap_mg_ha": 1.48,
+  "modeled_water_gap_mg_ha": 0.02,
+  "conditional_residual_mg_ha": 0.26,
+  "water_gap_kg_rai": 3.2,
+  "overall_gap_kg_rai": 281.6,
+  "n_gap_kg_rai": 236.8,
+  "actual_deficit_l": null,
+  "actual_awg_marginal_kg_rai": null,
+  "accepted": null
+}

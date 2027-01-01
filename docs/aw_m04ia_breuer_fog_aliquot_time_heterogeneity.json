@@ -1,0 +1,22 @@
+{
+  "id": "AW-M04IA",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Bettina Breuer, Neng-Huei Lin, Weiti Tseng, Yen-Jen Lai, Otto Klemm",
+  "source": "https://doi.org/10.16993/tellusb.35",
+  "publisher": "Tellus B (2023), abstract and event analysis; primary PDF https://storage.googleapis.com/jnl-su-j-tbcpm-files/journals/1/articles/35/650d82e940652.pdf#page=11",
+  "rights": "CC BY 4.0; factual paraphrase and original arithmetic only.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "aliquot_ml": 10,
+  "median_seconds": 225,
+  "conditional_median_collect_ml_h": 160,
+  "traditional_interval_min": 30,
+  "conditional_frequency_ratio": 8,
+  "event_median_seconds": 210,
+  "event_median_wind_m_s": 0.78,
+  "conditional_advective_m": 163.8,
+  "actual_bulk_delivered_water_l": null,
+  "potability": null,
+  "accepted": null
+}

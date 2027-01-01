@@ -1,0 +1,35 @@
+{
+  "id": "AW-M02IP",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "José Manuel Chávez, Daniel Fernando Espejel-Blanco, Fredy Alberto Hernández-Aguirre, Luis Eduardo Rascón-Barceló",
+  "source": "https://www.ecorfan.org/bolivia/researchjournals/Desarrollo_Urbano_y_Sustentable/vol6num19/Revista_de_Desarrollo_Urbano_y_Sustentable_V6_N19.pdf#page=36",
+  "publisher": "Revista del Desarrollo Urbano y Sustentable 6(19):22–30 (2020), DOI 10.35429/JUSD.2020.19.6.22.30, Table 2",
+  "rights": "ECORFAN all rights reserved, facts and own arithmetic only.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "hours": 12,
+  "reported_wh": [
+    45.82,
+    183.36,
+    275.04
+  ],
+  "gross_ml": [
+    25,
+    128,
+    200
+  ],
+  "conditional_wh_per_ml": [
+    1.8328,
+    1.4325,
+    1.3752000000000002
+  ],
+  "conditional_if_values_average_w_kwh_l": [
+    21.9936,
+    17.19,
+    16.5024
+  ],
+  "table_header_ratio_unit": "W/mL",
+  "actual_wall_kwh_l": null,
+  "accepted": null
+}

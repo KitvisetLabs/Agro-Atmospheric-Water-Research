@@ -1,0 +1,20 @@
+{
+  "id": "AW-M03IT",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Yang Wang, Shouwei Gao, Hongmei Zhong, Baoping Zhang, Miaomiao Cui, Mengnan Jiang, Steven Wang, Zuankai Wang",
+  "source": "https://doi.org/10.1016/j.xcrp.2022.100879",
+  "publisher": "Cell Reports Physical Science 3:100879 (2022), Fig4D and conclusions, primary author repository https://scholars.cityu.edu.hk/ws/portalfiles/portal/108411589/1_s2.0_S2666386422001539_main.pdf#page=3",
+  "rights": "CC BY-NC-ND 4.0; factual paraphrase and original calculations only.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "reported_g_g_day": 2.62,
+  "reported_l_m2_day": 2.8,
+  "conditional_mass_kg_m2": 1.0687022900763357,
+  "conditional_10m2_l_day": 28,
+  "conditional_10m2_mass_kg": 10.687022900763358,
+  "simulated_c": 25,
+  "actual_field_l": null,
+  "actual_qualified_l": null,
+  "accepted": null
+}

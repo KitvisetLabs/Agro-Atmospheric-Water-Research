@@ -2610,3 +2610,12 @@ Four original machine evidence packets and two additional agricultural service p
 - [AW-M04HZ](docs/AW_M04HZ_SASAKAWA_COARSE_AEROSOL_SAMPLING_SCOPE.md) — original_machine; Journal of Geophysical Research 108(D3), 4120 (2003), sections 2–3; ship campaign KY01-3 Leg1; accepted null.
 - [AW-G03KG](docs/AW_G03KG_MIYAGAWA_RICE_SUPPLEMENTAL_AREA_AND_YIELD_SCOPE.md) — special_applied_agriculture; Tropical Agriculture and Development 55(3):97–102 (2011); primary Tables 1 and 3 at https://www.jstage.jst.go.jp/article/jsta/55/3/55_3_97/_pdf/-char/ja; accepted null.
 - [AW-G03KH](docs/AW_G03KH_LAREDO_PANGOLA_INITIAL_REGROWTH_WATER_EQUIVALENT.md) — special_applied_agriculture; British Journal of Nutrition 33:159 (1975), primary methods p160; CSIRO Lawes plots; accepted null.
+
+### R217 — independent machine and applied agricultural source gates
+Four original machine evidence packets and two additional agricultural service packets, no duplication; each retains separate evidence and acceptance null. R163 correction and historical discrepancies remain.
+- [AW-M01IN](docs/AW_M01IN_WANG_DROPLET_JUMPING_RELATIVE_BOUND.md) — original_machine; Journal of Materials Chemistry A 9:1507–1516 (2021); author abstract https://research.polyu.edu.hk/en/publications/beetle-and-cactus-inspired-surface-endows-continuous-and-directio/; accepted null.
+- [AW-M02IP](docs/AW_M02IP_CHAVEZ_PELTIER_ENERGY_UNIT_AMBIGUITY.md) — original_machine; Revista del Desarrollo Urbano y Sustentable 6(19):22–30 (2020), DOI 10.35429/JUSD.2020.19.6.22.30, Table 2; accepted null.
+- [AW-M03IT](docs/AW_M03IT_WANG_MULTICYCLE_AREAL_MASS_CROSSCHECK.md) — original_machine; Cell Reports Physical Science 3:100879 (2022), Fig4D and conclusions, primary author repository https://scholars.cityu.edu.hk/ws/portalfiles/portal/108411589/1_s2.0_S2666386422001539_main.pdf#page=3; accepted null.
+- [AW-M04IA](docs/AW_M04IA_BREUER_FOG_ALIQUOT_TIME_HETEROGENEITY.md) — original_machine; Tellus B (2023), abstract and event analysis; primary PDF https://storage.googleapis.com/jnl-su-j-tbcpm-files/journals/1/articles/35/650d82e940652.pdf#page=11; accepted null.
+- [AW-G03KI](docs/AW_G03KI_BOLING_RICE_YIELD_GAP_MODEL_SCOPE.md) — special_applied_agriculture; NJAS Wageningen Journal of Life Sciences 58:11–19 (2011), publisher abstract; accepted null.
+- [AW-G03KJ](docs/AW_G03KJ_VARELA_PANGOLA_ESTABLISHMENT_DENSITY_CONFOUND.md) — special_applied_agriculture; Acta Agronómica 9(3–4):185–202 (1959), original abstract, Palmira experiments 1956 and 1957; accepted null.

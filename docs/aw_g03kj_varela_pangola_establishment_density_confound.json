@@ -1,0 +1,30 @@
+{
+  "id": "AW-G03KJ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "James Varela Martínez",
+  "source": "https://revistas.unal.edu.co/index.php/acta_agronomica/article/view/49039",
+  "publisher": "Acta Agronómica 9(3–4):185–202 (1959), original abstract, Palmira experiments 1956 and 1957",
+  "rights": "CC BY-NC-ND 4.0. Factual paraphrase and original arithmetic only.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "square_spacing_m": [
+    0.25,
+    0.5,
+    1
+  ],
+  "conditional_positions_m2": [
+    16,
+    4,
+    1
+  ],
+  "conditional_positions_rai": [
+    25600,
+    6400,
+    1600
+  ],
+  "density_ratio": 16,
+  "actual_surviving_plants": null,
+  "actual_crop_irrigation_l": null,
+  "accepted": null
+}

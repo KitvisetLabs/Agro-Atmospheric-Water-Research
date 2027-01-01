@@ -1,0 +1,20 @@
+{
+  "id": "AW-M01IN",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Xikui Wang, Jia Zeng, Jing Li, Xinquan Yu, Zuankai Wang, Youfa Zhang",
+  "source": "https://doi.org/10.1039/D0TA10123K",
+  "publisher": "Journal of Materials Chemistry A 9:1507–1516 (2021); author abstract https://research.polyu.edu.hk/en/publications/beetle-and-cactus-inspired-surface-endows-continuous-and-directio/",
+  "rights": "Royal Society of Chemistry copyright; facts and original scenario only.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "reported_improvement_times_lower": 11,
+  "strict_lower": true,
+  "scenario_control_ml": 1,
+  "scenario_conservative_ratio_bound_ml": 11,
+  "scenario_increment_lower_ml": 10,
+  "actual_control_ml": null,
+  "actual_device_yield_ml": null,
+  "actual_wall_kwh_l": null,
+  "accepted": null
+}
