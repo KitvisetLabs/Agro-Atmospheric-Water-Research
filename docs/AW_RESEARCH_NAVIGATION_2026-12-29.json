@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "33336df9f906cccc43623a7967d0eb6ec9dfa3a2",
-  "coverage": "1653 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "7543480944e3348aff2ee2d171ada7b609ab1fbf",
+  "coverage": "1659 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -20629,6 +20629,84 @@
       ],
       "scripts": [
         "scripts/aw_g03pd_whitney_pangola_foliage_sampling_control.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01KY",
+      "program": "AW-M01",
+      "document": "docs/AW_M01KY_GABRIEL_GRUNOW_ZERO_VS_FOGDRIP_EVENTS.md",
+      "records": [
+        "docs/aw_m01ky_gabriel_grunow_zero_vs_fogdrip_events.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01ky_gabriel_grunow_zero_vs_fogdrip_events.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02LA",
+      "program": "AW-M02",
+      "document": "docs/AW_M02LA_ANDERSON_DISPENSING_SERVICE_AUXILIARY_COST.md",
+      "records": [
+        "docs/aw_m02la_anderson_dispensing_service_auxiliary_cost.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02la_anderson_dispensing_service_auxiliary_cost.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03LE",
+      "program": "AW-M03",
+      "document": "docs/AW_M03LE_ELLSWORTH_CLAIM_UPTAKE_WINDOW_DENOMINATOR.md",
+      "records": [
+        "docs/aw_m03le_ellsworth_claim_uptake_window_denominator.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03le_ellsworth_claim_uptake_window_denominator.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04KL",
+      "program": "AW-M04",
+      "document": "docs/AW_M04KL_POLKOWSKA_AIRCRAFT_CLOUD_ANALYTE_PANEL_SCOPE.md",
+      "records": [
+        "docs/aw_m04kl_polkowska_aircraft_cloud_analyte_panel_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04kl_polkowska_aircraft_cloud_analyte_panel_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03PE",
+      "program": "AW-G03",
+      "document": "docs/AW_G03PE_GARNIER_RICE_TIME_RESOLVED_ARSENIC_SCOPE.md",
+      "records": [
+        "docs/aw_g03pe_garnier_rice_time_resolved_arsenic_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03pe_garnier_rice_time_resolved_arsenic_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03PF",
+      "program": "AW-G03",
+      "document": "docs/AW_G03PF_WHITNEY_GREEN_MIXED_PANGOLA_YIELD_DENOMINATOR.md",
+      "records": [
+        "docs/aw_g03pf_whitney_green_mixed_pangola_yield_denominator.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03pf_whitney_green_mixed_pangola_yield_denominator.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -59480,6 +59558,183 @@
         "actual_lcow"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01ky_gabriel_grunow_zero_vs_fogdrip_events.json",
+      "blob": "f1a26eca91d04456fdbe758c98a1ea0c7d1d40ab",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "all_events",
+        "fog_only_zero_grunow",
+        "fog_only_positive_grunow",
+        "zero_grunow_throughfall_mm",
+        "positive_grunow_throughfall_mm",
+        "relative_zero_count",
+        "relative_zero_throughfall",
+        "actual_collector_efficiency",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02la_anderson_dispensing_service_auxiliary_cost.json",
+      "blob": "882e7251e637aac15af0c83feea482d81bdd2017",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "synthetic_harvest_kwh",
+        "synthetic_dispense_conditioning_kwh",
+        "synthetic_quality_kwh",
+        "synthetic_l",
+        "conditional_harvest_only_kwh_l",
+        "conditional_service_kwh_l",
+        "actual_wall_energy",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03le_ellsworth_claim_uptake_window_denominator.json",
+      "blob": "03d447c12ff21ac2810dc3acc2b584259b13c435",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "claim_first_hour_weight_fraction",
+        "claim_ten_hour_weight_fraction",
+        "conditional_dry_sheet_kg",
+        "conditional_1h_uptake_kg",
+        "conditional_10h_uptake_kg",
+        "actual_recovery_kg",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04kl_polkowska_aircraft_cloud_analyte_panel_scope.json",
+      "blob": "ce3cb71eb38135ed997ddc18d215d229c60590da",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "cloud_classes",
+        "named_anion_n",
+        "named_cation_n",
+        "synthetic_samples_per_class",
+        "conditional_named_ion_slots",
+        "trace_metal_count",
+        "actual_laboratory_sample_count",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03pe_garnier_rice_time_resolved_arsenic_scope.json",
+      "blob": "ce326145fcdc16883a1ce17f1970a2a179324c09",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "irrigation_as_approx_ug_l",
+        "control_water_as_lt_ug_l",
+        "soil_water_initial_lt_ug_l",
+        "soil_water_peak_gt_ug_l",
+        "soil_water_final_lt_ug_l",
+        "strict_peak_initial_ratio_gt",
+        "control_soil_water_max_ug_l",
+        "strict_peak_vs_control_max_gt",
+        "actual_grain_as",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03pf_whitney_green_mixed_pangola_yield_denominator.json",
+      "blob": "1132e7a4ba042e0a6b9f64734f19caeb5f8776bd",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "pure_pangola_dm_kg_ha_year",
+        "mixed_90cm_dm_kg_ha_year",
+        "mixed_45cm_dm_kg_ha_year",
+        "mixed_45_vs_90_total_difference_kg_ha_year",
+        "mixed_45_vs_90_total_ratio",
+        "legume_fraction_gt",
+        "conditional_pangola_component_lt_kg_ha_year",
+        "actual_irrigation_l",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -64450,7 +64705,25 @@
     "scripts/aw_g03pc_rahman_rice_grain_fraction_water_quality_control.test.mjs": "2e0640d1c5ec31832e715fcb52fefa2092ddec9f",
     "docs/aw_g03pd_whitney_pangola_foliage_sampling_control.json": "5524aa95cf4a287c2436d90046d04986b0dd2bf4",
     "docs/AW_G03PD_WHITNEY_PANGOLA_FOLIAGE_SAMPLING_CONTROL.md": "86b392a0fd51dc234807aba81860c6c943e8cf83",
-    "scripts/aw_g03pd_whitney_pangola_foliage_sampling_control.test.mjs": "478dda9e3e9a4d0ee97136fa8273d52620d3f1b0"
+    "scripts/aw_g03pd_whitney_pangola_foliage_sampling_control.test.mjs": "478dda9e3e9a4d0ee97136fa8273d52620d3f1b0",
+    "docs/aw_m01ky_gabriel_grunow_zero_vs_fogdrip_events.json": "f1a26eca91d04456fdbe758c98a1ea0c7d1d40ab",
+    "docs/AW_M01KY_GABRIEL_GRUNOW_ZERO_VS_FOGDRIP_EVENTS.md": "b8aba978495bc8ee76d604b44af151060cb47958",
+    "scripts/aw_m01ky_gabriel_grunow_zero_vs_fogdrip_events.test.mjs": "910b00f093f5eef76b39b4ff7bf2b182c1f0f71d",
+    "docs/aw_m02la_anderson_dispensing_service_auxiliary_cost.json": "882e7251e637aac15af0c83feea482d81bdd2017",
+    "docs/AW_M02LA_ANDERSON_DISPENSING_SERVICE_AUXILIARY_COST.md": "d9ce0916b4b58bc8c2673a767d45451cda9d41fe",
+    "scripts/aw_m02la_anderson_dispensing_service_auxiliary_cost.test.mjs": "7bc3eb8fc2276c4ed57d7d9722e0e1d93f9dd10a",
+    "docs/aw_m03le_ellsworth_claim_uptake_window_denominator.json": "03d447c12ff21ac2810dc3acc2b584259b13c435",
+    "docs/AW_M03LE_ELLSWORTH_CLAIM_UPTAKE_WINDOW_DENOMINATOR.md": "9d3b085618c905ae0aea6fc3be4f283905ad97e3",
+    "scripts/aw_m03le_ellsworth_claim_uptake_window_denominator.test.mjs": "9a9938abc165829473884021d61410b0aa66e315",
+    "docs/aw_m04kl_polkowska_aircraft_cloud_analyte_panel_scope.json": "ce3cb71eb38135ed997ddc18d215d229c60590da",
+    "docs/AW_M04KL_POLKOWSKA_AIRCRAFT_CLOUD_ANALYTE_PANEL_SCOPE.md": "01235d640e86a00f112999aec3d9716774c79fac",
+    "scripts/aw_m04kl_polkowska_aircraft_cloud_analyte_panel_scope.test.mjs": "a2ff96aa9f55fc525c4a2d01d972a019b1d4b3d0",
+    "docs/aw_g03pe_garnier_rice_time_resolved_arsenic_scope.json": "ce326145fcdc16883a1ce17f1970a2a179324c09",
+    "docs/AW_G03PE_GARNIER_RICE_TIME_RESOLVED_ARSENIC_SCOPE.md": "9453c094b0b1fb77dba858873a3800b9be5e754d",
+    "scripts/aw_g03pe_garnier_rice_time_resolved_arsenic_scope.test.mjs": "61835657e0ee548a4c037081048e79ecd8fb7dab",
+    "docs/aw_g03pf_whitney_green_mixed_pangola_yield_denominator.json": "1132e7a4ba042e0a6b9f64734f19caeb5f8776bd",
+    "docs/AW_G03PF_WHITNEY_GREEN_MIXED_PANGOLA_YIELD_DENOMINATOR.md": "4cb8c86bbe570a62d52131e25fe983d57984cae6",
+    "scripts/aw_g03pf_whitney_green_mixed_pangola_yield_denominator.test.mjs": "3070afa7bb3fb4db2a19757b5a1a67d8deb36a63"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -66183,6 +66456,19 @@
     "special_applied_agriculture": [
       "AW-G03PC",
       "AW-G03PD"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r280": {
+    "original_machine": [
+      "AW-M01KY",
+      "AW-M02LA",
+      "AW-M03LE",
+      "AW-M04KL"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03PE",
+      "AW-G03PF"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
