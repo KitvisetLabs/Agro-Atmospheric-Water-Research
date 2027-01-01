@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "c3935dfb42ba105d2c4d5cf5e0b9a7d0323e6e60",
-  "coverage": "1305 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "6e1e378b4bd3ba9e8ef6eaf20a7defc1d30e00fb",
+  "coverage": "1311 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -16105,6 +16105,84 @@
       ],
       "scripts": [
         "scripts/aw_g03kr_roberts_carbon_pangola_site.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01IS",
+      "program": "AW-M01",
+      "document": "docs/AW_M01IS_ZHOU_HARP_CAPTURE_RATE.md",
+      "records": [
+        "docs/aw_m01is_zhou_harp_capture_rate.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01is_zhou_harp_capture_rate.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02IU",
+      "program": "AW-M02",
+      "document": "docs/AW_M02IU_CHETANKUMAR_TEC_RATE_SCOPE.md",
+      "records": [
+        "docs/aw_m02iu_chetankumar_tec_rate_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02iu_chetankumar_tec_rate_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03IY",
+      "program": "AW-M03",
+      "document": "docs/AW_M03IY_GUAN_BIOMASS_SORBENT_RELEASE.md",
+      "records": [
+        "docs/aw_m03iy_guan_biomass_sorbent_release.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03iy_guan_biomass_sorbent_release.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04IF",
+      "program": "AW-M04",
+      "document": "docs/AW_M04IF_HERCKES_RADIATION_FOG_IONS.md",
+      "records": [
+        "docs/aw_m04if_herckes_radiation_fog_ions.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04if_herckes_radiation_fog_ions.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03KS",
+      "program": "AW-G03",
+      "document": "docs/AW_G03KS_ISUWAN_RICE_POT_VISUAL_CONTROL.md",
+      "records": [
+        "docs/aw_g03ks_isuwan_rice_pot_visual_control.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03ks_isuwan_rice_pot_visual_control.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03KT",
+      "program": "AW-G03",
+      "document": "docs/AW_G03KT_KHUAMANGKORN_PANGOLA_SEASON_SERVICE.md",
+      "records": [
+        "docs/aw_g03kt_khuamangkorn_pangola_season_service.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03kt_khuamangkorn_pangola_season_service.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -45246,6 +45324,148 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01is_zhou_harp_capture_rate.json",
+      "blob": "a78c6dca9b7a5bca4739f43e65f2caff97ace794",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "rate_mg_cm2_min",
+        "converted_kg_m2_h",
+        "conditional_100cm2_ml_h",
+        "full_field_recovery",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02iu_chetankumar_tec_rate_scope.json",
+      "blob": "dd4fe15cb43a459dd71fcfa746df2e14271b65a3",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "rate_min_ml_h",
+        "rate_max_ml_h",
+        "conditional_day_min_l",
+        "conditional_day_max_l",
+        "tds_upper_ppm",
+        "actual_wall_sec",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03iy_guan_biomass_sorbent_release.json",
+      "blob": "319c7be1611c2b8e3e7f2ca9193a009240e066f3",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "uptake_low_g_g",
+        "uptake_high_g_g",
+        "desorption_pct",
+        "desorption_c",
+        "conditional_released_low_g_g",
+        "conditional_released_high_g_g",
+        "outdoor_electric_kg_kg_day",
+        "actual_tank_recovery",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04if_herckes_radiation_fog_ions.json",
+      "blob": "ac8db12e2b1253c8b634d07f3e90b7eef75d1931",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "median_nh4_microN",
+        "median_no3_microN",
+        "ratio_of_medians",
+        "conditional_nh4_mg_l",
+        "conditional_no3_mg_l",
+        "actual_acceptability",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03ks_isuwan_rice_pot_visual_control.json",
+      "blob": "d2bee9424dfbfe8c11de1078a4f891c5255aa4a1",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "awd_l_pot",
+        "cf_l_pot",
+        "printed_saving_pct",
+        "recomputed_saving_pct",
+        "awd_l_kg",
+        "cf_l_kg",
+        "printed_relative_l_kg_reduction_pct",
+        "recomputed_l_kg_reduction_pct",
+        "ocr_wrong_awd_l_pot",
+        "ocr_wrong_awd_l_kg",
+        "actual_field_water",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03kt_khuamangkorn_pangola_season_service.json",
+      "blob": "9fbea15eeac9f89be7c4a91c44adf93bdb18dffd",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "cooperative_producers",
+        "voluntary_trial_producers",
+        "conditional_participation_pct",
+        "reported_soil_ph",
+        "actual_irrigation_deficit_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -49172,7 +49392,25 @@
     "scripts/aw_g03kq_sudchit_maetaeng_rice_water.test.mjs": "f7859f7851001ca5030a27da10f9ee68bfb93b44",
     "docs/aw_g03kr_roberts_carbon_pangola_site.json": "104f5c822b439b4cb79630c8c1b9583c8e40732c",
     "docs/AW_G03KR_ROBERTS_CARBON_PANGOLA_SITE.md": "14e8a0d401f7b61be7d90f265f7e0f7e47828266",
-    "scripts/aw_g03kr_roberts_carbon_pangola_site.test.mjs": "051cc23e075d25a8f8b60fe34f57e8f016bc0938"
+    "scripts/aw_g03kr_roberts_carbon_pangola_site.test.mjs": "051cc23e075d25a8f8b60fe34f57e8f016bc0938",
+    "docs/aw_m01is_zhou_harp_capture_rate.json": "a78c6dca9b7a5bca4739f43e65f2caff97ace794",
+    "docs/AW_M01IS_ZHOU_HARP_CAPTURE_RATE.md": "d833312e0f79bc42021085e61b4987b1fbfc0a37",
+    "scripts/aw_m01is_zhou_harp_capture_rate.test.mjs": "3b65e8193efa3cf8ddce4691a2e7fd4abe6feb8b",
+    "docs/aw_m02iu_chetankumar_tec_rate_scope.json": "dd4fe15cb43a459dd71fcfa746df2e14271b65a3",
+    "docs/AW_M02IU_CHETANKUMAR_TEC_RATE_SCOPE.md": "f3f0c0c321bff06301823666fbecde3186059364",
+    "scripts/aw_m02iu_chetankumar_tec_rate_scope.test.mjs": "d51b3c3c4e8ae4a656f285558cf77f0dd92159d4",
+    "docs/aw_m03iy_guan_biomass_sorbent_release.json": "319c7be1611c2b8e3e7f2ca9193a009240e066f3",
+    "docs/AW_M03IY_GUAN_BIOMASS_SORBENT_RELEASE.md": "f59734227bb11810d8c9b674c315fcc64d938bc5",
+    "scripts/aw_m03iy_guan_biomass_sorbent_release.test.mjs": "0d9c0b2bac5d2ee8866ff5f7a014760a8ce752f3",
+    "docs/aw_m04if_herckes_radiation_fog_ions.json": "ac8db12e2b1253c8b634d07f3e90b7eef75d1931",
+    "docs/AW_M04IF_HERCKES_RADIATION_FOG_IONS.md": "c608781d0f32123967dc533daed0aa1bd7264bae",
+    "scripts/aw_m04if_herckes_radiation_fog_ions.test.mjs": "2f1b2043f7dff3df2d76c163c0b73873da3399a2",
+    "docs/aw_g03ks_isuwan_rice_pot_visual_control.json": "d2bee9424dfbfe8c11de1078a4f891c5255aa4a1",
+    "docs/AW_G03KS_ISUWAN_RICE_POT_VISUAL_CONTROL.md": "021fbab95fe91c96ce2cd09bac7527bfac68bb5e",
+    "scripts/aw_g03ks_isuwan_rice_pot_visual_control.test.mjs": "debde927863a66ee86388dd14e1ed2dbd64d20d8",
+    "docs/aw_g03kt_khuamangkorn_pangola_season_service.json": "9fbea15eeac9f89be7c4a91c44adf93bdb18dffd",
+    "docs/AW_G03KT_KHUAMANGKORN_PANGOLA_SEASON_SERVICE.md": "a771605504133e63716c35fb74dfa0b61d1deb41",
+    "scripts/aw_g03kt_khuamangkorn_pangola_season_service.test.mjs": "650edfc7bd2a7f547537273624fecf29116abec1"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -50120,6 +50358,19 @@
     "special_applied_agriculture": [
       "AW-G03KQ",
       "AW-G03KR"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r222": {
+    "original_machine": [
+      "AW-M01IS",
+      "AW-M02IU",
+      "AW-M03IY",
+      "AW-M04IF"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03KS",
+      "AW-G03KT"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
