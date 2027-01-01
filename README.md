@@ -2350,3 +2350,12 @@ Four original machine evidence packets and two additional agricultural service p
 - [AW-M04IH](docs/AW_M04IH_YU_LUSHAN_FOG_ION_RATIO.md) — original_machine; Conference on Fog and Fog Collection 2001, pp201–203, visually checked Table2 p203; accepted null.
 - [AW-G03KW](docs/AW_G03KW_SANGTHONG_MAETAENG_TABLE_PROSE.md) — special_applied_agriculture; RID Maetaeng San Pa Tong 1 field trial 2014–15, visual Table1 and prose p5; accepted null.
 - [AW-G03KX](docs/AW_G03KX_BONHOMME_PANGOLA_LYSIMETER_ET.md) — special_applied_agriculture; Caribbean Food Crops Society 11th Annual Meeting, 1973, pp372–374, 1966–69 Guadeloupe experiments; accepted null.
+
+### R225 — independent machine and applied agricultural source gates
+Four original machine evidence packets and two additional agricultural service packets, no duplication; each retains separate evidence and acceptance null. R163 correction and historical discrepancies remain. Owner ethical methodology remains separately documented.
+- [AW-M01IV](docs/AW_M01IV_AZAD_PET_PROFILE_MASS.md) — original_machine; Fog Collection on Plant Surfaces and Biomimetic Applications, chapter 8, Figure 8.4; accepted null.
+- [AW-M02IX](docs/AW_M02IX_RAVEESH_COOLING_CLIMATE_COST.md) — original_machine; IIT Delhi doctoral thesis, abstract iv; accepted null.
+- [AW-M03JB](docs/AW_M03JB_ZHANG_AEROGEL_RH_UPTAKE.md) — original_machine; Advanced Materials 36, 2310219 (2024); accepted null.
+- [AW-M04II](docs/AW_M04II_AIKAWA_PHASE_SPECIES_SCOPE.md) — original_machine; Atmospheric Environment 41(9), 1950–1959 (2007); accepted null.
+- [AW-G03KY](docs/AW_G03KY_CHAENGPUI_RICE_TOTAL_VS_IRRIGATION.md) — special_applied_agriculture; RID, Phitsanulok 2 dry-season AWD field report, Table 3 p6; accepted null.
+- [AW-G03KZ](docs/AW_G03KZ_ABRAHA_MIXED_GRASS_EVENT_DEPTH.md) — special_applied_agriculture; Agrosystems, Geosciences & Environment 8(3), e70204 (2025), §2.2; accepted null.

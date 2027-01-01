@@ -1,0 +1,30 @@
+{
+  "id": "AW-G03KY",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Kantasinee Chaengpui, Weera Srisa-ad, Mantana Sucharit, Phun Srima, Supachai Kaewlumyai",
+  "source": "https://water.rid.go.th/hwm/cropwater/iwmd/omdirrw/paper/paper014.pdf#page=6",
+  "publisher": "RID, Phitsanulok 2 dry-season AWD field report, Table 3 p6",
+  "rights": "Citation and independently calculated numeric facts only; no open reuse license verified, no copied tables, figures or text.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "baseline_irrigation_mm": 626.06,
+  "awd_irrigation_mm": 435.75,
+  "rain_mm": 73.5,
+  "baseline_total_mm": 699.56,
+  "awd_total_mm": 509.25,
+  "baseline_yield_kg_rai": 1058.58,
+  "awd_yield_kg_rai": 1044.37,
+  "table_wp": [
+    0.95,
+    1.28
+  ],
+  "delta_l_rai": 304495.9999999999,
+  "irrigation_saving_pct": 30.39804491582276,
+  "total_saving_pct": 27.20424266681914,
+  "plots": 5,
+  "treatments": 5,
+  "plot_area_m2": 220,
+  "local_awg_delivery": null,
+  "accepted": null
+}

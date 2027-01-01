@@ -1,0 +1,29 @@
+{
+  "id": "AW-G03KZ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Amanuel B. Abraha, Eyob H. Tesfamariam, Wayne F. Truter, Khaled Abutaleb, Solomon W. Newete",
+  "source": "https://doi.org/10.1002/agg2.70204",
+  "publisher": "Agrosystems, Geosciences & Environment 8(3), e70204 (2025), §2.2",
+  "rights": "Open access stated by Wiley; citation and independent numeric facts only, no reuse of content; exact license verification pending.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "species": [
+    "Chloris gayana",
+    "Digitaria eriantha"
+  ],
+  "treatments": 9,
+  "replicates": 4,
+  "bins": 36,
+  "establishment_days": 21,
+  "cadence_days": 3,
+  "depth_mm": 10,
+  "conditional_events": 7,
+  "conditional_depth_mm": 70,
+  "conditional_l_rai": 112000,
+  "post_harvest_depth_mm": 5,
+  "rain_trigger": "if no rain",
+  "actual_event_count": null,
+  "pangola_only": null,
+  "accepted": null
+}

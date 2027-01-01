@@ -1,0 +1,27 @@
+{
+  "id": "AW-M04II",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "M. Aikawa, T. Hiraki, M. Suzuki, M. Tamaki, M. Kasahara",
+  "source": "https://doi.org/10.1016/j.atmosenv.2006.10.049",
+  "publisher": "Atmospheric Environment 41(9), 1950–1959 (2007)",
+  "rights": "Citation and independently calculated numeric facts only; no open reuse license verified, no copied tables, figures or text.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "primary_abstract": "https://hero.epa.gov/reference/1705318/",
+  "elevation_m": 931,
+  "phase_windows": [
+    "before",
+    "during",
+    "after"
+  ],
+  "sample_media": [
+    "fog_water",
+    "aerosol",
+    "gas"
+  ],
+  "declared_scope_cross_product": 9,
+  "actual_sample_count": null,
+  "concentrations": null,
+  "accepted": null
+}

@@ -1,0 +1,23 @@
+{
+  "id": "AW-M03JB",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Xueping Zhang, Hao Qu, Xiangyu Li, Lenan Zhang, Yaoxin Zhang, Jiachen Yang, Mengjuan Zhou, Lakshmi Suresh, Siqi Liu, Swee Ching Tan",
+  "source": "https://doi.org/10.1002/adma.202310219",
+  "publisher": "Advanced Materials 36, 2310219 (2024)",
+  "rights": "Citation and independently calculated numeric facts only; no open reuse license verified, no copied tables, figures or text.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "rh": [
+    20,
+    95
+  ],
+  "uptake_kg_kg": [
+    0.27,
+    5.43
+  ],
+  "ratio": 20.111111111111107,
+  "delta": 5.16,
+  "solar_tank_output": null,
+  "accepted": null
+}

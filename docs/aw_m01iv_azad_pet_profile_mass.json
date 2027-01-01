@@ -1,0 +1,22 @@
+{
+  "id": "AW-M01IV",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "M. A. K. Azad (2016 thesis); overlapping Azad, Tobias Krause, Leon Danter, Albert Baars, Kerstin Koch, Wilhelm Barthlott (2017 article)",
+  "source": "https://fileserver-az.core.ac.uk/download/pdf/304639390.pdf#page=116",
+  "publisher": "Fog Collection on Plant Surfaces and Biomimetic Applications, chapter 8, Figure 8.4",
+  "rights": "Citation and independently calculated numeric facts only; no open reuse license verified, no copied tables, figures or text.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "linked_article": "https://doi.org/10.1021/acs.langmuir.7b00478",
+  "duration_min": 30,
+  "profile2_ug": 2121,
+  "profile7_ug": 1772,
+  "profile3_ug": 1109,
+  "ratio_p2_p7": 1.1969525959367946,
+  "ratio_p2_p3": 1.9125338142470694,
+  "p2_conditional_ug_h": 4242,
+  "drain_mass": null,
+  "field_rate": null,
+  "accepted": null
+}
