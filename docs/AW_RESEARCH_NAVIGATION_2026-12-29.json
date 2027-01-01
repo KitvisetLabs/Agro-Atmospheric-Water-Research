@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "373b8f373cf9ebaf19a5f3b487ad9e8fb7106622",
-  "coverage": "1347 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "637f9567b061d2bfd506313339b152ae3b239c75",
+  "coverage": "1353 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -16651,6 +16651,84 @@
       ],
       "scripts": [
         "scripts/aw_g03lf_santos_pangola_reference_et.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01IZ",
+      "program": "AW-M01",
+      "document": "docs/AW_M01IZ_EC_FOG_HARDWARE_AREA.md",
+      "records": [
+        "docs/aw_m01iz_ec_fog_hardware_area.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01iz_ec_fog_hardware_area.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02JB",
+      "program": "AW-M02",
+      "document": "docs/AW_M02JB_MARLOG_PROTOTYPE_ENERGY_RATE.md",
+      "records": [
+        "docs/aw_m02jb_marlog_prototype_energy_rate.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02jb_marlog_prototype_energy_rate.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03JF",
+      "program": "AW-M03",
+      "document": "docs/AW_M03JF_SORPTION_CORRECTION_UNIT_AUDIT.md",
+      "records": [
+        "docs/aw_m03jf_sorption_correction_unit_audit.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03jf_sorption_correction_unit_audit.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04IM",
+      "program": "AW-M04",
+      "document": "docs/AW_M04IM_COSTA_RICA_IONS_RANGE_SCOPE.md",
+      "records": [
+        "docs/aw_m04im_costa_rica_ions_range_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04im_costa_rica_ions_range_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03LG",
+      "program": "AW-G03",
+      "document": "docs/AW_G03LG_CHANTHABURI_RICE_AWD_BASELINE.md",
+      "records": [
+        "docs/aw_g03lg_chanthaburi_rice_awd_baseline.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03lg_chanthaburi_rice_awd_baseline.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03LH",
+      "program": "AW-G03",
+      "document": "docs/AW_G03LH_PANGOLA_NOVOA_ET_PRIMARY_RETROSPECTIVE.md",
+      "records": [
+        "docs/aw_g03lh_pangola_novoa_et_primary_retrospective.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03lh_pangola_novoa_et_primary_retrospective.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -46889,6 +46967,162 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01iz_ec_fog_hardware_area.json",
+      "blob": "3d0acf27d9db61aeb37e297e74fb6304973bd0cc",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "screens",
+        "total_m2",
+        "mean_m2",
+        "individual_area",
+        "collected_liters",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02jb_marlog_prototype_energy_rate.json",
+      "blob": "c9c33aa59430b18685e1290a0649c88c784b636f",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "prototype_l_h",
+        "prototype_kwh_l",
+        "conditional_kw",
+        "comparison_l_h_max",
+        "ratio",
+        "example_usd_kwh",
+        "energy_only_usd_l",
+        "lcow",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03jf_sorption_correction_unit_audit.json",
+      "blob": "bbc5f2c22140452832a7b5456d45062620e4f09e",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "original_doi",
+        "incorrect_time_unit",
+        "corrected_time_unit",
+        "illustrative_value",
+        "incorrect_seconds",
+        "correct_seconds",
+        "conditional_ratio",
+        "actual_elapsed_seconds",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04im_costa_rica_ions_range_scope.json",
+      "blob": "739c548b4245e1951d09989b4e1d03807cc0a593",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "rain_min_ueq_l",
+        "rain_max_ueq_l",
+        "fog_min_ueq_l",
+        "fog_max_ueq_l",
+        "rain_range_width",
+        "fog_range_width",
+        "same_species_pair",
+        "total_ions",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03lg_chanthaburi_rice_awd_baseline.json",
+      "blob": "cf01a8beacc2f0e7b1fbd2c60d0abd17cd75d02d",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "cf_m3_ha",
+        "awd10_m3_ha",
+        "awd20_m3_ha",
+        "cf_kg_ha",
+        "awd10_kg_ha",
+        "awd20_kg_ha",
+        "ratio_means_l_kg",
+        "printed_awd10_l_kg",
+        "printed_awd20_l_kg",
+        "water_difference_l_rai",
+        "yield_ratio",
+        "water_saving",
+        "awd20_yield_decline",
+        "aw_qualified_delivery",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03lh_pangola_novoa_et_primary_retrospective.json",
+      "blob": "35a6edc9bf494be46925b68348e7365ac48bd8ba",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "dry_peak_mm_day",
+        "rainy_peak_mm_day",
+        "liters_rai_mm",
+        "dry_conditional_l_rai_day",
+        "rainy_conditional_l_rai_day",
+        "regimen56_mm",
+        "reported_relative_excess",
+        "conditional_regimen70_mm",
+        "conditional_difference_mm",
+        "actual_regimen70_mm",
+        "actual_local_demand",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -50941,7 +51175,25 @@
     "scripts/aw_g03le_prabnakorn_mun_rice_balance.test.mjs": "ab91ee6e6c05f6ab52094e7dc4949e1f9d033a6d",
     "docs/aw_g03lf_santos_pangola_reference_et.json": "b2621894318961031139517196ccc6a348e24c40",
     "docs/AW_G03LF_SANTOS_PANGOLA_REFERENCE_ET.md": "b174b41ac16735863c7df574af0ba2ab54833665",
-    "scripts/aw_g03lf_santos_pangola_reference_et.test.mjs": "0a84ef24f7ea20fa346f57f7ca17e83a076a01e6"
+    "scripts/aw_g03lf_santos_pangola_reference_et.test.mjs": "0a84ef24f7ea20fa346f57f7ca17e83a076a01e6",
+    "docs/aw_m01iz_ec_fog_hardware_area.json": "3d0acf27d9db61aeb37e297e74fb6304973bd0cc",
+    "docs/AW_M01IZ_EC_FOG_HARDWARE_AREA.md": "495878041f156dcc11fc6daa13b72426b65e2484",
+    "scripts/aw_m01iz_ec_fog_hardware_area.test.mjs": "c32c1399e8bcba0689901fdd4f589402d397e08f",
+    "docs/aw_m02jb_marlog_prototype_energy_rate.json": "c9c33aa59430b18685e1290a0649c88c784b636f",
+    "docs/AW_M02JB_MARLOG_PROTOTYPE_ENERGY_RATE.md": "7e21693279ce737f8f07c050152e659626c838ba",
+    "scripts/aw_m02jb_marlog_prototype_energy_rate.test.mjs": "ae7bd6815ad57724c874b3c430af40691eb4a9f6",
+    "docs/aw_m03jf_sorption_correction_unit_audit.json": "bbc5f2c22140452832a7b5456d45062620e4f09e",
+    "docs/AW_M03JF_SORPTION_CORRECTION_UNIT_AUDIT.md": "247e67dbfd48b21679996728331fa43283a4360e",
+    "scripts/aw_m03jf_sorption_correction_unit_audit.test.mjs": "5e2e62413b69e74f17c7971295edb2cda2064ab9",
+    "docs/aw_m04im_costa_rica_ions_range_scope.json": "739c548b4245e1951d09989b4e1d03807cc0a593",
+    "docs/AW_M04IM_COSTA_RICA_IONS_RANGE_SCOPE.md": "9ff6d873b3808aa539d08bc68d3302046b22e5cc",
+    "scripts/aw_m04im_costa_rica_ions_range_scope.test.mjs": "d47edfc688b8230d25aac937c2751aac2d291950",
+    "docs/aw_g03lg_chanthaburi_rice_awd_baseline.json": "cf01a8beacc2f0e7b1fbd2c60d0abd17cd75d02d",
+    "docs/AW_G03LG_CHANTHABURI_RICE_AWD_BASELINE.md": "37040f69a9d3a7011f20d4918e789bf505828924",
+    "scripts/aw_g03lg_chanthaburi_rice_awd_baseline.test.mjs": "66f745387973eacaaca4090f15072c0750c4dfbf",
+    "docs/aw_g03lh_pangola_novoa_et_primary_retrospective.json": "35a6edc9bf494be46925b68348e7365ac48bd8ba",
+    "docs/AW_G03LH_PANGOLA_NOVOA_ET_PRIMARY_RETROSPECTIVE.md": "40e63afb5416dbb88867f831821f73ba31c5aa66",
+    "scripts/aw_g03lh_pangola_novoa_et_primary_retrospective.test.mjs": "d1d3c0e49a45f5ad1b908bbe8124f005c6c394c6"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -52011,6 +52263,19 @@
     "special_applied_agriculture": [
       "AW-G03LE",
       "AW-G03LF"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r229": {
+    "original_machine": [
+      "AW-M01IZ",
+      "AW-M02JB",
+      "AW-M03JF",
+      "AW-M04IM"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03LG",
+      "AW-G03LH"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
