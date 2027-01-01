@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "32a8ee36c41231bf246beb3fb872791ff2ba26b4",
-  "coverage": "1395 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "51a7979c29faf8d95168903ec391d8c81bd115c1",
+  "coverage": "1401 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -17275,6 +17275,84 @@
       ],
       "scripts": [
         "scripts/aw_g03lv_caro_costas_irrigated_pangola_output_context.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01JH",
+      "program": "AW-M01",
+      "document": "docs/AW_M01JH_SCHEMENAUER_ATITLAN_MIXED_FOG_RAIN.md",
+      "records": [
+        "docs/aw_m01jh_schemenauer_atitlan_mixed_fog_rain.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01jh_schemenauer_atitlan_mixed_fog_rain.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02JJ",
+      "program": "AW-M02",
+      "document": "docs/AW_M02JJ_AMAN_COASTAL_TEC_PEAK_RATE.md",
+      "records": [
+        "docs/aw_m02jj_aman_coastal_tec_peak_rate.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02jj_aman_coastal_tec_peak_rate.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03JN",
+      "program": "AW-M03",
+      "document": "docs/AW_M03JN_KUMAR_COMPOSITE_PEAK_ADSORPTION_VS_DAY.md",
+      "records": [
+        "docs/aw_m03jn_kumar_composite_peak_adsorption_vs_day.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03jn_kumar_composite_peak_adsorption_vs_day.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04IU",
+      "program": "AW-M04",
+      "document": "docs/AW_M04IU_ADZUHATA_FOG_ION_SELECTION_SCOPE.md",
+      "records": [
+        "docs/aw_m04iu_adzuhata_fog_ion_selection_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04iu_adzuhata_fog_ion_selection_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03LW",
+      "program": "AW-G03",
+      "document": "docs/AW_G03LW_OH_KOREA_RICE_WATER_DENOMINATOR.md",
+      "records": [
+        "docs/aw_g03lw_oh_korea_rice_water_denominator.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03lw_oh_korea_rice_water_denominator.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03LX",
+      "program": "AW-G03",
+      "document": "docs/AW_G03LX_JONES_PANGOLA_DRY_MOIST_SITE_COMPOSITION.md",
+      "records": [
+        "docs/aw_g03lx_jones_pangola_dry_moist_site_composition.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03lx_jones_pangola_dry_moist_site_composition.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -48769,6 +48847,164 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01jh_schemenauer_atitlan_mixed_fog_rain.json",
+      "blob": "521ce905c4b354bdf4743842084bd0b1e4d06858",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "months",
+        "rey_monthly_l_m2_day",
+        "trampas_monthly_l_m2_day",
+        "printed_rey",
+        "printed_trampas",
+        "rey_unweighted_mean",
+        "trampas_nonmissing_mean",
+        "trampas_zero_fill_mean",
+        "mixed_best_site_l_m2_day",
+        "hypothetical_lfc_m2",
+        "conditional_lfc_l_day",
+        "actual_fog_only_fraction",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02jj_aman_coastal_tec_peak_rate.json",
+      "blob": "db44c18c7484a3fe8172c8d4acfb3490850486f3",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "reported_ml_h",
+        "rh_pct",
+        "hypothetical_hours",
+        "conditional_l",
+        "observed_day_l",
+        "actual_wall_energy_kwh",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03jn_kumar_composite_peak_adsorption_vs_day.json",
+      "blob": "5f17905d6e0449faf49b0c89e15f32b9e7574386",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "collector_area_m2",
+        "reported_salt_concentration_pct",
+        "best_water_ml_kg_day",
+        "peak_adsorption_kg_h",
+        "conditional_one_kg_l_day",
+        "conditional_10kg_l_day",
+        "hypothetical_hours_peak",
+        "conditional_peak_adsorbed_kg",
+        "actual_recovery_fraction",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04iu_adzuhata_fog_ion_selection_scope.json",
+      "blob": "929544e4812e7aebcef10e658ee8db3ebc760a19",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "fog_total",
+        "fog_selected",
+        "rain_total",
+        "rain_selected",
+        "ion_balance_window",
+        "fog_selected_fraction",
+        "rain_selected_fraction",
+        "fog_excluded",
+        "rain_excluded",
+        "actual_safety_pass",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03lw_oh_korea_rice_water_denominator.json",
+      "blob": "b9d92d8781973fa5680b7cfb5c23f3247209e93b",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "cf_reported_mm",
+        "reported_reduction_2md2_pct",
+        "reported_reduction_4md2_pct",
+        "conditional_2md2_mm",
+        "conditional_4md2_mm",
+        "conditional_2md2_l_rai",
+        "conditional_4md2_l_rai",
+        "rai_m2",
+        "grain_2md2_t_ha",
+        "water_definition",
+        "actual_local_irrigation_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03lx_jones_pangola_dry_moist_site_composition.json",
+      "blob": "1c6e0486e8b948427cb560d2dcc7f1f4805cf21d",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "dry_site_pangola_share_pct",
+        "moist_site_pangola_share_pct",
+        "years",
+        "dry_relative_remaining",
+        "moist_relative_remaining",
+        "dry_change_pp",
+        "moist_change_pp",
+        "actual_crop_water_volume_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -52965,7 +53201,25 @@
     "scripts/aw_g03lu_bun_cardi_rice_water_balance_residual.test.mjs": "374e98c24211a6b396db8daeb2e94361a18b43eb",
     "docs/aw_g03lv_caro_costas_irrigated_pangola_output_context.json": "573f47dbc5dab20e6bf231a2bb0e1152d58e1b46",
     "docs/AW_G03LV_CARO_COSTAS_IRRIGATED_PANGOLA_OUTPUT_CONTEXT.md": "30905b5e9862d705aa249fd227cdb9fd36680c34",
-    "scripts/aw_g03lv_caro_costas_irrigated_pangola_output_context.test.mjs": "2729813cdaa6eda579ba7a54a20666332a00c037"
+    "scripts/aw_g03lv_caro_costas_irrigated_pangola_output_context.test.mjs": "2729813cdaa6eda579ba7a54a20666332a00c037",
+    "docs/aw_m01jh_schemenauer_atitlan_mixed_fog_rain.json": "521ce905c4b354bdf4743842084bd0b1e4d06858",
+    "docs/AW_M01JH_SCHEMENAUER_ATITLAN_MIXED_FOG_RAIN.md": "2f229e1912b9db9e7eecd36e4b1747a767ed438d",
+    "scripts/aw_m01jh_schemenauer_atitlan_mixed_fog_rain.test.mjs": "3a418afcb4a608e8186fa8a3fd647017f0fb2dec",
+    "docs/aw_m02jj_aman_coastal_tec_peak_rate.json": "db44c18c7484a3fe8172c8d4acfb3490850486f3",
+    "docs/AW_M02JJ_AMAN_COASTAL_TEC_PEAK_RATE.md": "81b7a7c49184086517dea3f769ebea4791cffe43",
+    "scripts/aw_m02jj_aman_coastal_tec_peak_rate.test.mjs": "83b1b704e51ad77e4b6293079e0bce50d5fe06eb",
+    "docs/aw_m03jn_kumar_composite_peak_adsorption_vs_day.json": "5f17905d6e0449faf49b0c89e15f32b9e7574386",
+    "docs/AW_M03JN_KUMAR_COMPOSITE_PEAK_ADSORPTION_VS_DAY.md": "dbf2ef646ab9aaaf36250392f8a7240e6ccac7dd",
+    "scripts/aw_m03jn_kumar_composite_peak_adsorption_vs_day.test.mjs": "1a4a87541e29203b1311f290748fbbfd4cdd2e77",
+    "docs/aw_m04iu_adzuhata_fog_ion_selection_scope.json": "929544e4812e7aebcef10e658ee8db3ebc760a19",
+    "docs/AW_M04IU_ADZUHATA_FOG_ION_SELECTION_SCOPE.md": "4310860af9cdd973c1931442517eeca0a7d3a55a",
+    "scripts/aw_m04iu_adzuhata_fog_ion_selection_scope.test.mjs": "fa11712bb07eab2174f0aa7ccc34e12e6aebc8c7",
+    "docs/aw_g03lw_oh_korea_rice_water_denominator.json": "b9d92d8781973fa5680b7cfb5c23f3247209e93b",
+    "docs/AW_G03LW_OH_KOREA_RICE_WATER_DENOMINATOR.md": "4336d3c93742036ade38dd3f8f5fe8babee053be",
+    "scripts/aw_g03lw_oh_korea_rice_water_denominator.test.mjs": "b0da0c7c72818a95e5789c0a2e72be7030d351a5",
+    "docs/aw_g03lx_jones_pangola_dry_moist_site_composition.json": "1c6e0486e8b948427cb560d2dcc7f1f4805cf21d",
+    "docs/AW_G03LX_JONES_PANGOLA_DRY_MOIST_SITE_COMPOSITION.md": "f916c43c7147217f3648e764229211075a0c543a",
+    "scripts/aw_g03lx_jones_pangola_dry_moist_site_composition.test.mjs": "29cab459eb8a77fed8331044e9edf3b3a2d9a74c"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -54139,6 +54393,19 @@
     "special_applied_agriculture": [
       "AW-G03LU",
       "AW-G03LV"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r237": {
+    "original_machine": [
+      "AW-M01JH",
+      "AW-M02JJ",
+      "AW-M03JN",
+      "AW-M04IU"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03LW",
+      "AW-G03LX"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
