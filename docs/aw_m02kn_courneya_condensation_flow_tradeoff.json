@@ -1,0 +1,31 @@
+{
+  "id": "AW-M02KN",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Calice G. Courneya (1982)",
+  "source": "https://patents.google.com/patent/US4351651A/en",
+  "publisher": "US patent US4351651A claim1",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-02 ICT",
+  "partition": "original_machine",
+  "synthetic_flow_m3_h": [
+    100,
+    50
+  ],
+  "synthetic_removal_g_m3": [
+    1,
+    1.5
+  ],
+  "conditional_mass_g_h": [
+    100,
+    75
+  ],
+  "actual_subsurface_temperature": null,
+  "actual_airflow": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

@@ -3062,3 +3062,12 @@ Four original machine source packets and two additional agricultural service pac
 - [AW-M04JX](docs/AW_M04JX_LAMMEL_VOSGES_ACIDITY_COMPONENT_SCOPE.md) — original_machine; Journal of Aerosol Science 22 suppl, S533–S536, author abstract indexed in SciXplorer; accepted null.
 - [AW-G03OC](docs/AW_G03OC_TALUKDER_RICE_ARSENIC_IRRIGATION_SCOPE.md) — special_applied_agriculture; Ecotoxicology and Environmental Safety, PubMed author abstract PMID21146217; accepted null.
 - [AW-G03OD](docs/AW_G03OD_QUEENSLAND_URANNAH_PROPOSAL_AREA_SCOPE.md) — special_applied_agriculture; 1969–1970 annual report p35, indexed Urannah Dam proposal; accepted null.
+
+### R267 — independent machine and applied agricultural source gates
+Four original machine source packets and two additional agricultural service packets; separate evidence and acceptance null. Prior R163/R226 corrections, owner ethics links, R254 Buu, R257 Ghoneim, R258 Khan, R260 Sheng/Morshed, R261 Riverside/Paul, R262 Queensland, R263 Oliver, R264 Rahman/Bulbul, R265 Chakravorty and R266 Talukder/Falda holds remain.
+- [AW-M01KL](docs/AW_M01KL_SCHEMENAUER_HAJJA_SFC_ARRAY_ESTIMATE.md) — original_machine; Field team conference paper §4; accepted null.
+- [AW-M02KN](docs/AW_M02KN_COURNEYA_CONDENSATION_FLOW_TRADEOFF.md) — original_machine; US patent US4351651A claim1; accepted null.
+- [AW-M03KR](docs/AW_M03KR_HUSSMANN_HEAT_STORAGE_CARRYOVER.md) — original_machine; US patent US4345917, abstract and claim1; accepted null.
+- [AW-M04JY](docs/AW_M04JY_KIM_DAEGWALLYEONG_PH_AND_ION_SCOPE.md) — original_machine; Journal of the Environment 1,61–70, author abstract indexed in Korean RISS; accepted null.
+- [AW-G03OE](docs/AW_G03OE_RAHMAN_FARIDPUR_AS_WATER_SOURCE_INTERACTION.md) — special_applied_agriculture; J Environ Sci & Natural Resources 7(2),43–46 Table2 p44; accepted null.
+- [AW-G03OF](docs/AW_G03OF_BROADLEY_ROGERS_PANGOLA_APHID_GROWTH_CONFUND.md) — special_applied_agriculture; Queensland Agricultural Journal July–Aug1978 p321 observations; accepted null.

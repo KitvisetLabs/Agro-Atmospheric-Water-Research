@@ -1,0 +1,22 @@
+{
+  "id": "AW-G03OF",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "R. H. Broadley and D. J. Rogers (1978)",
+  "source": "https://era.dpi.qld.gov.au/14094/1/Vol_104NS_No_4.pdf#page=19",
+  "publisher": "Queensland Agricultural Journal July–Aug1978 p321 observations",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-02 ICT",
+  "partition": "special_applied_agriculture",
+  "reported_shoot_infested_fraction": 0.5,
+  "approx_growth_reduction_fraction": 0.3333333333333333,
+  "synthetic_uninfested_growth_kg": 90,
+  "conditional_infested_growth_kg": 60,
+  "actual_water_deficit": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

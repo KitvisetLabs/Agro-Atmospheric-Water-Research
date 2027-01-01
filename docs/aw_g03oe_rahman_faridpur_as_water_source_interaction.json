@@ -1,0 +1,50 @@
+{
+  "id": "AW-G03OE",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "M. S. Rahman, M. N. Islam, M. Z. Hassan, S. A. Islam and S. K. Zaman (2014)",
+  "source": "https://www.banglajol.info/index.php/JESNR/article/download/22202/15281#page=2",
+  "publisher": "J Environ Sci & Natural Resources 7(2),43–46 Table2 p44",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-02 ICT",
+  "partition": "special_applied_agriculture",
+  "source_as_water_ppb": [
+    419,
+    25
+  ],
+  "source_grain_as_gw_mg_kg": {
+    "csw": [
+      0.46,
+      0.65
+    ],
+    "awd": [
+      0.37,
+      0.41
+    ]
+  },
+  "source_grain_as_sw_mg_kg": {
+    "csw": [
+      0.35,
+      0.4
+    ],
+    "awd": [
+      0.29,
+      0.45
+    ]
+  },
+  "conditional_gw_pct": [
+    19.56521739130435,
+    36.923076923076934
+  ],
+  "conditional_sw_pct": [
+    17.142857142857142,
+    -12.499999999999996
+  ],
+  "actual_awg_water_as": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}
