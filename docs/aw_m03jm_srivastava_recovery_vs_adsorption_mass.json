@@ -1,0 +1,33 @@
+{
+  "id": "AW-M03JM",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Rahul Srivastava, Chandrashekara M., Avadhesh Yadav (2024)",
+  "source": "https://doi.org/10.1002/htj.23013",
+  "publisher": "Heat Transfer 53:1770–1789, abstract",
+  "rights": "Citation and independently derived factual arithmetic only; redistribution rights unverified.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "sorbent_kg": [
+    1,
+    1
+  ],
+  "adsorbed_g": [
+    137,
+    232
+  ],
+  "collected_ml": [
+    70,
+    175
+  ],
+  "conditional_density_g_ml": 1,
+  "conditional_recovery": [
+    0.5109489051094891,
+    0.7543103448275862
+  ],
+  "relative_adsorbed": 1.6934306569343065,
+  "relative_collected": 2.5,
+  "reported_max_efficiency_pct": 4.9,
+  "actual_qualified_water_l": null,
+  "accepted": null
+}

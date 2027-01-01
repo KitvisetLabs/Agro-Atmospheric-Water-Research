@@ -1,0 +1,39 @@
+{
+  "id": "AW-M04IT",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "K. L. Vandecar, C. W. Runyan, P. D'Odorico, D. Lawrence, B. Schmook, R. Das (2015)",
+  "source": "https://doi.org/10.1002/2015JG002942",
+  "publisher": "JGR Biogeosciences 120:2493–2504, abstract",
+  "rights": "Citation and independently derived factual arithmetic only; redistribution rights unverified.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "fog_total_p_mg_l": [
+    0.15,
+    6.4
+  ],
+  "bulk_precip_total_p_mg_l": [
+    0.011,
+    0.451
+  ],
+  "reported_mean_fog_bulk_ratio": 14,
+  "hypothetical_volume_l": 1000,
+  "conditional_p_g": [
+    0.15,
+    6.4
+  ],
+  "estimated_max_fog_p_kg_ha_yr": [
+    1.01,
+    1.75
+  ],
+  "reported_throughfall_stemflow_p_kg_ha_yr": [
+    0.88,
+    1.98
+  ],
+  "conditional_ratio": [
+    1.1477272727272727,
+    0.8838383838383839
+  ],
+  "actual_treated_sample": null,
+  "accepted": null
+}

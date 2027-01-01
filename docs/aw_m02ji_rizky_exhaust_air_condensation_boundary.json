@@ -1,0 +1,21 @@
+{
+  "id": "AW-M02JI",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Dimas Rico Ananda Rizky (2020)",
+  "source": "https://repository.its.ac.id/83507/",
+  "publisher": "Institut Teknologi Sepuluh Nopember thesis repository abstract",
+  "rights": "Citation and independently derived factual arithmetic only; redistribution rights unverified.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "best_volume_ml": 505,
+  "run_h": 5,
+  "thermoelectric_count": 3,
+  "airflow_m_s": 1,
+  "reported_moisture_absorption_pct": 28,
+  "mean_ml_h": 101,
+  "conditional_ml_h_per_tec": 33.666666666666664,
+  "actual_wall_energy_kwh": null,
+  "actual_free_ambient_yield": null,
+  "accepted": null
+}

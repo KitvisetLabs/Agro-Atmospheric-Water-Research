@@ -1,0 +1,20 @@
+{
+  "id": "AW-G03LV",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Rubén Caro-Costas, José Vicente-Chandler, Calwin Burleigh (1961)",
+  "source": "https://doi.org/10.46429/jaupr.v45i1.12110",
+  "publisher": "Journal of Agriculture of the University of Puerto Rico 45(1):32–36; author abstract",
+  "rights": "Citation and independently derived factual arithmetic only; redistribution rights unverified.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "study_years": 1.5,
+  "pangola_gain_lb_acre_yr": 1063,
+  "pangola_tdn_lb_acre_yr": 7934,
+  "guinea_napier_approx_gain_lb_acre_yr": 1300,
+  "guinea_napier_approx_tdn_lb_acre_yr": 9500,
+  "relative_gain": 0.8176923076923077,
+  "relative_tdn": 0.8351578947368421,
+  "actual_irrigation_l": null,
+  "accepted": null
+}

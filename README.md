@@ -2457,3 +2457,12 @@ Four original machine evidence packets and two additional agricultural service p
 - [AW-M04IS](docs/AW_M04IS_NOVAK_FOG_NITROGEN_DEPOSITION_SCOPE.md) — original_machine; Journal of Hazardous Materials 507:141757, abstract; accepted null.
 - [AW-G03LS](docs/AW_G03LS_HOANG_RICE_AWD_RELATIVE_WATER_PRODUCTIVITY.md) — special_applied_agriculture; European Journal of Agronomy 151:126992, abstract and experiment section; accepted null.
 - [AW-G03LT](docs/AW_G03LT_TEITZEL_WILSON_PANGOLA_PEST_WATER_CONFOUND.md) — special_applied_agriculture; Queensland Journal of Agricultural and Animal Sciences 31:31–32, indexed primary text; accepted null.
+
+### R236 — independent machine and applied agricultural source gates
+Four original machine evidence packets and two additional agricultural service packets, no duplication; separate evidence and acceptance null. R163/R226 corrections and all owner ethical links remain.
+- [AW-M01JG](docs/AW_M01JG_MARZOL_FOG_TABLE4_RATIO_SCOPE.md) — original_machine; Conference on Fog and Fog Collection, pp247–250, visual Table4; accepted null.
+- [AW-M02JI](docs/AW_M02JI_RIZKY_EXHAUST_AIR_CONDENSATION_BOUNDARY.md) — original_machine; Institut Teknologi Sepuluh Nopember thesis repository abstract; accepted null.
+- [AW-M03JM](docs/AW_M03JM_SRIVASTAVA_RECOVERY_VS_ADSORPTION_MASS.md) — original_machine; Heat Transfer 53:1770–1789, abstract; accepted null.
+- [AW-M04IT](docs/AW_M04IT_VANDECAR_FOG_PHOSPHORUS_MASS_SCOPE.md) — original_machine; JGR Biogeosciences 120:2493–2504, abstract; accepted null.
+- [AW-G03LU](docs/AW_G03LU_BUN_CARDI_RICE_WATER_BALANCE_RESIDUAL.md) — special_applied_agriculture; Techno-Science Research Journal 2:17–24, Tables3–4 pp21–22 and abstract; accepted null.
+- [AW-G03LV](docs/AW_G03LV_CARO_COSTAS_IRRIGATED_PANGOLA_OUTPUT_CONTEXT.md) — special_applied_agriculture; Journal of Agriculture of the University of Puerto Rico 45(1):32–36; author abstract; accepted null.

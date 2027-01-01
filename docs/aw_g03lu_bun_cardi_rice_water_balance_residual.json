@@ -1,0 +1,157 @@
+{
+  "id": "AW-G03LU",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Saret Bun, Chantha Oeurng, Vandy Lim, John Hornbuckle (2014)",
+  "source": "https://techno-srj.itc.edu.kh/public/journal/document/Journal%203.pdf",
+  "publisher": "Techno-Science Research Journal 2:17–24, Tables3–4 pp21–22 and abstract",
+  "rights": "Citation and independently derived factual arithmetic only; redistribution rights unverified.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "field_m2": 2650,
+  "rai_m2": 1600,
+  "wet_reported_components_mm": [
+    448,
+    165,
+    38
+  ],
+  "dry_reported_components_mm": [
+    406,
+    146,
+    52
+  ],
+  "wet_reported_total_mm": 651,
+  "dry_reported_total_mm": 604,
+  "wet_rows_mm": [
+    [
+      49,
+      0,
+      0
+    ],
+    [
+      48,
+      23,
+      0
+    ],
+    [
+      44,
+      12,
+      0
+    ],
+    [
+      33,
+      24,
+      4
+    ],
+    [
+      29,
+      16,
+      5
+    ],
+    [
+      34,
+      21,
+      2
+    ],
+    [
+      33,
+      11,
+      0
+    ],
+    [
+      51,
+      5,
+      0
+    ],
+    [
+      33,
+      18,
+      12
+    ],
+    [
+      33,
+      16,
+      5
+    ],
+    [
+      41,
+      4,
+      10
+    ],
+    [
+      22,
+      15,
+      0
+    ]
+  ],
+  "dry_rows_mm": [
+    [
+      48,
+      0,
+      0
+    ],
+    [
+      45,
+      0,
+      1
+    ],
+    [
+      32,
+      13,
+      10
+    ],
+    [
+      43,
+      12,
+      3
+    ],
+    [
+      41,
+      13,
+      10
+    ],
+    [
+      51,
+      14,
+      9
+    ],
+    [
+      38,
+      22,
+      3
+    ],
+    [
+      34,
+      27,
+      6
+    ],
+    [
+      40,
+      27,
+      8
+    ],
+    [
+      37,
+      22,
+      5
+    ]
+  ],
+  "wet_row_component_sums": [
+    450,
+    165,
+    38
+  ],
+  "dry_row_component_sums": [
+    409,
+    150,
+    55
+  ],
+  "wet_row_total_mm": 653,
+  "dry_row_total_mm": 614,
+  "wet_reported_l_rai": 1041600,
+  "dry_reported_l_rai": 966400,
+  "wet_reported_irrigation_mm": 85,
+  "dry_reported_irrigation_mm": 281,
+  "actual_local_deficit_l": null,
+  "accepted": null
+}
