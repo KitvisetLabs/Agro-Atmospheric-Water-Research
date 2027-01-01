@@ -50,7 +50,7 @@ Initial design context: Na Pho / Buri Ram and wider Northeast Thailand. Record a
 Every material claim must carry a label and a source/dataset reference.
 
 ## Repository map
-- [Machine-readable research handoff index](docs/AW_RESEARCH_NAVIGATION_2026-12-29.json) — 1281 README-linked research packets, exact JSON/script navigation and snapshot blob-byte checks; validate with `node scripts/validate_aw_research_navigation.mjs`. Source, derived and synthetic records remain separate; local usable-water quality and lifecycle cost unresolved.
+- [Machine-readable research handoff index](docs/AW_RESEARCH_NAVIGATION_2026-12-29.json) — 1287 README-linked research packets, exact JSON/script navigation and snapshot blob-byte checks; validate with `node scripts/validate_aw_research_navigation.mjs`. Source, derived and synthetic records remain separate; local usable-water quality and lifecycle cost unresolved.
 - [TASK_BOARD.md](TASK_BOARD.md) — parallel lanes and milestones.
 - [WORKLOG.md](WORKLOG.md) — dated decisions, results and blockers.
 - [CONTRIBUTING.md](CONTRIBUTING.md) — contribution and evidence standards.

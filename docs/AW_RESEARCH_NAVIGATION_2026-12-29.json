@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "231ef1e9c367c3e685a82d58e67af9802ce950c7",
-  "coverage": "1281 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "dffb0369b6dfe584ea25e8c80b363ef51ff5eba9",
+  "coverage": "1287 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -15793,6 +15793,84 @@
       ],
       "scripts": [
         "scripts/aw_g03kj_varela_pangola_establishment_density_confound.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01IO",
+      "program": "AW-M01",
+      "document": "docs/AW_M01IO_GAO_ANGLE_FOG_RATE_UNIT_DISCREPANCY.md",
+      "records": [
+        "docs/aw_m01io_gao_angle_fog_rate_unit_discrepancy.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01io_gao_angle_fog_rate_unit_discrepancy.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02IQ",
+      "program": "AW-M02",
+      "document": "docs/AW_M02IQ_BELDAR_TEC_AREA_AND_POWER_BOUNDARY.md",
+      "records": [
+        "docs/aw_m02iq_beldar_tec_area_and_power_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02iq_beldar_tec_area_and_power_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03IU",
+      "program": "AW-M03",
+      "document": "docs/AW_M03IU_LIN_MULTISTAGE_RH_ENERGY_TRADEOFF.md",
+      "records": [
+        "docs/aw_m03iu_lin_multistage_rh_energy_tradeoff.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03iu_lin_multistage_rh_energy_tradeoff.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04IB",
+      "program": "AW-M04",
+      "document": "docs/AW_M04IB_ALEKSIC_ION_BALANCE_SCREEN_NOT_POTABILITY.md",
+      "records": [
+        "docs/aw_m04ib_aleksic_ion_balance_screen_not_potability.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04ib_aleksic_ion_balance_screen_not_potability.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03KK",
+      "program": "AW-G03",
+      "document": "docs/AW_G03KK_KHUNTHASUVON_RICE_IRRIGATION_NUTRIENT_INTERACTION.md",
+      "records": [
+        "docs/aw_g03kk_khunthasuvon_rice_irrigation_nutrient_interaction.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03kk_khunthasuvon_rice_irrigation_nutrient_interaction.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03KL",
+      "program": "AW-G03",
+      "document": "docs/AW_G03KL_TEITZEL_PANGOLA_SEASONAL_RAIN_SITE_SCOPE.md",
+      "records": [
+        "docs/aw_g03kl_teitzel_pangola_seasonal_rain_site_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03kl_teitzel_pangola_seasonal_rain_site_scope.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -44315,6 +44393,158 @@
         "accepted"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01io_gao_angle_fog_rate_unit_discrepancy.json",
+      "blob": "6a9bff3e3731bd84e37336ac79e9ab5dcccba8d4",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "reported_90_g_cm2_h",
+        "reported_15_mg_cm2_h",
+        "reported_improvement_pct",
+        "normalized_90_kg_m2_h",
+        "normalized_15_kg_m2_h",
+        "conditional_ratio",
+        "conditional_improvement_pct",
+        "implied_15_g_cm2_h",
+        "actual_corrected_angle_rate",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02iq_beldar_tec_area_and_power_boundary.json",
+      "blob": "9ec50923258be2df906953ccc5f960943ff37893",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "reported_ml_h",
+        "reported_input_w",
+        "reported_condensation_area_m2",
+        "conditional_kwh_l",
+        "conditional_l_m2_h",
+        "conditional_1l_h",
+        "actual_wall_scope",
+        "actual_qualified_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03iu_lin_multistage_rh_energy_tradeoff.json",
+      "blob": "3e7a5ea7b8e4bb4aa864892b082e17aa1dfd7d55",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "rh_pct",
+        "stage",
+        "gross_kg_day",
+        "specific_kwh_kg",
+        "conditional_kwh_day",
+        "triple_vs_dual_increment_kg",
+        "triple_vs_dual_increment_kwh",
+        "conditional_marginal_kwh_kg",
+        "actual_site_lcow",
+        "actual_qualified_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04ib_aleksic_ion_balance_screen_not_potability.json",
+      "blob": "2fa3f112b619cb90c7eafc2571e734f68511710a",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "source_threshold_ueq_l",
+        "low_rpd_max_pct",
+        "high_rpd_max_pct",
+        "cases",
+        "actual_potability",
+        "actual_water_release",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03kk_khunthasuvon_rice_irrigation_nutrient_interaction.json",
+      "blob": "7aaf99ffd7adb9379edffcef14c8bd9d2e25bfc7",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "experiments",
+        "paired_fields_nominal",
+        "reported_max_reduction_pct",
+        "conditional_retained_fraction",
+        "mean_manure_gain_kg_ha",
+        "mean_chemical_gain_kg_ha",
+        "manure_gain_kg_rai",
+        "chemical_gain_kg_rai",
+        "actual_irrigation_l",
+        "actual_awg_yield",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03kl_teitzel_pangola_seasonal_rain_site_scope.json",
+      "blob": "4589a7f81dc8a5510d71d2ee2aba712d73810937",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "site1_jul_dec_1972_mm",
+        "site2_jul_dec_1972_mm",
+        "season_sum_mm",
+        "conditional_rain_equiv_l_rai",
+        "conditional_difference_l_rai",
+        "actual_effective_rain_l",
+        "actual_awg_needed_l",
+        "accepted"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -48169,7 +48399,25 @@
     "scripts/aw_g03ki_boling_rice_yield_gap_model_scope.test.mjs": "bfcf3f3d633e4b0175e19e922882066470123e38",
     "docs/aw_g03kj_varela_pangola_establishment_density_confound.json": "f2b09564a4c1889600fb895ecc2690ed8a4a156b",
     "docs/AW_G03KJ_VARELA_PANGOLA_ESTABLISHMENT_DENSITY_CONFOUND.md": "5c246fd9740bca117786d7f80346083dee79cbe1",
-    "scripts/aw_g03kj_varela_pangola_establishment_density_confound.test.mjs": "2187a570e0e67eb9c29c58bc692334b665eea2bf"
+    "scripts/aw_g03kj_varela_pangola_establishment_density_confound.test.mjs": "2187a570e0e67eb9c29c58bc692334b665eea2bf",
+    "docs/aw_m01io_gao_angle_fog_rate_unit_discrepancy.json": "6a9bff3e3731bd84e37336ac79e9ab5dcccba8d4",
+    "docs/AW_M01IO_GAO_ANGLE_FOG_RATE_UNIT_DISCREPANCY.md": "3745c0b2793e4de01c77a3f3954d238907ddff9a",
+    "scripts/aw_m01io_gao_angle_fog_rate_unit_discrepancy.test.mjs": "a292c4cceb43498302629bfcca6c7d8387024bed",
+    "docs/aw_m02iq_beldar_tec_area_and_power_boundary.json": "9ec50923258be2df906953ccc5f960943ff37893",
+    "docs/AW_M02IQ_BELDAR_TEC_AREA_AND_POWER_BOUNDARY.md": "bad0ae2ac2689582163cb5b9e015144fd5328606",
+    "scripts/aw_m02iq_beldar_tec_area_and_power_boundary.test.mjs": "185a22e48ecf96c37a932d5ec7f91bff20f121e1",
+    "docs/aw_m03iu_lin_multistage_rh_energy_tradeoff.json": "3e7a5ea7b8e4bb4aa864892b082e17aa1dfd7d55",
+    "docs/AW_M03IU_LIN_MULTISTAGE_RH_ENERGY_TRADEOFF.md": "45c768a93b02d298764dedf57849d9089076bc25",
+    "scripts/aw_m03iu_lin_multistage_rh_energy_tradeoff.test.mjs": "4ed2a990b4be99bcfb19bd1f85d02cd8891e618a",
+    "docs/aw_m04ib_aleksic_ion_balance_screen_not_potability.json": "2fa3f112b619cb90c7eafc2571e734f68511710a",
+    "docs/AW_M04IB_ALEKSIC_ION_BALANCE_SCREEN_NOT_POTABILITY.md": "37d626319ce69ba29d658c5e175b0c4fd1b62624",
+    "scripts/aw_m04ib_aleksic_ion_balance_screen_not_potability.test.mjs": "70299b1980ef321bc521c5ef82b55866fbea73cd",
+    "docs/aw_g03kk_khunthasuvon_rice_irrigation_nutrient_interaction.json": "7aaf99ffd7adb9379edffcef14c8bd9d2e25bfc7",
+    "docs/AW_G03KK_KHUNTHASUVON_RICE_IRRIGATION_NUTRIENT_INTERACTION.md": "32b50f746753c892b71883e4a630ba5fa916ab8d",
+    "scripts/aw_g03kk_khunthasuvon_rice_irrigation_nutrient_interaction.test.mjs": "92bfcf041118875bdac1ba2a04ef7c18804b815f",
+    "docs/aw_g03kl_teitzel_pangola_seasonal_rain_site_scope.json": "4589a7f81dc8a5510d71d2ee2aba712d73810937",
+    "docs/AW_G03KL_TEITZEL_PANGOLA_SEASONAL_RAIN_SITE_SCOPE.md": "071570fcc04dba4bafdd1b954203feb905321885",
+    "scripts/aw_g03kl_teitzel_pangola_seasonal_rain_site_scope.test.mjs": "d6a2b5d4f0d6e71f7ae778992a6d89fad6d27cd4"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -49065,6 +49313,19 @@
     "special_applied_agriculture": [
       "AW-G03KI",
       "AW-G03KJ"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r218": {
+    "original_machine": [
+      "AW-M01IO",
+      "AW-M02IQ",
+      "AW-M03IU",
+      "AW-M04IB"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03KK",
+      "AW-G03KL"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
