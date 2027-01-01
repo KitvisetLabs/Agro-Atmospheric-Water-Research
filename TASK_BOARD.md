@@ -2060,3 +2060,12 @@ Four original machine evidence packets and two additional agricultural service p
 - [AW-M04HN](docs/AW_M04HN_NIBERT_CLOUD_CA_TIME_AND_METALS.md) — original_machine; Atmospheric Chemistry and Physics 26:6489–6506 (2026), sections 3.2 and 3.5; accepted null.
 - [AW-G03JI](docs/AW_G03JI_RAO_RICE_MATCHED_WATER_PRODUCTIVITY.md) — special_applied_agriculture; Resources 15(9):122 (2026), Tables 3,4,6; accepted null.
 - [AW-G03JJ](docs/AW_G03JJ_TAYLOR_PANGOLA_FORAGE_QUALITY_SCOPE.md) — special_applied_agriculture; New Zealand Journal of Agricultural Research 19(4):483–488 (1976), Table 1 p484; accepted null.
+
+### R205 — independent machine and applied agricultural source gates
+Four original machine evidence packets and two additional agricultural service packets, no duplication; each retains separate evidence and acceptance null. R163 correction and historical discrepancies remain.
+- [AW-M01IB](docs/AW_M01IB_RAJARAM_FOG_COMBINED_GAIN_SCOPE.md) — original_machine; Colloids and Surfaces A 508:218–229 (2016), abstract/highlights; accepted null.
+- [AW-M02ID](docs/AW_M02ID_PONTIOUS_TWO_PROTOTYPE_MATCHING.md) — original_machine; IEEE SIEDS 2016 pp6–11, Table II p9, indexed manuscript at https://www.academia.edu/27276479/Design_of_an_Atmospheric_Water_Generator_Harvesting_Water_Out_of_Thin_Air; accepted null.
+- [AW-M03IH](docs/AW_M03IH_WANG_HOLLOW_FIBER_HUMIDITY_SCOPE.md) — original_machine; Advanced Functional Materials 36(46):e74928 (2026), publisher/author abstract; accepted null.
+- [AW-M04HO](docs/AW_M04HO_CAO_FOG_CHEMISTRY_TIMESCALE_SCOPE.md) — original_machine; Atmospheric Environment 360:121402 (2025), author institutional abstract; accepted null.
+- [AW-G03JK](docs/AW_G03JK_SONGTOASRISAKUL_RICE_POSTER_YIELD_SCOPE.md) — special_applied_agriculture; ICRF2026 Bangkok poster PS2-08, primary preliminary abstract; accepted null.
+- [AW-G03JL](docs/AW_G03JL_STANDLEY_PANGOLA_INVALIDATED_COMPARISON.md) — special_applied_agriculture; Queensland Journal of Agricultural and Animal Sciences 38(2):163–177 (1981), Experiment1 Results p167; accepted null.

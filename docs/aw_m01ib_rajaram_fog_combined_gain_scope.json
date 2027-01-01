@@ -1,0 +1,18 @@
+{
+  "id": "AW-M01IB",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Mithun Rajaram, Xin Heng, Manasvikumar Oza, Cheng Luo",
+  "source": "https://doi.org/10.1016/j.colsurfa.2016.08.034",
+  "publisher": "Colloids and Surfaces A 508:218–229 (2016), abstract/highlights",
+  "rights": "Factual paraphrase and independently derived arithmetic; reuse rights not verified.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "coat_gain": 0.5,
+  "geometry_gain": 0.5,
+  "reported_combined_ratio": 2,
+  "conditional_multiplicative": 2.25,
+  "ratio_residual": 0.25,
+  "actual_flux": null,
+  "accepted": null
+}

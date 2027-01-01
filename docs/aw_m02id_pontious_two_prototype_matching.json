@@ -1,0 +1,21 @@
+{
+  "id": "AW-M02ID",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Kiara Pontious, Brad Weidner, Nima Guerin, Andrew Dates, Olga Pierrakos, Karim Altaii",
+  "source": "https://ieeexplore.ieee.org/document/7489327/",
+  "publisher": "IEEE SIEDS 2016 pp6–11, Table II p9, indexed manuscript at https://www.academia.edu/27276479/Design_of_an_Atmospheric_Water_Generator_Harvesting_Water_Out_of_Thin_Air",
+  "rights": "Factual paraphrase and independently derived arithmetic; reuse rights not verified.",
+  "access": "2026-12-31 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "test_h": 2,
+  "peltier_ml": 10.2,
+  "hx_ml": 82.4,
+  "peltier_in_rh_pct": 69.6,
+  "hx_in_rh_pct": 89.4,
+  "hx_out_rh_pct": 90.2,
+  "ratio": 8.078431372549021,
+  "rh_gap_pp": 19.8,
+  "actual_wall_energy": null,
+  "accepted": null
+}
