@@ -1,0 +1,24 @@
+{
+  "id": "AW-G03MR",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "B.L. Nestel, M.J. Creek (1964)",
+  "source": "https://doi.org/10.1017/S0021859600060809",
+  "publisher": "Journal of Agricultural Science 62(2):187–197, Cambridge extract",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "observed_years": [
+    1958,
+    1962
+  ],
+  "unimproved_est_lb_acre": 45,
+  "pangola_est_lb_acre": 260,
+  "kg_per_lb": 0.45359237,
+  "ha_per_acre": 0.40468564224,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

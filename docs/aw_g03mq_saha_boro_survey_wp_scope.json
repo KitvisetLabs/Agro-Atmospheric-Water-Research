@@ -1,0 +1,26 @@
+{
+  "id": "AW-G03MQ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Saha, Rahman, Jannat (2025)",
+  "source": "https://link.springer.com/article/10.1007/s44279-025-00356-8",
+  "publisher": "Discover Agriculture 3:223, §2.1 and §3.3 Table4 discussion",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "n_awd": 40,
+  "n_conventional": 40,
+  "wp_awd_kg_m3": 0.97,
+  "wp_cf_kg_m3": 0.58,
+  "source_wp_gain_pct": 65.33,
+  "savings_m3_ha_range": [
+    1580,
+    5118
+  ],
+  "rai_per_ha": 6.25,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

@@ -2556,3 +2556,12 @@ Four original machine evidence packets and two additional agricultural service p
 - [AW-M04JD](docs/AW_M04JD_MATTSSON_PO_VALLEY_FOG_RESIDUAL_SCOPE.md) — original_machine; Atmospheric Chemistry and Physics DOI 10.5194/acp-25-7973-2025 §§3.3–3.4; accepted null.
 - [AW-G03MO](docs/AW_G03MO_RANA_RICE_WATER_FOOTPRINT_PONDING.md) — special_applied_agriculture; Water Science and Engineering 18(4):454–463 abstract DOI 10.1016/j.wse.2025.09.004; accepted null.
 - [AW-G03MP](docs/AW_G03MP_REES_MINSON_PANGOLA_SULPHUR_SERVICE.md) — special_applied_agriculture; British Journal of Nutrition 39:5 Table1 DOI 10.1079/BJN19780005; accepted null.
+
+### R247 — independent machine and applied agricultural source gates
+Four original machine evidence packets and two additional agricultural service packets, no duplication; separate evidence and acceptance null. R163/R226 corrections and all owner ethical links remain.
+- [AW-M01JR](docs/AW_M01JR_MEJIA_FOG_COST_SCOPE.md) — original_machine; FogQuest Peru Mejia 1995–99, 2009 update; accepted null.
+- [AW-M02JT](docs/AW_M02JT_CHAVEZ_PELTIER_MAX_SCOPE.md) — original_machine; Revista de Ingeniería Innovativa 3(11) pp22–28, printed p26 Results; accepted null.
+- [AW-M03JX](docs/AW_M03JX_WANG_SEMIOPEN_CYCLE_SCOPE.md) — original_machine; Energy 138:542–551, indexed publisher abstract/highlights; accepted null.
+- [AW-M04JE](docs/AW_M04JE_KHOURY_LEBANON_ORGANIC_SCOPE.md) — original_machine; Science of the Total Environment 958:178108 DOI10.1016/j.scitotenv.2024.178108, author abstract; accepted null.
+- [AW-G03MQ](docs/AW_G03MQ_SAHA_BORO_SURVEY_WP_SCOPE.md) — special_applied_agriculture; Discover Agriculture 3:223, §2.1 and §3.3 Table4 discussion; accepted null.
+- [AW-G03MR](docs/AW_G03MR_NESTEL_PANGOLA_FARM_OUTPUT_SCOPE.md) — special_applied_agriculture; Journal of Agricultural Science 62(2):187–197, Cambridge extract; accepted null.

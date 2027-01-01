@@ -1,0 +1,38 @@
+{
+  "id": "AW-M03JX",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "J.Y. Wang, R.Z. Wang, L.W. Wang, J.Y. Liu (2017)",
+  "source": "https://doi.org/10.1016/j.energy.2017.07.106",
+  "publisher": "Energy 138:542–551, indexed publisher abstract/highlights",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "sorbent_kg": 40.8,
+  "rh_pct": [
+    85,
+    75,
+    65
+  ],
+  "sorption_kg": [
+    14.7,
+    13.6,
+    12.5
+  ],
+  "desorption_c": [
+    90,
+    77,
+    60
+  ],
+  "desorption_kg": [
+    14.5,
+    13.6,
+    0
+  ],
+  "reported_kwh_kg": 1,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

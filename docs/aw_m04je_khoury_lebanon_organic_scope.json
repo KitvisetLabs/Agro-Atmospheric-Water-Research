@@ -1,0 +1,20 @@
+{
+  "id": "AW-M04JE",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Khoury, Jabali, Delhomme, Al Makdessi, Millet (2025)",
+  "source": "https://pubmed.ncbi.nlm.nih.gov/39705951/",
+  "publisher": "Science of the Total Environment 958:178108 DOI10.1016/j.scitotenv.2024.178108, author abstract",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "cohort_year": 2021,
+  "phenols_acids_approx_pct": 77,
+  "hydrophobic_upper_exclusive_pct": 5,
+  "conditional_fraction_ratio_lower_at_point": 15.4,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "potability": null,
+  "actual_lcow": null
+}
