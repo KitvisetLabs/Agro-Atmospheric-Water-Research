@@ -1,0 +1,22 @@
+{
+  "id": "AW-M03JS",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Kohei Makoshi and Hironobu Matsuo",
+  "source": "https://doi.org/10.24632/jsesc.2025.0_71",
+  "publisher": "JSES conference 2025 pp71–74, J-STAGE abstract https://www.jstage.jst.go.jp/article/jsesc/2025/0/2025_71/_article/-char/en",
+  "rights": "Publisher free access, © Japan Solar Energy Society, exact reuse license unverified; citation and original arithmetic.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "silica_types": 3,
+  "exposure_h": 18,
+  "regeneration_h": 6,
+  "test_period_days": 7,
+  "total_cycle_h": 24,
+  "conditional_exposure_h": 126,
+  "conditional_regeneration_h": 42,
+  "selected_mass_kg": 30,
+  "actual_condensate_l": null,
+  "local_accepted_l": null,
+  "accepted": null
+}

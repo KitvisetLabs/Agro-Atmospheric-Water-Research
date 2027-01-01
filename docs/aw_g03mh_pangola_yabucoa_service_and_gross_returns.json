@@ -1,0 +1,28 @@
+{
+  "id": "AW-G03MH",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "L. Rivera-Brenes, J. I. Cabrera, L. F. Colón",
+  "source": "https://revistas.upr.edu/index.php/jaupr/article/view/12710",
+  "publisher": "Journal of Agriculture of University of Puerto Rico 38(2)96–104 April1954 DOI10.46429/jaupr.v38i2.12710",
+  "rights": "Publisher CC BY-NC 4.0; citation and original arithmetic only; no reproduced text or tables.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "special_applied_agriculture",
+  "pangola_capacity_head_acre": 1.12,
+  "guinea_kudzu_capacity_head_acre": 1.42,
+  "pangola_gross_usd_acre_by_year": [
+    118,
+    159
+  ],
+  "guinea_kudzu_gross_usd_acre_by_year": [
+    137,
+    179
+  ],
+  "pangola_two_year_gross_usd_acre": 277,
+  "guinea_kudzu_two_year_gross_usd_acre": 316,
+  "conditional_gross_difference_usd_acre": 39,
+  "capacity_ratio": 0.7887323943661972,
+  "crop_irrigation_l": null,
+  "actual_delivery_l": null,
+  "accepted": null
+}

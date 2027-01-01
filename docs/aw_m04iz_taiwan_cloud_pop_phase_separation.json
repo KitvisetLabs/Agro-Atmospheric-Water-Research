@@ -1,0 +1,23 @@
+{
+  "id": "AW-M04IZ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Lin-Chi Wang, Latonia Nur Adyanis, Otto Klemm, Neng-Huei Lin",
+  "source": "https://doi.org/10.1016/j.jhazmat.2025.137707",
+  "publisher": "Journal of Hazardous Materials 489 (2025)137707, PubMed PMID40010219 author abstract https://pubmed.ncbi.nlm.nih.gov/40010219/",
+  "rights": "Citation and independently derived factual arithmetic only; redistribution rights unverified.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "sample_volume_l": [
+    2.84,
+    20.9
+  ],
+  "volume_ratio": 7.359154929577465,
+  "pcddf_particle_fraction": 0.79,
+  "conditional_other_fraction": 0.21,
+  "pcb_dissolved_fraction_gt": 0.5,
+  "phase_total_exhaustive_confirmed": false,
+  "water_quality_pass": null,
+  "local_accepted_l": null,
+  "accepted": null
+}

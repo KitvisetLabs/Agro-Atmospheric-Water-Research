@@ -2511,3 +2511,12 @@ Four original machine evidence packets and two additional agricultural service p
 - [AW-M04IY](docs/AW_M04IY_fuji_peroxide_ph_range_scope.md) — original_machine; Atmospheric Research 82 (2006) 652–662 publisher abstract and methods, indexed preview; accepted null.
 - [AW-G03ME](docs/AW_G03ME_cambodia_rice_marginal_elasticity.md) — special_applied_agriculture; IAAE 2012 conference May version abstract, section4 and Tables8–9; final 2014 DOI 10.1111/agec.12096; accepted null.
 - [AW-G03MF](docs/AW_G03MF_pangola_hay_drying_service_denominator.md) — special_applied_agriculture; NIAS Journal of Animal Science and Technology vol105 Nov2019 pp37–47, primary abstract collection printed p81; accepted null.
+
+### R242 — independent machine and applied agricultural source gates
+Four original machine evidence packets and two additional agricultural service packets, no duplication; separate evidence and acceptance null. R163/R226 corrections and all owner ethical links remain.
+- [AW-M01JM](docs/AW_M01JM_eritrea_fog_intensity_denominator.md) — original_machine; Vision Eritrea project report, 5th Fog Conference 2010 FOGDEW2010-123; accepted null.
+- [AW-M02JO](docs/AW_M02JO_cordoba_tec_final_trial_pooled_sec.md) — original_machine; Universidad de Córdoba research report, Table6 final experiments and §4.2.1; accepted null.
+- [AW-M03JS](docs/AW_M03JS_jses_silica_screening_versus_collected_water.md) — original_machine; JSES conference 2025 pp71–74, J-STAGE abstract https://www.jstage.jst.go.jp/article/jsesc/2025/0/2025_71/_article/-char/en; accepted null.
+- [AW-M04IZ](docs/AW_M04IZ_taiwan_cloud_pop_phase_separation.md) — original_machine; Journal of Hazardous Materials 489 (2025)137707, PubMed PMID40010219 author abstract https://pubmed.ncbi.nlm.nih.gov/40010219/; accepted null.
+- [AW-G03MG](docs/AW_G03MG_cambodia_yield_gap_not_water_only.md) — special_applied_agriculture; Field Crops Research 337 (2026)110238 publisher preview; accepted null.
+- [AW-G03MH](docs/AW_G03MH_pangola_yabucoa_service_and_gross_returns.md) — special_applied_agriculture; Journal of Agriculture of University of Puerto Rico 38(2)96–104 April1954 DOI10.46429/jaupr.v38i2.12710; accepted null.

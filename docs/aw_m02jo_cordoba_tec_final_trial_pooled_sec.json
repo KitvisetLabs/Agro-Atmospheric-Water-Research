@@ -1,0 +1,45 @@
+{
+  "id": "AW-M02JO",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Santiago Rodríguez Fernández, Christian Alberto Arroyo Canchila, Juan Fernando Arango Meneses, Arnold Rafael Martínez Guarín",
+  "source": "https://repositorio.unicordoba.edu.co/bitstreams/6b0f641b-dd6c-4a0e-8315-bd4296917d28/download",
+  "publisher": "Universidad de Córdoba research report, Table6 final experiments and §4.2.1",
+  "rights": "Citation and independently derived factual arithmetic only; redistribution rights unverified.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "hours": [
+    2,
+    2,
+    4,
+    4,
+    4
+  ],
+  "energy_wh": [
+    370.28,
+    370.28,
+    740.56,
+    740.56,
+    740.56
+  ],
+  "yield_ml": [
+    4.8,
+    5.7,
+    11.4,
+    9.3,
+    11.9
+  ],
+  "reported_power_w": 185.14,
+  "pooled_hours": 16,
+  "pooled_wh": 2962.24,
+  "pooled_ml": 43.1,
+  "pooled_sec_kwh_l": 68.72946635730858,
+  "best_trial_sec_kwh_l": 62.231932773109236,
+  "reported_sec_wh_ml": 69.08,
+  "best_trial_rh_pct": 90,
+  "best_trial_prose_rh_pct": 94,
+  "table7_best_duration_h": 1,
+  "table6_best_duration_h": 4,
+  "local_accepted_l": null,
+  "accepted": null
+}

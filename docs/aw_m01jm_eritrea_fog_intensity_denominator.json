@@ -1,0 +1,28 @@
+{
+  "id": "AW-M01JM",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "T. Gherezghiher",
+  "source": "https://meetingorganizer.copernicus.org/FOGDEW2010/FOGDEW2010-123.pdf#page=1",
+  "publisher": "Vision Eritrea project report, 5th Fog Conference 2010 FOGDEW2010-123",
+  "rights": "Citation and independently derived factual arithmetic only; redistribution rights unverified.",
+  "access": "2027-01-01 UTC / 2027-01-01 ICT",
+  "partition": "original_machine",
+  "reported_lfc_count": 40,
+  "low_l_m2_day": [
+    6,
+    8
+  ],
+  "high_printed_l": [
+    12,
+    18
+  ],
+  "hypothetical_high_same_unit_ratio_bounds": [
+    1.5,
+    3
+  ],
+  "high_denominator_confirmed": false,
+  "annual_service_l": null,
+  "local_accepted_l": null,
+  "accepted": null
+}
