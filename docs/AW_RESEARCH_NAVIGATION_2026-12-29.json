@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "115f6763dc0bfec583b9248e59e12d31eab95747",
-  "coverage": "1863 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "c0af6577965904a0afce843544b25ff1c89f2a1f",
+  "coverage": "1869 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -23359,6 +23359,84 @@
       ],
       "scripts": [
         "scripts/aw_g03rv_madagascar_rice_percolation_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01MH",
+      "program": "AW-M01",
+      "document": "docs/AW_M01MH_Bolivia_Fog_Area_And_Family_Denominator.md",
+      "records": [
+        "docs/aw_m01mh_bolivia_fog_area_and_family_denominator.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01mh_bolivia_fog_area_and_family_denominator.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02MJ",
+      "program": "AW-M02",
+      "document": "docs/AW_M02MJ_Peru_Condensation_Cost_Microbial_Threshold.md",
+      "records": [
+        "docs/aw_m02mj_peru_condensation_cost_microbial_threshold.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02mj_peru_condensation_cost_microbial_threshold.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03MN",
+      "program": "AW-M03",
+      "document": "docs/AW_M03MN_Controlled_Condenser_Rate_Vs_Model.md",
+      "records": [
+        "docs/aw_m03mn_controlled_condenser_rate_vs_model.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03mn_controlled_condenser_rate_vs_model.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04LU",
+      "program": "AW-M04",
+      "document": "docs/AW_M04LU_Air_Water_Nontarget_Reporting_Limits.md",
+      "records": [
+        "docs/aw_m04lu_air_water_nontarget_reporting_limits.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04lu_air_water_nontarget_reporting_limits.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03RW",
+      "program": "AW-G03",
+      "document": "docs/AW_G03RW_Mwea_2009_Rice_Irrigation_Total.md",
+      "records": [
+        "docs/aw_g03rw_mwea_2009_rice_irrigation_total.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03rw_mwea_2009_rice_irrigation_total.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03RX",
+      "program": "AW-G03",
+      "document": "docs/AW_G03RX_Senegal_Rice_Unpaired_Range_Weed_Control.md",
+      "records": [
+        "docs/aw_g03rx_senegal_rice_unpaired_range_weed_control.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03rx_senegal_rice_unpaired_range_weed_control.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -68762,6 +68840,202 @@
         "actual_lcow"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01mh_bolivia_fog_area_and_family_denominator.json",
+      "blob": "d9de38977ae2e57ec1eb5ed7206ce93985254bd8",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "frame_m2",
+        "effective_m2",
+        "approx_l",
+        "days",
+        "reported_l_d",
+        "recompute_l_d",
+        "reported_l_m2_d",
+        "baseline_l_d",
+        "abstract_percent",
+        "body_percent",
+        "usd_m2",
+        "conditional_m2",
+        "conditional_usd",
+        "full_year",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02mj_peru_condensation_cost_microbial_threshold.json",
+      "blob": "3489524cfb209eaaf138d0ac71ecc8579c28ac7f",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "reported_l_d",
+        "reported_energy_cost_pen_d",
+        "conditional_pen_l",
+        "wet_cold_l_d",
+        "wet_warm_l_d",
+        "pre_cfu_ml",
+        "post_cfu_ml",
+        "source_threshold_cfu_ml",
+        "matched_aliquot",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03mn_controlled_condenser_rate_vs_model.json",
+      "blob": "9f0359dac98df1d2de0a405a7711feace132a038",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "lab_g_h",
+        "lab_condensation_c",
+        "lab_exergy_percent",
+        "conditional_constant_g_d",
+        "modeled_water_increase_pct",
+        "modeled_exergy_increase_pct",
+        "scenario_increment_g_h",
+        "scenario_exergy_increment_pct",
+        "external_regeneration_heat",
+        "actual_day_g",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04lu_air_water_nontarget_reporting_limits.json",
+      "blob": "f1b57b8682e28fc275a556131b66f874ac84c881",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "max_air_aggregate_mg_m3",
+        "max_air_aggregate_ug_m3",
+        "water_general_reporting_ug_l",
+        "water_general_reporting_mg_l",
+        "semi_volatile_ug_l",
+        "transfer_fraction",
+        "full_safety_test",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03rw_mwea_2009_rice_irrigation_total.json",
+      "blob": "6631fd7e31a1b5da367fe178e5ac46f405935faf",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "area_m2",
+        "cf_irrig_m3",
+        "sri_irrig_m3",
+        "rain_m3",
+        "cf_total_m3",
+        "sri_total_m3",
+        "irrig_saving_pct",
+        "total_saving_pct",
+        "cf_yield_t_ha",
+        "sri_yield_t_ha",
+        "cf_wp",
+        "sri_wp",
+        "source_crop_period",
+        "source_rain_window",
+        "matched_new_field",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03rx_senegal_rice_unpaired_range_weed_control.json",
+      "blob": "a6e488b5c87fe39636faf80a00ea8ed8326291ba",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "water_saving_irrig_mm",
+        "flood_irrig_mm",
+        "water_saving_irrig_l_ha",
+        "flood_irrig_l_ha",
+        "water_saving_yield_t_ha",
+        "flood_yield_t_ha",
+        "ndiaye_weed_control_dry_t_ha",
+        "ndiaye_weed_control_wet_t_ha",
+        "paired_pct_saving",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -74362,7 +74636,25 @@
     "scripts/aw_g03ru_mwea_soil_denominator_audit.test.mjs": "f3fd2a799ce114c9bed9d1fffbabbe8d9b8be0dd",
     "docs/aw_g03rv_madagascar_rice_percolation_scope.json": "3f487f5090eb67835569842acf627abfc907daea",
     "docs/AW_G03RV_Madagascar_Rice_Percolation_Scope.md": "470921bc1fa01f7bd6371c620db8074aa39172d5",
-    "scripts/aw_g03rv_madagascar_rice_percolation_scope.test.mjs": "4dc8d9072109306408bab64ed5a9b2f244c0ff83"
+    "scripts/aw_g03rv_madagascar_rice_percolation_scope.test.mjs": "4dc8d9072109306408bab64ed5a9b2f244c0ff83",
+    "docs/aw_m01mh_bolivia_fog_area_and_family_denominator.json": "d9de38977ae2e57ec1eb5ed7206ce93985254bd8",
+    "docs/AW_M01MH_Bolivia_Fog_Area_And_Family_Denominator.md": "d0b78e6f9f4b4807ea1ad5cd3c5315157f72b078",
+    "scripts/aw_m01mh_bolivia_fog_area_and_family_denominator.test.mjs": "96fe52d231beadc3c6e3d204beb358cb34084928",
+    "docs/aw_m02mj_peru_condensation_cost_microbial_threshold.json": "3489524cfb209eaaf138d0ac71ecc8579c28ac7f",
+    "docs/AW_M02MJ_Peru_Condensation_Cost_Microbial_Threshold.md": "e8ad512b8033f325464186f5ecc192d8d271d5ae",
+    "scripts/aw_m02mj_peru_condensation_cost_microbial_threshold.test.mjs": "7fbcea24f7f330df7190ebd6e2248e50d78b0c44",
+    "docs/aw_m03mn_controlled_condenser_rate_vs_model.json": "9f0359dac98df1d2de0a405a7711feace132a038",
+    "docs/AW_M03MN_Controlled_Condenser_Rate_Vs_Model.md": "ac0fc78220f6d2468aad55258eb53c37c5e5ce91",
+    "scripts/aw_m03mn_controlled_condenser_rate_vs_model.test.mjs": "c0d6a4f28a1d8c32999889e6ce589a8551375ddc",
+    "docs/aw_m04lu_air_water_nontarget_reporting_limits.json": "f1b57b8682e28fc275a556131b66f874ac84c881",
+    "docs/AW_M04LU_Air_Water_Nontarget_Reporting_Limits.md": "f8baf0013772656014ed099feeda78557d61c60b",
+    "scripts/aw_m04lu_air_water_nontarget_reporting_limits.test.mjs": "8f23940427fce74628f39023c5ff885b4fc66acc",
+    "docs/aw_g03rw_mwea_2009_rice_irrigation_total.json": "6631fd7e31a1b5da367fe178e5ac46f405935faf",
+    "docs/AW_G03RW_Mwea_2009_Rice_Irrigation_Total.md": "c84d630bf8c0a78efddda79017effc9e986e7111",
+    "scripts/aw_g03rw_mwea_2009_rice_irrigation_total.test.mjs": "0713a9ca866d4eb6a62e2abd4e3895d0dec2090c",
+    "docs/aw_g03rx_senegal_rice_unpaired_range_weed_control.json": "a6e488b5c87fe39636faf80a00ea8ed8326291ba",
+    "docs/AW_G03RX_Senegal_Rice_Unpaired_Range_Weed_Control.md": "2953241b07a529c9a641bbf0810c3dcbbd08f4d5",
+    "scripts/aw_g03rx_senegal_rice_unpaired_range_weed_control.test.mjs": "3a64ff1f29c49cf27bb52f88b249ca75710d9a8b"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -76550,6 +76842,19 @@
     "special_applied_agriculture": [
       "AW-G03RU",
       "AW-G03RV"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r315": {
+    "original_machine": [
+      "AW-M01MH",
+      "AW-M02MJ",
+      "AW-M03MN",
+      "AW-M04LU"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03RW",
+      "AW-G03RX"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
