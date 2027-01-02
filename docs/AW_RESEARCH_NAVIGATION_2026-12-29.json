@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "b11f8e812df26a8057cc92b91fd710d5810d9493",
-  "coverage": "1725 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "14186c5881a6c0429a669405afa47a4e0798a060",
+  "coverage": "1731 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -21565,6 +21565,84 @@
       ],
       "scripts": [
         "scripts/aw_g03qb_pangola_sukhothai_water_schedule_and_yield_sign.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01LK",
+      "program": "AW-M01",
+      "document": "docs/AW_M01LK_Fog_Centerline_To_Collector_Scale.md",
+      "records": [
+        "docs/aw_m01lk_fog_centerline_to_collector_scale.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01lk_fog_centerline_to_collector_scale.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02LM",
+      "program": "AW-M02",
+      "document": "docs/AW_M02LM_Adaptive_Patent_Adsorption_Phase_Scope.md",
+      "records": [
+        "docs/aw_m02lm_adaptive_patent_adsorption_phase_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02lm_adaptive_patent_adsorption_phase_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03LQ",
+      "program": "AW-M03",
+      "document": "docs/AW_M03LQ_Biomass_Sorbent_Uptake_Mass_Scope.md",
+      "records": [
+        "docs/aw_m03lq_biomass_sorbent_uptake_mass_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03lq_biomass_sorbent_uptake_mass_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04KX",
+      "program": "AW-M04",
+      "document": "docs/AW_M04KX_Andalas_Condensate_Quality_Range_Hold.md",
+      "records": [
+        "docs/aw_m04kx_andalas_condensate_quality_range_hold.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04kx_andalas_condensate_quality_range_hold.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03QC",
+      "program": "AW-G03",
+      "document": "docs/AW_G03QC_Suphanburi_Rd41_Season_Matched_Water.md",
+      "records": [
+        "docs/aw_g03qc_suphanburi_rd41_season_matched_water.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03qc_suphanburi_rd41_season_matched_water.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03QD",
+      "program": "AW-G03",
+      "document": "docs/AW_G03QD_Pangola_Sukhothai_Visual_Dmrt_Sign_Resolution.md",
+      "records": [
+        "docs/aw_g03qd_pangola_sukhothai_visual_dmrt_sign_resolution.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03qd_pangola_sukhothai_visual_dmrt_sign_resolution.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -62605,6 +62683,199 @@
         "actual_lcow"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01lk_fog_centerline_to_collector_scale.json",
+      "blob": "84b4d8404025d0ee291dc2b22808c4578387477d",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "collector_m2",
+        "centerline_fraction",
+        "low_wind_fraction",
+        "output_divisor",
+        "reported_whole_fraction",
+        "conditional_centerline_divided",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02lm_adaptive_patent_adsorption_phase_scope.json",
+      "blob": "e555fa5aca724bb3804ff72ce037836060f58747",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "sorbent_g",
+        "long_minutes",
+        "short_minutes",
+        "long_adsorbed_g",
+        "short_adsorbed_g",
+        "relative_loss",
+        "time_reduction",
+        "phase_rate_ratio",
+        "reported_rh_percent",
+        "reported_temp_c",
+        "reported_absolute_humidity_gm3",
+        "humidity_consistency",
+        "liquid_water_l",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03lq_biomass_sorbent_uptake_mass_scope.json",
+      "blob": "dbbf377c4d612e5e2a430a4d6673d4101192d99a",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "uptake_g_g",
+        "temp_c",
+        "rh_percent",
+        "conditional_dry_sorbent_kg",
+        "conditional_uptake_kg",
+        "conditional_recovery_fraction",
+        "conditional_recovered_kg",
+        "pangola_identity",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04kx_andalas_condensate_quality_range_hold.json",
+      "blob": "5e06825b1fc36e92fffdc5dc06ebe9ee0257fd6f",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "license",
+        "locations",
+        "positive_coliform_locations",
+        "positive_fraction",
+        "coliform_min_table4",
+        "coliform_min_table5",
+        "coliform_max",
+        "table_unit",
+        "cod_min_mg_l",
+        "cod_max_mg_l",
+        "class4_comparator_mg_l",
+        "cod_ratio_min",
+        "cod_ratio_max",
+        "actual_crop_clearance",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03qc_suphanburi_rd41_season_matched_water.json",
+      "blob": "166da88f346eaf9cfdd8008c71012e3d23a5122b",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "flooding_m3_rai",
+        "awd_m3_rai",
+        "soil_moisture_m3_rai",
+        "conditional_delta_m3_rai",
+        "conditional_reduction",
+        "conditional_delta_l_rai",
+        "water_source_specific",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03qd_pangola_sukhothai_visual_dmrt_sign_resolution.json",
+      "blob": "7d2eb4964af0beafaaad74c61d426779a66ee05c",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "same_study_as",
+        "independent_replication",
+        "thai_abstract",
+        "english_abstract",
+        "dmrt_confidence_percent",
+        "groups",
+        "dry_matter_first",
+        "dry_matter_last",
+        "difference",
+        "relative_difference",
+        "method_interaction",
+        "raw_anova_p",
+        "irrigation_volume",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -67791,7 +68062,25 @@
     "scripts/aw_g03qa_rice_perimeter_area_bund_flow_scope.test.mjs": "831db5aa3b8353f9ca8173af35933df4fcee9b68",
     "docs/aw_g03qb_pangola_sukhothai_water_schedule_and_yield_sign.json": "2d76635126d6ed546767772b3b9b1057e5ffc273",
     "docs/AW_G03QB_Pangola_Sukhothai_Water_Schedule_And_Yield_Sign.md": "793c492b2a2e95a4884c64230bffc40ca6823cfb",
-    "scripts/aw_g03qb_pangola_sukhothai_water_schedule_and_yield_sign.test.mjs": "3a1c39a00ece8f21fdf04fa77f688bff8326b3e4"
+    "scripts/aw_g03qb_pangola_sukhothai_water_schedule_and_yield_sign.test.mjs": "3a1c39a00ece8f21fdf04fa77f688bff8326b3e4",
+    "docs/aw_m01lk_fog_centerline_to_collector_scale.json": "84b4d8404025d0ee291dc2b22808c4578387477d",
+    "docs/AW_M01LK_Fog_Centerline_To_Collector_Scale.md": "93d8c5d477ea1ec71366661b92b209da5dd07260",
+    "scripts/aw_m01lk_fog_centerline_to_collector_scale.test.mjs": "86f65627de7b564e0ff85a2ed64c80c8c81c70d3",
+    "docs/aw_m02lm_adaptive_patent_adsorption_phase_scope.json": "e555fa5aca724bb3804ff72ce037836060f58747",
+    "docs/AW_M02LM_Adaptive_Patent_Adsorption_Phase_Scope.md": "8600d7622653dd2259e2c3ffc43847b51dd99e94",
+    "scripts/aw_m02lm_adaptive_patent_adsorption_phase_scope.test.mjs": "15634a459e5203895a7360618038a94841507c89",
+    "docs/aw_m03lq_biomass_sorbent_uptake_mass_scope.json": "dbbf377c4d612e5e2a430a4d6673d4101192d99a",
+    "docs/AW_M03LQ_Biomass_Sorbent_Uptake_Mass_Scope.md": "7d94d7c1fd5de00ea30460f246d4481016eb8938",
+    "scripts/aw_m03lq_biomass_sorbent_uptake_mass_scope.test.mjs": "7c6561882e1c12bfd5014646c43c8db2b50c3f2e",
+    "docs/aw_m04kx_andalas_condensate_quality_range_hold.json": "5e06825b1fc36e92fffdc5dc06ebe9ee0257fd6f",
+    "docs/AW_M04KX_Andalas_Condensate_Quality_Range_Hold.md": "6068ca58a91d0933020ce7f654af0ff07b65e8e7",
+    "scripts/aw_m04kx_andalas_condensate_quality_range_hold.test.mjs": "96e273e11a0421d1e13f40e394db9557511b5746",
+    "docs/aw_g03qc_suphanburi_rd41_season_matched_water.json": "166da88f346eaf9cfdd8008c71012e3d23a5122b",
+    "docs/AW_G03QC_Suphanburi_Rd41_Season_Matched_Water.md": "e7dc6b76244bdd8ef20b9f352d61b548184491f8",
+    "scripts/aw_g03qc_suphanburi_rd41_season_matched_water.test.mjs": "45e9ef6b505306da0ec415e95ee328cb873b35cb",
+    "docs/aw_g03qd_pangola_sukhothai_visual_dmrt_sign_resolution.json": "7d2eb4964af0beafaaad74c61d426779a66ee05c",
+    "docs/AW_G03QD_Pangola_Sukhothai_Visual_Dmrt_Sign_Resolution.md": "cc03021ea73508d0599ee88cdcea8a5e03f5fe98",
+    "scripts/aw_g03qd_pangola_sukhothai_visual_dmrt_sign_resolution.test.mjs": "1ef1607600c7c07e135e393099ee3c17b3ece2df"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -69680,6 +69969,19 @@
     "special_applied_agriculture": [
       "AW-G03QA",
       "AW-G03QB"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r292": {
+    "original_machine": [
+      "AW-M01LK",
+      "AW-M02LM",
+      "AW-M03LQ",
+      "AW-M04KX"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03QC",
+      "AW-G03QD"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
