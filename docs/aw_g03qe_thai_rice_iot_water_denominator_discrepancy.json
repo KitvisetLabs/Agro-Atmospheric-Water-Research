@@ -1,0 +1,34 @@
+{
+  "id": "AW-G03QE",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Boonying et al. (2026)",
+  "source": "https://www.mdpi.com/2077-0472/16/11/1235",
+  "publisher": "Agriculture DOI 10.3390/agriculture16111235 abstract and Table 5",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-02 UTC / 2027-01-02 ICT",
+  "partition": "special_applied_agriculture",
+  "abstract_iot_water_m3_ha": 947.38,
+  "abstract_conventional_water_m3_ha": 7638.38,
+  "table_conventional_water_m3_ha": 7803.94,
+  "table_iot_water_m3_ha": 6779.75,
+  "table_conditional_difference": 1024.19,
+  "table_conditional_reduction": 0.13124011717158257,
+  "table_conventional_yield_kg_ha": 5077.94,
+  "table_iot_yield_kg_ha": 5589.69,
+  "table_reported_wp": [
+    4.06,
+    5.12
+  ],
+  "conditional_ratio_of_means": [
+    0.6506892672163035,
+    0.8244684538515431
+  ],
+  "matched_raw_data": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

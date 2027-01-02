@@ -2852,3 +2852,12 @@ Four original machine source packets and two additional agricultural service pac
 - [AW-M04KX](docs/AW_M04KX_Andalas_Condensate_Quality_Range_Hold.md) — original_machine; Dampak DOI 10.25077/dampak.22.1.61-67.2025 Tables 3–5; accepted null.
 - [AW-G03QC](docs/AW_G03QC_Suphanburi_Rd41_Season_Matched_Water.md) — special_applied_agriculture; NRCT research report English abstract; accepted null.
 - [AW-G03QD](docs/AW_G03QD_Pangola_Sukhothai_Visual_Dmrt_Sign_Resolution.md) — special_applied_agriculture; Thai DLD Table 2 printed p56, visually checked; accepted null.
+
+### R293 — independent machine and applied agricultural source gates
+Four original machine source packets and two additional agricultural service packets; separate evidence and acceptance null. R163/R226 corrections, G03EK, owner ethics links and all historical discrepancy holds retained including R289 metadata/MOF relative denominator, R290 Salagnac threshold and R292 DLD visual DMRT clarification (same R291 study, raw ANOVA unspecified). G1/G2/G4 ownership and actual qualified water/demand/lifecycle cost gates preserved.
+- [AW-M01LL](docs/AW_M01LL_Fog_Influx_Drip_Surface_Boundary.md) — original_machine; Ecohydrology DOI 10.1002/eco.70288; accepted null.
+- [AW-M02LN](docs/AW_M02LN_Heat_Recovery_Patent_Energy_Scope.md) — original_machine; US20250319433A1 illustrative disclosure; accepted null.
+- [AW-M03LR](docs/AW_M03LR_Biopolymer_Aerogel_Uptake_Outdoor_Scope.md) — original_machine; Journal of Cleaner Production DOI 10.1016/j.jclepro.2023.138948; accepted null.
+- [AW-M04KY](docs/AW_M04KY_Condensate_Lab_Inorganic_Removal_Residual.md) — original_machine; RECET DOI 10.66983/recet.v7i1.5368 abstract; accepted null.
+- [AW-G03QE](docs/AW_G03QE_Thai_Rice_Iot_Water_Denominator_Discrepancy.md) — special_applied_agriculture; Agriculture DOI 10.3390/agriculture16111235 abstract and Table 5; accepted null.
+- [AW-G03QF](docs/AW_G03QF_Salvador_Pangola_Etp_Not_Applied_Water.md) — special_applied_agriculture; University of El Salvador thesis metadata/author abstract in AGRIS; accepted null.

@@ -1,0 +1,32 @@
+{
+  "id": "AW-G03QF",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Argueta Recinos, Lizano Sánchez and Molina López (1995)",
+  "source": "https://agris.fao.org/search/en/records/67bdb2597a9727816ad3bc43",
+  "publisher": "University of El Salvador thesis metadata/author abstract in AGRIS",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-02 UTC / 2027-01-02 ICT",
+  "partition": "special_applied_agriculture",
+  "institutional_handle": "https://hdl.handle.net/20.500.14492/2422",
+  "field_year": 1994,
+  "potential_et_mm_month": 162.5,
+  "conditional_l_m2_month": 162.5,
+  "conditional_l_rai_month": 260000,
+  "interval_days": [
+    5,
+    7,
+    9,
+    11
+  ],
+  "replicates": 5,
+  "dry_matter_advantage_reported": false,
+  "irrigation_runtime": null,
+  "actual_applied_volume": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}
