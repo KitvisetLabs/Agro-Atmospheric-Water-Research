@@ -1,0 +1,38 @@
+{
+  "id": "AW-M01LZ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Jaramillo Arenas et al. (2024)",
+  "source": "https://repository.unad.edu.co/jspui/handle/10596/64076",
+  "publisher": "RIAA 15(2), 131–150, DOI 10.22490/21456453.6740",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-02 UTC / 2027-01-02 ICT",
+  "partition": "original_machine",
+  "ml_65": [
+    980,
+    784
+  ],
+  "ml_80": [
+    990,
+    794
+  ],
+  "site_mean_ml_day": [
+    31.8,
+    25.5
+  ],
+  "site_ratio": [
+    1.25,
+    1.2468513853904282
+  ],
+  "shade_change_pct": [
+    1.0204081632653061,
+    1.2755102040816326
+  ],
+  "local_area_rate": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

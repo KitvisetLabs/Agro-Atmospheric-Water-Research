@@ -1,0 +1,56 @@
+{
+  "id": "AW-M02MB",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Sudiasa and Handoyo (2022)",
+  "source": "https://repository.petra.ac.id/id/eprint/20474/1/Publikasi1_91021_8281.pdf",
+  "publisher": "Jurnal Teknik Mesin 19(1), 1–7, DOI 10.9744/jtm.19.1.1-7",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-02 UTC / 2027-01-02 ICT",
+  "partition": "original_machine",
+  "endpoint_ml": [
+    [
+      950,
+      550,
+      250
+    ],
+    [
+      900,
+      650,
+      250
+    ],
+    [
+      1050,
+      800,
+      375
+    ]
+  ],
+  "duration_min": 80,
+  "speed_m_s": [
+    7.8,
+    6.2,
+    4.6
+  ],
+  "group_hourly_l": [
+    0.725,
+    0.5,
+    0.21875
+  ],
+  "conditional_24h_l": [
+    17.4,
+    12,
+    5.25
+  ],
+  "abstract_daily_l": [
+    17.4,
+    16.2,
+    4.8
+  ],
+  "wall_kwh": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

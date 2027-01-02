@@ -1,0 +1,32 @@
+{
+  "id": "AW-G03RH",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "ผู้ช่วยศาสตราจารย์ ดร. วาสนา ศรีแสน, Mahasarakham University (FY2568)",
+  "source": "https://clinictech.ops.go.th/online/cmo/FinalReport/2025101175211.pdf",
+  "publisher": "Thai Ministry-hosted final project report, executive summary and printed pp.21–22",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-02 UTC / 2027-01-02 ICT",
+  "partition": "special_applied_agriculture",
+  "planted_rai": [
+    5,
+    5
+  ],
+  "nominal_sprinkler_l_h": 1000,
+  "nominal_area_m2": 1600,
+  "conditional_depth_mm_h": 0.625,
+  "target_l_m2": 8,
+  "conditional_target_l": 12800,
+  "conditional_target_h": 12.8,
+  "printed_w": 3750,
+  "printed_hours": 8,
+  "printed_kwh": 22.5,
+  "recomputed_kwh": 30,
+  "matched_meter": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

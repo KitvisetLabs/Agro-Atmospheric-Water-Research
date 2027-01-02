@@ -1,0 +1,25 @@
+{
+  "id": "AW-G03RG",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Nha Van Duong et al. (2024)",
+  "source": "https://www.pertanika.upm.edu.my/resources/files/Pertanika%20PAPERS/JTAS%20Vol.%2047%20%283%29%20Aug.%202024%20%28View%20Full%20Journal%29.pdf",
+  "publisher": "Pertanika J Trop Agric Sci 47(3), 605–619; DOI 10.47836/pjtas.47.3.02",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-02 UTC / 2027-01-02 ICT",
+  "partition": "special_applied_agriculture",
+  "wp_kg_m3": [
+    0.66,
+    0.37,
+    0.33
+  ],
+  "individual_vs_cf_ratio": 2,
+  "individual_vs_community_ratio": 1.7837837837837838,
+  "matched_water_savings": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

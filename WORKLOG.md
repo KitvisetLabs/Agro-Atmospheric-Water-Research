@@ -3424,3 +3424,12 @@ Four original machine source packets and two additional agricultural service pac
 - [AW-M04LL](docs/AW_M04LL_Humaita_Condensate_Ec_And_Scaling_Holds.md) — original_machine; Universidade Federal do Amazonas engineering thesis Tables4,7,9 and conclusion pp42–49; accepted null.
 - [AW-G03RE](docs/AW_G03RE_Punjab_Rice_Drainage_And_Footprint_Scope.md) — special_applied_agriculture; Journal of Environmental Management 392:126915 DOI10.1016/j.jenvman.2025.126915 author abstract; accepted null.
 - [AW-G03RF](docs/AW_G03RF_Suphanburi_Pangola_Bale_Service_Denominator.md) — special_applied_agriculture; DOAE district field visit report, grower-reported figures; accepted null.
+
+### R307 — independent machine and applied agricultural source gates
+Four original machine source packets and two additional agricultural service packets; separate evidence and acceptance null. R163/R226 corrections, G03EK, owner ethics links and all historical discrepancy holds retained including R297-R306. G1/G2/G4 ownership and actual qualified water/demand/lifecycle cost gates preserved.
+- [AW-M01LZ](docs/AW_M01LZ_Tulua_Shade_Site_Contrast.md) — original_machine; RIAA 15(2), 131–150, DOI 10.22490/21456453.6740; accepted null.
+- [AW-M02MB](docs/AW_M02MB_Petra_Endpoint_Extrapolation.md) — original_machine; Jurnal Teknik Mesin 19(1), 1–7, DOI 10.9744/jtm.19.1.1-7; accepted null.
+- [AW-M03MF](docs/AW_M03MF_ANU_Cycle_Projection.md) — original_machine; RSC DOI 10.1039/d4lp00373j, Fig. 4 p.484; CC BY-NC 3.0; accepted null.
+- [AW-M04LM](docs/AW_M04LM_ITENAS_AC_Analyte_Scope.md) — original_machine; ITENAS FTSP proceedings, source abstract; accepted null.
+- [AW-G03RG](docs/AW_G03RG_Vietnam_AWD_Water_Productivity.md) — special_applied_agriculture; Pertanika J Trop Agric Sci 47(3), 605–619; DOI 10.47836/pjtas.47.3.02; accepted null.
+- [AW-G03RH](docs/AW_G03RH_MSU_Pangola_Sprinkler_Denominator.md) — special_applied_agriculture; Thai Ministry-hosted final project report, executive summary and printed pp.21–22; accepted null.
