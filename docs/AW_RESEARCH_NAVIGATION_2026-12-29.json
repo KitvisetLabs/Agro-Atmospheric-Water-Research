@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "dfc276ca7476ea5020bd3e637dd55ef7b723f3fc",
-  "coverage": "1797 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "deed5db661eceb5d0be8255773eb79a2c60a796a",
+  "coverage": "1803 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -22501,6 +22501,84 @@
       ],
       "scripts": [
         "scripts/aw_g03qz_guatemala_pangola_weed_control_water_confounder.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01LW",
+      "program": "AW-M01",
+      "document": "docs/AW_M01LW_Las_Tunas_Fog_Denominator_Hold.md",
+      "records": [
+        "docs/aw_m01lw_las_tunas_fog_denominator_hold.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01lw_las_tunas_fog_denominator_hold.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02LY",
+      "program": "AW-M02",
+      "document": "docs/AW_M02LY_Pelra_Condensation_Hour_Day_Unit_Hold.md",
+      "records": [
+        "docs/aw_m02ly_pelra_condensation_hour_day_unit_hold.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02ly_pelra_condensation_hour_day_unit_hold.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03MC",
+      "program": "AW-M03",
+      "document": "docs/AW_M03MC_Guar_Nanocellulose_Uptake_Vapor_Bound.md",
+      "records": [
+        "docs/aw_m03mc_guar_nanocellulose_uptake_vapor_bound.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03mc_guar_nanocellulose_uptake_vapor_bound.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04LJ",
+      "program": "AW-M04",
+      "document": "docs/AW_M04LJ_Cimahi_Condensate_Censored_Mpn.md",
+      "records": [
+        "docs/aw_m04lj_cimahi_condensate_censored_mpn.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04lj_cimahi_condensate_censored_mpn.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03RA",
+      "program": "AW-G03",
+      "document": "docs/AW_G03RA_Kyushu_Rice_Pot_Water_Productivity.md",
+      "records": [
+        "docs/aw_g03ra_kyushu_rice_pot_water_productivity.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03ra_kyushu_rice_pot_water_productivity.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03RB",
+      "program": "AW-G03",
+      "document": "docs/AW_G03RB_Pangola_Regrowth_Quality_Comparator.md",
+      "records": [
+        "docs/aw_g03rb_pangola_regrowth_quality_comparator.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03rb_pangola_regrowth_quality_comparator.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -65845,6 +65923,200 @@
         "actual_lcow"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01lw_las_tunas_fog_denominator_hold.json",
+      "blob": "455340d41903645ea3c53e39f4434504e30277e3",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "volume80_l",
+        "volume50_l",
+        "area_each_m2",
+        "months",
+        "reported_improvement_pct",
+        "computed_improvement_pct",
+        "mean80_l_m2_month",
+        "mean50_l_m2_month",
+        "paired_efficiency_definition",
+        "license_observed",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02ly_pelra_condensation_hour_day_unit_hold.json",
+      "blob": "4324aaf1f43110e4244cff449d5dfe5ed69137dc",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "model_ml_h",
+        "sets_reported",
+        "printed_aggregate_l_h",
+        "conditional_aggregate_l_h",
+        "conditional_aggregate_l_24h",
+        "crew_count",
+        "assumed_l_person_day",
+        "printed_demand_fraction_pct",
+        "conditional_fraction_pct",
+        "full_text_access",
+        "wall_kwh",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03mc_guar_nanocellulose_uptake_vapor_bound.json",
+      "blob": "c8ab200b3c7de263f38f92286636af8c204d8563",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "uptake_g_g",
+        "uptake_rh_pct",
+        "released_lower_fraction",
+        "conditional_release_lower_g_g",
+        "release_min",
+        "chamber_start_rh",
+        "chamber_end_rh",
+        "relative_chamber_drop_pct",
+        "actual_liquid_recovery_g_g",
+        "full_text_access",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04lj_cimahi_condensate_censored_mpn.json",
+      "blob": "370278eed908f5a2ee937daa02cd06045339b504",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "turbidity_raw_ntu",
+        "turbidity_filtered_ntu",
+        "turbidity_reduction_pct",
+        "tds_raw_mg_l",
+        "tds_filtered_mg_l",
+        "ph_raw",
+        "ph_filter",
+        "mpn_coliform_raw",
+        "mpn_ecoli_filtered",
+        "mpn_unit",
+        "confirmed_zero",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03ra_kyushu_rice_pot_water_productivity.json",
+      "blob": "dc0d85db2968f3fb2dfc9a20adaae99e93202244",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "sii_grain_g",
+        "sii_water_g",
+        "awd4_grain_g",
+        "awd4_water_g",
+        "sdc_grain_g",
+        "sdc_water_g",
+        "awd4_water_reduction_pct",
+        "awd4_yield_increase_pct",
+        "awd4_wp_gain_pct",
+        "reported_wp_gain_pct",
+        "sdc_water_reduction_pct",
+        "sdc_yield_change_pct",
+        "field_extrapolation",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03rb_pangola_regrowth_quality_comparator.json",
+      "blob": "6ed628f9d0141a96094a36a4b9e8718961ff9ae2",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "regrowth_days",
+        "cp_g_kg",
+        "ndf_g_kg",
+        "cp_relative_drop_pct",
+        "ndf_relative_increase_pct",
+        "water_meter_l",
+        "shared_pasture_parallel_trial",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -71247,7 +71519,25 @@
     "scripts/aw_g03qy_bangladesh_rice_water_denominator_reconciliation.test.mjs": "0013387e15ba8be2310634e6f871a408517a1533",
     "docs/aw_g03qz_guatemala_pangola_weed_control_water_confounder.json": "af9ff3b98c43ab14b5af5047806596c501fdcb9a",
     "docs/AW_G03QZ_Guatemala_Pangola_Weed_Control_Water_Confounder.md": "59e67056376e04ba811b2fe41082f254fcc3a165",
-    "scripts/aw_g03qz_guatemala_pangola_weed_control_water_confounder.test.mjs": "47953447e0e8d8d292f455ad92318eaa6a9e9974"
+    "scripts/aw_g03qz_guatemala_pangola_weed_control_water_confounder.test.mjs": "47953447e0e8d8d292f455ad92318eaa6a9e9974",
+    "docs/aw_m01lw_las_tunas_fog_denominator_hold.json": "455340d41903645ea3c53e39f4434504e30277e3",
+    "docs/AW_M01LW_Las_Tunas_Fog_Denominator_Hold.md": "ac64f149ec4ac740e920aa863a30099b011f7a2a",
+    "scripts/aw_m01lw_las_tunas_fog_denominator_hold.test.mjs": "00a3119ae6e16df0f006079667c893f655926f67",
+    "docs/aw_m02ly_pelra_condensation_hour_day_unit_hold.json": "4324aaf1f43110e4244cff449d5dfe5ed69137dc",
+    "docs/AW_M02LY_Pelra_Condensation_Hour_Day_Unit_Hold.md": "bd6389577d1406599c4ea5a1d4d0a136d49f391c",
+    "scripts/aw_m02ly_pelra_condensation_hour_day_unit_hold.test.mjs": "499f718bbb27e76029dbd86a617061aee823f69c",
+    "docs/aw_m03mc_guar_nanocellulose_uptake_vapor_bound.json": "c8ab200b3c7de263f38f92286636af8c204d8563",
+    "docs/AW_M03MC_Guar_Nanocellulose_Uptake_Vapor_Bound.md": "6b4d3b38db9afc9385b9f92012981a758216f0c4",
+    "scripts/aw_m03mc_guar_nanocellulose_uptake_vapor_bound.test.mjs": "3765dabc0a26ea17ad29cba4f0913a1e1fdc295e",
+    "docs/aw_m04lj_cimahi_condensate_censored_mpn.json": "370278eed908f5a2ee937daa02cd06045339b504",
+    "docs/AW_M04LJ_Cimahi_Condensate_Censored_Mpn.md": "ccaa561c25adec73f268f764ce8d8216de264992",
+    "scripts/aw_m04lj_cimahi_condensate_censored_mpn.test.mjs": "4e8a65fc91983dac0bb1084a0348f6acde67a15a",
+    "docs/aw_g03ra_kyushu_rice_pot_water_productivity.json": "dc0d85db2968f3fb2dfc9a20adaae99e93202244",
+    "docs/AW_G03RA_Kyushu_Rice_Pot_Water_Productivity.md": "6df3db69987bf1d9efd999502617ab243a6674f0",
+    "scripts/aw_g03ra_kyushu_rice_pot_water_productivity.test.mjs": "15c43829bb90f8e46908014a9bd0e06689ad774b",
+    "docs/aw_g03rb_pangola_regrowth_quality_comparator.json": "6ed628f9d0141a96094a36a4b9e8718961ff9ae2",
+    "docs/AW_G03RB_Pangola_Regrowth_Quality_Comparator.md": "408450f78a3d698785a01dbd9fa0b34a03465953",
+    "scripts/aw_g03rb_pangola_regrowth_quality_comparator.test.mjs": "f0bf1a4cc01e9e8d01869c20af3865ae98f838a7"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -73292,6 +73582,19 @@
     "special_applied_agriculture": [
       "AW-G03QY",
       "AW-G03QZ"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r304": {
+    "original_machine": [
+      "AW-M01LW",
+      "AW-M02LY",
+      "AW-M03MC",
+      "AW-M04LJ"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03RA",
+      "AW-G03RB"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
