@@ -3191,3 +3191,12 @@ Four original machine source packets and two additional agricultural service pac
 - [AW-M04LN](docs/AW_M04LN_IFCE_Condensate_Extrapolation_Quality.md) — original_machine; Brazilian Journal of Irrigated Agriculture 18,123–127 DOI10.7127/rbai.v1801370 pp125–126 Table1; accepted null.
 - [AW-G03RI](docs/AW_G03RI_Chira_Rice_Allocation_Productivity.md) — special_applied_agriculture; Frontiers Agronomy DOI10.3389/fagro.2026.1939924 Table3; accepted null.
 - [AW-G03RJ](docs/AW_G03RJ_Pangolao_Salinity_Species_Control.md) — special_applied_agriculture; Rev. Bras. Eng. Agríc. Ambient.27(1),26–33 DOI10.1590/1807-1929/agriambi.v27n1p26-33; accepted null.
+
+### R309 — independent machine and applied agricultural source gates
+Four original machine source packets and two additional agricultural service packets; separate evidence and acceptance null. R163/R226 corrections, G03EK, owner ethics links and all historical discrepancy holds retained including R308 Ortiz/Chethana/Wu/IFCE/Peru/species. G1/G2/G4 ownership and actual qualified water/demand/lifecycle cost gates preserved.
+- [AW-M01MB](docs/AW_M01MB_Chota_Mesh_Rank_Seasonality.md) — original_machine; Ciencia Nor@ndina7(2),276–285 DOI10.37518/2663-6360X2024v7n2p276 CC BY-NC4.0; accepted null.
+- [AW-M02MD](docs/AW_M02MD_UTM_Indoor_Output_Quality.md) — original_machine; UTM Procedia Undergraduate Mechanical Engineering Research1 p223 original proceedings copy; official repository link unverified; accepted null.
+- [AW-M03MH](docs/AW_M03MH_Parvazinia_Bead_Energy_Boundary.md) — original_machine; Separation and Purification Technology360,131096 DOI10.1016/j.seppur.2024.131096, publisher abstract and introduction; accepted null.
+- [AW-M04LO](docs/AW_M04LO_Recife_Sampling_PH_Scope.md) — original_machine; Fórum Ambiental da Alta Paulista18(3),160ff, pp164–167 Table1; accepted null.
+- [AW-G03RK](docs/AW_G03RK_Tolima_Rice_Season_Matched_WP.md) — special_applied_agriculture; Irrigation Science43,1615–1633 DOI10.1007/s00271-025-01025-w Figure5; accepted null.
+- [AW-G03RL](docs/AW_G03RL_Nong_Khai_Existing_Pond_Baseline.md) — special_applied_agriculture; Kasetsart University Fisheries Research Bulletin35(2), 2007 surveys, methods p26/Table4 p30; accepted null.

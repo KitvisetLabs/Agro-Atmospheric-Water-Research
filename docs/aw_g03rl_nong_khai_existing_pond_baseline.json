@@ -1,0 +1,30 @@
+{
+  "id": "AW-G03RL",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Wirat Jiwyam (2011)",
+  "source": "https://fish.ku.ac.th/pdf/Bulletin29-38/Bulletin35-2-3.pdf",
+  "publisher": "Kasetsart University Fisheries Research Bulletin35(2), 2007 surveys, methods p26/Table4 p30",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-02 UTC / 2027-01-02 ICT",
+  "partition": "special_applied_agriculture",
+  "farm_sample": 33,
+  "pond_sample": 66,
+  "water_sampled_ponds": 20,
+  "sampled_ponds_per_farm": 2,
+  "water_sample_coverage_fraction": 0.30303030303030304,
+  "water_source_pct": [
+    81.8,
+    25.8,
+    15.2
+  ],
+  "source_pct_sum": 122.8,
+  "pangola_specific_meter": null,
+  "rice_specific_meter": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

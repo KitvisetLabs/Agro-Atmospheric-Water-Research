@@ -1,0 +1,31 @@
+{
+  "id": "AW-M03MH",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Mahmoud Parvazinia (2025)",
+  "source": "https://www.sciencedirect.com/science/article/abs/pii/S1383586624048354",
+  "publisher": "Separation and Purification Technology360,131096 DOI10.1016/j.seppur.2024.131096, publisher abstract and introduction",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-02 UTC / 2027-01-02 ICT",
+  "partition": "original_machine",
+  "outdoor_sec_kwh_m3": [
+    1195,
+    1415
+  ],
+  "converted_sec_kwh_l": [
+    1.195,
+    1.415
+  ],
+  "range_ratio": 1.1841004184100419,
+  "illustrative_100l_kwh": [
+    119.5,
+    141.5
+  ],
+  "qualified_output": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

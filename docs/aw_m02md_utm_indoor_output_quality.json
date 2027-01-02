@@ -1,0 +1,29 @@
+{
+  "id": "AW-M02MD",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Nabilah Mohd Sham and Ummikalsom Zainal Abidin (2019)",
+  "source": "https://myfirstthesis.c23434.net/resources/Procedia-Sept-2019.pdf#page=240",
+  "publisher": "UTM Procedia Undergraduate Mechanical Engineering Research1 p223 original proceedings copy; official repository link unverified",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-02 UTC / 2027-01-02 ICT",
+  "partition": "original_machine",
+  "rh_pct": [
+    85,
+    89
+  ],
+  "mean_ml_h": 12,
+  "conditional_continuous_l_day": 0.288,
+  "illustrative_units_for_one_m3_day": 3472.2222222222226,
+  "flagged_parameter_names": [
+    "pH",
+    "ammoniacal nitrogen"
+  ],
+  "matched_wall_energy": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

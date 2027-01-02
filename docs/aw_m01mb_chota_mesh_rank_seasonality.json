@@ -1,0 +1,39 @@
+{
+  "id": "AW-M01MB",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Dante Hartman Cieza León and Carlos Alberto Miranda Cieza (2024)",
+  "source": "https://unach.edu.pe/rcnorandina/index.php/ciencianorandina/article/view/248",
+  "publisher": "Ciencia Nor@ndina7(2),276–285 DOI10.37518/2663-6360X2024v7n2p276 CC BY-NC4.0",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-02 UTC / 2027-01-02 ICT",
+  "partition": "original_machine",
+  "mesh_area_m2": 24,
+  "rectangular_daily_l": [
+    93.23,
+    101.26,
+    108.22
+  ],
+  "rectangular_l_m2_day": [
+    3.8845833333333335,
+    4.219166666666667,
+    4.509166666666666
+  ],
+  "low_season_l_m2_day": [
+    1.09,
+    1.28
+  ],
+  "conditional_low_season_daily_l": [
+    26.16,
+    30.72
+  ],
+  "abstract_volume_rank": "electrowelded",
+  "abstract_conclusion_rank": "Raschel",
+  "matched_cost_rank": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

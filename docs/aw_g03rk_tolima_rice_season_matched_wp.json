@@ -1,0 +1,48 @@
+{
+  "id": "AW-G03RK",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Ronald Ricardo Martínez-Vega et al. (2025)",
+  "source": "https://link.springer.com/article/10.1007/s00271-025-01025-w",
+  "publisher": "Irrigation Science43,1615–1633 DOI10.1007/s00271-025-01025-w Figure5",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-02 UTC / 2027-01-02 ICT",
+  "partition": "special_applied_agriculture",
+  "wp_cd": [
+    0.66,
+    0.99,
+    0.48
+  ],
+  "wp_miri": [
+    1,
+    1.14,
+    0.87
+  ],
+  "wp_awd_miri": [
+    1.21,
+    1.44,
+    1.03
+  ],
+  "awd_miri_vs_cd": [
+    1.8333333333333333,
+    1.4545454545454546,
+    2.1458333333333335
+  ],
+  "awd_miri_vs_miri": [
+    1.21,
+    1.2631578947368423,
+    1.1839080459770115
+  ],
+  "yield_p": [
+    0.4643,
+    0.2988,
+    0.1189
+  ],
+  "local_meter": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}
