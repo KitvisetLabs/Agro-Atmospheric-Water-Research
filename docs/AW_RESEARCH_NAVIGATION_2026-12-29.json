@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "14186c5881a6c0429a669405afa47a4e0798a060",
-  "coverage": "1731 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "690810386665f0f711e38ee20552bf9812b2f83d",
+  "coverage": "1737 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -21643,6 +21643,84 @@
       ],
       "scripts": [
         "scripts/aw_g03qd_pangola_sukhothai_visual_dmrt_sign_resolution.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01LL",
+      "program": "AW-M01",
+      "document": "docs/AW_M01LL_Fog_Influx_Drip_Surface_Boundary.md",
+      "records": [
+        "docs/aw_m01ll_fog_influx_drip_surface_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01ll_fog_influx_drip_surface_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02LN",
+      "program": "AW-M02",
+      "document": "docs/AW_M02LN_Heat_Recovery_Patent_Energy_Scope.md",
+      "records": [
+        "docs/aw_m02ln_heat_recovery_patent_energy_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02ln_heat_recovery_patent_energy_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03LR",
+      "program": "AW-M03",
+      "document": "docs/AW_M03LR_Biopolymer_Aerogel_Uptake_Outdoor_Scope.md",
+      "records": [
+        "docs/aw_m03lr_biopolymer_aerogel_uptake_outdoor_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03lr_biopolymer_aerogel_uptake_outdoor_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04KY",
+      "program": "AW-M04",
+      "document": "docs/AW_M04KY_Condensate_Lab_Inorganic_Removal_Residual.md",
+      "records": [
+        "docs/aw_m04ky_condensate_lab_inorganic_removal_residual.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04ky_condensate_lab_inorganic_removal_residual.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03QE",
+      "program": "AW-G03",
+      "document": "docs/AW_G03QE_Thai_Rice_Iot_Water_Denominator_Discrepancy.md",
+      "records": [
+        "docs/aw_g03qe_thai_rice_iot_water_denominator_discrepancy.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03qe_thai_rice_iot_water_denominator_discrepancy.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03QF",
+      "program": "AW-G03",
+      "document": "docs/AW_G03QF_Salvador_Pangola_Etp_Not_Applied_Water.md",
+      "records": [
+        "docs/aw_g03qf_salvador_pangola_etp_not_applied_water.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03qf_salvador_pangola_etp_not_applied_water.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -62876,6 +62954,194 @@
         "actual_lcow"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01ll_fog_influx_drip_surface_boundary.json",
+      "blob": "4aa1c11373e311db9cd000e3be464181a9ae5cc4",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "institutional_abstract",
+        "crest_influx_up_to_l_m2",
+        "crest_drip_approx_l_m2",
+        "conditional_drip_ratio",
+        "reported_mean_forest_efficiency_approx",
+        "modeled_fog_mm_year",
+        "modeled_share",
+        "conditional_total_mm_year",
+        "machine_tank_volume",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02ln_heat_recovery_patent_energy_scope.json",
+      "blob": "033ea2a13b50673d53857c691d4554d25192ec78",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "no_exchanger_kwh_l",
+        "exchanger_kwh_l",
+        "conditional_difference_kwh_l",
+        "conditional_relative_reduction",
+        "other_case_kwh_l",
+        "other_case_condensation_c",
+        "same_case_condensation_c",
+        "printed_humidity_g_m3",
+        "parenthetical_humidity_g_m3",
+        "wall_energy_verified",
+        "independent_replication",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03lr_biopolymer_aerogel_uptake_outdoor_scope.json",
+      "blob": "ed21477989998cfa23cf2b96c924153642087c49",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "lab_uptake_g_g",
+        "lab_rh_percent",
+        "lab_temp_c",
+        "lab_release_lower_fraction",
+        "outdoor_collected_l_kg",
+        "conditional_cross_scope_ratio",
+        "actual_recovery_efficiency",
+        "pangola_material",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04ky_condensate_lab_inorganic_removal_residual.json",
+      "blob": "b1c1475f32553065b7350dfb01361a2576c12061",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "nitrite_removal_percent",
+        "ammoniacal_n_removal_percent",
+        "conditional_nitrite_residual_percent",
+        "conditional_n_residual_percent",
+        "phosphate_up_to_removal_percent",
+        "microbial_clearance",
+        "treated_crop_clearance",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03qe_thai_rice_iot_water_denominator_discrepancy.json",
+      "blob": "c7def0371c9b950f4bc583d2d7d5398b5187f063",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "abstract_iot_water_m3_ha",
+        "abstract_conventional_water_m3_ha",
+        "table_conventional_water_m3_ha",
+        "table_iot_water_m3_ha",
+        "table_conditional_difference",
+        "table_conditional_reduction",
+        "table_conventional_yield_kg_ha",
+        "table_iot_yield_kg_ha",
+        "table_reported_wp",
+        "conditional_ratio_of_means",
+        "matched_raw_data",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03qf_salvador_pangola_etp_not_applied_water.json",
+      "blob": "192e5ef5d1f388d5dd13f0b8d90e33add230186a",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "institutional_handle",
+        "field_year",
+        "potential_et_mm_month",
+        "conditional_l_m2_month",
+        "conditional_l_rai_month",
+        "interval_days",
+        "replicates",
+        "dry_matter_advantage_reported",
+        "irrigation_runtime",
+        "actual_applied_volume",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -68080,7 +68346,25 @@
     "scripts/aw_g03qc_suphanburi_rd41_season_matched_water.test.mjs": "45e9ef6b505306da0ec415e95ee328cb873b35cb",
     "docs/aw_g03qd_pangola_sukhothai_visual_dmrt_sign_resolution.json": "7d2eb4964af0beafaaad74c61d426779a66ee05c",
     "docs/AW_G03QD_Pangola_Sukhothai_Visual_Dmrt_Sign_Resolution.md": "cc03021ea73508d0599ee88cdcea8a5e03f5fe98",
-    "scripts/aw_g03qd_pangola_sukhothai_visual_dmrt_sign_resolution.test.mjs": "1ef1607600c7c07e135e393099ee3c17b3ece2df"
+    "scripts/aw_g03qd_pangola_sukhothai_visual_dmrt_sign_resolution.test.mjs": "1ef1607600c7c07e135e393099ee3c17b3ece2df",
+    "docs/aw_m01ll_fog_influx_drip_surface_boundary.json": "4aa1c11373e311db9cd000e3be464181a9ae5cc4",
+    "docs/AW_M01LL_Fog_Influx_Drip_Surface_Boundary.md": "68cb40abd36c7a134380f4ff70e1cc9b0ab64330",
+    "scripts/aw_m01ll_fog_influx_drip_surface_boundary.test.mjs": "1143726e8419aef08b579adc13c0f9bdd20f7109",
+    "docs/aw_m02ln_heat_recovery_patent_energy_scope.json": "033ea2a13b50673d53857c691d4554d25192ec78",
+    "docs/AW_M02LN_Heat_Recovery_Patent_Energy_Scope.md": "3121abb801ec920302630e525c8fccc410499d34",
+    "scripts/aw_m02ln_heat_recovery_patent_energy_scope.test.mjs": "c5123a50d63828bef7c75bb7bc34e57c204e9b36",
+    "docs/aw_m03lr_biopolymer_aerogel_uptake_outdoor_scope.json": "ed21477989998cfa23cf2b96c924153642087c49",
+    "docs/AW_M03LR_Biopolymer_Aerogel_Uptake_Outdoor_Scope.md": "891e1065ed3258d9f5ca28561e2d40393f4b69ef",
+    "scripts/aw_m03lr_biopolymer_aerogel_uptake_outdoor_scope.test.mjs": "3e75673704aee5bd81bbb12050105c8a51d5241b",
+    "docs/aw_m04ky_condensate_lab_inorganic_removal_residual.json": "b1c1475f32553065b7350dfb01361a2576c12061",
+    "docs/AW_M04KY_Condensate_Lab_Inorganic_Removal_Residual.md": "48f3df20b87f7dc493aa0ddb3e68cec0168befef",
+    "scripts/aw_m04ky_condensate_lab_inorganic_removal_residual.test.mjs": "de57cb022807b28bc5bee3afa25e164c283c678c",
+    "docs/aw_g03qe_thai_rice_iot_water_denominator_discrepancy.json": "c7def0371c9b950f4bc583d2d7d5398b5187f063",
+    "docs/AW_G03QE_Thai_Rice_Iot_Water_Denominator_Discrepancy.md": "b9bb647890e8702b78e0b253fdc3470ce35761a4",
+    "scripts/aw_g03qe_thai_rice_iot_water_denominator_discrepancy.test.mjs": "4f84a4fe80fe02da27702f3a571b69a6a50bec58",
+    "docs/aw_g03qf_salvador_pangola_etp_not_applied_water.json": "192e5ef5d1f388d5dd13f0b8d90e33add230186a",
+    "docs/AW_G03QF_Salvador_Pangola_Etp_Not_Applied_Water.md": "810cf2555d4a48b0c8e9b606864404958da627d9",
+    "scripts/aw_g03qf_salvador_pangola_etp_not_applied_water.test.mjs": "2ad79c7a188440f54d7c5d53c28970ac13c0bbc8"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -69982,6 +70266,19 @@
     "special_applied_agriculture": [
       "AW-G03QC",
       "AW-G03QD"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r293": {
+    "original_machine": [
+      "AW-M01LL",
+      "AW-M02LN",
+      "AW-M03LR",
+      "AW-M04KY"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03QE",
+      "AW-G03QF"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
