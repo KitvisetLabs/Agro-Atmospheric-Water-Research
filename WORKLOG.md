@@ -3370,3 +3370,12 @@ Four original machine source packets and two additional agricultural service pac
 - [AW-M04LF](docs/AW_M04LF_Unb_Storage_Sample_Microbiology_Boundary.md) — original_machine; University of Brasília official graduate defense register item24; accepted null.
 - [AW-G03QS](docs/AW_G03QS_Cambodia_Rice_Irrigation_Total_Input_Denominator.md) — special_applied_agriculture; Paddy and Water Environment; DOI 10.1007/s10333-024-01012-5; author postprint; accepted null.
 - [AW-G03QT](docs/AW_G03QT_Cuba_Pangola_Seasonal_N_Confounder.md) — special_applied_agriculture; International Grassland Congress proceedings, author abstract archive; accepted null.
+
+### R301 — independent machine and applied agricultural source gates
+Four original machine source packets and two additional agricultural service packets; separate evidence and acceptance null. R163/R226 corrections, G03EK, owner ethics links and all historical discrepancy holds retained including R297-R300. New Forzini abstract maximum and printed equation vs converted table hold. G1/G2/G4 ownership and actual qualified water/demand/lifecycle cost gates preserved.
+- [AW-M01LT](docs/AW_M01LT_Forzini_Juvik_Range_And_Conversion_Hold.md) — original_machine; University of Florence primary dissertation; accepted null.
+- [AW-M02LV](docs/AW_M02LV_Safii_Internal_Airflow_Best_Point_Scope.md) — original_machine; Universitas Negeri Semarang journal (CC BY 4.0 indicated); accepted null.
+- [AW-M03LZ](docs/AW_M03LZ_Creatine_Microgel_Capacity_Response_Tradeoff.md) — original_machine; ACS publisher abstract; authors also listed at Australian National University research portal; accepted null.
+- [AW-M04LG](docs/AW_M04LG_Chota_Fog_Low_Tds_Microbiology_Gate.md) — original_machine; Journal publisher primary field study; accepted null.
+- [AW-G03QU](docs/AW_G03QU_Peru_Rice_Awdcrop_Irrigation_Vs_Et.md) — special_applied_agriculture; MDPI publisher, CC BY 4.0; accepted null.
+- [AW-G03QV](docs/AW_G03QV_Cuba_Pangola_Grazing_Irrigation_Nominal_Depth.md) — special_applied_agriculture; UNAM Biblat primary journal PDF; accepted null.

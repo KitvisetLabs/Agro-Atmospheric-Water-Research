@@ -1,0 +1,29 @@
+{
+  "id": "AW-M02LV",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Imam Safi'i and Widya Aryadi (2018), Sainteknol 16(1), abstract, DOI 10.15294/sainteknol.v16i1.15135",
+  "source": "https://journal.unnes.ac.id/nju/sainteknol/article/view/15135",
+  "publisher": "Universitas Negeri Semarang journal (CC BY 4.0 indicated)",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-02 UTC / 2027-01-02 ICT",
+  "partition": "original_machine",
+  "a_ml_h": 145,
+  "b_ml_h": 178,
+  "a_air_l_min": 25,
+  "b_air_l_min": 15,
+  "conditional_gain": 0.22758620689655173,
+  "conditional_gross_l_day": [
+    3.48,
+    4.272
+  ],
+  "airflow_matched": false,
+  "wall_kwh": null,
+  "source_data_limit": "abstract; full PDF unavailable",
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

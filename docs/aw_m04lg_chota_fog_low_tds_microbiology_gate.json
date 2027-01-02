@@ -1,0 +1,37 @@
+{
+  "id": "AW-M04LG",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Ismael Suárez, Jhonathan Fernández and Isabel Ventura (2025), Technological Innovations Journal 4(2), 20–38, DOI 10.35622/j.ti.2025.02.002",
+  "source": "https://revistas.inudi.edu.pe/tij/es/article/view/639",
+  "publisher": "Journal publisher primary field study",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-02 UTC / 2027-01-02 ICT",
+  "partition": "original_machine",
+  "samples": 12,
+  "points": 3,
+  "months": 4,
+  "tds_range_mg_l": [
+    15,
+    26
+  ],
+  "total_coliform_range_mpn_100ml": [
+    4,
+    350
+  ],
+  "e_coli_reported_range_mpn_100ml": [
+    2,
+    27
+  ],
+  "conditional_average_samples_point_month": 1,
+  "coliform_upper_to_lower_ratio": 87.5,
+  "e_coli_upper_to_lower_ratio": 13.5,
+  "author_direct_drinking": "not suitable",
+  "actual_microbe_clearance": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}
