@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "deed5db661eceb5d0be8255773eb79a2c60a796a",
-  "coverage": "1803 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "3e2784485e2d1b4b06b6f23e5285ada52fe7bc4e",
+  "coverage": "1809 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -22579,6 +22579,84 @@
       ],
       "scripts": [
         "scripts/aw_g03rb_pangola_regrowth_quality_comparator.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01LX",
+      "program": "AW-M01",
+      "document": "docs/AW_M01LX_Catzuqui_Fog_Geometry_Economic_Hold.md",
+      "records": [
+        "docs/aw_m01lx_catzuqui_fog_geometry_economic_hold.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01lx_catzuqui_fog_geometry_economic_hold.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02LZ",
+      "program": "AW-M02",
+      "document": "docs/AW_M02LZ_Wah_Solar_Awg_Power_And_Runtime_Hold.md",
+      "records": [
+        "docs/aw_m02lz_wah_solar_awg_power_and_runtime_hold.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02lz_wah_solar_awg_power_and_runtime_hold.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03MD",
+      "program": "AW-M03",
+      "document": "docs/AW_M03MD_Shihezi_Gel_Liquid_Recovery_Denominator.md",
+      "records": [
+        "docs/aw_m03md_shihezi_gel_liquid_recovery_denominator.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03md_shihezi_gel_liquid_recovery_denominator.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04LK",
+      "program": "AW-M04",
+      "document": "docs/AW_M04LK_Iranshahr_Water_Index_Normalization_Hold.md",
+      "records": [
+        "docs/aw_m04lk_iranshahr_water_index_normalization_hold.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04lk_iranshahr_water_index_normalization_hold.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03RC",
+      "program": "AW-G03",
+      "document": "docs/AW_G03RC_Vietnam_Rice_Irrigation_Axis_Hold.md",
+      "records": [
+        "docs/aw_g03rc_vietnam_rice_irrigation_axis_hold.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03rc_vietnam_rice_irrigation_axis_hold.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03RD",
+      "program": "AW-G03",
+      "document": "docs/AW_G03RD_Thai_Dld_Pangola_Guidance_Water_Service.md",
+      "records": [
+        "docs/aw_g03rd_thai_dld_pangola_guidance_water_service.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03rd_thai_dld_pangola_guidance_water_service.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -66117,6 +66195,208 @@
         "actual_lcow"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01lx_catzuqui_fog_geometry_economic_hold.json",
+      "blob": "56c55db02ae788189f88d6323b99dbeb3334d91c",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "flat_l_m2_5mo",
+        "octagonal_l_m2_5mo",
+        "months",
+        "flat_excess_pct",
+        "conditional_flat_month_l_m2",
+        "conditional_oct_month_l_m2",
+        "estimated_collectors",
+        "estimated_area_each_m2",
+        "conditional_total_area_m2",
+        "modeled_crop_demand_share_pct",
+        "author_economic_viability",
+        "actual_cost",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02lz_wah_solar_awg_power_and_runtime_hold.json",
+      "blob": "0f426962a1b5c4ac779a87e0aad55100af5c285a",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "rh_pct",
+        "reported_power_low_w",
+        "reported_power_high_w",
+        "collection_low_ml",
+        "collection_high_ml",
+        "collection_gain_pct",
+        "reported_power_gain_pct",
+        "initial_mass_low_g",
+        "initial_mass_high_g",
+        "reported_80rh_low_ml",
+        "reported_80rh_high_ml",
+        "conditional_mass_yield_low_ml_kg",
+        "conditional_mass_yield_high_ml_kg",
+        "duration_h",
+        "wall_energy_kwh",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03md_shihezi_gel_liquid_recovery_denominator.json",
+      "blob": "2aff3e6a177c59ff79705089a3628864b560bc20",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "rh_pct",
+        "uptake_g_g",
+        "uptake_h",
+        "liquid_g_g",
+        "release_h",
+        "conditional_liquid_uptake_fraction",
+        "reported_release_60min_fraction",
+        "matched_exact_runs",
+        "wall_energy_kwh",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04lk_iranshahr_water_index_normalization_hold.json",
+      "blob": "4196a63c6e80854defb4dee4e82c9f37c3f04b45",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "abstract_units",
+        "table4_numbered_rows",
+        "raw_weights",
+        "printed_relative_weights",
+        "raw_weight_sum",
+        "printed_weight_sum",
+        "expected_normalized_sum",
+        "mean_na_mg_l",
+        "mean_ca_mg_l",
+        "mean_mg_mg_l",
+        "conditional_sar_mean_inputs",
+        "simulated_sar_mean",
+        "confirmed_wqi",
+        "license_observed",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03rc_vietnam_rice_irrigation_axis_hold.json",
+      "blob": "8dc0fe5301c5a948f154b0a5a12a4c43a2b33c87",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "water_by_regime_m3_ha",
+        "conditional_saved_pct",
+        "w1n2_grain_kg_ha",
+        "w1n2_printed_water_m3_ha",
+        "w1n2_regime_prose_water_m3_ha",
+        "w1n2_printed_wue",
+        "w1n2_literal_row_wue",
+        "w1n2_regime_wue",
+        "threshold_units_held",
+        "raw_plot_ledger",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03rd_thai_dld_pangola_guidance_water_service.json",
+      "blob": "2f018f9f33e375f82e466fd363227b34e25f7585",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "guidance_m3_rai_45d",
+        "rai_m2",
+        "period_days",
+        "conditional_l_rai",
+        "conditional_l_rai_day",
+        "conditional_depth_mm",
+        "guidance_dm_kg_rai_cut",
+        "conditional_unmatched_water_productivity_kg_m3",
+        "metered_irrigation_l",
+        "source_type",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -71537,7 +71817,25 @@
     "scripts/aw_g03ra_kyushu_rice_pot_water_productivity.test.mjs": "15c43829bb90f8e46908014a9bd0e06689ad774b",
     "docs/aw_g03rb_pangola_regrowth_quality_comparator.json": "6ed628f9d0141a96094a36a4b9e8718961ff9ae2",
     "docs/AW_G03RB_Pangola_Regrowth_Quality_Comparator.md": "408450f78a3d698785a01dbd9fa0b34a03465953",
-    "scripts/aw_g03rb_pangola_regrowth_quality_comparator.test.mjs": "f0bf1a4cc01e9e8d01869c20af3865ae98f838a7"
+    "scripts/aw_g03rb_pangola_regrowth_quality_comparator.test.mjs": "f0bf1a4cc01e9e8d01869c20af3865ae98f838a7",
+    "docs/aw_m01lx_catzuqui_fog_geometry_economic_hold.json": "56c55db02ae788189f88d6323b99dbeb3334d91c",
+    "docs/AW_M01LX_Catzuqui_Fog_Geometry_Economic_Hold.md": "0fd119a584c9eff03c451b0f13a3e92ae44fe965",
+    "scripts/aw_m01lx_catzuqui_fog_geometry_economic_hold.test.mjs": "5766f633e5c5ce10ca360682deed2e780c6342c9",
+    "docs/aw_m02lz_wah_solar_awg_power_and_runtime_hold.json": "0f426962a1b5c4ac779a87e0aad55100af5c285a",
+    "docs/AW_M02LZ_Wah_Solar_Awg_Power_And_Runtime_Hold.md": "2fa904605422a7785f7990d7cb0ca9da1e8779ed",
+    "scripts/aw_m02lz_wah_solar_awg_power_and_runtime_hold.test.mjs": "e3a11ac312e2dc5565d0aad1df8db4d2a1827b5d",
+    "docs/aw_m03md_shihezi_gel_liquid_recovery_denominator.json": "2aff3e6a177c59ff79705089a3628864b560bc20",
+    "docs/AW_M03MD_Shihezi_Gel_Liquid_Recovery_Denominator.md": "5d7677b2caf9d0984e919e7b5c3ea0024d5e84a9",
+    "scripts/aw_m03md_shihezi_gel_liquid_recovery_denominator.test.mjs": "e9f52be37c4118a1ac0dee695fe7f5f59cff907d",
+    "docs/aw_m04lk_iranshahr_water_index_normalization_hold.json": "4196a63c6e80854defb4dee4e82c9f37c3f04b45",
+    "docs/AW_M04LK_Iranshahr_Water_Index_Normalization_Hold.md": "688ded5108393868a70bfc9e108ed4efdece131a",
+    "scripts/aw_m04lk_iranshahr_water_index_normalization_hold.test.mjs": "3bac3d722e5a20d0692c8db9047e840d0296961d",
+    "docs/aw_g03rc_vietnam_rice_irrigation_axis_hold.json": "8dc0fe5301c5a948f154b0a5a12a4c43a2b33c87",
+    "docs/AW_G03RC_Vietnam_Rice_Irrigation_Axis_Hold.md": "04b4f7b0fa737bab0ebf62ac7bdd71796bf03d22",
+    "scripts/aw_g03rc_vietnam_rice_irrigation_axis_hold.test.mjs": "100519fbcd9a70e0a7d57bf360756e2e58fdeef4",
+    "docs/aw_g03rd_thai_dld_pangola_guidance_water_service.json": "2f018f9f33e375f82e466fd363227b34e25f7585",
+    "docs/AW_G03RD_Thai_Dld_Pangola_Guidance_Water_Service.md": "40c5a9b46d4887ffd4310eada3ab0f9f98d4b725",
+    "scripts/aw_g03rd_thai_dld_pangola_guidance_water_service.test.mjs": "8073f47f173958e64643496f6d41c40a7e41b054"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -73595,6 +73893,19 @@
     "special_applied_agriculture": [
       "AW-G03RA",
       "AW-G03RB"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r305": {
+    "original_machine": [
+      "AW-M01LX",
+      "AW-M02LZ",
+      "AW-M03MD",
+      "AW-M04LK"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03RC",
+      "AW-G03RD"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
