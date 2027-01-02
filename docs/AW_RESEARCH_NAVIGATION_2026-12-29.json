@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "90a1b27506f29539acf2e2c660fd22c781d9f85d",
-  "coverage": "1827 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "a59a5b4674737d1adb2766d1f6eec50a031e0e84",
+  "coverage": "1833 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -22891,6 +22891,84 @@
       ],
       "scripts": [
         "scripts/aw_g03rj_pangolao_salinity_species_control.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01MB",
+      "program": "AW-M01",
+      "document": "docs/AW_M01MB_Chota_Mesh_Rank_Seasonality.md",
+      "records": [
+        "docs/aw_m01mb_chota_mesh_rank_seasonality.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01mb_chota_mesh_rank_seasonality.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02MD",
+      "program": "AW-M02",
+      "document": "docs/AW_M02MD_UTM_Indoor_Output_Quality.md",
+      "records": [
+        "docs/aw_m02md_utm_indoor_output_quality.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02md_utm_indoor_output_quality.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03MH",
+      "program": "AW-M03",
+      "document": "docs/AW_M03MH_Parvazinia_Bead_Energy_Boundary.md",
+      "records": [
+        "docs/aw_m03mh_parvazinia_bead_energy_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03mh_parvazinia_bead_energy_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04LO",
+      "program": "AW-M04",
+      "document": "docs/AW_M04LO_Recife_Sampling_PH_Scope.md",
+      "records": [
+        "docs/aw_m04lo_recife_sampling_ph_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04lo_recife_sampling_ph_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03RK",
+      "program": "AW-G03",
+      "document": "docs/AW_G03RK_Tolima_Rice_Season_Matched_WP.md",
+      "records": [
+        "docs/aw_g03rk_tolima_rice_season_matched_wp.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03rk_tolima_rice_season_matched_wp.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03RL",
+      "program": "AW-G03",
+      "document": "docs/AW_G03RL_Nong_Khai_Existing_Pond_Baseline.md",
+      "records": [
+        "docs/aw_g03rl_nong_khai_existing_pond_baseline.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03rl_nong_khai_existing_pond_baseline.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -67185,6 +67263,184 @@
         "actual_lcow"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01mb_chota_mesh_rank_seasonality.json",
+      "blob": "8e3a43d2ef78d498e906c3040e5b8d2ef4ce4363",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "mesh_area_m2",
+        "rectangular_daily_l",
+        "rectangular_l_m2_day",
+        "low_season_l_m2_day",
+        "conditional_low_season_daily_l",
+        "abstract_volume_rank",
+        "abstract_conclusion_rank",
+        "matched_cost_rank",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02md_utm_indoor_output_quality.json",
+      "blob": "d0d2791fa5c9a3131d95fb9e3fb8293785f03927",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "rh_pct",
+        "mean_ml_h",
+        "conditional_continuous_l_day",
+        "illustrative_units_for_one_m3_day",
+        "flagged_parameter_names",
+        "matched_wall_energy",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03mh_parvazinia_bead_energy_boundary.json",
+      "blob": "87f539d363b757f9e0614b40662c6622ee94d057",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "outdoor_sec_kwh_m3",
+        "converted_sec_kwh_l",
+        "range_ratio",
+        "illustrative_100l_kwh",
+        "qualified_output",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04lo_recife_sampling_ph_scope.json",
+      "blob": "95c72611cd07a0fc2e2d35b055c7bf00b82e9f89",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "equipment_count",
+        "samples",
+        "table_ph",
+        "prose_ph_low",
+        "ec_us_cm",
+        "ec_max_min_ratio",
+        "tds_mg_l",
+        "tds_max_min_ratio",
+        "ecoli_report_absent_count",
+        "total_coliform_current_rows_reported",
+        "raw_lab",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03rk_tolima_rice_season_matched_wp.json",
+      "blob": "84e2595fe1e2f72e2722dccf72baec00657cc834",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "wp_cd",
+        "wp_miri",
+        "wp_awd_miri",
+        "awd_miri_vs_cd",
+        "awd_miri_vs_miri",
+        "yield_p",
+        "local_meter",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03rl_nong_khai_existing_pond_baseline.json",
+      "blob": "2fb73e8fd56307930831fbc3d95bb6d06957348f",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "farm_sample",
+        "pond_sample",
+        "water_sampled_ponds",
+        "sampled_ponds_per_farm",
+        "water_sample_coverage_fraction",
+        "water_source_pct",
+        "source_pct_sum",
+        "pangola_specific_meter",
+        "rice_specific_meter",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -72677,7 +72933,25 @@
     "scripts/aw_g03ri_chira_rice_allocation_productivity.test.mjs": "243b175eaddf58a9fb48e11512971f94259d7cde",
     "docs/aw_g03rj_pangolao_salinity_species_control.json": "70ab4db1ddfdd265aa88c218c02ff798f041348a",
     "docs/AW_G03RJ_Pangolao_Salinity_Species_Control.md": "28d445dbf1bd44705dd2dbb2708bce6e1d7fd775",
-    "scripts/aw_g03rj_pangolao_salinity_species_control.test.mjs": "318e45202f6c8f1a3110e1025577d2376ca51533"
+    "scripts/aw_g03rj_pangolao_salinity_species_control.test.mjs": "318e45202f6c8f1a3110e1025577d2376ca51533",
+    "docs/aw_m01mb_chota_mesh_rank_seasonality.json": "8e3a43d2ef78d498e906c3040e5b8d2ef4ce4363",
+    "docs/AW_M01MB_Chota_Mesh_Rank_Seasonality.md": "c893235d80d061c8a80f165004951b89b35371c2",
+    "scripts/aw_m01mb_chota_mesh_rank_seasonality.test.mjs": "3195205e435c86b2fc1feb8410bc6f317e3c9ed6",
+    "docs/aw_m02md_utm_indoor_output_quality.json": "d0d2791fa5c9a3131d95fb9e3fb8293785f03927",
+    "docs/AW_M02MD_UTM_Indoor_Output_Quality.md": "ba88d1885d6496efe17c74c425360ec3b637ab4f",
+    "scripts/aw_m02md_utm_indoor_output_quality.test.mjs": "a99c06c40c8ef8077007b9bc248f6e757970659d",
+    "docs/aw_m03mh_parvazinia_bead_energy_boundary.json": "87f539d363b757f9e0614b40662c6622ee94d057",
+    "docs/AW_M03MH_Parvazinia_Bead_Energy_Boundary.md": "deeb3044f82dd9452f726c951fb22057a8e73301",
+    "scripts/aw_m03mh_parvazinia_bead_energy_boundary.test.mjs": "3a80e2adefd9989a45a18ceb578eeff04ad89e1b",
+    "docs/aw_m04lo_recife_sampling_ph_scope.json": "95c72611cd07a0fc2e2d35b055c7bf00b82e9f89",
+    "docs/AW_M04LO_Recife_Sampling_PH_Scope.md": "c7167ed3124b1cda41bcce726bb02b0ea081958a",
+    "scripts/aw_m04lo_recife_sampling_ph_scope.test.mjs": "d7252391ca31ac269c834232204501943f5677d2",
+    "docs/aw_g03rk_tolima_rice_season_matched_wp.json": "84e2595fe1e2f72e2722dccf72baec00657cc834",
+    "docs/AW_G03RK_Tolima_Rice_Season_Matched_WP.md": "6951224a8e9a3cc6d00476e735edd9a388432754",
+    "scripts/aw_g03rk_tolima_rice_season_matched_wp.test.mjs": "21dc3a0be8cb6f70a310363d3a6ffbb4524e5ca4",
+    "docs/aw_g03rl_nong_khai_existing_pond_baseline.json": "2fb73e8fd56307930831fbc3d95bb6d06957348f",
+    "docs/AW_G03RL_Nong_Khai_Existing_Pond_Baseline.md": "182c0e2e1195ad6312c8c3bdaa01fbf3662f100e",
+    "scripts/aw_g03rl_nong_khai_existing_pond_baseline.test.mjs": "132c4d581552375afcf5afde16505232cf34a50f"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -74787,6 +75061,19 @@
     "special_applied_agriculture": [
       "AW-G03RI",
       "AW-G03RJ"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r309": {
+    "original_machine": [
+      "AW-M01MB",
+      "AW-M02MD",
+      "AW-M03MH",
+      "AW-M04LO"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03RK",
+      "AW-G03RL"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
