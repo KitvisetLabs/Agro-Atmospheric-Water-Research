@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "3f37dc334174176f10b3da308c995d4d46605c7d",
-  "coverage": "1719 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "b11f8e812df26a8057cc92b91fd710d5810d9493",
+  "coverage": "1725 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -21487,6 +21487,84 @@
       ],
       "scripts": [
         "scripts/aw_g03pz_pangola_seasonal_rain_and_foliar_volume_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01LJ",
+      "program": "AW-M01",
+      "document": "docs/AW_M01LJ_Stratofog_Collector_Interval_Boundary.md",
+      "records": [
+        "docs/aw_m01lj_stratofog_collector_interval_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01lj_stratofog_collector_interval_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02LL",
+      "program": "AW-M02",
+      "document": "docs/AW_M02LL_Heat_Driven_Patent_Compressor_Boundary.md",
+      "records": [
+        "docs/aw_m02ll_heat_driven_patent_compressor_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02ll_heat_driven_patent_compressor_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03LP",
+      "program": "AW-M03",
+      "document": "docs/AW_M03LP_Hydro_Sponge_Uptake_Vs_Area_Output.md",
+      "records": [
+        "docs/aw_m03lp_hydro_sponge_uptake_vs_area_output.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03lp_hydro_sponge_uptake_vs_area_output.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04KW",
+      "program": "AW-M04",
+      "document": "docs/AW_M04KW_Bahregan_Hvac_Aggregate_Quality_Scope.md",
+      "records": [
+        "docs/aw_m04kw_bahregan_hvac_aggregate_quality_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04kw_bahregan_hvac_aggregate_quality_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03QA",
+      "program": "AW-G03",
+      "document": "docs/AW_G03QA_Rice_Perimeter_Area_Bund_Flow_Scope.md",
+      "records": [
+        "docs/aw_g03qa_rice_perimeter_area_bund_flow_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03qa_rice_perimeter_area_bund_flow_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03QB",
+      "program": "AW-G03",
+      "document": "docs/AW_G03QB_Pangola_Sukhothai_Water_Schedule_And_Yield_Sign.md",
+      "records": [
+        "docs/aw_g03qb_pangola_sukhothai_water_schedule_and_yield_sign.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03qb_pangola_sukhothai_water_schedule_and_yield_sign.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -62338,6 +62416,195 @@
         "actual_lcow"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01lj_stratofog_collector_interval_boundary.json",
+      "blob": "ec4465a120e0da01af2a417369deb219c29dd0c5",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "source_collection_l_m2_interval",
+        "source_interval_min",
+        "conditional_hour_equivalent_l_m2",
+        "source_night_surface_mm",
+        "source_night_surface_l_m2",
+        "separate_instrument_distance_km",
+        "actual_daily_yield_l_m2",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02ll_heat_driven_patent_compressor_boundary.json",
+      "blob": "2bcf7acdb4673e97d7e9a36c82ff11bd81e8b0eb",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "source_temp_c",
+        "source_rh_pct",
+        "conventional_l_day",
+        "heat_driven_l_day",
+        "conventional_compressor_w",
+        "heat_driven_compressor_w",
+        "source_kwh_l",
+        "conditional_24h_compressor_kwh_l",
+        "source_cost_cents_l",
+        "conditional_cents_kwh",
+        "output_ratio",
+        "source_sec_relative_drop",
+        "actual_waste_heat_kwh",
+        "actual_wall_energy_kwh",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03lp_hydro_sponge_uptake_vs_area_output.json",
+      "blob": "bfe087273cc7744c5ae3b067a88f5e17ef739316",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "rh_pct",
+        "source_uptake_g_g",
+        "uptake_ratio_80_30",
+        "reported_storage_g_g",
+        "source_storage_material",
+        "source_uptake_material",
+        "source_area_yield_l_m2_day",
+        "source_evaporation_energy_reduction_pct",
+        "conditional_evaporation_normalized",
+        "actual_sorbent_loading_kg_m2",
+        "actual_system_energy_kwh_l",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04kw_bahregan_hvac_aggregate_quality_scope.json",
+      "blob": "18b8f3430e7a0f515deee1bfbd44a0d1144321ac",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "source_period_days",
+        "source_mean_aggregate_l_day",
+        "conditional_period_l",
+        "source_study_unit",
+        "source_quality_scope",
+        "source_units_count",
+        "source_microbiological_results",
+        "actual_period_metered_l",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03qa_rice_perimeter_area_bund_flow_scope.json",
+      "blob": "7863a0d862a2c5283db35e9a8eebb7877ec015b4",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "perimeter_area_m_inv",
+        "conditional_geometry_ratio",
+        "source_puddled_height_cm",
+        "conditional_equal_bund_flux_factor",
+        "actual_field_bund_flow_l_day",
+        "actual_crop_irrigation_l",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03qb_pangola_sukhothai_water_schedule_and_yield_sign.json",
+      "blob": "2d76635126d6ed546767772b3b9b1057e5ffc273",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "source_dry_season_water_interval_days",
+        "source_cut_interval_days",
+        "conditional_intervals_per_cut",
+        "source_n_kg_rai_year",
+        "source_dm_kg_rai_year",
+        "conditional_extreme_yield_diff",
+        "conditional_extreme_yield_change_pct",
+        "source_thai_p",
+        "source_english_p",
+        "p_sign_discrepancy_held",
+        "actual_water_volume_l_rai",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -67506,7 +67773,25 @@
     "scripts/aw_g03py_rice_bund_water_vs_arsenic_reduction.test.mjs": "752201d1f21ebda4c1675942c0feb5ea88c62788",
     "docs/aw_g03pz_pangola_seasonal_rain_and_foliar_volume_scope.json": "6b961cde8aa516c9a694b9fc64b7fa4c133c4409",
     "docs/AW_G03PZ_Pangola_Seasonal_Rain_And_Foliar_Volume_Scope.md": "9f2893692b41bdf31511fede9a78f3002d93fb3b",
-    "scripts/aw_g03pz_pangola_seasonal_rain_and_foliar_volume_scope.test.mjs": "ee215b3ae18c15adab7476c102551888a19f5852"
+    "scripts/aw_g03pz_pangola_seasonal_rain_and_foliar_volume_scope.test.mjs": "ee215b3ae18c15adab7476c102551888a19f5852",
+    "docs/aw_m01lj_stratofog_collector_interval_boundary.json": "ec4465a120e0da01af2a417369deb219c29dd0c5",
+    "docs/AW_M01LJ_Stratofog_Collector_Interval_Boundary.md": "a11b1dcb7eeb186ff3891f7460e0a2ab629e291d",
+    "scripts/aw_m01lj_stratofog_collector_interval_boundary.test.mjs": "e2ba501c7fdb7e2527065b78e9e2d31e522bfdd8",
+    "docs/aw_m02ll_heat_driven_patent_compressor_boundary.json": "2bcf7acdb4673e97d7e9a36c82ff11bd81e8b0eb",
+    "docs/AW_M02LL_Heat_Driven_Patent_Compressor_Boundary.md": "ec42c10817e82e94b7b6c06b793a407c7e11a30d",
+    "scripts/aw_m02ll_heat_driven_patent_compressor_boundary.test.mjs": "095ed279bd9ce2c33e43c86d873b4a972b23729a",
+    "docs/aw_m03lp_hydro_sponge_uptake_vs_area_output.json": "bfe087273cc7744c5ae3b067a88f5e17ef739316",
+    "docs/AW_M03LP_Hydro_Sponge_Uptake_Vs_Area_Output.md": "da8e96d83e718ce022e3cb5cf2140ef8c6825b30",
+    "scripts/aw_m03lp_hydro_sponge_uptake_vs_area_output.test.mjs": "bc3f443fb66bec50d66c2b1af8d3b5bb30ea3945",
+    "docs/aw_m04kw_bahregan_hvac_aggregate_quality_scope.json": "18b8f3430e7a0f515deee1bfbd44a0d1144321ac",
+    "docs/AW_M04KW_Bahregan_Hvac_Aggregate_Quality_Scope.md": "20dfc6d492f416034d2d890ad14d97c23571edff",
+    "scripts/aw_m04kw_bahregan_hvac_aggregate_quality_scope.test.mjs": "17071379d6508db2981e8c7ba047b25154f618d8",
+    "docs/aw_g03qa_rice_perimeter_area_bund_flow_scope.json": "7863a0d862a2c5283db35e9a8eebb7877ec015b4",
+    "docs/AW_G03QA_Rice_Perimeter_Area_Bund_Flow_Scope.md": "34d78b4e1b573694238c8bd2fed8c8683018f150",
+    "scripts/aw_g03qa_rice_perimeter_area_bund_flow_scope.test.mjs": "831db5aa3b8353f9ca8173af35933df4fcee9b68",
+    "docs/aw_g03qb_pangola_sukhothai_water_schedule_and_yield_sign.json": "2d76635126d6ed546767772b3b9b1057e5ffc273",
+    "docs/AW_G03QB_Pangola_Sukhothai_Water_Schedule_And_Yield_Sign.md": "793c492b2a2e95a4884c64230bffc40ca6823cfb",
+    "scripts/aw_g03qb_pangola_sukhothai_water_schedule_and_yield_sign.test.mjs": "3a1c39a00ece8f21fdf04fa77f688bff8326b3e4"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -69382,6 +69667,19 @@
     "special_applied_agriculture": [
       "AW-G03PY",
       "AW-G03PZ"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r291": {
+    "original_machine": [
+      "AW-M01LJ",
+      "AW-M02LL",
+      "AW-M03LP",
+      "AW-M04KW"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03QA",
+      "AW-G03QB"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
