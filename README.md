@@ -3227,3 +3227,12 @@ Four original machine source packets and two additional agricultural service pac
 - [AW-M04LR](docs/AW_M04LR_Sudema_Coliform_Unit_Hold.md) — original_machine; GESTA DOI10.9771/gesta.v7i2.30779, pp168,171–172; accepted null.
 - [AW-G03RQ](docs/AW_G03RQ_Ghana_Rice_Sensor_Rank_Boundary.md) — special_applied_agriculture; Tropical Agriculture DOI10.47161/TA.2026.u00027; accepted null.
 - [AW-G03RR](docs/AW_G03RR_Uganda_Rice_Variety_Yield_Scope.md) — special_applied_agriculture; African Journal of Agricultural Research DOI10.5897/AJAR2025.17089 (CC BY4.0); accepted null.
+
+### R313 — independent machine and applied agricultural source gates
+Four original machine source packets and two additional agricultural service packets; separate evidence and acceptance null. R163/R226 corrections, G03EK, owner ethics links and all historical discrepancy holds retained including R312. G1/G2/G4 ownership and actual qualified water/demand/lifecycle cost gates preserved.
+- [AW-M01MF](docs/AW_M01MF_Armendariz_Peak_Scale_Boundary.md) — original_machine; Universidad de las Américas thesis repository abstract; accepted null.
+- [AW-M02MH](docs/AW_M02MH_Honggoputra_Peak_Target_Boundary.md) — original_machine; Petra Christian University engineering thesis abstract No.02011362/MES/2020; accepted null.
+- [AW-M03ML](docs/AW_M03ML_Chen_Pv_Water_Coproduct_Boundary.md) — original_machine; Applied Energy DOI10.1016/j.apenergy.2026.129217; accepted null.
+- [AW-M04LS](docs/AW_M04LS_Darmawan_Ro_Quality_Denominator.md) — original_machine; Universitas Halu Oleo journal-index author abstract, Enthalpy 11(2):87–96; accepted null.
+- [AW-G03RS](docs/AW_G03RS_Tanzania_Rice_Saving_Sign_Audit.md) — special_applied_agriculture; Agronomy DOI10.3390/agronomy11081629 Table10 and Eq5 (CC BY4.0); accepted null.
+- [AW-G03RT](docs/AW_G03RT_Pangola_Flume_Reliability_Scope.md) — special_applied_agriculture; Sustainability DOI10.3390/su15086580 Tables1–3 and discussion (CC BY4.0); accepted null.
