@@ -1,0 +1,50 @@
+{
+  "id": "AW-G03RX",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "de Vries, Rodenburg, Bado, Sow, Leffelaar and Giller (2010)",
+  "source": "https://gala.gre.ac.uk/id/eprint/19063/",
+  "publisher": "University of Greenwich author archive abstract doi:10.1016/j.fcr.2009.12.006",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-02 UTC / 2027-01-02 ICT",
+  "partition": "special_applied_agriculture",
+  "water_saving_irrig_mm": [
+    480,
+    1060
+  ],
+  "flood_irrig_mm": [
+    800,
+    1490
+  ],
+  "water_saving_irrig_l_ha": [
+    4800000,
+    10600000
+  ],
+  "flood_irrig_l_ha": [
+    8000000,
+    14900000
+  ],
+  "water_saving_yield_t_ha": [
+    2.3,
+    11.8
+  ],
+  "flood_yield_t_ha": [
+    3.7,
+    11.7
+  ],
+  "ndiaye_weed_control_dry_t_ha": [
+    2,
+    7.4
+  ],
+  "ndiaye_weed_control_wet_t_ha": [
+    1.4,
+    4.9
+  ],
+  "paired_pct_saving": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

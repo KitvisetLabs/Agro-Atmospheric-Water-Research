@@ -1,0 +1,29 @@
+{
+  "id": "AW-M02MJ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Miguel Alexander Girano Corbera (2019)",
+  "source": "https://repositorio.upn.edu.pe/backend/api/core/bitstreams/e6cb90a3-a081-4909-97d1-ea63e84b7c4c/content",
+  "publisher": "UPN primary thesis pp53–57",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-02 UTC / 2027-01-02 ICT",
+  "partition": "original_machine",
+  "reported_l_d": 6.6,
+  "reported_energy_cost_pen_d": 3.8,
+  "conditional_pen_l": 0.5757575757575758,
+  "wet_cold_l_d": 7,
+  "wet_warm_l_d": 5.4,
+  "pre_cfu_ml": 550,
+  "post_cfu_ml": [
+    500,
+    473
+  ],
+  "source_threshold_cfu_ml": 500,
+  "matched_aliquot": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

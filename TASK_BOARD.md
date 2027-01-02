@@ -3050,3 +3050,12 @@ Four original machine source packets and two additional agricultural service pac
 - [AW-M04LT](docs/AW_M04LT_Duarte_Storage_Control_Cost.md) — original_machine; UFERSA thesis pp37–38 Tables5–6; accepted null.
 - [AW-G03RU](docs/AW_G03RU_Mwea_Soil_Denominator_Audit.md) — special_applied_agriculture; JAGST 19(1):100–117, Table6 p109; accepted null.
 - [AW-G03RV](docs/AW_G03RV_Madagascar_Rice_Percolation_Scope.md) — special_applied_agriculture; Cornell thesis Table3.6 p34 and pp37–38; accepted null.
+
+### R315 — independent machine and applied agricultural source gates
+Four original machine source packets and two additional agricultural service packets; separate evidence and acceptance null. R163/R226 corrections, G03EK, owner ethics links and all historical discrepancy holds retained including R314. G1/G2/G4 ownership and actual qualified water/demand/lifecycle cost gates preserved.
+- [AW-M01MH](docs/AW_M01MH_Bolivia_Fog_Area_And_Family_Denominator.md) — original_machine; UCB primary conference paper §§2.2.2,3.2,3.3, conclusions pp1196–1200; accepted null.
+- [AW-M02MJ](docs/AW_M02MJ_Peru_Condensation_Cost_Microbial_Threshold.md) — original_machine; UPN primary thesis pp53–57; accepted null.
+- [AW-M03MN](docs/AW_M03MN_Controlled_Condenser_Rate_Vs_Model.md) — original_machine; Results in Engineering accepted preproof doi:10.1016/j.rineng.2026.112912 abstract; accepted null.
+- [AW-M04LU](docs/AW_M04LU_Air_Water_Nontarget_Reporting_Limits.md) — original_machine; Springer primary study doi:10.1007/s43832-025-00332-9 §§3.3,4.2; accepted null.
+- [AW-G03RW](docs/AW_G03RW_Mwea_2009_Rice_Irrigation_Total.md) — special_applied_agriculture; CIGR primary paper Tables3–5, pp4–5; accepted null.
+- [AW-G03RX](docs/AW_G03RX_Senegal_Rice_Unpaired_Range_Weed_Control.md) — special_applied_agriculture; University of Greenwich author archive abstract doi:10.1016/j.fcr.2009.12.006; accepted null.
