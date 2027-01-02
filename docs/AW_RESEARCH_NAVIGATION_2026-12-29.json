@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "2e78a6bef5803e3aed893eac87396090475908bb",
-  "coverage": "1749 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "bd562536a542b8bc1afd6bb89d3dcd5392e01400",
+  "coverage": "1755 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -21877,6 +21877,84 @@
       ],
       "scripts": [
         "scripts/aw_g03qj_pangola_residue_mulch_potato_water_hold.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01LO",
+      "program": "AW-M01",
+      "document": "docs/AW_M01LO_North_Toraja_Monthly_Volume_Discrepancy.md",
+      "records": [
+        "docs/aw_m01lo_north_toraja_monthly_volume_discrepancy.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01lo_north_toraja_monthly_volume_discrepancy.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02LQ",
+      "program": "AW-M02",
+      "document": "docs/AW_M02LQ_Tec_Three_Hour_Metered_Boundary.md",
+      "records": [
+        "docs/aw_m02lq_tec_three_hour_metered_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02lq_tec_three_hour_metered_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03LU",
+      "program": "AW-M03",
+      "document": "docs/AW_M03LU_Cellulose_Graphite_Daily_Yield_Climate_Boundary.md",
+      "records": [
+        "docs/aw_m03lu_cellulose_graphite_daily_yield_climate_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03lu_cellulose_graphite_daily_yield_climate_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04LB",
+      "program": "AW-M04",
+      "document": "docs/AW_M04LB_Ibadan_Wqi_Arithmetic_Not_Quality_Clearance.md",
+      "records": [
+        "docs/aw_m04lb_ibadan_wqi_arithmetic_not_quality_clearance.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04lb_ibadan_wqi_arithmetic_not_quality_clearance.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03QK",
+      "program": "AW-G03",
+      "document": "docs/AW_G03QK_Bukidnon_Rice_Productivity_Inverse_Discrepancy.md",
+      "records": [
+        "docs/aw_g03qk_bukidnon_rice_productivity_inverse_discrepancy.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03qk_bukidnon_rice_productivity_inverse_discrepancy.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03QL",
+      "program": "AW-G03",
+      "document": "docs/AW_G03QL_Chainat_Pangola_Standing_Depth_Not_Delivery.md",
+      "records": [
+        "docs/aw_g03ql_chainat_pangola_standing_depth_not_delivery.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03ql_chainat_pangola_standing_depth_not_delivery.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -63682,6 +63760,198 @@
         "actual_lcow"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01lo_north_toraja_monthly_volume_discrepancy.json",
+      "blob": "429ea11a2fb71c61e9f9de237ac169b38747f327",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "collector_m2",
+        "abstract_monthly_ml",
+        "table_monthly_ml",
+        "calendar_days",
+        "rainfree_days",
+        "total_ml_both",
+        "monthly_residual_table_minus_abstract",
+        "conditional_known_calendar_ml_day",
+        "conditional_known_rainfree_ml_day",
+        "weekly_total_ml",
+        "actual_rainy_day_mixed_water",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02lq_tec_three_hour_metered_boundary.json",
+      "blob": "54d5de7e0400785650fd07953a197270692d6842",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "hours",
+        "water_ml_approx",
+        "power_w_avg",
+        "conditional_energy_kwh",
+        "conditional_sec_kwh_l",
+        "source_sec_kwh_kl",
+        "cold_surface_cm2",
+        "ambient_rh_percent",
+        "actual_treatment_energy",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03lu_cellulose_graphite_daily_yield_climate_boundary.json",
+      "blob": "234b87b38723aeb0a3f5fc095252b521394b7540",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "arid_yield_g_g_day",
+        "nonarid_yield_g_g_day",
+        "conditional_yield_ratio",
+        "lab_uptake_g_g_over",
+        "lab_rh_percent",
+        "lab_release_percent",
+        "nonarid_rh_range",
+        "arid_rh_percent",
+        "actual_recovery_ratio",
+        "pangola_material",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04lb_ibadan_wqi_arithmetic_not_quality_clearance.json",
+      "blob": "087650c4cc4a0216af2ceb33183d47cff1e70fd5",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "condensate_l_8h",
+        "conditional_l_h",
+        "ph",
+        "ecoli_printed",
+        "turbidity_q",
+        "turbidity_weight",
+        "printed_turbidity_component",
+        "recomputed_turbidity_component",
+        "printed_wqi",
+        "conditional_recomputed_wqi",
+        "quality_pass",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03qk_bukidnon_rice_productivity_inverse_discrepancy.json",
+      "blob": "089f4bd009603a05754c62f51a2c77105550028c",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "cf_water_ha_mm",
+        "awd_water_ha_mm",
+        "cf_yield_kg_ha",
+        "awd_yield_kg_ha",
+        "conditional_volume_reduction",
+        "reported_cf_wp",
+        "reported_awd_wp",
+        "conditional_wp_gain",
+        "conditional_inverse_water_reduction",
+        "author_claim_water_per_kg_saved_percent",
+        "actual_local_demand",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03ql_chainat_pangola_standing_depth_not_delivery.json",
+      "blob": "9d608195808525f2e29eed6f78d30fba3835cc70",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "plot_length_m",
+        "plot_width_m",
+        "plot_count_source",
+        "standing_depth_cm",
+        "conditional_plot_stock_l",
+        "conditional_rai_stock_l",
+        "plot_water_inflow_l",
+        "seasonal_crop_demand_l",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -68940,7 +69210,25 @@
     "scripts/aw_g03qi_red_river_rice_plot_water_table_prose_hold.test.mjs": "0b2b257a8cda5aa4e09f478c9d4ceeea7dff4d3d",
     "docs/aw_g03qj_pangola_residue_mulch_potato_water_hold.json": "6c2c14f139b16913079d97aefc859c4380c83f48",
     "docs/AW_G03QJ_Pangola_Residue_Mulch_Potato_Water_Hold.md": "3b935063558859e56aa517b17f4c0851ab795d51",
-    "scripts/aw_g03qj_pangola_residue_mulch_potato_water_hold.test.mjs": "8bc97d4b64d53aabdde3adcfe874287fa99ee41f"
+    "scripts/aw_g03qj_pangola_residue_mulch_potato_water_hold.test.mjs": "8bc97d4b64d53aabdde3adcfe874287fa99ee41f",
+    "docs/aw_m01lo_north_toraja_monthly_volume_discrepancy.json": "429ea11a2fb71c61e9f9de237ac169b38747f327",
+    "docs/AW_M01LO_North_Toraja_Monthly_Volume_Discrepancy.md": "df369b346dc6164700099af7da604413f78ed54c",
+    "scripts/aw_m01lo_north_toraja_monthly_volume_discrepancy.test.mjs": "e512a8eb54a1be2659b14ec28ffc1e6e16a94583",
+    "docs/aw_m02lq_tec_three_hour_metered_boundary.json": "54d5de7e0400785650fd07953a197270692d6842",
+    "docs/AW_M02LQ_Tec_Three_Hour_Metered_Boundary.md": "860cf3d22cd0325b57f02e7e973bb43696f9f21d",
+    "scripts/aw_m02lq_tec_three_hour_metered_boundary.test.mjs": "0abce10c9a913863b286d6a55d7e4641e5422e4d",
+    "docs/aw_m03lu_cellulose_graphite_daily_yield_climate_boundary.json": "234b87b38723aeb0a3f5fc095252b521394b7540",
+    "docs/AW_M03LU_Cellulose_Graphite_Daily_Yield_Climate_Boundary.md": "046a1ec9a643c8d02a0156d33a237bbf36994b34",
+    "scripts/aw_m03lu_cellulose_graphite_daily_yield_climate_boundary.test.mjs": "02298b4cb759ddb37a34f5ba03246eee58777cb8",
+    "docs/aw_m04lb_ibadan_wqi_arithmetic_not_quality_clearance.json": "087650c4cc4a0216af2ceb33183d47cff1e70fd5",
+    "docs/AW_M04LB_Ibadan_Wqi_Arithmetic_Not_Quality_Clearance.md": "28a56cb396edd1b4eada7b3020264afb7721b5ff",
+    "scripts/aw_m04lb_ibadan_wqi_arithmetic_not_quality_clearance.test.mjs": "fceef8a9e8fbfee92ecb6df34808b3b2a79000e7",
+    "docs/aw_g03qk_bukidnon_rice_productivity_inverse_discrepancy.json": "089f4bd009603a05754c62f51a2c77105550028c",
+    "docs/AW_G03QK_Bukidnon_Rice_Productivity_Inverse_Discrepancy.md": "4ef12f86b4863d94e47036f1ddf6e6aab41e9e5f",
+    "scripts/aw_g03qk_bukidnon_rice_productivity_inverse_discrepancy.test.mjs": "4380d91799cb18dd2919be9a297196d057956b36",
+    "docs/aw_g03ql_chainat_pangola_standing_depth_not_delivery.json": "9d608195808525f2e29eed6f78d30fba3835cc70",
+    "docs/AW_G03QL_Chainat_Pangola_Standing_Depth_Not_Delivery.md": "ae03df7ab71bc899399c5318436bdd3af9493c6d",
+    "scripts/aw_g03ql_chainat_pangola_standing_depth_not_delivery.test.mjs": "6b2b900f727818bc10d96b1f5b17eeed8dd45464"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -70881,6 +71169,19 @@
     "special_applied_agriculture": [
       "AW-G03QI",
       "AW-G03QJ"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r296": {
+    "original_machine": [
+      "AW-M01LO",
+      "AW-M02LQ",
+      "AW-M03LU",
+      "AW-M04LB"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03QK",
+      "AW-G03QL"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
