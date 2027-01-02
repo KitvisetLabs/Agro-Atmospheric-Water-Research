@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "fa5d638de1764f36b4e6fb153b823f6d8384f778",
-  "coverage": "1713 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "3f37dc334174176f10b3da308c995d4d46605c7d",
+  "coverage": "1719 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -21409,6 +21409,84 @@
       ],
       "scripts": [
         "scripts/aw_g03px_pangola_matao_rainfall_interannual_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01LI",
+      "program": "AW-M01",
+      "document": "docs/AW_M01LI_Salagnac_Final_Report_Threshold_Scope.md",
+      "records": [
+        "docs/aw_m01li_salagnac_final_report_threshold_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01li_salagnac_final_report_threshold_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02LK",
+      "program": "AW-M02",
+      "document": "docs/AW_M02LK_Storage_Cooling_Thermal_Load_Scope.md",
+      "records": [
+        "docs/aw_m02lk_storage_cooling_thermal_load_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02lk_storage_cooling_thermal_load_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03LO",
+      "program": "AW-M03",
+      "document": "docs/AW_M03LO_Modified_Wood_Measured_Night_Fraction.md",
+      "records": [
+        "docs/aw_m03lo_modified_wood_measured_night_fraction.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03lo_modified_wood_measured_night_fraction.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04KV",
+      "program": "AW-M04",
+      "document": "docs/AW_M04KV_Urban_Rural_Fog_Evaporation_Boundary.md",
+      "records": [
+        "docs/aw_m04kv_urban_rural_fog_evaporation_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04kv_urban_rural_fog_evaporation_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03PY",
+      "program": "AW-G03",
+      "document": "docs/AW_G03PY_Rice_Bund_Water_Vs_Arsenic_Reduction.md",
+      "records": [
+        "docs/aw_g03py_rice_bund_water_vs_arsenic_reduction.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03py_rice_bund_water_vs_arsenic_reduction.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03PZ",
+      "program": "AW-G03",
+      "document": "docs/AW_G03PZ_Pangola_Seasonal_Rain_And_Foliar_Volume_Scope.md",
+      "records": [
+        "docs/aw_g03pz_pangola_seasonal_rain_and_foliar_volume_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03pz_pangola_seasonal_rain_and_foliar_volume_scope.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -62062,6 +62140,204 @@
         "actual_lcow"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01li_salagnac_final_report_threshold_scope.json",
+      "blob": "1a1c60a82385a84eb15c7bc04c0fa5e513bd1a8a",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "site_count",
+        "rounded_rates_l_m2_day",
+        "source_claim_above_3_count",
+        "printed_strict_above_count",
+        "printed_at_least_count",
+        "threshold_l_m2_day",
+        "extreme_ratio",
+        "correlation_r",
+        "printed_explained_pct",
+        "conditional_r_squared_pct",
+        "source_discrepancy_held",
+        "qualified_l_day",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02lk_storage_cooling_thermal_load_scope.json",
+      "blob": "87add2e8f2dba3aee6f713f7567c904468cc0794",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "source_domestic_tank_l",
+        "source_measured_tank_water_l",
+        "synthetic_density_kg_l",
+        "synthetic_heat_capacity_kj_kg_k",
+        "synthetic_delta_k",
+        "synthetic_sensible_kj",
+        "synthetic_sensible_kwh_thermal",
+        "synthetic_wall_electric_kwh",
+        "actual_source_cooling_cost",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03lo_modified_wood_measured_night_fraction.json",
+      "blob": "aec95e6d59b33ce049697cc69e8e72d506c943c8",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "day_cycles",
+        "night_cycles",
+        "day_ml",
+        "night_ml",
+        "total_ml",
+        "source_l_kg_day",
+        "conditional_sorbent_g",
+        "night_share",
+        "scaled_masses_g",
+        "scaled_water_ml",
+        "scaled_l_kg_day",
+        "quality_analytes_reported",
+        "validated_complete_quality",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04kv_urban_rural_fog_evaporation_boundary.json",
+      "blob": "3766303f92e93fe4d09b0915ac030604a790988f",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "source_site_groups",
+        "source_observation",
+        "source_ionic_concentrations",
+        "synthetic_initial_water_l",
+        "synthetic_remaining_water_l",
+        "synthetic_retained_solute_mg",
+        "synthetic_initial_mg_l",
+        "synthetic_final_mg_l",
+        "synthetic_factor",
+        "synthetic_solute_retention_assumed",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03py_rice_bund_water_vs_arsenic_reduction.json",
+      "blob": "a37a51d2cc1f41e5630ec0f401faad7d61651150",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "mean_seasonal_water_reduction_pct",
+        "reported_plus_minus_water_pct",
+        "mean_soil_arsenic_loading_reduction_pct",
+        "reported_plus_minus_as_pct",
+        "synthetic_baseline_water_l",
+        "synthetic_baseline_as_units",
+        "synthetic_remaining_water_l",
+        "synthetic_remaining_as_units",
+        "conditional_reduction_ratio",
+        "soil_as_per_l_not_inferred",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03pz_pangola_seasonal_rain_and_foliar_volume_scope.json",
+      "blob": "6b961cde8aa516c9a694b9fc64b7fa4c133c4409",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "rain_mm_by_cut",
+        "gross_total_mm",
+        "gross_l_rai",
+        "last_cut_rain_share",
+        "foliar_source_l_rai_per_application",
+        "source_foliar_applications",
+        "conditional_foliar_l_rai",
+        "conditional_foliar_mm",
+        "root_irrigation_l_rai",
+        "source_mean_fresh_kg_rai",
+        "source_mean_dry_kg_rai",
+        "conditional_dm_fraction",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -67212,7 +67488,25 @@
     "scripts/aw_g03pw_rice_monsoon_arsenic_release_area_scope.test.mjs": "ecb2d0d2ba9871ddaa90b618046520268ab098d0",
     "docs/aw_g03px_pangola_matao_rainfall_interannual_scope.json": "3d67cb55ab429ea48fc1ffe99a91a21589190d70",
     "docs/AW_G03PX_Pangola_Matao_Rainfall_Interannual_Scope.md": "1634896a60e68e1ab21ce45eb355e22ede79c9af",
-    "scripts/aw_g03px_pangola_matao_rainfall_interannual_scope.test.mjs": "ec103cfb5f3fa57b3a8236de38d2df6686c046fa"
+    "scripts/aw_g03px_pangola_matao_rainfall_interannual_scope.test.mjs": "ec103cfb5f3fa57b3a8236de38d2df6686c046fa",
+    "docs/aw_m01li_salagnac_final_report_threshold_scope.json": "1a1c60a82385a84eb15c7bc04c0fa5e513bd1a8a",
+    "docs/AW_M01LI_Salagnac_Final_Report_Threshold_Scope.md": "b7c2441d8ef0ab31d0ec6727d0fc8827f8ef48e9",
+    "scripts/aw_m01li_salagnac_final_report_threshold_scope.test.mjs": "4fb84c444cbf9489feca1c9a9f62af62c6eac131",
+    "docs/aw_m02lk_storage_cooling_thermal_load_scope.json": "87add2e8f2dba3aee6f713f7567c904468cc0794",
+    "docs/AW_M02LK_Storage_Cooling_Thermal_Load_Scope.md": "eed174e278b7f00b736d6df5e36bdac73873252b",
+    "scripts/aw_m02lk_storage_cooling_thermal_load_scope.test.mjs": "43a41fc6a9789198e208fae11f82360da28d4253",
+    "docs/aw_m03lo_modified_wood_measured_night_fraction.json": "aec95e6d59b33ce049697cc69e8e72d506c943c8",
+    "docs/AW_M03LO_Modified_Wood_Measured_Night_Fraction.md": "f7c3ad5424b9036f74627ff81be6c0360bcf85f6",
+    "scripts/aw_m03lo_modified_wood_measured_night_fraction.test.mjs": "a5747efdd74ff92550a9ce4ee024dbd50aaae10f",
+    "docs/aw_m04kv_urban_rural_fog_evaporation_boundary.json": "3766303f92e93fe4d09b0915ac030604a790988f",
+    "docs/AW_M04KV_Urban_Rural_Fog_Evaporation_Boundary.md": "95ea26f9f5d7099531d2feb9578c358bd90b2543",
+    "scripts/aw_m04kv_urban_rural_fog_evaporation_boundary.test.mjs": "6bc4ee7f6b3f025b6d09ee42ea000d8b6c40ddb1",
+    "docs/aw_g03py_rice_bund_water_vs_arsenic_reduction.json": "a37a51d2cc1f41e5630ec0f401faad7d61651150",
+    "docs/AW_G03PY_Rice_Bund_Water_Vs_Arsenic_Reduction.md": "89a3a4ec979b58d2c6181f9d6bcb6bd4dd6f2e6a",
+    "scripts/aw_g03py_rice_bund_water_vs_arsenic_reduction.test.mjs": "752201d1f21ebda4c1675942c0feb5ea88c62788",
+    "docs/aw_g03pz_pangola_seasonal_rain_and_foliar_volume_scope.json": "6b961cde8aa516c9a694b9fc64b7fa4c133c4409",
+    "docs/AW_G03PZ_Pangola_Seasonal_Rain_And_Foliar_Volume_Scope.md": "9f2893692b41bdf31511fede9a78f3002d93fb3b",
+    "scripts/aw_g03pz_pangola_seasonal_rain_and_foliar_volume_scope.test.mjs": "ee215b3ae18c15adab7476c102551888a19f5852"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -69075,6 +69369,19 @@
     "special_applied_agriculture": [
       "AW-G03PW",
       "AW-G03PX"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r290": {
+    "original_machine": [
+      "AW-M01LI",
+      "AW-M02LK",
+      "AW-M03LO",
+      "AW-M04KV"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03PY",
+      "AW-G03PZ"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
