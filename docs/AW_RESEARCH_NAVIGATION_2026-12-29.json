@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "0d88b5bddaec3bde62948ef587d3d31733f7ec35",
-  "coverage": "1821 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "90a1b27506f29539acf2e2c660fd22c781d9f85d",
+  "coverage": "1827 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -22813,6 +22813,84 @@
       ],
       "scripts": [
         "scripts/aw_g03rh_msu_pangola_sprinkler_denominator.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01MA",
+      "program": "AW-M01",
+      "document": "docs/AW_M01MA_Ortiz_Harp_Scale_Boundary.md",
+      "records": [
+        "docs/aw_m01ma_ortiz_harp_scale_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01ma_ortiz_harp_scale_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02MC",
+      "program": "AW-M02",
+      "document": "docs/AW_M02MC_Chethana_Cutoff_Peak_Energy.md",
+      "records": [
+        "docs/aw_m02mc_chethana_cutoff_peak_energy.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02mc_chethana_cutoff_peak_energy.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03MG",
+      "program": "AW-M03",
+      "document": "docs/AW_M03MG_Wu_Encapsulation_Retention.md",
+      "records": [
+        "docs/aw_m03mg_wu_encapsulation_retention.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03mg_wu_encapsulation_retention.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04LN",
+      "program": "AW-M04",
+      "document": "docs/AW_M04LN_IFCE_Condensate_Extrapolation_Quality.md",
+      "records": [
+        "docs/aw_m04ln_ifce_condensate_extrapolation_quality.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04ln_ifce_condensate_extrapolation_quality.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03RI",
+      "program": "AW-G03",
+      "document": "docs/AW_G03RI_Chira_Rice_Allocation_Productivity.md",
+      "records": [
+        "docs/aw_g03ri_chira_rice_allocation_productivity.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03ri_chira_rice_allocation_productivity.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03RJ",
+      "program": "AW-G03",
+      "document": "docs/AW_G03RJ_Pangolao_Salinity_Species_Control.md",
+      "records": [
+        "docs/aw_g03rj_pangolao_salinity_species_control.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03rj_pangolao_salinity_species_control.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -66925,6 +67003,188 @@
         "actual_lcow"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01ma_ortiz_harp_scale_boundary.json",
+      "blob": "96dd16bd35372ae07577fd05ab974cc0e3b962d8",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "scaled_area_m2",
+        "scaled_daily_l",
+        "conditional_40m2_l_day",
+        "conditional_rai_irrigation_mm_day",
+        "actual_field_collector",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02mc_chethana_cutoff_peak_energy.json",
+      "blob": "32b28136826e47a4a57b4a4bf34ac5e470ae6882",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "cutoff_labels_min",
+        "peak_l_day",
+        "peak_meter_units",
+        "peak_rh_pct",
+        "peak_temp_c",
+        "conditional_units_l",
+        "quoted_tariff_inr_unit",
+        "conditional_peak_electric_inr_l",
+        "matched_weather",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03mg_wu_encapsulation_retention.json",
+      "blob": "c7fccbd16d5063e43705b33c879cc146e9cba98b",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "cycles",
+        "retention_fraction",
+        "loss_fraction",
+        "relative_loss_reduction",
+        "condensed_liquid_l",
+        "leachate_assay",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04ln_ifce_condensate_extrapolation_quality.json",
+      "blob": "5f6c2ff0fa6b41e556f71ab72307aeffcdde3967",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "sample_points",
+        "daily_estimate_l",
+        "assumed_runtime_h",
+        "campus_units",
+        "conditional_campus_l_day",
+        "printed_campus_l_day",
+        "ctt_nonzero_points",
+        "ctt_over_500_points",
+        "ctt_max_mpn_100ml",
+        "ph_table_mean",
+        "ph_prose_mean",
+        "ph_table_max",
+        "ph_prose_max",
+        "actual_campus_meter",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03ri_chira_rice_allocation_productivity.json",
+      "blob": "94be429062394c70deaab14d25e03aff4f23d461",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "target_m3_ha",
+        "wp_kg_m3",
+        "conditional_reduction",
+        "wp_gain",
+        "subplots",
+        "site_season_confound",
+        "absolute_local_demand",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03rj_pangolao_salinity_species_control.json",
+      "blob": "70ab4db1ddfdd265aa88c218c02ff798f041348a",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "species",
+        "ec_ds_m",
+        "leaf_dm_g_plot",
+        "recomputed_loss_fraction",
+        "printed_loss_fraction",
+        "leaf_fraction",
+        "leaf_fraction_relative_loss",
+        "pangola_identity_match",
+        "local_salinity_setpoint",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -72399,7 +72659,25 @@
     "scripts/aw_g03rg_vietnam_awd_water_productivity.test.mjs": "a881aba22eefe23a27fddc5a757f4bd3d0d68544",
     "docs/aw_g03rh_msu_pangola_sprinkler_denominator.json": "453b628d513808d6470256fea897d4d62fa3dfd6",
     "docs/AW_G03RH_MSU_Pangola_Sprinkler_Denominator.md": "c9c69b2f4dd8e581b80daa80c14202d837cc85e9",
-    "scripts/aw_g03rh_msu_pangola_sprinkler_denominator.test.mjs": "2a43f9878b9d8d2756ca3ce7a11560595daa9449"
+    "scripts/aw_g03rh_msu_pangola_sprinkler_denominator.test.mjs": "2a43f9878b9d8d2756ca3ce7a11560595daa9449",
+    "docs/aw_m01ma_ortiz_harp_scale_boundary.json": "96dd16bd35372ae07577fd05ab974cc0e3b962d8",
+    "docs/AW_M01MA_Ortiz_Harp_Scale_Boundary.md": "980ea9925769490af64594295904406f7b43fed5",
+    "scripts/aw_m01ma_ortiz_harp_scale_boundary.test.mjs": "888a1d1897ac26f8f48a3aa9d1a9be08b4a3a428",
+    "docs/aw_m02mc_chethana_cutoff_peak_energy.json": "32b28136826e47a4a57b4a4bf34ac5e470ae6882",
+    "docs/AW_M02MC_Chethana_Cutoff_Peak_Energy.md": "463f72efc8bfcbf768b5926adb9941c1b315e521",
+    "scripts/aw_m02mc_chethana_cutoff_peak_energy.test.mjs": "57f1b4207ec0bd07517fd8f4f62981c82f9cf0d1",
+    "docs/aw_m03mg_wu_encapsulation_retention.json": "c7fccbd16d5063e43705b33c879cc146e9cba98b",
+    "docs/AW_M03MG_Wu_Encapsulation_Retention.md": "e5fd322f3652fe3c65c6ebebf378d1a5e9208dbb",
+    "scripts/aw_m03mg_wu_encapsulation_retention.test.mjs": "62be5334349b3fce5676abfa8f51f2470ac282d8",
+    "docs/aw_m04ln_ifce_condensate_extrapolation_quality.json": "5f6c2ff0fa6b41e556f71ab72307aeffcdde3967",
+    "docs/AW_M04LN_IFCE_Condensate_Extrapolation_Quality.md": "74e831402591b4a48cff5950e333d5eb9c97d855",
+    "scripts/aw_m04ln_ifce_condensate_extrapolation_quality.test.mjs": "d9162df1c3a2f69e712e20ded0053c49e84fca96",
+    "docs/aw_g03ri_chira_rice_allocation_productivity.json": "94be429062394c70deaab14d25e03aff4f23d461",
+    "docs/AW_G03RI_Chira_Rice_Allocation_Productivity.md": "46db678932ffdee6861c093026743d2c53734bd6",
+    "scripts/aw_g03ri_chira_rice_allocation_productivity.test.mjs": "243b175eaddf58a9fb48e11512971f94259d7cde",
+    "docs/aw_g03rj_pangolao_salinity_species_control.json": "70ab4db1ddfdd265aa88c218c02ff798f041348a",
+    "docs/AW_G03RJ_Pangolao_Salinity_Species_Control.md": "28d445dbf1bd44705dd2dbb2708bce6e1d7fd775",
+    "scripts/aw_g03rj_pangolao_salinity_species_control.test.mjs": "318e45202f6c8f1a3110e1025577d2376ca51533"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -74496,6 +74774,19 @@
     "special_applied_agriculture": [
       "AW-G03RG",
       "AW-G03RH"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r308": {
+    "original_machine": [
+      "AW-M01MA",
+      "AW-M02MC",
+      "AW-M03MG",
+      "AW-M04LN"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03RI",
+      "AW-G03RJ"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
