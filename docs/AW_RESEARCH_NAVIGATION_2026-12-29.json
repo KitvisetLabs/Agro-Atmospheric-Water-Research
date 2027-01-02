@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "d4d9dedb924382ef5e90b341323d386cbb41983b",
-  "coverage": "1815 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "0d88b5bddaec3bde62948ef587d3d31733f7ec35",
+  "coverage": "1821 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -22735,6 +22735,84 @@
       ],
       "scripts": [
         "scripts/aw_g03rf_suphanburi_pangola_bale_service_denominator.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01LZ",
+      "program": "AW-M01",
+      "document": "docs/AW_M01LZ_Tulua_Shade_Site_Contrast.md",
+      "records": [
+        "docs/aw_m01lz_tulua_shade_site_contrast.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01lz_tulua_shade_site_contrast.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02MB",
+      "program": "AW-M02",
+      "document": "docs/AW_M02MB_Petra_Endpoint_Extrapolation.md",
+      "records": [
+        "docs/aw_m02mb_petra_endpoint_extrapolation.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02mb_petra_endpoint_extrapolation.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03MF",
+      "program": "AW-M03",
+      "document": "docs/AW_M03MF_ANU_Cycle_Projection.md",
+      "records": [
+        "docs/aw_m03mf_anu_cycle_projection.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03mf_anu_cycle_projection.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04LM",
+      "program": "AW-M04",
+      "document": "docs/AW_M04LM_ITENAS_AC_Analyte_Scope.md",
+      "records": [
+        "docs/aw_m04lm_itenas_ac_analyte_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04lm_itenas_ac_analyte_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03RG",
+      "program": "AW-G03",
+      "document": "docs/AW_G03RG_Vietnam_AWD_Water_Productivity.md",
+      "records": [
+        "docs/aw_g03rg_vietnam_awd_water_productivity.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03rg_vietnam_awd_water_productivity.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03RH",
+      "program": "AW-G03",
+      "document": "docs/AW_G03RH_MSU_Pangola_Sprinkler_Denominator.md",
+      "records": [
+        "docs/aw_g03rh_msu_pangola_sprinkler_denominator.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03rh_msu_pangola_sprinkler_denominator.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -66669,6 +66747,184 @@
         "actual_lcow"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01lz_tulua_shade_site_contrast.json",
+      "blob": "653b4b93fa895a82bc2f23736a967b449c2a4ffa",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "ml_65",
+        "ml_80",
+        "site_mean_ml_day",
+        "site_ratio",
+        "shade_change_pct",
+        "local_area_rate",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02mb_petra_endpoint_extrapolation.json",
+      "blob": "09941f6b9c77a8ab63f27750058f4a98b394abd0",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "endpoint_ml",
+        "duration_min",
+        "speed_m_s",
+        "group_hourly_l",
+        "conditional_24h_l",
+        "abstract_daily_l",
+        "wall_kwh",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03mf_anu_cycle_projection.json",
+      "blob": "bc901025519214799039ccbe9d1ffedcb0fd90db",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "cycles",
+        "uptake_min",
+        "release_min",
+        "relative_humidity_pct",
+        "sequence_h",
+        "full_equivalent_cycle_day",
+        "projection_g_g_day",
+        "conditional_g_g_cycle",
+        "static_24h_g_g",
+        "liquid_recovery",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04lm_itenas_ac_analyte_scope.json",
+      "blob": "9b81013dd49c82234b1e2388dc51603b1e969ba7",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "brands",
+        "rated_pk",
+        "analyte_categories",
+        "flag_categories",
+        "category_fraction",
+        "concentrations",
+        "individual_sample_failure_rate",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03rg_vietnam_awd_water_productivity.json",
+      "blob": "57f73c31bfb59124bd3fca3be9f2dffb214351e9",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "wp_kg_m3",
+        "individual_vs_cf_ratio",
+        "individual_vs_community_ratio",
+        "matched_water_savings",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03rh_msu_pangola_sprinkler_denominator.json",
+      "blob": "453b628d513808d6470256fea897d4d62fa3dfd6",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "planted_rai",
+        "nominal_sprinkler_l_h",
+        "nominal_area_m2",
+        "conditional_depth_mm_h",
+        "target_l_m2",
+        "conditional_target_l",
+        "conditional_target_h",
+        "printed_w",
+        "printed_hours",
+        "printed_kwh",
+        "recomputed_kwh",
+        "matched_meter",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -72125,7 +72381,25 @@
     "scripts/aw_g03re_punjab_rice_drainage_and_footprint_scope.test.mjs": "f78851ef48830be1237786a775686be423772d90",
     "docs/aw_g03rf_suphanburi_pangola_bale_service_denominator.json": "5e1244ccc85d10f4070d183de1ed5c260c067792",
     "docs/AW_G03RF_Suphanburi_Pangola_Bale_Service_Denominator.md": "3aca84b05ee7cb74f84faf5ec4bc6e9dfb814a5e",
-    "scripts/aw_g03rf_suphanburi_pangola_bale_service_denominator.test.mjs": "c2af904d045c362ecfaf45b7d62271d1aaad939d"
+    "scripts/aw_g03rf_suphanburi_pangola_bale_service_denominator.test.mjs": "c2af904d045c362ecfaf45b7d62271d1aaad939d",
+    "docs/aw_m01lz_tulua_shade_site_contrast.json": "653b4b93fa895a82bc2f23736a967b449c2a4ffa",
+    "docs/AW_M01LZ_Tulua_Shade_Site_Contrast.md": "0432baeb387443d9c281a2f0dd2dc8de044690e4",
+    "scripts/aw_m01lz_tulua_shade_site_contrast.test.mjs": "17c2221e4d33be6867277d33b14d9c8e7c841406",
+    "docs/aw_m02mb_petra_endpoint_extrapolation.json": "09941f6b9c77a8ab63f27750058f4a98b394abd0",
+    "docs/AW_M02MB_Petra_Endpoint_Extrapolation.md": "f9df35ea3c2a5fd844ed24da19106c061493d085",
+    "scripts/aw_m02mb_petra_endpoint_extrapolation.test.mjs": "b22b25754bc606b44f701a0eb47b07069734ce5d",
+    "docs/aw_m03mf_anu_cycle_projection.json": "bc901025519214799039ccbe9d1ffedcb0fd90db",
+    "docs/AW_M03MF_ANU_Cycle_Projection.md": "d9b1cf688a1fb72556f6d250b3611bbba8fd1927",
+    "scripts/aw_m03mf_anu_cycle_projection.test.mjs": "9caa0fad4dfdfeeb12df106d8444759355382cec",
+    "docs/aw_m04lm_itenas_ac_analyte_scope.json": "9b81013dd49c82234b1e2388dc51603b1e969ba7",
+    "docs/AW_M04LM_ITENAS_AC_Analyte_Scope.md": "796fccb0fa850c85768e9b2af6a093848a4506be",
+    "scripts/aw_m04lm_itenas_ac_analyte_scope.test.mjs": "ef8f1b5c79764e53a56362a1c2796b60f5df72b0",
+    "docs/aw_g03rg_vietnam_awd_water_productivity.json": "57f73c31bfb59124bd3fca3be9f2dffb214351e9",
+    "docs/AW_G03RG_Vietnam_AWD_Water_Productivity.md": "cdb73e1a0e23661a48a2384f09ef7ac72cd28700",
+    "scripts/aw_g03rg_vietnam_awd_water_productivity.test.mjs": "a881aba22eefe23a27fddc5a757f4bd3d0d68544",
+    "docs/aw_g03rh_msu_pangola_sprinkler_denominator.json": "453b628d513808d6470256fea897d4d62fa3dfd6",
+    "docs/AW_G03RH_MSU_Pangola_Sprinkler_Denominator.md": "c9c69b2f4dd8e581b80daa80c14202d837cc85e9",
+    "scripts/aw_g03rh_msu_pangola_sprinkler_denominator.test.mjs": "2a43f9878b9d8d2756ca3ce7a11560595daa9449"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -74209,6 +74483,19 @@
     "special_applied_agriculture": [
       "AW-G03RE",
       "AW-G03RF"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r307": {
+    "original_machine": [
+      "AW-M01LZ",
+      "AW-M02MB",
+      "AW-M03MF",
+      "AW-M04LM"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03RG",
+      "AW-G03RH"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
