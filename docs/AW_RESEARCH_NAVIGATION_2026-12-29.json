@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "537c4880a61cd7e33cfeb280b1277da167cb532b",
+  "snapshot_commit": "fa5d638de1764f36b4e6fb153b823f6d8384f778",
   "coverage": "1713 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
@@ -61872,7 +61872,7 @@
     },
     {
       "path": "docs/aw_m01lh_falda_verde_project_stage_denominator.json",
-      "blob": "3944e0b3112ce5aaf82d45dbf803547609a07318",
+      "blob": "ce35c0b714211960a44020e0259924465f0e5324",
       "top_level_fields": [
         "id",
         "owner",
@@ -61905,7 +61905,7 @@
     },
     {
       "path": "docs/aw_m02lj_adaptive_mof_relative_denominator_discrepancy.json",
-      "blob": "762c3ad3e2bdb2da43f5fe3c835bbb5cb53c8ab3",
+      "blob": "53451e7f0baee11ee7d1995ea7adcf6c015a4a1a",
       "top_level_fields": [
         "id",
         "owner",
@@ -61936,7 +61936,7 @@
     },
     {
       "path": "docs/aw_m03ln_radiative_cooler_area_mass_scope.json",
-      "blob": "af82d2281b0c1cf0234a5b6b1114661c9cef028b",
+      "blob": "7efba18c080446c7fde569f600923ceb84ff8377",
       "top_level_fields": [
         "id",
         "owner",
@@ -61971,7 +61971,7 @@
     },
     {
       "path": "docs/aw_m04ku_monduver_dry_deposition_sample_boundary.json",
-      "blob": "2d16c5ae30fdeaf3f54d95f83e17468201fe14e6",
+      "blob": "0cc575ff899ce2896161cfc3efb12f304654a5c5",
       "top_level_fields": [
         "id",
         "owner",
@@ -62006,7 +62006,7 @@
     },
     {
       "path": "docs/aw_g03pw_rice_monsoon_arsenic_release_area_scope.json",
-      "blob": "5128b64c98a9dcb6f254e8ef8fc94a1486b154ff",
+      "blob": "7a38ac7a9ab9f655c59107fef58e5de80e4db0c6",
       "top_level_fields": [
         "id",
         "owner",
@@ -62033,7 +62033,7 @@
     },
     {
       "path": "docs/aw_g03px_pangola_matao_rainfall_interannual_scope.json",
-      "blob": "d98778d9efb9acd98d4a41f8ba7253beb9dbf227",
+      "blob": "3d67cb55ab429ea48fc1ffe99a91a21589190d70",
       "top_level_fields": [
         "id",
         "owner",
@@ -67195,22 +67195,22 @@
     "docs/aw_g03pv_pangola_visual_yield_total_discrepancy.json": "778fc9517399ddebc9a6638cb79873cbda46029a",
     "docs/AW_G03PV_Pangola_Visual_Yield_Total_Discrepancy.md": "c03ce7c79fbf80dcddb74ce2f35a0eac1c411281",
     "scripts/aw_g03pv_pangola_visual_yield_total_discrepancy.test.mjs": "a18e46b3f299b260b50a8e7446e33b19aa63fee9",
-    "docs/aw_m01lh_falda_verde_project_stage_denominator.json": "3944e0b3112ce5aaf82d45dbf803547609a07318",
+    "docs/aw_m01lh_falda_verde_project_stage_denominator.json": "ce35c0b714211960a44020e0259924465f0e5324",
     "docs/AW_M01LH_Falda_Verde_Project_Stage_Denominator.md": "160f43b8b4f67da87c811b12c36a44d721c99b66",
     "scripts/aw_m01lh_falda_verde_project_stage_denominator.test.mjs": "ccdf76282280895c9eb3b95a0c709532a1486da5",
-    "docs/aw_m02lj_adaptive_mof_relative_denominator_discrepancy.json": "762c3ad3e2bdb2da43f5fe3c835bbb5cb53c8ab3",
+    "docs/aw_m02lj_adaptive_mof_relative_denominator_discrepancy.json": "53451e7f0baee11ee7d1995ea7adcf6c015a4a1a",
     "docs/AW_M02LJ_Adaptive_Mof_Relative_Denominator_Discrepancy.md": "543af169140cfd4308e7b3b23526e83c5cdb43f1",
     "scripts/aw_m02lj_adaptive_mof_relative_denominator_discrepancy.test.mjs": "70c7ce0028fca1038e55df544ef3de7f121a53f0",
-    "docs/aw_m03ln_radiative_cooler_area_mass_scope.json": "af82d2281b0c1cf0234a5b6b1114661c9cef028b",
+    "docs/aw_m03ln_radiative_cooler_area_mass_scope.json": "7efba18c080446c7fde569f600923ceb84ff8377",
     "docs/AW_M03LN_Radiative_Cooler_Area_Mass_Scope.md": "12c83bb8beae9e8758450f65f29235bae5d5be55",
     "scripts/aw_m03ln_radiative_cooler_area_mass_scope.test.mjs": "c5db923576e76e71e323578c406699045c38be61",
-    "docs/aw_m04ku_monduver_dry_deposition_sample_boundary.json": "2d16c5ae30fdeaf3f54d95f83e17468201fe14e6",
+    "docs/aw_m04ku_monduver_dry_deposition_sample_boundary.json": "0cc575ff899ce2896161cfc3efb12f304654a5c5",
     "docs/AW_M04KU_Monduver_Dry_Deposition_Sample_Boundary.md": "6c24ae5dad073a0f92ea18ad4b11d4ef5bfb9155",
     "scripts/aw_m04ku_monduver_dry_deposition_sample_boundary.test.mjs": "8291edd8a6248dc15721af13ffc226dcdfdc6aea",
-    "docs/aw_g03pw_rice_monsoon_arsenic_release_area_scope.json": "5128b64c98a9dcb6f254e8ef8fc94a1486b154ff",
+    "docs/aw_g03pw_rice_monsoon_arsenic_release_area_scope.json": "7a38ac7a9ab9f655c59107fef58e5de80e4db0c6",
     "docs/AW_G03PW_Rice_Monsoon_Arsenic_Release_Area_Scope.md": "0be5cf3ea0b713e326d9038ddc9567b589e93d16",
     "scripts/aw_g03pw_rice_monsoon_arsenic_release_area_scope.test.mjs": "ecb2d0d2ba9871ddaa90b618046520268ab098d0",
-    "docs/aw_g03px_pangola_matao_rainfall_interannual_scope.json": "d98778d9efb9acd98d4a41f8ba7253beb9dbf227",
+    "docs/aw_g03px_pangola_matao_rainfall_interannual_scope.json": "3d67cb55ab429ea48fc1ffe99a91a21589190d70",
     "docs/AW_G03PX_Pangola_Matao_Rainfall_Interannual_Scope.md": "1634896a60e68e1ab21ce45eb355e22ede79c9af",
     "scripts/aw_g03px_pangola_matao_rainfall_interannual_scope.test.mjs": "ec103cfb5f3fa57b3a8236de38d2df6686c046fa"
   },
