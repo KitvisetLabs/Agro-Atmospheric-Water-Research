@@ -1,0 +1,29 @@
+{
+  "id": "AW-M04LR",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Jéssika Oliveira Neles Rodrigues, Tarciso Cabral da Silva and Gilson Barbosa Athayde Júnior (2019)",
+  "source": "https://periodicos.ufba.br/index.php/gesta/article/download/30779/20197/125134",
+  "publisher": "GESTA DOI10.9771/gesta.v7i2.30779, pp168,171–172",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-02 UTC / 2027-01-02 ICT",
+  "partition": "original_machine",
+  "condensate_month_l": 11691.54,
+  "baseline_month_m3": 157,
+  "conditional_percent": 7.446840764331212,
+  "reported_percent": 7.5,
+  "printed_coliform_range": [
+    0,
+    132
+  ],
+  "printed_coliform_unit": "mg/L",
+  "printed_class3_limit": 200,
+  "validated_micro_count_units": null,
+  "actual_reuse": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

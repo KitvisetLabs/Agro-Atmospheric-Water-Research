@@ -3023,3 +3023,12 @@ Four original machine source packets and two additional agricultural service pac
 - [AW-M04LQ](docs/AW_M04LQ_Panzo_Condensate_Age_Scope.md) — original_machine; UNILAB monograph Portuguese abstract and §5.3; accepted null.
 - [AW-G03RO](docs/AW_G03RO_Burkina_Rice_Season_Baseline.md) — special_applied_agriculture; Agricultural Water Management DOI 10.1016/j.agwat.2024.109096; accepted null.
 - [AW-G03RP](docs/AW_G03RP_Digit_Grass_Density_Hydrology.md) — special_applied_agriculture; Grass and Forage Science DOI 10.1111/gfs.12409, publisher abstract; accepted null.
+
+### R312 — independent machine and applied agricultural source gates
+Four original machine source packets and two additional agricultural service packets; separate evidence and acceptance null. R163/R226 corrections, G03EK, owner ethics links and all historical discrepancy holds retained including R311. G1/G2/G4 ownership and actual qualified water/demand/lifecycle cost gates preserved.
+- [AW-M01ME](docs/AW_M01ME_Reko_Parallel_Lab_Fog.md) — original_machine; Universidad Técnica Federico Santa María project report; accepted null.
+- [AW-M02MG](docs/AW_M02MG_Sathyamurthy_Tec_Day_Denominator.md) — original_machine; 9th Advances in Cleaner Production workshop abstract printed p174; accepted null.
+- [AW-M03MK](docs/AW_M03MK_Herrero_Simulated_Regenerator_Boundary.md) — original_machine; UTFPR engineering thesis pp47–49; accepted null.
+- [AW-M04LR](docs/AW_M04LR_Sudema_Coliform_Unit_Hold.md) — original_machine; GESTA DOI10.9771/gesta.v7i2.30779, pp168,171–172; accepted null.
+- [AW-G03RQ](docs/AW_G03RQ_Ghana_Rice_Sensor_Rank_Boundary.md) — special_applied_agriculture; Tropical Agriculture DOI10.47161/TA.2026.u00027; accepted null.
+- [AW-G03RR](docs/AW_G03RR_Uganda_Rice_Variety_Yield_Scope.md) — special_applied_agriculture; African Journal of Agricultural Research DOI10.5897/AJAR2025.17089 (CC BY4.0); accepted null.

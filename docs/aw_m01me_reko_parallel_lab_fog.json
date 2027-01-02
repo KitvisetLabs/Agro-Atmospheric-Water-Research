@@ -1,0 +1,23 @@
+{
+  "id": "AW-M01ME",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "CCTVal and Reko Water project team (2026)",
+  "source": "https://cctval.cl/comunicaciones/noticias/cctval-y-reko-water-apuestan-por-innovadora-tecnologia-para-transformar-la-niebla-en-una-solucion-frente-a-la-sequia/",
+  "publisher": "Universidad Técnica Federico Santa María project report",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-02 UTC / 2027-01-02 ICT",
+  "partition": "original_machine",
+  "active_l_m2_h": 2.6,
+  "traditional_l_m2_h": 0.16,
+  "ratio": 16.25,
+  "reported_tank_l": 750,
+  "field_pilot_result": null,
+  "wall_energy": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}
