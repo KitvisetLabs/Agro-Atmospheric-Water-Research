@@ -3065,3 +3065,12 @@ Four original machine source packets and two additional agricultural service pac
 - [AW-M04KZ](docs/AW_M04KZ_Margonda_Condensate_Month_Unit_Quality_Hold.md) — original_machine; Universitas Indonesia author abstract/search-indexed record; accepted null.
 - [AW-G03QG](docs/AW_G03QG_Hanoi_Rice_Irrigation_Vs_Total_Water_Saved.md) — special_applied_agriculture; Philippine Journal of Crop Science author-institution abstract; accepted null.
 - [AW-G03QH](docs/AW_G03QH_Salvador_Pangola_Runtime_Not_Metered_Volume.md) — special_applied_agriculture; Universidad de El Salvador thesis sections 3.4.1–2 printed pp32–33; accepted null.
+
+### R295 — independent machine and applied agricultural source gates
+Four original machine source packets and two additional agricultural service packets; separate evidence and acceptance null. R163/R226 corrections, G03EK, owner ethics links and all historical discrepancy holds retained including R292 DLD visual DMRT clarification (same R291 study, raw ANOVA unspecified), R293 Thai IoT ratios and Salvador ETP, R294 crop runtime and Margonda units. G1/G2/G4 ownership and actual qualified water/demand/lifecycle cost gates preserved.
+- [AW-M01LN](docs/AW_M01LN_Toraja_Fog_Rainfree_Calendar_Denominator.md) — original_machine; UKI Toraja diploma thesis author abstract; accepted null.
+- [AW-M02LP](docs/AW_M02LP_Solar_Awg_Daily_Energy_Design_Not_Sec.md) — original_machine; Universitas Hasanuddin thesis abstract; accepted null.
+- [AW-M03LT](docs/AW_M03LT_Loofah_Outdoor_Mass_Vs_Uptake_Scope.md) — original_machine; ACS Applied Materials & Interfaces DOI 10.1021/acsami.1c20576 author abstract; accepted null.
+- [AW-M04LA](docs/AW_M04LA_Minna_Condensate_Quality_Scope_And_Ph_Unit.md) — original_machine; JOSTMED 14(1) pp199 onward author abstract; accepted null.
+- [AW-G03QI](docs/AW_G03QI_Red_River_Rice_Plot_Water_Table_Prose_Hold.md) — special_applied_agriculture; Hanoi University agriculture journal Table8 printed p497; accepted null.
+- [AW-G03QJ](docs/AW_G03QJ_Pangola_Residue_Mulch_Potato_Water_Hold.md) — special_applied_agriculture; Korean Journal of Soil Science and Fertilizer DOI 10.7745/KJSSF.2026.59.1.113; accepted null.
