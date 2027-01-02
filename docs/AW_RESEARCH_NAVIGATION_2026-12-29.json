@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "a9c617090f0f4f1b93800784c4b252415b49b8ca",
-  "coverage": "1875 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "b68da8d3d8166abee6fbe0cc69397827fa80c2fd",
+  "coverage": "1881 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -23515,6 +23515,84 @@
       ],
       "scripts": [
         "scripts/aw_g03rz_arkansas_paired_farm_water_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01MJ",
+      "program": "AW-M01",
+      "document": "docs/AW_M01MJ_Ayabaca_Proposed_Capacity_Vs_Observation.md",
+      "records": [
+        "docs/aw_m01mj_ayabaca_proposed_capacity_vs_observation.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01mj_ayabaca_proposed_capacity_vs_observation.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02ML",
+      "program": "AW-M02",
+      "document": "docs/AW_M02ML_Pokorny_Steady_State_Vs_Annual_Model.md",
+      "records": [
+        "docs/aw_m02ml_pokorny_steady_state_vs_annual_model.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02ml_pokorny_steady_state_vs_annual_model.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03MP",
+      "program": "AW-M03",
+      "document": "docs/AW_M03MP_Sun_Desorption_Time_Normalization.md",
+      "records": [
+        "docs/aw_m03mp_sun_desorption_time_normalization.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03mp_sun_desorption_time_normalization.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04LW",
+      "program": "AW-M04",
+      "document": "docs/AW_M04LW_Pixquiac_Mercury_Reporting_Boundary.md",
+      "records": [
+        "docs/aw_m04lw_pixquiac_mercury_reporting_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04lw_pixquiac_mercury_reporting_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03SA",
+      "program": "AW-G03",
+      "document": "docs/AW_G03SA_Kharagpur_Input_Vs_Consumption.md",
+      "records": [
+        "docs/aw_g03sa_kharagpur_input_vs_consumption.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03sa_kharagpur_input_vs_consumption.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03SB",
+      "program": "AW-G03",
+      "document": "docs/AW_G03SB_Nepal_Cultivar_And_Governance_Saving.md",
+      "records": [
+        "docs/aw_g03sb_nepal_cultivar_and_governance_saving.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03sb_nepal_cultivar_and_governance_saving.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -69301,6 +69379,182 @@
         "actual_lcow"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01mj_ayabaca_proposed_capacity_vs_observation.json",
+      "blob": "ffab79e4c0edb2042f8bd8a27988d03e19965a5e",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "zones",
+        "collection_interval_h",
+        "source_best_zone",
+        "source_best_l",
+        "source_proposed_capacity_l_m2_d",
+        "source_proposed_capex_pen",
+        "conditional_capex_per_nameplate",
+        "actual_capacity_l_m2_d",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02ml_pokorny_steady_state_vs_annual_model.json",
+      "blob": "9575515cf131f89b66c082633f27c8f155e42b67",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "prototype_kg_h",
+        "prototype_kwh_kg",
+        "annual_model_kg_d",
+        "conditional_year_kg",
+        "actual_full_year",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03mp_sun_desorption_time_normalization.json",
+      "blob": "d9ecb6c4b76a2d90f3227a9dd31323a044f5c286",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "rh_pct",
+        "equilibrium_g_g",
+        "peak_g_g_h",
+        "outdoor_measurement_h",
+        "normalized_desorption_l_kg_d",
+        "back_calculated_22h_l_kg",
+        "actual_recovered_l",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04lw_pixquiac_mercury_reporting_boundary.json",
+      "blob": "1eebc4bab9b93a89bb7f9d3b429a54cebd335dc0",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "hg_samples_detected_mg_l",
+        "reported_detection_limit_mg_l",
+        "source_drinking_limit_mg_l",
+        "weighted_hg_mg_l",
+        "source_irrigation_monthly_limit_mg_l",
+        "source_treatment_estimate_usd_m3",
+        "source_municipal_usd_l",
+        "actual_paired_removal",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03sa_kharagpur_input_vs_consumption.json",
+      "blob": "1f743287a6855e69b03a781956bcb530fe8c02de",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "season",
+        "input_reduction_pct",
+        "et_reduction_approx_pct",
+        "consumptive_footprint_reduction_pct",
+        "total_water_productivity_gain_pct",
+        "conditional_baseline_mm",
+        "conditional_saved_input_l_m2",
+        "actual_setpoint",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03sb_nepal_cultivar_and_governance_saving.json",
+      "blob": "b125a7e59b4306d86db915e07fdb56b61293eaa1",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "cultivars",
+        "awd_m3_m2",
+        "cf_m3_m2",
+        "conditional_saving_pct",
+        "pooled_equal_rep_saving_pct",
+        "source_abstract_saving_pct",
+        "replicates_per_cell",
+        "adoption_established",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -74937,7 +75191,25 @@
     "scripts/aw_g03ry_kou_valley_total_vs_irrigation_productivity.test.mjs": "d4d8f347f66ae5e7e8d4e821ff14378146dcd2ae",
     "docs/aw_g03rz_arkansas_paired_farm_water_scope.json": "81d50e96491923938e0050a116da974d1454346c",
     "docs/AW_G03RZ_Arkansas_Paired_Farm_Water_Scope.md": "2e8d15a42cd3a35e14f0009ce844169decbdc445",
-    "scripts/aw_g03rz_arkansas_paired_farm_water_scope.test.mjs": "522931cdeaad352268cb91371a716730b80e0352"
+    "scripts/aw_g03rz_arkansas_paired_farm_water_scope.test.mjs": "522931cdeaad352268cb91371a716730b80e0352",
+    "docs/aw_m01mj_ayabaca_proposed_capacity_vs_observation.json": "ffab79e4c0edb2042f8bd8a27988d03e19965a5e",
+    "docs/AW_M01MJ_Ayabaca_Proposed_Capacity_Vs_Observation.md": "623a50f07d012d80a3a6bda234d0d0a541af7897",
+    "scripts/aw_m01mj_ayabaca_proposed_capacity_vs_observation.test.mjs": "0d2507415f07038b2ab87563dd7ced2451f1ccba",
+    "docs/aw_m02ml_pokorny_steady_state_vs_annual_model.json": "9575515cf131f89b66c082633f27c8f155e42b67",
+    "docs/AW_M02ML_Pokorny_Steady_State_Vs_Annual_Model.md": "f8215499915ffb5146a9bbe3c4bf2e961f33cc91",
+    "scripts/aw_m02ml_pokorny_steady_state_vs_annual_model.test.mjs": "7fc0e7ec2c96093c2ae65a4cbf971a0f28e0d926",
+    "docs/aw_m03mp_sun_desorption_time_normalization.json": "d9ecb6c4b76a2d90f3227a9dd31323a044f5c286",
+    "docs/AW_M03MP_Sun_Desorption_Time_Normalization.md": "8da4b01d97814a3efc589c026a50c106a1b8006d",
+    "scripts/aw_m03mp_sun_desorption_time_normalization.test.mjs": "2bcace452bdaed5aae48becc2741714a128a4bc5",
+    "docs/aw_m04lw_pixquiac_mercury_reporting_boundary.json": "1eebc4bab9b93a89bb7f9d3b429a54cebd335dc0",
+    "docs/AW_M04LW_Pixquiac_Mercury_Reporting_Boundary.md": "1168a5e3fd4dd7b4a69e17b11828cf5941f30af3",
+    "scripts/aw_m04lw_pixquiac_mercury_reporting_boundary.test.mjs": "ccb963af926f251d8580c4e0995592df8b133bc9",
+    "docs/aw_g03sa_kharagpur_input_vs_consumption.json": "1f743287a6855e69b03a781956bcb530fe8c02de",
+    "docs/AW_G03SA_Kharagpur_Input_Vs_Consumption.md": "bd5015fedcd84e35223b90c9871a2c93a78884ba",
+    "scripts/aw_g03sa_kharagpur_input_vs_consumption.test.mjs": "944f5900d12c33ddfe85b16932b6a4dd76727299",
+    "docs/aw_g03sb_nepal_cultivar_and_governance_saving.json": "b125a7e59b4306d86db915e07fdb56b61293eaa1",
+    "docs/AW_G03SB_Nepal_Cultivar_And_Governance_Saving.md": "26b7234ef48982a0094218a4ae29e5b46930f2b6",
+    "scripts/aw_g03sb_nepal_cultivar_and_governance_saving.test.mjs": "eed666d6f42b8fe5d3863f64fc2f1f3376b437ce"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -77151,6 +77423,19 @@
     "special_applied_agriculture": [
       "AW-G03RY",
       "AW-G03RZ"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r317": {
+    "original_machine": [
+      "AW-M01MJ",
+      "AW-M02ML",
+      "AW-M03MP",
+      "AW-M04LW"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03SA",
+      "AW-G03SB"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
