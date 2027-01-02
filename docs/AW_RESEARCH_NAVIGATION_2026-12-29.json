@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "b68da8d3d8166abee6fbe0cc69397827fa80c2fd",
-  "coverage": "1881 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "9f884f4cdddb44f652df2b82160bbe21f9c33f4d",
+  "coverage": "1887 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -23593,6 +23593,84 @@
       ],
       "scripts": [
         "scripts/aw_g03sb_nepal_cultivar_and_governance_saving.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01MK",
+      "program": "AW-M01",
+      "document": "docs/AW_M01MK_Lima_Area_Time_Unit_Discrepancy.md",
+      "records": [
+        "docs/aw_m01mk_lima_area_time_unit_discrepancy.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01mk_lima_area_time_unit_discrepancy.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02MM",
+      "program": "AW-M02",
+      "document": "docs/AW_M02MM_Basrah_Runtime_Day_Denominator.md",
+      "records": [
+        "docs/aw_m02mm_basrah_runtime_day_denominator.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02mm_basrah_runtime_day_denominator.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03MQ",
+      "program": "AW-M03",
+      "document": "docs/AW_M03MQ_Song_Uptake_Vs_Desorption_Area_Rate.md",
+      "records": [
+        "docs/aw_m03mq_song_uptake_vs_desorption_area_rate.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03mq_song_uptake_vs_desorption_area_rate.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04LX",
+      "program": "AW-M04",
+      "document": "docs/AW_M04LX_Yucatan_Condensate_Acidity_Scope.md",
+      "records": [
+        "docs/aw_m04lx_yucatan_condensate_acidity_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04lx_yucatan_condensate_acidity_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03SC",
+      "program": "AW-G03",
+      "document": "docs/AW_G03SC_Ubon_Rd10_Irrigation_Cost_Denominator.md",
+      "records": [
+        "docs/aw_g03sc_ubon_rd10_irrigation_cost_denominator.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03sc_ubon_rd10_irrigation_cost_denominator.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03SD",
+      "program": "AW-G03",
+      "document": "docs/AW_G03SD_Coimbatore_Water_Efficiency_Vs_Yield.md",
+      "records": [
+        "docs/aw_g03sd_coimbatore_water_efficiency_vs_yield.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03sd_coimbatore_water_efficiency_vs_yield.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -69555,6 +69633,187 @@
         "actual_lcow"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01mk_lima_area_time_unit_discrepancy.json",
+      "blob": "a867a812cf4b16cf81734425b63ced73917b8b8d",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "site",
+        "standard_printed_l_year",
+        "hex_printed_l_year",
+        "numeric_hex_minus_sfc",
+        "peak_hex_l_m2_d",
+        "abstract_window",
+        "results_window",
+        "figure_axis",
+        "source_prose_unit",
+        "annual_integral",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02mm_basrah_runtime_day_denominator.json",
+      "blob": "4323e51f45883e0154de7b51e3d0902b48d5db80",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "aug18_l",
+        "aug18_h",
+        "mar7_ml",
+        "mar7_h",
+        "mar7_hour_rows_ml",
+        "conditional_aug_l_h",
+        "conditional_mar_l_h",
+        "actual_wall_kwh",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03mq_song_uptake_vs_desorption_area_rate.json",
+      "blob": "9f20db34b709315e4251cf42339459acade6d1e2",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "rh_pct",
+        "uptake_g_g",
+        "uptake_ratio",
+        "source_desorb_kg_m2_h",
+        "conditional_halfhour_kg_m2",
+        "actual_collected_kg_m2_h",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04lx_yucatan_condensate_acidity_scope.json",
+      "blob": "a4584af60e9801fb8f566363f73d344884b6fcc9",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "rate_ml_h",
+        "ec_us_cm",
+        "ph",
+        "conditional_h_activity_ratio",
+        "microbial_test",
+        "metal_panel",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03sc_ubon_rd10_irrigation_cost_denominator.json",
+      "blob": "f064c29992bb42243947c1af67e4558c43abd47e",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "crop",
+        "field_period",
+        "fi_mm",
+        "awd_mm",
+        "fi_yield_t_ha",
+        "awd_yield_t_ha",
+        "fi_cost_usd_ha",
+        "awd_cost_usd_ha",
+        "conditional_saved_l_ha",
+        "conditional_cost_usd_m3",
+        "local_setpoint",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03sd_coimbatore_water_efficiency_vs_yield.json",
+      "blob": "ea02f28277aec7c3c2ff3ded480c9a2c4ffe612c",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "seasons",
+        "t1_yield_kg_ha",
+        "t10_yield_kg_ha",
+        "t3_yield_kg_ha",
+        "t1_wue_kg_ha_mm",
+        "source_total_water_saving_pct",
+        "conditional_wue_implied_mm",
+        "metered_cumulative_mm",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -75209,7 +75468,25 @@
     "scripts/aw_g03sa_kharagpur_input_vs_consumption.test.mjs": "944f5900d12c33ddfe85b16932b6a4dd76727299",
     "docs/aw_g03sb_nepal_cultivar_and_governance_saving.json": "b125a7e59b4306d86db915e07fdb56b61293eaa1",
     "docs/AW_G03SB_Nepal_Cultivar_And_Governance_Saving.md": "26b7234ef48982a0094218a4ae29e5b46930f2b6",
-    "scripts/aw_g03sb_nepal_cultivar_and_governance_saving.test.mjs": "eed666d6f42b8fe5d3863f64fc2f1f3376b437ce"
+    "scripts/aw_g03sb_nepal_cultivar_and_governance_saving.test.mjs": "eed666d6f42b8fe5d3863f64fc2f1f3376b437ce",
+    "docs/aw_m01mk_lima_area_time_unit_discrepancy.json": "a867a812cf4b16cf81734425b63ced73917b8b8d",
+    "docs/AW_M01MK_Lima_Area_Time_Unit_Discrepancy.md": "33347858fe174a2f69e0377123d7267a65f19787",
+    "scripts/aw_m01mk_lima_area_time_unit_discrepancy.test.mjs": "a3d7c5ae260ab67a013497082b5059cddc03aa87",
+    "docs/aw_m02mm_basrah_runtime_day_denominator.json": "4323e51f45883e0154de7b51e3d0902b48d5db80",
+    "docs/AW_M02MM_Basrah_Runtime_Day_Denominator.md": "1a4737acd149fffcc065f1db17b1288597d90463",
+    "scripts/aw_m02mm_basrah_runtime_day_denominator.test.mjs": "347603a217de7dc631e4790289efb9beda910b51",
+    "docs/aw_m03mq_song_uptake_vs_desorption_area_rate.json": "9f20db34b709315e4251cf42339459acade6d1e2",
+    "docs/AW_M03MQ_Song_Uptake_Vs_Desorption_Area_Rate.md": "6c6c66bd604d3d610c677bffd88134fb73fd0062",
+    "scripts/aw_m03mq_song_uptake_vs_desorption_area_rate.test.mjs": "f8f54310f342a2b6f80f7ca06acacbe5daa48e62",
+    "docs/aw_m04lx_yucatan_condensate_acidity_scope.json": "a4584af60e9801fb8f566363f73d344884b6fcc9",
+    "docs/AW_M04LX_Yucatan_Condensate_Acidity_Scope.md": "e02ce39698e3253877c89e337be5f52ca9bd7c8c",
+    "scripts/aw_m04lx_yucatan_condensate_acidity_scope.test.mjs": "c0d9ca9bb620a67ee1aed061a4b5e8dd25950378",
+    "docs/aw_g03sc_ubon_rd10_irrigation_cost_denominator.json": "f064c29992bb42243947c1af67e4558c43abd47e",
+    "docs/AW_G03SC_Ubon_Rd10_Irrigation_Cost_Denominator.md": "642b1e842ca059d49ad0cc6b401084f050e84a16",
+    "scripts/aw_g03sc_ubon_rd10_irrigation_cost_denominator.test.mjs": "ecd2276545a9bd978a6b5c957025966037065103",
+    "docs/aw_g03sd_coimbatore_water_efficiency_vs_yield.json": "ea02f28277aec7c3c2ff3ded480c9a2c4ffe612c",
+    "docs/AW_G03SD_Coimbatore_Water_Efficiency_Vs_Yield.md": "61f8ebda006ff53d0d27c6ad2733f449a36b11e8",
+    "scripts/aw_g03sd_coimbatore_water_efficiency_vs_yield.test.mjs": "29c8fcb7313b8df942cd4b32e7642c84e88d2fe8"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -77436,6 +77713,19 @@
     "special_applied_agriculture": [
       "AW-G03SA",
       "AW-G03SB"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r318": {
+    "original_machine": [
+      "AW-M01MK",
+      "AW-M02MM",
+      "AW-M03MQ",
+      "AW-M04LX"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03SC",
+      "AW-G03SD"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
