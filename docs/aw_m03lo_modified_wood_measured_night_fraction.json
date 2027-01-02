@@ -1,0 +1,44 @@
+{
+  "id": "AW-M03LO",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Shiheng He, Jiaqi Su, Tianting Leng, Yujian Song and Jidong Dong (2026)",
+  "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13334611/",
+  "publisher": "Advanced Science13:e75248, Fig5d–f and supplementary S16",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-02 UTC / 2027-01-02 ICT",
+  "partition": "original_machine",
+  "day_cycles": 6,
+  "night_cycles": 6,
+  "day_ml": 2.896,
+  "night_ml": 4.757,
+  "total_ml": 7.653,
+  "source_l_kg_day": 2.631,
+  "conditional_sorbent_g": 2.9087799315849487,
+  "night_share": 0.6215863060237815,
+  "scaled_masses_g": [
+    5.914,
+    14.571
+  ],
+  "scaled_water_ml": [
+    15.888,
+    40.331
+  ],
+  "scaled_l_kg_day": [
+    2.6865065945214748,
+    2.767895134170613
+  ],
+  "quality_analytes_reported": [
+    "K",
+    "Na",
+    "Mg",
+    "Ca"
+  ],
+  "validated_complete_quality": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

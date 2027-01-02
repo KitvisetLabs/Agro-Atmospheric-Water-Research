@@ -1,0 +1,31 @@
+{
+  "id": "AW-M04KV",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "D. J. Jacob, J. M. Waldman, J. W. Munger and M. R. Hoffmann (1982)",
+  "source": "https://authors.library.caltech.edu/records/5btvd-n9130",
+  "publisher": "Caltech author metadata DOI10.1080/02786828308958621, abstract",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-02 UTC / 2027-01-02 ICT",
+  "partition": "original_machine",
+  "source_site_groups": [
+    "California urban",
+    "California rural",
+    "Albany NY"
+  ],
+  "source_observation": "rural fog ionic enrichment and evaporation effects; site values unavailable",
+  "source_ionic_concentrations": null,
+  "synthetic_initial_water_l": 5,
+  "synthetic_remaining_water_l": 2,
+  "synthetic_retained_solute_mg": 10,
+  "synthetic_initial_mg_l": 2,
+  "synthetic_final_mg_l": 5,
+  "synthetic_factor": 2.5,
+  "synthetic_solute_retention_assumed": true,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

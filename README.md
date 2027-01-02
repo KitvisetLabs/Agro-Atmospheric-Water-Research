@@ -3020,3 +3020,12 @@ Four original machine source packets and two additional agricultural service pac
 - [AW-M04KU](docs/AW_M04KU_Monduver_Dry_Deposition_Sample_Boundary.md) — original_machine; Atmospheric Research 258:105636 DOI10.1016/j.atmosres.2021.105636, abstract/section snippets; accepted null.
 - [AW-G03PW](docs/AW_G03PW_Rice_Monsoon_Arsenic_Release_Area_Scope.md) — special_applied_agriculture; Nature Geoscience 3:53–59 DOI10.1038/ngeo723 abstract; author synthesis ETH https://www.research-collection.ethz.ch/bitstreams/0bdf8494-c3ad-4b1d-859b-c280d7287667/download#page=4; accepted null.
 - [AW-G03PX](docs/AW_G03PX_Pangola_Matao_Rainfall_Interannual_Scope.md) — special_applied_agriculture; Pesquisa Agropecuária Brasileira Série Zootecnia7:17–21, Quadro1–2 p18 visually verified; accepted null.
+
+### R290 — independent machine and applied agricultural source gates
+Four original machine source packets and two additional agricultural service packets; separate evidence and acceptance null. R163/R226 corrections, G03EK, owner ethics links and all historical discrepancy holds retained (including R289 access-date correction and adaptive MOF relative denominator). New Salagnac strict/inclusive threshold ambiguity and rounded correlation retained. Owner grand strategy crosslinks and actual water quality/demand/rights/lifecycle-cost gates preserved.
+- [AW-M01LI](docs/AW_M01LI_Salagnac_Final_Report_Threshold_Scope.md) — original_machine; Evaluation of the Fog Collection Potential on the Salagnac Plateau, Water Production section; accepted null.
+- [AW-M02LK](docs/AW_M02LK_Storage_Cooling_Thermal_Load_Scope.md) — original_machine; US12246283B2, storage tank example and cooling compartment; accepted null.
+- [AW-M03LO](docs/AW_M03LO_Modified_Wood_Measured_Night_Fraction.md) — original_machine; Advanced Science13:e75248, Fig5d–f and supplementary S16; accepted null.
+- [AW-M04KV](docs/AW_M04KV_Urban_Rural_Fog_Evaporation_Boundary.md) — original_machine; Caltech author metadata DOI10.1080/02786828308958621, abstract; accepted null.
+- [AW-G03PY](docs/AW_G03PY_Rice_Bund_Water_Vs_Arsenic_Reduction.md) — special_applied_agriculture; Environmental Science & Technology48:9632–9640 DOI10.1021/es500338u source abstract; accepted null.
+- [AW-G03PZ](docs/AW_G03PZ_Pangola_Seasonal_Rain_And_Foliar_Volume_Scope.md) — special_applied_agriculture; Kasetsart University original publication PDF, methods and Figure1, study Nov2553–May2554; accepted null.
