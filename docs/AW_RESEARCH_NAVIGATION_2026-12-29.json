@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "e01dde749b2229ffeddb9a5eae2855e49759676a",
-  "coverage": "1761 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "0252c2c541a5187eb5cc13f135c3437a30b9e4ef",
+  "coverage": "1767 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -22033,6 +22033,84 @@
       ],
       "scripts": [
         "scripts/aw_g03qn_martinique_pangola_irrigated_stocking_rainfall.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01LQ",
+      "program": "AW-M01",
+      "document": "docs/AW_M01LQ_Cerro_Grande_Upper_Annual_Capture_Scope.md",
+      "records": [
+        "docs/aw_m01lq_cerro_grande_upper_annual_capture_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01lq_cerro_grande_upper_annual_capture_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02LS",
+      "program": "AW-M02",
+      "document": "docs/AW_M02LS_Hybrid_Patent_Waste_Heat_Comparator_Boundary.md",
+      "records": [
+        "docs/aw_m02ls_hybrid_patent_waste_heat_comparator_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02ls_hybrid_patent_waste_heat_comparator_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03LW",
+      "program": "AW-M03",
+      "document": "docs/AW_M03LW_Mof_Desorption_Pressure_Scope.md",
+      "records": [
+        "docs/aw_m03lw_mof_desorption_pressure_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03lw_mof_desorption_pressure_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04LD",
+      "program": "AW-M04",
+      "document": "docs/AW_M04LD_Unifor_Mpn_And_Projected_Savings_Boundary.md",
+      "records": [
+        "docs/aw_m04ld_unifor_mpn_and_projected_savings_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04ld_unifor_mpn_and_projected_savings_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03QO",
+      "program": "AW-G03",
+      "document": "docs/AW_G03QO_Faisalabad_Rice_Wue_Inverse_Boundary.md",
+      "records": [
+        "docs/aw_g03qo_faisalabad_rice_wue_inverse_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03qo_faisalabad_rice_wue_inverse_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03QP",
+      "program": "AW-G03",
+      "document": "docs/AW_G03QP_Cauca_Pangola_Seasonal_Mean_Scope.md",
+      "records": [
+        "docs/aw_g03qp_cauca_pangola_seasonal_mean_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03qp_cauca_pangola_seasonal_mean_scope.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -64214,6 +64292,195 @@
         "actual_lcow"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01lq_cerro_grande_upper_annual_capture_scope.json",
+      "blob": "a76c8770be7dff70edbaa236db63420db2903842",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "collectors",
+        "mesh_m2",
+        "upper_year_l",
+        "conditional_calendar_days",
+        "conditional_upper_daily_l_m2",
+        "addition_m2",
+        "addition_expected_year_l_gt",
+        "addition_expected_daily_l_m2_gt",
+        "addition_overlap_unknown",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02ls_hybrid_patent_waste_heat_comparator_boundary.json",
+      "blob": "ac2517b8cd27c4140cbbb54af4a392d521c2519c",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "source_published",
+        "temperature_c",
+        "rh_pct",
+        "conventional_l_day",
+        "hybrid_l_day",
+        "conventional_compressor_w",
+        "hybrid_compressor_w",
+        "reported_conventional_kwh_l",
+        "reported_hybrid_kwh_l",
+        "conditional_conventional_kwh_l",
+        "conditional_hybrid_kwh_l",
+        "reported_tariff_cents_kwh",
+        "heater_waste_heat",
+        "whole_energy",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03lw_mof_desorption_pressure_scope.json",
+      "blob": "9121a44be5ac7bd74ccbd292371148081867ce92",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "low_temp_c",
+        "other_temp_c",
+        "low_saturation_kpa",
+        "other_saturation_kpa",
+        "pressure_ratio",
+        "reported_jinan_efficiency_gain_pct",
+        "reported_average_gain_pct_approx",
+        "whole_energy",
+        "ion_detection_limits",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04ld_unifor_mpn_and_projected_savings_boundary.json",
+      "blob": "1549d120df8a032a8f0771666eb576ef0bbb7549",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "sample_mL",
+        "positive_total_coliform_mpn",
+        "positive_ecoli_mpn",
+        "source_points",
+        "actual_replicate_count",
+        "projected_m3_day",
+        "working_days_month",
+        "projected_month_m3",
+        "projected_tariff_brl_m3",
+        "projected_month_brl",
+        "realized_saving",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03qo_faisalabad_rice_wue_inverse_boundary.json",
+      "blob": "6b1353adedb1238315dd541b98ba005d734356ac",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "cf_wue_gain_pct",
+        "conditional_inverse_water_per_kg_reduction_pct",
+        "season_year",
+        "actual_crop_water_l",
+        "source_field_meter",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03qp_cauca_pangola_seasonal_mean_scope.json",
+      "blob": "3ad167990bfe97cd11b49dda71183234bf401260",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "dry_dm_kg_ha",
+        "wet_dm_kg_ha",
+        "dry_fresh_kg_ha",
+        "wet_fresh_kg_ha",
+        "source_mean_dm_pct",
+        "conditional_dm_ratio_pct",
+        "wet_dry_dm_ratio",
+        "cut_ages",
+        "actual_irrigation_l",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -69508,7 +69775,25 @@
     "scripts/aw_g03qm_pakistan_basmati_water_productivity_denominator.test.mjs": "f561bb24afd988cf15ab916cc1062494bf7f595c",
     "docs/aw_g03qn_martinique_pangola_irrigated_stocking_rainfall.json": "c1e2a94178614ff003ec8e9f83fa73449302c136",
     "docs/AW_G03QN_Martinique_Pangola_Irrigated_Stocking_Rainfall.md": "f939aa2644fd9eb5d1333cfa3f1172020a14a617",
-    "scripts/aw_g03qn_martinique_pangola_irrigated_stocking_rainfall.test.mjs": "a81a31dec07d5bc27da65eacecf415c16b06d22c"
+    "scripts/aw_g03qn_martinique_pangola_irrigated_stocking_rainfall.test.mjs": "a81a31dec07d5bc27da65eacecf415c16b06d22c",
+    "docs/aw_m01lq_cerro_grande_upper_annual_capture_scope.json": "a76c8770be7dff70edbaa236db63420db2903842",
+    "docs/AW_M01LQ_Cerro_Grande_Upper_Annual_Capture_Scope.md": "37d3d829f765c928e875abce4e63a1f3fad376c2",
+    "scripts/aw_m01lq_cerro_grande_upper_annual_capture_scope.test.mjs": "ee3fa312e427d71532e7b1824e79be64cc754296",
+    "docs/aw_m02ls_hybrid_patent_waste_heat_comparator_boundary.json": "ac2517b8cd27c4140cbbb54af4a392d521c2519c",
+    "docs/AW_M02LS_Hybrid_Patent_Waste_Heat_Comparator_Boundary.md": "7bbe8ef5b35c1183e02c178e7eb7fe91f1213c53",
+    "scripts/aw_m02ls_hybrid_patent_waste_heat_comparator_boundary.test.mjs": "9a95875981ce93a92d8cc88e81702efc10dba2ee",
+    "docs/aw_m03lw_mof_desorption_pressure_scope.json": "9121a44be5ac7bd74ccbd292371148081867ce92",
+    "docs/AW_M03LW_Mof_Desorption_Pressure_Scope.md": "3607dbad3c20947f200066f3eb46042cd9ba104b",
+    "scripts/aw_m03lw_mof_desorption_pressure_scope.test.mjs": "90fccddc46862f55fad90094eb608cfe8d94a2e9",
+    "docs/aw_m04ld_unifor_mpn_and_projected_savings_boundary.json": "1549d120df8a032a8f0771666eb576ef0bbb7549",
+    "docs/AW_M04LD_Unifor_Mpn_And_Projected_Savings_Boundary.md": "a974bbe8d1537415f9d9957c93d0b2f100299985",
+    "scripts/aw_m04ld_unifor_mpn_and_projected_savings_boundary.test.mjs": "b756c78537bad65153cb36a1ac3d11fc5f5e55f4",
+    "docs/aw_g03qo_faisalabad_rice_wue_inverse_boundary.json": "6b1353adedb1238315dd541b98ba005d734356ac",
+    "docs/AW_G03QO_Faisalabad_Rice_Wue_Inverse_Boundary.md": "d3de4ad2e583898d7d26d69f163147a6bd7cf562",
+    "scripts/aw_g03qo_faisalabad_rice_wue_inverse_boundary.test.mjs": "f6470e0420085e5fff72ad20c6ad17ee758499c5",
+    "docs/aw_g03qp_cauca_pangola_seasonal_mean_scope.json": "3ad167990bfe97cd11b49dda71183234bf401260",
+    "docs/AW_G03QP_Cauca_Pangola_Seasonal_Mean_Scope.md": "35cba32ac524d492919e16e21a6c4b0ec712cc8e",
+    "scripts/aw_g03qp_cauca_pangola_seasonal_mean_scope.test.mjs": "dd298a9ff7eeec267646af36dc827db9676eb83a"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -71475,6 +71760,19 @@
     "special_applied_agriculture": [
       "AW-G03QM",
       "AW-G03QN"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r298": {
+    "original_machine": [
+      "AW-M01LQ",
+      "AW-M02LS",
+      "AW-M03LW",
+      "AW-M04LD"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03QO",
+      "AW-G03QP"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
