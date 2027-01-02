@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "600545e87a83ded54261fe9cac23459febdc7775",
-  "coverage": "1791 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "dfc276ca7476ea5020bd3e637dd55ef7b723f3fc",
+  "coverage": "1797 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -22423,6 +22423,84 @@
       ],
       "scripts": [
         "scripts/aw_g03qx_guadeloupe_pangola_irrigated_seasonal_biomass.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01LV",
+      "program": "AW-M01",
+      "document": "docs/AW_M01LV_Falda_Verde_Calendar_Capture_And_Date_Hold.md",
+      "records": [
+        "docs/aw_m01lv_falda_verde_calendar_capture_and_date_hold.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01lv_falda_verde_calendar_capture_and_date_hold.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02LX",
+      "program": "AW-M02",
+      "document": "docs/AW_M02LX_Its_Cfd_Power_Energy_Unit_Ambiguity.md",
+      "records": [
+        "docs/aw_m02lx_its_cfd_power_energy_unit_ambiguity.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02lx_its_cfd_power_energy_unit_ambiguity.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03MB",
+      "program": "AW-M03",
+      "document": "docs/AW_M03MB_Gyroid_Desorption_Energy_Not_Wall_Energy.md",
+      "records": [
+        "docs/aw_m03mb_gyroid_desorption_energy_not_wall_energy.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03mb_gyroid_desorption_energy_not_wall_energy.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04LI",
+      "program": "AW-M04",
+      "document": "docs/AW_M04LI_Eca_Storage_Biofilm_Label_And_Time_Scope.md",
+      "records": [
+        "docs/aw_m04li_eca_storage_biofilm_label_and_time_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04li_eca_storage_biofilm_label_and_time_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03QY",
+      "program": "AW-G03",
+      "document": "docs/AW_G03QY_Bangladesh_Rice_Water_Denominator_Reconciliation.md",
+      "records": [
+        "docs/aw_g03qy_bangladesh_rice_water_denominator_reconciliation.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03qy_bangladesh_rice_water_denominator_reconciliation.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03QZ",
+      "program": "AW-G03",
+      "document": "docs/AW_G03QZ_Guatemala_Pangola_Weed_Control_Water_Confounder.md",
+      "records": [
+        "docs/aw_g03qz_guatemala_pangola_weed_control_water_confounder.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03qz_guatemala_pangola_weed_control_water_confounder.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -65568,6 +65646,205 @@
         "actual_lcow"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01lv_falda_verde_calendar_capture_and_date_hold.json",
+      "blob": "60cebf36b55d4753727ea5dc2fc7931a31bafe3e",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "doi",
+        "period",
+        "calendar_months",
+        "positive_months",
+        "table_dash_months",
+        "prose_no_collection_months",
+        "reported_nonzero_sum_l",
+        "conditional_mean_all_months_l",
+        "positive_month_mean_l",
+        "reported_mean_l_m2_month",
+        "conditional_implied_area_m2",
+        "actual_active_mesh_area_m2",
+        "date_hold",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02lx_its_cfd_power_energy_unit_ambiguity.json",
+      "blob": "da1772244a3ef5efb4cdf0d03cd0fac8c0e04ea4",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "simulated_rate_ml_h",
+        "simulation_hours",
+        "source_printed_power",
+        "conditional_modeled_l",
+        "conditional_if_kw_continuous_sec",
+        "conditional_if_kwh_total_sec",
+        "source_mass_balance_error_pct",
+        "measured_water_l",
+        "wall_energy_kwh",
+        "unit_hold",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03mb_gyroid_desorption_energy_not_wall_energy.json",
+      "blob": "78db2a8ec81c21d383718b621cd8afb00982d0d6",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "publisher_url",
+        "uptake_g_g",
+        "rh_pct",
+        "reported_desorption_kj_kg",
+        "conditional_desorption_kwh_kg",
+        "reported_production_kg_kg_day",
+        "conditional_uptake_equivalents",
+        "desorption_rate_kg_m2_s",
+        "conditional_desorption_rate_kg_m2_hour",
+        "wall_energy_verified",
+        "qualified_liquid_verified",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04li_eca_storage_biofilm_label_and_time_scope.json",
+      "blob": "68cb5ba201a249a01773a665710fff558e386b26",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "storage_l_each",
+        "chemistry_days",
+        "biofilm_visual_day",
+        "table_ac_ec_us_cm",
+        "table_ac_tds_mg_l",
+        "table_ac_ph",
+        "conditional_ec_increase_pct",
+        "conditional_tds_increase_pct",
+        "ph_delta",
+        "lab_microbiological_characterization",
+        "footnote_status",
+        "ec_figure_unit_status",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03qy_bangladesh_rice_water_denominator_reconciliation.json",
+      "blob": "0afed6afef7312768611b7584fe88e90b434a12c",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "kurigram_table_water_mm",
+        "pirgonj_table_water_mm",
+        "kurigram_source_rain_mm",
+        "pirgonj_source_rain_mm",
+        "reported_prose_saving_pct",
+        "conditional_table_reduction_pct",
+        "conditional_difference_l_rai",
+        "water_denominator_hold",
+        "actual_local_water",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03qz_guatemala_pangola_weed_control_water_confounder.json",
+      "blob": "af9ff3b98c43ab14b5af5047806596c501fdcb9a",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "study_duration_days",
+        "initial_dm_t_ha",
+        "manual_weed_control_dm_t_ha",
+        "untreated_dm_t_ha",
+        "conditional_manual_minus_control_t_ha",
+        "conditional_relative_gain",
+        "conditional_manual_minus_control_kg_rai",
+        "site_rainfall_annual_mm_range",
+        "reported_rainy_months",
+        "calendar_may_dec_months",
+        "actual_metered_irrigation",
+        "water_only_effect",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -70952,7 +71229,25 @@
     "scripts/aw_g03qw_laos_rice_awd_range_pairing_boundary.test.mjs": "8a4f3bbaa69208b16f9f398cf5238e12d89932c4",
     "docs/aw_g03qx_guadeloupe_pangola_irrigated_seasonal_biomass.json": "72ebab6eb77130912524a9f85a815a4d39f769ae",
     "docs/AW_G03QX_Guadeloupe_Pangola_Irrigated_Seasonal_Biomass.md": "62ce63d662c84c1e8adeced95de87356e2063ad7",
-    "scripts/aw_g03qx_guadeloupe_pangola_irrigated_seasonal_biomass.test.mjs": "0ea860ef8a8233c071249ef1f057f452c07d0710"
+    "scripts/aw_g03qx_guadeloupe_pangola_irrigated_seasonal_biomass.test.mjs": "0ea860ef8a8233c071249ef1f057f452c07d0710",
+    "docs/aw_m01lv_falda_verde_calendar_capture_and_date_hold.json": "60cebf36b55d4753727ea5dc2fc7931a31bafe3e",
+    "docs/AW_M01LV_Falda_Verde_Calendar_Capture_And_Date_Hold.md": "c6ba7132cea498c529d13097ae9318a23463608c",
+    "scripts/aw_m01lv_falda_verde_calendar_capture_and_date_hold.test.mjs": "a30e14f5a3a9b7d7b41592737a6b3cde4cdee93e",
+    "docs/aw_m02lx_its_cfd_power_energy_unit_ambiguity.json": "da1772244a3ef5efb4cdf0d03cd0fac8c0e04ea4",
+    "docs/AW_M02LX_Its_Cfd_Power_Energy_Unit_Ambiguity.md": "03b10d7f39af2ee84aac4324eae9dfbd57779626",
+    "scripts/aw_m02lx_its_cfd_power_energy_unit_ambiguity.test.mjs": "79dd36d01aa4ccaabd522cc9de596be6877e77a7",
+    "docs/aw_m03mb_gyroid_desorption_energy_not_wall_energy.json": "78db2a8ec81c21d383718b621cd8afb00982d0d6",
+    "docs/AW_M03MB_Gyroid_Desorption_Energy_Not_Wall_Energy.md": "19d85248c6f139fe776785217f106fabe2d65bed",
+    "scripts/aw_m03mb_gyroid_desorption_energy_not_wall_energy.test.mjs": "7cf62479933f32c2655d8942219a8f89f439209c",
+    "docs/aw_m04li_eca_storage_biofilm_label_and_time_scope.json": "68cb5ba201a249a01773a665710fff558e386b26",
+    "docs/AW_M04LI_Eca_Storage_Biofilm_Label_And_Time_Scope.md": "f305bdb3dc5a7d2dc39002969bcb9670a83ebd33",
+    "scripts/aw_m04li_eca_storage_biofilm_label_and_time_scope.test.mjs": "d5187f094f5183a12e03f2e35a2dd19bb74e3b44",
+    "docs/aw_g03qy_bangladesh_rice_water_denominator_reconciliation.json": "0afed6afef7312768611b7584fe88e90b434a12c",
+    "docs/AW_G03QY_Bangladesh_Rice_Water_Denominator_Reconciliation.md": "e4a2e3360c0da072246a879f1532193e60da0f71",
+    "scripts/aw_g03qy_bangladesh_rice_water_denominator_reconciliation.test.mjs": "0013387e15ba8be2310634e6f871a408517a1533",
+    "docs/aw_g03qz_guatemala_pangola_weed_control_water_confounder.json": "af9ff3b98c43ab14b5af5047806596c501fdcb9a",
+    "docs/AW_G03QZ_Guatemala_Pangola_Weed_Control_Water_Confounder.md": "59e67056376e04ba811b2fe41082f254fcc3a165",
+    "scripts/aw_g03qz_guatemala_pangola_weed_control_water_confounder.test.mjs": "47953447e0e8d8d292f455ad92318eaa6a9e9974"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -72984,6 +73279,19 @@
     "special_applied_agriculture": [
       "AW-G03QW",
       "AW-G03QX"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r303": {
+    "original_machine": [
+      "AW-M01LV",
+      "AW-M02LX",
+      "AW-M03MB",
+      "AW-M04LI"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03QY",
+      "AW-G03QZ"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
