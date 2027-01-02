@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "c15c3984f04aa448ec76716a9011cfabc0e47b67",
-  "coverage": "1851 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "8cf1576e8c5ff34dfc27b6743f2d3225d431c5cb",
+  "coverage": "1857 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -23203,6 +23203,84 @@
       ],
       "scripts": [
         "scripts/aw_g03rr_uganda_rice_variety_yield_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01MF",
+      "program": "AW-M01",
+      "document": "docs/AW_M01MF_Armendariz_Peak_Scale_Boundary.md",
+      "records": [
+        "docs/aw_m01mf_armendariz_peak_scale_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01mf_armendariz_peak_scale_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02MH",
+      "program": "AW-M02",
+      "document": "docs/AW_M02MH_Honggoputra_Peak_Target_Boundary.md",
+      "records": [
+        "docs/aw_m02mh_honggoputra_peak_target_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02mh_honggoputra_peak_target_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03ML",
+      "program": "AW-M03",
+      "document": "docs/AW_M03ML_Chen_Pv_Water_Coproduct_Boundary.md",
+      "records": [
+        "docs/aw_m03ml_chen_pv_water_coproduct_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03ml_chen_pv_water_coproduct_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04LS",
+      "program": "AW-M04",
+      "document": "docs/AW_M04LS_Darmawan_Ro_Quality_Denominator.md",
+      "records": [
+        "docs/aw_m04ls_darmawan_ro_quality_denominator.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04ls_darmawan_ro_quality_denominator.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03RS",
+      "program": "AW-G03",
+      "document": "docs/AW_G03RS_Tanzania_Rice_Saving_Sign_Audit.md",
+      "records": [
+        "docs/aw_g03rs_tanzania_rice_saving_sign_audit.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03rs_tanzania_rice_saving_sign_audit.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03RT",
+      "program": "AW-G03",
+      "document": "docs/AW_G03RT_Pangola_Flume_Reliability_Scope.md",
+      "records": [
+        "docs/aw_g03rt_pangola_flume_reliability_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03rt_pangola_flume_reliability_scope.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -68226,6 +68304,195 @@
         "actual_lcow"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01mf_armendariz_peak_scale_boundary.json",
+      "blob": "fdc9566144c2f55d82d24ba5243c3383620bc868",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "test_months",
+        "referred_volume_ml_per_design",
+        "max_prototype3_ml_day",
+        "example_area_m2",
+        "example_l_m2_day",
+        "conditional_example_l_day",
+        "actual_scaled_water_l",
+        "peak_collector_area_m2",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02mh_honggoputra_peak_target_boundary.json",
+      "blob": "4e5b7dd9d664a760f4774ebf7736e9c231626d67",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "max_test_ml",
+        "test_hours",
+        "target_l_day",
+        "conditional_peak_ml_h",
+        "conditional_peak_l_day",
+        "conditional_target_fraction",
+        "actual_sustained_output",
+        "matched_wall_kwh",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03ml_chen_pv_water_coproduct_boundary.json",
+      "blob": "d3b90ea78a5306b67fa7864f8724e24737d6fdaf",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "reported_water_ml_m2_day",
+        "water_l_m2_day",
+        "daylight_mean_irradiance_w_m2",
+        "night_mean_rh_pct",
+        "thermal_eff_pct",
+        "electric_eff_pct",
+        "conditional_eff_sum_pct",
+        "actual_joint_efficiency",
+        "daylight_duration_h",
+        "qualified_water_l",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04ls_darmawan_ro_quality_denominator.json",
+      "blob": "70b06a46b5c993254000be793bbcc2287992a38f",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "turbidity_before_ntu",
+        "turbidity_after_ntu",
+        "turbidity_change_pct",
+        "nitrate_before_mg_l",
+        "nitrate_after_mg_l",
+        "nitrate_change_pct",
+        "coliform_before_cfu_100ml",
+        "coliform_after_cfu_100ml",
+        "log_reduction",
+        "sample_n",
+        "water_recovery_fraction",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03rs_tanzania_rice_saving_sign_audit.json",
+      "blob": "aaf1ae1d120489b94d7e50db1843ab357141e88f",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "awd_n60_l_pot",
+        "cf_n60_l_pot",
+        "reported_n60_saving_pct",
+        "computed_n60_saving_pct",
+        "awd_n150_l_pot",
+        "cf_n150_l_pot",
+        "reported_n150_saving_pct",
+        "computed_n150_saving_pct",
+        "field_transfer",
+        "verified_sign_correction",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03rt_pangola_flume_reliability_scope.json",
+      "blob": "2100ead795cdf31460fa169b00256b32a29bc5b8",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "pangola_runs",
+        "reliable_pangola_runs",
+        "valid_fraction",
+        "reported_height_m",
+        "reported_height_cm",
+        "reported_cover_pct",
+        "reported_manning_n",
+        "reported_retardance",
+        "field_coefficient",
+        "irrigation_requirement",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -73790,7 +74057,25 @@
     "scripts/aw_g03rq_ghana_rice_sensor_rank_boundary.test.mjs": "575249a94d2588dd13837c8fda9cbe922bff4a81",
     "docs/aw_g03rr_uganda_rice_variety_yield_scope.json": "ed59c659d961f8df8ef9bde1dd91d5ed8422b335",
     "docs/AW_G03RR_Uganda_Rice_Variety_Yield_Scope.md": "9fd1bf2510c1ed518a1663fea083424a01f7c0d8",
-    "scripts/aw_g03rr_uganda_rice_variety_yield_scope.test.mjs": "2bc909ee0553f8733f26ea6d5963acca61b528ee"
+    "scripts/aw_g03rr_uganda_rice_variety_yield_scope.test.mjs": "2bc909ee0553f8733f26ea6d5963acca61b528ee",
+    "docs/aw_m01mf_armendariz_peak_scale_boundary.json": "fdc9566144c2f55d82d24ba5243c3383620bc868",
+    "docs/AW_M01MF_Armendariz_Peak_Scale_Boundary.md": "39f9be19f65de95c2cd450f17b21d243d687924e",
+    "scripts/aw_m01mf_armendariz_peak_scale_boundary.test.mjs": "0f7853fc7271b7c7c70da8a50d8b26ad79406f16",
+    "docs/aw_m02mh_honggoputra_peak_target_boundary.json": "4e5b7dd9d664a760f4774ebf7736e9c231626d67",
+    "docs/AW_M02MH_Honggoputra_Peak_Target_Boundary.md": "bb43d5aa7ccd6b1f3f91b6fe07ad015462d83546",
+    "scripts/aw_m02mh_honggoputra_peak_target_boundary.test.mjs": "7760450c45e84010ab4dea330e8aa2c35cf2b0db",
+    "docs/aw_m03ml_chen_pv_water_coproduct_boundary.json": "d3b90ea78a5306b67fa7864f8724e24737d6fdaf",
+    "docs/AW_M03ML_Chen_Pv_Water_Coproduct_Boundary.md": "fb4d78044e8b429da621126b94bb17463217a809",
+    "scripts/aw_m03ml_chen_pv_water_coproduct_boundary.test.mjs": "24686d01a168b4ea6d3e1afd6745cad2e27720c5",
+    "docs/aw_m04ls_darmawan_ro_quality_denominator.json": "70b06a46b5c993254000be793bbcc2287992a38f",
+    "docs/AW_M04LS_Darmawan_Ro_Quality_Denominator.md": "baa0d031364af4a8fd2cd38f4f6b3a2edbae83c5",
+    "scripts/aw_m04ls_darmawan_ro_quality_denominator.test.mjs": "ca4c926ba5b8f5365af95820c039aeee6200c932",
+    "docs/aw_g03rs_tanzania_rice_saving_sign_audit.json": "aaf1ae1d120489b94d7e50db1843ab357141e88f",
+    "docs/AW_G03RS_Tanzania_Rice_Saving_Sign_Audit.md": "e33fc580a418da0b6073074760262919076d7320",
+    "scripts/aw_g03rs_tanzania_rice_saving_sign_audit.test.mjs": "3fbf70f9670d227285561fc7605e552cb235376e",
+    "docs/aw_g03rt_pangola_flume_reliability_scope.json": "2100ead795cdf31460fa169b00256b32a29bc5b8",
+    "docs/AW_G03RT_Pangola_Flume_Reliability_Scope.md": "8c9e4125fb76dc22909478df6f8728be8248f00b",
+    "scripts/aw_g03rt_pangola_flume_reliability_scope.test.mjs": "e98a76143cc9c9ab151fc79a77a4fd141d759419"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -75952,6 +76237,19 @@
     "special_applied_agriculture": [
       "AW-G03RQ",
       "AW-G03RR"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r313": {
+    "original_machine": [
+      "AW-M01MF",
+      "AW-M02MH",
+      "AW-M03ML",
+      "AW-M04LS"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03RS",
+      "AW-G03RT"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
