@@ -3460,3 +3460,12 @@ Four original machine source packets and two additional agricultural service pac
 - [AW-M04LP](docs/AW_M04LP_Mato_Grosso_EC_Denominator.md) — original_machine; RCT11 (2025), Figure1 and Table1; accepted null.
 - [AW-G03RM](docs/AW_G03RM_Loaiza_Rice_Season_Rank_Reversal.md) — special_applied_agriculture; Agriculture Ecosystems & Environment360,108787 DOI10.1016/j.agee.2023.108787, §3.2, Fig2, §4.1; accepted null.
 - [AW-G03RN](docs/AW_G03RN_Nakhon_Phanom_Pangola_Group_Denominator.md) — special_applied_agriculture; NRCT-hosted knowledge-transfer final project report, pp60–62 and p122–123 Tables5.20–5.21; accepted null.
+
+### R311 — independent machine and applied agricultural source gates
+Four original machine source packets and two additional agricultural service packets; separate evidence and acceptance null. R163/R226 corrections, G03EK, owner ethics links and all historical discrepancy holds retained including R310. G1/G2/G4 ownership and actual qualified water/demand/lifecycle cost gates preserved.
+- [AW-M01MD](docs/AW_M01MD_Cerro_Campana_Calendar_Hold.md) — original_machine; Universidad Privada del Norte thesis abstract; accepted null.
+- [AW-M02MF](docs/AW_M02MF_Pmu_Early_Test_Cost_Boundary.md) — original_machine; PMU senior design report, §5.4.1 and Table 11; accepted null.
+- [AW-M03MJ](docs/AW_M03MJ_Ademola_Modeled_Vapor_Arithmetic.md) — original_machine; CSME Congress paper §4.1 pp.6–7; accepted null.
+- [AW-M04LQ](docs/AW_M04LQ_Panzo_Condensate_Age_Scope.md) — original_machine; UNILAB monograph Portuguese abstract and §5.3; accepted null.
+- [AW-G03RO](docs/AW_G03RO_Burkina_Rice_Season_Baseline.md) — special_applied_agriculture; Agricultural Water Management DOI 10.1016/j.agwat.2024.109096; accepted null.
+- [AW-G03RP](docs/AW_G03RP_Digit_Grass_Density_Hydrology.md) — special_applied_agriculture; Grass and Forage Science DOI 10.1111/gfs.12409, publisher abstract; accepted null.

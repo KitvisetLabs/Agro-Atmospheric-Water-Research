@@ -1,0 +1,37 @@
+{
+  "id": "AW-G03RP",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Suzanne P. Boschma, Sean R. Murphy and Steven Harden (2019)",
+  "source": "https://onlinelibrary.wiley.com/doi/10.1111/gfs.12409",
+  "publisher": "Grass and Forage Science DOI 10.1111/gfs.12409, publisher abstract",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-02 UTC / 2027-01-02 ICT",
+  "partition": "special_applied_agriculture",
+  "densities_plants_m2": [
+    0,
+    1,
+    4,
+    9,
+    16
+  ],
+  "comparison_years": 2,
+  "third_year_best_density": 4,
+  "compromise_density": [
+    4,
+    9
+  ],
+  "conditional_plants_rai": [
+    6400,
+    14400
+  ],
+  "rai_m2": 1600,
+  "actual_pangola_identity": null,
+  "water_volume_l": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}
