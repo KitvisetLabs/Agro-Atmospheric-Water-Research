@@ -1,0 +1,30 @@
+{
+  "id": "AW-M03LU",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Chen et al. (2023)",
+  "source": "https://bpb-us-e1.wpmucdn.com/blog.umd.edu/dist/7/477/files/2023/03/1-s2.0-S2211285523002082-main.pdf#page=1",
+  "publisher": "Nano Energy DOI 10.1016/j.nanoen.2023.108371 author-hosted publisher PDF",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-02 UTC / 2027-01-02 ICT",
+  "partition": "original_machine",
+  "arid_yield_g_g_day": 1.24,
+  "nonarid_yield_g_g_day": 2.83,
+  "conditional_yield_ratio": 2.282258064516129,
+  "lab_uptake_g_g_over": 6.7,
+  "lab_rh_percent": 90,
+  "lab_release_percent": 95,
+  "nonarid_rh_range": [
+    30,
+    60
+  ],
+  "arid_rh_percent": 30,
+  "actual_recovery_ratio": null,
+  "pangola_material": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

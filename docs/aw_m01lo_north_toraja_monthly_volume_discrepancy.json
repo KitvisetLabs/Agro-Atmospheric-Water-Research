@@ -1,0 +1,48 @@
+{
+  "id": "AW-M01LO",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Ambali and Lolo (2019 field data)",
+  "source": "https://journals.ukitoraja.ac.id/index.php/dynamicsaint/article/download/884/704",
+  "publisher": "Dynamicsaint Vol4 No2 Tables 1–4 and abstract",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-02 UTC / 2027-01-02 ICT",
+  "partition": "original_machine",
+  "collector_m2": 4,
+  "abstract_monthly_ml": [
+    1410,
+    2560,
+    3750
+  ],
+  "table_monthly_ml": [
+    1410,
+    2680,
+    3630
+  ],
+  "calendar_days": [
+    26,
+    31,
+    31
+  ],
+  "rainfree_days": [
+    14,
+    23,
+    28
+  ],
+  "total_ml_both": 7720,
+  "monthly_residual_table_minus_abstract": [
+    0,
+    120,
+    -120
+  ],
+  "conditional_known_calendar_ml_day": 87.72727272727273,
+  "conditional_known_rainfree_ml_day": 118.76923076923077,
+  "weekly_total_ml": 7720,
+  "actual_rainy_day_mixed_water": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

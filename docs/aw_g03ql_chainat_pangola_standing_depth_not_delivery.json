@@ -1,0 +1,34 @@
+{
+  "id": "AW-G03QL",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Jeimjetcharoon, Namselee and Phaikaew (BE2557)",
+  "source": "https://nutrition.dld.go.th/images/research/research2557.pdf",
+  "publisher": "Thai DLD report printed pp4–5, Pangola methods",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-02 UTC / 2027-01-02 ICT",
+  "partition": "special_applied_agriculture",
+  "plot_length_m": 3,
+  "plot_width_m": 4,
+  "plot_count_source": 16,
+  "standing_depth_cm": [
+    10,
+    15
+  ],
+  "conditional_plot_stock_l": [
+    1200,
+    1800
+  ],
+  "conditional_rai_stock_l": [
+    160000,
+    240000
+  ],
+  "plot_water_inflow_l": null,
+  "seasonal_crop_demand_l": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

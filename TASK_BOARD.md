@@ -2879,3 +2879,12 @@ Four original machine source packets and two additional agricultural service pac
 - [AW-M04LA](docs/AW_M04LA_Minna_Condensate_Quality_Scope_And_Ph_Unit.md) — original_machine; JOSTMED 14(1) pp199 onward author abstract; accepted null.
 - [AW-G03QI](docs/AW_G03QI_Red_River_Rice_Plot_Water_Table_Prose_Hold.md) — special_applied_agriculture; Hanoi University agriculture journal Table8 printed p497; accepted null.
 - [AW-G03QJ](docs/AW_G03QJ_Pangola_Residue_Mulch_Potato_Water_Hold.md) — special_applied_agriculture; Korean Journal of Soil Science and Fertilizer DOI 10.7745/KJSSF.2026.59.1.113; accepted null.
+
+### R296 — independent machine and applied agricultural source gates
+Four original machine source packets and two additional agricultural service packets; separate evidence and acceptance null. R163/R226 corrections, G03EK, owner ethics links and all historical discrepancy holds retained including R292 DLD visual DMRT clarification, R293 Thai IoT ratios, R294 crop runtime, R295 Toraja and Red River WP. G1/G2/G4 ownership and actual qualified water/demand/lifecycle cost gates preserved.
+- [AW-M01LO](docs/AW_M01LO_North_Toraja_Monthly_Volume_Discrepancy.md) — original_machine; Dynamicsaint Vol4 No2 Tables 1–4 and abstract; accepted null.
+- [AW-M02LQ](docs/AW_M02LQ_Tec_Three_Hour_Metered_Boundary.md) — original_machine; Journal of Testing and Evaluation DOI 10.1520/JTE20120105 author-institution abstract; accepted null.
+- [AW-M03LU](docs/AW_M03LU_Cellulose_Graphite_Daily_Yield_Climate_Boundary.md) — original_machine; Nano Energy DOI 10.1016/j.nanoen.2023.108371 author-hosted publisher PDF; accepted null.
+- [AW-M04LB](docs/AW_M04LB_Ibadan_Wqi_Arithmetic_Not_Quality_Clearance.md) — original_machine; IOSR-JMCE DOI 10.9790/1684-1806012530 Tables3–4; accepted null.
+- [AW-G03QK](docs/AW_G03QK_Bukidnon_Rice_Productivity_Inverse_Discrepancy.md) — special_applied_agriculture; CMU Journal of Science Table3 printed p34; accepted null.
+- [AW-G03QL](docs/AW_G03QL_Chainat_Pangola_Standing_Depth_Not_Delivery.md) — special_applied_agriculture; Thai DLD report printed pp4–5, Pangola methods; accepted null.
