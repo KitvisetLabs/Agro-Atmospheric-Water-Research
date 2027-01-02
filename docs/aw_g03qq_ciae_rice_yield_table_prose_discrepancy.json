@@ -1,0 +1,31 @@
+{
+  "id": "AW-G03QQ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Mukesh Kumar, Sahni, Waghaye, Manoj Kumar and Randhe (2024)",
+  "source": "https://www.mdpi.com/2624-7402/6/4/270",
+  "publisher": "AgriEngineering 6(4),4720–4738; DOI 10.3390/agriengineering6040270",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-02 UTC / 2027-01-02 ICT",
+  "partition": "special_applied_agriculture",
+  "awd_yield_t_ha": 4.8,
+  "control_table_yield_t_ha": 4.1,
+  "control_prose_yield_t_ha": 4.2,
+  "awd_total_wp_kg_ha_mm": 4.8,
+  "control_total_wp_kg_ha_mm": 2.63,
+  "conditional_awd_total_mm": 1000,
+  "conditional_control_table_mm": 1558.9353612167301,
+  "conditional_control_prose_mm": 1596.958174904943,
+  "conditional_water_saved_pct": [
+    35.85365853658538,
+    37.38095238095238
+  ],
+  "reported_water_saving_pct": 36,
+  "actual_plot_water_l": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

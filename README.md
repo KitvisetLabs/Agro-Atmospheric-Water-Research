@@ -3101,3 +3101,12 @@ Four original machine source packets and two additional agricultural service pac
 - [AW-M04LD](docs/AW_M04LD_Unifor_Mpn_And_Projected_Savings_Boundary.md) — original_machine; Rev. Tecnol. Fortaleza 37(1),37–54; accepted null.
 - [AW-G03QO](docs/AW_G03QO_Faisalabad_Rice_Wue_Inverse_Boundary.md) — special_applied_agriculture; Sustainability 17(17),7712; DOI 10.3390/su17177712; accepted null.
 - [AW-G03QP](docs/AW_G03QP_Cauca_Pangola_Seasonal_Mean_Scope.md) — special_applied_agriculture; Acta Agronómica 35(2),80–101; accepted null.
+
+### R299 — independent machine and applied agricultural source gates
+Four original machine source packets and two additional agricultural service packets; separate evidence and acceptance null. Prior R163/R226 corrections, G03EK, owner ethics links, prior discrepancy holds including R297 and R298 retained. G1/G2/G4 rights, matched usable water/demand/LCOW gates preserved. New CIAE yield prose/table discrepancy and Maranhão rounding held.
+- [AW-M01LR](docs/AW_M01LR_Savonius_Artificial_Fog_Area_Boundary.md) — original_machine; Rekayasa 18(2), DOI 10.21107/rekayasa.v18i2.28510; government archive author abstract; accepted null.
+- [AW-M02LT](docs/AW_M02LT_Its_Coil_Spacing_Nonmonotonic_Yield.md) — original_machine; Institut Teknologi Sepuluh Nopember thesis repository; accepted null.
+- [AW-M03LX](docs/AW_M03LX_Alginate_Core_Shell_Uptake_Not_Recovery.md) — original_machine; ACS Omega 11(44),69336–69347; DOI 10.1021/acsomega.6c09889; accepted null.
+- [AW-M04LE](docs/AW_M04LE_Maranhao_Physical_Quality_Annual_Scope.md) — original_machine; Revista Brasileira de Iniciação Científica 10:e023025; accepted null.
+- [AW-G03QQ](docs/AW_G03QQ_Ciae_Rice_Yield_Table_Prose_Discrepancy.md) — special_applied_agriculture; AgriEngineering 6(4),4720–4738; DOI 10.3390/agriengineering6040270; accepted null.
+- [AW-G03QR](docs/AW_G03QR_Zamorano_Transvala_Etc_Cultivar_Boundary.md) — special_applied_agriculture; Escuela Agrícola Panamericana thesis repository, URI11036/2144; accepted null.

@@ -1,0 +1,33 @@
+{
+  "id": "AW-M04LE",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Viana, Alves and Marques (2023)",
+  "source": "https://periodicoscientificos.itp.ifsp.edu.br/index.php/rbic/en/article/download/840/503/4422#page=1",
+  "publisher": "Revista Brasileira de Iniciação Científica 10:e023025",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-02 UTC / 2027-01-02 ICT",
+  "partition": "original_machine",
+  "source_daily_l": 123.1,
+  "days_week": 5,
+  "weeks_month": 4,
+  "months_year": 10,
+  "source_annual_l": 24620,
+  "source_hourly_l": [
+    0.82,
+    1.53,
+    1.66,
+    1.13,
+    7.18
+  ],
+  "total_hourly_rounded_l": 12.32,
+  "source_operating_hours_day": 10,
+  "unmapped_campus_units": 77,
+  "microbiology_result": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

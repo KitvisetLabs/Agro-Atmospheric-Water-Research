@@ -1,0 +1,30 @@
+{
+  "id": "AW-G03QR",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Fausto X. Plaza T. (2004)",
+  "source": "https://bdigital.zamorano.edu/items/fe5c5526-3ec0-45b1-b732-6b7293a2cca2",
+  "publisher": "Escuela Agrícola Panamericana thesis repository, URI11036/2144",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-02 UTC / 2027-01-02 ICT",
+  "partition": "special_applied_agriculture",
+  "cultivar": "Digitaria eriantha Transvala",
+  "planting_weeks": 3,
+  "etc_mm_week": [
+    40,
+    39,
+    58
+  ],
+  "etc_total_mm": 137,
+  "conditional_etc_l_rai": 219200,
+  "conditional_mean_l_rai_day": 10438.095238095239,
+  "lysimeters_per_grass": 4,
+  "is_pangola": false,
+  "actual_applied_irrigation_l": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

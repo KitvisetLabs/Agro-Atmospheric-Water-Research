@@ -1,0 +1,36 @@
+{
+  "id": "AW-M02LT",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Diar Ayu Yonanda (2019)",
+  "source": "https://repository.its.ac.id/69332/",
+  "publisher": "Institut Teknologi Sepuluh Nopember thesis repository",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-02 UTC / 2027-01-02 ICT",
+  "partition": "original_machine",
+  "spacing_cm": [
+    4,
+    8,
+    16
+  ],
+  "volume_ml": [
+    10.5,
+    14,
+    13
+  ],
+  "duration_h": 7,
+  "rate_ml_h": [
+    1.5,
+    2,
+    1.8571428571428572
+  ],
+  "best_vs_first_pct": 33.33333333333333,
+  "best_vs_third_pct": 7.692307692307687,
+  "wall_kwh": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}
