@@ -2933,3 +2933,12 @@ Four original machine source packets and two additional agricultural service pac
 - [AW-M04LG](docs/AW_M04LG_Chota_Fog_Low_Tds_Microbiology_Gate.md) — original_machine; Journal publisher primary field study; accepted null.
 - [AW-G03QU](docs/AW_G03QU_Peru_Rice_Awdcrop_Irrigation_Vs_Et.md) — special_applied_agriculture; MDPI publisher, CC BY 4.0; accepted null.
 - [AW-G03QV](docs/AW_G03QV_Cuba_Pangola_Grazing_Irrigation_Nominal_Depth.md) — special_applied_agriculture; UNAM Biblat primary journal PDF; accepted null.
+
+### R302 — independent machine and applied agricultural source gates
+Four original machine source packets and two additional agricultural service packets; separate evidence and acceptance null. R163/R226 corrections, G03EK, owner ethics links and all historical discrepancy holds retained including R297-R301. Hipler shared-data gauge-volume clarification does not resolve Forzini, Telkom aggregate energy and Poblete censoring are held. G1/G2/G4 ownership and actual qualified water/demand/lifecycle cost gates preserved.
+- [AW-M01LU](docs/AW_M01LU_Hipler_Juvik_Tip_Calibration_Scope.md) — original_machine; Copernicus primary research, CC BY 4.0; accepted null.
+- [AW-M02LW](docs/AW_M02LW_Telkom_Vapour_Compression_Energy_Aggregation.md) — original_machine; Universitas Telkom primary proceedings PDF; accepted null.
+- [AW-M03MA](docs/AW_M03MA_Hof_Regeneration_Cycle_Mass_Boundary.md) — original_machine; NLM author abstract; ACS publisher citation; accepted null.
+- [AW-M04LH](docs/AW_M04LH_Poblete_Fog_Metal_Censoring_And_Threshold.md) — original_machine; University primary dissertation and attached lab reports; accepted null.
+- [AW-G03QW](docs/AW_G03QW_Laos_Rice_Awd_Range_Pairing_Boundary.md) — special_applied_agriculture; ACIAR primary final report; accepted null.
+- [AW-G03QX](docs/AW_G03QX_Guadeloupe_Pangola_Irrigated_Seasonal_Biomass.md) — special_applied_agriculture; INRA primary research compilation PDF; accepted null.

@@ -1,0 +1,36 @@
+{
+  "id": "AW-G03QX",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "G. Alexandre, G. Aumont, J. Fleury, O. Coppry, P. Mulciba and A. Nepos (1997), INRA Productions Animales 10(1), 43–53, Table 2 p46",
+  "source": "https://productions-animales.org/article/download/3976/12282/29790",
+  "publisher": "INRA primary research compilation PDF",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-02 UTC / 2027-01-02 ICT",
+  "partition": "special_applied_agriculture",
+  "irrigation_scope": "irrigated to target potential evapotranspiration; metered application absent",
+  "trial_years": [
+    1985,
+    1993
+  ],
+  "s21_biomass_kg_dm_ha": [
+    2380,
+    3504
+  ],
+  "s35_biomass_kg_dm_ha": [
+    3570,
+    6195
+  ],
+  "conditional_dry_to_wet_s21": 0.6792237442922374,
+  "conditional_dry_to_wet_s35": 0.576271186440678,
+  "conditional_wet_gain_s21": 0.4722689075630252,
+  "conditional_wet_gain_s35": 0.7352941176470589,
+  "water_only_effect": null,
+  "actual_metered_water": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

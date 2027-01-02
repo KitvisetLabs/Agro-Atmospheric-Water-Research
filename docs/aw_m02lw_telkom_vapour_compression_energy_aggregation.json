@@ -1,0 +1,51 @@
+{
+  "id": "AW-M02LW",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Febria Citra Mutma’innah, Tri Ayodha Ajiwiguna and Nurwulan Fitriyanti (2024), e-Proceeding of Engineering 11(4), Table 1/2, p3052",
+  "source": "https://openlibrarypublications.telkomuniversity.ac.id/index.php/engineering/en/article/download/24175/23160/47853",
+  "publisher": "Universitas Telkom primary proceedings PDF",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-02 UTC / 2027-01-02 ICT",
+  "partition": "original_machine",
+  "trial_hours": 3,
+  "energy_kwh": [
+    0.51,
+    0.538,
+    0.529,
+    0.533,
+    0.574,
+    0.55
+  ],
+  "rate_ml_h": [
+    80,
+    96.7,
+    106.7,
+    91.7,
+    116.7,
+    116.7
+  ],
+  "printed_sec": [
+    2.123,
+    1.854,
+    1.653,
+    1.939,
+    1.64,
+    1.571
+  ],
+  "printed_mean_rate": 101.5,
+  "printed_mean_sec": 1.776,
+  "recomputed_energy_total_kwh": 3.234,
+  "recomputed_volume_l": 1.8255,
+  "recomputed_pooled_sec": 1.7715694330320462,
+  "recomputed_mean_rate": 101.41666666666667,
+  "recomputed_mean_printed_sec": 1.7966666666666666,
+  "aggregation_hold": "printed averages differ from reconstructed displayed rows; obtain unrounded trials; electrical measurement scope unspecified",
+  "wall_boundary_verified": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

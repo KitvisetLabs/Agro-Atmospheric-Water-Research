@@ -1,0 +1,33 @@
+{
+  "id": "AW-M04LH",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Sebastian Poblete Rosas (2022 cover, 2024 thesis defence), Universidad Científica del Sur, Figures 9–10 and laboratory annexes",
+  "source": "https://repositorio.cientifica.edu.pe/bitstream/handle/20.500.12805/3571/TL-Poblete%20S-Ext.pdf?sequence=1",
+  "publisher": "University primary dissertation and attached lab reports",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-02 UTC / 2027-01-02 ICT",
+  "partition": "original_machine",
+  "doi": "10.21142/tl.2024.357",
+  "periods": 2,
+  "pb_reported_fig9_mg_l": [
+    0.001,
+    0.001,
+    0.01,
+    0.04
+  ],
+  "source_comparator_pb_drinking_mg_l": 0.01,
+  "pb_max_to_comparator": 4,
+  "cd_laboratory_relation": "<",
+  "cd_reporting_limit_mg_l": 0.005,
+  "source_comparator_cd_drinking_mg_l": 0.003,
+  "cd_exact_concentration_mg_l": null,
+  "cd_exceedance_established": false,
+  "lab_method_hold": "annex detection-limit note for Pb0.3/Cd0.012 vs reported result; calibration and method identity unresolved",
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

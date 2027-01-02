@@ -1,0 +1,43 @@
+{
+  "id": "AW-G03QW",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Len Wade, Tamara Jackson, Jenny Locker, Sarah Boothey and collaborators (2015), ACIAR FR2016-04, project CSE/2009/004, printed p46",
+  "source": "https://www.aciar.gov.au/sites/default/files/2021-12/cse-2009-004_final_report.pdf#page=47",
+  "publisher": "ACIAR primary final report",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-02 UTC / 2027-01-02 ICT",
+  "partition": "special_applied_agriculture",
+  "flood_ml_ha_range": [
+    11.4,
+    13.5
+  ],
+  "awd_ml_ha_range": [
+    8.8,
+    10.2
+  ],
+  "reported_matched_saving_pct_range": [
+    19,
+    25
+  ],
+  "cross_extreme_saving_pct_range": [
+    10.526315789473694,
+    34.81481481481481
+  ],
+  "flood_l_rai_range": [
+    1824000,
+    2160000
+  ],
+  "awd_l_rai_range": [
+    1408000,
+    1632000
+  ],
+  "pairing_known": false,
+  "actual_local_awg_service": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}
