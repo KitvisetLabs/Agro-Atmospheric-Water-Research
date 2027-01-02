@@ -1,0 +1,31 @@
+{
+  "id": "AW-G03SC",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Jirapong Jairin, Varapong Chamarerk, Waraporn Wongboon, Kanlaya Sansen, Anuchart Kotchasatit, Sommai Lertna, Somjai Saleeto, Chana Srisompan, Yupadee Rattanapun and Yoichiro Kato (Climate-ready technologies, cover2017; suggested citation2016)",
+  "source": "https://ageconsearch.umn.edu/record/281800/files/Climate.pdf#page=147",
+  "publisher": "IRRI primary CURE demonstration chapter Table9 p130",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-02 UTC / 2027-01-02 ICT",
+  "partition": "special_applied_agriculture",
+  "crop": "RD10",
+  "field_period": "2014 dry season Ubon Ratchathani",
+  "fi_mm": 530,
+  "awd_mm": 424,
+  "fi_yield_t_ha": 3.16,
+  "awd_yield_t_ha": 3.84,
+  "fi_cost_usd_ha": 415,
+  "awd_cost_usd_ha": 339,
+  "conditional_saved_l_ha": 1060000,
+  "conditional_cost_usd_m3": [
+    0.07830188679245283,
+    0.07995283018867924
+  ],
+  "local_setpoint": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

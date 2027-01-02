@@ -1,0 +1,46 @@
+{
+  "id": "AW-G03SD",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "S. Santheepan and S.P. Ramanathan (2017)",
+  "source": "https://researchjournal.co.in/upload/assignments/12_849-852.pdf",
+  "publisher": "Agriculture Update doi:10.15740/HAS/AU/12.TECHSEAR(3)2017/849-852 pp851–852",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-02 UTC / 2027-01-02 ICT",
+  "partition": "special_applied_agriculture",
+  "seasons": [
+    "2013/14",
+    "2014/15"
+  ],
+  "t1_yield_kg_ha": [
+    6352,
+    6441
+  ],
+  "t10_yield_kg_ha": [
+    6612,
+    6736
+  ],
+  "t3_yield_kg_ha": [
+    3107,
+    3198
+  ],
+  "t1_wue_kg_ha_mm": [
+    6.82,
+    6.27
+  ],
+  "source_total_water_saving_pct": [
+    22.1,
+    19.5
+  ],
+  "conditional_wue_implied_mm": [
+    931.3782991202346,
+    1027.2727272727273
+  ],
+  "metered_cumulative_mm": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

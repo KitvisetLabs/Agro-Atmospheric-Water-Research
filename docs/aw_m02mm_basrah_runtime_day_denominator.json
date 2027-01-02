@@ -1,0 +1,31 @@
+{
+  "id": "AW-M02MM",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Mohammed Alsheekh, Saleh E. Najim and Hussein S. Sultan (2021)",
+  "source": "https://iasj.rdd.edu.iq/journals/uploads/2025/01/02/90ad5a5fe029c3479641d83ce4ac6551.pdf",
+  "publisher": "BJES 21:17–28 doi:10.33971/bjes.21.2.4 Tables3,4,7",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-02 UTC / 2027-01-02 ICT",
+  "partition": "original_machine",
+  "aug18_l": 3.4,
+  "aug18_h": 21,
+  "mar7_ml": 232.2,
+  "mar7_h": 5,
+  "mar7_hour_rows_ml": [
+    47,
+    47,
+    46.1,
+    46.1,
+    46
+  ],
+  "conditional_aug_l_h": 0.1619047619047619,
+  "conditional_mar_l_h": 0.046439999999999995,
+  "actual_wall_kwh": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

@@ -3077,3 +3077,12 @@ Four original machine source packets and two additional agricultural service pac
 - [AW-M04LW](docs/AW_M04LW_Pixquiac_Mercury_Reporting_Boundary.md) — original_machine; TIP primary paper doi:10.1016/j.recqb.2015.09.004 Tables2–3; accepted null.
 - [AW-G03SA](docs/AW_G03SA_Kharagpur_Input_Vs_Consumption.md) — special_applied_agriculture; IWA publisher full-text mirror doi:10.2166/ws.2021.068 abstract; accepted null.
 - [AW-G03SB](docs/AW_G03SB_Nepal_Cultivar_And_Governance_Saving.md) — special_applied_agriculture; Food and Energy Security doi:10.1002/fes3.58 Table1; accepted null.
+
+### R318 — independent machine and applied agricultural source gates
+Four original machine source packets and two additional agricultural service packets; separate evidence and acceptance null. R163/R226 corrections, G03EK, owner ethics links and all historical discrepancy holds retained including R317. G1/G2/G4 ownership and actual qualified water/demand/lifecycle cost gates preserved.
+- [AW-M01MK](docs/AW_M01MK_Lima_Area_Time_Unit_Discrepancy.md) — original_machine; UPeU primary thesis abstract, §5.1 Figs3–4, §6.1; accepted null.
+- [AW-M02MM](docs/AW_M02MM_Basrah_Runtime_Day_Denominator.md) — original_machine; BJES 21:17–28 doi:10.33971/bjes.21.2.4 Tables3,4,7; accepted null.
+- [AW-M03MQ](docs/AW_M03MQ_Song_Uptake_Vs_Desorption_Area_Rate.md) — original_machine; Journal of Cleaner Production doi:10.1016/j.jclepro.2024.142661 abstract; accepted null.
+- [AW-M04LX](docs/AW_M04LX_Yucatan_Condensate_Acidity_Scope.md) — original_machine; UADY Ingeniería22(1) Table1 and discussion; accepted null.
+- [AW-G03SC](docs/AW_G03SC_Ubon_Rd10_Irrigation_Cost_Denominator.md) — special_applied_agriculture; IRRI primary CURE demonstration chapter Table9 p130; accepted null.
+- [AW-G03SD](docs/AW_G03SD_Coimbatore_Water_Efficiency_Vs_Yield.md) — special_applied_agriculture; Agriculture Update doi:10.15740/HAS/AU/12.TECHSEAR(3)2017/849-852 pp851–852; accepted null.

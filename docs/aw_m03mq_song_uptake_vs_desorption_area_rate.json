@@ -1,0 +1,29 @@
+{
+  "id": "AW-M03MQ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Minyu Song, Tansheng Cheng, Yifan Li, Dezhao Huang, Xiaona Huang, Huaqing Xie, Lingling Wang, Yanan Yue and Wei Yu (2024)",
+  "source": "https://www.sciencedirect.com/science/article/abs/pii/S0959652624021097",
+  "publisher": "Journal of Cleaner Production doi:10.1016/j.jclepro.2024.142661 abstract",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-02 UTC / 2027-01-02 ICT",
+  "partition": "original_machine",
+  "rh_pct": [
+    30,
+    90
+  ],
+  "uptake_g_g": [
+    0.785,
+    3.507
+  ],
+  "uptake_ratio": 4.467515923566879,
+  "source_desorb_kg_m2_h": 3.82,
+  "conditional_halfhour_kg_m2": 1.91,
+  "actual_collected_kg_m2_h": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}
