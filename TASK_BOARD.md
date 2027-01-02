@@ -2942,3 +2942,12 @@ Four original machine source packets and two additional agricultural service pac
 - [AW-M04LH](docs/AW_M04LH_Poblete_Fog_Metal_Censoring_And_Threshold.md) — original_machine; University primary dissertation and attached lab reports; accepted null.
 - [AW-G03QW](docs/AW_G03QW_Laos_Rice_Awd_Range_Pairing_Boundary.md) — special_applied_agriculture; ACIAR primary final report; accepted null.
 - [AW-G03QX](docs/AW_G03QX_Guadeloupe_Pangola_Irrigated_Seasonal_Biomass.md) — special_applied_agriculture; INRA primary research compilation PDF; accepted null.
+
+### R303 — independent machine and applied agricultural source gates
+Four original machine source packets and two additional agricultural service packets; separate evidence and acceptance null. R163/R226 corrections, G03EK, owner ethics links and all historical discrepancy holds retained including R297-R302. New Falda Verde year, CFD power unit, Eca table header/footnotes, Bangladesh water denominator and Guatemala rainy-month holds. G1/G2/G4 ownership and actual qualified water/demand/lifecycle cost gates preserved.
+- [AW-M01LV](docs/AW_M01LV_Falda_Verde_Calendar_Capture_And_Date_Hold.md) — original_machine; Journal publisher primary field record; CC BY 4.0 indicated; accepted null.
+- [AW-M02LX](docs/AW_M02LX_Its_Cfd_Power_Energy_Unit_Ambiguity.md) — original_machine; ITS primary repository abstract (indexed text, direct PDF inaccessible); accepted null.
+- [AW-M03MB](docs/AW_M03MB_Gyroid_Desorption_Energy_Not_Wall_Energy.md) — original_machine; NLM author abstract, ACS publication; accepted null.
+- [AW-M04LI](docs/AW_M04LI_Eca_Storage_Biofilm_Label_And_Time_Scope.md) — original_machine; UFRB primary journal research PDF; accepted null.
+- [AW-G03QY](docs/AW_G03QY_Bangladesh_Rice_Water_Denominator_Reconciliation.md) — special_applied_agriculture; Bangladesh Rice Journal publisher primary field experiments; accepted null.
+- [AW-G03QZ](docs/AW_G03QZ_Guatemala_Pangola_Weed_Control_Water_Confounder.md) — special_applied_agriculture; University primary thesis; accepted null.

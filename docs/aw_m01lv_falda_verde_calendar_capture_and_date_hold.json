@@ -1,0 +1,33 @@
+{
+  "id": "AW-M01LV",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Luis Patricio Morales Vergara, Ricardo Cunha Lima, Estefanía Bonnail and Carlos González Allende (2023), Terra Australis 59, 38–45, Table 1 printed p42/PDF p5 visually checked",
+  "source": "https://www.revistaterraaustralis.cl/index.php/rgch/article/download/160/83/1628",
+  "publisher": "Journal publisher primary field record; CC BY 4.0 indicated",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-02 UTC / 2027-01-02 ICT",
+  "partition": "original_machine",
+  "doi": "10.23854/07199562.2023591.morales",
+  "period": "August 2015–July 2016",
+  "calendar_months": 12,
+  "positive_months": 10,
+  "table_dash_months": [
+    "2016-Jan",
+    "2016-Feb"
+  ],
+  "prose_no_collection_months": "January and February 2015",
+  "reported_nonzero_sum_l": 51800,
+  "conditional_mean_all_months_l": 4316.666666666667,
+  "positive_month_mean_l": 5180,
+  "reported_mean_l_m2_month": 22,
+  "conditional_implied_area_m2": 196.21212121212122,
+  "actual_active_mesh_area_m2": null,
+  "date_hold": true,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

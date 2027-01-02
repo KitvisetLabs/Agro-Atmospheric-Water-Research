@@ -1,0 +1,38 @@
+{
+  "id": "AW-M04LI",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Gilmara Fernandes Eça, Francisco de Souza Fadigas, Glaucia Silva de Jesus Pereira, Luan Silva Sacramento and Monalisa de Oliveira Farias (2025), RECET 6(1), Methods and Table 1 pp2–3",
+  "source": "https://www3.ufrb.edu.br/index.php/recet/en/article/download/5307/2901/22014",
+  "publisher": "UFRB primary journal research PDF",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-02 UTC / 2027-01-02 ICT",
+  "partition": "original_machine",
+  "storage_l_each": 10,
+  "chemistry_days": 10,
+  "biofilm_visual_day": 20,
+  "table_ac_ec_us_cm": [
+    19.2,
+    23
+  ],
+  "table_ac_tds_mg_l": [
+    12.6,
+    14.8
+  ],
+  "table_ac_ph": [
+    6.05,
+    6.63
+  ],
+  "conditional_ec_increase_pct": 19.791666666666664,
+  "conditional_tds_increase_pct": 17.460317460317462,
+  "ph_delta": 0.58,
+  "lab_microbiological_characterization": false,
+  "footnote_status": "Table1 headers AP purified¹/AC condensate²; footnotes describe opposite collection/purification methods; no silent reassignment",
+  "ec_figure_unit_status": "Table reports µS/cm; graphic transcription mS/cm uncertain, no conversion inferred",
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

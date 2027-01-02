@@ -1,0 +1,47 @@
+{
+  "id": "AW-G03QY",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "M. Maniruzzaman and J. C. Biswas (2013), Bangladesh Rice Journal 17(1&2), 64–74, Table 4 p71",
+  "source": "https://www.banglajol.info/index.php/BRJ/article/view/20902/14373",
+  "publisher": "Bangladesh Rice Journal publisher primary field experiments",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-02 UTC / 2027-01-02 ICT",
+  "partition": "special_applied_agriculture",
+  "kurigram_table_water_mm": [
+    742,
+    1017
+  ],
+  "pirgonj_table_water_mm": [
+    780,
+    1032
+  ],
+  "kurigram_source_rain_mm": [
+    362,
+    254
+  ],
+  "pirgonj_source_rain_mm": [
+    338,
+    226
+  ],
+  "reported_prose_saving_pct": [
+    33,
+    35
+  ],
+  "conditional_table_reduction_pct": [
+    27.04031465093412,
+    24.418604651162788
+  ],
+  "conditional_difference_l_rai": [
+    440000,
+    403200
+  ],
+  "water_denominator_hold": "printed Table4 amount of water vs prose33–35%; no per-season irrigation-only reconciliation",
+  "actual_local_water": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

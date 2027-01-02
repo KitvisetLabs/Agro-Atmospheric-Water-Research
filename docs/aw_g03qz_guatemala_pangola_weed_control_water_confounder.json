@@ -1,0 +1,32 @@
+{
+  "id": "AW-G03QZ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Julio César Gómez Juárez (2013), Universidad de San Carlos de Guatemala graduation thesis, 2006 field experiment, §3.1 and Table 6 pp39–40",
+  "source": "https://www.cytcunoc.gt/wp-content/uploads/2017/10/Gomez-Juarez-Julio-Cesar-2013.pdf",
+  "publisher": "University primary thesis",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-02 UTC / 2027-01-02 ICT",
+  "partition": "special_applied_agriculture",
+  "study_duration_days": 120,
+  "initial_dm_t_ha": 0.985,
+  "manual_weed_control_dm_t_ha": 1.14,
+  "untreated_dm_t_ha": 0.704,
+  "conditional_manual_minus_control_t_ha": 0.436,
+  "conditional_relative_gain": 0.6193181818181819,
+  "conditional_manual_minus_control_kg_rai": 69.76,
+  "site_rainfall_annual_mm_range": [
+    2800,
+    3000
+  ],
+  "reported_rainy_months": 7,
+  "calendar_may_dec_months": 8,
+  "actual_metered_irrigation": null,
+  "water_only_effect": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}
