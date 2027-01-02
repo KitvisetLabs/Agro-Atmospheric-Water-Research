@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "a59a5b4674737d1adb2766d1f6eec50a031e0e84",
-  "coverage": "1833 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "687a9d02a908ad7c8fba3661e2efa5ba1e0137ed",
+  "coverage": "1839 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -22969,6 +22969,84 @@
       ],
       "scripts": [
         "scripts/aw_g03rl_nong_khai_existing_pond_baseline.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01MC",
+      "program": "AW-M01",
+      "document": "docs/AW_M01MC_Kuntur_Wasi_Event_Denominator.md",
+      "records": [
+        "docs/aw_m01mc_kuntur_wasi_event_denominator.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01mc_kuntur_wasi_event_denominator.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02ME",
+      "program": "AW-M02",
+      "document": "docs/AW_M02ME_UTM_Outdoor_Time_Denominator.md",
+      "records": [
+        "docs/aw_m02me_utm_outdoor_time_denominator.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02me_utm_outdoor_time_denominator.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03MI",
+      "program": "AW-M03",
+      "document": "docs/AW_M03MI_Li_Batch_Continuous_Scope.md",
+      "records": [
+        "docs/aw_m03mi_li_batch_continuous_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03mi_li_batch_continuous_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04LP",
+      "program": "AW-M04",
+      "document": "docs/AW_M04LP_Mato_Grosso_EC_Denominator.md",
+      "records": [
+        "docs/aw_m04lp_mato_grosso_ec_denominator.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04lp_mato_grosso_ec_denominator.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03RM",
+      "program": "AW-G03",
+      "document": "docs/AW_G03RM_Loaiza_Rice_Season_Rank_Reversal.md",
+      "records": [
+        "docs/aw_g03rm_loaiza_rice_season_rank_reversal.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03rm_loaiza_rice_season_rank_reversal.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03RN",
+      "program": "AW-G03",
+      "document": "docs/AW_G03RN_Nakhon_Phanom_Pangola_Group_Denominator.md",
+      "records": [
+        "docs/aw_g03rn_nakhon_phanom_pangola_group_denominator.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03rn_nakhon_phanom_pangola_group_denominator.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -67441,6 +67519,185 @@
         "actual_lcow"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01mc_kuntur_wasi_event_denominator.json",
+      "blob": "f5110c4f79fe1817cec3a24fda884b7787af8a05",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "general_l_m2_day",
+        "fog_only_l_m2_day",
+        "rate_ratio",
+        "conditional_2m2_l_day",
+        "calendar_fog_fraction",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02me_utm_outdoor_time_denominator.json",
+      "blob": "da88789ab91ce9723d80c799f85ebba33788136d",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "day_night_total_ml",
+        "day_night_reported_ml_h",
+        "implied_h",
+        "total_ratio",
+        "rate_ratio",
+        "airflow_ml_h",
+        "conditional_change_fraction",
+        "matched_hours",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03mi_li_batch_continuous_scope.json",
+      "blob": "ec494b850512058d113fd85b8b2db5b9c658fc73",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "batch_kg_kg",
+        "batch_h",
+        "batch_cycles",
+        "conditional_mean_kg_kg_cycle",
+        "conditional_batch_kg_kg_h",
+        "continuous_kg_kg_day",
+        "continuous_to_batch_ratio",
+        "lab_uptake_kg_kg",
+        "matched_24h_energy",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04lp_mato_grosso_ec_denominator.json",
+      "blob": "af6f4d3f42d67b129d8807cb3b8bffedd1be0c83",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "ec_us_cm",
+        "ec_b_vs_a_ratio",
+        "ec_b_vs_a_increase_fraction",
+        "ec_a_relative_deficit",
+        "printed_ec_increase_fraction",
+        "hardness_mg_l",
+        "hardness_a_vs_b_increase",
+        "microbiological_clearance",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03rm_loaiza_rice_season_rank_reversal.json",
+      "blob": "1fdfa5ec6c11434d7cbce935f6585ac67e622ee4",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "seasons",
+        "awd5_reduction_pct",
+        "awd10_reduction_pct",
+        "difference_pp",
+        "control_range_m3_ha_harvest",
+        "yield_penalty_season2_awd5_pct",
+        "water_scope",
+        "local_irrigation_demand",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03rn_nakhon_phanom_pangola_group_denominator.json",
+      "blob": "0c7af5e32b5c9fcdae0c9d04b7b3aa80ca87d341",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "group_pangola_yield_t_rai_year",
+        "printed_sum",
+        "unweighted_mean",
+        "printed_mean",
+        "group_cut_days",
+        "mean_cut_days",
+        "stated_establishment_depth_cm",
+        "conditional_rai_standing_l",
+        "metered_irrigation",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -72951,7 +73208,25 @@
     "scripts/aw_g03rk_tolima_rice_season_matched_wp.test.mjs": "21dc3a0be8cb6f70a310363d3a6ffbb4524e5ca4",
     "docs/aw_g03rl_nong_khai_existing_pond_baseline.json": "2fb73e8fd56307930831fbc3d95bb6d06957348f",
     "docs/AW_G03RL_Nong_Khai_Existing_Pond_Baseline.md": "182c0e2e1195ad6312c8c3bdaa01fbf3662f100e",
-    "scripts/aw_g03rl_nong_khai_existing_pond_baseline.test.mjs": "132c4d581552375afcf5afde16505232cf34a50f"
+    "scripts/aw_g03rl_nong_khai_existing_pond_baseline.test.mjs": "132c4d581552375afcf5afde16505232cf34a50f",
+    "docs/aw_m01mc_kuntur_wasi_event_denominator.json": "f5110c4f79fe1817cec3a24fda884b7787af8a05",
+    "docs/AW_M01MC_Kuntur_Wasi_Event_Denominator.md": "d3a05cb0968de9f219a7806b1e182039454c32db",
+    "scripts/aw_m01mc_kuntur_wasi_event_denominator.test.mjs": "bc78843795193d756927fca03a21b35884cd8703",
+    "docs/aw_m02me_utm_outdoor_time_denominator.json": "da88789ab91ce9723d80c799f85ebba33788136d",
+    "docs/AW_M02ME_UTM_Outdoor_Time_Denominator.md": "39b8146326afc4bdccf5b2990d3f36e288460aa9",
+    "scripts/aw_m02me_utm_outdoor_time_denominator.test.mjs": "964173a8cb288e4bf2ece0a6b262d5e1badb6bc7",
+    "docs/aw_m03mi_li_batch_continuous_scope.json": "ec494b850512058d113fd85b8b2db5b9c658fc73",
+    "docs/AW_M03MI_Li_Batch_Continuous_Scope.md": "a04614fd1d1a6ec6401b14b550a00b3546be41f2",
+    "scripts/aw_m03mi_li_batch_continuous_scope.test.mjs": "ca4ec4cf9519a00de897a9de4504c5eb6db5ec1d",
+    "docs/aw_m04lp_mato_grosso_ec_denominator.json": "af6f4d3f42d67b129d8807cb3b8bffedd1be0c83",
+    "docs/AW_M04LP_Mato_Grosso_EC_Denominator.md": "506446d1f353202597a513a914d756e0544d9b2f",
+    "scripts/aw_m04lp_mato_grosso_ec_denominator.test.mjs": "62b889b360344c6450f9f9cb5b0796db9240623c",
+    "docs/aw_g03rm_loaiza_rice_season_rank_reversal.json": "1fdfa5ec6c11434d7cbce935f6585ac67e622ee4",
+    "docs/AW_G03RM_Loaiza_Rice_Season_Rank_Reversal.md": "a084b335465a76006615947b5c5f8fb70259ea68",
+    "scripts/aw_g03rm_loaiza_rice_season_rank_reversal.test.mjs": "5847d996bafa230a2499153af4e136cdbfe205e1",
+    "docs/aw_g03rn_nakhon_phanom_pangola_group_denominator.json": "0c7af5e32b5c9fcdae0c9d04b7b3aa80ca87d341",
+    "docs/AW_G03RN_Nakhon_Phanom_Pangola_Group_Denominator.md": "a68fc7848e7741e08284c44f4486b9702119c6ab",
+    "scripts/aw_g03rn_nakhon_phanom_pangola_group_denominator.test.mjs": "4109bc76ceb9287fe88053c78c42946ccb1ea5ae"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -75074,6 +75349,19 @@
     "special_applied_agriculture": [
       "AW-G03RK",
       "AW-G03RL"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r310": {
+    "original_machine": [
+      "AW-M01MC",
+      "AW-M02ME",
+      "AW-M03MI",
+      "AW-M04LP"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03RM",
+      "AW-G03RN"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
