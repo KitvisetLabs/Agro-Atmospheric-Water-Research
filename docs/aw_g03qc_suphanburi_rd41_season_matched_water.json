@@ -1,0 +1,42 @@
+{
+  "id": "AW-G03QC",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "ชวกร รั้วตระกูลไพบูลย์ and coauthors (BE2566)",
+  "source": "https://explore.nrct.go.th/file_upload/submitter/file_upload/413d0f753de65da487fca466910c4b7f872f89849b6c8d2c.pdf#page=8",
+  "publisher": "NRCT research report English abstract",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-02 UTC / 2027-01-02 ICT",
+  "partition": "special_applied_agriculture",
+  "flooding_m3_rai": [
+    1531,
+    562
+  ],
+  "awd_m3_rai": [
+    883,
+    117
+  ],
+  "soil_moisture_m3_rai": [
+    992,
+    462
+  ],
+  "conditional_delta_m3_rai": [
+    648,
+    445
+  ],
+  "conditional_reduction": [
+    0.4232527759634226,
+    0.791814946619217
+  ],
+  "conditional_delta_l_rai": [
+    648000,
+    445000
+  ],
+  "water_source_specific": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

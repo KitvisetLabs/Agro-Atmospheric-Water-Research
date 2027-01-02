@@ -2843,3 +2843,12 @@ Four original machine source packets and two additional agricultural service pac
 - [AW-M04KW](docs/AW_M04KW_Bahregan_Hvac_Aggregate_Quality_Scope.md) — original_machine; International Journal of Environmental Studies83:251–262 DOI10.1080/00207233.2026.2614646 abstract; accepted null.
 - [AW-G03QA](docs/AW_G03QA_Rice_Perimeter_Area_Bund_Flow_Scope.md) — special_applied_agriculture; Water Resources Research DOI10.1029/2008WR007542 Fig1, equation1b; accepted null.
 - [AW-G03QB](docs/AW_G03QB_Pangola_Sukhothai_Water_Schedule_And_Yield_Sign.md) — special_applied_agriculture; Thai DLD research44(1)-0514-042, pp49–52 Thai/English abstracts and methods; accepted null.
+
+### R292 — independent machine and applied agricultural source gates
+Four original machine source packets and two additional agricultural service packets; separate evidence and acceptance null. R163/R226 corrections, G03EK, owner ethics links and all historical discrepancy holds retained including R289 metadata/MOF relative denominator, R290 Salagnac threshold and R291 DLD P-sign (new visual Table 2 supports Thai significance; raw ANOVA unspecified, same study). G1/G2/G4 ownership and actual qualified water/demand/lifecycle cost gates preserved.
+- [AW-M01LK](docs/AW_M01LK_Fog_Centerline_To_Collector_Scale.md) — original_machine; Atmospheric Research DOI 10.1016/0169-8095(89)90036-7 abstract; accepted null.
+- [AW-M02LM](docs/AW_M02LM_Adaptive_Patent_Adsorption_Phase_Scope.md) — original_machine; US20250012058A1 Example 1; accepted null.
+- [AW-M03LQ](docs/AW_M03LQ_Biomass_Sorbent_Uptake_Mass_Scope.md) — original_machine; ACS Sustainable Chemistry & Engineering DOI 10.1021/acssuschemeng.3c06321 abstract; accepted null.
+- [AW-M04KX](docs/AW_M04KX_Andalas_Condensate_Quality_Range_Hold.md) — original_machine; Dampak DOI 10.25077/dampak.22.1.61-67.2025 Tables 3–5; accepted null.
+- [AW-G03QC](docs/AW_G03QC_Suphanburi_Rd41_Season_Matched_Water.md) — special_applied_agriculture; NRCT research report English abstract; accepted null.
+- [AW-G03QD](docs/AW_G03QD_Pangola_Sukhothai_Visual_Dmrt_Sign_Resolution.md) — special_applied_agriculture; Thai DLD Table 2 printed p56, visually checked; accepted null.

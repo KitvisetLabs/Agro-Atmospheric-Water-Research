@@ -1,0 +1,23 @@
+{
+  "id": "AW-M01LK",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Schemenauer and Joe (1989)",
+  "source": "https://www.sciencedirect.com/science/article/abs/pii/0169809589900367",
+  "publisher": "Atmospheric Research DOI 10.1016/0169-8095(89)90036-7 abstract",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-02 UTC / 2027-01-02 ICT",
+  "partition": "original_machine",
+  "collector_m2": 48,
+  "centerline_fraction": 0.66,
+  "low_wind_fraction": 0.26,
+  "output_divisor": 2.9,
+  "reported_whole_fraction": 0.2,
+  "conditional_centerline_divided": 0.22758620689655173,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}
