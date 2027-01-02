@@ -1,0 +1,30 @@
+{
+  "id": "AW-M03MM",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Ruonan Li, Xin Lu, Xueling Gan, Xiaomeng Wen, Dongyang Li, Kaijie Ma, Qiangqiang Song, Xueling Wang, Kecheng Guan, Yuqing Lin, Hideto Matsuyama, Yatao Zhang and Jing Wang (2027 issue)",
+  "source": "https://www.sciencedirect.com/science/article/pii/S0011916426011975",
+  "publisher": "Desalination DOI10.1016/j.desal.2026.121041",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-02 UTC / 2027-01-02 ICT",
+  "partition": "original_machine",
+  "lab_low_uptake_l_kg": 0.34,
+  "lab_high_uptake_l_kg": 1.64,
+  "lab_rh_pct": [
+    20,
+    80
+  ],
+  "lab_hours": 8,
+  "lab_release_fraction": 0.9,
+  "outdoor_recovery_fraction": 0.702,
+  "outdoor_yield_l_kg_day": 0.448,
+  "conditional_outdoor_absorption_l_kg_day": 0.6381766381766383,
+  "actual_outdoor_absorption_measurement": null,
+  "quality_complete_panel": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

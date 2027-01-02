@@ -3041,3 +3041,12 @@ Four original machine source packets and two additional agricultural service pac
 - [AW-M04LS](docs/AW_M04LS_Darmawan_Ro_Quality_Denominator.md) — original_machine; Universitas Halu Oleo journal-index author abstract, Enthalpy 11(2):87–96; accepted null.
 - [AW-G03RS](docs/AW_G03RS_Tanzania_Rice_Saving_Sign_Audit.md) — special_applied_agriculture; Agronomy DOI10.3390/agronomy11081629 Table10 and Eq5 (CC BY4.0); accepted null.
 - [AW-G03RT](docs/AW_G03RT_Pangola_Flume_Reliability_Scope.md) — special_applied_agriculture; Sustainability DOI10.3390/su15086580 Tables1–3 and discussion (CC BY4.0); accepted null.
+
+### R314 — independent machine and applied agricultural source gates
+Four original machine source packets and two additional agricultural service packets; separate evidence and acceptance null. R163/R226 corrections, G03EK, owner ethics links and all historical discrepancy holds retained including R313. G1/G2/G4 ownership and actual qualified water/demand/lifecycle cost gates preserved.
+- [AW-M01MG](docs/AW_M01MG_Sena_Caney_Month_Rank.md) — original_machine; GIPAMA 2(1) pp64–71, Table2 and Figures5,7; accepted null.
+- [AW-M02MI](docs/AW_M02MI_Oliveira_Rate_Discrepancy.md) — original_machine; Revista FT DOI10.5281/zenodo.7818003 §7.4–7.5 and conclusion; accepted null.
+- [AW-M03MM](docs/AW_M03MM_Li_Aerogel_Outdoor_Recovery.md) — original_machine; Desalination DOI10.1016/j.desal.2026.121041; accepted null.
+- [AW-M04LT](docs/AW_M04LT_Duarte_Storage_Control_Cost.md) — original_machine; UFERSA thesis pp37–38 Tables5–6; accepted null.
+- [AW-G03RU](docs/AW_G03RU_Mwea_Soil_Denominator_Audit.md) — special_applied_agriculture; JAGST 19(1):100–117, Table6 p109; accepted null.
+- [AW-G03RV](docs/AW_G03RV_Madagascar_Rice_Percolation_Scope.md) — special_applied_agriculture; Cornell thesis Table3.6 p34 and pp37–38; accepted null.

@@ -1,0 +1,37 @@
+{
+  "id": "AW-M01MG",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Guillermo Vega-Ortega, Víctor Polo-Calvo, Stefanía Hernández-Olmos and Julián Serna-Ovalle (2020)",
+  "source": "https://revistas.sena.edu.co/index.php/gipama/issue/download/390/Revista%20GIPAMA#page=71",
+  "publisher": "GIPAMA 2(1) pp64–71, Table2 and Figures5,7",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-02 UTC / 2027-01-02 ICT",
+  "partition": "original_machine",
+  "tree_month_average_l": [
+    1.2,
+    1.38,
+    1.92,
+    2.75,
+    2.51
+  ],
+  "screen_month_average_l": [
+    0.66,
+    1.4,
+    2.21,
+    2.62,
+    2.1
+  ],
+  "unweighted_tree_mean": 1.952,
+  "unweighted_screen_mean": 1.798,
+  "screen_wins_months": 2,
+  "tree_wins_months": 3,
+  "area_m2": null,
+  "isolated_fog_yield_l": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}
