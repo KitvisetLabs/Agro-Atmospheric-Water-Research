@@ -1,0 +1,42 @@
+{
+  "id": "AW-G03RF",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "สำนักงานเกษตรอำเภอเดิมบางนางบวช (2 October 2025)",
+  "source": "https://suphanburi.doae.go.th/doembangnangbuat/?p=2073",
+  "publisher": "DOAE district field visit report, grower-reported figures",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-02 UTC / 2027-01-02 ICT",
+  "partition": "special_applied_agriculture",
+  "area_rai": 20,
+  "reported_crop_age_months": 2,
+  "reported_bales_rai": [
+    60,
+    70
+  ],
+  "reported_bale_price_thb": [
+    70,
+    110
+  ],
+  "conditional_bales_all_area": [
+    1200,
+    1400
+  ],
+  "conditional_gross_thb_rai": [
+    4200,
+    7700
+  ],
+  "conditional_gross_all_area_thb": [
+    84000,
+    154000
+  ],
+  "actual_bale_mass_kg": null,
+  "actual_water_meter_l": null,
+  "actual_paid_revenue_thb": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

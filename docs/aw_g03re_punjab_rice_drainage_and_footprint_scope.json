@@ -1,0 +1,41 @@
+{
+  "id": "AW-G03RE",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Manish Yadav, B.B. Vashisht, Gayatri Verma, T. Jyolsna, Samanpreet Kaur and S.K. Jalota (2025)",
+  "source": "https://pubmed.ncbi.nlm.nih.gov/40782755/",
+  "publisher": "Journal of Environmental Management 392:126915 DOI10.1016/j.jenvman.2025.126915 author abstract",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-02 UTC / 2027-01-02 ICT",
+  "partition": "special_applied_agriculture",
+  "dsr_drainage_fraction_pct": [
+    20,
+    31
+  ],
+  "ptr_drainage_fraction_pct": [
+    50,
+    75
+  ],
+  "unpaired_gap_lower_pp": 19,
+  "unpaired_gap_upper_pp": 55,
+  "blue_green_grey_footprint_pct": [
+    59,
+    35,
+    6
+  ],
+  "dsr_grain_yield_penalty_pct": [
+    12,
+    15
+  ],
+  "dsr_wp_gain_pct": [
+    56,
+    137
+  ],
+  "matched_absolute_irrigation_l": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

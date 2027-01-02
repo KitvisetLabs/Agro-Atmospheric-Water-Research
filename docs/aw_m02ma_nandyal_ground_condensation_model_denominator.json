@@ -1,0 +1,42 @@
+{
+  "id": "AW-M02MA",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "V. Om Prakash, P. Narendra, J. Sreekanth, B. Vamsikrishna Yadav and B. Vamsee Krishna (2019)",
+  "source": "https://www.rgmcet.edu.in/NBA/CE/Project%20Reports/2018-19_Extraction%20of%20Water%20from%20Atmosphere.pdf",
+  "publisher": "Rajeev Gandhi Memorial College of Engineering & Technology project report Table5.15 p61 and conclusion p64",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-02 UTC / 2027-01-02 ICT",
+  "partition": "original_machine",
+  "day_labels": [
+    "2019-01-31",
+    "2019-02-02",
+    "2019-02-03"
+  ],
+  "reported_model_values": [
+    6.74,
+    7.272,
+    6.835
+  ],
+  "reported_humidity_ratio": [
+    0.0067,
+    0.00727,
+    0.00683
+  ],
+  "actual_trial_l": [
+    0.29,
+    0.31,
+    0.15
+  ],
+  "trial_sum_l": 0.75,
+  "model_sum": 20.847,
+  "throughput_air_m3": null,
+  "energy_kwh": null,
+  "model_unit_hold": "humidity ratio derived by expression ×1000; not measured liquid liters per cubic metre",
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

@@ -1,0 +1,37 @@
+{
+  "id": "AW-M01LY",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Alberto Enrique Estrella Castro (2022)",
+  "source": "https://repositorioinstitucional.uabc.mx/server/api/core/bitstreams/536311a7-caa8-41ab-aeb2-61f60d6107a5/content",
+  "publisher": "Universidad Autónoma de Baja California MSc thesis Table17 p110 and abstract",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-02 UTC / 2027-01-02 ICT",
+  "partition": "original_machine",
+  "site_total_l": [
+    8,
+    10.5
+  ],
+  "days_each": 126,
+  "mesh_each_m2": 1,
+  "site_daily_l_m2": [
+    0.06349206349206349,
+    0.08333333333333333
+  ],
+  "combined_equal_site_daily_l_m2": 0.07341269841269842,
+  "table_rounded_daily_l_m2": 0.07,
+  "abstract_daily_l_m2": 0.6,
+  "abstract_peak_l_m2_day": 6,
+  "table_site_peak": [
+    2.7,
+    4.5
+  ],
+  "abstract_to_calendar_ratio": 8.172972972972973,
+  "collection_basis": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

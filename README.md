@@ -3164,3 +3164,12 @@ Four original machine source packets and two additional agricultural service pac
 - [AW-M04LK](docs/AW_M04LK_Iranshahr_Water_Index_Normalization_Hold.md) — original_machine; J Adv Environ Health Res 14(1):18–25 DOI10.34172/jaehr.1420 Eq1 Tables1–4; accepted null.
 - [AW-G03RC](docs/AW_G03RC_Vietnam_Rice_Irrigation_Axis_Hold.md) — special_applied_agriculture; Vietnam Journal of Agricultural Sciences 4(3):1117–1130 DOI10.31817/vjas.2021.4.3.02 pp1124 and1127 Table6 visually verified; accepted null.
 - [AW-G03RD](docs/AW_G03RD_Thai_Dld_Pangola_Guidance_Water_Service.md) — special_applied_agriculture; Thai DLD forage cultivation manual pp5–6; accepted null.
+
+### R306 — independent machine and applied agricultural source gates
+Four original machine source packets and two additional agricultural service packets; separate evidence and acceptance null. R163/R226 corrections, G03EK, owner ethics links and all historical discrepancy holds retained including R297-R305. G1/G2/G4 ownership and actual qualified water/demand/lifecycle cost gates preserved.
+- [AW-M01LY](docs/AW_M01LY_Ensenada_Fog_Abstract_Calendar_Hold.md) — original_machine; Universidad Autónoma de Baja California MSc thesis Table17 p110 and abstract; accepted null.
+- [AW-M02MA](docs/AW_M02MA_Nandyal_Ground_Condensation_Model_Denominator.md) — original_machine; Rajeev Gandhi Memorial College of Engineering & Technology project report Table5.15 p61 and conclusion p64; accepted null.
+- [AW-M03ME](docs/AW_M03ME_Feng_Hydrogel_Adsorption_Vapor_Release.md) — original_machine; ChemSusChem e202301905 DOI10.1002/cssc.202301905 abstract and pp1–3; accepted null.
+- [AW-M04LL](docs/AW_M04LL_Humaita_Condensate_Ec_And_Scaling_Holds.md) — original_machine; Universidade Federal do Amazonas engineering thesis Tables4,7,9 and conclusion pp42–49; accepted null.
+- [AW-G03RE](docs/AW_G03RE_Punjab_Rice_Drainage_And_Footprint_Scope.md) — special_applied_agriculture; Journal of Environmental Management 392:126915 DOI10.1016/j.jenvman.2025.126915 author abstract; accepted null.
+- [AW-G03RF](docs/AW_G03RF_Suphanburi_Pangola_Bale_Service_Denominator.md) — special_applied_agriculture; DOAE district field visit report, grower-reported figures; accepted null.
