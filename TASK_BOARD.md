@@ -2834,3 +2834,12 @@ Four original machine source packets and two additional agricultural service pac
 - [AW-M04KV](docs/AW_M04KV_Urban_Rural_Fog_Evaporation_Boundary.md) — original_machine; Caltech author metadata DOI10.1080/02786828308958621, abstract; accepted null.
 - [AW-G03PY](docs/AW_G03PY_Rice_Bund_Water_Vs_Arsenic_Reduction.md) — special_applied_agriculture; Environmental Science & Technology48:9632–9640 DOI10.1021/es500338u source abstract; accepted null.
 - [AW-G03PZ](docs/AW_G03PZ_Pangola_Seasonal_Rain_And_Foliar_Volume_Scope.md) — special_applied_agriculture; Kasetsart University original publication PDF, methods and Figure1, study Nov2553–May2554; accepted null.
+
+### R291 — independent machine and applied agricultural source gates
+Four original machine source packets and two additional agricultural service packets; separate evidence and acceptance null. R163/R226 corrections, G03EK, owner ethics links and all historical discrepancy holds retained including R289 metadata/MOF relative denominator and R290 Salagnac strict/inclusive threshold. New DLD Thai/English yield significance-direction conflict held. G1/G2/G4 ownership and actual qualified water/demand/lifecycle cost gates preserved.
+- [AW-M01LJ](docs/AW_M01LJ_Stratofog_Collector_Interval_Boundary.md) — original_machine; Atmospheric Chemistry and Physics DOI10.5194/acp-26-17709-2026 Fig7–8; CC BY4.0; accepted null.
+- [AW-M02LL](docs/AW_M02LL_Heat_Driven_Patent_Compressor_Boundary.md) — original_machine; WO2024148434A1 Table1 [00102], printed p26; accepted null.
+- [AW-M03LP](docs/AW_M03LP_Hydro_Sponge_Uptake_Vs_Area_Output.md) — original_machine; Advanced Functional Materials DOI10.1002/adfm.202500679 abstract; accepted null.
+- [AW-M04KW](docs/AW_M04KW_Bahregan_Hvac_Aggregate_Quality_Scope.md) — original_machine; International Journal of Environmental Studies83:251–262 DOI10.1080/00207233.2026.2614646 abstract; accepted null.
+- [AW-G03QA](docs/AW_G03QA_Rice_Perimeter_Area_Bund_Flow_Scope.md) — special_applied_agriculture; Water Resources Research DOI10.1029/2008WR007542 Fig1, equation1b; accepted null.
+- [AW-G03QB](docs/AW_G03QB_Pangola_Sukhothai_Water_Schedule_And_Yield_Sign.md) — special_applied_agriculture; Thai DLD research44(1)-0514-042, pp49–52 Thai/English abstracts and methods; accepted null.

@@ -1,0 +1,43 @@
+{
+  "id": "AW-M02LL",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Majid Bahrami, Simon Fraser University (2024)",
+  "source": "https://patentimages.storage.googleapis.com/ea/65/b9/dba28d4a616565/WO2024148434A1.pdf#page=28",
+  "publisher": "WO2024148434A1 Table1 [00102], printed p26",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-02 UTC / 2027-01-02 ICT",
+  "partition": "original_machine",
+  "source_temp_c": 33,
+  "source_rh_pct": 18,
+  "conventional_l_day": 3.3,
+  "heat_driven_l_day": 13.7,
+  "conventional_compressor_w": 774,
+  "heat_driven_compressor_w": 1018,
+  "source_kwh_l": [
+    5.6,
+    1.8
+  ],
+  "conditional_24h_compressor_kwh_l": [
+    5.62909090909091,
+    1.7833576642335767
+  ],
+  "source_cost_cents_l": [
+    63,
+    20
+  ],
+  "conditional_cents_kwh": [
+    11.25,
+    11.11111111111111
+  ],
+  "output_ratio": 4.151515151515151,
+  "source_sec_relative_drop": 0.6785714285714286,
+  "actual_waste_heat_kwh": null,
+  "actual_wall_energy_kwh": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

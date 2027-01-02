@@ -1,0 +1,36 @@
+{
+  "id": "AW-M03LP",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Bowen Lin, Wenjun Ying, Chunfeng Li, Jinzhu Liu, Longkun Zhou, Hua Zhang, Ruzhu Wang and Jiayun Wang (2025)",
+  "source": "https://advanced.onlinelibrary.wiley.com/doi/abs/10.1002/adfm.202500679",
+  "publisher": "Advanced Functional Materials DOI10.1002/adfm.202500679 abstract",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-02 UTC / 2027-01-02 ICT",
+  "partition": "original_machine",
+  "rh_pct": [
+    30,
+    60,
+    80
+  ],
+  "source_uptake_g_g": [
+    1.64,
+    2.65,
+    4.21
+  ],
+  "uptake_ratio_80_30": 2.5670731707317076,
+  "reported_storage_g_g": 40,
+  "source_storage_material": "CPPY",
+  "source_uptake_material": "CPPY@LiCl",
+  "source_area_yield_l_m2_day": 6.29,
+  "source_evaporation_energy_reduction_pct": 40,
+  "conditional_evaporation_normalized": 0.6,
+  "actual_sorbent_loading_kg_m2": null,
+  "actual_system_energy_kwh_l": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}
