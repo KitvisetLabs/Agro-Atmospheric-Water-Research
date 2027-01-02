@@ -1,0 +1,28 @@
+{
+  "id": "AW-M04LW",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Rodolfo Jofre-Meléndez, Juan Cervantes-Pérez and Víctor L. Barradas (2015)",
+  "source": "https://tip.zaragoza.unam.mx/index.php/tip/article/download/100/100/100",
+  "publisher": "TIP primary paper doi:10.1016/j.recqb.2015.09.004 Tables2–3",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-02 UTC / 2027-01-02 ICT",
+  "partition": "original_machine",
+  "hg_samples_detected_mg_l": [
+    0.002,
+    0.002
+  ],
+  "reported_detection_limit_mg_l": 0.002,
+  "source_drinking_limit_mg_l": 0.001,
+  "weighted_hg_mg_l": 0.000995,
+  "source_irrigation_monthly_limit_mg_l": 0.01,
+  "source_treatment_estimate_usd_m3": 3.41,
+  "source_municipal_usd_l": 0.00048,
+  "actual_paired_removal": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

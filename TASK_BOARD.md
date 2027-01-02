@@ -3068,3 +3068,12 @@ Four original machine source packets and two additional agricultural service pac
 - [AW-M04LV](docs/AW_M04LV_India_Collection_Tank_Microbe_Scope.md) — original_machine; JWARP primary paper doi:10.4236/jwarp.2020.122006 §§2–3; accepted null.
 - [AW-G03RY](docs/AW_G03RY_Kou_Valley_Total_Vs_Irrigation_Productivity.md) — special_applied_agriculture; Nutrient Cycling in Agroecosystems doi:10.1007/s10705-024-10360-x abstract, §discussion; accepted null.
 - [AW-G03RZ](docs/AW_G03RZ_Arkansas_Paired_Farm_Water_Scope.md) — special_applied_agriculture; ITRC primary abstract printed pp40–41; accepted null.
+
+### R317 — independent machine and applied agricultural source gates
+Four original machine source packets and two additional agricultural service packets; separate evidence and acceptance null. R163/R226 corrections, G03EK, owner ethics links and all historical discrepancy holds retained including R316. G1/G2/G4 ownership and actual qualified water/demand/lifecycle cost gates preserved.
+- [AW-M01MJ](docs/AW_M01MJ_Ayabaca_Proposed_Capacity_Vs_Observation.md) — original_machine; Peru CONCYTEC thesis abstract, Universidad Nacional de Piura; accepted null.
+- [AW-M02ML](docs/AW_M02ML_Pokorny_Steady_State_Vs_Annual_Model.md) — original_machine; Energy 250:123813 doi:10.1016/j.energy.2022.123813 abstract; accepted null.
+- [AW-M03MP](docs/AW_M03MP_Sun_Desorption_Time_Normalization.md) — original_machine; Advanced Materials Early View doi:10.1002/adma.75958 abstract; accepted null.
+- [AW-M04LW](docs/AW_M04LW_Pixquiac_Mercury_Reporting_Boundary.md) — original_machine; TIP primary paper doi:10.1016/j.recqb.2015.09.004 Tables2–3; accepted null.
+- [AW-G03SA](docs/AW_G03SA_Kharagpur_Input_Vs_Consumption.md) — special_applied_agriculture; IWA publisher full-text mirror doi:10.2166/ws.2021.068 abstract; accepted null.
+- [AW-G03SB](docs/AW_G03SB_Nepal_Cultivar_And_Governance_Saving.md) — special_applied_agriculture; Food and Energy Security doi:10.1002/fes3.58 Table1; accepted null.

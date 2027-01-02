@@ -1,0 +1,34 @@
+{
+  "id": "AW-M02ML",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Nikola Pokorny, Viacheslav Shemelin and Jiri Novotny (2022)",
+  "source": "https://www.sciencedirect.com/science/article/abs/pii/S0360544222007162",
+  "publisher": "Energy 250:123813 doi:10.1016/j.energy.2022.123813 abstract",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-02 UTC / 2027-01-02 ICT",
+  "partition": "original_machine",
+  "prototype_kg_h": [
+    0.23,
+    1.45
+  ],
+  "prototype_kwh_kg": [
+    1,
+    4.65
+  ],
+  "annual_model_kg_d": {
+    "riyadh": 7.9,
+    "tamanrasset": 8.1
+  },
+  "conditional_year_kg": [
+    2883.5,
+    2956.5
+  ],
+  "actual_full_year": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

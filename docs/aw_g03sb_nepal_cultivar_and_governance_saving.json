@@ -1,0 +1,37 @@
+{
+  "id": "AW-G03SB",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Katharine R. Howell, Pitambar Shrestha and Ian C. Dodd (2015)",
+  "source": "https://eprints.lancs.ac.uk/id/eprint/74045/2/Howell_et_al_2015_Food_and_Energy_Security.pdf#page=3",
+  "publisher": "Food and Energy Security doi:10.1002/fes3.58 Table1",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-02 UTC / 2027-01-02 ICT",
+  "partition": "special_applied_agriculture",
+  "cultivars": [
+    "CH45",
+    "Hardinath1"
+  ],
+  "awd_m3_m2": [
+    0.86,
+    0.54
+  ],
+  "cf_m3_m2": [
+    1.6,
+    1.7
+  ],
+  "conditional_saving_pct": [
+    46.25,
+    68.23529411764706
+  ],
+  "pooled_equal_rep_saving_pct": 57.57575757575757,
+  "source_abstract_saving_pct": 57,
+  "replicates_per_cell": 5,
+  "adoption_established": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

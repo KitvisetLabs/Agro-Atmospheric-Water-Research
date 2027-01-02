@@ -1,0 +1,67 @@
+{
+  "id": "AW-G03SA",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "A. Biswas, D. R. Mailapalli and N. S. Raghuwanshi (2021)",
+  "source": "https://www.researchgate.net/publication/350001590_Consumptive_water_footprints_water_use_efficiencies_and_productivities_of_rice_under_alternate_wetting_and_drying_for_Kharagpur_West_Bengal_India",
+  "publisher": "IWA publisher full-text mirror doi:10.2166/ws.2021.068 abstract",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-02 UTC / 2027-01-02 ICT",
+  "partition": "special_applied_agriculture",
+  "season": [
+    "kharif",
+    "rabi"
+  ],
+  "input_reduction_pct": [
+    [
+      26,
+      29
+    ],
+    [
+      22,
+      27
+    ]
+  ],
+  "et_reduction_approx_pct": [
+    6,
+    6
+  ],
+  "consumptive_footprint_reduction_pct": [
+    [
+      2,
+      3
+    ],
+    [
+      2,
+      5
+    ]
+  ],
+  "total_water_productivity_gain_pct": [
+    [
+      29,
+      37
+    ],
+    [
+      23,
+      35
+    ]
+  ],
+  "conditional_baseline_mm": 100,
+  "conditional_saved_input_l_m2": [
+    [
+      26,
+      29
+    ],
+    [
+      22,
+      27
+    ]
+  ],
+  "actual_setpoint": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}
