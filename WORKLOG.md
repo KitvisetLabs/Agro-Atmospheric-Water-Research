@@ -3406,3 +3406,12 @@ Four original machine source packets and two additional agricultural service pac
 - [AW-M04LJ](docs/AW_M04LJ_Cimahi_Condensate_Censored_Mpn.md) — original_machine; Seminar Nasional Teknik Kimia Kejuangan, Tables2–3 pp A3-2–3; accepted null.
 - [AW-G03RA](docs/AW_G03RA_Kyushu_Rice_Pot_Water_Productivity.md) — special_applied_agriculture; Agricultural Sciences 2:511–517 Table3 DOI10.4236/as.2011.24066; accepted null.
 - [AW-G03RB](docs/AW_G03RB_Pangola_Regrowth_Quality_Comparator.md) — special_applied_agriculture; Asian-Australasian Journal of Animal Sciences 20(6):925–932 Table1 p927; accepted null.
+
+### R305 — independent machine and applied agricultural source gates
+Four original machine source packets and two additional agricultural service packets; separate evidence and acceptance null. R163/R226 corrections, G03EK, owner ethics links and all historical discrepancy holds retained including R297-R304. G1/G2/G4 ownership and actual qualified water/demand/lifecycle cost gates preserved.
+- [AW-M01LX](docs/AW_M01LX_Catzuqui_Fog_Geometry_Economic_Hold.md) — original_machine; Escuela Politécnica Nacional environmental engineering undergraduate thesis, abstract p XIV; accepted null.
+- [AW-M02LZ](docs/AW_M02LZ_Wah_Solar_Awg_Power_And_Runtime_Hold.md) — original_machine; COMSATS University Islamabad Wah engineering project outcome page; accepted null.
+- [AW-M03MD](docs/AW_M03MD_Shihezi_Gel_Liquid_Recovery_Denominator.md) — original_machine; Shihezi University MSc thesis, Chapter3 Fig3-11 and §3.4; accepted null.
+- [AW-M04LK](docs/AW_M04LK_Iranshahr_Water_Index_Normalization_Hold.md) — original_machine; J Adv Environ Health Res 14(1):18–25 DOI10.34172/jaehr.1420 Eq1 Tables1–4; accepted null.
+- [AW-G03RC](docs/AW_G03RC_Vietnam_Rice_Irrigation_Axis_Hold.md) — special_applied_agriculture; Vietnam Journal of Agricultural Sciences 4(3):1117–1130 DOI10.31817/vjas.2021.4.3.02 pp1124 and1127 Table6 visually verified; accepted null.
+- [AW-G03RD](docs/AW_G03RD_Thai_Dld_Pangola_Guidance_Water_Service.md) — special_applied_agriculture; Thai DLD forage cultivation manual pp5–6; accepted null.

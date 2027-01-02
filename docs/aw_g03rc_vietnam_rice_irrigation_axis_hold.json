@@ -1,0 +1,34 @@
+{
+  "id": "AW-G03RC",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Ngo Thanh Son and Nguyen Thu Ha (2021)",
+  "source": "https://eng.vjas.vn/index.php/vjas/article/download/238/111/3005",
+  "publisher": "Vietnam Journal of Agricultural Sciences 4(3):1117–1130 DOI10.31817/vjas.2021.4.3.02 pp1124 and1127 Table6 visually verified",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-02 UTC / 2027-01-02 ICT",
+  "partition": "special_applied_agriculture",
+  "water_by_regime_m3_ha": [
+    3605,
+    2695,
+    2000
+  ],
+  "conditional_saved_pct": [
+    25.24271844660194,
+    44.521497919556175
+  ],
+  "w1n2_grain_kg_ha": 5700,
+  "w1n2_printed_water_m3_ha": 2000,
+  "w1n2_regime_prose_water_m3_ha": 2695,
+  "w1n2_printed_wue": 2.12,
+  "w1n2_literal_row_wue": 2.85,
+  "w1n2_regime_wue": 2.1150278293135436,
+  "threshold_units_held": "methods kPa labels and cm water-depth descriptions are not equivalent",
+  "raw_plot_ledger": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

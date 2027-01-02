@@ -1,0 +1,36 @@
+{
+  "id": "AW-M03MD",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Ren Tiantian (2023)",
+  "source": "https://lwtj.shzu.edu.cn/openfile?dbid=72&lwsing=e14d6e97642be24a6a82ca00d11470f2&objid=54_57_54_53_50",
+  "publisher": "Shihezi University MSc thesis, Chapter3 Fig3-11 and §3.4",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-02 UTC / 2027-01-02 ICT",
+  "partition": "original_machine",
+  "rh_pct": [
+    30,
+    50,
+    70,
+    90
+  ],
+  "uptake_g_g": [
+    0.307,
+    0.675,
+    1.132,
+    2.596
+  ],
+  "uptake_h": 12,
+  "liquid_g_g": 1.22,
+  "release_h": 6,
+  "conditional_liquid_uptake_fraction": 0.46995377503852076,
+  "reported_release_60min_fraction": 0.738,
+  "matched_exact_runs": null,
+  "wall_energy_kwh": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

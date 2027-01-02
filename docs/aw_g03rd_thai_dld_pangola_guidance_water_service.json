@@ -1,0 +1,33 @@
+{
+  "id": "AW-G03RD",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "ฆะฤทัย จันทร์ธิบดี, กรมปศุสัตว์",
+  "source": "https://nutrition.dld.go.th/images/work_manual/manualplant/1.pangola_adjust.pdf",
+  "publisher": "Thai DLD forage cultivation manual pp5–6",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-02 UTC / 2027-01-02 ICT",
+  "partition": "special_applied_agriculture",
+  "guidance_m3_rai_45d": 250,
+  "rai_m2": 1600,
+  "period_days": 45,
+  "conditional_l_rai": 250000,
+  "conditional_l_rai_day": 5555.555555555556,
+  "conditional_depth_mm": 156.25,
+  "guidance_dm_kg_rai_cut": [
+    800,
+    1200
+  ],
+  "conditional_unmatched_water_productivity_kg_m3": [
+    3.2,
+    4.8
+  ],
+  "metered_irrigation_l": null,
+  "source_type": "official guidance, not controlled experiment",
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}
