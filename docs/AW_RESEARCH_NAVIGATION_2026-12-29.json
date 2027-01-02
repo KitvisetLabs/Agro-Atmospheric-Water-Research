@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "8cf1576e8c5ff34dfc27b6743f2d3225d431c5cb",
-  "coverage": "1857 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "115f6763dc0bfec583b9248e59e12d31eab95747",
+  "coverage": "1863 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -23281,6 +23281,84 @@
       ],
       "scripts": [
         "scripts/aw_g03rt_pangola_flume_reliability_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01MG",
+      "program": "AW-M01",
+      "document": "docs/AW_M01MG_Sena_Caney_Month_Rank.md",
+      "records": [
+        "docs/aw_m01mg_sena_caney_month_rank.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01mg_sena_caney_month_rank.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02MI",
+      "program": "AW-M02",
+      "document": "docs/AW_M02MI_Oliveira_Rate_Discrepancy.md",
+      "records": [
+        "docs/aw_m02mi_oliveira_rate_discrepancy.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02mi_oliveira_rate_discrepancy.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03MM",
+      "program": "AW-M03",
+      "document": "docs/AW_M03MM_Li_Aerogel_Outdoor_Recovery.md",
+      "records": [
+        "docs/aw_m03mm_li_aerogel_outdoor_recovery.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03mm_li_aerogel_outdoor_recovery.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04LT",
+      "program": "AW-M04",
+      "document": "docs/AW_M04LT_Duarte_Storage_Control_Cost.md",
+      "records": [
+        "docs/aw_m04lt_duarte_storage_control_cost.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04lt_duarte_storage_control_cost.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03RU",
+      "program": "AW-G03",
+      "document": "docs/AW_G03RU_Mwea_Soil_Denominator_Audit.md",
+      "records": [
+        "docs/aw_g03ru_mwea_soil_denominator_audit.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03ru_mwea_soil_denominator_audit.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03RV",
+      "program": "AW-G03",
+      "document": "docs/AW_G03RV_Madagascar_Rice_Percolation_Scope.md",
+      "records": [
+        "docs/aw_g03rv_madagascar_rice_percolation_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03rv_madagascar_rice_percolation_scope.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -68493,6 +68571,197 @@
         "actual_lcow"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01mg_sena_caney_month_rank.json",
+      "blob": "7cf763530950bba9ff076dc7d954d0a9a18d0150",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "tree_month_average_l",
+        "screen_month_average_l",
+        "unweighted_tree_mean",
+        "unweighted_screen_mean",
+        "screen_wins_months",
+        "tree_wins_months",
+        "area_m2",
+        "isolated_fog_yield_l",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02mi_oliveira_rate_discrepancy.json",
+      "blob": "31db7cff033a916320f210e3cc4a4d5b2524ecec",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "abstract_l_h",
+        "conclusion_l_h",
+        "printed_specific_energy_kwh_l",
+        "printed_component_energy_kwh",
+        "conditional_abstract_kwh_l",
+        "conditional_conclusion_kwh_l",
+        "tariff_brl_kwh",
+        "printed_cost_brl_l",
+        "conditional_printed_sec_cost",
+        "matched_period",
+        "raw_energy_log",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03mm_li_aerogel_outdoor_recovery.json",
+      "blob": "c55ad32dfbe57d6909ce4a30b1646a795b92071b",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "lab_low_uptake_l_kg",
+        "lab_high_uptake_l_kg",
+        "lab_rh_pct",
+        "lab_hours",
+        "lab_release_fraction",
+        "outdoor_recovery_fraction",
+        "outdoor_yield_l_kg_day",
+        "conditional_outdoor_absorption_l_kg_day",
+        "actual_outdoor_absorption_measurement",
+        "quality_complete_panel",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04lt_duarte_storage_control_cost.json",
+      "blob": "7c34ff153014e3a2119032033ca84f25f179219c",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "quote_month",
+        "estimated_parts_brl",
+        "reported_total_brl",
+        "estimated_control_cost_brl",
+        "listed_failure_modes",
+        "actual_installed_cost",
+        "measured_eligible_l",
+        "quality_monitoring",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03ru_mwea_soil_denominator_audit.json",
+      "blob": "3069b54313950101a59295c36599b98a0c8e70fe",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "plot_area_m2",
+        "vs_cf_m3",
+        "vs_awd_m3",
+        "ns_cf_m3",
+        "ns_awd_m3",
+        "vs_irrigation_only_saving_pct",
+        "ns_irrigation_only_saving_pct",
+        "printed_vs_saving_pct",
+        "printed_ns_saving_pct",
+        "matched_rainfall_denominator",
+        "raw_meter_series",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03rv_madagascar_rice_percolation_scope.json",
+      "blob": "3f487f5090eb67835569842acf627abfc907daea",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "site1_cf_mm",
+        "site1_awdi_mm",
+        "site2_cf_mm",
+        "site2_awdi_mm",
+        "site1_saving_pct",
+        "site2_saving_pct",
+        "site1_awdi_yield_t_ha",
+        "site1_awdi_wp_kg_m3",
+        "site2_awdi_yield_t_ha",
+        "site2_awdi_wp_kg_m3",
+        "actual_local_percolation",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -74075,7 +74344,25 @@
     "scripts/aw_g03rs_tanzania_rice_saving_sign_audit.test.mjs": "3fbf70f9670d227285561fc7605e552cb235376e",
     "docs/aw_g03rt_pangola_flume_reliability_scope.json": "2100ead795cdf31460fa169b00256b32a29bc5b8",
     "docs/AW_G03RT_Pangola_Flume_Reliability_Scope.md": "8c9e4125fb76dc22909478df6f8728be8248f00b",
-    "scripts/aw_g03rt_pangola_flume_reliability_scope.test.mjs": "e98a76143cc9c9ab151fc79a77a4fd141d759419"
+    "scripts/aw_g03rt_pangola_flume_reliability_scope.test.mjs": "e98a76143cc9c9ab151fc79a77a4fd141d759419",
+    "docs/aw_m01mg_sena_caney_month_rank.json": "7cf763530950bba9ff076dc7d954d0a9a18d0150",
+    "docs/AW_M01MG_Sena_Caney_Month_Rank.md": "ca670124a9d48c13c11796263f905dd709d92844",
+    "scripts/aw_m01mg_sena_caney_month_rank.test.mjs": "f804eb872c328c7f8a3169562fadb274bb78afe0",
+    "docs/aw_m02mi_oliveira_rate_discrepancy.json": "31db7cff033a916320f210e3cc4a4d5b2524ecec",
+    "docs/AW_M02MI_Oliveira_Rate_Discrepancy.md": "fde7f74fd9221bb632f84533eb8c519d633ebbd5",
+    "scripts/aw_m02mi_oliveira_rate_discrepancy.test.mjs": "dd5d525009ac43d9076af61767df2c8edcf77c52",
+    "docs/aw_m03mm_li_aerogel_outdoor_recovery.json": "c55ad32dfbe57d6909ce4a30b1646a795b92071b",
+    "docs/AW_M03MM_Li_Aerogel_Outdoor_Recovery.md": "b507cb9ad3e14372b70701c489120dd886c679d7",
+    "scripts/aw_m03mm_li_aerogel_outdoor_recovery.test.mjs": "8d54dd47fa432bef8ecdf2419f3d7202569ff43c",
+    "docs/aw_m04lt_duarte_storage_control_cost.json": "7c34ff153014e3a2119032033ca84f25f179219c",
+    "docs/AW_M04LT_Duarte_Storage_Control_Cost.md": "b56b96c2977adb8847aa41630fe0024bcc62a13b",
+    "scripts/aw_m04lt_duarte_storage_control_cost.test.mjs": "f84230b584f510273ce92d3ef1074156a09512f9",
+    "docs/aw_g03ru_mwea_soil_denominator_audit.json": "3069b54313950101a59295c36599b98a0c8e70fe",
+    "docs/AW_G03RU_Mwea_Soil_Denominator_Audit.md": "91308491b29d574f5d796913d172f73155cef323",
+    "scripts/aw_g03ru_mwea_soil_denominator_audit.test.mjs": "f3fd2a799ce114c9bed9d1fffbabbe8d9b8be0dd",
+    "docs/aw_g03rv_madagascar_rice_percolation_scope.json": "3f487f5090eb67835569842acf627abfc907daea",
+    "docs/AW_G03RV_Madagascar_Rice_Percolation_Scope.md": "470921bc1fa01f7bd6371c620db8074aa39172d5",
+    "scripts/aw_g03rv_madagascar_rice_percolation_scope.test.mjs": "4dc8d9072109306408bab64ed5a9b2f244c0ff83"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -76250,6 +76537,19 @@
     "special_applied_agriculture": [
       "AW-G03RS",
       "AW-G03RT"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r314": {
+    "original_machine": [
+      "AW-M01MG",
+      "AW-M02MI",
+      "AW-M03MM",
+      "AW-M04LT"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03RU",
+      "AW-G03RV"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
