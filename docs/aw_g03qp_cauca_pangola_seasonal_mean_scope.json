@@ -1,0 +1,32 @@
+{
+  "id": "AW-G03QP",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Molina, Osorio de la Cruz and Guzmán Perez (1985)",
+  "source": "https://revistas.unal.edu.co/index.php/acta_agronomica/article/download/48269/49502/236320#page=5",
+  "publisher": "Acta Agronómica 35(2),80–101",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-02 UTC / 2027-01-02 ICT",
+  "partition": "special_applied_agriculture",
+  "dry_dm_kg_ha": 373,
+  "wet_dm_kg_ha": 1174,
+  "dry_fresh_kg_ha": 900,
+  "wet_fresh_kg_ha": 6613,
+  "source_mean_dm_pct": [
+    37,
+    19.3
+  ],
+  "conditional_dm_ratio_pct": [
+    41.44444444444444,
+    17.752910933010735
+  ],
+  "wet_dry_dm_ratio": 3.1474530831099194,
+  "cut_ages": 10,
+  "actual_irrigation_l": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

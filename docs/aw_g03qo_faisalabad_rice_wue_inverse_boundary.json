@@ -1,0 +1,31 @@
+{
+  "id": "AW-G03QO",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Sajjad, Hussain, Hakki, Ilyas, Gezgin and Shakil (2025)",
+  "source": "https://www.mdpi.com/2071-1050/17/17/7712",
+  "publisher": "Sustainability 17(17),7712; DOI 10.3390/su17177712",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-02 UTC / 2027-01-02 ICT",
+  "partition": "special_applied_agriculture",
+  "cf_wue_gain_pct": [
+    53.13,
+    53.64
+  ],
+  "conditional_inverse_water_per_kg_reduction_pct": [
+    34.69600992620649,
+    34.91278312939339
+  ],
+  "season_year": [
+    2022,
+    2023
+  ],
+  "actual_crop_water_l": null,
+  "source_field_meter": "cutthroat flume",
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

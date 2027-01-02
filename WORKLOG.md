@@ -3343,3 +3343,12 @@ Four original machine source packets and two additional agricultural service pac
 - [AW-M04LC](docs/AW_M04LC_Eub_Tds_Mean_Discrepancy.md) — original_machine; IARJSET 10(10), DOI 10.17148/IARJSET.2023.101001; accepted null.
 - [AW-G03QM](docs/AW_G03QM_Pakistan_Basmati_Water_Productivity_Denominator.md) — special_applied_agriculture; Sarhad Journal of Agriculture 41(1),383–395; DOI 10.17582/journal.sja/2025/41.1.383.395; accepted null.
 - [AW-G03QN](docs/AW_G03QN_Martinique_Pangola_Irrigated_Stocking_Rainfall.md) — special_applied_agriculture; International Grassland Congress Proceedings, archived author abstract; accepted null.
+
+### R298 — independent machine and applied agricultural source gates
+Four original machine source packets and two additional agricultural service packets; separate evidence and acceptance null. R163/R226 corrections, G03EK, owner ethics links and all historical discrepancy holds retained including R297 Kobalima vapor/droplet denominator, EUB means and Pakistan WP. G1/G2/G4 ownership and actual qualified water/demand/lifecycle cost gates preserved.
+- [AW-M01LQ](docs/AW_M01LQ_Cerro_Grande_Upper_Annual_Capture_Scope.md) — original_machine; FAO direct project account; accepted null.
+- [AW-M02LS](docs/AW_M02LS_Hybrid_Patent_Waste_Heat_Comparator_Boundary.md) — original_machine; US20180209123A1 Table4; original patent text mirrored https://www.patentsencyclopedia.com/app/20180209123; accepted null.
+- [AW-M03LW](docs/AW_M03LW_Mof_Desorption_Pressure_Scope.md) — original_machine; Nature Communications 17:2097; DOI 10.1038/s41467-026-68946-8; accepted null.
+- [AW-M04LD](docs/AW_M04LD_Unifor_Mpn_And_Projected_Savings_Boundary.md) — original_machine; Rev. Tecnol. Fortaleza 37(1),37–54; accepted null.
+- [AW-G03QO](docs/AW_G03QO_Faisalabad_Rice_Wue_Inverse_Boundary.md) — special_applied_agriculture; Sustainability 17(17),7712; DOI 10.3390/su17177712; accepted null.
+- [AW-G03QP](docs/AW_G03QP_Cauca_Pangola_Seasonal_Mean_Scope.md) — special_applied_agriculture; Acta Agronómica 35(2),80–101; accepted null.
