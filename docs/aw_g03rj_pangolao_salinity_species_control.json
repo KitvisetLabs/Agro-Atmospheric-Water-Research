@@ -1,0 +1,36 @@
+{
+  "id": "AW-G03RJ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Mauricio L. de M. V. Leite et al. (2023)",
+  "source": "https://www.scielo.br/j/rbeaa/a/bRbCyJv8z6zcC6C5x9FFzQD/?lang=en",
+  "publisher": "Rev. Bras. Eng. Agríc. Ambient.27(1),26–33 DOI10.1590/1807-1929/agriambi.v27n1p26-33",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-02 UTC / 2027-01-02 ICT",
+  "partition": "special_applied_agriculture",
+  "species": "Digitaria pentzii",
+  "ec_ds_m": [
+    0.03,
+    2,
+    4
+  ],
+  "leaf_dm_g_plot": [
+    3.5,
+    2.9
+  ],
+  "recomputed_loss_fraction": 0.17142857142857143,
+  "printed_loss_fraction": 0.21,
+  "leaf_fraction": [
+    0.89,
+    0.83
+  ],
+  "leaf_fraction_relative_loss": 0.06741573033707865,
+  "pangola_identity_match": false,
+  "local_salinity_setpoint": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

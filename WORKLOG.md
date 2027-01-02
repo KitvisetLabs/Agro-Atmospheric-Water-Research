@@ -3433,3 +3433,12 @@ Four original machine source packets and two additional agricultural service pac
 - [AW-M04LM](docs/AW_M04LM_ITENAS_AC_Analyte_Scope.md) — original_machine; ITENAS FTSP proceedings, source abstract; accepted null.
 - [AW-G03RG](docs/AW_G03RG_Vietnam_AWD_Water_Productivity.md) — special_applied_agriculture; Pertanika J Trop Agric Sci 47(3), 605–619; DOI 10.47836/pjtas.47.3.02; accepted null.
 - [AW-G03RH](docs/AW_G03RH_MSU_Pangola_Sprinkler_Denominator.md) — special_applied_agriculture; Thai Ministry-hosted final project report, executive summary and printed pp.21–22; accepted null.
+
+### R308 — independent machine and applied agricultural source gates
+Four original machine source packets and two additional agricultural service packets; separate evidence and acceptance null. R163/R226 corrections, G03EK, owner ethics links and all historical discrepancy holds retained including R307 Petra/ANU/ITENAS/MSU. G1/G2/G4 ownership and actual qualified water/demand/lifecycle cost gates preserved.
+- [AW-M01MA](docs/AW_M01MA_Ortiz_Harp_Scale_Boundary.md) — original_machine; Universidad de los Andes thesis record 1992/74427, CC BY-ND4.0; accepted null.
+- [AW-M02MC](docs/AW_M02MC_Chethana_Cutoff_Peak_Energy.md) — original_machine; AIP Conf. Proc.2943 020012; DOI10.1063/5.0183006, authors' uploaded original pp4–6 Figs3–6; accepted null.
+- [AW-M03MG](docs/AW_M03MG_Wu_Encapsulation_Retention.md) — original_machine; Journal of Energy Storage, publisher abstract PII S2352152X26024254; accepted null.
+- [AW-M04LN](docs/AW_M04LN_IFCE_Condensate_Extrapolation_Quality.md) — original_machine; Brazilian Journal of Irrigated Agriculture 18,123–127 DOI10.7127/rbai.v1801370 pp125–126 Table1; accepted null.
+- [AW-G03RI](docs/AW_G03RI_Chira_Rice_Allocation_Productivity.md) — special_applied_agriculture; Frontiers Agronomy DOI10.3389/fagro.2026.1939924 Table3; accepted null.
+- [AW-G03RJ](docs/AW_G03RJ_Pangolao_Salinity_Species_Control.md) — special_applied_agriculture; Rev. Bras. Eng. Agríc. Ambient.27(1),26–33 DOI10.1590/1807-1929/agriambi.v27n1p26-33; accepted null.

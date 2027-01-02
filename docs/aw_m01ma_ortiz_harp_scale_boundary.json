@@ -1,0 +1,22 @@
+{
+  "id": "AW-M01MA",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Mariana Ortiz Ortiz (2024)",
+  "source": "https://redcol.minciencias.gov.co/Record/UNIANDES2_f83d828866b6be75b4351349d4ec07cc/Details",
+  "publisher": "Universidad de los Andes thesis record 1992/74427, CC BY-ND4.0",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-02 UTC / 2027-01-02 ICT",
+  "partition": "original_machine",
+  "scaled_area_m2": 1,
+  "scaled_daily_l": 3.7,
+  "conditional_40m2_l_day": 148,
+  "conditional_rai_irrigation_mm_day": 0.0925,
+  "actual_field_collector": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

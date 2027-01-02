@@ -1,0 +1,54 @@
+{
+  "id": "AW-M02MC",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "G. D. Chethana, M. Mahadev Prasad, M. Rohan, M. S. Kiran Kumar and M. N. Chethan (2023)",
+  "source": "https://www.researchgate.net/publication/376844798_An_investigation_of_atmospheric_water_generator%27s_performance_through_experimentation_at_various_cutoff_timings",
+  "publisher": "AIP Conf. Proc.2943 020012; DOI10.1063/5.0183006, authors' uploaded original pp4–6 Figs3–6",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-02 UTC / 2027-01-02 ICT",
+  "partition": "original_machine",
+  "cutoff_labels_min": [
+    2,
+    3,
+    1
+  ],
+  "peak_l_day": [
+    2.9,
+    2.4,
+    3.6
+  ],
+  "peak_meter_units": [
+    6.4,
+    6.4,
+    6.6
+  ],
+  "peak_rh_pct": [
+    77,
+    42,
+    71
+  ],
+  "peak_temp_c": [
+    25,
+    33,
+    27.3
+  ],
+  "conditional_units_l": [
+    2.206896551724138,
+    2.666666666666667,
+    1.8333333333333333
+  ],
+  "quoted_tariff_inr_unit": 5.2,
+  "conditional_peak_electric_inr_l": [
+    11.475862068965517,
+    13.866666666666669,
+    9.533333333333333
+  ],
+  "matched_weather": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

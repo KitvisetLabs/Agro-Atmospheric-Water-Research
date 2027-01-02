@@ -1,0 +1,42 @@
+{
+  "id": "AW-G03RI",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Lesly Alberca, Sebastian Casas-Niño, Mickel Palomino, Max Ramirez Rojas, José Luis Vilela Pingo (2026)",
+  "source": "https://www.frontiersin.org/journals/agronomy/articles/10.3389/fagro.2026.1939924/full",
+  "publisher": "Frontiers Agronomy DOI10.3389/fagro.2026.1939924 Table3",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-02 UTC / 2027-01-02 ICT",
+  "partition": "special_applied_agriculture",
+  "target_m3_ha": [
+    17000,
+    15000,
+    14000,
+    13000
+  ],
+  "wp_kg_m3": [
+    0.68,
+    0.74,
+    0.84,
+    0.87
+  ],
+  "conditional_reduction": [
+    0.11764705882352941,
+    0.17647058823529413,
+    0.23529411764705882
+  ],
+  "wp_gain": [
+    0.08823529411764697,
+    0.23529411764705865,
+    0.27941176470588225
+  ],
+  "subplots": 48,
+  "site_season_confound": true,
+  "absolute_local_demand": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}
