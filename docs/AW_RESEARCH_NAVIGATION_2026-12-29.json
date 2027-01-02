@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "a2f780b352741c9a3da009f84b380e16ddd9db2f",
-  "coverage": "1779 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "ca2946453d9e24b8bf0d510ef0054be32c97f2c6",
+  "coverage": "1785 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -22267,6 +22267,84 @@
       ],
       "scripts": [
         "scripts/aw_g03qt_cuba_pangola_seasonal_n_confounder.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01LT",
+      "program": "AW-M01",
+      "document": "docs/AW_M01LT_Forzini_Juvik_Range_And_Conversion_Hold.md",
+      "records": [
+        "docs/aw_m01lt_forzini_juvik_range_and_conversion_hold.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01lt_forzini_juvik_range_and_conversion_hold.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02LV",
+      "program": "AW-M02",
+      "document": "docs/AW_M02LV_Safii_Internal_Airflow_Best_Point_Scope.md",
+      "records": [
+        "docs/aw_m02lv_safii_internal_airflow_best_point_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02lv_safii_internal_airflow_best_point_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03LZ",
+      "program": "AW-M03",
+      "document": "docs/AW_M03LZ_Creatine_Microgel_Capacity_Response_Tradeoff.md",
+      "records": [
+        "docs/aw_m03lz_creatine_microgel_capacity_response_tradeoff.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03lz_creatine_microgel_capacity_response_tradeoff.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04LG",
+      "program": "AW-M04",
+      "document": "docs/AW_M04LG_Chota_Fog_Low_Tds_Microbiology_Gate.md",
+      "records": [
+        "docs/aw_m04lg_chota_fog_low_tds_microbiology_gate.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04lg_chota_fog_low_tds_microbiology_gate.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03QU",
+      "program": "AW-G03",
+      "document": "docs/AW_G03QU_Peru_Rice_Awdcrop_Irrigation_Vs_Et.md",
+      "records": [
+        "docs/aw_g03qu_peru_rice_awdcrop_irrigation_vs_et.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03qu_peru_rice_awdcrop_irrigation_vs_et.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03QV",
+      "program": "AW-G03",
+      "document": "docs/AW_G03QV_Cuba_Pangola_Grazing_Irrigation_Nominal_Depth.md",
+      "records": [
+        "docs/aw_g03qv_cuba_pangola_grazing_irrigation_nominal_depth.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03qv_cuba_pangola_grazing_irrigation_nominal_depth.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -65007,6 +65085,213 @@
         "actual_lcow"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01lt_forzini_juvik_range_and_conversion_hold.json",
+      "blob": "340d6dc990f546ca0881aa1868a4826b8a9b03f5",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "source_handle",
+        "collector",
+        "stations",
+        "stations_with_gaps",
+        "mean_mm",
+        "abstract_max_mm",
+        "table_vogelfederberg_estimated_l_m2_y",
+        "eq_area_gauge_cm2",
+        "eq_area_projected_cm2",
+        "printed_equation_factor",
+        "printed_equation_vogelfederberg_l_m2_y",
+        "range_discrepancy_mm",
+        "conversion_status",
+        "qualified_capture_l",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02lv_safii_internal_airflow_best_point_scope.json",
+      "blob": "0ec22575cb1ee011ebb7c6180f04c6088e5a5e50",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "a_ml_h",
+        "b_ml_h",
+        "a_air_l_min",
+        "b_air_l_min",
+        "conditional_gain",
+        "conditional_gross_l_day",
+        "airflow_matched",
+        "wall_kwh",
+        "source_data_limit",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03lz_creatine_microgel_capacity_response_tradeoff.json",
+      "blob": "29e8d3dc4e7b5ccaf16ae9d34d404574d60a1185",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "author_research_portal",
+        "base_uptake_mg_g_1h",
+        "creatine_uptake_g_g_1h",
+        "uptake_factor",
+        "relative_gain",
+        "reported_cycle_g_g_day",
+        "cycle_minutes",
+        "postfunctionalized_thermoresponsive",
+        "collected_liquid_g_g_day",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04lg_chota_fog_low_tds_microbiology_gate.json",
+      "blob": "2c624b9df660dc578fa295d1b67e4e97397bd2f2",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "samples",
+        "points",
+        "months",
+        "tds_range_mg_l",
+        "total_coliform_range_mpn_100ml",
+        "e_coli_reported_range_mpn_100ml",
+        "conditional_average_samples_point_month",
+        "coliform_upper_to_lower_ratio",
+        "e_coli_upper_to_lower_ratio",
+        "author_direct_drinking",
+        "actual_microbe_clearance",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03qu_peru_rice_awdcrop_irrigation_vs_et.json",
+      "blob": "6fc32b25dc1b898b10c3e5e72d9579b234039c57",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "doi",
+        "cultivar",
+        "cf_mm",
+        "awd10_mm",
+        "cf_etc_mm",
+        "awd10_etc_mm",
+        "cf_yield_t_ha",
+        "awd10_yield_t_ha",
+        "cf_rain_mm",
+        "awd10_rain_mm",
+        "irrigation_saved_mm",
+        "irrigation_saved_l_rai",
+        "irrigation_reduction",
+        "etc_reduction",
+        "yield_reduction",
+        "ratio_mean_cf",
+        "ratio_mean_awd10",
+        "local_awg_baseline",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03qv_cuba_pangola_grazing_irrigation_nominal_depth.json",
+      "blob": "b9917851eefa1cfa5834c6d5e44029c5bc3484b5",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "area_ha",
+        "paddocks",
+        "irrigation_events",
+        "event_depth_mm",
+        "conditional_season_depth_mm",
+        "conditional_l_rai",
+        "conditional_full_area_m3",
+        "n_dry_kg_ha",
+        "n_wet_kg_ha",
+        "dry_n_fraction",
+        "availability_low_kg_dm_animal_day",
+        "availability_high_kg_dm_animal_day",
+        "water_only_effect",
+        "actual_metered_delivery",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -70355,7 +70640,25 @@
     "scripts/aw_g03qs_cambodia_rice_irrigation_total_input_denominator.test.mjs": "e4f2230ee4a0eaf718034c92f1f4fb2cea9cecb7",
     "docs/aw_g03qt_cuba_pangola_seasonal_n_confounder.json": "5b16dc0a84e9f74e5ec410ef2c392c043047d431",
     "docs/AW_G03QT_Cuba_Pangola_Seasonal_N_Confounder.md": "be267bee7c5d9c9ed015eada047821ce12c0dcc9",
-    "scripts/aw_g03qt_cuba_pangola_seasonal_n_confounder.test.mjs": "c97df57bbc858a308746ed2185ade4a51ddb3d96"
+    "scripts/aw_g03qt_cuba_pangola_seasonal_n_confounder.test.mjs": "c97df57bbc858a308746ed2185ade4a51ddb3d96",
+    "docs/aw_m01lt_forzini_juvik_range_and_conversion_hold.json": "340d6dc990f546ca0881aa1868a4826b8a9b03f5",
+    "docs/AW_M01LT_Forzini_Juvik_Range_And_Conversion_Hold.md": "24c8eeb0a3fa0b6d05d4158c1b7e73847d65b998",
+    "scripts/aw_m01lt_forzini_juvik_range_and_conversion_hold.test.mjs": "b21b070b8456020a63bd871c46cecdcd9c1b9b32",
+    "docs/aw_m02lv_safii_internal_airflow_best_point_scope.json": "0ec22575cb1ee011ebb7c6180f04c6088e5a5e50",
+    "docs/AW_M02LV_Safii_Internal_Airflow_Best_Point_Scope.md": "a9f7c0a42ed081b09bbacdcb555d72e1596e7fad",
+    "scripts/aw_m02lv_safii_internal_airflow_best_point_scope.test.mjs": "e6706689e2ddabec76ea50289677f67c5a1c57b0",
+    "docs/aw_m03lz_creatine_microgel_capacity_response_tradeoff.json": "29e8d3dc4e7b5ccaf16ae9d34d404574d60a1185",
+    "docs/AW_M03LZ_Creatine_Microgel_Capacity_Response_Tradeoff.md": "6dc54e2df861fec521c6d3030a2c897ae7413841",
+    "scripts/aw_m03lz_creatine_microgel_capacity_response_tradeoff.test.mjs": "3a8300fc4eb8b5f5067738fa397469bb6c42857f",
+    "docs/aw_m04lg_chota_fog_low_tds_microbiology_gate.json": "2c624b9df660dc578fa295d1b67e4e97397bd2f2",
+    "docs/AW_M04LG_Chota_Fog_Low_Tds_Microbiology_Gate.md": "b1a754a99f66d692200c89ab811198e9d8533e54",
+    "scripts/aw_m04lg_chota_fog_low_tds_microbiology_gate.test.mjs": "58b9a9d6cefd7595e6c1b515abbd748b27ea23ff",
+    "docs/aw_g03qu_peru_rice_awdcrop_irrigation_vs_et.json": "6fc32b25dc1b898b10c3e5e72d9579b234039c57",
+    "docs/AW_G03QU_Peru_Rice_Awdcrop_Irrigation_Vs_Et.md": "66b1040b94a3cf862dac90dc8223f5ee84c91efe",
+    "scripts/aw_g03qu_peru_rice_awdcrop_irrigation_vs_et.test.mjs": "1e2b3935203f9ea321a1ee9076fa45d15bae55d0",
+    "docs/aw_g03qv_cuba_pangola_grazing_irrigation_nominal_depth.json": "b9917851eefa1cfa5834c6d5e44029c5bc3484b5",
+    "docs/AW_G03QV_Cuba_Pangola_Grazing_Irrigation_Nominal_Depth.md": "900821b1a0ac8a64425ca9ed25889361f2b4e45a",
+    "scripts/aw_g03qv_cuba_pangola_grazing_irrigation_nominal_depth.test.mjs": "d45c87e7a30ecb640b0354fc6cd334e4fd348dd8"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -72361,6 +72664,19 @@
     "special_applied_agriculture": [
       "AW-G03QS",
       "AW-G03QT"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r301": {
+    "original_machine": [
+      "AW-M01LT",
+      "AW-M02LV",
+      "AW-M03LZ",
+      "AW-M04LG"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03QU",
+      "AW-G03QV"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
