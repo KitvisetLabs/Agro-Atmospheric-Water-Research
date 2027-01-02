@@ -1,0 +1,42 @@
+{
+  "id": "AW-G03RN",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "ธนพัฒน์ สุระนารถกุล และคณะ, มหาวิทยาลัยนครพนม (FY2567)",
+  "source": "https://explore.nrct.go.th/file_upload/submitter/file_upload/n9HyYQ5AvTuQe1tg79071beac2f.pdf",
+  "publisher": "NRCT-hosted knowledge-transfer final project report, pp60–62 and p122–123 Tables5.20–5.21",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-02 UTC / 2027-01-02 ICT",
+  "partition": "special_applied_agriculture",
+  "group_pangola_yield_t_rai_year": [
+    8.54,
+    7.16,
+    8.72,
+    7.13
+  ],
+  "printed_sum": 31.55,
+  "unweighted_mean": 7.8875,
+  "printed_mean": 7.89,
+  "group_cut_days": [
+    51,
+    48,
+    53,
+    52
+  ],
+  "mean_cut_days": 51,
+  "stated_establishment_depth_cm": [
+    10,
+    15
+  ],
+  "conditional_rai_standing_l": [
+    160000,
+    240000
+  ],
+  "metered_irrigation": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

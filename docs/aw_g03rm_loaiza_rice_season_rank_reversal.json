@@ -1,0 +1,43 @@
+{
+  "id": "AW-G03RM",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Sandra Loaiza et al. (2024)",
+  "source": "https://cgspace.cgiar.org/server/api/core/bitstreams/64b690d6-9f70-46d5-9608-68331fb03f3a/content",
+  "publisher": "Agriculture Ecosystems & Environment360,108787 DOI10.1016/j.agee.2023.108787, §3.2, Fig2, §4.1",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-02 UTC / 2027-01-02 ICT",
+  "partition": "special_applied_agriculture",
+  "seasons": 4,
+  "awd5_reduction_pct": [
+    33,
+    34,
+    33,
+    50
+  ],
+  "awd10_reduction_pct": [
+    50,
+    35,
+    19,
+    56
+  ],
+  "difference_pp": [
+    17,
+    1,
+    -14,
+    6
+  ],
+  "control_range_m3_ha_harvest": [
+    9260,
+    16559
+  ],
+  "yield_penalty_season2_awd5_pct": 11,
+  "water_scope": "irrigation and precipitation in discussion; flume irrigation measured",
+  "local_irrigation_demand": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

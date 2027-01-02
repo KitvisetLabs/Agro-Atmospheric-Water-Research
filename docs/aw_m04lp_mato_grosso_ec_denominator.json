@@ -1,0 +1,33 @@
+{
+  "id": "AW-M04LP",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Uendel Marques de Alencar et al. (2025)",
+  "source": "https://revista.ufrr.br/rct/pt_BR/article/download/8430/4243",
+  "publisher": "RCT11 (2025), Figure1 and Table1",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-02 UTC / 2027-01-02 ICT",
+  "partition": "original_machine",
+  "ec_us_cm": [
+    75.43,
+    216.67,
+    75.53
+  ],
+  "ec_b_vs_a_ratio": 2.8724645366565023,
+  "ec_b_vs_a_increase_fraction": 1.8724645366565023,
+  "ec_a_relative_deficit": 0.6518668943554714,
+  "printed_ec_increase_fraction": 0.65,
+  "hardness_mg_l": [
+    20.62,
+    7.22,
+    14.26
+  ],
+  "hardness_a_vs_b_increase": 1.8559556786703602,
+  "microbiological_clearance": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

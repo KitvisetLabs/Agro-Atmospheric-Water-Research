@@ -1,0 +1,37 @@
+{
+  "id": "AW-M02ME",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Ahmad Izzat Hussain and Ummikalsom Abidin (2019)",
+  "source": "https://myfirstthesis.c23434.net/resources/Procedia-Sept-2019.pdf#page=239",
+  "publisher": "UTM Procedia Undergraduate Mechanical Engineering Research1 p222, distinct outdoor paper from R309 p223, common supervisor; original proceedings copy",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-02 UTC / 2027-01-02 ICT",
+  "partition": "original_machine",
+  "day_night_total_ml": [
+    118,
+    156
+  ],
+  "day_night_reported_ml_h": [
+    11.83,
+    12.75
+  ],
+  "implied_h": [
+    9.974640743871513,
+    12.235294117647058
+  ],
+  "total_ratio": 1.3220338983050848,
+  "rate_ratio": 1.0777683854606932,
+  "airflow_ml_h": [
+    6.33,
+    5.5
+  ],
+  "conditional_change_fraction": -0.1311216429699842,
+  "matched_hours": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

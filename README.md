@@ -3200,3 +3200,12 @@ Four original machine source packets and two additional agricultural service pac
 - [AW-M04LO](docs/AW_M04LO_Recife_Sampling_PH_Scope.md) — original_machine; Fórum Ambiental da Alta Paulista18(3),160ff, pp164–167 Table1; accepted null.
 - [AW-G03RK](docs/AW_G03RK_Tolima_Rice_Season_Matched_WP.md) — special_applied_agriculture; Irrigation Science43,1615–1633 DOI10.1007/s00271-025-01025-w Figure5; accepted null.
 - [AW-G03RL](docs/AW_G03RL_Nong_Khai_Existing_Pond_Baseline.md) — special_applied_agriculture; Kasetsart University Fisheries Research Bulletin35(2), 2007 surveys, methods p26/Table4 p30; accepted null.
+
+### R310 — independent machine and applied agricultural source gates
+Four original machine source packets and two additional agricultural service packets; separate evidence and acceptance null. R163/R226 corrections, G03EK, owner ethics links and all historical discrepancy holds retained including R309 Chota, UTM, Parvazinia, Recife, Tolima, Nong Khai. G1/G2/G4 ownership and actual qualified water/demand/lifecycle cost gates preserved.
+- [AW-M01MC](docs/AW_M01MC_Kuntur_Wasi_Event_Denominator.md) — original_machine; UPN thesis institutional abstract 11537/23842, 2018 field study, CC BY-NC-SA2.5 Peru; accepted null.
+- [AW-M02ME](docs/AW_M02ME_UTM_Outdoor_Time_Denominator.md) — original_machine; UTM Procedia Undergraduate Mechanical Engineering Research1 p222, distinct outdoor paper from R309 p223, common supervisor; original proceedings copy; accepted null.
+- [AW-M03MI](docs/AW_M03MI_Li_Batch_Continuous_Scope.md) — original_machine; Nano Energy67,104255 DOI10.1016/j.nanoen.2019.104255, abstract/introduction; accepted null.
+- [AW-M04LP](docs/AW_M04LP_Mato_Grosso_EC_Denominator.md) — original_machine; RCT11 (2025), Figure1 and Table1; accepted null.
+- [AW-G03RM](docs/AW_G03RM_Loaiza_Rice_Season_Rank_Reversal.md) — special_applied_agriculture; Agriculture Ecosystems & Environment360,108787 DOI10.1016/j.agee.2023.108787, §3.2, Fig2, §4.1; accepted null.
+- [AW-G03RN](docs/AW_G03RN_Nakhon_Phanom_Pangola_Group_Denominator.md) — special_applied_agriculture; NRCT-hosted knowledge-transfer final project report, pp60–62 and p122–123 Tables5.20–5.21; accepted null.

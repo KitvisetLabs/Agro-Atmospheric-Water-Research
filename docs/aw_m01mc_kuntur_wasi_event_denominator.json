@@ -1,0 +1,25 @@
+{
+  "id": "AW-M01MC",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Abraham Eleazar Correa Bazán and Ricky Samir Ramírez Mori (2020)",
+  "source": "https://alicia.concytec.gob.pe/vufind/Record/UUPN_9f128e6ef07c180e909ecb4c0a217d89/Details",
+  "publisher": "UPN thesis institutional abstract 11537/23842, 2018 field study, CC BY-NC-SA2.5 Peru",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-02 UTC / 2027-01-02 ICT",
+  "partition": "original_machine",
+  "general_l_m2_day": 1.2,
+  "fog_only_l_m2_day": 1.7,
+  "rate_ratio": 1.4166666666666667,
+  "conditional_2m2_l_day": [
+    2.4,
+    3.4
+  ],
+  "calendar_fog_fraction": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}
