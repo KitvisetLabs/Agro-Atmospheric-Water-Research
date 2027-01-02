@@ -1,0 +1,39 @@
+{
+  "id": "AW-G03QG",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Son, Badayos, Sanchez, Sta. Cruz, Dung and Thanh (2008)",
+  "source": "https://www.ukdr.uplb.edu.ph/journal-articles/4478/",
+  "publisher": "Philippine Journal of Crop Science author-institution abstract",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-02 UTC / 2027-01-02 ICT",
+  "partition": "special_applied_agriculture",
+  "awd_total_saved_percent": [
+    6,
+    14
+  ],
+  "awd_irrigation_saved_percent": [
+    10,
+    15
+  ],
+  "ss_total_saved_percent": [
+    10,
+    17
+  ],
+  "ss_irrigation_saved_percent": [
+    15,
+    20
+  ],
+  "wp_cf": 2.55,
+  "wp_awd": 2.82,
+  "wp_ss": 3.19,
+  "conditional_wp_awd_ratio": 1.1058823529411765,
+  "conditional_wp_ss_ratio": 1.2509803921568627,
+  "local_water_volume": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

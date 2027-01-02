@@ -3056,3 +3056,12 @@ Four original machine source packets and two additional agricultural service pac
 - [AW-M04KY](docs/AW_M04KY_Condensate_Lab_Inorganic_Removal_Residual.md) — original_machine; RECET DOI 10.66983/recet.v7i1.5368 abstract; accepted null.
 - [AW-G03QE](docs/AW_G03QE_Thai_Rice_Iot_Water_Denominator_Discrepancy.md) — special_applied_agriculture; Agriculture DOI 10.3390/agriculture16111235 abstract and Table 5; accepted null.
 - [AW-G03QF](docs/AW_G03QF_Salvador_Pangola_Etp_Not_Applied_Water.md) — special_applied_agriculture; University of El Salvador thesis metadata/author abstract in AGRIS; accepted null.
+
+### R294 — independent machine and applied agricultural source gates
+Four original machine source packets and two additional agricultural service packets; separate evidence and acceptance null. R163/R226 corrections, G03EK, owner ethics links and all historical discrepancy holds retained including R292 DLD visual DMRT clarification (same R291 study, raw ANOVA unspecified), R293 Thai IoT ratios and Salvador ETP not applied volume. G1/G2/G4 ownership and actual qualified water/demand/lifecycle cost gates preserved.
+- [AW-M01LM](docs/AW_M01LM_Syria_Flat_Cylinder_Unit_Boundary.md) — original_machine; Water Supply DOI 10.2166/ws.2021.229 Table 4 original PDF; accepted null.
+- [AW-M02LO](docs/AW_M02LO_Stanford_Liquid_Desiccant_Test_Cost_Boundary.md) — original_machine; Winter Quarter Report section 4.7.3 printed p77; accepted null.
+- [AW-M03LS](docs/AW_M03LS_Chitosan_Component_Mass_Saturation_Boundary.md) — original_machine; Biosurface and Biotribology DOI 10.1049/bsb2.12056 author-institution abstract; accepted null.
+- [AW-M04KZ](docs/AW_M04KZ_Margonda_Condensate_Month_Unit_Quality_Hold.md) — original_machine; Universitas Indonesia author abstract/search-indexed record; accepted null.
+- [AW-G03QG](docs/AW_G03QG_Hanoi_Rice_Irrigation_Vs_Total_Water_Saved.md) — special_applied_agriculture; Philippine Journal of Crop Science author-institution abstract; accepted null.
+- [AW-G03QH](docs/AW_G03QH_Salvador_Pangola_Runtime_Not_Metered_Volume.md) — special_applied_agriculture; Universidad de El Salvador thesis sections 3.4.1–2 printed pp32–33; accepted null.
