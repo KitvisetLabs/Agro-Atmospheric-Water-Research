@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "690810386665f0f711e38ee20552bf9812b2f83d",
-  "coverage": "1737 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "a3554f6ddd9170224008916083e91c4cbbd1a99a",
+  "coverage": "1743 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -21721,6 +21721,84 @@
       ],
       "scripts": [
         "scripts/aw_g03qf_salvador_pangola_etp_not_applied_water.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01LM",
+      "program": "AW-M01",
+      "document": "docs/AW_M01LM_Syria_Flat_Cylinder_Unit_Boundary.md",
+      "records": [
+        "docs/aw_m01lm_syria_flat_cylinder_unit_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01lm_syria_flat_cylinder_unit_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02LO",
+      "program": "AW-M02",
+      "document": "docs/AW_M02LO_Stanford_Liquid_Desiccant_Test_Cost_Boundary.md",
+      "records": [
+        "docs/aw_m02lo_stanford_liquid_desiccant_test_cost_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02lo_stanford_liquid_desiccant_test_cost_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03LS",
+      "program": "AW-M03",
+      "document": "docs/AW_M03LS_Chitosan_Component_Mass_Saturation_Boundary.md",
+      "records": [
+        "docs/aw_m03ls_chitosan_component_mass_saturation_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03ls_chitosan_component_mass_saturation_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04KZ",
+      "program": "AW-M04",
+      "document": "docs/AW_M04KZ_Margonda_Condensate_Month_Unit_Quality_Hold.md",
+      "records": [
+        "docs/aw_m04kz_margonda_condensate_month_unit_quality_hold.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04kz_margonda_condensate_month_unit_quality_hold.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03QG",
+      "program": "AW-G03",
+      "document": "docs/AW_G03QG_Hanoi_Rice_Irrigation_Vs_Total_Water_Saved.md",
+      "records": [
+        "docs/aw_g03qg_hanoi_rice_irrigation_vs_total_water_saved.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03qg_hanoi_rice_irrigation_vs_total_water_saved.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03QH",
+      "program": "AW-G03",
+      "document": "docs/AW_G03QH_Salvador_Pangola_Runtime_Not_Metered_Volume.md",
+      "records": [
+        "docs/aw_g03qh_salvador_pangola_runtime_not_metered_volume.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03qh_salvador_pangola_runtime_not_metered_volume.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -63142,6 +63220,198 @@
         "actual_lcow"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01lm_syria_flat_cylinder_unit_boundary.json",
+      "blob": "a1574d0efa9458ab6d4e5e5d16dcf3c1ba3927d3",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "publisher_url",
+        "license",
+        "flat_st1_l_m2_day",
+        "flat_st2_l_m2_day",
+        "cyl_st1_l_device_day",
+        "cyl_st2_l_device_day",
+        "flat_site_ratio",
+        "cyl_site_ratio",
+        "geometry_normalized_ratio",
+        "calendar_annual_yield",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02lo_stanford_liquid_desiccant_test_cost_boundary.json",
+      "blob": "7315ab4a233c823a5c855a30885b1415f3328c7b",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "water_g_per_hour_approx",
+        "test_h",
+        "conditional_test_water_g",
+        "sec_kwh_l_approx",
+        "assumed_usd_kwh",
+        "conditional_energy_cost_usd_l",
+        "ambient_rh_percent",
+        "ambient_c",
+        "prototype_purity_verified",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03ls_chitosan_component_mass_saturation_boundary.json",
+      "blob": "a9a41b4a4a0c9842d8edf96c384c8a9c6b6eb72d",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "chitosan_uptake_g_g",
+        "saturation_days",
+        "conditional_daily_component_uptake",
+        "reported_rounded_daily",
+        "reported_recovery_fraction_approx",
+        "conditional_recovered_g_g_chitosan",
+        "recovery_seconds",
+        "rh_percent",
+        "temperature_c",
+        "composite_mass_basis",
+        "energy_metered",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04kz_margonda_condensate_month_unit_quality_hold.json",
+      "blob": "776c5690ba3e37d0cca69be674c3b2a850a245c5",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "per_unit_l_h",
+        "aggregate_daily_l",
+        "monthly_number_printed",
+        "monthly_unit_printed",
+        "conditional_30day_total_l",
+        "total_coliform_min_mpn",
+        "total_coliform_max_mpn",
+        "mpn_sample_volume",
+        "full_text_access",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03qg_hanoi_rice_irrigation_vs_total_water_saved.json",
+      "blob": "66f6228a50ed51ee7d4aae3d01cbfba7108d8a23",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "awd_total_saved_percent",
+        "awd_irrigation_saved_percent",
+        "ss_total_saved_percent",
+        "ss_irrigation_saved_percent",
+        "wp_cf",
+        "wp_awd",
+        "wp_ss",
+        "conditional_wp_awd_ratio",
+        "conditional_wp_ss_ratio",
+        "local_water_volume",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03qh_salvador_pangola_runtime_not_metered_volume.json",
+      "blob": "f68d8520772a31ec0c6703ed489a3145cc1a2216",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "same_site_as_R293",
+        "separate_study",
+        "irrigation_event_h",
+        "interval_days",
+        "conditional_average_runtime_h_day",
+        "harvest_interval_days",
+        "harvest_count",
+        "conditional_schedule_ratio",
+        "actual_events",
+        "actual_flow_l_h",
+        "actual_volume",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -68364,7 +68634,25 @@
     "scripts/aw_g03qe_thai_rice_iot_water_denominator_discrepancy.test.mjs": "4f84a4fe80fe02da27702f3a571b69a6a50bec58",
     "docs/aw_g03qf_salvador_pangola_etp_not_applied_water.json": "192e5ef5d1f388d5dd13f0b8d90e33add230186a",
     "docs/AW_G03QF_Salvador_Pangola_Etp_Not_Applied_Water.md": "810cf2555d4a48b0c8e9b606864404958da627d9",
-    "scripts/aw_g03qf_salvador_pangola_etp_not_applied_water.test.mjs": "2ad79c7a188440f54d7c5d53c28970ac13c0bbc8"
+    "scripts/aw_g03qf_salvador_pangola_etp_not_applied_water.test.mjs": "2ad79c7a188440f54d7c5d53c28970ac13c0bbc8",
+    "docs/aw_m01lm_syria_flat_cylinder_unit_boundary.json": "a1574d0efa9458ab6d4e5e5d16dcf3c1ba3927d3",
+    "docs/AW_M01LM_Syria_Flat_Cylinder_Unit_Boundary.md": "6767acaa0025f1adf3710ca1395608a02de63ced",
+    "scripts/aw_m01lm_syria_flat_cylinder_unit_boundary.test.mjs": "4b2635fb3b72893017f2af0d9becbdd286b4de5e",
+    "docs/aw_m02lo_stanford_liquid_desiccant_test_cost_boundary.json": "7315ab4a233c823a5c855a30885b1415f3328c7b",
+    "docs/AW_M02LO_Stanford_Liquid_Desiccant_Test_Cost_Boundary.md": "06c3dfbd01c89a658dbde7b255634317eda84df9",
+    "scripts/aw_m02lo_stanford_liquid_desiccant_test_cost_boundary.test.mjs": "1b775a7cc61d3c649796396bd8e9f328c7f53982",
+    "docs/aw_m03ls_chitosan_component_mass_saturation_boundary.json": "a9a41b4a4a0c9842d8edf96c384c8a9c6b6eb72d",
+    "docs/AW_M03LS_Chitosan_Component_Mass_Saturation_Boundary.md": "8bdd6c0eb5103cff958f72e37b4b0dbe616ab9ea",
+    "scripts/aw_m03ls_chitosan_component_mass_saturation_boundary.test.mjs": "6d96ceebcb8840feb5aaff735cf5d722e7e5d153",
+    "docs/aw_m04kz_margonda_condensate_month_unit_quality_hold.json": "776c5690ba3e37d0cca69be674c3b2a850a245c5",
+    "docs/AW_M04KZ_Margonda_Condensate_Month_Unit_Quality_Hold.md": "09f7332ccabb22d46bc3e142316d45e18c4a6382",
+    "scripts/aw_m04kz_margonda_condensate_month_unit_quality_hold.test.mjs": "c7e4721b50aaed55a8aca66c211f14b713e8e890",
+    "docs/aw_g03qg_hanoi_rice_irrigation_vs_total_water_saved.json": "66f6228a50ed51ee7d4aae3d01cbfba7108d8a23",
+    "docs/AW_G03QG_Hanoi_Rice_Irrigation_Vs_Total_Water_Saved.md": "e495f52968245fb03fa25c4ff5800fb21fab1d88",
+    "scripts/aw_g03qg_hanoi_rice_irrigation_vs_total_water_saved.test.mjs": "23553165002ba30f12192831b35abe0c35a9ff24",
+    "docs/aw_g03qh_salvador_pangola_runtime_not_metered_volume.json": "f68d8520772a31ec0c6703ed489a3145cc1a2216",
+    "docs/AW_G03QH_Salvador_Pangola_Runtime_Not_Metered_Volume.md": "2b8cd547269b1df03cb070095631e1bf1e6a9985",
+    "scripts/aw_g03qh_salvador_pangola_runtime_not_metered_volume.test.mjs": "f6c0a0ec6d144dc5dc4bad8fabf2ff10856ce20b"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -70279,6 +70567,19 @@
     "special_applied_agriculture": [
       "AW-G03QE",
       "AW-G03QF"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r294": {
+    "original_machine": [
+      "AW-M01LM",
+      "AW-M02LO",
+      "AW-M03LS",
+      "AW-M04KZ"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03QG",
+      "AW-G03QH"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
