@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "bd562536a542b8bc1afd6bb89d3dcd5392e01400",
-  "coverage": "1755 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "e01dde749b2229ffeddb9a5eae2855e49759676a",
+  "coverage": "1761 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -21955,6 +21955,84 @@
       ],
       "scripts": [
         "scripts/aw_g03ql_chainat_pangola_standing_depth_not_delivery.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01LP",
+      "program": "AW-M01",
+      "document": "docs/AW_M01LP_Kobalima_Vapour_Droplet_Denominator.md",
+      "records": [
+        "docs/aw_m01lp_kobalima_vapour_droplet_denominator.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01lp_kobalima_vapour_droplet_denominator.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02LR",
+      "program": "AW-M02",
+      "document": "docs/AW_M02LR_Ecoloblue_Nameplate_Energy_Storage_Boundary.md",
+      "records": [
+        "docs/aw_m02lr_ecoloblue_nameplate_energy_storage_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02lr_ecoloblue_nameplate_energy_storage_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03LV",
+      "program": "AW-M03",
+      "document": "docs/AW_M03LV_Copper_Cellulose_Outdoor_Energy_Denominator.md",
+      "records": [
+        "docs/aw_m03lv_copper_cellulose_outdoor_energy_denominator.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03lv_copper_cellulose_outdoor_energy_denominator.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04LC",
+      "program": "AW-M04",
+      "document": "docs/AW_M04LC_Eub_Tds_Mean_Discrepancy.md",
+      "records": [
+        "docs/aw_m04lc_eub_tds_mean_discrepancy.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04lc_eub_tds_mean_discrepancy.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03QM",
+      "program": "AW-G03",
+      "document": "docs/AW_G03QM_Pakistan_Basmati_Water_Productivity_Denominator.md",
+      "records": [
+        "docs/aw_g03qm_pakistan_basmati_water_productivity_denominator.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03qm_pakistan_basmati_water_productivity_denominator.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03QN",
+      "program": "AW-G03",
+      "document": "docs/AW_G03QN_Martinique_Pangola_Irrigated_Stocking_Rainfall.md",
+      "records": [
+        "docs/aw_g03qn_martinique_pangola_irrigated_stocking_rainfall.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03qn_martinique_pangola_irrigated_stocking_rainfall.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -63952,6 +64030,190 @@
         "actual_lcow"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01lp_kobalima_vapour_droplet_denominator.json",
+      "blob": "e4f4e8b13767a769b6fa6f89074427c28fdec716",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "vapour_g_m3",
+        "mesh_m2",
+        "wind_m_s",
+        "duration_s",
+        "assumed_efficiency",
+        "reported_l",
+        "recomputed_l",
+        "observed_droplet_g_m3",
+        "illustrative_droplet_g_m3",
+        "illustrative_l",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02lr_ecoloblue_nameplate_energy_storage_boundary.json",
+      "blob": "74c473698bc2ef58e134a4a3026ee817a31fcfa5",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "model",
+        "rated_l_day",
+        "nameplate_kwh_l",
+        "storage_l",
+        "conditional_kwh_day",
+        "conditional_hours_storage",
+        "actual_metered_kwh",
+        "actual_qualified_output",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03lv_copper_cellulose_outdoor_energy_denominator.json",
+      "blob": "5d84dd7d3364ca3b3b8eaed1b823db6a18d672d7",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "reported_l_kg_day",
+        "reported_kwh_l",
+        "conditional_kwh_kg_day",
+        "temperature_c",
+        "rh_pct",
+        "energy_boundary_verified",
+        "local_source_material_verified",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04lc_eub_tds_mean_discrepancy.json",
+      "blob": "27157e94fcc85f4f53ab33e054bd99fdf50c236e",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "tds_mg_l",
+        "abstract_tds_mg_l",
+        "recomputed_tds_mg_l",
+        "turbidity_ntu",
+        "abstract_turbidity_ntu",
+        "recomputed_turbidity_ntu",
+        "ph_table",
+        "microbial_results",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03qm_pakistan_basmati_water_productivity_denominator.json",
+      "blob": "335765ffba0d27d2c326c8076d124a93adaf534c",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "cf_mm",
+        "awd_mm",
+        "cf_wp_kg_m3",
+        "awd_wp_kg_m3",
+        "cf_grain_t_ha",
+        "awd_grain_t_ha",
+        "water_saving_pct",
+        "reported_wp_gain_pct",
+        "baseline_wp_gain_pct",
+        "inverse_fraction_pct",
+        "delta_l_rai",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03qn_martinique_pangola_irrigated_stocking_rainfall.json",
+      "blob": "c1e2a94178614ff003ec8e9f83fa73449302c136",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "rainfall_mm_year",
+        "area_m2_rai",
+        "conditional_gross_rain_l_rai",
+        "heifers_ha",
+        "gain_kg_head_year",
+        "reported_gain_kg_ha_year",
+        "conditional_gain_kg_ha_year",
+        "actual_irrigation_l",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -69228,7 +69490,25 @@
     "scripts/aw_g03qk_bukidnon_rice_productivity_inverse_discrepancy.test.mjs": "4380d91799cb18dd2919be9a297196d057956b36",
     "docs/aw_g03ql_chainat_pangola_standing_depth_not_delivery.json": "9d608195808525f2e29eed6f78d30fba3835cc70",
     "docs/AW_G03QL_Chainat_Pangola_Standing_Depth_Not_Delivery.md": "ae03df7ab71bc899399c5318436bdd3af9493c6d",
-    "scripts/aw_g03ql_chainat_pangola_standing_depth_not_delivery.test.mjs": "6b2b900f727818bc10d96b1f5b17eeed8dd45464"
+    "scripts/aw_g03ql_chainat_pangola_standing_depth_not_delivery.test.mjs": "6b2b900f727818bc10d96b1f5b17eeed8dd45464",
+    "docs/aw_m01lp_kobalima_vapour_droplet_denominator.json": "e4f4e8b13767a769b6fa6f89074427c28fdec716",
+    "docs/AW_M01LP_Kobalima_Vapour_Droplet_Denominator.md": "8aeb42e49824b0525668bc707892f561cfaa5400",
+    "scripts/aw_m01lp_kobalima_vapour_droplet_denominator.test.mjs": "ee0d178bea99dd84ed92a29faecd7a831c00fa87",
+    "docs/aw_m02lr_ecoloblue_nameplate_energy_storage_boundary.json": "74c473698bc2ef58e134a4a3026ee817a31fcfa5",
+    "docs/AW_M02LR_Ecoloblue_Nameplate_Energy_Storage_Boundary.md": "aa6a6db2129011086230c2ed62c7ab385eabd73e",
+    "scripts/aw_m02lr_ecoloblue_nameplate_energy_storage_boundary.test.mjs": "9a1bbc228ac6f8ec6681632bde8bb8ccd977ddc7",
+    "docs/aw_m03lv_copper_cellulose_outdoor_energy_denominator.json": "5d84dd7d3364ca3b3b8eaed1b823db6a18d672d7",
+    "docs/AW_M03LV_Copper_Cellulose_Outdoor_Energy_Denominator.md": "d5e8a6b41b036a59b6896d3d71622792ba216588",
+    "scripts/aw_m03lv_copper_cellulose_outdoor_energy_denominator.test.mjs": "3cb3711fd8a1027dfc9e79a806a597ebafcfe539",
+    "docs/aw_m04lc_eub_tds_mean_discrepancy.json": "27157e94fcc85f4f53ab33e054bd99fdf50c236e",
+    "docs/AW_M04LC_Eub_Tds_Mean_Discrepancy.md": "59d7d4422d6f8cf6ea582c1b0c7433fced3052b8",
+    "scripts/aw_m04lc_eub_tds_mean_discrepancy.test.mjs": "31d44d7316b5a42e2195f640db33a88ca95208d1",
+    "docs/aw_g03qm_pakistan_basmati_water_productivity_denominator.json": "335765ffba0d27d2c326c8076d124a93adaf534c",
+    "docs/AW_G03QM_Pakistan_Basmati_Water_Productivity_Denominator.md": "270bdb8139db645a7b265e034b7cdf5113709c12",
+    "scripts/aw_g03qm_pakistan_basmati_water_productivity_denominator.test.mjs": "f561bb24afd988cf15ab916cc1062494bf7f595c",
+    "docs/aw_g03qn_martinique_pangola_irrigated_stocking_rainfall.json": "c1e2a94178614ff003ec8e9f83fa73449302c136",
+    "docs/AW_G03QN_Martinique_Pangola_Irrigated_Stocking_Rainfall.md": "f939aa2644fd9eb5d1333cfa3f1172020a14a617",
+    "scripts/aw_g03qn_martinique_pangola_irrigated_stocking_rainfall.test.mjs": "a81a31dec07d5bc27da65eacecf415c16b06d22c"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -71182,6 +71462,19 @@
     "special_applied_agriculture": [
       "AW-G03QK",
       "AW-G03QL"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r297": {
+    "original_machine": [
+      "AW-M01LP",
+      "AW-M02LR",
+      "AW-M03LV",
+      "AW-M04LC"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03QM",
+      "AW-G03QN"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
