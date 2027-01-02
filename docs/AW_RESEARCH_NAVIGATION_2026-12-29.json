@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "bb2ed8d91357de12bc5bcf145909dc5d03e40b67",
-  "coverage": "1845 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "c15c3984f04aa448ec76716a9011cfabc0e47b67",
+  "coverage": "1851 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -23125,6 +23125,84 @@
       ],
       "scripts": [
         "scripts/aw_g03rp_digit_grass_density_hydrology.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01ME",
+      "program": "AW-M01",
+      "document": "docs/AW_M01ME_Reko_Parallel_Lab_Fog.md",
+      "records": [
+        "docs/aw_m01me_reko_parallel_lab_fog.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01me_reko_parallel_lab_fog.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02MG",
+      "program": "AW-M02",
+      "document": "docs/AW_M02MG_Sathyamurthy_Tec_Day_Denominator.md",
+      "records": [
+        "docs/aw_m02mg_sathyamurthy_tec_day_denominator.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02mg_sathyamurthy_tec_day_denominator.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03MK",
+      "program": "AW-M03",
+      "document": "docs/AW_M03MK_Herrero_Simulated_Regenerator_Boundary.md",
+      "records": [
+        "docs/aw_m03mk_herrero_simulated_regenerator_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03mk_herrero_simulated_regenerator_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04LR",
+      "program": "AW-M04",
+      "document": "docs/AW_M04LR_Sudema_Coliform_Unit_Hold.md",
+      "records": [
+        "docs/aw_m04lr_sudema_coliform_unit_hold.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04lr_sudema_coliform_unit_hold.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03RQ",
+      "program": "AW-G03",
+      "document": "docs/AW_G03RQ_Ghana_Rice_Sensor_Rank_Boundary.md",
+      "records": [
+        "docs/aw_g03rq_ghana_rice_sensor_rank_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03rq_ghana_rice_sensor_rank_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03RR",
+      "program": "AW-G03",
+      "document": "docs/AW_G03RR_Uganda_Rice_Variety_Yield_Scope.md",
+      "records": [
+        "docs/aw_g03rr_uganda_rice_variety_yield_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03rr_uganda_rice_variety_yield_scope.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -67964,6 +68042,190 @@
         "actual_lcow"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01me_reko_parallel_lab_fog.json",
+      "blob": "8902cee8d79f9ab2f77eb69f30658736faa96927",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "active_l_m2_h",
+        "traditional_l_m2_h",
+        "ratio",
+        "reported_tank_l",
+        "field_pilot_result",
+        "wall_energy",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02mg_sathyamurthy_tec_day_denominator.json",
+      "blob": "162ca1fd51ef5b772eebb3a5f331c9a77a1fa1fd",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "reported_ml_h",
+        "experiment_hours",
+        "conditional_l_12h",
+        "conditional_l_24h",
+        "reported_average_l_day",
+        "reported_max_l",
+        "matched_daily_history",
+        "wall_energy",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03mk_herrero_simulated_regenerator_boundary.json",
+      "blob": "8ed1a911821652e8a5547707094947f231accfbe",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "target_day_l",
+        "modeled_day_l",
+        "model_hours",
+        "conditional_l_h",
+        "regenerator_initial_w",
+        "regenerator_final_w",
+        "component_reduction_pct",
+        "modeled_target_fraction",
+        "measured_wall_energy",
+        "measured_recovered_water",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04lr_sudema_coliform_unit_hold.json",
+      "blob": "55bbe5e772b683836b5140900c468fa20ba72b93",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "condensate_month_l",
+        "baseline_month_m3",
+        "conditional_percent",
+        "reported_percent",
+        "printed_coliform_range",
+        "printed_coliform_unit",
+        "printed_class3_limit",
+        "validated_micro_count_units",
+        "actual_reuse",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03rq_ghana_rice_sensor_rank_boundary.json",
+      "blob": "602ccae36b023a5378fd452c1d4e0a01ceb4c1f1",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "methods",
+        "varieties",
+        "replicates",
+        "treatments",
+        "conditional_plot_count",
+        "cf_agra_t_ha",
+        "wfd_agra_t_ha",
+        "conditional_yield_ratio",
+        "tensiometer_agra_iwue_kg_m3",
+        "matched_tensiometer_yield",
+        "matched_irrigation_volume",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03rr_uganda_rice_variety_yield_scope.json",
+      "blob": "ed59c659d961f8df8ef9bde1dd91d5ed8422b335",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "sites",
+        "varieties",
+        "awd_yield_t_ha",
+        "cf_yield_t_ha",
+        "relative_yield_pct",
+        "reported_potential_water_saving_pct",
+        "actual_metered_water_saving",
+        "actual_profit_gain",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -73510,7 +73772,25 @@
     "scripts/aw_g03ro_burkina_rice_season_baseline.test.mjs": "b1261773d46bcb6c642562d3d14e3d9afa4ceeb6",
     "docs/aw_g03rp_digit_grass_density_hydrology.json": "4e222c157c88613c497ba74bdc0f16d1d3696601",
     "docs/AW_G03RP_Digit_Grass_Density_Hydrology.md": "d3426e6a481094bc0c88d5f9503ef13ac819c425",
-    "scripts/aw_g03rp_digit_grass_density_hydrology.test.mjs": "95c61f1e5ab9d80bf2b66b5c865cc4f43f212b13"
+    "scripts/aw_g03rp_digit_grass_density_hydrology.test.mjs": "95c61f1e5ab9d80bf2b66b5c865cc4f43f212b13",
+    "docs/aw_m01me_reko_parallel_lab_fog.json": "8902cee8d79f9ab2f77eb69f30658736faa96927",
+    "docs/AW_M01ME_Reko_Parallel_Lab_Fog.md": "aacabd07785baaaaf3e462ed5f957a1d4d6696d0",
+    "scripts/aw_m01me_reko_parallel_lab_fog.test.mjs": "c9a28d11c544834be4769dafe18dad574322a9cb",
+    "docs/aw_m02mg_sathyamurthy_tec_day_denominator.json": "162ca1fd51ef5b772eebb3a5f331c9a77a1fa1fd",
+    "docs/AW_M02MG_Sathyamurthy_Tec_Day_Denominator.md": "1800a470a99adbe4227cc85161d2201d5c699481",
+    "scripts/aw_m02mg_sathyamurthy_tec_day_denominator.test.mjs": "f27eac91575bb24c0a18afbde5b7d0137ba5a268",
+    "docs/aw_m03mk_herrero_simulated_regenerator_boundary.json": "8ed1a911821652e8a5547707094947f231accfbe",
+    "docs/AW_M03MK_Herrero_Simulated_Regenerator_Boundary.md": "e3b0c12bc5f0fb9715d3a394667b92137bb3537f",
+    "scripts/aw_m03mk_herrero_simulated_regenerator_boundary.test.mjs": "43120bc30fc7ce683e6b391e524083ba4860f17e",
+    "docs/aw_m04lr_sudema_coliform_unit_hold.json": "55bbe5e772b683836b5140900c468fa20ba72b93",
+    "docs/AW_M04LR_Sudema_Coliform_Unit_Hold.md": "984fa1b41b91cfc14b4062b3fa65029be020c969",
+    "scripts/aw_m04lr_sudema_coliform_unit_hold.test.mjs": "462dfb1b6e55f7536f9faa863c194682e123a58a",
+    "docs/aw_g03rq_ghana_rice_sensor_rank_boundary.json": "602ccae36b023a5378fd452c1d4e0a01ceb4c1f1",
+    "docs/AW_G03RQ_Ghana_Rice_Sensor_Rank_Boundary.md": "74dd06aee7782a996cb5ce2f5e57eb76623637b1",
+    "scripts/aw_g03rq_ghana_rice_sensor_rank_boundary.test.mjs": "575249a94d2588dd13837c8fda9cbe922bff4a81",
+    "docs/aw_g03rr_uganda_rice_variety_yield_scope.json": "ed59c659d961f8df8ef9bde1dd91d5ed8422b335",
+    "docs/AW_G03RR_Uganda_Rice_Variety_Yield_Scope.md": "9fd1bf2510c1ed518a1663fea083424a01f7c0d8",
+    "scripts/aw_g03rr_uganda_rice_variety_yield_scope.test.mjs": "2bc909ee0553f8733f26ea6d5963acca61b528ee"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -75659,6 +75939,19 @@
     "special_applied_agriculture": [
       "AW-G03RO",
       "AW-G03RP"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r312": {
+    "original_machine": [
+      "AW-M01ME",
+      "AW-M02MG",
+      "AW-M03MK",
+      "AW-M04LR"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03RQ",
+      "AW-G03RR"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
