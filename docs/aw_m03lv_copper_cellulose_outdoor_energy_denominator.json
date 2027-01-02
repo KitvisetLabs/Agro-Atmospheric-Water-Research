@@ -1,0 +1,30 @@
+{
+  "id": "AW-M03LV",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Tao, Liu, Wang, Shi, Zhou and Li (2026)",
+  "source": "https://pubs.acs.org/doi/10.1021/acsami.6c14519",
+  "publisher": "ACS Applied Materials & Interfaces 18(37), 51665–51674",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-02 UTC / 2027-01-02 ICT",
+  "partition": "original_machine",
+  "reported_l_kg_day": 6.65,
+  "reported_kwh_l": 3.03,
+  "conditional_kwh_kg_day": 20.1495,
+  "temperature_c": [
+    13.1,
+    20.3
+  ],
+  "rh_pct": [
+    25.4,
+    81.6
+  ],
+  "energy_boundary_verified": null,
+  "local_source_material_verified": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

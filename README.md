@@ -3083,3 +3083,12 @@ Four original machine source packets and two additional agricultural service pac
 - [AW-M04LB](docs/AW_M04LB_Ibadan_Wqi_Arithmetic_Not_Quality_Clearance.md) — original_machine; IOSR-JMCE DOI 10.9790/1684-1806012530 Tables3–4; accepted null.
 - [AW-G03QK](docs/AW_G03QK_Bukidnon_Rice_Productivity_Inverse_Discrepancy.md) — special_applied_agriculture; CMU Journal of Science Table3 printed p34; accepted null.
 - [AW-G03QL](docs/AW_G03QL_Chainat_Pangola_Standing_Depth_Not_Delivery.md) — special_applied_agriculture; Thai DLD report printed pp4–5, Pangola methods; accepted null.
+
+### R297 — independent machine and applied agricultural source gates
+Four original machine source packets and two additional agricultural service packets; separate evidence and acceptance null. Prior R163/R226 corrections, G03EK, owner ethics links and all historical discrepancies retained, including R296 Toraja/Ibadan/Bukidnon. G1/G2/G4 rights, matched usable water/demand/LCOW gates preserved. Kobalima vapor/droplet denominator, EUB means, Pakistan WP denominator discrepancies held.
+- [AW-M01LP](docs/AW_M01LP_Kobalima_Vapour_Droplet_Denominator.md) — original_machine; JEPTEC 3(1), 116–122; DOI 10.31764/jeptec.v3i1.37853; accepted null.
+- [AW-M02LR](docs/AW_M02LR_Ecoloblue_Nameplate_Energy_Storage_Boundary.md) — original_machine; Manufacturer corporate presentation PDF p15, visually verified; accepted null.
+- [AW-M03LV](docs/AW_M03LV_Copper_Cellulose_Outdoor_Energy_Denominator.md) — original_machine; ACS Applied Materials & Interfaces 18(37), 51665–51674; accepted null.
+- [AW-M04LC](docs/AW_M04LC_Eub_Tds_Mean_Discrepancy.md) — original_machine; IARJSET 10(10), DOI 10.17148/IARJSET.2023.101001; accepted null.
+- [AW-G03QM](docs/AW_G03QM_Pakistan_Basmati_Water_Productivity_Denominator.md) — special_applied_agriculture; Sarhad Journal of Agriculture 41(1),383–395; DOI 10.17582/journal.sja/2025/41.1.383.395; accepted null.
+- [AW-G03QN](docs/AW_G03QN_Martinique_Pangola_Irrigated_Stocking_Rainfall.md) — special_applied_agriculture; International Grassland Congress Proceedings, archived author abstract; accepted null.
