@@ -3397,3 +3397,12 @@ Four original machine source packets and two additional agricultural service pac
 - [AW-M04LI](docs/AW_M04LI_Eca_Storage_Biofilm_Label_And_Time_Scope.md) — original_machine; UFRB primary journal research PDF; accepted null.
 - [AW-G03QY](docs/AW_G03QY_Bangladesh_Rice_Water_Denominator_Reconciliation.md) — special_applied_agriculture; Bangladesh Rice Journal publisher primary field experiments; accepted null.
 - [AW-G03QZ](docs/AW_G03QZ_Guatemala_Pangola_Weed_Control_Water_Confounder.md) — special_applied_agriculture; University primary thesis; accepted null.
+
+### R304 — independent machine and applied agricultural source gates
+Four original machine source packets and two additional agricultural service packets; separate evidence and acceptance null. R163/R226 corrections, G03EK, owner ethics links and all historical discrepancy holds retained including R297-R303. G1/G2/G4 ownership and actual qualified water/demand/lifecycle cost gates preserved.
+- [AW-M01LW](docs/AW_M01LW_Las_Tunas_Fog_Denominator_Hold.md) — original_machine; Universidad Peruana Unión thesis abstract, handle20.500.12840/3111; accepted null.
+- [AW-M02LY](docs/AW_M02LY_Pelra_Condensation_Hour_Day_Unit_Hold.md) — original_machine; Institut Teknologi Sepuluh Nopember thesis abstract; accepted null.
+- [AW-M03MC](docs/AW_M03MC_Guar_Nanocellulose_Uptake_Vapor_Bound.md) — original_machine; ACS Applied Nano Materials publisher indexed abstract DOI10.1021/acsanm.5c02075; accepted null.
+- [AW-M04LJ](docs/AW_M04LJ_Cimahi_Condensate_Censored_Mpn.md) — original_machine; Seminar Nasional Teknik Kimia Kejuangan, Tables2–3 pp A3-2–3; accepted null.
+- [AW-G03RA](docs/AW_G03RA_Kyushu_Rice_Pot_Water_Productivity.md) — special_applied_agriculture; Agricultural Sciences 2:511–517 Table3 DOI10.4236/as.2011.24066; accepted null.
+- [AW-G03RB](docs/AW_G03RB_Pangola_Regrowth_Quality_Comparator.md) — special_applied_agriculture; Asian-Australasian Journal of Animal Sciences 20(6):925–932 Table1 p927; accepted null.

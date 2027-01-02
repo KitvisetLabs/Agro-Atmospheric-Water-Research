@@ -1,0 +1,39 @@
+{
+  "id": "AW-G03RB",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "C. Assoumaya et al. (2007)",
+  "source": "https://www.animbiosci.org/upload/pdf/20-130.pdf",
+  "publisher": "Asian-Australasian Journal of Animal Sciences 20(6):925–932 Table1 p927",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-02 UTC / 2027-01-02 ICT",
+  "partition": "special_applied_agriculture",
+  "regrowth_days": [
+    14,
+    28,
+    42,
+    56
+  ],
+  "cp_g_kg": [
+    130,
+    79,
+    72,
+    57
+  ],
+  "ndf_g_kg": [
+    740,
+    777,
+    790,
+    790
+  ],
+  "cp_relative_drop_pct": 56.15384615384615,
+  "ndf_relative_increase_pct": 6.756756756756757,
+  "water_meter_l": null,
+  "shared_pasture_parallel_trial": "Archimède et al. 2000, no independent field replication claimed",
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}
