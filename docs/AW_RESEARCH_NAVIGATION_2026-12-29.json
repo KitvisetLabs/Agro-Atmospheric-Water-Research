@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "0acd6e4e0db7056b54d443042513133fb1b165ce",
-  "coverage": "1773 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "a2f780b352741c9a3da009f84b380e16ddd9db2f",
+  "coverage": "1779 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -22189,6 +22189,84 @@
       ],
       "scripts": [
         "scripts/aw_g03qr_zamorano_transvala_etc_cultivar_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01LS",
+      "program": "AW-M01",
+      "document": "docs/AW_M01LS_Ngoho_Fog_Event_Mean_Not_Calendar.md",
+      "records": [
+        "docs/aw_m01ls_ngoho_fog_event_mean_not_calendar.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01ls_ngoho_fog_event_mean_not_calendar.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02LU",
+      "program": "AW-M02",
+      "document": "docs/AW_M02LU_Its_Cooling_Thesis_Scale_Scope.md",
+      "records": [
+        "docs/aw_m02lu_its_cooling_thesis_scale_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02lu_its_cooling_thesis_scale_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03LY",
+      "program": "AW-M03",
+      "document": "docs/AW_M03LY_Mof_Alginate_Release_Fraction_Capacity_Tradeoff.md",
+      "records": [
+        "docs/aw_m03ly_mof_alginate_release_fraction_capacity_tradeoff.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03ly_mof_alginate_release_fraction_capacity_tradeoff.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04LF",
+      "program": "AW-M04",
+      "document": "docs/AW_M04LF_Unb_Storage_Sample_Microbiology_Boundary.md",
+      "records": [
+        "docs/aw_m04lf_unb_storage_sample_microbiology_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04lf_unb_storage_sample_microbiology_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03QS",
+      "program": "AW-G03",
+      "document": "docs/AW_G03QS_Cambodia_Rice_Irrigation_Total_Input_Denominator.md",
+      "records": [
+        "docs/aw_g03qs_cambodia_rice_irrigation_total_input_denominator.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03qs_cambodia_rice_irrigation_total_input_denominator.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03QT",
+      "program": "AW-G03",
+      "document": "docs/AW_G03QT_Cuba_Pangola_Seasonal_N_Confounder.md",
+      "records": [
+        "docs/aw_g03qt_cuba_pangola_seasonal_n_confounder.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03qt_cuba_pangola_seasonal_n_confounder.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -64746,6 +64824,189 @@
         "actual_lcow"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01ls_ngoho_fog_event_mean_not_calendar.json",
+      "blob": "b1c417de6811b11abf03e75d93bb0f4ed3b7af1a",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "model4_area_m2",
+        "observed_rows",
+        "derived_sum_l",
+        "derived_mean_l",
+        "reported_mean_l",
+        "wet_fog_observation_h",
+        "wet_fog_observation_l",
+        "per_h_rates",
+        "calendar_days_observed",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02lu_its_cooling_thesis_scale_scope.json",
+      "blob": "3887cc9d6c5dc80c808defc3d336f19a542675ab",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "source_reported_background_l_day",
+        "planned_people",
+        "experimental_ml_h",
+        "conditional_24h_l",
+        "conditional_background_l_person_day",
+        "reported_efficiency_pct",
+        "actual_matched_scale",
+        "wall_energy",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03ly_mof_alginate_release_fraction_capacity_tradeoff.json",
+      "blob": "14ae5bc6a949078cd49f5474014819e8937f213d",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "formulations",
+        "solar_release_pct",
+        "go_release_pct",
+        "difference_pp",
+        "relative_gain_pct",
+        "solar_test_minutes",
+        "actual_liquid_collection",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04lf_unb_storage_sample_microbiology_boundary.json",
+      "blob": "8dc40d2cda2631ca9c43c445eac8b5f805bc2955",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "tank_capacity_l",
+        "max_tds_mg_l",
+        "max_ec_us_cm",
+        "conditional_full_homogeneous_tds_g",
+        "ecoli_reported",
+        "heterotrophic_and_fungi",
+        "ph_below_6",
+        "actual_sample_count",
+        "tank_actual_volume_l",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03qs_cambodia_rice_irrigation_total_input_denominator.json",
+      "blob": "2a42be6e2bb2b52c43662f40506f3ab0f6c9d5c3",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "cf_irrigation_mm",
+        "awd_irrigation_mm",
+        "matched_rainfall_mm",
+        "land_preparation_included_mm",
+        "delta_irrigation_mm",
+        "delta_l_rai",
+        "irrigation_saving_pct",
+        "total_saving_pct",
+        "reported_saving_pct",
+        "actual_local_requirement",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03qt_cuba_pangola_seasonal_n_confounder.json",
+      "blob": "5b16dc0a84e9f74e5ec410ef2c392c043047d431",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "years",
+        "n_levels",
+        "seasonal_timing_systems",
+        "replicates",
+        "conditional_factorial_cells",
+        "conditional_design_units",
+        "measured_irrigation",
+        "actual_yield_area_basis",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -70076,7 +70337,25 @@
     "scripts/aw_g03qq_ciae_rice_yield_table_prose_discrepancy.test.mjs": "e4fd86a5d33f5552fc517f5b187435eae6c5b826",
     "docs/aw_g03qr_zamorano_transvala_etc_cultivar_boundary.json": "671ec1ee282928230d3ded9aa99268b8a19aa0d5",
     "docs/AW_G03QR_Zamorano_Transvala_Etc_Cultivar_Boundary.md": "d3deb9cb75ae53f266af3b20c62e8fc47f50a171",
-    "scripts/aw_g03qr_zamorano_transvala_etc_cultivar_boundary.test.mjs": "75f905502bf74268c89879eb29ffa6f3601f786a"
+    "scripts/aw_g03qr_zamorano_transvala_etc_cultivar_boundary.test.mjs": "75f905502bf74268c89879eb29ffa6f3601f786a",
+    "docs/aw_m01ls_ngoho_fog_event_mean_not_calendar.json": "b1c417de6811b11abf03e75d93bb0f4ed3b7af1a",
+    "docs/AW_M01LS_Ngoho_Fog_Event_Mean_Not_Calendar.md": "c1523edae11937697a9bdfd9f97f0d4610bb3609",
+    "scripts/aw_m01ls_ngoho_fog_event_mean_not_calendar.test.mjs": "cd3c4afc3ab1c9dfdbf88c9bb28534510cf3dffe",
+    "docs/aw_m02lu_its_cooling_thesis_scale_scope.json": "3887cc9d6c5dc80c808defc3d336f19a542675ab",
+    "docs/AW_M02LU_Its_Cooling_Thesis_Scale_Scope.md": "bae38777413c41c584872deb62d0286ee763006c",
+    "scripts/aw_m02lu_its_cooling_thesis_scale_scope.test.mjs": "1590a03b5bc281977ed8255404db94e78bc6dab8",
+    "docs/aw_m03ly_mof_alginate_release_fraction_capacity_tradeoff.json": "14ae5bc6a949078cd49f5474014819e8937f213d",
+    "docs/AW_M03LY_Mof_Alginate_Release_Fraction_Capacity_Tradeoff.md": "e97ff4b3062efb8daaf58195577fd22b5a5d3fbf",
+    "scripts/aw_m03ly_mof_alginate_release_fraction_capacity_tradeoff.test.mjs": "9bc594664a5c687f698ea83baa9af63f0da7c16b",
+    "docs/aw_m04lf_unb_storage_sample_microbiology_boundary.json": "8dc40d2cda2631ca9c43c445eac8b5f805bc2955",
+    "docs/AW_M04LF_Unb_Storage_Sample_Microbiology_Boundary.md": "7e71b8766487b356bb9e95e0a450b73d16bab034",
+    "scripts/aw_m04lf_unb_storage_sample_microbiology_boundary.test.mjs": "1e667658ad88fda8f8657cf5db14d1c5e8b5375a",
+    "docs/aw_g03qs_cambodia_rice_irrigation_total_input_denominator.json": "2a42be6e2bb2b52c43662f40506f3ab0f6c9d5c3",
+    "docs/AW_G03QS_Cambodia_Rice_Irrigation_Total_Input_Denominator.md": "7f364eaabd388f3ffdf94b63b608c326c1afcfdb",
+    "scripts/aw_g03qs_cambodia_rice_irrigation_total_input_denominator.test.mjs": "e4f2230ee4a0eaf718034c92f1f4fb2cea9cecb7",
+    "docs/aw_g03qt_cuba_pangola_seasonal_n_confounder.json": "5b16dc0a84e9f74e5ec410ef2c392c043047d431",
+    "docs/AW_G03QT_Cuba_Pangola_Seasonal_N_Confounder.md": "be267bee7c5d9c9ed015eada047821ce12c0dcc9",
+    "scripts/aw_g03qt_cuba_pangola_seasonal_n_confounder.test.mjs": "c97df57bbc858a308746ed2185ade4a51ddb3d96"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -72069,6 +72348,19 @@
     "special_applied_agriculture": [
       "AW-G03QQ",
       "AW-G03QR"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r300": {
+    "original_machine": [
+      "AW-M01LS",
+      "AW-M02LU",
+      "AW-M03LY",
+      "AW-M04LF"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03QS",
+      "AW-G03QT"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
