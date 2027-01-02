@@ -1,4 +1,7 @@
 # Atmospheric water generation for Pangola and rice: every cycle
+
+> **บารมีจากความสำรวมในงานเกษตร** [สิทธิทักท้วงและบันทึกผลลบ](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/53f7a63ba3a7b065cfa9017e0c57cc48a56bb433/research/integration/PARAMI_ALL16_RESEARCH_PRACTICE_2027-01-02.md) ให้ผู้ปลูกตรวจสมมติฐานเรื่องน้ำขาดของแปลงตนเอง รวมวันที่ได้น้ำจากเครื่องแต่ชดเชยน้ำที่ขาดไม่ได้ไว้ด้วย
+
 Research-owner: Kanutsanan Pongpanna · 2026-12-31 ICT
 
 [Owner's five-lane directive](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/b5a34ef24c09a5c7ead4e2eb9e88e8139dcf7d5e/research/integration/FIVE_MANDATORY_LANES_2026-12-31.md) · [machine-readable map](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/b5a34ef24c09a5c7ead4e2eb9e88e8139dcf7d5e/research/integration/FIVE_MANDATORY_LANES_2026-12-31.json). The scope is actual agricultural water generation and lowest qualified lifetime cost, all credible safe technologies, not weather-forecasting. Focus on Pangola and rice fields as two separately measured crop cases; retain existing eight AW lanes.
