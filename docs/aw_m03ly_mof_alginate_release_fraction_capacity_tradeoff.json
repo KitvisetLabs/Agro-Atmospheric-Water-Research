@@ -1,0 +1,44 @@
+{
+  "id": "AW-M03LY",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Di Pietro, Brancato, Frazzica, Sinopoli and Piperopoulos (2026)",
+  "source": "https://www.mdpi.com/2310-2861/12/10/869",
+  "publisher": "Gels 12(10),869; DOI 10.3390/gels12100869",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-02 UTC / 2027-01-02 ICT",
+  "partition": "original_machine",
+  "formulations": [
+    "SA",
+    "Fe/SA",
+    "Cr/SA"
+  ],
+  "solar_release_pct": [
+    51.5,
+    65.3,
+    69.8
+  ],
+  "go_release_pct": [
+    62.8,
+    73.4,
+    75.7
+  ],
+  "difference_pp": [
+    11.3,
+    8.1,
+    5.9
+  ],
+  "relative_gain_pct": [
+    21.94174757281553,
+    12.404287901990818,
+    8.452722063037266
+  ],
+  "solar_test_minutes": 90,
+  "actual_liquid_collection": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

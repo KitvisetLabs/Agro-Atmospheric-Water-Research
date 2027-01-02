@@ -2915,3 +2915,12 @@ Four original machine source packets and two additional agricultural service pac
 - [AW-M04LE](docs/AW_M04LE_Maranhao_Physical_Quality_Annual_Scope.md) — original_machine; Revista Brasileira de Iniciação Científica 10:e023025; accepted null.
 - [AW-G03QQ](docs/AW_G03QQ_Ciae_Rice_Yield_Table_Prose_Discrepancy.md) — special_applied_agriculture; AgriEngineering 6(4),4720–4738; DOI 10.3390/agriengineering6040270; accepted null.
 - [AW-G03QR](docs/AW_G03QR_Zamorano_Transvala_Etc_Cultivar_Boundary.md) — special_applied_agriculture; Escuela Agrícola Panamericana thesis repository, URI11036/2144; accepted null.
+
+### R300 — independent machine and applied agricultural source gates
+Four original machine source packets and two additional agricultural service packets; separate evidence and acceptance null. Prior R163/R226 corrections, G03EK, owner ethics links, prior discrepancy holds including R297/R298 and R299 CIAE and Maranhão retained. G1/G2/G4 rights, matched usable water/demand/LCOW gates preserved. Ngoho numeric source same project, not independent replication of earlier institutional notice; Cambodia denominators distinguished.
+- [AW-M01LS](docs/AW_M01LS_Ngoho_Fog_Event_Mean_Not_Calendar.md) — original_machine; PKM-P 2013 author report in Indonesia government archive; accepted null.
+- [AW-M02LU](docs/AW_M02LU_Its_Cooling_Thesis_Scale_Scope.md) — original_machine; Institut Teknologi Sepuluh Nopember thesis author abstract; accepted null.
+- [AW-M03LY](docs/AW_M03LY_Mof_Alginate_Release_Fraction_Capacity_Tradeoff.md) — original_machine; Gels 12(10),869; DOI 10.3390/gels12100869; accepted null.
+- [AW-M04LF](docs/AW_M04LF_Unb_Storage_Sample_Microbiology_Boundary.md) — original_machine; University of Brasília official graduate defense register item24; accepted null.
+- [AW-G03QS](docs/AW_G03QS_Cambodia_Rice_Irrigation_Total_Input_Denominator.md) — special_applied_agriculture; Paddy and Water Environment; DOI 10.1007/s10333-024-01012-5; author postprint; accepted null.
+- [AW-G03QT](docs/AW_G03QT_Cuba_Pangola_Seasonal_N_Confounder.md) — special_applied_agriculture; International Grassland Congress proceedings, author abstract archive; accepted null.

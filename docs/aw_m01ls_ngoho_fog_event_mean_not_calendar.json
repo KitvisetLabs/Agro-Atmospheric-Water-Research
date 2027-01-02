@@ -1,0 +1,35 @@
+{
+  "id": "AW-M01LS",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Taufani, Utomo, Maulana and Musofa (2013)",
+  "source": "https://download.garuda.kemdikbud.go.id/article.php?article=312279&title=TEKNOLOGI+PEMANEN+KABUT+FOG+HARVESTING+SEBAGAI+SOLUSI+MENGATASI+MASALAH+KEKERINGAN+PADA+DATARAN+TINGGI&val=7395#page=1",
+  "publisher": "PKM-P 2013 author report in Indonesia government archive",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-02 UTC / 2027-01-02 ICT",
+  "partition": "original_machine",
+  "model4_area_m2": 1,
+  "observed_rows": 27,
+  "derived_sum_l": 66.6,
+  "derived_mean_l": 2.4666666666666663,
+  "reported_mean_l": 2.467,
+  "wet_fog_observation_h": [
+    4,
+    8
+  ],
+  "wet_fog_observation_l": [
+    2,
+    8
+  ],
+  "per_h_rates": [
+    0.5,
+    1
+  ],
+  "calendar_days_observed": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}
