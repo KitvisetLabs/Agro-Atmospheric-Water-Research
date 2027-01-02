@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "687a9d02a908ad7c8fba3661e2efa5ba1e0137ed",
-  "coverage": "1839 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "bb2ed8d91357de12bc5bcf145909dc5d03e40b67",
+  "coverage": "1845 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -23047,6 +23047,84 @@
       ],
       "scripts": [
         "scripts/aw_g03rn_nakhon_phanom_pangola_group_denominator.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01MD",
+      "program": "AW-M01",
+      "document": "docs/AW_M01MD_Cerro_Campana_Calendar_Hold.md",
+      "records": [
+        "docs/aw_m01md_cerro_campana_calendar_hold.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01md_cerro_campana_calendar_hold.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02MF",
+      "program": "AW-M02",
+      "document": "docs/AW_M02MF_Pmu_Early_Test_Cost_Boundary.md",
+      "records": [
+        "docs/aw_m02mf_pmu_early_test_cost_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02mf_pmu_early_test_cost_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03MJ",
+      "program": "AW-M03",
+      "document": "docs/AW_M03MJ_Ademola_Modeled_Vapor_Arithmetic.md",
+      "records": [
+        "docs/aw_m03mj_ademola_modeled_vapor_arithmetic.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03mj_ademola_modeled_vapor_arithmetic.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04LQ",
+      "program": "AW-M04",
+      "document": "docs/AW_M04LQ_Panzo_Condensate_Age_Scope.md",
+      "records": [
+        "docs/aw_m04lq_panzo_condensate_age_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04lq_panzo_condensate_age_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03RO",
+      "program": "AW-G03",
+      "document": "docs/AW_G03RO_Burkina_Rice_Season_Baseline.md",
+      "records": [
+        "docs/aw_g03ro_burkina_rice_season_baseline.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03ro_burkina_rice_season_baseline.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03RP",
+      "program": "AW-G03",
+      "document": "docs/AW_G03RP_Digit_Grass_Density_Hydrology.md",
+      "records": [
+        "docs/aw_g03rp_digit_grass_density_hydrology.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03rp_digit_grass_density_hydrology.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -67698,6 +67776,194 @@
         "actual_lcow"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01md_cerro_campana_calendar_hold.json",
+      "blob": "998041e7b1b53e8ce89d77cd646695e84fe91d98",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "september_sample_l",
+        "elevation_m",
+        "inclination_deg",
+        "calendar_days",
+        "conditional_l_per_calendar_day",
+        "active_days",
+        "area_m2",
+        "quality_panel",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02mf_pmu_early_test_cost_boundary.json",
+      "blob": "b0f3823c1a9a06682d23c7d7d9119518ff526817",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "early_volume_ml",
+        "early_hours",
+        "conditional_ml_h",
+        "conditional_l_day",
+        "bom_sar",
+        "printed_bom_sar",
+        "matched_final_performance",
+        "wall_energy",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03mj_ademola_modeled_vapor_arithmetic.json",
+      "blob": "130de7b92ba3bf0035cc103fd12be41ec70a4dec",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "humidity_in",
+        "humidity_out",
+        "mass_flow_kg_s",
+        "seconds",
+        "printed_kg_h",
+        "recomputed_kg_h",
+        "printed_two_h_kg",
+        "recomputed_two_h_kg",
+        "recovered_liquid_kg",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04lq_panzo_condensate_age_scope.json",
+      "blob": "3c820bf8710b7630fa83f102b3cd1287b46401be",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "new_ec_us_cm",
+        "new_ec_plusminus",
+        "old_ec_us_cm",
+        "old_ec_plusminus",
+        "new_turb_ntu",
+        "new_turb_plusminus",
+        "old_turb_ntu",
+        "old_turb_plusminus",
+        "turb_ratio",
+        "ec_ratio",
+        "microbial_panel",
+        "causal_age_effect",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03ro_burkina_rice_season_baseline.json",
+      "blob": "3c18d1c9bbc942e45f436f90e5aed4aea0f36ce2",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "paired_comparisons",
+        "schemes",
+        "wet_reduction_pct",
+        "dry_reduction_pct",
+        "wet_remaining",
+        "dry_remaining",
+        "season_difference_pp",
+        "overall_yield_gain_pct",
+        "overall_iwp_gain_pct",
+        "overall_profit_gain_pct",
+        "seasonal_absolute_l",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03rp_digit_grass_density_hydrology.json",
+      "blob": "4e222c157c88613c497ba74bdc0f16d1d3696601",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "densities_plants_m2",
+        "comparison_years",
+        "third_year_best_density",
+        "compromise_density",
+        "conditional_plants_rai",
+        "rai_m2",
+        "actual_pangola_identity",
+        "water_volume_l",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -73226,7 +73492,25 @@
     "scripts/aw_g03rm_loaiza_rice_season_rank_reversal.test.mjs": "5847d996bafa230a2499153af4e136cdbfe205e1",
     "docs/aw_g03rn_nakhon_phanom_pangola_group_denominator.json": "0c7af5e32b5c9fcdae0c9d04b7b3aa80ca87d341",
     "docs/AW_G03RN_Nakhon_Phanom_Pangola_Group_Denominator.md": "a68fc7848e7741e08284c44f4486b9702119c6ab",
-    "scripts/aw_g03rn_nakhon_phanom_pangola_group_denominator.test.mjs": "4109bc76ceb9287fe88053c78c42946ccb1ea5ae"
+    "scripts/aw_g03rn_nakhon_phanom_pangola_group_denominator.test.mjs": "4109bc76ceb9287fe88053c78c42946ccb1ea5ae",
+    "docs/aw_m01md_cerro_campana_calendar_hold.json": "998041e7b1b53e8ce89d77cd646695e84fe91d98",
+    "docs/AW_M01MD_Cerro_Campana_Calendar_Hold.md": "487c22a36bd3e0c2aa59698794b55f7d375f0c78",
+    "scripts/aw_m01md_cerro_campana_calendar_hold.test.mjs": "bfd0a626001a08388dcc375a4db00f28afee3c39",
+    "docs/aw_m02mf_pmu_early_test_cost_boundary.json": "b0f3823c1a9a06682d23c7d7d9119518ff526817",
+    "docs/AW_M02MF_Pmu_Early_Test_Cost_Boundary.md": "67997c923a737f92a5ac2b0ddd11e48cadb75379",
+    "scripts/aw_m02mf_pmu_early_test_cost_boundary.test.mjs": "09f41e16ec16198d78675d272ef83ea27a8e3a29",
+    "docs/aw_m03mj_ademola_modeled_vapor_arithmetic.json": "130de7b92ba3bf0035cc103fd12be41ec70a4dec",
+    "docs/AW_M03MJ_Ademola_Modeled_Vapor_Arithmetic.md": "095a83339eac4822a500497ef3c4615e1cc83ae4",
+    "scripts/aw_m03mj_ademola_modeled_vapor_arithmetic.test.mjs": "8c4386536d15a8bc8b535ab6628e81f184978672",
+    "docs/aw_m04lq_panzo_condensate_age_scope.json": "3c820bf8710b7630fa83f102b3cd1287b46401be",
+    "docs/AW_M04LQ_Panzo_Condensate_Age_Scope.md": "b1eb37abd6cdee138585dcaf19e90f4bd7cc90b8",
+    "scripts/aw_m04lq_panzo_condensate_age_scope.test.mjs": "3885b037bff20728b89168f00598738ebbe59ddd",
+    "docs/aw_g03ro_burkina_rice_season_baseline.json": "3c18d1c9bbc942e45f436f90e5aed4aea0f36ce2",
+    "docs/AW_G03RO_Burkina_Rice_Season_Baseline.md": "978ea2b7281e81d7d6b5023ec282e8b7fa997302",
+    "scripts/aw_g03ro_burkina_rice_season_baseline.test.mjs": "b1261773d46bcb6c642562d3d14e3d9afa4ceeb6",
+    "docs/aw_g03rp_digit_grass_density_hydrology.json": "4e222c157c88613c497ba74bdc0f16d1d3696601",
+    "docs/AW_G03RP_Digit_Grass_Density_Hydrology.md": "d3426e6a481094bc0c88d5f9503ef13ac819c425",
+    "scripts/aw_g03rp_digit_grass_density_hydrology.test.mjs": "95c61f1e5ab9d80bf2b66b5c865cc4f43f212b13"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -75362,6 +75646,19 @@
     "special_applied_agriculture": [
       "AW-G03RM",
       "AW-G03RN"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r311": {
+    "original_machine": [
+      "AW-M01MD",
+      "AW-M02MF",
+      "AW-M03MJ",
+      "AW-M04LQ"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03RO",
+      "AW-G03RP"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
