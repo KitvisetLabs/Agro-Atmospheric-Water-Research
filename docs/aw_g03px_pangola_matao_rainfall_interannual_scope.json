@@ -1,0 +1,39 @@
+{
+  "id": "AW-G03PX",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "R. E. Buller, H. P. Steenmeijer, L. R. Quinn and S. Aronovich (1972)",
+  "source": "https://ainfo.cnptia.embrapa.br/digital/bitstream/item/193267/1/Comportamento-de-graminas-perenes.pdf#page=2",
+  "publisher": "Pesquisa Agropecuária Brasileira Série Zootecnia7:17–21, Quadro1–2 p18 visually verified",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-02 ICT",
+  "partition": "special_applied_agriculture",
+  "year": [
+    1967,
+    1968,
+    1969
+  ],
+  "printed_rain_mm": [
+    1544.5,
+    909.6,
+    1030.1
+  ],
+  "gross_l_ha": [
+    15445000,
+    9096000,
+    10301000
+  ],
+  "range_mm": 634.9,
+  "conditional_range_l_ha": 6349000,
+  "ten_year_approx_mm": 1500,
+  "pangola_iri": 270,
+  "taiwan_a24_iri": 290,
+  "effective_rainfall_mm": null,
+  "irrigation_mm": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

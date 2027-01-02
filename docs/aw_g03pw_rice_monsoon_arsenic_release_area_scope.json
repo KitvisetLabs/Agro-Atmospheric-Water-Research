@@ -1,0 +1,31 @@
+{
+  "id": "AW-G03PW",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "L. C. Roberts, S. J. Hug, J. Dittmar, A. Voegelin, R. Kretzschmar, B. Wehrli, O. A. Cirpka, G. C. Saha, M. A. Ali and A. B. M. Badruzzaman (2010)",
+  "source": "https://www.nature.com/articles/ngeo723",
+  "publisher": "Nature Geoscience 3:53–59 DOI10.1038/ngeo723 abstract; author synthesis ETH https://www.research-collection.ethz.ch/bitstreams/0bdf8494-c3ad-4b1d-859b-c280d7287667/download#page=4",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-02 ICT",
+  "partition": "special_applied_agriculture",
+  "release_mg_m2_range": [
+    51,
+    250
+  ],
+  "release_kg_ha_range": [
+    0.51,
+    2.5
+  ],
+  "synthesis_annual_input_fraction_pct": [
+    13,
+    62
+  ],
+  "actual_irrigation_input_kg_ha": null,
+  "actual_net_export_kg_ha": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

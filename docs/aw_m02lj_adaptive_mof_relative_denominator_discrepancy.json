@@ -1,0 +1,32 @@
+{
+  "id": "AW-M02LJ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Husam A. Almassad, Rada I. Abaza, Lama Siwwan, Bassem Al-Maythalony and Kyle E. Cordova (2022)",
+  "source": "https://www.nature.com/articles/s41467-022-32642-0?error=cookies_not_supported",
+  "publisher": "Nature Communications 13:4873 DOI10.1038/s41467-022-32642-0, Fig4",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-01 UTC / 2027-01-02 ICT",
+  "partition": "original_machine",
+  "adaptive_l_kg_day": 3.52,
+  "active_l_kg_day": 2.6,
+  "source_more_pct": 26,
+  "relative_to_active_pct": 35.38461538461537,
+  "fraction_adaptive_pct": 26.13636363636364,
+  "source_kwh_l_range": [
+    1.67,
+    5.25
+  ],
+  "source_specific_day_rh_pct": [
+    19,
+    46
+  ],
+  "denominator_discrepancy_held": true,
+  "actual_source_cost": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}
