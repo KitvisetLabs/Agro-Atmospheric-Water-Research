@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "ca2946453d9e24b8bf0d510ef0054be32c97f2c6",
-  "coverage": "1785 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "600545e87a83ded54261fe9cac23459febdc7775",
+  "coverage": "1791 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -22345,6 +22345,84 @@
       ],
       "scripts": [
         "scripts/aw_g03qv_cuba_pangola_grazing_irrigation_nominal_depth.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01LU",
+      "program": "AW-M01",
+      "document": "docs/AW_M01LU_Hipler_Juvik_Tip_Calibration_Scope.md",
+      "records": [
+        "docs/aw_m01lu_hipler_juvik_tip_calibration_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01lu_hipler_juvik_tip_calibration_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02LW",
+      "program": "AW-M02",
+      "document": "docs/AW_M02LW_Telkom_Vapour_Compression_Energy_Aggregation.md",
+      "records": [
+        "docs/aw_m02lw_telkom_vapour_compression_energy_aggregation.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02lw_telkom_vapour_compression_energy_aggregation.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03MA",
+      "program": "AW-M03",
+      "document": "docs/AW_M03MA_Hof_Regeneration_Cycle_Mass_Boundary.md",
+      "records": [
+        "docs/aw_m03ma_hof_regeneration_cycle_mass_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03ma_hof_regeneration_cycle_mass_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04LH",
+      "program": "AW-M04",
+      "document": "docs/AW_M04LH_Poblete_Fog_Metal_Censoring_And_Threshold.md",
+      "records": [
+        "docs/aw_m04lh_poblete_fog_metal_censoring_and_threshold.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04lh_poblete_fog_metal_censoring_and_threshold.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03QW",
+      "program": "AW-G03",
+      "document": "docs/AW_G03QW_Laos_Rice_Awd_Range_Pairing_Boundary.md",
+      "records": [
+        "docs/aw_g03qw_laos_rice_awd_range_pairing_boundary.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03qw_laos_rice_awd_range_pairing_boundary.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03QX",
+      "program": "AW-G03",
+      "document": "docs/AW_G03QX_Guadeloupe_Pangola_Irrigated_Seasonal_Biomass.md",
+      "records": [
+        "docs/aw_g03qx_guadeloupe_pangola_irrigated_seasonal_biomass.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03qx_guadeloupe_pangola_irrigated_seasonal_biomass.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -65292,6 +65370,204 @@
         "actual_lcow"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01lu_hipler_juvik_tip_calibration_scope.json",
+      "blob": "15435f21996895c31a1b031a6e8857ff90080776",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "collector_diameter_cm",
+        "collector_height_cm",
+        "source_silhouette_cm2",
+        "tip_ml",
+        "reported_ml_per_mm",
+        "tips_per_mm",
+        "conditional_l_m2_per_mm",
+        "prior_forzini_mm_y",
+        "conditional_forzini_if_same_gauge_mm_l_m2_y",
+        "prior_printed_equation_factor",
+        "prior_printed_table_l_m2_y",
+        "overlap",
+        "forzini_raw_calibration",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02lw_telkom_vapour_compression_energy_aggregation.json",
+      "blob": "1139806ff1bfde570fc53d42de125c53338caf41",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "trial_hours",
+        "energy_kwh",
+        "rate_ml_h",
+        "printed_sec",
+        "printed_mean_rate",
+        "printed_mean_sec",
+        "recomputed_energy_total_kwh",
+        "recomputed_volume_l",
+        "recomputed_pooled_sec",
+        "recomputed_mean_rate",
+        "recomputed_mean_printed_sec",
+        "aggregation_hold",
+        "wall_boundary_verified",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03ma_hof_regeneration_cycle_mass_boundary.json",
+      "blob": "2565dcda22252b40201cd9112407595c1113993c",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "publisher_url",
+        "uptake_g_g",
+        "rh_pct",
+        "release_temp_c",
+        "release_min",
+        "reported_cycles_per_day",
+        "reported_water_yield_l_kg_day_approx",
+        "conditional_30_cycle_kg_kg_day",
+        "conditional_full_uptake_cycle_equivalents",
+        "liquid_capture_verified",
+        "wall_energy_verified",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04lh_poblete_fog_metal_censoring_and_threshold.json",
+      "blob": "5a2d95c1e1591842704aef0576914ad4d72db6cd",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "doi",
+        "periods",
+        "pb_reported_fig9_mg_l",
+        "source_comparator_pb_drinking_mg_l",
+        "pb_max_to_comparator",
+        "cd_laboratory_relation",
+        "cd_reporting_limit_mg_l",
+        "source_comparator_cd_drinking_mg_l",
+        "cd_exact_concentration_mg_l",
+        "cd_exceedance_established",
+        "lab_method_hold",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03qw_laos_rice_awd_range_pairing_boundary.json",
+      "blob": "000eaa5b35384c8cb3a54bc706e5cf5de13c29af",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "flood_ml_ha_range",
+        "awd_ml_ha_range",
+        "reported_matched_saving_pct_range",
+        "cross_extreme_saving_pct_range",
+        "flood_l_rai_range",
+        "awd_l_rai_range",
+        "pairing_known",
+        "actual_local_awg_service",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03qx_guadeloupe_pangola_irrigated_seasonal_biomass.json",
+      "blob": "72ebab6eb77130912524a9f85a815a4d39f769ae",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "irrigation_scope",
+        "trial_years",
+        "s21_biomass_kg_dm_ha",
+        "s35_biomass_kg_dm_ha",
+        "conditional_dry_to_wet_s21",
+        "conditional_dry_to_wet_s35",
+        "conditional_wet_gain_s21",
+        "conditional_wet_gain_s35",
+        "water_only_effect",
+        "actual_metered_water",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -70658,7 +70934,25 @@
     "scripts/aw_g03qu_peru_rice_awdcrop_irrigation_vs_et.test.mjs": "1e2b3935203f9ea321a1ee9076fa45d15bae55d0",
     "docs/aw_g03qv_cuba_pangola_grazing_irrigation_nominal_depth.json": "b9917851eefa1cfa5834c6d5e44029c5bc3484b5",
     "docs/AW_G03QV_Cuba_Pangola_Grazing_Irrigation_Nominal_Depth.md": "900821b1a0ac8a64425ca9ed25889361f2b4e45a",
-    "scripts/aw_g03qv_cuba_pangola_grazing_irrigation_nominal_depth.test.mjs": "d45c87e7a30ecb640b0354fc6cd334e4fd348dd8"
+    "scripts/aw_g03qv_cuba_pangola_grazing_irrigation_nominal_depth.test.mjs": "d45c87e7a30ecb640b0354fc6cd334e4fd348dd8",
+    "docs/aw_m01lu_hipler_juvik_tip_calibration_scope.json": "15435f21996895c31a1b031a6e8857ff90080776",
+    "docs/AW_M01LU_Hipler_Juvik_Tip_Calibration_Scope.md": "45009a49ad71288e2a205e56f1d51f15558d23ff",
+    "scripts/aw_m01lu_hipler_juvik_tip_calibration_scope.test.mjs": "c1ee20997f96f4ef80e4237eba635720bfd37a09",
+    "docs/aw_m02lw_telkom_vapour_compression_energy_aggregation.json": "1139806ff1bfde570fc53d42de125c53338caf41",
+    "docs/AW_M02LW_Telkom_Vapour_Compression_Energy_Aggregation.md": "de770df96022d37255d93cc36daba74b6195432d",
+    "scripts/aw_m02lw_telkom_vapour_compression_energy_aggregation.test.mjs": "cf8d99070fc01e3c7b5cd62c94212bacbbea43ac",
+    "docs/aw_m03ma_hof_regeneration_cycle_mass_boundary.json": "2565dcda22252b40201cd9112407595c1113993c",
+    "docs/AW_M03MA_Hof_Regeneration_Cycle_Mass_Boundary.md": "155ceb3f335991c4e5954ce1820d8fd9c4a586ba",
+    "scripts/aw_m03ma_hof_regeneration_cycle_mass_boundary.test.mjs": "51de845a627e36f96691e4ae0101ce82e3e1c5f9",
+    "docs/aw_m04lh_poblete_fog_metal_censoring_and_threshold.json": "5a2d95c1e1591842704aef0576914ad4d72db6cd",
+    "docs/AW_M04LH_Poblete_Fog_Metal_Censoring_And_Threshold.md": "462a41884ede8584ddb8f3df2b41defce684c977",
+    "scripts/aw_m04lh_poblete_fog_metal_censoring_and_threshold.test.mjs": "30943707c5699fb28e22f66a9c465892348adaf3",
+    "docs/aw_g03qw_laos_rice_awd_range_pairing_boundary.json": "000eaa5b35384c8cb3a54bc706e5cf5de13c29af",
+    "docs/AW_G03QW_Laos_Rice_Awd_Range_Pairing_Boundary.md": "689c7ff216781c1376f0c3e7bc660d574cd9731a",
+    "scripts/aw_g03qw_laos_rice_awd_range_pairing_boundary.test.mjs": "8a4f3bbaa69208b16f9f398cf5238e12d89932c4",
+    "docs/aw_g03qx_guadeloupe_pangola_irrigated_seasonal_biomass.json": "72ebab6eb77130912524a9f85a815a4d39f769ae",
+    "docs/AW_G03QX_Guadeloupe_Pangola_Irrigated_Seasonal_Biomass.md": "62ce63d662c84c1e8adeced95de87356e2063ad7",
+    "scripts/aw_g03qx_guadeloupe_pangola_irrigated_seasonal_biomass.test.mjs": "0ea860ef8a8233c071249ef1f057f452c07d0710"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -72677,6 +72971,19 @@
     "special_applied_agriculture": [
       "AW-G03QU",
       "AW-G03QV"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r302": {
+    "original_machine": [
+      "AW-M01LU",
+      "AW-M02LW",
+      "AW-M03MA",
+      "AW-M04LH"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03QW",
+      "AW-G03QX"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
