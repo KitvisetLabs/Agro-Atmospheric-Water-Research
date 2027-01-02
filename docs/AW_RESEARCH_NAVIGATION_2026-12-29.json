@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "snapshot_commit": "c0af6577965904a0afce843544b25ff1c89f2a1f",
-  "coverage": "1869 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
+  "snapshot_commit": "a9c617090f0f4f1b93800784c4b252415b49b8ca",
+  "coverage": "1875 README-linked AW-M01, AW-M02, AW-M03, AW-M04 and AW-G03 packets at snapshot; G-02 station input separate. New packets after snapshot require index revision. Not all repository files or scientific validation.",
   "navigation": "Read canonical docs/OWNER_SCOPE_MACHINE_FIRST.md, TASK_BOARD.md, then relevant document, linked JSON and test. Run node --test with listed .test.mjs files; no test listed means no dedicated persisted test link identified, not no prior arithmetic. Read document-level primary creator/URL/DOI/version/date/rights before reuse.",
   "evidence_boundary": {
     "source": "Published observations, models, metadata and doctrinal text as labeled in documents; publication facts are not repository experiments.",
@@ -23437,6 +23437,84 @@
       ],
       "scripts": [
         "scripts/aw_g03rx_senegal_rice_unpaired_range_weed_control.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-M01MI",
+      "program": "AW-M01",
+      "document": "docs/AW_M01MI_Loja_Jute_Vs_Saran_Cost_Scope.md",
+      "records": [
+        "docs/aw_m01mi_loja_jute_vs_saran_cost_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m01mi_loja_jute_vs_saran_cost_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M02MK",
+      "program": "AW-M02",
+      "document": "docs/AW_M02MK_Cusco_August_Test_Cost_Modes.md",
+      "records": [
+        "docs/aw_m02mk_cusco_august_test_cost_modes.json"
+      ],
+      "scripts": [
+        "scripts/aw_m02mk_cusco_august_test_cost_modes.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M03MO",
+      "program": "AW-M03",
+      "document": "docs/AW_M03MO_Mittal_Gel_Uptake_Cycle_Conflict.md",
+      "records": [
+        "docs/aw_m03mo_mittal_gel_uptake_cycle_conflict.json"
+      ],
+      "scripts": [
+        "scripts/aw_m03mo_mittal_gel_uptake_cycle_conflict.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-M04LV",
+      "program": "AW-M04",
+      "document": "docs/AW_M04LV_India_Collection_Tank_Microbe_Scope.md",
+      "records": [
+        "docs/aw_m04lv_india_collection_tank_microbe_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_m04lv_india_collection_tank_microbe_scope.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "original_machine"
+    },
+    {
+      "id": "AW-G03RY",
+      "program": "AW-G03",
+      "document": "docs/AW_G03RY_Kou_Valley_Total_Vs_Irrigation_Productivity.md",
+      "records": [
+        "docs/aw_g03ry_kou_valley_total_vs_irrigation_productivity.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03ry_kou_valley_total_vs_irrigation_productivity.test.mjs"
+      ],
+      "link_basis": "explicit document references",
+      "research_partition": "special_applied_agriculture"
+    },
+    {
+      "id": "AW-G03RZ",
+      "program": "AW-G03",
+      "document": "docs/AW_G03RZ_Arkansas_Paired_Farm_Water_Scope.md",
+      "records": [
+        "docs/aw_g03rz_arkansas_paired_farm_water_scope.json"
+      ],
+      "scripts": [
+        "scripts/aw_g03rz_arkansas_paired_farm_water_scope.test.mjs"
       ],
       "link_basis": "explicit document references",
       "research_partition": "special_applied_agriculture"
@@ -69036,6 +69114,193 @@
         "actual_lcow"
       ],
       "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m01mi_loja_jute_vs_saran_cost_scope.json",
+      "blob": "9b7695f47ac130f6f8992bf6170ebfc380ea68d6",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "jute_total_l",
+        "saran_total_l",
+        "jute_mean_l_day",
+        "saran_mean_l_day",
+        "jute_capex_usd",
+        "saran_capex_usd",
+        "conditional_capex_observed_l",
+        "source_label_cost_cents",
+        "actual_fog_only_l",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m02mk_cusco_august_test_cost_modes.json",
+      "blob": "128f28c2fe35bd3d5feba7d0d62a3178727d9e6d",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "design_l",
+        "test_dates",
+        "test_l",
+        "test_hours_each",
+        "test_mean_l_h",
+        "device_capex_pen",
+        "pv_capex_pen",
+        "conditional_total_capex_pen",
+        "source_model_pv_pen_l",
+        "source_model_grid_pen_l",
+        "source_years",
+        "full_year_qualified_volume",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m03mo_mittal_gel_uptake_cycle_conflict.json",
+      "blob": "79ace22bec0f9ba4166ac346113ce03f1e87dc4e",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "reported_max_g_g",
+        "fig1_nam3_70_g_g",
+        "fig1_nam3_90_g_g",
+        "methods_cycles",
+        "results_cycles",
+        "tenth_cycle_retention_pct",
+        "conditional_retained_g_g",
+        "recovered_liquid",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_m04lv_india_collection_tank_microbe_scope.json",
+      "blob": "91d920635cf0edbc7e840434eb18a9020a6687c4",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "vashi_total_l",
+        "vashi_units",
+        "vashi_hours",
+        "conditional_l_unit_h",
+        "tds_mg_l",
+        "source_tds_limit_mg_l",
+        "kochi_open_tank_bacteria",
+        "e_coli_reported_detected",
+        "matched_blank",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03ry_kou_valley_total_vs_irrigation_productivity.json",
+      "blob": "9e1e43d74626a37a113da878bbe83a6fc7592f3e",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "trials",
+        "irrig_frequency_percent_reduction",
+        "irrig_volume_percent_reduction",
+        "total_water_reduction_wet_dry_pct",
+        "total_productivity_gain_wet_dry_pct",
+        "reported_mean_yield_mg_ha",
+        "source_average_wp_gain_pct",
+        "conditional_constant_yield_irrig_wp_gain_pct",
+        "groundwater_shallow",
+        "actual_setpoint",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
+    },
+    {
+      "path": "docs/aw_g03rz_arkansas_paired_farm_water_scope.json",
+      "blob": "81d50e96491923938e0050a116da974d1454346c",
+      "top_level_fields": [
+        "id",
+        "owner",
+        "status",
+        "authors",
+        "source",
+        "publisher",
+        "rights",
+        "access",
+        "partition",
+        "farms",
+        "seasons",
+        "field_area_ha",
+        "max_reported_savings_pct",
+        "negative_cases_reported",
+        "mean_saving",
+        "paired_rows",
+        "accepted",
+        "actual_qualified_water_l",
+        "actual_field_delivery_l",
+        "actual_daily_demand_l",
+        "potability",
+        "actual_lcow"
+      ],
+      "declared_status": "source_scope"
     }
   ],
   "snapshot_blob_index": {
@@ -74654,7 +74919,25 @@
     "scripts/aw_g03rw_mwea_2009_rice_irrigation_total.test.mjs": "0713a9ca866d4eb6a62e2abd4e3895d0dec2090c",
     "docs/aw_g03rx_senegal_rice_unpaired_range_weed_control.json": "a6e488b5c87fe39636faf80a00ea8ed8326291ba",
     "docs/AW_G03RX_Senegal_Rice_Unpaired_Range_Weed_Control.md": "2953241b07a529c9a641bbf0810c3dcbbd08f4d5",
-    "scripts/aw_g03rx_senegal_rice_unpaired_range_weed_control.test.mjs": "3a64ff1f29c49cf27bb52f88b249ca75710d9a8b"
+    "scripts/aw_g03rx_senegal_rice_unpaired_range_weed_control.test.mjs": "3a64ff1f29c49cf27bb52f88b249ca75710d9a8b",
+    "docs/aw_m01mi_loja_jute_vs_saran_cost_scope.json": "9b7695f47ac130f6f8992bf6170ebfc380ea68d6",
+    "docs/AW_M01MI_Loja_Jute_Vs_Saran_Cost_Scope.md": "5bc2b2dcb8ef3967755608aed0ac0d3f1ba24e16",
+    "scripts/aw_m01mi_loja_jute_vs_saran_cost_scope.test.mjs": "2ba944b92ffa93d88785b68a25c5f3fdd49cf907",
+    "docs/aw_m02mk_cusco_august_test_cost_modes.json": "128f28c2fe35bd3d5feba7d0d62a3178727d9e6d",
+    "docs/AW_M02MK_Cusco_August_Test_Cost_Modes.md": "d91908628ca883360bd35308b73da7d1aa48542a",
+    "scripts/aw_m02mk_cusco_august_test_cost_modes.test.mjs": "152a9cb0d8324698eb2fc1938e63ece8786b9d48",
+    "docs/aw_m03mo_mittal_gel_uptake_cycle_conflict.json": "79ace22bec0f9ba4166ac346113ce03f1e87dc4e",
+    "docs/AW_M03MO_Mittal_Gel_Uptake_Cycle_Conflict.md": "162ee9fd2e81b5106e6309b0e51ff99d11fc25f7",
+    "scripts/aw_m03mo_mittal_gel_uptake_cycle_conflict.test.mjs": "9317b296f56ea5c879e3a75832ea4b2389aef58f",
+    "docs/aw_m04lv_india_collection_tank_microbe_scope.json": "91d920635cf0edbc7e840434eb18a9020a6687c4",
+    "docs/AW_M04LV_India_Collection_Tank_Microbe_Scope.md": "c2ff94a001f2226304734078b3be17a387d44cdd",
+    "scripts/aw_m04lv_india_collection_tank_microbe_scope.test.mjs": "a02da65648c612a48ec59df9c921de6d3d625adc",
+    "docs/aw_g03ry_kou_valley_total_vs_irrigation_productivity.json": "9e1e43d74626a37a113da878bbe83a6fc7592f3e",
+    "docs/AW_G03RY_Kou_Valley_Total_Vs_Irrigation_Productivity.md": "d79ade25f6d85e8e822561277a5811dc52f4fc89",
+    "scripts/aw_g03ry_kou_valley_total_vs_irrigation_productivity.test.mjs": "d4d8f347f66ae5e7e8d4e821ff14378146dcd2ae",
+    "docs/aw_g03rz_arkansas_paired_farm_water_scope.json": "81d50e96491923938e0050a116da974d1454346c",
+    "docs/AW_G03RZ_Arkansas_Paired_Farm_Water_Scope.md": "2e8d15a42cd3a35e14f0009ce844169decbdc445",
+    "scripts/aw_g03rz_arkansas_paired_farm_water_scope.test.mjs": "522931cdeaad352268cb91371a716730b80e0352"
   },
   "research_partition_r150": {
     "original_machine": [
@@ -76855,6 +77138,19 @@
     "special_applied_agriculture": [
       "AW-G03RW",
       "AW-G03RX"
+    ],
+    "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
+  },
+  "research_partition_r316": {
+    "original_machine": [
+      "AW-M01MI",
+      "AW-M02MK",
+      "AW-M03MO",
+      "AW-M04LV"
+    ],
+    "special_applied_agriculture": [
+      "AW-G03RY",
+      "AW-G03RZ"
     ],
     "rule": "Distinct evidence, IDs, outputs and acceptance status; no dual counting, no substitution."
   }
