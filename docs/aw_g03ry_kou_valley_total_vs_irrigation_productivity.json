@@ -1,0 +1,33 @@
+{
+  "id": "AW-G03RY",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Jean-Martial Johnson, Mathias Becker, Jean Eric P. Kaboré, Elliott Ronald Dossou-Yovo and Kazuki Saito (2024)",
+  "source": "https://link.springer.com/article/10.1007/s10705-024-10360-x",
+  "publisher": "Nutrient Cycling in Agroecosystems doi:10.1007/s10705-024-10360-x abstract, §discussion",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-02 UTC / 2027-01-02 ICT",
+  "partition": "special_applied_agriculture",
+  "trials": 30,
+  "irrig_frequency_percent_reduction": 30,
+  "irrig_volume_percent_reduction": 37,
+  "total_water_reduction_wet_dry_pct": [
+    14,
+    28
+  ],
+  "total_productivity_gain_wet_dry_pct": [
+    20,
+    50
+  ],
+  "reported_mean_yield_mg_ha": 4.5,
+  "source_average_wp_gain_pct": 39,
+  "conditional_constant_yield_irrig_wp_gain_pct": 58.73015873015872,
+  "groundwater_shallow": true,
+  "actual_setpoint": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

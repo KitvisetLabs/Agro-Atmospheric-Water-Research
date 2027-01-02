@@ -1,0 +1,35 @@
+{
+  "id": "AW-M04LV",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Apurva Sabnis, Madhuvanti Kale, Manik Dhanorkar and Sharad P. Kale (2020)",
+  "source": "https://www.scirp.org/html/1-9403935_97992.htm",
+  "publisher": "JWARP primary paper doi:10.4236/jwarp.2020.122006 §§2–3",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-02 UTC / 2027-01-02 ICT",
+  "partition": "original_machine",
+  "vashi_total_l": [
+    40,
+    50
+  ],
+  "vashi_units": 5,
+  "vashi_hours": 6,
+  "conditional_l_unit_h": [
+    1.3333333333333333,
+    1.6666666666666667
+  ],
+  "tds_mg_l": [
+    10,
+    91
+  ],
+  "source_tds_limit_mg_l": 500,
+  "kochi_open_tank_bacteria": true,
+  "e_coli_reported_detected": false,
+  "matched_blank": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

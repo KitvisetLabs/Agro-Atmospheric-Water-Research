@@ -1,0 +1,31 @@
+{
+  "id": "AW-G03RZ",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Moreno-García, Henry, Reba, Massey and Runkle (2024)",
+  "source": "https://www.lsuagcenter.com/~/media/system/4/3/c/9/43c923530f4f3ba8980389bc32d12656/2024%20itrc%20proceedings%20-%20finalpdf.pdf#page=50",
+  "publisher": "ITRC primary abstract printed pp40–41",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-02 UTC / 2027-01-02 ICT",
+  "partition": "special_applied_agriculture",
+  "farms": 8,
+  "seasons": 3,
+  "field_area_ha": [
+    7,
+    40
+  ],
+  "max_reported_savings_pct": {
+    "furrow": 38,
+    "multiple_inlet": 36,
+    "zero_grade_awd": 34
+  },
+  "negative_cases_reported": true,
+  "mean_saving": null,
+  "paired_rows": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

@@ -3505,3 +3505,12 @@ Four original machine source packets and two additional agricultural service pac
 - [AW-M04LU](docs/AW_M04LU_Air_Water_Nontarget_Reporting_Limits.md) — original_machine; Springer primary study doi:10.1007/s43832-025-00332-9 §§3.3,4.2; accepted null.
 - [AW-G03RW](docs/AW_G03RW_Mwea_2009_Rice_Irrigation_Total.md) — special_applied_agriculture; CIGR primary paper Tables3–5, pp4–5; accepted null.
 - [AW-G03RX](docs/AW_G03RX_Senegal_Rice_Unpaired_Range_Weed_Control.md) — special_applied_agriculture; University of Greenwich author archive abstract doi:10.1016/j.fcr.2009.12.006; accepted null.
+
+### R316 — independent machine and applied agricultural source gates
+Four original machine source packets and two additional agricultural service packets; separate evidence and acceptance null. R163/R226 corrections, G03EK, owner ethics links and all historical discrepancy holds retained including R315. G1/G2/G4 ownership and actual qualified water/demand/lifecycle cost gates preserved.
+- [AW-M01MI](docs/AW_M01MI_Loja_Jute_Vs_Saran_Cost_Scope.md) — original_machine; UPS primary thesis §§5.2–5.3 pp50–52; accepted null.
+- [AW-M02MK](docs/AW_M02MK_Cusco_August_Test_Cost_Modes.md) — original_machine; UNSAAC primary thesis conclusions pp167–169; accepted null.
+- [AW-M03MO](docs/AW_M03MO_Mittal_Gel_Uptake_Cycle_Conflict.md) — original_machine; Scientific Reports 12:5626 doi:10.1038/s41598-022-08191-3 abstract, Fig1, Fig8; accepted null.
+- [AW-M04LV](docs/AW_M04LV_India_Collection_Tank_Microbe_Scope.md) — original_machine; JWARP primary paper doi:10.4236/jwarp.2020.122006 §§2–3; accepted null.
+- [AW-G03RY](docs/AW_G03RY_Kou_Valley_Total_Vs_Irrigation_Productivity.md) — special_applied_agriculture; Nutrient Cycling in Agroecosystems doi:10.1007/s10705-024-10360-x abstract, §discussion; accepted null.
+- [AW-G03RZ](docs/AW_G03RZ_Arkansas_Paired_Farm_Water_Scope.md) — special_applied_agriculture; ITRC primary abstract printed pp40–41; accepted null.

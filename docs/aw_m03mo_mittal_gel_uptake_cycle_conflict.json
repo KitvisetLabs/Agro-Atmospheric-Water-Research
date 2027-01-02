@@ -1,0 +1,31 @@
+{
+  "id": "AW-M03MO",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Hemant Mittal, Ali Al Alili and Saeed M. Alhassan (2022)",
+  "source": "https://www.nature.com/articles/s41598-022-08191-3.pdf",
+  "publisher": "Scientific Reports 12:5626 doi:10.1038/s41598-022-08191-3 abstract, Fig1, Fig8",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-02 UTC / 2027-01-02 ICT",
+  "partition": "original_machine",
+  "reported_max_g_g": 0.75,
+  "fig1_nam3_70_g_g": 0.17,
+  "fig1_nam3_90_g_g": 0.76,
+  "methods_cycles": 6,
+  "results_cycles": 10,
+  "tenth_cycle_retention_pct": [
+    96,
+    95
+  ],
+  "conditional_retained_g_g": [
+    0.72,
+    0.7124999999999999
+  ],
+  "recovered_liquid": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}

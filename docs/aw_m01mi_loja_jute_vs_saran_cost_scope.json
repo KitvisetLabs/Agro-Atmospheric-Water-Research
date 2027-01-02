@@ -1,0 +1,32 @@
+{
+  "id": "AW-M01MI",
+  "owner": "Kanutsanan Pongpanna",
+  "status": "source_scope",
+  "authors": "Freddy Rolando Guamán Condolo (2021)",
+  "source": "https://dspace.ups.edu.ec/bitstream/123456789/21155/1/UPS-CT009290.pdf",
+  "publisher": "UPS primary thesis §§5.2–5.3 pp50–52",
+  "rights": "Citation and independently derived factual arithmetic only; no reproduced tables or redistribution permission assumed.",
+  "access": "2027-01-02 UTC / 2027-01-02 ICT",
+  "partition": "original_machine",
+  "jute_total_l": 46.9,
+  "saran_total_l": 43.5,
+  "jute_mean_l_day": 0.62,
+  "saran_mean_l_day": 0.58,
+  "jute_capex_usd": 38.15,
+  "saran_capex_usd": 34,
+  "conditional_capex_observed_l": [
+    0.8134328358208955,
+    0.7816091954022989
+  ],
+  "source_label_cost_cents": [
+    0.16,
+    0.17
+  ],
+  "actual_fog_only_l": null,
+  "accepted": null,
+  "actual_qualified_water_l": null,
+  "actual_field_delivery_l": null,
+  "actual_daily_demand_l": null,
+  "potability": null,
+  "actual_lcow": null
+}
